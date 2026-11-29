@@ -213,10 +213,7 @@
   <changefreq>weekly</changefreq>
  </url>
   <url><loc>https://explorewhitedesert.github.io/press/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://explorewhitedesert.github.io/christmas/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://explorewhitedesert.github.io/de/christmas/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://explorewhitedesert.github.io/fr/christmas/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
- <url>
+    <url>
   <loc>https://explorewhitedesert.github.io/ja/</loc>
   <lastmod>2026-11-28</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.github.io/"/>
@@ -390,9 +387,7 @@
   <changefreq>monthly</changefreq>
  </url>
   <url><loc>https://explorewhitedesert.github.io/guides/cairo-to-white-desert/</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://explorewhitedesert.github.io/it/christmas/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://explorewhitedesert.github.io/es/christmas/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://explorewhitedesert.github.io/de/guides/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+    <url><loc>https://explorewhitedesert.github.io/de/guides/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://explorewhitedesert.github.io/de/guides/beste-reisezeit-weisse-wueste/</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://explorewhitedesert.github.io/de/guides/packliste-weisse-wueste-camping/</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://explorewhitedesert.github.io/de/guides/bahariya-oase-guide/</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -403,11 +398,7 @@
   <url><loc>https://explorewhitedesert.github.io/fr/guides/liste-bagage-camping-desert-blanc/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://explorewhitedesert.github.io/fr/guides/guide-oasis-bahariya/</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://explorewhitedesert.github.io/fr/guides/le-caire-desert-blanc-comment-y-aller/</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://explorewhitedesert.github.io/ja/christmas/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://explorewhitedesert.github.io/ko/christmas/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://explorewhitedesert.github.io/ru/christmas/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://explorewhitedesert.github.io/pt/christmas/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://explorewhitedesert.github.io/it/guides/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+      <url><loc>https://explorewhitedesert.github.io/it/guides/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://explorewhitedesert.github.io/it/guides/periodo-migliore-deserto-bianco/</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://explorewhitedesert.github.io/it/guides/cosa-portare-campeggio-deserto-bianco/</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://explorewhitedesert.github.io/it/guides/guida-oasi-bahariya/</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -949,10 +940,10 @@
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.github.io/fr/noel-nouvel-an-desert-blanc/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.github.io/it/natale-capodanno-deserto-bianco/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.github.io/es/navidad-ano-nuevo-desierto-blanco/"/>
-  <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.github.io/pt/christmas/"/>
-  <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.github.io/ru/christmas/"/>
-  <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.github.io/ja/christmas/"/>
-  <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.github.io/ko/christmas/"/>
+  
+  
+  
+  
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.github.io/nl/kerst-oudjaar-witte-woestijn/"/>
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.github.io/pl/boze-narodzenie-sylwester-biala-pustynia/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.github.io/sv/jul-nyar-vita-oknen/"/>
@@ -969,10 +960,10 @@
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.github.io/fr/noel-nouvel-an-desert-blanc/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.github.io/it/natale-capodanno-deserto-bianco/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.github.io/es/navidad-ano-nuevo-desierto-blanco/"/>
-  <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.github.io/pt/christmas/"/>
-  <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.github.io/ru/christmas/"/>
-  <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.github.io/ja/christmas/"/>
-  <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.github.io/ko/christmas/"/>
+  
+  
+  
+  
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.github.io/nl/kerst-oudjaar-witte-woestijn/"/>
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.github.io/pl/boze-narodzenie-sylwester-biala-pustynia/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.github.io/sv/jul-nyar-vita-oknen/"/>
@@ -989,10 +980,10 @@
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.github.io/fr/noel-nouvel-an-desert-blanc/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.github.io/it/natale-capodanno-deserto-bianco/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.github.io/es/navidad-ano-nuevo-desierto-blanco/"/>
-  <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.github.io/pt/christmas/"/>
-  <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.github.io/ru/christmas/"/>
-  <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.github.io/ja/christmas/"/>
-  <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.github.io/ko/christmas/"/>
+  
+  
+  
+  
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.github.io/nl/kerst-oudjaar-witte-woestijn/"/>
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.github.io/pl/boze-narodzenie-sylwester-biala-pustynia/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.github.io/sv/jul-nyar-vita-oknen/"/>
@@ -1009,10 +1000,10 @@
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.github.io/fr/noel-nouvel-an-desert-blanc/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.github.io/it/natale-capodanno-deserto-bianco/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.github.io/es/navidad-ano-nuevo-desierto-blanco/"/>
-  <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.github.io/pt/christmas/"/>
-  <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.github.io/ru/christmas/"/>
-  <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.github.io/ja/christmas/"/>
-  <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.github.io/ko/christmas/"/>
+  
+  
+  
+  
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.github.io/nl/kerst-oudjaar-witte-woestijn/"/>
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.github.io/pl/boze-narodzenie-sylwester-biala-pustynia/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.github.io/sv/jul-nyar-vita-oknen/"/>
@@ -1029,10 +1020,10 @@
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.github.io/fr/noel-nouvel-an-desert-blanc/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.github.io/it/natale-capodanno-deserto-bianco/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.github.io/es/navidad-ano-nuevo-desierto-blanco/"/>
-  <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.github.io/pt/christmas/"/>
-  <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.github.io/ru/christmas/"/>
-  <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.github.io/ja/christmas/"/>
-  <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.github.io/ko/christmas/"/>
+  
+  
+  
+  
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.github.io/nl/kerst-oudjaar-witte-woestijn/"/>
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.github.io/pl/boze-narodzenie-sylwester-biala-pustynia/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.github.io/sv/jul-nyar-vita-oknen/"/>
