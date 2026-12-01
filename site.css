@@ -173,3 +173,11 @@ body #camp,body #gallery,body #included,body #trips,body #itinerary,body #review
 /* trust bar chips */
 body .trustbar .wrap{gap:10px 18px}
 body .trustbar span{background:rgba(255,255,255,.1);border-radius:999px;padding:.35em .9em}
+
+/* stage 3: light "at a glance" tiles keep dark text; spacing on deep pages */
+body .fact[style*="--white"] b{color:var(--ink)}
+body .fact[style*="--white"]{border-inline-end:0;border-bottom:1px solid rgba(33,28,22,.08);padding:18px 16px}
+body .fact[style*="--white"] span{opacity:1}
+body .facts[style*="sand-dark"] .wrap{display:grid;grid-template-columns:1fr;gap:0!important;padding:0}
+@media(min-width:700px){body .facts[style*="sand-dark"] .wrap{grid-template-columns:repeat(3,1fr)}}
+body .facts[style*="sand-dark"]{background:#fff!important;box-shadow:0 6px 24px rgba(33,28,22,.09)}
