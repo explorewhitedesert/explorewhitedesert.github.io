@@ -59,3 +59,30 @@ details.langdd>.langs{display:flex}
 @media (max-width:899px){
   .hero{min-height:80svh}
 }
+
+/* === Visual polish 2026-12-01: readable hero text, trust bar, mobile nav and spacing === */
+.trustbar .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:center;text-align:center}
+.trustbar span{white-space:normal}
+.trustbar a{color:inherit}
+@media (max-width:640px){
+  .trustbar{padding:12px 0;font-size:.86rem}
+  .trustbar .wrap{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;text-align:left}
+}
+.hero-inner.wrap{padding-left:20px;padding-right:20px}
+.subhero .hero-inner > p[style*="5a5044"]{color:rgba(255,255,255,.9)!important;text-shadow:0 1px 10px rgba(0,0,0,.6)}
+.subhero .hero-inner > p[style*="5a5044"] a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.subhero::after{background:linear-gradient(180deg,rgba(20,14,8,.45) 0%,rgba(20,14,8,.35) 45%,rgba(20,14,8,.8) 100%)!important}
+.hero::after{background:linear-gradient(180deg,rgba(20,14,8,.5) 0%,rgba(20,14,8,.3) 35%,rgba(20,14,8,.88) 85%)!important}
+.hero h1,.subhero h1{text-shadow:0 2px 24px rgba(0,0,0,.6)}
+@media (max-width:899px){
+  .nav-links{display:none!important}
+  .nav-in{flex-wrap:nowrap;padding:12px 18px}
+  .hero-inner{padding-bottom:104px!important}
+  .hero .badge{font-size:.72rem}
+  .hero p{font-size:1.02rem;line-height:1.55}
+  section{padding:48px 0}
+}
+.btn{min-height:48px}
+.crumb{opacity:.95}
+.trustbar span{white-space:normal!important;min-width:0}
+@media (max-width:640px){.trustbar .wrap{display:grid!important;grid-template-columns:1fr 1fr!important;justify-content:stretch!important;overflow:hidden}}
