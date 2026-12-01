@@ -1196,4 +1196,12 @@
 <url><loc>https://explorewhitedesert.github.io/nl/witte-woestijn-kamperen-bahariya/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://explorewhitedesert.github.io/cs/bila-poust-noc-z-kahiry/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://explorewhitedesert.github.io/cs/bila-poust-kemping-bahariya/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+ <url>
+  <loc>https://explorewhitedesert.github.io/zh/</loc><lastmod>2026-12-01</lastmod>
+  <changefreq>weekly</changefreq>
+ </url>
+ <url>
+  <loc>https://explorewhitedesert.github.io/tr/</loc><lastmod>2026-12-01</lastmod>
+  <changefreq>weekly</changefreq>
+ </url>
 </urlset>
