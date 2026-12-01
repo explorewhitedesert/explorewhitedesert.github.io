@@ -34,7 +34,7 @@ panel.innerHTML = '<button class="ewd-close" aria-label="close">&times;</button>
  '<label for="ewd-dates">'+t.date+'</label><input id="ewd-dates" type="text">'+
  '<label for="ewd-size">'+t.size+'</label><select id="ewd-size"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select>'+
  '<a class="ewd-send" href="#" rel="noopener">'+t.send+'</a>';
-fab.addEventListener("click", function(){ panel.classList.toggle("ewd-open"); });
+fab.addEventListener("click", function(){ openWa(t.msg); });
 panel.querySelector(".ewd-close").addEventListener("click", function(){ panel.classList.remove("ewd-open"); });
 panel.querySelector(".ewd-send").addEventListener("click", function(e){
  e.preventDefault();
@@ -217,3 +217,6 @@ sec.addEventListener("click",function(e){
  if(ch){sec.querySelectorAll(".chip").forEach(function(x){x.classList.remove("on");});ch.classList.add("on");render(ch.getAttribute("data-c"));return;}
  var b=e.target.closest("button[data-k]");if(b)open(+b.getAttribute("data-k"));});
 })();
+/* show the floating WhatsApp button on phones only after the hero button has scrolled out of view */
+(function(){var b=document.querySelector("header.hero .btn");if(!b||!("IntersectionObserver" in window)){document.body.classList.add("ewd-pastcta");return;}
+new IntersectionObserver(function(e){document.body.classList.toggle("ewd-pastcta",!e[0].isIntersecting&&e[0].boundingClientRect.top<0);}).observe(b);})();

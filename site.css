@@ -222,3 +222,29 @@ body header.hero .hero-inner{padding-top:110px}
 .brand{display:inline-flex;align-items:center;gap:9px}
 .brand-logo{border-radius:50%;box-shadow:0 2px 8px rgba(0,0,0,.35);flex:none}
 @media(max-width:420px){.brand span{font-size:.92rem}}
+/* WhatsApp buttons in the style of the reference layout: amber nav pill, round floating button */
+body nav .btn.btn-sm{background:#E9943A;color:#2a1604!important;font-weight:650;box-shadow:none;padding:.7em 1.3em}
+body nav .btn.btn-sm:hover{background:#f2a354;transform:translateY(-1px)}
+body .ewd-wa-fab{width:60px;height:60px;padding:0;border-radius:50%;background:#25D366;font-size:0;gap:0;justify-content:center;box-shadow:0 10px 26px rgba(0,0,0,.35);transition:transform .2s}
+body .ewd-wa-fab:hover{background:#25D366;transform:scale(1.07)}
+body .ewd-wa-fab svg{width:32px;height:32px}
+@media(max-width:720px){body .ewd-wa-fab{right:16px;bottom:16px}}
+/* floating WhatsApp: round 60px button, bottom right, glyph only */
+body .sticky{position:fixed!important;left:auto!important;right:18px!important;inset-inline-start:auto!important;inset-inline-end:18px!important;bottom:18px!important;width:auto!important;background:none!important;padding:0!important;box-shadow:none!important;z-index:9980}
+body .sticky .btn{width:60px!important;height:60px!important;min-height:0!important;padding:0!important;border:0!important;border-radius:50%!important;background:#25D366!important;font-size:0!important;gap:0!important;justify-content:center;box-shadow:0 10px 26px rgba(0,0,0,.35)!important;transition:transform .2s}
+body .sticky .btn:hover{transform:scale(1.07)}
+body .sticky .btn svg{width:32px!important;height:32px!important;margin:0}
+body .ewd-wa-fab{display:none!important}
+body .hero picture img{object-position:76% 50%}
+@media(max-width:720px){body .sticky{right:14px!important;bottom:14px!important;inset-inline-end:14px!important}}
+/* mobile hero: no dead gap, brighter photo, lighter header, floating button after the hero CTA */
+body header.hero::after{background:linear-gradient(180deg,rgba(20,14,8,.22) 0%,rgba(20,14,8,.1) 38%,rgba(20,14,8,.8) 90%)!important}
+@media(max-width:899px){
+ body header.hero{min-height:0!important;padding-top:96px!important;padding-bottom:36px!important}
+ body header.hero .hero-inner{padding-top:40px!important;padding-bottom:0!important}
+ body .brand{gap:8px}
+ body .brand-logo{width:34px;height:34px}
+ body .brand span{font-size:.88rem}
+ body:not(.ewd-pastcta) .sticky{opacity:0;pointer-events:none;transform:translateY(12px)}
+ body .sticky{transition:opacity .25s,transform .25s}
+}
