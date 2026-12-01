@@ -167,3 +167,9 @@ body .hero h1{margin-bottom:.5em}
 .lb img{max-width:100%;max-height:88vh;border-radius:12px;object-fit:contain}
 .lb span{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#fff;font-size:.9rem;padding:0 16px}
 .lb b{position:absolute;top:14px;inset-inline-end:18px;color:#fff;font-size:2rem;font-weight:400;line-height:1}
+
+/* speed: skip rendering work for off-screen sections */
+body #camp,body #gallery,body #included,body #trips,body #itinerary,body #reviews,body #from-europe,body #faq,body #book,body .cta-band,body #explore-more{content-visibility:auto;contain-intrinsic-size:auto 700px}
+/* trust bar chips */
+body .trustbar .wrap{gap:10px 18px}
+body .trustbar span{background:rgba(255,255,255,.1);border-radius:999px;padding:.35em .9em}
