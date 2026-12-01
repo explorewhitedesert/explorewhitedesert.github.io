@@ -21,7 +21,7 @@ var T = {
 };
 var t = T[lang] || T.en;
 function countBookingWa(){ try{ if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({path: "booking-whatsapp", event: true}); }catch(e){} }
-function openWa(text){ countBookingWa(); window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(text), "_blank", "noopener"); }
+function openWa(text){ countBookingWa(); try{ if (window.goatcounter && window.goatcounter.count){ window.goatcounter.count({path:"whatsapp-click", title:location.pathname, event:true}); window.goatcounter.count({path:"wa-click:"+location.pathname, title:location.pathname, event:true}); } }catch(e){} window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(text), "_blank", "noopener"); }
 
 /* Floating WhatsApp button + inquiry panel */
 var fab = document.createElement("button");
