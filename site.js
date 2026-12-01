@@ -19,7 +19,7 @@ var T = {
  ja:{fab:"WhatsApp",title:"旅行を計画",sub:"ご希望の日程をお知らせください。当日中に返信します。",date:"ご希望の日程（例：12月12-13日）",size:"グループ人数",send:"WhatsAppで送信",msg:"こんにちはExplore White Desert！カイロ発の白砂漠1泊2日サファリを予約したいです。",when:"日程",people:"名",share:"このページを共有:",price:"料金と空き日程を送ってください。"},
  ko:{fab:"WhatsApp",title:"여행 계획하기",sub:"원하시는 날짜를 알려 주세요. 당일 답변드립니다.",date:"원하시는 날짜 (예: 12월 12-13일)",size:"그룹 인원",send:"WhatsApp으로 보내기",msg:"안녕하세요 Explore White Desert! 카이로 출발 화이트 사막 1박 2일 사파리를 예약하고 싶습니다.",when:"날짜",people:"명",share:"이 페이지 공유:",price:"가격과 예약 가능한 날짜를 보내 주세요."}
 };
-var t = T[lang] || T.en;
+var t = T[lang] || T.en; window.__EWD_T = T;
 function countBookingWa(){ try{ if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({path: "booking-whatsapp", event: true}); }catch(e){} }
 function openWa(text){ countBookingWa(); try{ if (window.goatcounter && window.goatcounter.count){ window.goatcounter.count({path:"whatsapp-click", title:location.pathname, event:true}); window.goatcounter.count({path:"wa-click:"+location.pathname, title:location.pathname, event:true}); } }catch(e){} window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(text), "_blank", "noopener"); }
 
@@ -137,3 +137,45 @@ document.addEventListener('click',function(e){
   d.addEventListener('click',close);document.addEventListener('keydown',k);
   document.body.appendChild(d);
 });
+
+/* Design v3: top info bar, hero quick-booking bar, welcome bubble */
+(function(){
+"use strict";
+var WA="201278220004";
+var lang=(document.documentElement.lang||"en").slice(0,2);
+var Tx=window.__EWD_T||null;
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+/* top bar */
+if(!document.querySelector(".ewd-top")){
+ var top=document.createElement("div");top.className="ewd-top";
+ top.innerHTML='<span>&#9733; 5.0 TripAdvisor (12)</span><a href="https://wa.me/'+WA+'" rel="noopener">WhatsApp +20 127 822 0004</a>';
+ document.body.insertBefore(top,document.body.firstChild);
+}
+/* hero quick-booking bar */
+var hero=document.querySelector("header.hero");
+var Lb={en:["Travel date","Guests","Ask availability"],ar:["تاريخ السفر","عدد الأشخاص","اسأل عن التوفر"],es:["Fecha","Personas","Consultar disponibilidad"],fr:["Date","Personnes","Demander les disponibilites"],de:["Datum","Personen","Verfuegbarkeit anfragen"],it:["Data","Persone","Chiedi disponibilita"],pt:["Data","Pessoas","Consultar disponibilidade"],pl:["Data","Osoby","Zapytaj o termin"],ru:["Дата","Гости","Узнать наличие"],tr:["Tarih","Kisi","Musaitlik sor"],nl:["Datum","Personen","Beschikbaarheid vragen"],zh:["日期","人数","咨询档期"],ja:["日程","人数","空き状況を確認"],ko:["날짜","인원","가능 여부 문의"],cs:["Datum","Osoby","Zjistit termin"],sv:["Datum","Personer","Fraga om datum"],da:["Dato","Personer","Sporg om dato"]};
+var L=Lb[lang]||Lb.en;
+if(hero&&!document.querySelector(".ewd-bar")){
+ var inner=hero.querySelector(".hero-inner")||hero;
+ var bar=document.createElement("form");bar.className="ewd-bar";bar.setAttribute("novalidate","");
+ var opts="";for(var i=1;i<=10;i++){opts+='<option value="'+i+'"'+(i===2?" selected":"")+'>'+i+'</option>';}
+ bar.innerHTML='<label><span>'+esc(L[0])+'</span><input type="date" name="d"></label><label><span>'+esc(L[1])+'</span><select name="g">'+opts+'</select></label><button type="submit">'+esc(L[2])+'</button>';
+ bar.addEventListener("submit",function(ev){
+  ev.preventDefault();
+  var d=bar.d.value,g=bar.g.value;
+  var base=/3-days|gara-cave/.test(location.pathname)?"Hi Explore White Desert! I'd like to ask about the 3-day White Desert safari with Gara Cave from Cairo.":((Tx&&(Tx[lang]||Tx.en).msg)||"Hi Explore White Desert! I'd like to ask about the White Desert safari from Cairo.");
+  var msg=base+" "+(d?d+", ":"")+g+" ("+((Tx&&(Tx[lang]||Tx.en).people)||"people")+")";
+  try{if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:"hero-bar-whatsapp",title:location.pathname,event:true});}}catch(e){}
+  window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(msg),"_blank","noopener");
+ });
+ inner.appendChild(bar);
+}
+/* welcome bubble next to the WhatsApp button */
+var fabEl=document.querySelector(".ewd-fab,.fab,[class*='fab']");
+if(fabEl&&Tx&&window.innerWidth>=700&&!sessionStorage.getItem("ewdBub")){
+ var b=document.createElement("div");b.className="ewd-bub";
+ b.innerHTML='<b>Explore White Desert</b><span>'+esc((Tx[lang]||Tx.en).sub)+'</span><i aria-label="close">&times;</i>';
+ b.querySelector("i").addEventListener("click",function(e){e.stopPropagation();b.remove();try{sessionStorage.setItem("ewdBub","1");}catch(x){}});
+ setTimeout(function(){document.body.appendChild(b);},2500);
+}
+})();
