@@ -220,3 +220,5 @@ sec.addEventListener("click",function(e){
 /* show the floating WhatsApp button on phones only after the hero button has scrolled out of view */
 (function(){var b=document.querySelector("header.hero .btn");if(!b||!("IntersectionObserver" in window)){document.body.classList.add("ewd-pastcta");return;}
 new IntersectionObserver(function(e){document.body.classList.toggle("ewd-pastcta",!e[0].isIntersecting&&e[0].boundingClientRect.top<0);}).observe(b);})();
+/* headline accent: colour the part of the H1 after the first line break */
+(function(){var h=document.querySelector("header.hero h1,.hero h1");if(!h||h.querySelector(".ewd-acc"))return;var br=h.querySelector("br");if(!br)return;var sp=document.createElement("span");sp.className="ewd-acc";var n=br.nextSibling,nodes=[];while(n){nodes.push(n);n=n.nextSibling;}if(!nodes.length)return;nodes.forEach(function(x){sp.appendChild(x);});h.appendChild(sp);})();

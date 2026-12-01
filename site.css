@@ -262,3 +262,27 @@ body header.hero .hero-inner a.btn-ghost[data-funnel="trip"]{background:#F6EFE3;
 body header.hero .hero-inner a.btn-ghost[data-funnel="trip"]:hover{background:#fff}
 body .ewd-bar button,body .ewd-bar .go{background:#E9943A!important;color:#2a1604!important;font-weight:650}
 body .ewd-panel{display:none!important}
+/* trip pages on phones: facts table fits the screen, left aligned */
+html,body{max-width:100%;overflow-x:clip}
+body .cols>*,body .trip-main{min-width:0;max-width:100%}
+body .facts{max-width:100%}
+body .facts>.wrap{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px!important;padding:0!important;max-width:100%!important;margin:0!important;width:100%}
+body .facts .fact{text-align:left!important;padding:14px 16px!important;min-width:0;overflow-wrap:anywhere}
+body .facts .fact b{display:block;font-size:1rem}
+body .facts .fact span{display:block;font-size:.88rem;line-height:1.35}
+@media(min-width:900px){body .facts>.wrap{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:360px){body .facts>.wrap{grid-template-columns:minmax(0,1fr)}}
+/* Design v3 polish, mobile first: headline accent, warmer palette from the logo, round icons */
+@media(max-width:899px){body .trip-main>section>.wrap,body .trip-main .wrap{padding-left:0!important;padding-right:0!important}}
+body h1,body h2{font-weight:800;letter-spacing:-.012em}
+body h1 .ewd-acc{background:linear-gradient(95deg,#F6C06F,#E9943A 60%,#E27A22);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;text-shadow:none;filter:drop-shadow(0 2px 14px rgba(0,0,0,.45))}
+body .eyebrow{background:#FBE3C6;color:#9C4310;font-weight:800;letter-spacing:.12em}
+body h2::after{content:"";display:block;width:46px;height:4px;border-radius:4px;margin-top:12px;background:linear-gradient(90deg,#E9943A,#F6C06F)}
+body .cta-band h2::after,body .ewd-mos h2::after{margin-left:0}
+body .trustbar span b{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#E9943A;color:#2a1604;font-size:11px;margin-right:6px;line-height:1}
+body .trustbar span{border:1px solid rgba(233,148,58,.35)}
+body .ewd-chips .chip.on{background:#2B2218;border-color:#2B2218}
+body .ewd-chips .chip{border-color:#E7C99A}
+body .ewd-bar button,body .ewd-bar .go{box-shadow:0 8px 20px -8px rgba(194,87,27,.7)}
+body .card{box-shadow:0 10px 30px -14px rgba(60,35,10,.35)}
+body .subhero h1{margin-bottom:.55em}
