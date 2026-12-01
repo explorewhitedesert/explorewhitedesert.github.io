@@ -121,3 +121,19 @@ document.addEventListener('click', function(e){
     if (!d.contains(e.target)) d.open = false;
   });
 }, true);
+
+/* Gallery lightbox: tap a photo to enlarge */
+document.addEventListener('click',function(e){
+  var f=e.target&&e.target.closest?e.target.closest('figure.gal'):null;
+  if(!f)return;var im=f.querySelector('img');if(!im)return;
+  var cap=f.querySelector('figcaption'),d=document.createElement('div');
+  d.className='lb';d.setAttribute('role','dialog');
+  var i=document.createElement('img');i.src=im.getAttribute('src');i.alt=im.alt||'';
+  var x=document.createElement('b');x.textContent='\u00d7';
+  d.appendChild(i);d.appendChild(x);
+  if(cap){var s=document.createElement('span');s.textContent=cap.textContent;d.appendChild(s);}
+  function close(){d.remove();document.removeEventListener('keydown',k);}
+  function k(ev){if(ev.key==='Escape')close();}
+  d.addEventListener('click',close);document.addEventListener('keydown',k);
+  document.body.appendChild(d);
+});
