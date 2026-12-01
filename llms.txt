@@ -78,3 +78,8 @@ Each locale has its own homepage, 2-day program page, about, contact, reviews an
 
 - 3-day / 2-night White Desert safari with Gara Cave (day 2): https://explorewhitedesert.github.io/white-desert-safari-3-days-gara-cave/
 - Egypt itinerary: Pyramids, Cairo and a night in the White Desert: https://explorewhitedesert.github.io/guides/pyramids-and-white-desert-egypt-itinerary/
+- Destination guide (luxor travel guide white desert): https://explorewhitedesert.github.io/guides/luxor-travel-guide-white-desert/
+- Destination guide (hurghada travel guide white desert): https://explorewhitedesert.github.io/guides/hurghada-travel-guide-white-desert/
+- Destination guide (cairo travel guide white desert): https://explorewhitedesert.github.io/guides/cairo-travel-guide-white-desert/
+- Destination guide (giza pyramids visit white desert): https://explorewhitedesert.github.io/guides/giza-pyramids-visit-white-desert/
+- Destination guide (egyptian museum grand egyptian museum white desert): https://explorewhitedesert.github.io/guides/egyptian-museum-grand-egyptian-museum-white-desert/
