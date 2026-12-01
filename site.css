@@ -236,7 +236,7 @@ body .sticky .btn:hover{transform:scale(1.07)}
 body .sticky .btn svg{width:32px!important;height:32px!important;margin:0}
 body .ewd-wa-fab{display:none!important}
 body .hero picture img{object-position:76% 50%}
-@media(max-width:720px){body .sticky{right:14px!important;bottom:14px!important;inset-inline-end:14px!important}}
+@media(max-width:720px){body .sticky{right:14px!important;bottom:calc(14px + env(safe-area-inset-bottom))!important;inset-inline-end:14px!important}}
 /* mobile hero: no dead gap, brighter photo, lighter header, floating button after the hero CTA */
 body header.hero::after{background:linear-gradient(180deg,rgba(20,14,8,.22) 0%,rgba(20,14,8,.1) 38%,rgba(20,14,8,.8) 90%)!important}
 @media(max-width:899px){
@@ -245,7 +245,6 @@ body header.hero::after{background:linear-gradient(180deg,rgba(20,14,8,.22) 0%,r
  body .brand{gap:8px}
  body .brand-logo{width:34px;height:34px}
  body .brand span{font-size:.88rem}
- body:not(.ewd-pastcta) .sticky{opacity:0;pointer-events:none;transform:translateY(12px)}
  body .sticky{transition:opacity .25s,transform .25s}
 }
 /* One WhatsApp button style site-wide, following the reference layout: amber pill, outlined pill in the hero, shiny amber pill in the nav */
