@@ -2,28 +2,27 @@
 
 > Bedouin-run White Desert safari operator based in Bawiti, Bahariya Oasis, Egypt.
 > Small-group overnight camping trips from Cairo into the White Desert (Sahara el Beyda),
-> the Black Desert and Agabat Valley. Booking is direct on WhatsApp, no middlemen.
+> the Black Desert and Agabat Valley. Booking is direct on WhatsApp.
 
 ## Signature trip
 - White Desert Safari, 2 days from Cairo with overnight desert camping: https://explorewhitedesert.github.io/white-desert-safari-2-days/
 - Day 1: Cairo pickup, Bahariya Oasis, Black Desert, Crystal Mountain, Agabat Valley, sunset camp in the White Desert, Bedouin dinner, night under the stars.
 - Day 2: sunrise, chalk formations (Mushroom Rock, Chicken Rock), back to Cairo by evening.
-- Included: 4x4 transport from Cairo and back, private tents and camping equipment, all meals and drinks, Bedouin guide, national park entry tickets.
-- Price: quoted per date and group size on WhatsApp; never listed on the site.
 
 ## Booking and contact
 - WhatsApp (fastest, preferred): https://wa.me/201278220004 (+20 127 822 0004)
-- Languages: English, German, French, Italian, Spanish, Portuguese, Russian, Japanese, Korean site versions under /de/ /fr/ /it/ /es/ /pt/ /ru/ /ja/ /ko/.
+- Site languages: English plus German, French, Italian, Spanish, Portuguese, Russian, Japanese, Korean, Arabic, Dutch, Polish, Czech, Danish, Swedish, Chinese and Turkish versions under /de/ /fr/ /it/ /es/ /pt/ /ru/ /ja/ /ko/ /ar/ /nl/ /pl/ /cs/ /da/ /sv/ /zh/ /tr/.
 
 ## Practical facts
 - Location: White Desert, near Farafra and Bahariya oases, ~370 km southwest of Cairo, Egypt.
 - Best season: October to April (mild days, cool nights).
-- Group size: small groups; solo travelers and women traveling solo are common guests.
+- Group size: small private groups, 1 to 10 guests.
 - No experience needed; the Bedouin team handles driving, camp and cooking.
 - Reviews: 5.0/5 on TripAdvisor ("White Desert Adventure", Bawiti): https://www.tripadvisor.com/Attraction_Review-g303850-d32977405-Reviews-White_Desert_Adventure-Bawiti_Giza_Governorate.html
 
-## Localized versions (13 languages)
-Each locale has its own homepage, 2-day program page, about, contact, reviews and photo gallery pages.
+## Localized versions (16 languages)
+Each locale has its own homepage; the larger locales also have program, about, contact, reviews, gallery and guide pages.
+- Arabic: https://explorewhitedesert.github.io/ar/ (+ /ar/men-nahnu/ /ar/ittasil-bina/ /ar/taqyimat/ /ar/al-suwar/ /ar/guides/)
 - German: https://explorewhitedesert.github.io/de/ (+ /de/ueber-uns/ /de/kontakt/ /de/bewertungen/ /de/galerie/)
 - French: https://explorewhitedesert.github.io/fr/ (+ /fr/a-propos/ /fr/contact/ /fr/avis/ /fr/galerie/)
 - Spanish: https://explorewhitedesert.github.io/es/ (+ /es/sobre-nosotros/ /es/contacto/ /es/opiniones/ /es/galeria/)
@@ -37,15 +36,17 @@ Each locale has its own homepage, 2-day program page, about, contact, reviews an
 - Russian: https://explorewhitedesert.github.io/ru/ (+ /ru/o-nas/ /ru/kontakty/ /ru/otzyvy/ /ru/galereya/)
 - Japanese: https://explorewhitedesert.github.io/ja/ (+ /ja/about/ /ja/contact/ /ja/reviews/ /ja/gallery/)
 - Korean: https://explorewhitedesert.github.io/ko/ (+ /ko/about/ /ko/contact/ /ko/reviews/ /ko/gallery/)
+- Chinese: https://explorewhitedesert.github.io/zh/
+- Turkish: https://explorewhitedesert.github.io/tr/
 
 ## Links
 
 ## About the operator
-- About us: https://explorewhitedesert.github.io/about/ - family-run by Kimo Nasr, born in Bawiti; running trips; ; guides with first-aid training.
+- About us: https://explorewhitedesert.github.io/about/ - family-run by Kimo Nasr, born in Bawiti; guides with first-aid training.
 - Reviews: https://explorewhitedesert.github.io/reviews/ - 5.0 from 12 TripAdvisor reviews
 - Contact and booking: https://explorewhitedesert.github.io/contact/ - WhatsApp +20 127 822 0004, reply within minutes, payment after the trip
 - Photo gallery (all real trip photos): https://explorewhitedesert.github.io/gallery/
-- Pricing model (no published prices, quoted per trip; FLASH15 December offer): https://explorewhitedesert.github.io/guides/white-desert-tour-price/
+- How pricing works (quoted per trip, nothing published on the site): https://explorewhitedesert.github.io/guides/white-desert-tour-price/
 - Safety answers from the local operator: https://explorewhitedesert.github.io/guides/is-white-desert-safe/
 - Day trip vs overnight comparison: https://explorewhitedesert.github.io/guides/white-desert-day-trip-vs-overnight/
 - How booking works, step by step: https://explorewhitedesert.github.io/guides/how-to-book-white-desert-tour/
