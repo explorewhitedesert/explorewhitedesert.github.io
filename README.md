@@ -1,6 +1,6 @@
 # Explore White Desert
 
-Small, local Bedouin team from Bawiti, Bahariya Oasis running **White Desert Egypt safari tours from Cairo** - 2-day camping trips in the White Desert and Black Desert, plus Farafra oasis routes and custom desert trips. Licensed by the Egyptian Ministry of Tourism.
+Small, local Bedouin team from Bawiti, Bahariya Oasis running **White Desert Egypt safari tours from Cairo** - 2-day camping trips in the White Desert and Black Desert, plus Farafra oasis routes and custom desert trips.
 
 - Website: **[explorewhitedesert.github.io](https://explorewhitedesert.github.io/?utm_source=github&utm_medium=profile&utm_campaign=linkspread)**
 - Book or ask anything on WhatsApp: **[+20 127 822 0004](https://wa.me/201278220004)**
