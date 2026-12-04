@@ -3,7 +3,9 @@
    click posts synchronously with the pre-fetched country instead of racing an async lookup against
    page unload. Also tracks the #waBook form and injects a sticky mobile booking bar on pages that
    lack one.
-   v3 (2026-12-04): posts to the rebuilt form 'EWD Website Leads' (responses land in the sheet of the same name). */
+   v3 (2026-12-04): posts to the rebuilt form 'EWD Website Leads' (responses land in the sheet of the same name).
+   v4 (2026-12-04): the Source column now carries the event type as a fixed value ('wa-click', 'funnel', 'wa-book')
+   so funnel steps can never be counted as leads; acquisition and other detail moved into the Details column. */
 (function () {
   var ENDPOINT = 'https://docs.google.com/forms/d/e/1FAIpQLSf-ukbLXpC4UqQMBjHrF0pYpE0o9QTgnPGENGoKSvuEMXvgEA/formResponse';
   var F_PAGE = 'entry.1115922708', F_SOURCE = 'entry.2127690704', F_COUNTRY = 'entry.587235531', F_DETAILS = 'entry.155425549';
@@ -33,11 +35,14 @@
     } catch (e) { return 'unknown'; }
   }
 
-  function post(details) {
+  /* type is the event kind and goes in the Source column as a fixed value:
+     'wa-click' (a WhatsApp link tap), 'funnel' (a home -> trip step), 'wa-book' (the #waBook mini-form).
+     Acquisition (utm, referrer, direct) and everything else goes in Details, which is free text by design. */
+  function post(type, details) {
     try {
       var fd = new FormData();
       fd.append(F_PAGE, location.pathname);
-      fd.append(F_SOURCE, source());
+      fd.append(F_SOURCE, type);
       fd.append(F_COUNTRY, cty || '?');
       fd.append(F_DETAILS, details);
       if (navigator.sendBeacon && navigator.sendBeacon(ENDPOINT, fd)) return;
@@ -48,11 +53,11 @@
   function device() { return /Mobi|Android/i.test(navigator.userAgent) ? 'mobile' : 'desktop'; }
 
   function send(link) {
-    post(new Date().toISOString() + ' | ' + device() + ' | ' + (link.textContent || '').trim().slice(0, 60) + ' | lang=' + (navigator.language || '?'));
+    post('wa-click', new Date().toISOString() + ' | ' + device() + ' | ' + source() + ' | ' + (link.textContent || '').trim().slice(0, 60) + ' | lang=' + (navigator.language || '?'));
   }
 
   function sendFunnel(link) {
-    post('funnel | home->' + (link.getAttribute('data-funnel') || '?') + ' | ' + device() + ' | lang=' + (navigator.language || '?'));
+    post('funnel', new Date().toISOString() + ' | ' + device() + ' | ' + source() + ' | home->' + (link.getAttribute('data-funnel') || '?') + ' | lang=' + (navigator.language || '?'));
   }
 
   document.addEventListener('click', function (ev) {
@@ -71,7 +76,7 @@
   /* the booking mini-form opens WhatsApp via window.open: count it too */
   document.addEventListener('submit', function (ev) {
     if (ev.target && ev.target.id === 'waBook') {
-      post(new Date().toISOString() + ' | ' + device() + ' | waBook form submit | lang=' + (navigator.language || '?'));
+      post('wa-book', new Date().toISOString() + ' | ' + device() + ' | ' + source() + ' | waBook form submit | lang=' + (navigator.language || '?'));
     }
   }, true);
 
