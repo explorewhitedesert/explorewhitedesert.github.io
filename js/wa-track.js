@@ -1,5 +1,5 @@
 /* EWD WhatsApp click counter (GoatCounter events). Counts taps on direct wa.me booking links.
-   Event 'whatsapp-click' (total, page path in the title) and 'wa-click:<page path>' (per page). Click-only, no personal data. */
+   Event 'whatsapp-click' (total, page path in the title) and 'wa-click-<page path>' (per page). Click-only, no personal data. */
 (function () {
   var GC = 'https://explorewhitedesert-github.goatcounter.com/count';
   function ensure() {
@@ -19,6 +19,6 @@
     if (!a || /wa\.me\/\?/.test(a.getAttribute('href') || '')) return;
     var page = location.pathname;
     count({ path: 'whatsapp-click', title: page, event: true });
-    count({ path: 'wa-click:' + page, title: page, event: true });
+    count({ path: 'wa-click-' + page, title: page, event: true });
   }, true);
 })();

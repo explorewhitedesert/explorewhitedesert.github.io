@@ -2,10 +2,11 @@
    v2 (2026-11-28): fixes lost leads - WA links now open in a new tab (site stays loaded) and the
    click posts synchronously with the pre-fetched country instead of racing an async lookup against
    page unload. Also tracks the #waBook form and injects a sticky mobile booking bar on pages that
-   lack one. */
+   lack one.
+   v3 (2026-12-04): posts to the rebuilt form 'EWD Website Leads' (responses land in the sheet of the same name). */
 (function () {
-  var ENDPOINT = 'https://docs.google.com/forms/d/e/1FAIpQLSfNq0vO6vQ_xnKRbRfdsKi-5nTCpWVfWoUap0wNBNiPXUkz6g/formResponse';
-  var F_PAGE = 'entry.1939704440', F_SOURCE = 'entry.1845683284', F_COUNTRY = 'entry.1095789539', F_DETAILS = 'entry.349734728';
+  var ENDPOINT = 'https://docs.google.com/forms/d/e/1FAIpQLSf-ukbLXpC4UqQMBjHrF0pYpE0o9QTgnPGENGoKSvuEMXvgEA/formResponse';
+  var F_PAGE = 'entry.1115922708', F_SOURCE = 'entry.2127690704', F_COUNTRY = 'entry.587235531', F_DETAILS = 'entry.155425549';
 
   /* country: kick off lookup at load, cache in sessionStorage, never block the click post */
   var cty = '';
