@@ -9,16 +9,7 @@
     document.addEventListener("visibilitychange", function () { tick(); vis = document.visibilityState === "visible"; });
     var pc = 1;
     try { pc = (+sessionStorage.getItem("ewd_pc") || 0) + 1; sessionStorage.setItem("ewd_pc", pc); } catch (e) {}
-    var cty = "";
-    try { cty = sessionStorage.getItem("ewd_cty") || ""; } catch (e) {}
-    if (!cty) {
-      try {
-        fetch("https://ipapi.co/json/").then(function (r) { return r.json(); }).then(function (j) {
-          cty = (j && j.country_name) || "";
-          try { sessionStorage.setItem("ewd_cty", cty); } catch (e) {}
-        }).catch(function () {});
-      } catch (e) {}
-    }
+    var cty = ""; /* no third-party IP country lookup (removed 2026-12-05); language travels in the details */
     var sent = false;
     function send() {
       tick();

@@ -10,17 +10,8 @@
   var ENDPOINT = 'https://docs.google.com/forms/d/e/1FAIpQLSf-ukbLXpC4UqQMBjHrF0pYpE0o9QTgnPGENGoKSvuEMXvgEA/formResponse';
   var F_PAGE = 'entry.1115922708', F_SOURCE = 'entry.2127690704', F_COUNTRY = 'entry.587235531', F_DETAILS = 'entry.155425549';
 
-  /* country: kick off lookup at load, cache in sessionStorage, never block the click post */
+  /* country: no third-party IP lookup any more (removed 2026-12-05 for privacy); the Country column logs '?' and the visitor's browser language travels in Details (lang=) */
   var cty = '';
-  try { cty = sessionStorage.getItem('ewd_cty') || ''; } catch (e) {}
-  if (!cty) {
-    try {
-      fetch('https://ipapi.co/json/', { mode: 'cors' }).then(function (r) { return r.json(); }).then(function (j) {
-        cty = (j && j.country_name) || '';
-        if (cty) { try { sessionStorage.setItem('ewd_cty', cty); } catch (e) {} }
-      }).catch(function () {});
-    } catch (e) {}
-  }
 
   function source() {
     try {
