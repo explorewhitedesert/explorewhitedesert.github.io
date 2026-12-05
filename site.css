@@ -301,3 +301,13 @@ body .subhero h1{margin-bottom:.55em}
 div.hero{min-height:0!important}
 /* inner trip pages: the portrait photo ran full width and pushed headline, price and WhatsApp button several screens down */
 div.hero img{max-height:46vh;object-fit:cover;object-position:50% 60%}
+
+/* ask box: keep the label and the link on separate lines */
+.ewd-ask>span:first-child{display:block;margin-bottom:6px}
+/* phones: smaller floating WhatsApp button, tucked into the corner, with room at the end of the page */
+@media(max-width:600px){
+ body .sticky{right:8px!important;inset-inline-end:8px!important;bottom:12px!important}
+ body .sticky .btn{width:46px!important;height:46px!important;opacity:.92}
+ body .sticky .btn svg{width:26px!important;height:26px!important}
+ body{padding-bottom:72px}
+}
