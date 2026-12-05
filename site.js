@@ -155,14 +155,22 @@ if(!document.querySelector(".ewd-top")){
 var hero=document.querySelector("header.hero");
 var Lb={en:["Travel date","Guests","Ask availability"],ar:["تاريخ السفر","عدد الأشخاص","اسأل عن التوفر"],es:["Fecha","Personas","Consultar disponibilidad"],fr:["Date","Personnes","Demander les disponibilites"],de:["Datum","Personen","Verfuegbarkeit anfragen"],it:["Data","Persone","Chiedi disponibilita"],pt:["Data","Pessoas","Consultar disponibilidade"],pl:["Data","Osoby","Zapytaj o termin"],ru:["Дата","Гости","Узнать наличие"],tr:["Tarih","Kisi","Musaitlik sor"],nl:["Datum","Personen","Beschikbaarheid vragen"],zh:["日期","人数","咨询档期"],ja:["日程","人数","空き状況を確認"],ko:["날짜","인원","가능 여부 문의"],cs:["Datum","Osoby","Zjistit termin"],sv:["Datum","Personer","Fraga om datum"],da:["Dato","Personer","Sporg om dato"]};
 var L=Lb[lang]||Lb.en;
+var PH={en:"mm/dd/yyyy",de:"dd.mm.yyyy",fr:"dd.mm.yyyy",es:"dd.mm.yyyy",it:"dd.mm.yyyy",nl:"dd.mm.yyyy",pl:"dd.mm.yyyy",pt:"dd.mm.yyyy",ru:"dd.mm.yyyy",sv:"dd.mm.yyyy",cs:"dd.mm.yyyy",da:"dd.mm.yyyy",ar:"dd.mm.yyyy",ja:"yyyy/mm/dd",ko:"yyyy/mm/dd",zh:"yyyy/mm/dd",tr:"dd.mm.yyyy"};
+var DAYFIRST=/^(de|fr|es|it|nl|pl|pt|ru|sv|cs|da|ar|tr)$/;
+function isoD(y,m,d){var dm=[31,((y%4===0&&y%100!==0)||y%400===0)?29:28,31,30,31,30,31,31,30,31,30,31];if(!(y>2000&&y<2100&&m>=1&&m<=12&&d>=1&&d<=dm[m-1]))return "";return y+"-"+("0"+m).slice(-2)+"-"+("0"+d).slice(-2);}
+function parseDate(v,lg){v=(v||"").trim();if(!v)return "";var m;
+ if((m=v.match(/^(\d{4})[-\/.](\d{1,2})[-\/.](\d{1,2})$/)))return isoD(+m[1],+m[2],+m[3]);
+ if((m=v.match(/^(\d{1,2})[-\/.](\d{1,2})[-\/.](\d{4})$/)))return DAYFIRST.test(lg)?isoD(+m[3],+m[2],+m[1]):isoD(+m[3],+m[1],+m[2]);
+ return "";}
+
 if(hero&&!document.querySelector(".ewd-bar")){
  var inner=hero.querySelector(".hero-inner")||hero;
  var bar=document.createElement("form");bar.className="ewd-bar";bar.setAttribute("novalidate","");
  var opts="";for(var i=1;i<=10;i++){opts+='<option value="'+i+'"'+(i===2?" selected":"")+'>'+i+'</option>';}
- bar.innerHTML='<label><span>'+esc(L[0])+'</span><input type="date" name="d"></label><label><span>'+esc(L[1])+'</span><select name="g">'+opts+'</select></label><button type="submit">'+esc(L[2])+'</button>';
+ bar.innerHTML='<label><span>'+esc(L[0])+'</span><input type="text" name="d" inputmode="numeric" autocomplete="off" placeholder="'+(PH[lang]||PH.en)+'"></label><label><span>'+esc(L[1])+'</span><select name="g">'+opts+'</select></label><button type="submit">'+esc(L[2])+'</button>';
  bar.addEventListener("submit",function(ev){
   ev.preventDefault();
-  var d=bar.d.value,g=bar.g.value;
+  var rawD=bar.d.value,d=parseDate(rawD,lang)||rawD.trim(),g=bar.g.value;
   var base=/3-days|gara-cave/.test(location.pathname)?"Hi Explore White Desert! I'd like to ask about the 3-day White Desert safari with Gara Cave from Cairo.":((Tx&&(Tx[lang]||Tx.en).msg)||"Hi Explore White Desert! I'd like to ask about the White Desert safari from Cairo.");
   var msg=base+" "+(d?d+", ":"")+g+" ("+((Tx&&(Tx[lang]||Tx.en).people)||"people")+")";
   try{if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:"hero-bar-whatsapp",title:location.pathname,event:true});}}catch(e){}
