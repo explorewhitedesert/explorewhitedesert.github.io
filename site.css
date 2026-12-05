@@ -296,3 +296,6 @@ body .subhero h1{margin-bottom:.55em}
  body .ewd-bar{padding:10px;gap:8px;margin-top:12px}
  body .ewd-bar button{padding:14px 18px}
 }
+
+/* inner trip pages wrap the photo in <div class="hero">; the full-screen min-height meant for the homepage header.hero left a blank screen above the headline */
+div.hero{min-height:0!important}
