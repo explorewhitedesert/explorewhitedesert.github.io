@@ -12,7 +12,6 @@
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.github.io/it/chi-siamo/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.github.io/es/sobre-nosotros/"/>
   <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.github.io/pt/sobre-nos/"/>
-  <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.github.io/ru/o-nas/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.github.io/ja/about/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.github.io/ko/about/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.github.io/sv/om-oss/"/>
@@ -36,7 +35,6 @@
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.github.io/it/contatti/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.github.io/es/contacto/"/>
   <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.github.io/pt/contacto/"/>
-  <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.github.io/ru/kontakty/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.github.io/ja/contact/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.github.io/ko/contact/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.github.io/sv/kontakt/"/>
@@ -227,7 +225,6 @@
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.github.io/pl/recenzje/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.github.io/cs/recenze/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.github.io/da/anmeldelser/"/>
-  <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.github.io/ar/taqyimat/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.github.io/reviews/"/>
   <changefreq>weekly</changefreq>
  </url>
@@ -300,6 +297,7 @@
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.github.io/pl/white-desert-from-cairo-hotels/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.github.io/nl/white-desert-from-cairo-hotels/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.github.io/es/white-desert-from-cairo-hotels/"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.github.io/it/white-desert-from-cairo-hotels/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.github.io/fr/white-desert-from-cairo-hotels/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.github.io/de/white-desert-from-cairo-hotels/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.github.io/white-desert-from-cairo-hotels/"/>
@@ -318,6 +316,7 @@
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.github.io/pl/white-desert-from-hurghada/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.github.io/nl/white-desert-from-hurghada/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.github.io/es/white-desert-from-hurghada/"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.github.io/it/white-desert-from-hurghada/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.github.io/fr/white-desert-from-hurghada/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.github.io/de/white-desert-from-hurghada/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.github.io/white-desert-from-hurghada/"/>
@@ -336,6 +335,7 @@
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.github.io/pl/white-desert-from-luxor/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.github.io/nl/white-desert-from-luxor/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.github.io/es/white-desert-from-luxor/"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.github.io/it/white-desert-from-luxor/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.github.io/fr/white-desert-from-luxor/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.github.io/de/white-desert-from-luxor/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.github.io/white-desert-from-luxor/"/>
@@ -354,6 +354,7 @@
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.github.io/pl/white-desert-from-sharm-el-sheikh/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.github.io/nl/white-desert-from-sharm-el-sheikh/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.github.io/es/white-desert-from-sharm-el-sheikh/"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.github.io/it/white-desert-from-sharm-el-sheikh/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.github.io/fr/white-desert-from-sharm-el-sheikh/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.github.io/de/white-desert-from-sharm-el-sheikh/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.github.io/white-desert-from-sharm-el-sheikh/"/>
@@ -589,7 +590,6 @@
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.github.io/it/contatti/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.github.io/es/contacto/"/>
   <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.github.io/pt/contacto/"/>
-  <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.github.io/ru/kontakty/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.github.io/ja/contact/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.github.io/ko/contact/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.github.io/sv/kontakt/"/>
@@ -680,7 +680,6 @@
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.github.io/it/chi-siamo/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.github.io/es/sobre-nosotros/"/>
   <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.github.io/pt/sobre-nos/"/>
-  <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.github.io/ru/o-nas/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.github.io/ja/about/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.github.io/ko/about/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.github.io/sv/om-oss/"/>
@@ -712,7 +711,6 @@
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.github.io/pl/recenzje/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.github.io/cs/recenze/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.github.io/da/anmeldelser/"/>
-  <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.github.io/ar/taqyimat/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.github.io/reviews/"/>
   <changefreq>weekly</changefreq>
  </url>
@@ -727,6 +725,7 @@
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.github.io/da/white-desert-from-cairo-hotels/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.github.io/sv/white-desert-from-cairo-hotels/"/>
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.github.io/pl/white-desert-from-cairo-hotels/"/>
+  <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.github.io/nl/white-desert-from-cairo-hotels/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.github.io/es/white-desert-from-cairo-hotels/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.github.io/it/white-desert-from-cairo-hotels/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.github.io/fr/white-desert-from-cairo-hotels/"/>
@@ -745,6 +744,7 @@
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.github.io/da/white-desert-from-hurghada/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.github.io/sv/white-desert-from-hurghada/"/>
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.github.io/pl/white-desert-from-hurghada/"/>
+  <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.github.io/nl/white-desert-from-hurghada/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.github.io/es/white-desert-from-hurghada/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.github.io/it/white-desert-from-hurghada/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.github.io/fr/white-desert-from-hurghada/"/>
@@ -763,6 +763,7 @@
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.github.io/da/white-desert-from-luxor/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.github.io/sv/white-desert-from-luxor/"/>
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.github.io/pl/white-desert-from-luxor/"/>
+  <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.github.io/nl/white-desert-from-luxor/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.github.io/es/white-desert-from-luxor/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.github.io/it/white-desert-from-luxor/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.github.io/fr/white-desert-from-luxor/"/>
@@ -781,6 +782,7 @@
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.github.io/da/white-desert-from-sharm-el-sheikh/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.github.io/sv/white-desert-from-sharm-el-sheikh/"/>
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.github.io/pl/white-desert-from-sharm-el-sheikh/"/>
+  <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.github.io/nl/white-desert-from-sharm-el-sheikh/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.github.io/es/white-desert-from-sharm-el-sheikh/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.github.io/it/white-desert-from-sharm-el-sheikh/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.github.io/fr/white-desert-from-sharm-el-sheikh/"/>
@@ -1023,7 +1025,6 @@
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.github.io/it/contatti/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.github.io/es/contacto/"/>
   <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.github.io/pt/contacto/"/>
-  <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.github.io/ru/kontakty/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.github.io/ja/contact/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.github.io/ko/contact/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.github.io/sv/kontakt/"/>
@@ -1047,7 +1048,6 @@
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.github.io/it/chi-siamo/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.github.io/es/sobre-nosotros/"/>
   <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.github.io/pt/sobre-nos/"/>
-  <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.github.io/ru/o-nas/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.github.io/ja/about/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.github.io/ko/about/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.github.io/sv/om-oss/"/>
@@ -1079,7 +1079,6 @@
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.github.io/pl/recenzje/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.github.io/cs/recenze/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.github.io/da/anmeldelser/"/>
-  <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.github.io/ar/taqyimat/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.github.io/reviews/"/>
   <changefreq>weekly</changefreq>
  </url>
@@ -1093,6 +1092,7 @@
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.github.io/pl/white-desert-from-cairo-hotels/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.github.io/da/white-desert-from-cairo-hotels/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.github.io/sv/white-desert-from-cairo-hotels/"/>
+  <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.github.io/pl/white-desert-from-cairo-hotels/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.github.io/nl/white-desert-from-cairo-hotels/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.github.io/es/white-desert-from-cairo-hotels/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.github.io/it/white-desert-from-cairo-hotels/"/>
@@ -1111,6 +1111,7 @@
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.github.io/pl/white-desert-from-hurghada/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.github.io/da/white-desert-from-hurghada/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.github.io/sv/white-desert-from-hurghada/"/>
+  <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.github.io/pl/white-desert-from-hurghada/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.github.io/nl/white-desert-from-hurghada/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.github.io/es/white-desert-from-hurghada/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.github.io/it/white-desert-from-hurghada/"/>
@@ -1129,6 +1130,7 @@
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.github.io/pl/white-desert-from-luxor/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.github.io/da/white-desert-from-luxor/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.github.io/sv/white-desert-from-luxor/"/>
+  <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.github.io/pl/white-desert-from-luxor/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.github.io/nl/white-desert-from-luxor/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.github.io/es/white-desert-from-luxor/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.github.io/it/white-desert-from-luxor/"/>
@@ -1147,6 +1149,7 @@
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.github.io/pl/white-desert-from-sharm-el-sheikh/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.github.io/da/white-desert-from-sharm-el-sheikh/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.github.io/sv/white-desert-from-sharm-el-sheikh/"/>
+  <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.github.io/pl/white-desert-from-sharm-el-sheikh/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.github.io/nl/white-desert-from-sharm-el-sheikh/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.github.io/es/white-desert-from-sharm-el-sheikh/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.github.io/it/white-desert-from-sharm-el-sheikh/"/>
@@ -1321,7 +1324,6 @@
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.github.io/it/chi-siamo/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.github.io/es/sobre-nosotros/"/>
   <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.github.io/pt/sobre-nos/"/>
-  <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.github.io/ru/o-nas/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.github.io/ja/about/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.github.io/ko/about/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.github.io/sv/om-oss/"/>
@@ -1576,7 +1578,6 @@
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.github.io/it/contatti/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.github.io/es/contacto/"/>
   <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.github.io/pt/contacto/"/>
-  <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.github.io/ru/kontakty/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.github.io/ja/contact/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.github.io/ko/contact/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.github.io/sv/kontakt/"/>
@@ -1600,7 +1601,6 @@
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.github.io/it/chi-siamo/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.github.io/es/sobre-nosotros/"/>
   <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.github.io/pt/sobre-nos/"/>
-  <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.github.io/ru/o-nas/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.github.io/ja/about/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.github.io/ko/about/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.github.io/sv/om-oss/"/>
@@ -1632,7 +1632,6 @@
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.github.io/pl/recenzje/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.github.io/cs/recenze/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.github.io/da/anmeldelser/"/>
-  <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.github.io/ar/taqyimat/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.github.io/reviews/"/>
   <changefreq>weekly</changefreq>
  </url>
@@ -1669,6 +1668,7 @@
   <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.github.io/white-desert-from-cairo-hotels/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.github.io/sv/white-desert-from-cairo-hotels/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.github.io/da/white-desert-from-cairo-hotels/"/>
+  <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.github.io/sv/white-desert-from-cairo-hotels/"/>
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.github.io/pl/white-desert-from-cairo-hotels/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.github.io/nl/white-desert-from-cairo-hotels/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.github.io/es/white-desert-from-cairo-hotels/"/>
@@ -1687,6 +1687,7 @@
   <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.github.io/white-desert-from-hurghada/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.github.io/sv/white-desert-from-hurghada/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.github.io/da/white-desert-from-hurghada/"/>
+  <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.github.io/sv/white-desert-from-hurghada/"/>
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.github.io/pl/white-desert-from-hurghada/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.github.io/nl/white-desert-from-hurghada/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.github.io/es/white-desert-from-hurghada/"/>
@@ -1705,6 +1706,7 @@
   <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.github.io/white-desert-from-luxor/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.github.io/sv/white-desert-from-luxor/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.github.io/da/white-desert-from-luxor/"/>
+  <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.github.io/sv/white-desert-from-luxor/"/>
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.github.io/pl/white-desert-from-luxor/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.github.io/nl/white-desert-from-luxor/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.github.io/es/white-desert-from-luxor/"/>
@@ -1723,6 +1725,7 @@
   <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.github.io/white-desert-from-sharm-el-sheikh/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.github.io/sv/white-desert-from-sharm-el-sheikh/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.github.io/da/white-desert-from-sharm-el-sheikh/"/>
+  <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.github.io/sv/white-desert-from-sharm-el-sheikh/"/>
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.github.io/pl/white-desert-from-sharm-el-sheikh/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.github.io/nl/white-desert-from-sharm-el-sheikh/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.github.io/es/white-desert-from-sharm-el-sheikh/"/>
