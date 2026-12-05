@@ -286,3 +286,13 @@ body .ewd-chips .chip{border-color:#E7C99A}
 body .ewd-bar button,body .ewd-bar .go{box-shadow:0 8px 20px -8px rgba(194,87,27,.7)}
 body .card{box-shadow:0 10px 30px -14px rgba(60,35,10,.35)}
 body .subhero h1{margin-bottom:.55em}
+
+/* === 2026-12-05: hero booking bar sits directly under the headline on phones so its WhatsApp button is above the fold === */
+@media(max-width:899px){
+ body header.hero .hero-inner{padding-top:18px!important}
+ body .hero-inner>.ewd-bar{margin-top:14px}
+}
+@media(max-width:600px){
+ body .ewd-bar{padding:10px;gap:8px;margin-top:12px}
+ body .ewd-bar button{padding:14px 18px}
+}
