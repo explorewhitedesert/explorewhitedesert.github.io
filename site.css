@@ -311,3 +311,18 @@ div.hero img{max-height:46vh;object-fit:cover;object-position:50% 60%}
  body .sticky .btn svg{width:26px!important;height:26px!important}
  body{padding-bottom:72px}
 }
+
+/* 2026-12-05 audit: phone fixes (top bar wrap, hero buttons, tap targets, duplicate trust line) */
+.ewd-top span,.ewd-top a{white-space:nowrap}
+.ewd-top a{display:inline-flex;align-items:center;min-height:34px}
+@media(max-width:400px){.ewd-top{font-size:10.5px;gap:6px;padding-left:10px;padding-right:10px}}
+@media(max-width:560px){
+ .cta-row .btn-ghost,body header.hero .hero-inner a.btn-ghost{flex:1 1 100%;min-width:0;width:100%;border-radius:999px;padding:12px 22px;min-height:48px;line-height:1.2}
+ .hero-trust{display:none}
+}
+@media(max-width:899px){
+ .footnav a,.social a,.links a,.crumbs a,.ewd-share a,.wrap.foot a{display:inline-block;padding:11px 6px;min-height:44px;box-sizing:border-box}
+ .ewd-chips .chip{min-height:44px}
+ .langdd summary,.nav .brand{min-height:44px}
+ .ewd-close{min-width:40px;min-height:40px}
+}
