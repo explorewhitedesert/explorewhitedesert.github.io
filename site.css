@@ -299,3 +299,5 @@ body .subhero h1{margin-bottom:.55em}
 
 /* inner trip pages wrap the photo in <div class="hero">; the full-screen min-height meant for the homepage header.hero left a blank screen above the headline */
 div.hero{min-height:0!important}
+/* inner trip pages: the portrait photo ran full width and pushed headline, price and WhatsApp button several screens down */
+div.hero img{max-height:46vh;object-fit:cover;object-position:50% 60%}
