@@ -148,7 +148,7 @@ function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp
 /* top bar */
 if(!document.querySelector(".ewd-top")){
  var top=document.createElement("div");top.className="ewd-top";
- top.innerHTML='<span>&#9733; 5.0 TripAdvisor (12)</span><a href="https://wa.me/'+WA+'" rel="noopener">WhatsApp +20 127 822 0004</a>';
+ top.innerHTML='<span>&#9733; 5.0 TripAdvisor (12)</span><span><a href="tel:+201278220004" style="margin-right:12px">Call +20 127 822 0004</a><a href="https://wa.me/'+WA+'" rel="noopener">WhatsApp</a></span>';
  document.body.insertBefore(top,document.body.firstChild);
 }
 /* hero quick-booking bar */
