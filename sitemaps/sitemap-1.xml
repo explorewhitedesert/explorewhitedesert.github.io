@@ -1608,4 +1608,18 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.github.io/faq/"/>
   <changefreq>weekly</changefreq>
  </url>
+ <url>
+  <loc>https://explorewhitedesert.github.io/ar/muqarana-al-farafra-wa-al-bahariya/</loc>
+  <lastmod>2026-12-06</lastmod>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.github.io/ar/muqarana-al-farafra-wa-al-bahariya/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.github.io/ar/muqarana-al-farafra-wa-al-bahariya/"/>
+  <changefreq>weekly</changefreq>
+ </url>
+ <url>
+  <loc>https://explorewhitedesert.github.io/ar/krismas-wa-ras-al-sana-fi-al-sahra-al-bayda/</loc>
+  <lastmod>2026-12-06</lastmod>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.github.io/ar/krismas-wa-ras-al-sana-fi-al-sahra-al-bayda/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.github.io/ar/krismas-wa-ras-al-sana-fi-al-sahra-al-bayda/"/>
+  <changefreq>weekly</changefreq>
+ </url>
 </urlset>
