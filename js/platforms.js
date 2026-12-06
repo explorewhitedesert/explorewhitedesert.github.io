@@ -5,7 +5,18 @@
    Shape: { name: 'TourHub', url: 'https://www.tourhub.io/tours/...', note: 'One line on what it does.' }
    Only live, verified listings go here. A button that lands on a page where the trip is not
    visible is worse than no button. */
-window.EWD_PLATFORMS = [];
+window.EWD_PLATFORMS = [
+  {
+    name: 'TripAdvisor',
+    url: 'https://www.tripadvisor.com/Attraction_Review-g303850-d32977405-Reviews-White_Desert_Adventure-Bawiti_Giza_Governorate.html',
+    note: '5.0 from 12 reviews, #27 of 77 Outdoor Activities in Bawiti.'
+  },
+  {
+    name: 'Tour Directory',
+    url: 'https://thetourdirectory.com/operator/explore-white-desert/',
+    note: 'Our operator profile: who we are and where we run.'
+  }
+];
 
 (function () {
   var sec = document.getElementById('book-online');
