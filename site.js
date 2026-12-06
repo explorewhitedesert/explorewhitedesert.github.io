@@ -176,7 +176,7 @@ if(hero&&!document.querySelector(".ewd-bar")){
   try{if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:"hero-bar-whatsapp",title:location.pathname,event:true});}}catch(e){}
   window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(msg),"_blank","noopener");
  });
- var _h1=inner.querySelector("h1");if(_h1&&window.matchMedia("(max-width:899px)").matches){inner.insertBefore(bar,_h1.nextSibling);}else{inner.appendChild(bar);}
+ var _h1=inner.querySelector("h1");if(_h1&&window.matchMedia("(max-width:899px)").matches){var _pr=inner.querySelector("p[data-offer]");var _anc=_h1;if(_pr){inner.insertBefore(_pr,_h1.nextSibling);_anc=_pr;}inner.insertBefore(bar,_anc.nextSibling);}else{inner.appendChild(bar);}
 }
 /* welcome bubble next to the WhatsApp button */
 var fabEl=document.querySelector(".ewd-fab,.fab,[class*='fab']");
