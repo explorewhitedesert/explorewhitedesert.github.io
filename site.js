@@ -52,7 +52,7 @@ if (!sticky) {
 
 /* Language switcher (built from hreflang alternates) */
 var alts = document.querySelectorAll('link[rel="alternate"][hreflang]');
-if (alts.length > 1) {
+if (alts.length > 1 && !document.querySelector("details.langdd")) {
  var names = {en:"EN",de:"DE",fr:"FR",es:"ES",it:"IT",pt:"PT",ru:"RU",ja:"JA",ko:"KO"};
  var sel = document.createElement("select");
  sel.className = "ewd-lang";
