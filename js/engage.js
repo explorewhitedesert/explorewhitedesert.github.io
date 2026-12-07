@@ -64,3 +64,71 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
   else init();
 })();
+
+/* EWD conversion layer: page-specific WhatsApp prefill + above-the-fold availability box. */
+(function () {
+  if (/[?&]skipconv/.test(location.search)) return;
+  var NUM = "201278220004";
+  function tripName() {
+    var h = document.querySelector("h1");
+    var t = h ? h.textContent : document.title;
+    t = (t || "White Desert trip").replace(/\s+/g, " ").trim();
+    return t.length > 90 ? t.slice(0, 90).trim() : t;
+  }
+  function price() {
+    var el = document.querySelector('[data-offer="price"]');
+    var src = el ? el.textContent : document.body.textContent.slice(0, 4000);
+    var m = src.match(/\$\s?(\d{2,4})/);
+    return m ? "$" + m[1] : "";
+  }
+  function link(text) {
+    return "https://wa.me/" + NUM + "?text=" + encodeURIComponent(text);
+  }
+  function baseMsg() {
+    var p = price();
+    return "Hi Explore White Desert! I'm looking at " + tripName() + (p ? " (" + p + " per person)" : "") + ". ";
+  }
+  function initSticky() {
+    var a = document.querySelector('.sticky a[href*="wa.me/' + NUM + '"]');
+    if (!a) {
+      var wrap = document.createElement("div");
+      wrap.className = "sticky";
+      a = document.createElement("a");
+      a.className = "btn";
+      a.rel = "noopener";
+      a.textContent = "Book on WhatsApp";
+      wrap.appendChild(a);
+      document.body.appendChild(wrap);
+    }
+    a.href = link(baseMsg() + "My dates: ");
+  }
+  function availability() {
+    if (document.getElementById("ewdAvail")) return;
+    var anchor = document.querySelector('[data-offer="price"]');
+    if (!anchor || !anchor.parentNode) return;
+    var box = document.createElement("div");
+    box.id = "ewdAvail";
+    box.style.cssText = "display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:14px 0 18px;padding:14px;background:#fffdf9;border:1px solid rgba(43,28,16,.18);border-radius:14px;max-width:560px";
+    box.innerHTML =
+      '<label style="flex:1 1 140px;font-weight:700;font-size:.9rem">Your date<input id="ewdDate" type="date" style="display:block;width:100%;margin-top:6px;padding:11px 12px;border:1px solid rgba(43,28,16,.25);border-radius:10px;font:inherit;background:#fff"></label>' +
+      '<label style="flex:0 1 110px;font-weight:700;font-size:.9rem">People<select id="ewdPpl" style="display:block;width:100%;margin-top:6px;padding:11px 12px;border:1px solid rgba(43,28,16,.25);border-radius:10px;font:inherit;background:#fff"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>' +
+      '<a id="ewdGo" class="btn" rel="noopener" style="flex:1 1 100%;justify-content:center">Check availability on WhatsApp</a>';
+    anchor.parentNode.insertBefore(box, anchor.nextSibling);
+    var go = box.querySelector("#ewdGo");
+    function refresh() {
+      var d = box.querySelector("#ewdDate").value;
+      var p = box.querySelector("#ewdPpl").value;
+      var when = d ? " on " + d : "";
+      go.href = link(baseMsg() + "Date" + when + ", " + p + " " + (p === "1" ? "person" : "people") + ". Is it available?");
+    }
+    box.querySelector("#ewdDate").addEventListener("change", refresh);
+    box.querySelector("#ewdPpl").addEventListener("change", refresh);
+    box.querySelector("#ewdGo").addEventListener("click", function () {
+      if (window.gtag) window.gtag("event", "availability_click", { page: location.pathname });
+    });
+    refresh();
+  }
+  function init() { try { initSticky(); availability(); } catch (e) {} }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
+})();
