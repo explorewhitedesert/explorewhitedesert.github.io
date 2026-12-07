@@ -263,7 +263,9 @@ new IntersectionObserver(function(e){document.body.classList.toggle("ewd-pastcta
 (function(){var h=document.querySelector(".subhero h1");if(!h||h.querySelector(".ewd-acc")||h.querySelector("br"))return;var t=h.textContent.trim().split(/\s+/);if(t.length<2)return;var last=t.pop();var node=h.lastChild;while(node&&node.nodeType===3&&!node.textContent.trim()){node=node.previousSibling;}if(!node||node.nodeType!==3)return;var m=node.textContent.match(/^(.*[\s])(\S+\s*)$/);if(!m)return;node.textContent=m[1];var sp=document.createElement("span");sp.className="ewd-acc";sp.textContent=m[2];h.insertBefore(sp,node.nextSibling);})();
 
 /* booking request log -> Google Form (requests only, not bookings) */
-window.ewdLogRequest = function (d) {
+window.ewdLogRequest = function (d, cb) {
+  var done = false;
+  var fire = function () { if (done) return; done = true; if (typeof cb === "function") { try { cb(); } catch (e) {} } };
   try {
     var F = "https://docs.google.com/forms/d/e/1FAIpQLScr285SvRZLtcLHuscvp8WaDw4MYOe106y1rzm2TlaPdDwBdA/formResponse";
     var b = new URLSearchParams();
@@ -274,6 +276,10 @@ window.ewdLogRequest = function (d) {
     b.append("entry.2060609980", String(d.page || location.pathname));
     b.append("entry.2126415358", String(d.lang || document.documentElement.lang || ""));
     b.append("entry.1466661442", /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) ? "mobile" : "desktop");
-    fetch(F, { method: "POST", mode: "no-cors", headers: { "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8" }, body: b.toString(), keepalive: true });
-  } catch (e) {}
+    var p = fetch(F, { method: "POST", mode: "no-cors", headers: { "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8" }, body: b.toString(), keepalive: true });
+    var t = setTimeout(fire, 1200);
+    if (p && p.then) { p.then(function () { clearTimeout(t); fire(); }, function () { clearTimeout(t); fire(); }); }
+    else { clearTimeout(t); fire(); }
+  } catch (e) { fire(); }
+  setTimeout(fire, 1600);
 };

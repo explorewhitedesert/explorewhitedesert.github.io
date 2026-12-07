@@ -197,8 +197,20 @@
     box.querySelector("#ewdName").addEventListener("input", refresh);
     box.querySelector("#ewdDate").addEventListener("change", function () { refresh(); track("availability_box_used", { page: location.pathname, field: "date", has_date: !!this.value }); });
     box.querySelector("#ewdPpl").addEventListener("change", function () { refresh(); track("availability_box_used", { page: location.pathname, field: "people", people: this.value }); });
-    box.querySelector("#ewdGo").addEventListener("click", function () {
-      if(window.ewdLogRequest)window.ewdLogRequest({type:"availability box",date:box.querySelector("#ewdDate").value,people:box.querySelector("#ewdPpl").value,name:box.querySelector("#ewdName").value,page:location.pathname,lang:L});
+    var _goBusy = false;
+    box.querySelector("#ewdGo").addEventListener("click", function (ev) {
+      var payload = {type:"availability box",date:box.querySelector("#ewdDate").value,people:box.querySelector("#ewdPpl").value,name:box.querySelector("#ewdName").value,page:location.pathname,lang:L};
+      if (window.ewdLogRequest && !_goBusy && go && go.href && /^https?:/.test(go.href)) {
+        ev.preventDefault();
+        _goBusy = true;
+        var url = go.href;
+        var gone = false;
+        var leave = function () { if (gone) return; gone = true; window.location.href = url; };
+        window.ewdLogRequest(payload, leave);
+        setTimeout(leave, 1800);
+      } else if (window.ewdLogRequest) {
+        window.ewdLogRequest(payload);
+      }
       track("availability_submit", {
         page: location.pathname,
         has_date: !!box.querySelector("#ewdDate").value,
