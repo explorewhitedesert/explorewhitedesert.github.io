@@ -360,3 +360,4 @@ a:not(.btn):not([class*="ewd-"]):not(.wa-inline):hover{text-decoration-color:cur
 
 /* top bar: the phone label and the number stay one LTR run with a real gap, including on RTL pages where the label used to jam against the number */
 .ewd-top a[href^="tel:"]{display:inline-flex;align-items:center;gap:6px;direction:ltr;unicode-bidi:isolate}
+.ewd-top>span:last-child{display:inline-flex;align-items:center;gap:14px}
