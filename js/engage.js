@@ -32,3 +32,35 @@
     window.addEventListener("pagehide", send);
   } catch (e) {}
 })();
+
+/* EWD conversion events: form_start (first interaction with a booking or enquiry form) and form_submit.
+   Fire-and-forget to GA4; no field values are read or sent. */
+(function () {
+  if (typeof window.gtag !== "function") return;
+  var started = {};
+  function mark(f, name) {
+    var key = f.id || name;
+    if (started[key]) return;
+    started[key] = 1;
+    window.gtag("event", "form_start", { form_id: key, form_name: name });
+  }
+  function wire(f, name) {
+    if (!f) return;
+    var onFirst = function () { mark(f, name); };
+    f.addEventListener("focusin", onFirst, true);
+    f.addEventListener("input", onFirst, true);
+    f.addEventListener("submit", function () {
+      window.gtag("event", "form_submit", { form_id: f.id || name, form_name: name });
+    });
+  }
+  function init() {
+    wire(document.getElementById("waBook"), "booking_whatsapp");
+    wire(document.getElementById("enqForm"), "enquiry_email");
+    document.querySelectorAll("form").forEach(function (f) {
+      if (f.id === "waBook" || f.id === "enqForm") return;
+      if (f.querySelector("input[type=date],input[type=email],textarea")) wire(f, f.id || "other_form");
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
+})();
