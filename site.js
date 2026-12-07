@@ -154,23 +154,23 @@ if(!document.querySelector(".ewd-top")){
 /* hero quick-booking bar */
 var hero=document.querySelector("header.hero");
 var Lb={
- en:["When do you want to go?","People","Your name","Check availability on WhatsApp","Name","not decided yet, I am flexible","I'm not sure of my date yet","Date","People","Is it available?"],
- de:["Wann möchten Sie fahren?","Personen","Ihr Name","Verfügbarkeit auf WhatsApp prüfen","Name","noch nicht entschieden, ich bin flexibel","Ich kenne mein Datum noch nicht","Datum","Personen","Ist das verfügbar?"],
- fr:["Quand voulez-vous partir ?","Personnes","Votre nom","Vérifier la disponibilité sur WhatsApp","Nom","pas encore décidé, je suis flexible","Je ne connais pas encore ma date","Date","Personnes","Est-ce disponible ?"],
- es:["¿Cuándo quiere ir?","Personas","Su nombre","Consultar disponibilidad en WhatsApp","Nombre","aún no lo he decidido, soy flexible","Todavía no sé mi fecha","Fecha","Personas","¿Está disponible?"],
- it:["Quando vuole partire?","Persone","Il suo nome","Verifica disponibilità su WhatsApp","Nome","non ancora deciso, sono flessibile","Non ho ancora deciso la data","Data","Persone","È disponibile?"],
- pt:["Quando quer ir?","Pessoas","O seu nome","Ver disponibilidade no WhatsApp","Nome","ainda não decidi, sou flexível","Ainda não sei a minha data","Data","Pessoas","Está disponível?"],
- nl:["Wanneer wilt u gaan?","Personen","Uw naam","Beschikbaarheid checken op WhatsApp","Naam","nog niet besloten, ik ben flexibel","Ik weet mijn datum nog niet","Datum","Personen","Is dat beschikbaar?"],
- pl:["Kiedy chcesz jechać?","Osoby","Imię","Sprawdź dostępność na WhatsApp","Imię","jeszcze nie wiem, mam elastyczny termin","Nie znam jeszcze daty","Data","Osoby","Czy ten termin jest dostępny?"],
- sv:["När vill du åka?","Personer","Ditt namn","Kolla tillgänglighet på WhatsApp","Namn","inte bestämt än, jag är flexibel","Jag vet inte mitt datum än","Datum","Personer","Är det tillgängligt?"],
- da:["Hvornår vil du afsted?","Personer","Dit navn","Tjek ledighed på WhatsApp","Navn","ikke besluttet endnu, jeg er fleksibel","Jeg kender ikke min dato endnu","Dato","Personer","Er det ledigt?"],
- cs:["Kdy chcete jet?","Osoby","Vaše jméno","Ověřit dostupnost na WhatsApp","Jméno","ještě nevím, jsem flexibilní","Termín ještě nevím","Datum","Osoby","Je to dostupné?"],
- ru:["Когда вы хотите поехать?","Человек","Ваше имя","Проверить наличие в WhatsApp","Имя","ещё не решил, дата гибкая","Я ещё не знаю дату","Дата","Человек","Этот вариант доступен?"],
- tr:["Ne zaman gitmek istersiniz?","Kişi","Adınız","WhatsApp'ta müsaitlik sor","Ad","henüz karar vermedim, esnekim","Tarihim henüz belli değil","Tarih","Kişi","Bu tarih müsait mi?"],
- ar:["متى تحب أن تذهب؟","عدد الأشخاص","الاسم","تحقق من التوفر على واتساب","الاسم","لم أحدد بعد، أنا مرن في التاريخ","لم أحدد تاريخي بعد","التاريخ","عدد الأشخاص","هل هذا التاريخ متاح؟"],
- ja:["いつ行きたいですか？","人数","お名前","WhatsAppで空き状況を確認","お名前","まだ未定ですが、日程は柔軟です","日付はまだ未定です","日付","人数","この日程は空いていますか？"],
- ko:["언제 가고 싶으세요?","인원","이름","WhatsApp으로 가능 여부 확인","이름","아직 미정이지만 날짜는 유연합니다","날짜는 아직 미정입니다","날짜","인원","이 날짜에 예약 가능한가요?"],
- zh:["您想什么时候去？","人数","姓名","在 WhatsApp 查询空位","姓名","还没确定，日期灵活","我的日期还没定","日期","人数","这个日期有空位吗？"]
+ en:["When do you want to go?","People","Your name","Check availability on WhatsApp","Name","not decided yet, I am flexible","I'm not sure of my date yet","Date","People","Is it available?","Choose your date"],
+ de:["Wann möchten Sie fahren?","Personen","Ihr Name","Verfügbarkeit auf WhatsApp prüfen","Name","noch nicht entschieden, ich bin flexibel","Ich kenne mein Datum noch nicht","Datum","Personen","Ist das verfügbar?","Datum wählen"],
+ fr:["Quand voulez-vous partir ?","Personnes","Votre nom","Vérifier la disponibilité sur WhatsApp","Nom","pas encore décidé, je suis flexible","Je ne connais pas encore ma date","Date","Personnes","Est-ce disponible ?","Choisir une date"],
+ es:["¿Cuándo quiere ir?","Personas","Su nombre","Consultar disponibilidad en WhatsApp","Nombre","aún no lo he decidido, soy flexible","Todavía no sé mi fecha","Fecha","Personas","¿Está disponible?","Elige tu fecha"],
+ it:["Quando vuole partire?","Persone","Il suo nome","Verifica disponibilità su WhatsApp","Nome","non ancora deciso, sono flessibile","Non ho ancora deciso la data","Data","Persone","È disponibile?","Scegli la data"],
+ pt:["Quando quer ir?","Pessoas","O seu nome","Ver disponibilidade no WhatsApp","Nome","ainda não decidi, sou flexível","Ainda não sei a minha data","Data","Pessoas","Está disponível?","Escolha a data"],
+ nl:["Wanneer wilt u gaan?","Personen","Uw naam","Beschikbaarheid checken op WhatsApp","Naam","nog niet besloten, ik ben flexibel","Ik weet mijn datum nog niet","Datum","Personen","Is dat beschikbaar?","Kies je datum"],
+ pl:["Kiedy chcesz jechać?","Osoby","Imię","Sprawdź dostępność na WhatsApp","Imię","jeszcze nie wiem, mam elastyczny termin","Nie znam jeszcze daty","Data","Osoby","Czy ten termin jest dostępny?","Wybierz datę"],
+ sv:["När vill du åka?","Personer","Ditt namn","Kolla tillgänglighet på WhatsApp","Namn","inte bestämt än, jag är flexibel","Jag vet inte mitt datum än","Datum","Personer","Är det tillgängligt?","Välj datum"],
+ da:["Hvornår vil du afsted?","Personer","Dit navn","Tjek ledighed på WhatsApp","Navn","ikke besluttet endnu, jeg er fleksibel","Jeg kender ikke min dato endnu","Dato","Personer","Er det ledigt?","Vælg dato"],
+ cs:["Kdy chcete jet?","Osoby","Vaše jméno","Ověřit dostupnost na WhatsApp","Jméno","ještě nevím, jsem flexibilní","Termín ještě nevím","Datum","Osoby","Je to dostupné?","Vyberte datum"],
+ ru:["Когда вы хотите поехать?","Человек","Ваше имя","Проверить наличие в WhatsApp","Имя","ещё не решил, дата гибкая","Я ещё не знаю дату","Дата","Человек","Этот вариант доступен?","Выберите дату"],
+ tr:["Ne zaman gitmek istersiniz?","Kişi","Adınız","WhatsApp'ta müsaitlik sor","Ad","henüz karar vermedim, esnekim","Tarihim henüz belli değil","Tarih","Kişi","Bu tarih müsait mi?","Tarih seç"],
+ ar:["متى تحب أن تذهب؟","عدد الأشخاص","الاسم","تحقق من التوفر على واتساب","الاسم","لم أحدد بعد، أنا مرن في التاريخ","لم أحدد تاريخي بعد","التاريخ","عدد الأشخاص","هل هذا التاريخ متاح؟","اختر التاريخ"],
+ ja:["いつ行きたいですか？","人数","お名前","WhatsAppで空き状況を確認","お名前","まだ未定ですが、日程は柔軟です","日付はまだ未定です","日付","人数","この日程は空いていますか？","日付を選ぶ"],
+ ko:["언제 가고 싶으세요?","인원","이름","WhatsApp으로 가능 여부 확인","이름","아직 미정이지만 날짜는 유연합니다","날짜는 아직 미정입니다","날짜","인원","이 날짜에 예약 가능한가요?","날짜 선택"],
+ zh:["您想什么时候去？","人数","姓名","在 WhatsApp 查询空位","姓名","还没确定，日期灵活","我的日期还没定","日期","人数","这个日期有空位吗？","选择日期"]
 };
 var L=Lb[lang]||Lb.en;
 var PH={en:"mm/dd/yyyy",de:"dd.mm.yyyy",fr:"dd.mm.yyyy",es:"dd.mm.yyyy",it:"dd.mm.yyyy",nl:"dd.mm.yyyy",pl:"dd.mm.yyyy",pt:"dd.mm.yyyy",ru:"dd.mm.yyyy",sv:"dd.mm.yyyy",cs:"dd.mm.yyyy",da:"dd.mm.yyyy",ar:"dd.mm.yyyy",ja:"yyyy/mm/dd",ko:"yyyy/mm/dd",zh:"yyyy/mm/dd",tr:"dd.mm.yyyy"};
@@ -185,7 +185,12 @@ if(hero&&!document.querySelector(".ewd-bar")){
  var inner=hero.querySelector(".hero-inner")||hero;
  var bar=document.createElement("form");bar.className="ewd-bar";bar.setAttribute("novalidate","");
  var opts="";for(var i=1;i<=10;i++){opts+='<option value="'+i+'"'+(i===2?" selected":"")+'>'+i+'</option>';}
- bar.innerHTML='<label><span>'+esc(L[0])+'</span><input type="date" name="d"></label><label><span>'+esc(L[1])+'</span><select name="g">'+opts+'</select></label><label><span>'+esc(L[2])+'</span><input type="text" name="n" autocomplete="name" placeholder="'+esc(L[4])+'"></label><button type="submit">'+esc(L[3])+'</button>';
+ bar.innerHTML='<label><span>'+esc(L[0])+'</span><span class="ewd-dwrap"><input type="date" name="d"><em class="ewd-dph">'+esc(L[10])+'</em></span></label><label><span>'+esc(L[1])+'</span><select name="g">'+opts+'</select></label><label><span>'+esc(L[2])+'</span><input type="text" name="n" autocomplete="name" placeholder="'+esc(L[4])+'"></label><button type="submit">'+esc(L[3])+'</button>';
+ if(!document.getElementById("ewd-bar-css")){var st=document.createElement("style");st.id="ewd-bar-css";st.textContent=".ewd-bar .ewd-dwrap{position:relative;display:block}.ewd-bar .ewd-dph{position:absolute;left:12px;top:50%;transform:translateY(-50%);pointer-events:none;font-style:normal;color:#6f6459;font-size:.95rem}.ewd-bar .ewd-dwrap.filled .ewd-dph{display:none}.ewd-bar .ewd-dwrap:not(.filled):not(:focus-within) input::-webkit-datetime-edit{color:transparent}";document.head.appendChild(st);}
+ var dw=bar.querySelector(".ewd-dwrap");
+ function syncD(){dw.classList.toggle("filled",!!bar.d.value);}
+ bar.d.addEventListener("input",syncD);bar.d.addEventListener("change",syncD);syncD();
+ dw.addEventListener("click",function(){try{bar.d.showPicker();}catch(e){}});
  bar.addEventListener("submit",function(ev){
   ev.preventDefault();
   var rawD=bar.d.value,d=parseDate(rawD,lang)||rawD.trim(),g=bar.g.value,n=(bar.n.value||"").trim();
