@@ -28,7 +28,7 @@ Page: https://explorewhitedesert. github. io/white-desert-safari-2-days/
 ## Languages (17 site languages)
 English plus Arabic, German, French, Spanish, Italian, Portuguese, Dutch, Polish, Czech,
 Danish, Swedish, Russian, Japanese, Korean, Chinese and Turkish versions:
-/ar/ /de/ /fr/ /es/ /it/ /pt/ /nl/ /pl/ /cs/ /da/ /sv/ /ru/ /ja/ /ko/ /zh/ /tr/
+/ar/ /de/ /fr/ /es/ /it/ /pt/ /nl/ /pl/ /cs/ /da/ /sv/ /ru/ /ja/ /ko/ 
 
 ## Key pages
 - Homepage: https://explorewhitedesert. github. io/

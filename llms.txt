@@ -11,7 +11,7 @@
 
 ## Booking and contact
 - WhatsApp (fastest, preferred): https://wa.me/201278220004 (+20 127 822 0004)
-- Site languages: English plus German, French, Italian, Spanish, Portuguese, Russian, Japanese, Korean, Arabic, Dutch, Polish, Czech, Danish, Swedish, Chinese and Turkish versions under /de/ /fr/ /it/ /es/ /pt/ /ru/ /ja/ /ko/ /ar/ /nl/ /pl/ /cs/ /da/ /sv/ /zh/ /tr/.
+- Site languages: English plus German, French, Italian, Spanish, Portuguese, Russian, Japanese, Korean, Arabic, Dutch, Polish, Czech, Danish and Swedish versions under /de/ /fr/ /it/ /es/ /pt/ /ru/ /ja/ /ko/ /ar/ /nl/ /pl/ /cs/ /da/ /sv/ .
 
 ## Practical facts
 - Location: White Desert, near Farafra and Bahariya oases, ~370 km southwest of Cairo, Egypt.
@@ -36,8 +36,6 @@ Each locale has its own homepage; the larger locales also have program, about, c
 - Russian: https://explorewhitedesert.com/ru/ (+ /ru/o-nas/ /ru/kontakty/ /ru/otzyvy/ /ru/galereya/)
 - Japanese: https://explorewhitedesert.com/ja/ (+ /ja/about/ /ja/contact/ /ja/reviews/ /ja/gallery/)
 - Korean: https://explorewhitedesert.com/ko/ (+ /ko/about/ /ko/contact/ /ko/reviews/ /ko/gallery/)
-- Chinese: https://explorewhitedesert.com/zh/
-- Turkish: https://explorewhitedesert.com/tr/
 
 ## Links
 
