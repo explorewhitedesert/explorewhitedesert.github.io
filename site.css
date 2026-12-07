@@ -326,3 +326,4 @@ div.hero img{max-height:46vh;object-fit:cover;object-position:50% 60%}
  .langdd summary,.nav .brand{min-height:44px}
  .ewd-close{min-width:40px;min-height:40px}
 }
+@media(min-width:900px){.ewd-lang{display:none}}
