@@ -128,7 +128,14 @@
       '<label style="flex:1 1 140px;font-weight:700;font-size:.9rem">Your name<input id="ewdName" type="text" autocomplete="name" placeholder="Name" style="display:block;width:100%;margin-top:6px;padding:11px 12px;border:1px solid rgba(43,28,16,.25);border-radius:10px;font:inherit;background:#fff"></label>' +
       '<label style="flex:1 1 140px;font-weight:700;font-size:.9rem">Your date<input id="ewdDate" type="date" style="display:block;width:100%;margin-top:6px;padding:11px 12px;border:1px solid rgba(43,28,16,.25);border-radius:10px;font:inherit;background:#fff"></label>' +
       '<label style="flex:0 1 110px;font-weight:700;font-size:.9rem">People<select id="ewdPpl" style="display:block;width:100%;margin-top:6px;padding:11px 12px;border:1px solid rgba(43,28,16,.25);border-radius:10px;font:inherit;background:#fff"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>' +
-      '<a id="ewdGo" class="btn" rel="noopener" style="flex:1 1 100%;justify-content:center">Check availability on WhatsApp</a>';
+      '<a id="ewdGo" class="btn" rel="noopener" style="flex:1 1 100%;justify-content:center">Check availability on WhatsApp</a>' +
+      '<div style="flex:1 1 100%;font-size:.9rem;color:#5a5044;line-height:1.55">' +
+        '<span id="ewdPriceLine" style="font-weight:700;color:#2b1c10"></span> ' +
+        'Everything on the trip is in that price: the 4x4 from Cairo and back, your Bedouin guide, the camp, and all meals. You pay after the trip, and you choose the date.' +
+      '</div>' +
+      '<div style="flex:1 1 100%;font-size:.9rem;color:#5a5044;line-height:1.55">' +
+        'Your guide is from a Bedouin family in Bawariya who has crossed this desert for generations, and every guest who has reviewed us on TripAdvisor rated the trip 5.0.' +
+      '</div>';
     var h1 = document.querySelector("h1");
     if (h1 && h1.parentNode) {
       h1.parentNode.insertBefore(box, h1.nextSibling);
@@ -138,6 +145,8 @@
       anchor.parentNode.insertBefore(box, anchor.nextSibling);
     }
     var go = box.querySelector("#ewdGo");
+    var pl = box.querySelector("#ewdPriceLine");
+    if (pl) pl.textContent = price() ? price() + " per person." : "The price is on this page.";
     function refresh() {
       var d = box.querySelector("#ewdDate").value;
       var p = box.querySelector("#ewdPpl").value;
