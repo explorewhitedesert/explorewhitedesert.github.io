@@ -159,7 +159,7 @@
       '<div style="flex:1 1 100%;font-size:.9rem;color:#5a5044;line-height:1.55">' +
         'Your guide is from a Bedouin family in Bahariya who has crossed this desert for generations. 5.0 on TripAdvisor, 12 reviews.' +
       '</div>';
-    if(!document.getElementById("ewd-dcss")){var st=document.createElement("style");st.id="ewd-dcss";st.textContent="#ewdAvail .ewd-dwrap{position:relative;display:block}#ewdAvail .ewd-dph{position:absolute;left:12px;top:50%;transform:translateY(-50%);pointer-events:none;font-style:normal;font-weight:400;color:#6f6459;font-size:.95rem}#ewdAvail .ewd-dwrap.filled .ewd-dph{display:none}#ewdAvail .ewd-dwrap:not(.filled):not(:focus-within) input::-webkit-datetime-edit{color:transparent}";document.head.appendChild(st);}
+    if(!document.getElementById("ewd-dcss")){var st=document.createElement("style");st.id="ewd-dcss";st.textContent="#ewdAvail .ewd-dwrap{position:relative;display:block}#ewdAvail input[type=date]{padding-right:36px!important}#ewdAvail .ewd-dph{position:absolute;left:12px;top:50%;transform:translateY(-50%);pointer-events:none;font-style:normal;font-weight:400;color:#6f6459;font-size:.95rem}#ewdAvail .ewd-dwrap.filled .ewd-dph{display:none}#ewdAvail .ewd-dwrap:not(.filled):not(:focus-within) input::-webkit-datetime-edit{color:transparent}";document.head.appendChild(st);}
     var h1 = document.querySelector("h1");
     if (h1 && h1.parentNode) {
       h1.parentNode.insertBefore(box, h1.nextSibling);
