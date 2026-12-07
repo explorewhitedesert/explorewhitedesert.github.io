@@ -170,7 +170,7 @@
     }
     var go = box.querySelector("#ewdGo");
     var pl = box.querySelector("#ewdPriceLine");
-    var P95 = /^\/white-desert-safari-2-days\/?$/.test(location.pathname);
+    var P95 = /^\/(white-desert-safari-2-days|guides\/white-desert-tour-price)\/?$/.test(location.pathname);
     var PTXT = P95 ? "95 US dollars per person" : "";
     if (pl) pl.textContent = P95 ? "95 US dollars per person. You pay after the trip." : "Tell us your date and we will send the price and hold the date.";
     var unsure = box.querySelector("#ewdUnsure"), dateWrap = box.querySelector("#ewdDateWrap");
