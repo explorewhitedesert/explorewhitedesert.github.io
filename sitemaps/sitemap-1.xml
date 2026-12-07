@@ -1646,4 +1646,13 @@
   <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/white-desert-bahariya-adventure-3-days/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/white-desert-bahariya-adventure-3-days/"/>
 </url>
-<url><loc>https://explorewhitedesert.com/ar/siyasat-al-hijz/</loc><lastmod>2026-12-06</lastmod></url></urlset>
+<url><loc>https://explorewhitedesert.com/ar/siyasat-al-hijz/</loc><lastmod>2026-12-06</lastmod></url><url>
+  <loc>https://explorewhitedesert.com/white-desert-from-alexandria/</loc>
+  <lastmod>2026-12-07</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-from-alexandria/"/>
+  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/white-desert-from-alexandria/"/>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/white-desert-from-alexandria/"/>
+  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/white-desert-from-alexandria/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/white-desert-from-alexandria/"/>
+</url>
+</urlset>
