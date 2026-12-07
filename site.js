@@ -153,7 +153,25 @@ if(!document.querySelector(".ewd-top")){
 }
 /* hero quick-booking bar */
 var hero=document.querySelector("header.hero");
-var Lb={en:["Travel date","Guests","Ask availability"],ar:["تاريخ السفر","عدد الأشخاص","اسأل عن التوفر"],es:["Fecha","Personas","Consultar disponibilidad"],fr:["Date","Personnes","Demander les disponibilites"],de:["Datum","Personen","Verfuegbarkeit anfragen"],it:["Data","Persone","Chiedi disponibilita"],pt:["Data","Pessoas","Consultar disponibilidade"],pl:["Data","Osoby","Zapytaj o termin"],ru:["Дата","Гости","Узнать наличие"],tr:["Tarih","Kisi","Musaitlik sor"],nl:["Datum","Personen","Beschikbaarheid vragen"],zh:["日期","人数","咨询档期"],ja:["日程","人数","空き状況を確認"],ko:["날짜","인원","가능 여부 문의"],cs:["Datum","Osoby","Zjistit termin"],sv:["Datum","Personer","Fraga om datum"],da:["Dato","Personer","Sporg om dato"]};
+var Lb={
+ en:["When do you want to go?","People","Your name","Check availability on WhatsApp","Name","not decided yet, I am flexible","I'm not sure of my date yet","Date","People","Is it available?"],
+ de:["Wann möchten Sie fahren?","Personen","Ihr Name","Verfügbarkeit auf WhatsApp prüfen","Name","noch nicht entschieden, ich bin flexibel","Ich kenne mein Datum noch nicht","Datum","Personen","Ist das verfügbar?"],
+ fr:["Quand voulez-vous partir ?","Personnes","Votre nom","Vérifier la disponibilité sur WhatsApp","Nom","pas encore décidé, je suis flexible","Je ne connais pas encore ma date","Date","Personnes","Est-ce disponible ?"],
+ es:["¿Cuándo quiere ir?","Personas","Su nombre","Consultar disponibilidad en WhatsApp","Nombre","aún no lo he decidido, soy flexible","Todavía no sé mi fecha","Fecha","Personas","¿Está disponible?"],
+ it:["Quando vuole partire?","Persone","Il suo nome","Verifica disponibilità su WhatsApp","Nome","non ancora deciso, sono flessibile","Non ho ancora deciso la data","Data","Persone","È disponibile?"],
+ pt:["Quando quer ir?","Pessoas","O seu nome","Ver disponibilidade no WhatsApp","Nome","ainda não decidi, sou flexível","Ainda não sei a minha data","Data","Pessoas","Está disponível?"],
+ nl:["Wanneer wilt u gaan?","Personen","Uw naam","Beschikbaarheid checken op WhatsApp","Naam","nog niet besloten, ik ben flexibel","Ik weet mijn datum nog niet","Datum","Personen","Is dat beschikbaar?"],
+ pl:["Kiedy chcesz jechać?","Osoby","Imię","Sprawdź dostępność na WhatsApp","Imię","jeszcze nie wiem, mam elastyczny termin","Nie znam jeszcze daty","Data","Osoby","Czy ten termin jest dostępny?"],
+ sv:["När vill du åka?","Personer","Ditt namn","Kolla tillgänglighet på WhatsApp","Namn","inte bestämt än, jag är flexibel","Jag vet inte mitt datum än","Datum","Personer","Är det tillgängligt?"],
+ da:["Hvornår vil du afsted?","Personer","Dit navn","Tjek ledighed på WhatsApp","Navn","ikke besluttet endnu, jeg er fleksibel","Jeg kender ikke min dato endnu","Dato","Personer","Er det ledigt?"],
+ cs:["Kdy chcete jet?","Osoby","Vaše jméno","Ověřit dostupnost na WhatsApp","Jméno","ještě nevím, jsem flexibilní","Termín ještě nevím","Datum","Osoby","Je to dostupné?"],
+ ru:["Когда вы хотите поехать?","Человек","Ваше имя","Проверить наличие в WhatsApp","Имя","ещё не решил, дата гибкая","Я ещё не знаю дату","Дата","Человек","Этот вариант доступен?"],
+ tr:["Ne zaman gitmek istersiniz?","Kişi","Adınız","WhatsApp'ta müsaitlik sor","Ad","henüz karar vermedim, esnekim","Tarihim henüz belli değil","Tarih","Kişi","Bu tarih müsait mi?"],
+ ar:["متى تحب أن تذهب؟","عدد الأشخاص","الاسم","تحقق من التوفر على واتساب","الاسم","لم أحدد بعد، أنا مرن في التاريخ","لم أحدد تاريخي بعد","التاريخ","عدد الأشخاص","هل هذا التاريخ متاح؟"],
+ ja:["いつ行きたいですか？","人数","お名前","WhatsAppで空き状況を確認","お名前","まだ未定ですが、日程は柔軟です","日付はまだ未定です","日付","人数","この日程は空いていますか？"],
+ ko:["언제 가고 싶으세요?","인원","이름","WhatsApp으로 가능 여부 확인","이름","아직 미정이지만 날짜는 유연합니다","날짜는 아직 미정입니다","날짜","인원","이 날짜에 예약 가능한가요?"],
+ zh:["您想什么时候去？","人数","姓名","在 WhatsApp 查询空位","姓名","还没确定，日期灵活","我的日期还没定","日期","人数","这个日期有空位吗？"]
+};
 var L=Lb[lang]||Lb.en;
 var PH={en:"mm/dd/yyyy",de:"dd.mm.yyyy",fr:"dd.mm.yyyy",es:"dd.mm.yyyy",it:"dd.mm.yyyy",nl:"dd.mm.yyyy",pl:"dd.mm.yyyy",pt:"dd.mm.yyyy",ru:"dd.mm.yyyy",sv:"dd.mm.yyyy",cs:"dd.mm.yyyy",da:"dd.mm.yyyy",ar:"dd.mm.yyyy",ja:"yyyy/mm/dd",ko:"yyyy/mm/dd",zh:"yyyy/mm/dd",tr:"dd.mm.yyyy"};
 var DAYFIRST=/^(de|fr|es|it|nl|pl|pt|ru|sv|cs|da|ar|tr)$/;
@@ -167,15 +185,20 @@ if(hero&&!document.querySelector(".ewd-bar")){
  var inner=hero.querySelector(".hero-inner")||hero;
  var bar=document.createElement("form");bar.className="ewd-bar";bar.setAttribute("novalidate","");
  var opts="";for(var i=1;i<=10;i++){opts+='<option value="'+i+'"'+(i===2?" selected":"")+'>'+i+'</option>';}
- bar.innerHTML='<label><span>'+esc(L[0])+'</span><input type="text" name="d" inputmode="numeric" autocomplete="off" placeholder="'+(PH[lang]||PH.en)+'"></label><label><span>'+esc(L[1])+'</span><select name="g">'+opts+'</select></label><button type="submit">'+esc(L[2])+'</button>';
+ bar.innerHTML='<label><span>'+esc(L[0])+'</span><input type="date" name="d"></label><label><span>'+esc(L[1])+'</span><select name="g">'+opts+'</select></label><label><span>'+esc(L[2])+'</span><input type="text" name="n" autocomplete="name" placeholder="'+esc(L[4])+'"></label><button type="submit">'+esc(L[3])+'</button>';
  bar.addEventListener("submit",function(ev){
   ev.preventDefault();
-  var rawD=bar.d.value,d=parseDate(rawD,lang)||rawD.trim(),g=bar.g.value;
+  var rawD=bar.d.value,d=parseDate(rawD,lang)||rawD.trim(),g=bar.g.value,n=(bar.n.value||"").trim();
+  var when="";
+  if(d&&/^\d{4}-\d{2}-\d{2}$/.test(d)){try{when=new Date(d+"T12:00:00").toLocaleDateString(lang,{day:"numeric",month:"long",year:"numeric"});}catch(e){when=d;}}
+  else when=d;
   var base=/3-days|gara-cave/.test(location.pathname)?"Hi Explore White Desert! I'd like to ask about the 3-day White Desert safari with Gara Cave from Cairo.":((Tx&&(Tx[lang]||Tx.en).msg)||"Hi Explore White Desert! I'd like to ask about the White Desert safari from Cairo.");
-  var msg=base+" "+(d?d+", ":"")+g+" ("+((Tx&&(Tx[lang]||Tx.en).people)||"people")+")";
+  var msg=base+(n?" "+L[4]+": "+n+".":"")+" "+L[7]+": "+(when||L[5])+". "+L[8]+": "+g+". "+L[9];
   try{if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:"hero-bar-whatsapp",title:location.pathname,event:true});}}catch(e){}
+  try{if(window.gtag)window.gtag("event","availability_submit",{page:location.pathname,has_date:!!rawD,has_name:!!n,people:g,placement:"hero_bar"});}catch(e){}
   window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(msg),"_blank","noopener");
  });
+ bar.addEventListener("focusin",function(){try{if(window.gtag)window.gtag("event","availability_box_used",{page:location.pathname,field:"hero_bar"});}catch(e){}},{once:true});
  var _h1=inner.querySelector("h1");if(_h1&&window.matchMedia("(max-width:899px)").matches){var _pr=inner.querySelector("p[data-offer]");var _anc=_h1;if(_pr){inner.insertBefore(_pr,_h1.nextSibling);_anc=_pr;}inner.insertBefore(bar,_anc.nextSibling);}else{inner.appendChild(bar);}
 }
 /* welcome bubble next to the WhatsApp button */
