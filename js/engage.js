@@ -183,7 +183,8 @@
       box.querySelector("#ewdDate").disabled = flex;
       var dd = d;
       if (/^\d{4}-\d{2}-\d{2}$/.test(d)) { try { dd = new Date(d + "T12:00:00").toLocaleDateString(L, { day: "numeric", month: "long", year: "numeric" }); } catch (e) {} }
-      var bits=[];if(n)bits.push(t.name+": "+n);if(flex)bits.push(t.date+": "+t.flex);else if(dd)bits.push(t.date+": "+dd);bits.push(t.ppl+": "+p);go.href = link(baseMsg() + bits.join(". ") + ". " + (P95 ? PTXT + ". " : "") + ((dd||flex) ? t.avail : ""));
+      var bits=[];if(n)bits.push(t.name+": "+n);if(flex)bits.push(t.date+": "+t.flex);else if(dd)bits.push(t.date+": "+dd);bits.push(t.ppl+": "+p);var msg = baseMsg().replace(/[.\s]+$/, "");
+      go.href = link(msg + (bits.length ? ". " + bits.join(". ") : "") + ". " + (P95 ? PTXT + ". " : "") + ((dd||flex) ? t.avail : ""));
     }
     unsure.addEventListener("change", function () { refresh(); track("availability_box_used", { page: location.pathname, field: "unsure", unsure: this.checked }); });
     var _dw=box.querySelector(".ewd-dwrap"), _di=box.querySelector("#ewdDate");
