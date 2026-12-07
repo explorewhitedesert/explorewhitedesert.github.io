@@ -201,6 +201,7 @@ if(hero&&!document.querySelector(".ewd-bar")){
   var msg=base+(n?" "+L[4]+": "+n+".":"")+" "+L[7]+": "+(when||L[5])+". "+L[8]+": "+g+". "+L[9];
   try{if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:"hero-bar-whatsapp",title:location.pathname,event:true});}}catch(e){}
   try{if(window.gtag)window.gtag("event","availability_submit",{page:location.pathname,has_date:!!rawD,has_name:!!n,people:g,placement:"hero_bar"});}catch(e){}
+  try{var _dev=/Mobi|Android|iPhone|iPad/i.test(navigator.userAgent)?"mobile":"desktop";var _p={event:"whatsapp_click",page:location.pathname,device:_dev,placement:"booking_bar"};window.dataLayer=window.dataLayer||[];window.dataLayer.push(_p);if(window.gtag)window.gtag("event","whatsapp_click",{page:_p.page,device:_dev,placement:"booking_bar"});}catch(e){}
   window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(msg),"_blank","noopener");
  });
  bar.addEventListener("focusin",function(){try{if(window.gtag)window.gtag("event","availability_box_used",{page:location.pathname,field:"hero_bar"});}catch(e){}},{once:true});
