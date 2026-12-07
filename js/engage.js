@@ -215,11 +215,20 @@
   else init();
 })();
 
-/* keep the floating CTA from covering anything tappable */
-(function(){var s=document.querySelector('.sticky .btn');if(!s)return;var t=null;
-function chk(){var r=s.getBoundingClientRect();if(!r.width)return;s.classList.remove('sticky-cover');
-var hit=false,n=document.querySelectorAll('a,button,input,select,textarea,label');
-for(var i=0;i<n.length&&!hit;i++){var e=n[i];if(s.contains(e)||(e.closest&&e.closest('.sticky')))continue;var b=e.getBoundingClientRect();if(b.width<2||b.height<2)continue;if(Math.min(b.right,r.right)-Math.max(b.left,r.left)>2&&Math.min(b.bottom,r.bottom)-Math.max(b.top,r.top)>2)hit=true;}
-if(hit)s.classList.add('sticky-cover');}
+/* keep the floating CTA from covering anything tappable: lift it clear, dim only as a last resort */
+(function(){var s=document.querySelector('.sticky .btn');if(!s)return;
+var st=s.closest? s.closest('.sticky') : s.parentNode; if(!st) return;
+var t=null;
+function overlaps(){var r=s.getBoundingClientRect();if(!r.width)return [0,[]];
+var lift=0,list=[],n=document.querySelectorAll('a,button,input,select,textarea,label');
+for(var i=0;i<n.length;i++){var e=n[i];if(s.contains(e)||(e.closest&&e.closest('.sticky')))continue;var b=e.getBoundingClientRect();if(b.width<2||b.height<2)continue;if(Math.min(b.right,r.right)-Math.max(b.left,r.left)>2&&Math.min(b.bottom,r.bottom)-Math.max(b.top,r.top)>2){list.push(e);var need=Math.round(r.bottom-b.top)+10;if(need>lift)lift=need;}}
+return [lift,list];}
+function chk(){
+  st.style.transform='';s.classList.remove('sticky-cover');
+  var a=overlaps(),lift=a[0];
+  if(!lift)return;
+  if(lift>0&&lift<=150){st.style.transform='translateY(-'+lift+'px)';a=overlaps();lift=a[0];if(!lift)return;}
+  if(lift>0)s.classList.add('sticky-cover');
+}
 window.addEventListener('scroll',function(){if(t)clearTimeout(t);t=setTimeout(chk,80);},{passive:true});
 window.addEventListener('resize',function(){setTimeout(chk,150);});setTimeout(chk,500);})();

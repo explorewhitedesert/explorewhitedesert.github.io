@@ -337,7 +337,7 @@ div.hero img{max-height:46vh;object-fit:cover;object-position:50% 60%}
   form input[type=date],form input[type=text],form input[type=number],form select,form textarea{min-height:44px}
   form label>input[type=checkbox]{width:22px;height:22px}
 }
-.sticky-cover{opacity:.12!important;pointer-events:none!important}
+.sticky-cover{display:none!important}
 
 /* in-copy links: brand treatment, never default blue */
 a{color:inherit}
