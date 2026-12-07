@@ -186,6 +186,9 @@
       var bits=[];if(n)bits.push(t.name+": "+n);if(flex)bits.push(t.date+": "+t.flex);else if(dd)bits.push(t.date+": "+dd);bits.push(t.ppl+": "+p);var msg = baseMsg().replace(/[.\s]+$/, "");
       go.href = link(msg + (bits.length ? ". " + bits.join(". ") : "") + ". " + (P95 ? PTXT + ". " : "") + ((dd||flex) ? t.avail : ""));
     }
+    var _usedOnce=false;
+    box.addEventListener("focusin", function (ev) { if(_usedOnce) return; _usedOnce=true; var tg=ev.target||{}; track("availability_box_used", { page: location.pathname, field: "focus", on: (tg.id||tg.name||tg.tagName||"") }); });
+    box.addEventListener("click", function (ev) { if(_usedOnce) return; _usedOnce=true; var tg=ev.target||{}; track("availability_box_used", { page: location.pathname, field: "click", on: (tg.id||tg.tagName||"") }); });
     unsure.addEventListener("change", function () { refresh(); track("availability_box_used", { page: location.pathname, field: "unsure", unsure: this.checked }); });
     var _dw=box.querySelector(".ewd-dwrap"), _di=box.querySelector("#ewdDate");
     function _syncD(){ if(_dw) _dw.classList.toggle("filled",!!_di.value); }
