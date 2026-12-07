@@ -1,4 +1,4 @@
-<script>
+
 (function(){
   var nav=document.querySelector('.nav');
   if(nav){var f=function(){nav.classList.toggle('scrolled',window.scrollY>40)};window.addEventListener('scroll',f,{passive:true});f();}
