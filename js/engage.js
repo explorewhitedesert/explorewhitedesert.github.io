@@ -134,7 +134,7 @@
         'Everything on the trip is in that price: the 4x4 from Cairo and back, your Bedouin guide, the camp, and all meals. You pay after the trip, and you choose the date.' +
       '</div>' +
       '<div style="flex:1 1 100%;font-size:.9rem;color:#5a5044;line-height:1.55">' +
-        'Your guide is from a Bedouin family in Bawariya who has crossed this desert for generations, and every guest who has reviewed us on TripAdvisor rated the trip 5.0.' +
+        'Your guide is from a Bedouin family in Bahariya who has crossed this desert for generations. 5.0 on TripAdvisor, 12 reviews.' +
       '</div>';
     var h1 = document.querySelector("h1");
     if (h1 && h1.parentNode) {
