@@ -114,10 +114,10 @@
       '<label style="flex:0 1 110px;font-weight:700;font-size:.9rem">People<select id="ewdPpl" style="display:block;width:100%;margin-top:6px;padding:11px 12px;border:1px solid rgba(43,28,16,.25);border-radius:10px;font:inherit;background:#fff"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>' +
       '<a id="ewdGo" class="btn" rel="noopener" style="flex:1 1 100%;justify-content:center">Check availability on WhatsApp</a>';
     var h1 = document.querySelector("h1");
-    if (window.innerWidth < 700 && h1 && h1.parentNode) {
+    if (h1 && h1.parentNode) {
       h1.parentNode.insertBefore(box, h1.nextSibling);
-      box.style.margin = "10px 0 14px";
-      box.style.padding = "12px";
+      box.style.margin = "12px 0 16px";
+      if (window.innerWidth < 700) box.style.padding = "12px";
     } else {
       anchor.parentNode.insertBefore(box, anchor.nextSibling);
     }
