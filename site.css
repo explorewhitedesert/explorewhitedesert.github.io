@@ -354,3 +354,6 @@ a:not(.btn):not([class*="ewd-"]):not(.wa-inline):hover{text-decoration-color:cur
 @media (max-width:899px){
   footer a,footer .social a,footer .findus a,footer .footnav a{border-bottom:0!important;text-decoration:none!important}
 }
+
+/* caption under a CTA: plain text, never a pill */
+.pg-cta .note, .pg-cta p.note{background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important;display:block!important;color:#8a7a66!important;font-size:.9rem!important;margin:.7rem 0 0!important}
