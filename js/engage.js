@@ -198,6 +198,7 @@
     box.querySelector("#ewdDate").addEventListener("change", function () { refresh(); track("availability_box_used", { page: location.pathname, field: "date", has_date: !!this.value }); });
     box.querySelector("#ewdPpl").addEventListener("change", function () { refresh(); track("availability_box_used", { page: location.pathname, field: "people", people: this.value }); });
     box.querySelector("#ewdGo").addEventListener("click", function () {
+      if(window.ewdLogRequest)window.ewdLogRequest({type:"availability box",date:box.querySelector("#ewdDate").value,people:box.querySelector("#ewdPpl").value,name:box.querySelector("#ewdName").value,page:location.pathname,lang:L});
       track("availability_submit", {
         page: location.pathname,
         has_date: !!box.querySelector("#ewdDate").value,

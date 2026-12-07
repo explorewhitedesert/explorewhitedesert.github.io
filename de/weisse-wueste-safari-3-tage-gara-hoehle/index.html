@@ -274,7 +274,7 @@ footer small{opacity:.6;font-size:.8rem}
 <button type="submit" class="btn" style="border:0;cursor:pointer;justify-content:center;font-size:1.02rem">Datum und Preis auf WhatsApp erhalten</button><label style="font-weight:700;font-size:.95rem">Ihr Ort Ihrer Wahl in Kairo (oder Stadtteil) (optional)<input type="text" name="hotel" placeholder="meeting point" style="display:block;width:100%;margin-top:6px;padding:12px 14px;border:1px solid rgba(43,28,16,.25);border-radius:10px;font:inherit;background:#fffdf9"></label>
 </form></div>
 <script>(function(){var f=document.getElementById('waBook');if(!f)return;try{f.addEventListener('focusin',function(){try{if(window.gtag)window.gtag('event','availability_box_used',{page:location.pathname,field:'book_section'});}catch(e){}},{once:true});}catch(e){}
-f.addEventListener('submit',function(e){try{if(window.gtag)window.gtag('event','availability_submit',{page:location.pathname,placement:'book_section',has_date:!!f.date.value,has_name:!!(f.name&&f.name.value.trim()),people:f.people.value});}catch(e){}e.preventDefault();var d=f.date.value||'';var p=f.people.value||'2';var h=f.hotel?f.hotel.value.trim():'';var t="Hi Explore White Desert! I'd like to book the 2-day White Desert safari from Cairo.";if(d)t+="\nDatum: "+d;t+="\nPersonen: "+p;if(h)t+="\nAbholung: "+h;window.open('https://wa.me/201278220004?text='+encodeURIComponent(t),'_blank');});})();</script></section>
+f.addEventListener('submit',function(e){if(window.ewdLogRequest)window.ewdLogRequest({type:"booking form",date:f.date.value,people:f.people.value,name:(f.name?f.name.value:""),page:location.pathname,lang:document.documentElement.lang});try{if(window.gtag)window.gtag('event','availability_submit',{page:location.pathname,placement:'book_section',has_date:!!f.date.value,has_name:!!(f.name&&f.name.value.trim()),people:f.people.value});}catch(e){}e.preventDefault();var d=f.date.value||'';var p=f.people.value||'2';var h=f.hotel?f.hotel.value.trim():'';var t="Hi Explore White Desert! I'd like to book the 2-day White Desert safari from Cairo.";if(d)t+="\nDatum: "+d;t+="\nPersonen: "+p;if(h)t+="\nAbholung: "+h;window.open('https://wa.me/201278220004?text='+encodeURIComponent(t),'_blank');});})();</script></section>
 <section id="faq" style="background:var(--sand-dark)">
   <div class="wrap reveal">
     <div class="eyebrow">Fragen</div>
@@ -322,8 +322,8 @@ f.addEventListener('submit',function(e){try{if(window.gtag)window.gtag('event','
   }else{document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')})}
 })();
 </script>
-<script src="/site.js?v=20261207e" defer></script>
-<script data-goatcounter="https://explorewhitedesert-github.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><script src="/js/lead-track.js" defer></script><script src="/js/engage.js?v=20261207v" defer></script>
+<script src="/site.js?v=20261207f" defer></script>
+<script data-goatcounter="https://explorewhitedesert-github.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><script src="/js/lead-track.js" defer></script><script src="/js/engage.js?v=20261207w" defer></script>
 <style>
 details.dayacc summary{list-style:none;cursor:pointer}
 details.dayacc summary::-webkit-details-marker{display:none}

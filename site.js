@@ -197,6 +197,7 @@ if(hero&&!document.querySelector(".ewd-bar")){
   var when="";
   if(d&&/^\d{4}-\d{2}-\d{2}$/.test(d)){try{when=new Date(d+"T12:00:00").toLocaleDateString(lang,{day:"numeric",month:"long",year:"numeric"});}catch(e){when=d;}}
   else when=d;
+  if(window.ewdLogRequest)window.ewdLogRequest({type:"hero bar",date:rawD,people:g,name:n,page:location.pathname,lang:lang});
   var base=/3-days|gara-cave/.test(location.pathname)?"Hi Explore White Desert! I'd like to ask about the 3-day White Desert safari with Gara Cave from Cairo.":((Tx&&(Tx[lang]||Tx.en).msg)||"Hi Explore White Desert! I'd like to ask about the White Desert safari from Cairo.");
   var msg=base+(n?" "+L[4]+": "+n+".":"")+" "+L[7]+": "+(when||L[5])+". "+L[8]+": "+g+". "+L[9];
   try{if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:"hero-bar-whatsapp",title:location.pathname,event:true});}}catch(e){}
@@ -260,3 +261,19 @@ new IntersectionObserver(function(e){document.body.classList.toggle("ewd-pastcta
 /* headline accent: colour the part of the H1 after the first line break */
 (function(){var h=document.querySelector("header.hero h1,.hero h1");if(!h||h.querySelector(".ewd-acc"))return;var br=h.querySelector("br");if(!br)return;var sp=document.createElement("span");sp.className="ewd-acc";var n=br.nextSibling,nodes=[];while(n){nodes.push(n);n=n.nextSibling;}if(!nodes.length)return;nodes.forEach(function(x){sp.appendChild(x);});h.appendChild(sp);})();
 (function(){var h=document.querySelector(".subhero h1");if(!h||h.querySelector(".ewd-acc")||h.querySelector("br"))return;var t=h.textContent.trim().split(/\s+/);if(t.length<2)return;var last=t.pop();var node=h.lastChild;while(node&&node.nodeType===3&&!node.textContent.trim()){node=node.previousSibling;}if(!node||node.nodeType!==3)return;var m=node.textContent.match(/^(.*[\s])(\S+\s*)$/);if(!m)return;node.textContent=m[1];var sp=document.createElement("span");sp.className="ewd-acc";sp.textContent=m[2];h.insertBefore(sp,node.nextSibling);})();
+
+/* booking request log -> Google Form (requests only, not bookings) */
+window.ewdLogRequest = function (d) {
+  try {
+    var F = "https://docs.google.com/forms/d/e/1FAIpQLScr285SvRZLtcLHuscvp8WaDw4MYOe106y1rzm2TlaPdDwBdA/formResponse";
+    var b = new URLSearchParams();
+    b.append("entry.1707130002", String(d.type || ""));
+    b.append("entry.511997336", String(d.date || ""));
+    b.append("entry.995732907", String(d.people || ""));
+    b.append("entry.555248337", String(d.name || ""));
+    b.append("entry.2060609980", String(d.page || location.pathname));
+    b.append("entry.2126415358", String(d.lang || document.documentElement.lang || ""));
+    b.append("entry.1466661442", /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) ? "mobile" : "desktop");
+    fetch(F, { method: "POST", mode: "no-cors", headers: { "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8" }, body: b.toString(), keepalive: true });
+  } catch (e) {}
+};
