@@ -170,7 +170,9 @@
     }
     var go = box.querySelector("#ewdGo");
     var pl = box.querySelector("#ewdPriceLine");
-    if (pl) pl.textContent = "Tell us your date and we will send the price and hold the date.";
+    var P95 = /^\/white-desert-safari-2-days\/?$/.test(location.pathname);
+    var PTXT = P95 ? "95 US dollars per person" : "";
+    if (pl) pl.textContent = P95 ? "95 US dollars per person. You pay after the trip." : "Tell us your date and we will send the price and hold the date.";
     var unsure = box.querySelector("#ewdUnsure"), dateWrap = box.querySelector("#ewdDateWrap");
     function refresh() {
       var d = box.querySelector("#ewdDate").value;
@@ -181,7 +183,7 @@
       box.querySelector("#ewdDate").disabled = flex;
       var dd = d;
       if (/^\d{4}-\d{2}-\d{2}$/.test(d)) { try { dd = new Date(d + "T12:00:00").toLocaleDateString(L, { day: "numeric", month: "long", year: "numeric" }); } catch (e) {} }
-      go.href = link(baseMsg() + (n ? t.name + ": " + n + ". " : "") + t.date + ": " + (flex ? t.flex : (dd || "?")) + ". " + t.ppl + ": " + p + ". " + t.avail);
+      go.href = link(baseMsg() + (n ? t.name + ": " + n + ". " : "") + t.date + ": " + (flex ? t.flex : (dd || "?")) + ". " + t.ppl + ": " + p + ". " + (P95 ? PTXT + ". " : "") + t.avail);
     }
     unsure.addEventListener("change", function () { refresh(); track("availability_box_used", { page: location.pathname, field: "unsure", unsure: this.checked }); });
     var _dw=box.querySelector(".ewd-dwrap"), _di=box.querySelector("#ewdDate");
