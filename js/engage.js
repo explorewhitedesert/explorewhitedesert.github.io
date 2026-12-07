@@ -71,23 +71,23 @@
   var NUM = "201278220004";
   var L = ((document.documentElement.lang || "en").split("-")[0] || "en").toLowerCase();
   var T = {
-    en: { hi: "Hi Explore White Desert!", look: "I'm looking at ", name: "Your name", when: "When do you want to go?", ppl: "People", date: "Date", avail: "Is it available?", flex: "not decided yet, I am flexible", go: "Check availability on WhatsApp", unsure: "I'm not sure of my date yet", ph: "Name" },
-    ar: { hi: "مرحبا Explore White Desert!", look: "أنا مهتم بـ ", name: "الاسم", when: "متى تحب أن تذهب؟", ppl: "عدد الأشخاص", date: "التاريخ", avail: "هل هذا التاريخ متاح؟", flex: "لم أحدد بعد، أنا مرن في التاريخ", go: "تحقق من التوفر على واتساب", unsure: "لم أحدد تاريخي بعد", ph: "الاسم" },
-    de: { hi: "Hallo Explore White Desert!", look: "Ich interessiere mich für ", name: "Ihr Name", when: "Wann möchten Sie fahren?", ppl: "Personen", date: "Datum", avail: "Ist das verfügbar?", flex: "noch nicht entschieden, ich bin flexibel", go: "Verfügbarkeit auf WhatsApp prüfen", unsure: "Ich kenne mein Datum noch nicht", ph: "Name" },
-    fr: { hi: "Bonjour Explore White Desert !", look: "Je regarde ", name: "Votre nom", when: "Quand voulez-vous partir ?", ppl: "Personnes", date: "Date", avail: "Est-ce disponible ?", flex: "pas encore décidé, je suis flexible", go: "Vérifier la disponibilité sur WhatsApp", unsure: "Je ne connais pas encore ma date", ph: "Nom" },
-    es: { hi: "¡Hola Explore White Desert!", look: "Estoy viendo ", name: "Su nombre", when: "¿Cuándo quiere ir?", ppl: "Personas", date: "Fecha", avail: "¿Está disponible?", flex: "aún no lo he decidido, soy flexible", go: "Consultar disponibilidad en WhatsApp", unsure: "Todavía no sé mi fecha", ph: "Nombre" },
-    it: { hi: "Ciao Explore White Desert!", look: "Sto guardando ", name: "Il suo nome", when: "Quando vuole partire?", ppl: "Persone", date: "Data", avail: "È disponibile?", flex: "non ancora deciso, sono flessibile", go: "Verifica disponibilità su WhatsApp", unsure: "Non ho ancora deciso la data", ph: "Nome" },
-    pt: { hi: "Olá Explore White Desert!", look: "Estou a ver ", name: "O seu nome", when: "Quando quer ir?", ppl: "Pessoas", date: "Data", avail: "Está disponível?", flex: "ainda não decidi, sou flexível", go: "Ver disponibilidade no WhatsApp", unsure: "Ainda não sei a minha data", ph: "Nome" },
-    nl: { hi: "Hallo Explore White Desert!", look: "Ik kijk naar ", name: "Uw naam", when: "Wanneer wilt u gaan?", ppl: "Personen", date: "Datum", avail: "Is dat beschikbaar?", flex: "nog niet besloten, ik ben flexibel", go: "Beschikbaarheid checken op WhatsApp", unsure: "Ik weet mijn datum nog niet", ph: "Naam" },
-    pl: { hi: "Cześć Explore White Desert!", look: "Patrzę na ", name: "Imię", when: "Kiedy chcesz jechać?", ppl: "Osoby", date: "Data", avail: "Czy ten termin jest dostępny?", flex: "jeszcze nie wiem, mam elastyczny termin", go: "Sprawdź dostępność na WhatsApp", unsure: "Nie znam jeszcze daty", ph: "Imię" },
-    sv: { hi: "Hej Explore White Desert!", look: "Jag tittar på ", name: "Ditt namn", when: "När vill du åka?", ppl: "Personer", date: "Datum", avail: "Är det tillgängligt?", flex: "inte bestämt än, jag är flexibel", go: "Kolla tillgänglighet på WhatsApp", unsure: "Jag vet inte mitt datum än", ph: "Namn" },
-    da: { hi: "Hej Explore White Desert!", look: "Jeg kigger på ", name: "Dit navn", when: "Hvornår vil du afsted?", ppl: "Personer", date: "Dato", avail: "Er det ledigt?", flex: "ikke besluttet endnu, jeg er fleksibel", go: "Tjek ledighed på WhatsApp", unsure: "Jeg kender ikke min dato endnu", ph: "Navn" },
-    cs: { hi: "Dobrý den Explore White Desert!", look: "Zajímá mě ", name: "Vaše jméno", when: "Kdy chcete jet?", ppl: "Osoby", date: "Datum", avail: "Je to dostupné?", flex: "ještě nevím, jsem flexibilní", go: "Ověřit dostupnost na WhatsApp", unsure: "Termín ještě nevím", ph: "Jméno" },
-    ru: { hi: "Здравствуйте, Explore White Desert!", look: "Меня интересует ", name: "Ваше имя", when: "Когда вы хотите поехать?", ppl: "Человек", date: "Дата", avail: "Этот вариант доступен?", flex: "ещё не решил, дата гибкая", go: "Проверить наличие в WhatsApp", unsure: "Я ещё не знаю дату", ph: "Имя" },
-    tr: { hi: "Merhaba Explore White Desert!", look: "İlgilendiğim tur: ", name: "Adınız", when: "Ne zaman gitmek istersiniz?", ppl: "Kişi", date: "Tarih", avail: "Bu tarih müsait mi?", flex: "henüz karar vermedim, esnekim", go: "WhatsApp'ta müsaitlik sor", unsure: "Tarihim henüz belli değil", ph: "Ad" },
-    ja: { hi: "こんにちは Explore White Desert です！", look: "興味があるのは ", name: "お名前", when: "いつ行きたいですか？", ppl: "人数", date: "日付", avail: "この日程は空いていますか？", flex: "まだ未定ですが、日程は柔軟です", go: "WhatsAppで空き状況を確認", unsure: "日付はまだ未定です", ph: "お名前" },
-    ko: { hi: "안녕하세요 Explore White Desert입니다!", look: "관심 있는 투어: ", name: "이름", when: "언제 가고 싶으세요?", ppl: "인원", date: "날짜", avail: "이 날짜에 예약 가능한가요?", flex: "아직 미정이지만 날짜는 유연합니다", go: "WhatsApp으로 가능 여부 확인", unsure: "날짜는 아직 미정입니다", ph: "이름" },
-    zh: { hi: "您好 Explore White Desert！", look: "我感兴趣的是 ", name: "姓名", when: "您想什么时候去？", ppl: "人数", date: "日期", avail: "这个日期有空位吗？", flex: "还没确定，日期灵活", go: "在 WhatsApp 查询空位", unsure: "我的日期还没定", ph: "姓名" }
+    en: { hi: "Hi Explore White Desert!", look: "I'm looking at ", name: "Your name", when: "When do you want to go?", ppl: "People", date: "Date", avail: "Is it available?", flex: "not decided yet, I am flexible", go: "Check availability on WhatsApp", unsure: "I'm not sure of my date yet", ph: "Name" , ws: "Your date", dp: "Choose your date"},
+    ar: { hi: "مرحبا Explore White Desert!", look: "أنا مهتم بـ ", name: "الاسم", when: "متى تحب أن تذهب؟", ppl: "عدد الأشخاص", date: "التاريخ", avail: "هل هذا التاريخ متاح؟", flex: "لم أحدد بعد، أنا مرن في التاريخ", go: "تحقق من التوفر على واتساب", unsure: "لم أحدد تاريخي بعد", ph: "الاسم" , ws: "التاريخ", dp: "اختر التاريخ"},
+    de: { hi: "Hallo Explore White Desert!", look: "Ich interessiere mich für ", name: "Ihr Name", when: "Wann möchten Sie fahren?", ppl: "Personen", date: "Datum", avail: "Ist das verfügbar?", flex: "noch nicht entschieden, ich bin flexibel", go: "Verfügbarkeit auf WhatsApp prüfen", unsure: "Ich kenne mein Datum noch nicht", ph: "Name" , ws: "Ihr Datum", dp: "Datum wählen"},
+    fr: { hi: "Bonjour Explore White Desert !", look: "Je regarde ", name: "Votre nom", when: "Quand voulez-vous partir ?", ppl: "Personnes", date: "Date", avail: "Est-ce disponible ?", flex: "pas encore décidé, je suis flexible", go: "Vérifier la disponibilité sur WhatsApp", unsure: "Je ne connais pas encore ma date", ph: "Nom" , ws: "Votre date", dp: "Choisir une date"},
+    es: { hi: "¡Hola Explore White Desert!", look: "Estoy viendo ", name: "Su nombre", when: "¿Cuándo quiere ir?", ppl: "Personas", date: "Fecha", avail: "¿Está disponible?", flex: "aún no lo he decidido, soy flexible", go: "Consultar disponibilidad en WhatsApp", unsure: "Todavía no sé mi fecha", ph: "Nombre" , ws: "Su fecha", dp: "Elige tu fecha"},
+    it: { hi: "Ciao Explore White Desert!", look: "Sto guardando ", name: "Il suo nome", when: "Quando vuole partire?", ppl: "Persone", date: "Data", avail: "È disponibile?", flex: "non ancora deciso, sono flessibile", go: "Verifica disponibilità su WhatsApp", unsure: "Non ho ancora deciso la data", ph: "Nome" , ws: "La sua data", dp: "Scegli la data"},
+    pt: { hi: "Olá Explore White Desert!", look: "Estou a ver ", name: "O seu nome", when: "Quando quer ir?", ppl: "Pessoas", date: "Data", avail: "Está disponível?", flex: "ainda não decidi, sou flexível", go: "Ver disponibilidade no WhatsApp", unsure: "Ainda não sei a minha data", ph: "Nome" , ws: "A sua data", dp: "Escolha a data"},
+    nl: { hi: "Hallo Explore White Desert!", look: "Ik kijk naar ", name: "Uw naam", when: "Wanneer wilt u gaan?", ppl: "Personen", date: "Datum", avail: "Is dat beschikbaar?", flex: "nog niet besloten, ik ben flexibel", go: "Beschikbaarheid checken op WhatsApp", unsure: "Ik weet mijn datum nog niet", ph: "Naam" , ws: "Uw datum", dp: "Kies je datum"},
+    pl: { hi: "Cześć Explore White Desert!", look: "Patrzę na ", name: "Imię", when: "Kiedy chcesz jechać?", ppl: "Osoby", date: "Data", avail: "Czy ten termin jest dostępny?", flex: "jeszcze nie wiem, mam elastyczny termin", go: "Sprawdź dostępność na WhatsApp", unsure: "Nie znam jeszcze daty", ph: "Imię" , ws: "Data", dp: "Wybierz datę"},
+    sv: { hi: "Hej Explore White Desert!", look: "Jag tittar på ", name: "Ditt namn", when: "När vill du åka?", ppl: "Personer", date: "Datum", avail: "Är det tillgängligt?", flex: "inte bestämt än, jag är flexibel", go: "Kolla tillgänglighet på WhatsApp", unsure: "Jag vet inte mitt datum än", ph: "Namn" , ws: "Ditt datum", dp: "Välj datum"},
+    da: { hi: "Hej Explore White Desert!", look: "Jeg kigger på ", name: "Dit navn", when: "Hvornår vil du afsted?", ppl: "Personer", date: "Dato", avail: "Er det ledigt?", flex: "ikke besluttet endnu, jeg er fleksibel", go: "Tjek ledighed på WhatsApp", unsure: "Jeg kender ikke min dato endnu", ph: "Navn" , ws: "Din dato", dp: "Vælg dato"},
+    cs: { hi: "Dobrý den Explore White Desert!", look: "Zajímá mě ", name: "Vaše jméno", when: "Kdy chcete jet?", ppl: "Osoby", date: "Datum", avail: "Je to dostupné?", flex: "ještě nevím, jsem flexibilní", go: "Ověřit dostupnost na WhatsApp", unsure: "Termín ještě nevím", ph: "Jméno" , ws: "Datum", dp: "Vyberte datum"},
+    ru: { hi: "Здравствуйте, Explore White Desert!", look: "Меня интересует ", name: "Ваше имя", when: "Когда вы хотите поехать?", ppl: "Человек", date: "Дата", avail: "Этот вариант доступен?", flex: "ещё не решил, дата гибкая", go: "Проверить наличие в WhatsApp", unsure: "Я ещё не знаю дату", ph: "Имя" , ws: "Дата", dp: "Выберите дату"},
+    tr: { hi: "Merhaba Explore White Desert!", look: "İlgilendiğim tur: ", name: "Adınız", when: "Ne zaman gitmek istersiniz?", ppl: "Kişi", date: "Tarih", avail: "Bu tarih müsait mi?", flex: "henüz karar vermedim, esnekim", go: "WhatsApp'ta müsaitlik sor", unsure: "Tarihim henüz belli değil", ph: "Ad" , ws: "Tarih", dp: "Tarih seç"},
+    ja: { hi: "こんにちは Explore White Desert です！", look: "興味があるのは ", name: "お名前", when: "いつ行きたいですか？", ppl: "人数", date: "日付", avail: "この日程は空いていますか？", flex: "まだ未定ですが、日程は柔軟です", go: "WhatsAppで空き状況を確認", unsure: "日付はまだ未定です", ph: "お名前" , ws: "日付", dp: "日付を選ぶ"},
+    ko: { hi: "안녕하세요 Explore White Desert입니다!", look: "관심 있는 투어: ", name: "이름", when: "언제 가고 싶으세요?", ppl: "인원", date: "날짜", avail: "이 날짜에 예약 가능한가요?", flex: "아직 미정이지만 날짜는 유연합니다", go: "WhatsApp으로 가능 여부 확인", unsure: "날짜는 아직 미정입니다", ph: "이름" , ws: "날짜", dp: "날짜 선택"},
+    zh: { hi: "您好 Explore White Desert！", look: "我感兴趣的是 ", name: "姓名", when: "您想什么时候去？", ppl: "人数", date: "日期", avail: "这个日期有空位吗？", flex: "还没确定，日期灵活", go: "在 WhatsApp 查询空位", unsure: "我的日期还没定", ph: "姓名" , ws: "日期", dp: "选择日期"}
   };
   var t = T[L] || T.en;
   function tripName() {
@@ -148,7 +148,7 @@
     var FS = "display:block;width:100%;margin-top:6px;padding:11px 12px;border:1px solid rgba(43,28,16,.25);border-radius:10px;font:inherit;background:#fff";
     box.innerHTML =
       '<label style="flex:1 1 140px;font-weight:700;font-size:.9rem">' + t.name + '<input id="ewdName" type="text" autocomplete="name" placeholder="' + t.ph + '" style="' + FS + '"></label>' +
-      '<label id="ewdDateWrap" style="flex:1 1 140px;font-weight:700;font-size:.9rem">' + t.when + '<input id="ewdDate" type="date" style="' + FS + '"></label>' +
+      '<label id="ewdDateWrap" style="flex:1 1 140px;font-weight:700;font-size:.9rem">' + t.ws + '<span class="ewd-dwrap"><input id="ewdDate" type="date" style="' + FS + '"><em class="ewd-dph">' + t.dp + '</em></span></label>' +
       '<label style="flex:0 1 110px;font-weight:700;font-size:.9rem">' + t.ppl + '<select id="ewdPpl" style="' + FS + '"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>' +
       '<label style="flex:1 1 100%;font-size:.9rem;color:#5a5044;display:flex;gap:8px;align-items:center;font-weight:600"><input id="ewdUnsure" type="checkbox" style="width:18px;height:18px;accent-color:#1faa55"> ' + t.unsure + '</label>' +
       '<a id="ewdGo" class="btn" rel="noopener" style="flex:1 1 100%;justify-content:center">' + t.go + '</a>' +
@@ -159,6 +159,7 @@
       '<div style="flex:1 1 100%;font-size:.9rem;color:#5a5044;line-height:1.55">' +
         'Your guide is from a Bedouin family in Bahariya who has crossed this desert for generations. 5.0 on TripAdvisor, 12 reviews.' +
       '</div>';
+    if(!document.getElementById("ewd-dcss")){var st=document.createElement("style");st.id="ewd-dcss";st.textContent="#ewdAvail .ewd-dwrap{position:relative;display:block}#ewdAvail .ewd-dph{position:absolute;left:12px;top:50%;transform:translateY(-50%);pointer-events:none;font-style:normal;font-weight:400;color:#6f6459;font-size:.95rem}#ewdAvail .ewd-dwrap.filled .ewd-dph{display:none}#ewdAvail .ewd-dwrap:not(.filled):not(:focus-within) input::-webkit-datetime-edit{color:transparent}";document.head.appendChild(st);}
     var h1 = document.querySelector("h1");
     if (h1 && h1.parentNode) {
       h1.parentNode.insertBefore(box, h1.nextSibling);
@@ -178,9 +179,15 @@
       var flex = unsure.checked;
       dateWrap.style.opacity = flex ? ".45" : "1";
       box.querySelector("#ewdDate").disabled = flex;
-      go.href = link(baseMsg() + (n ? t.name + ": " + n + ". " : "") + t.date + ": " + (flex ? t.flex : (d || "?")) + ". " + t.ppl + ": " + p + ". " + t.avail);
+      var dd = d;
+      if (/^\d{4}-\d{2}-\d{2}$/.test(d)) { try { dd = new Date(d + "T12:00:00").toLocaleDateString(L, { day: "numeric", month: "long", year: "numeric" }); } catch (e) {} }
+      go.href = link(baseMsg() + (n ? t.name + ": " + n + ". " : "") + t.date + ": " + (flex ? t.flex : (dd || "?")) + ". " + t.ppl + ": " + p + ". " + t.avail);
     }
     unsure.addEventListener("change", function () { refresh(); track("availability_box_used", { page: location.pathname, field: "unsure", unsure: this.checked }); });
+    var _dw=box.querySelector(".ewd-dwrap"), _di=box.querySelector("#ewdDate");
+    function _syncD(){ if(_dw) _dw.classList.toggle("filled",!!_di.value); }
+    _di.addEventListener("input",_syncD); _di.addEventListener("change",_syncD); _syncD();
+    if(_dw)_dw.addEventListener("click",function(){try{_di.showPicker();}catch(e){}});
     box.querySelector("#ewdName").addEventListener("input", refresh);
     box.querySelector("#ewdDate").addEventListener("change", function () { refresh(); track("availability_box_used", { page: location.pathname, field: "date", has_date: !!this.value }); });
     box.querySelector("#ewdPpl").addEventListener("change", function () { refresh(); track("availability_box_used", { page: location.pathname, field: "people", people: this.value }); });
