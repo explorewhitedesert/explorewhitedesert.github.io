@@ -262,31 +262,36 @@ new IntersectionObserver(function(e){document.body.classList.toggle("ewd-pastcta
 (function(){var h=document.querySelector("header.hero h1,.hero h1");if(!h||h.querySelector(".ewd-acc"))return;var br=h.querySelector("br");if(!br)return;var sp=document.createElement("span");sp.className="ewd-acc";var n=br.nextSibling,nodes=[];while(n){nodes.push(n);n=n.nextSibling;}if(!nodes.length)return;nodes.forEach(function(x){sp.appendChild(x);});h.appendChild(sp);})();
 (function(){var h=document.querySelector(".subhero h1");if(!h||h.querySelector(".ewd-acc")||h.querySelector("br"))return;var t=h.textContent.trim().split(/\s+/);if(t.length<2)return;var last=t.pop();var node=h.lastChild;while(node&&node.nodeType===3&&!node.textContent.trim()){node=node.previousSibling;}if(!node||node.nodeType!==3)return;var m=node.textContent.match(/^(.*[\s])(\S+\s*)$/);if(!m)return;node.textContent=m[1];var sp=document.createElement("span");sp.className="ewd-acc";sp.textContent=m[2];h.insertBefore(sp,node.nextSibling);})();
 
-/* booking request log -> Google Form (requests only, not bookings).
-   The details post is the reliable half: the wa.me window is buffered while a submit is
-   in flight, the post is retried, and WhatsApp only opens once the post is confirmed.
-   If every attempt fails the payload is queued in localStorage, re-sent on the next page
-   load, and the guest gets a tappable WhatsApp link instead of an automatic open. */
+/* booking request log -> Formspree, fired in the background so the guest never waits.
+   WhatsApp opens the moment the button is tapped, with the date and party size already in
+   the message. The record post runs alongside it and never blocks or delays the open.
+   If the record fails it is queued in localStorage and re-sent on a later page load.
+   The Google Form is only used when WhatsApp itself cannot open, so a request is still
+   recorded when a browser blocks the popup. */
 (function () {
   var F = "https://docs.google.com/forms/d/e/1FAIpQLScr285SvRZLtcLHuscvp8WaDw4MYOe106y1rzm2TlaPdDwBdA/formResponse";
   var FS = "https://formspree.io/f/xpprwpvl";
-  var QK = "ewd_q_v1", pending = 0, buffered = null;
+  var QK = "ewd_q_v1", last = null;
   var realOpen = window.open;
   window.open = function (u, n, f) {
-    if (pending > 0 && typeof u === "string" && u.indexOf("wa.me") > -1) { buffered = [u, n, f]; return null; }
-    return realOpen.call(window, u, n, f);
+    var w = realOpen.call(window, u, n, f);
+    if (!w && typeof u === "string" && u.indexOf("wa.me") > -1) whatsappBlocked(u);
+    return w;
   };
   function readQ() { try { return JSON.parse(localStorage.getItem(QK) || "[]"); } catch (e) { return []; } }
   function writeQ(a) { try { localStorage.setItem(QK, JSON.stringify(a.slice(-20))); } catch (e) {} }
+  function device() { return /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) ? "mobile" : "desktop"; }
+  function lang() { return document.documentElement.lang || ""; }
+  function page() { return location.pathname; }
   function body(d) {
     var b = new URLSearchParams();
     b.append("entry.1707130002", String(d.type || ""));
     b.append("entry.511997336", String(d.date || ""));
     b.append("entry.995732907", String(d.people || ""));
     b.append("entry.555248337", String(d.name || ""));
-    b.append("entry.2060609980", String(d.page || location.pathname));
-    b.append("entry.2126415358", String(d.lang || document.documentElement.lang || ""));
-    b.append("entry.1466661442", /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) ? "mobile" : "desktop");
+    b.append("entry.2060609980", String(d.page || page()));
+    b.append("entry.2126415358", String(d.lang || lang()));
+    b.append("entry.1466661442", device());
     return b.toString();
   }
   function fsBody(d) {
@@ -295,9 +300,9 @@ new IntersectionObserver(function(e){document.body.classList.toggle("ewd-pastcta
       date: String(d.date || ""),
       people: String(d.people || ""),
       name: String(d.name || ""),
-      page: String(d.page || location.pathname),
-      lang: String(d.lang || document.documentElement.lang || ""),
-      device: /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) ? "mobile" : "desktop",
+      page: String(d.page || page()),
+      lang: String(d.lang || lang()),
+      device: device(),
       _subject: "Booking request: " + (d.date || "no date") + ", " + (d.people || "?") + " people"
     });
   }
@@ -313,7 +318,6 @@ new IntersectionObserver(function(e){document.body.classList.toggle("ewd-pastcta
         .then(function () { return true; }, function () { return false; });
     } catch (e) { return Promise.resolve(false); }
   }
-  function post(d) { return postFS(d).then(function (ok) { return ok ? true : postGF(d); }); }
   function fallback(url) {
     try {
       var box = document.getElementById("ewd-fallback");
@@ -326,6 +330,10 @@ new IntersectionObserver(function(e){document.body.classList.toggle("ewd-pastcta
       box.innerHTML = 'Your request is saved. Tap to send it on WhatsApp: <a style="color:#7ee787;font-weight:700" href="' + url + '">open WhatsApp</a>';
     } catch (e) {}
   }
+  function whatsappBlocked(url) {
+    if (last) { try { postGF(last); } catch (e) {} }
+    fallback(url);
+  }
   function flush() {
     var q = readQ();
     if (!q.length) return;
@@ -334,30 +342,17 @@ new IntersectionObserver(function(e){document.body.classList.toggle("ewd-pastcta
     (function next() {
       if (i >= q.length) { if (again.length) writeQ(again); return; }
       var d = q[i++];
-      post(d).then(function (ok) { if (!ok) again.push(d); next(); });
+      postFS(d).then(function (ok) { if (!ok) again.push(d); next(); });
     })();
   }
   window.ewdLogRequest = function (d, cb) {
-    pending++;
-    var tries = 0, ok = false;
-    (function attempt() {
-      tries++;
-      post(d).then(function (good) {
-        if (good) { ok = true; finish(); return; }
-        if (tries < 3) { setTimeout(attempt, 600 * tries); return; }
-        finish();
-      });
-    })();
-    function finish() {
-      pending = Math.max(0, pending - 1);
+    last = d;
+    var p = postFS(d).then(function (ok) {
       if (!ok) { var q = readQ(); q.push(d); writeQ(q); }
-      if (buffered) {
-        var b = buffered; buffered = null;
-        if (ok) { try { realOpen.call(window, b[0], b[1], b[2]); } catch (e) { location.href = b[0]; } }
-        else { fallback(b[0]); }
-      }
-      if (typeof cb === "function") { try { cb(ok); } catch (e) {} }
-    }
+      return ok;
+    });
+    if (typeof cb === "function") { p.then(cb); }
+    return p;
   };
   if (document.readyState === "loading") { document.addEventListener("DOMContentLoaded", flush); } else { setTimeout(flush, 1200); }
   window.addEventListener("load", function () { setTimeout(flush, 2500); });
