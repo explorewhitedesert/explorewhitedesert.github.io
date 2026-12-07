@@ -344,3 +344,10 @@ a{color:inherit}
 a:not(.btn):not([class*="ewd-"]):not(.wa-inline):not([class*="sticky"]){
   text-decoration-color:rgba(200,129,31,.55);text-decoration-thickness:1px;text-underline-offset:2px}
 a:not(.btn):not([class*="ewd-"]):not(.wa-inline):hover{text-decoration-color:currentColor}
+
+/* mobile footer: no dot separators, no underlines, plain wrapped rows */
+@media (max-width:899px){
+  .fsep{display:none!important}
+  footer .social a,footer .findus a,footer .footnav a,.wrap.foot a{text-decoration:none!important;padding:8px 10px!important}
+  footer .social,footer .findus{line-height:1.9}
+}
