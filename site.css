@@ -327,3 +327,14 @@ div.hero img{max-height:46vh;object-fit:cover;object-position:50% 60%}
  .ewd-close{min-width:40px;min-height:40px}
 }
 @media(min-width:900px){.ewd-lang{display:none}}
+
+/* mobile polish 20261207b: floating CTA clear of content, 44px targets */
+@media (max-width:820px){
+  body{padding-bottom:96px}
+  .ewd-top{height:44px}
+  body nav.nav{top:44px!important}
+  .ewd-top a,.ewd-top>span,.ewd-top>div{min-height:44px;display:inline-flex;align-items:center}
+  form input[type=date],form input[type=text],form input[type=number],form select,form textarea{min-height:44px}
+  form label>input[type=checkbox]{width:22px;height:22px}
+}
+.sticky-cover{opacity:.12!important;pointer-events:none!important}
