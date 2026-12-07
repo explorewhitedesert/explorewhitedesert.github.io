@@ -262,12 +262,22 @@ new IntersectionObserver(function(e){document.body.classList.toggle("ewd-pastcta
 (function(){var h=document.querySelector("header.hero h1,.hero h1");if(!h||h.querySelector(".ewd-acc"))return;var br=h.querySelector("br");if(!br)return;var sp=document.createElement("span");sp.className="ewd-acc";var n=br.nextSibling,nodes=[];while(n){nodes.push(n);n=n.nextSibling;}if(!nodes.length)return;nodes.forEach(function(x){sp.appendChild(x);});h.appendChild(sp);})();
 (function(){var h=document.querySelector(".subhero h1");if(!h||h.querySelector(".ewd-acc")||h.querySelector("br"))return;var t=h.textContent.trim().split(/\s+/);if(t.length<2)return;var last=t.pop();var node=h.lastChild;while(node&&node.nodeType===3&&!node.textContent.trim()){node=node.previousSibling;}if(!node||node.nodeType!==3)return;var m=node.textContent.match(/^(.*[\s])(\S+\s*)$/);if(!m)return;node.textContent=m[1];var sp=document.createElement("span");sp.className="ewd-acc";sp.textContent=m[2];h.insertBefore(sp,node.nextSibling);})();
 
-/* booking request log -> Google Form (requests only, not bookings) */
-window.ewdLogRequest = function (d, cb) {
-  var done = false;
-  var fire = function () { if (done) return; done = true; if (typeof cb === "function") { try { cb(); } catch (e) {} } };
-  try {
-    var F = "https://docs.google.com/forms/d/e/1FAIpQLScr285SvRZLtcLHuscvp8WaDw4MYOe106y1rzm2TlaPdDwBdA/formResponse";
+/* booking request log -> Google Form (requests only, not bookings).
+   The details post is the reliable half: the wa.me window is buffered while a submit is
+   in flight, the post is retried, and WhatsApp only opens once the post is confirmed.
+   If every attempt fails the payload is queued in localStorage, re-sent on the next page
+   load, and the guest gets a tappable WhatsApp link instead of an automatic open. */
+(function () {
+  var F = "https://docs.google.com/forms/d/e/1FAIpQLScr285SvRZLtcLHuscvp8WaDw4MYOe106y1rzm2TlaPdDwBdA/formResponse";
+  var QK = "ewd_q_v1", pending = 0, buffered = null;
+  var realOpen = window.open;
+  window.open = function (u, n, f) {
+    if (pending > 0 && typeof u === "string" && u.indexOf("wa.me") > -1) { buffered = [u, n, f]; return null; }
+    return realOpen.call(window, u, n, f);
+  };
+  function readQ() { try { return JSON.parse(localStorage.getItem(QK) || "[]"); } catch (e) { return []; } }
+  function writeQ(a) { try { localStorage.setItem(QK, JSON.stringify(a.slice(-20))); } catch (e) {} }
+  function body(d) {
     var b = new URLSearchParams();
     b.append("entry.1707130002", String(d.type || ""));
     b.append("entry.511997336", String(d.date || ""));
@@ -276,10 +286,59 @@ window.ewdLogRequest = function (d, cb) {
     b.append("entry.2060609980", String(d.page || location.pathname));
     b.append("entry.2126415358", String(d.lang || document.documentElement.lang || ""));
     b.append("entry.1466661442", /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) ? "mobile" : "desktop");
-    var p = fetch(F, { method: "POST", mode: "no-cors", headers: { "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8" }, body: b.toString(), keepalive: true });
-    var t = setTimeout(fire, 1200);
-    if (p && p.then) { p.then(function () { clearTimeout(t); fire(); }, function () { clearTimeout(t); fire(); }); }
-    else { clearTimeout(t); fire(); }
-  } catch (e) { fire(); }
-  setTimeout(fire, 1600);
-};
+    return b.toString();
+  }
+  function post(d) {
+    try {
+      return fetch(F, { method: "POST", mode: "no-cors", headers: { "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8" }, body: body(d), keepalive: true })
+        .then(function () { return true; }, function () { return false; });
+    } catch (e) { return Promise.resolve(false); }
+  }
+  function fallback(url) {
+    try {
+      var box = document.getElementById("ewd-fallback");
+      if (!box) {
+        box = document.createElement("div");
+        box.id = "ewd-fallback";
+        box.setAttribute("style", "position:fixed;left:12px;right:12px;bottom:12px;z-index:99999;background:#111;color:#fff;padding:14px 16px;border-radius:12px;font:15px/1.4 system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.3)");
+        document.body.appendChild(box);
+      }
+      box.innerHTML = 'Your request is saved. Tap to send it on WhatsApp: <a style="color:#7ee787;font-weight:700" href="' + url + '">open WhatsApp</a>';
+    } catch (e) {}
+  }
+  function flush() {
+    var q = readQ();
+    if (!q.length) return;
+    writeQ([]);
+    var again = [], i = 0;
+    (function next() {
+      if (i >= q.length) { if (again.length) writeQ(again); return; }
+      var d = q[i++];
+      post(d).then(function (ok) { if (!ok) again.push(d); next(); });
+    })();
+  }
+  window.ewdLogRequest = function (d, cb) {
+    pending++;
+    var tries = 0, ok = false;
+    (function attempt() {
+      tries++;
+      post(d).then(function (good) {
+        if (good) { ok = true; finish(); return; }
+        if (tries < 3) { setTimeout(attempt, 600 * tries); return; }
+        finish();
+      });
+    })();
+    function finish() {
+      pending = Math.max(0, pending - 1);
+      if (!ok) { var q = readQ(); q.push(d); writeQ(q); }
+      if (buffered) {
+        var b = buffered; buffered = null;
+        if (ok) { try { realOpen.call(window, b[0], b[1], b[2]); } catch (e) { location.href = b[0]; } }
+        else { fallback(b[0]); }
+      }
+      if (typeof cb === "function") { try { cb(ok); } catch (e) {} }
+    }
+  };
+  if (document.readyState === "loading") { document.addEventListener("DOMContentLoaded", flush); } else { setTimeout(flush, 1200); }
+  window.addEventListener("load", function () { setTimeout(flush, 2500); });
+})();
