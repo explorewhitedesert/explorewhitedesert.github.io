@@ -351,3 +351,6 @@ a:not(.btn):not([class*="ewd-"]):not(.wa-inline):hover{text-decoration-color:cur
   footer .social a,footer .findus a,footer .footnav a,.wrap.foot a{text-decoration:none!important;padding:8px 10px!important}
   footer .social,footer .findus{line-height:1.9}
 }
+@media (max-width:899px){
+  footer a,footer .social a,footer .findus a,footer .footnav a{border-bottom:0!important;text-decoration:none!important}
+}
