@@ -215,20 +215,24 @@
   else init();
 })();
 
-/* keep the floating CTA from covering anything tappable: lift it clear, dim only as a last resort */
+/* keep the floating CTA from covering anything tappable: lift it clear, hide only as a last resort */
 (function(){var s=document.querySelector('.sticky .btn');if(!s)return;
 var st=s.closest? s.closest('.sticky') : s.parentNode; if(!st) return;
-var t=null;
-function overlaps(){var r=s.getBoundingClientRect();if(!r.width)return [0,[]];
-var lift=0,list=[],n=document.querySelectorAll('a,button,input,select,textarea,label');
-for(var i=0;i<n.length;i++){var e=n[i];if(s.contains(e)||(e.closest&&e.closest('.sticky')))continue;var b=e.getBoundingClientRect();if(b.width<2||b.height<2)continue;if(Math.min(b.right,r.right)-Math.max(b.left,r.left)>2&&Math.min(b.bottom,r.bottom)-Math.max(b.top,r.top)>2){list.push(e);var need=Math.round(r.bottom-b.top)+10;if(need>lift)lift=need;}}
-return [lift,list];}
+var t=null,busy=false;
+function overlaps(){var r=s.getBoundingClientRect();if(!r.width)return 0;
+var lift=0,n=document.querySelectorAll('a,button,input,select,textarea,label');
+for(var i=0;i<n.length;i++){var e=n[i];if(s.contains(e)||(e.closest&&e.closest('.sticky')))continue;var b=e.getBoundingClientRect();if(b.width<2||b.height<2)continue;if(Math.min(b.right,r.right)-Math.max(b.left,r.left)>2&&Math.min(b.bottom,r.bottom)-Math.max(b.top,r.top)>2){var need=Math.round(r.bottom-b.top)+14;if(need>lift)lift=need;}}
+return lift;}
 function chk(){
+  if(busy)return;busy=true;
   st.style.transform='';s.classList.remove('sticky-cover');
-  var a=overlaps(),lift=a[0];
-  if(!lift)return;
-  if(lift>0&&lift<=150){st.style.transform='translateY(-'+lift+'px)';a=overlaps();lift=a[0];if(!lift)return;}
-  if(lift>0)s.classList.add('sticky-cover');
+  var base=0,lift=overlaps(),k=0;
+  while(lift>0&&k<3&&base+lift<=170){base=base+lift;st.style.transform='translateY(-'+base+'px)';lift=overlaps();k++;}
+  if(lift>0){st.style.transform='';s.classList.add('sticky-cover');}
+  busy=false;
 }
-window.addEventListener('scroll',function(){if(t)clearTimeout(t);t=setTimeout(chk,80);},{passive:true});
-window.addEventListener('resize',function(){setTimeout(chk,150);});setTimeout(chk,500);})();
+window.addEventListener('scroll',function(){if(t)clearTimeout(t);t=setTimeout(chk,70);},{passive:true});
+window.addEventListener('resize',function(){setTimeout(chk,150);});
+window.addEventListener('load',function(){setTimeout(chk,300);});
+if(window.ResizeObserver){try{new ResizeObserver(function(){setTimeout(chk,120);}).observe(document.body);}catch(e){}}
+[400,1200,2600].forEach(function(d){setTimeout(chk,d);});})();
