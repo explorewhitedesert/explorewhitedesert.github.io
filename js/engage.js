@@ -133,8 +133,9 @@
     document.addEventListener("click", function (e) {
       var a = e.target && e.target.closest ? e.target.closest('a[href*="wa.me"]') : null;
       if (!a) return;
-      var placement = a.closest("#ewdAvail") ? "availability_box" : (a.closest("#ewdSticky") || a.closest(".ewd-sticky") ? "sticky" : "inline");
-      track("whatsapp_click", { page: location.pathname, placement: placement, link_text: (a.textContent || "").trim().slice(0, 60) });
+      var placement = a.closest("#ewdAvail") ? "booking_box" : (a.closest(".ewd-bar") ? "booking_bar" : (a.closest("#ewdSticky") || a.closest(".sticky") ? "sticky" : "inline"));
+      var device = /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) ? "mobile" : "desktop";
+      track("whatsapp_click", { page: location.pathname, device: device, placement: placement, link_text: (a.textContent || "").trim().slice(0, 60) });
     }, true);
   }
   function availability() {
