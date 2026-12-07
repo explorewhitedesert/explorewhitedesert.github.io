@@ -338,3 +338,10 @@ div.hero img{max-height:46vh;object-fit:cover;object-position:50% 60%}
   form label>input[type=checkbox]{width:22px;height:22px}
 }
 .sticky-cover{opacity:.12!important;pointer-events:none!important}
+
+/* in-copy links: brand treatment, never default blue */
+main a:not([class]),article a:not([class]),section a:not([class]),footer a:not([class]),.trustbar a:not([class]){
+  color:inherit;text-decoration:underline;text-decoration-color:rgba(200,129,31,.55);
+  text-decoration-thickness:1px;text-underline-offset:2px}
+main a:not([class]):hover,article a:not([class]):hover,section a:not([class]):hover,footer a:not([class]):hover,.trustbar a:not([class]):hover{
+  text-decoration-color:currentColor}
