@@ -269,6 +269,7 @@ new IntersectionObserver(function(e){document.body.classList.toggle("ewd-pastcta
    load, and the guest gets a tappable WhatsApp link instead of an automatic open. */
 (function () {
   var F = "https://docs.google.com/forms/d/e/1FAIpQLScr285SvRZLtcLHuscvp8WaDw4MYOe106y1rzm2TlaPdDwBdA/formResponse";
+  var FS = "https://formspree.io/f/xpprwpvl";
   var QK = "ewd_q_v1", pending = 0, buffered = null;
   var realOpen = window.open;
   window.open = function (u, n, f) {
@@ -288,12 +289,31 @@ new IntersectionObserver(function(e){document.body.classList.toggle("ewd-pastcta
     b.append("entry.1466661442", /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) ? "mobile" : "desktop");
     return b.toString();
   }
-  function post(d) {
+  function fsBody(d) {
+    return JSON.stringify({
+      type: String(d.type || ""),
+      date: String(d.date || ""),
+      people: String(d.people || ""),
+      name: String(d.name || ""),
+      page: String(d.page || location.pathname),
+      lang: String(d.lang || document.documentElement.lang || ""),
+      device: /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) ? "mobile" : "desktop",
+      _subject: "Booking request: " + (d.date || "no date") + ", " + (d.people || "?") + " people"
+    });
+  }
+  function postFS(d) {
+    try {
+      return fetch(FS, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: fsBody(d), keepalive: true })
+        .then(function (r) { return !!r && r.ok; }, function () { return false; });
+    } catch (e) { return Promise.resolve(false); }
+  }
+  function postGF(d) {
     try {
       return fetch(F, { method: "POST", mode: "no-cors", headers: { "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8" }, body: body(d), keepalive: true })
         .then(function () { return true; }, function () { return false; });
     } catch (e) { return Promise.resolve(false); }
   }
+  function post(d) { return postFS(d).then(function (ok) { return ok ? true : postGF(d); }); }
   function fallback(url) {
     try {
       var box = document.getElementById("ewd-fallback");
