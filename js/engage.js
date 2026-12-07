@@ -85,8 +85,7 @@
     return "https://wa.me/" + NUM + "?text=" + encodeURIComponent(text);
   }
   function baseMsg() {
-    var p = price();
-    return "Hi Explore White Desert! I'm looking at " + tripName() + (p ? " (" + p + " per person)" : "") + ". ";
+    return "Hi Explore White Desert! I'm looking at " + tripName() + ". ";
   }
   function initSticky() {
     var a = document.querySelector('.sticky a[href*="wa.me/' + NUM + '"]');
@@ -131,7 +130,7 @@
       '<a id="ewdGo" class="btn" rel="noopener" style="flex:1 1 100%;justify-content:center">Check availability on WhatsApp</a>' +
       '<div style="flex:1 1 100%;font-size:.9rem;color:#5a5044;line-height:1.55">' +
         '<span id="ewdPriceLine" style="font-weight:700;color:#2b1c10"></span> ' +
-        'Everything on the trip is in that price: the 4x4 from Cairo and back, your Bedouin guide, the camp, and all meals. You pay after the trip, and you choose the date.' +
+        'The 4x4 from Cairo and back, your Bedouin guide, the camp and all meals are all included. You pay after the trip, and you choose the date.' +
       '</div>' +
       '<div style="flex:1 1 100%;font-size:.9rem;color:#5a5044;line-height:1.55">' +
         'Your guide is from a Bedouin family in Bahariya who has crossed this desert for generations. 5.0 on TripAdvisor, 12 reviews.' +
@@ -147,7 +146,7 @@
     }
     var go = box.querySelector("#ewdGo");
     var pl = box.querySelector("#ewdPriceLine");
-    if (pl) pl.textContent = price() ? price() + " per person." : "The price is on this page.";
+    if (pl) pl.textContent = "Tell us your date and we will send the price and hold the date.";
     function refresh() {
       var d = box.querySelector("#ewdDate").value;
       var p = box.querySelector("#ewdPpl").value;
