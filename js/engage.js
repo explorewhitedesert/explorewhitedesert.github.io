@@ -106,7 +106,7 @@
     return "https://wa.me/" + NUM + "?text=" + encodeURIComponent(text);
   }
   function baseMsg() {
-    return t.hi + " " + t.look + tripName() + ". ";
+    return t.hi + " " + t.look + tripName().replace(/[.!\s]+$/, "") + ". ";
   }
   function initSticky() {
     var a = document.querySelector('.sticky a[href*="wa.me/' + NUM + '"]');
