@@ -285,7 +285,7 @@ new IntersectionObserver(function(e){document.body.classList.toggle("ewd-pastcta
   function lang() { return document.documentElement.lang || ""; }
   function page() { return location.pathname; }
   /* the form has Page / Source / Country / Details columns: everything the guest typed goes in
-     Details, so the name and the WhatsApp number survive the move off Formspree */
+     Details, so the name and the WhatsApp number are kept */
   function details(d) {
     var p = ["booking"];
     if (d.type) p.push("type=" + d.type);
