@@ -4,6 +4,7 @@
    page unload. Also tracks the #waBook form and injects a sticky mobile booking bar on pages that
    lack one.
    v3 (2026-12-04): posts to the rebuilt form 'EWD Website Leads' (responses land in the sheet of the same name).
+   v5 (2026-12-08): every tap also fires GA4 whatsapp_tap with a placement (contact-page, trip-page, header, footer).
    v4 (2026-12-04): the Source column now carries the event type as a fixed value ('wa-click', 'funnel', 'wa-book')
    so funnel steps can never be counted as leads; acquisition and other detail moved into the Details column. */
 (function () {
@@ -45,6 +46,8 @@
 
   function send(link) {
     post('wa-click', new Date().toISOString() + ' | ' + device() + ' | ' + source() + ' | ' + (link.textContent || '').trim().slice(0, 60) + ' | lang=' + (navigator.language || '?'));
+    /* second counter: GA4 whatsapp_tap, placement says which button was used */
+    try { gtag('event','whatsapp_tap',{page:location.pathname,placement:(link.getAttribute('data-placement')||'link'),device:device()}); } catch (e) {}
   }
 
   function sendFunnel(link) {
