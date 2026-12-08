@@ -375,6 +375,7 @@ a:not(.btn):not([class*="ewd-"]):not(.wa-inline):hover{text-decoration-color:cur
 /* PROGRAM HERO: photo reads as a band above the headline, phones and desktop */
 .subhero.photo-band{display:block;background:#140e08}
 .subhero.photo-band img{position:static;inset:auto;display:block;width:100%;height:min(42svh,360px);min-height:300px;object-fit:cover;object-position:var(--ph,50% 50%)}
+.subhero.photo-band picture{display:block;margin:0}
 .subhero.photo-band .hero-video{display:none}
 .subhero.photo-band::after{display:none}
 .subhero.photo-band .hero-inner{padding-top:34px!important;padding-bottom:36px!important}
