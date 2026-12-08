@@ -5,7 +5,7 @@
    lack one.
    v3 (2026-12-04): posts to the rebuilt form 'EWD Website Leads' (responses land in the sheet of the same name).
    v5 (2026-12-08): every tap also fires GA4 whatsapp_tap with a placement (contact-page, trip-page, header, footer, sticky-bar, in-text).
-   v6 (2026-12-08): the placement, not the button label, is what the Details column carries.
+   v6 (2026-12-08): the Details column carries placement=<value> in place of the button label.
    v4 (2026-12-04): the Source column now carries the event type as a fixed value ('wa-click', 'funnel', 'wa-book')
    so funnel steps can never be counted as leads; acquisition and other detail moved into the Details column. */
 (function () {
@@ -55,7 +55,7 @@
 
   function send(link) {
     var place = placement(link);
-    post('wa-click', new Date().toISOString() + ' | ' + device() + ' | ' + source() + ' | ' + place + ' | lang=' + (navigator.language || '?'));
+    post('wa-click', new Date().toISOString() + ' | ' + device() + ' | ' + source() + ' | placement=' + place + ' | lang=' + (navigator.language || '?'));
     /* second counter: GA4 whatsapp_tap, placement says which button was used */
     try { gtag('event','whatsapp_tap',{page:location.pathname,placement:place,device:device()}); } catch (e) {}
   }
