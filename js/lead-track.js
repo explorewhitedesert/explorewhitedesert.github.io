@@ -67,6 +67,8 @@
   /* the booking mini-form opens WhatsApp via window.open: count it too */
   document.addEventListener('submit', function (ev) {
     if (ev.target && ev.target.id === 'waBook') {
+      /* one row per booking: site.js writes the row carrying the guest's name, date and number */
+      try { var at = +sessionStorage.getItem('ewd_book_at') || 0; if (Date.now() - at < 20000) return; } catch (e) {}
       post('wa-book', new Date().toISOString() + ' | ' + device() + ' | ' + source() + ' | waBook form submit | lang=' + (navigator.language || '?'));
     }
   }, true);

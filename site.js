@@ -306,6 +306,8 @@ new IntersectionObserver(function(e){document.body.classList.toggle("ewd-pastcta
       fd.append(F_SOURCE, "wa-book-detail");
       fd.append(F_COUNTRY, "?");
       fd.append(F_DETAILS, details(d));
+      /* tell lead-track.js this booking already has a row, so it does not add a second one */
+      try { sessionStorage.setItem("ewd_book_at", String(Date.now())); } catch (e) {}
       if (navigator.sendBeacon && navigator.sendBeacon(F, fd)) return Promise.resolve(true);
       return fetch(F, { method: "POST", mode: "no-cors", body: fd, keepalive: true })
         .then(function () { return true; }, function () { return false; });
