@@ -34,6 +34,12 @@ if(row)row.innerHTML=d.links.map(function(x){return '<a href="'+x[0]+'">'+x[1]+'
 var btn=q('article .btn');
 if(btn){btn.textContent=d.b;btn.href='https://wa.me/201278220004?text='+encodeURIComponent(d.m);}
 var nav=q('nav .wrap>a'); if(nav)nav.href='/'+k+'/';
+/* the share row site.js appends lands outside the page column and its links run together */
+function fixShare(){var sh=q('.ewd-share');if(!sh)return;
+sh.style.maxWidth='820px';sh.style.margin='26px auto 0';sh.style.padding='0 20px';
+sh.style.display='flex';sh.style.flexWrap='wrap';sh.style.gap='16px';sh.style.alignItems='baseline';
+sh.style.textAlign='left';}
+window.addEventListener('load',function(){fixShare();setTimeout(fixShare,400);setTimeout(fixShare,1200);});
 var nl=q('nav .links');
 if(nl){var a=nl.querySelectorAll('a');
  if(a[0]){a[0].textContent=d.nav[0];a[0].href=d.nav[1];}
