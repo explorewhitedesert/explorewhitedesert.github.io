@@ -181,7 +181,7 @@ function parseDate(v,lg){v=(v||"").trim();if(!v)return "";var m;
  if((m=v.match(/^(\d{1,2})[-\/.](\d{1,2})[-\/.](\d{4})$/)))return DAYFIRST.test(lg)?isoD(+m[3],+m[2],+m[1]):isoD(+m[3],+m[1],+m[2]);
  return "";}
 
-if(hero&&!document.querySelector(".ewd-bar")){
+if(hero&&!document.querySelector(".ewd-bar")&&!document.querySelector('[data-offer="price"]')){
  var inner=hero.querySelector(".hero-inner")||hero;
  var bar=document.createElement("form");bar.className="ewd-bar";bar.setAttribute("novalidate","");
  var opts="";for(var i=1;i<=10;i++){opts+='<option value="'+i+'"'+(i===2?" selected":"")+'>'+i+'</option>';}

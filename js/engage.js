@@ -176,8 +176,7 @@
       '<label style="flex:1 1 100%;font-size:.9rem;color:#5a5044;display:flex;gap:8px;align-items:center;font-weight:600"><input id="ewdUnsure" type="checkbox" style="width:18px;height:18px;accent-color:#1faa55"> ' + t.unsure + '</label>' +
       '<label style="flex:1 1 100%;font-weight:600;font-size:.85rem;color:#5a5044">' + t.name + ' (' + (t.opt||'optional') + ')<input id="ewdName" type="text" autocomplete="name" placeholder="' + t.ph + '" style="' + FS + '"></label>' +'<label style="flex:1 1 100%;font-weight:700;font-size:.9rem">' + ph.l + '<input id="ewdPhone" type="tel" inputmode="tel" autocomplete="tel" value="' + ph.v + '" placeholder="+20 100 123 4567" style="' + FS + '"><em id="ewdPhoneErr" style="display:none;font-style:normal;font-weight:600;color:#b3261e;font-size:.85rem;margin-top:6px">' + ph.e + '</em></label>' +'<a id="ewdGo" class="btn" rel="noopener" style="flex:1 1 100%;justify-content:center">' + t.go + '</a>' +
       '<div style="flex:1 1 100%;font-size:.9rem;color:#5a5044;line-height:1.55">' +
-        '<span id="ewdPriceLine" style="font-weight:700;color:#2b1c10"></span> ' +
-        t2[1] +
+        '<span id="ewdPriceLine" style="font-weight:700;color:#2b1c10"></span>' +
       '</div>' +
       '<div style="flex:1 1 100%;font-size:.9rem;color:#5a5044;line-height:1.55">' +
         t2[2] +
