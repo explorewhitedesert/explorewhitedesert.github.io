@@ -183,12 +183,11 @@
       '</div>';
     if(!document.getElementById("ewd-dcss")){var st=document.createElement("style");st.id="ewd-dcss";st.textContent="#ewdAvail{color:#2b1c10}#ewdAvail #ewdGo{background:#e9943a!important;color:#2a1604!important;box-shadow:none!important;border:0!important;border-radius:12px!important;padding:14px 18px!important;font-weight:700!important;font-size:1rem!important;text-decoration:none!important;display:flex!important;align-items:center!important;justify-content:center!important}#ewdAvail #ewdGo:hover{background:#f0a44f!important;transform:none!important}#ewdAvail .ewd-dwrap{position:relative;display:block}#ewdAvail input[type=date]{padding-right:36px!important}#ewdAvail .ewd-dph{position:absolute;left:12px;top:50%;transform:translateY(-50%);pointer-events:none;font-style:normal;font-weight:400;color:#6f6459;font-size:.95rem}#ewdAvail .ewd-dwrap.filled .ewd-dph{display:none}#ewdAvail .ewd-dwrap:not(.filled):not(:focus-within) input::-webkit-datetime-edit{color:transparent}";document.head.appendChild(st);}
     var h1 = document.querySelector("h1");
-    if (h1 && h1.parentNode) {
-      h1.parentNode.insertBefore(box, h1.nextSibling);
+    var host = (anchor && anchor.parentNode) ? anchor : h1;
+    if (host && host.parentNode) {
+      host.parentNode.insertBefore(box, host.nextSibling);
       box.style.margin = "12px 0 16px";
       if (window.innerWidth < 700) box.style.padding = "12px";
-    } else {
-      anchor.parentNode.insertBefore(box, anchor.nextSibling);
     }
     var go = box.querySelector("#ewdGo");
     var pl = box.querySelector("#ewdPriceLine");
@@ -254,7 +253,32 @@
     refresh();
     track("availability_box_seen", { page: location.pathname });
   }
-  function init() { try { initWaTracking(); initSticky(); availability(); } catch (e) {} }
+
+  /* one obvious WhatsApp step per page: the box button where a box exists,
+     otherwise the hero CTA. Everything else stays, demoted to a text link. */
+  function initPrimaryWa() {
+    var boxBtn = document.getElementById("ewdGo");
+    var primary = boxBtn || document.querySelector(".ewd-bar a[href*='wa.me']") ||
+                  document.querySelector(".cta-row a[href*='wa.me']") ||
+                  document.querySelector("a[href*='wa.me']");
+    if (!primary) return;
+    primary.setAttribute("data-wa-primary", "");
+    var all = document.querySelectorAll("a[href*='wa.me'], #ewdGo");
+    for (var i = 0; i < all.length; i++) {
+      var a = all[i];
+      if (a === primary) continue;
+      if (a.closest && (a.closest(".sticky") || a.closest("#ewdSticky"))) continue;
+      a.classList.remove("btn", "btn-sm", "btn-primary", "pwa");
+      a.classList.add("wa-secondary");
+    }
+    if (!document.getElementById("ewd-wa-css")) {
+      var st = document.createElement("style");
+      st.id = "ewd-wa-css";
+      st.textContent = ".wa-secondary{background:none!important;border:0!important;box-shadow:none!important;color:inherit!important;padding:0!important;margin:0!important;display:inline!important;font-weight:600!important;font-size:.95em!important;line-height:1.5!important;text-decoration:underline!important;text-underline-offset:3px;transform:none!important;min-height:0!important;height:auto!important}.wa-secondary:hover{background:none!important;opacity:.85;transform:none!important}";
+      document.head.appendChild(st);
+    }
+  }
+  function init() { try { initWaTracking(); initSticky(); availability(); initPrimaryWa(); } catch (e) {} }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
   else init();
 })();
