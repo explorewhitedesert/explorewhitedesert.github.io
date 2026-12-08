@@ -240,7 +240,7 @@ body .hero picture img{object-position:76% 50%}
 /* mobile hero: no dead gap, brighter photo, lighter header, floating button after the hero CTA */
 body header.hero::after{background:linear-gradient(180deg,rgba(20,14,8,.22) 0%,rgba(20,14,8,.1) 38%,rgba(20,14,8,.8) 90%)!important}
 @media(max-width:899px){
- body header.hero{min-height:0!important;padding-top:96px!important;padding-bottom:36px!important}
+ body header.hero{min-height:0!important;padding-top:186px!important;padding-bottom:36px!important}
  body header.hero .hero-inner{padding-top:40px!important;padding-bottom:0!important}
  body .brand{gap:8px}
  body .brand-logo{width:34px;height:34px}
@@ -368,8 +368,6 @@ a:not(.btn):not([class*="ewd-"]):not(.wa-inline):hover{text-decoration-color:cur
 .ewd-top a{white-space:nowrap}
 @media(max-width:600px){.ewd-top>span{gap:8px}.ewd-top{padding-left:12px;padding-right:12px}}
 
-/* Phone widths: the fixed nav sits over the hero, so give the headline room under it (all hero pages, all languages) */
 @media (max-width:899px){
-  header.hero .hero-inner{padding-top:86px!important}
   header.subhero .hero-inner{padding-top:150px!important}
 }
