@@ -133,7 +133,7 @@
     document.addEventListener("click", function (e) {
       var a = e.target && e.target.closest ? e.target.closest('a[href*="wa.me"]') : null;
       if (!a) return;
-      var placement = a.closest("#ewdAvail") ? "booking_box" : (a.closest(".ewd-bar") ? "booking_bar" : (a.closest("#ewdSticky") || a.closest(".sticky") ? "sticky" : "inline"));
+      var placement = a.closest("#ewdAvail") ? "booking_box" : (a.closest(".ewd-bar") ? "quick_bar" : (a.closest("#ewdSticky") || a.closest(".sticky") ? "sticky" : (a.closest(".cta-row") ? "hero_cta" : (a.closest(".nav-right") ? "nav_button" : (a.closest("#waBook") ? "booking_form" : "inline")))));
       var device = /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) ? "mobile" : "desktop";
       track("whatsapp_click", { page: location.pathname, device: device, placement: placement, link_text: (a.textContent || "").trim().slice(0, 60) });
     }, true);
