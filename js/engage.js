@@ -1,8 +1,9 @@
-/* EWD engagement: visible time-on-page + pages-per-session -> leads sheet. Free, no cookies. */
+/* EWD engagement: visible time-on-page + pages-per-session -> leads sheet (our own Google Form).
+   2026-12-08: repointed from a second form whose owner we could not name. Free, no cookies. */
 (function () {
   if (/[?&]skipgc/.test(location.search)) return; /* agent QA exclusion */
-  var EP = "https://docs.google.com/forms/d/e/1FAIpQLSfNq0vO6vQ_xnKRbRfdsKi-5nTCpWVfWoUap0wNBNiPXUkz6g/formResponse";
-  var F_PAGE = "entry.1939704440", F_SRC = "entry.1845683284", F_CTY = "entry.1095789539", F_DET = "entry.349734728";
+  var EP = "https://docs.google.com/forms/d/e/1FAIpQLSf-ukbLXpC4UqQMBjHrF0pYpE0o9QTgnPGENGoKSvuEMXvgEA/formResponse";
+  var F_PAGE = "entry.1115922708", F_SRC = "entry.2127690704", F_CTY = "entry.587235531", F_DET = "entry.155425549";
   try {
     var t0 = performance.now(), vis = document.visibilityState === "visible", acc = 0, last = t0;
     function tick() { var n = performance.now(); if (vis) acc += n - last; last = n; }
