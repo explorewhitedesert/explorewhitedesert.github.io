@@ -300,6 +300,7 @@ new IntersectionObserver(function(e){document.body.classList.toggle("ewd-pastcta
       date: String(d.date || ""),
       people: String(d.people || ""),
       name: String(d.name || ""),
+      phone: String(d.phone || ""),
       page: String(d.page || page()),
       lang: String(d.lang || lang()),
       device: device(),
