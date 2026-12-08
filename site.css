@@ -362,3 +362,8 @@ a:not(.btn):not([class*="ewd-"]):not(.wa-inline):hover{text-decoration-color:cur
 .ewd-top a[href^="tel:"]{display:inline-flex;align-items:center;gap:6px;direction:ltr;unicode-bidi:isolate}
 .ewd-top>span:last-child{display:inline-flex;align-items:center;gap:14px}
 .photos{max-width:620px}.photos img{max-height:300px}
+
+/* 2026-12-08: top bar consistency across guide pages (same rules the language home pages carry inline) */
+.ewd-top>span{display:inline-flex;align-items:center;gap:14px;white-space:nowrap}
+.ewd-top a{white-space:nowrap}
+@media(max-width:600px){.ewd-top>span{gap:8px}.ewd-top{padding-left:12px;padding-right:12px}}
