@@ -258,9 +258,20 @@
      otherwise the hero CTA. Everything else stays, demoted to a text link. */
   function initPrimaryWa() {
     var boxBtn = document.getElementById("ewdGo");
-    var primary = boxBtn || document.querySelector(".ewd-bar a[href*='wa.me']") ||
-                  document.querySelector(".cta-row a[href*='wa.me']") ||
-                  document.querySelector("a[href*='wa.me']");
+    function notStrip(a) { return !(a.closest && a.closest(".ewd-top")); }
+    var candidates = [];
+    var all0 = document.querySelectorAll("a[href*='wa.me']");
+    for (var k = 0; k < all0.length; k++) { if (notStrip(all0[k])) candidates.push(all0[k]); }
+    var primary = boxBtn ||
+      (function () {
+        var pick = document.querySelector(".ewd-bar a[href*='wa.me']") ||
+                   document.querySelector(".cta-row a[href*='wa.me']");
+        if (pick) return pick;
+        for (var j = 0; j < candidates.length; j++) {
+          if (candidates[j].classList.contains("btn") || candidates[j].classList.contains("pwa")) return candidates[j];
+        }
+        return candidates[0] || null;
+      })();
     if (!primary) return;
     primary.setAttribute("data-wa-primary", "");
     var all = document.querySelectorAll("a[href*='wa.me'], #ewdGo");
