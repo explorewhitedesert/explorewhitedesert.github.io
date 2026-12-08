@@ -169,12 +169,18 @@
     box.id = "ewdAvail";
     box.style.cssText = "display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:14px 0 18px;padding:14px;background:#fffdf9;border:1px solid rgba(43,28,16,.18);border-radius:14px;max-width:560px";
     var FS = "display:block;width:100%;margin-top:6px;padding:11px 12px;border:1px solid rgba(43,28,16,.25);border-radius:10px;font:inherit;background:#fff";
+var MORE={en:'Add your date and phone (optional)',de:'Datum und Telefonnummer erg\u00e4nzen (optional)',fr:'Ajouter votre date et votre t\u00e9l\u00e9phone (facultatif)',es:'A\u00f1adir fecha y tel\u00e9fono (opcional)',it:'Aggiungi data e telefono (facoltativo)',pt:'Adicionar data e telefone (opcional)',nl:'Datum en telefoon toevoegen (optioneel)',pl:'Dodaj dat\u0119 i telefon (opcjonalnie)',sv:'L\u00e4gg till datum och telefon (valfritt)',da:'Tilf\u00f8j dato og telefon (valgfrit)',cs:'P\u0159idat datum a telefon (nepovinn\u00e9)',ru:'\u0414\u043e\u0431\u0430\u0432\u0438\u0442\u044c \u0434\u0430\u0442\u0443 \u0438 \u0442\u0435\u043b\u0435\u0444\u043e\u043d (\u043d\u0435\u043e\u0431\u044f\u0437\u0430\u0442\u0435\u043b\u044c\u043d\u043e)',ar:'\u0623\u0636\u0641 \u0627\u0644\u062a\u0627\u0631\u064a\u062e \u0648\u0627\u0644\u0647\u0627\u062a\u0641 (\u0627\u062e\u062a\u064a\u0627\u0631\u064a)',tr:'Tarih ve telefon ekle (iste\u011fe ba\u011fl\u0131)',ja:'\u65e5\u4ed8\u3068\u96fb\u8a71\u756a\u53f7\u3092\u8ffd\u52a0\uff08\u4efb\u610f\uff09',ko:'\ub0a0\uc9dc\uc640 \uc804\ud654\ubc88\ud638 \ucd94\uac00 (\uc120\ud0dd)',zh:'\u6dfb\u52a0\u65e5\u671f\u548c\u7535\u8bdd\uff08\u53ef\u9009\uff09'};
+    var more = MORE[L] || MORE.en;
     box.innerHTML =
-      
+      '<label style="flex:0 1 120px;font-weight:700;font-size:.9rem">' + t.ppl + '<select id="ewdPpl" style="' + FS + '"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>' +
+      '<a id="ewdGo" class="btn" rel="noopener" style="flex:1 1 170px;justify-content:center">' + t.go + '</a>' +
+      '<details id="ewdMore" style="flex:1 1 100%;margin:2px 0 0"><summary style="cursor:pointer;font-weight:600;font-size:.9rem;color:#5a5044">' + more + '</summary>' +
+      '<div style="display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-top:10px">' +
       '<label id="ewdDateWrap" style="flex:1 1 140px;font-weight:700;font-size:.9rem">' + t.ws + '<span class="ewd-dwrap"><input id="ewdDate" type="date" style="' + FS + '"><em class="ewd-dph">' + t.dp + '</em></span></label>' +
-      '<label style="flex:0 1 110px;font-weight:700;font-size:.9rem">' + t.ppl + '<select id="ewdPpl" style="' + FS + '"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>' +
       '<label style="flex:1 1 100%;font-size:.9rem;color:#5a5044;display:flex;gap:8px;align-items:center;font-weight:600"><input id="ewdUnsure" type="checkbox" style="width:18px;height:18px;accent-color:#1faa55"> ' + t.unsure + '</label>' +
-      '<label style="flex:1 1 100%;font-weight:600;font-size:.85rem;color:#5a5044">' + t.name + ' (' + (t.opt||'optional') + ')<input id="ewdName" type="text" autocomplete="name" placeholder="' + t.ph + '" style="' + FS + '"></label>' +'<label style="flex:1 1 100%;font-weight:700;font-size:.9rem">' + ph.l + '<input id="ewdPhone" type="tel" inputmode="tel" autocomplete="tel" value="' + ph.v + '" placeholder="+20 100 123 4567" style="' + FS + '"><em id="ewdPhoneErr" style="display:none;font-style:normal;font-weight:600;color:#b3261e;font-size:.85rem;margin-top:6px">' + ph.e + '</em></label>' +'<a id="ewdGo" class="btn" rel="noopener" style="flex:1 1 100%;justify-content:center">' + t.go + '</a>' +
+      '<label style="flex:1 1 100%;font-weight:600;font-size:.85rem;color:#5a5044">' + t.name + ' (' + (t.opt||'optional') + ')<input id="ewdName" type="text" autocomplete="name" placeholder="' + t.ph + '" style="' + FS + '"></label>' +
+      '<label style="flex:1 1 100%;font-weight:600;font-size:.85rem;color:#5a5044">' + ph.l + '<input id="ewdPhone" type="tel" inputmode="tel" autocomplete="tel" value="' + ph.v + '" placeholder="+20 100 123 4567" style="' + FS + '"><em id="ewdPhoneErr" style="display:none;font-style:normal;font-weight:600;color:#b3261e;font-size:.85rem;margin-top:6px">' + ph.e + '</em></label>' +
+      '</div></details>' +
       '<div style="flex:1 1 100%;font-size:.9rem;color:#5a5044;line-height:1.55">' +
         '<span id="ewdPriceLine" style="font-weight:700;color:#2b1c10"></span>' +
       '</div>' +
@@ -204,7 +210,7 @@
       box.querySelector("#ewdDate").disabled = flex;
       var dd = d;
       if (/^\d{4}-\d{2}-\d{2}$/.test(d)) { try { dd = new Date(d + "T12:00:00").toLocaleDateString(L, { day: "numeric", month: "long", year: "numeric" }); } catch (e) {} }
-      var bits=[];if(n)bits.push(t.name+": "+n);if(flex)bits.push(t.date+": "+t.flex);else if(dd)bits.push(t.date+": "+dd);bits.push(t.ppl+": "+p);var msg = baseMsg().replace(/[.\s]+$/, "");
+      var phv=(box.querySelector("#ewdPhone")&&box.querySelector("#ewdPhone").value||"").replace(/[^\d+]/g,"");var bits=[];if(n)bits.push(t.name+": "+n);if(/^\+\d{7,15}$/.test(phv))bits.push("WhatsApp: "+phv);if(flex)bits.push(t.date+": "+t.flex);else if(dd)bits.push(t.date+": "+dd);bits.push(t.ppl+": "+p);var msg = baseMsg().replace(/[.\s]+$/, "");
       go.href = link(msg + (bits.length ? ". " + bits.join(". ") : "") + ". " + (P95 ? PTXT + ". " : "") + ((dd||flex) ? t.avail : ""));
     }
     var _usedOnce=false;
@@ -222,13 +228,6 @@
     box.querySelector("#ewdGo").addEventListener("click", function (ev) {
       var phEl = box.querySelector("#ewdPhone"), phErr = box.querySelector("#ewdPhoneErr");
       var pv = (phEl && phEl.value || "").replace(/[^\d+]/g, "");
-      if (!/^\+\d{7,15}$/.test(pv)) {
-        ev.preventDefault();
-        if (phErr) phErr.style.display = "block";
-        if (phEl) { phEl.focus(); try { phEl.scrollIntoView({block:"center"}); } catch (e) {} }
-        track("availability_blocked", { page: location.pathname, reason: "no_phone" });
-        return;
-      }
       if (phErr) phErr.style.display = "none";
       var payload = {type:"availability box",date:box.querySelector("#ewdDate").value,people:box.querySelector("#ewdPpl").value,name:box.querySelector("#ewdName").value,phone:pv,page:location.pathname,lang:L};
       if (window.ewdLogRequest && !_goBusy && go && go.href && /^https?:/.test(go.href)) {
