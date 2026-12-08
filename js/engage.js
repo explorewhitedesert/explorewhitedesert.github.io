@@ -139,9 +139,29 @@
     }, true);
   }
   var T2 = {"en": ["Tell us your date and we will send the price and hold the date.", "The 4x4 from Cairo and back, your Bedouin guide, the camp and all meals are all included. You pay after the trip, and you choose the date.", "Your guide is from a Bedouin family in Bahariya who has crossed this desert for generations. 5.0 on TripAdvisor, 12 reviews."], "de": ["Sag uns dein Datum, wir schicken den Preis und halten den Termin frei.", "Der 4x4 von Kairo und zurueck, dein Beduinen-Guide, das Camp und alle Mahlzeiten sind inklusive. Du zahlst nach der Tour, und du waehlst das Datum.", "Dein Guide stammt aus einer Beduinenfamilie in Bahariya, die diese Wueste seit Generationen durchquert. 5,0 auf TripAdvisor, 12 Bewertungen."], "fr": ["Donnez-nous votre date : nous vous envoyons le prix et bloquons la date.", "Le 4x4 depuis Le Caire et retour, votre guide bedouin, le camp et tous les repas sont inclus. Vous payez apres le voyage, et vous choisissez la date.", "Votre guide vient d'une famille bedouine de Bahariya qui traverse ce desert depuis des generations. 5,0 sur TripAdvisor, 12 avis."], "es": ["Dinos tu fecha y te enviamos el precio y te guardamos el dia.", "El 4x4 desde El Cairo y vuelta, tu guia beduino, el campamento y todas las comidas estan incluidos. Pagas despues del viaje y tu eliges la fecha.", "Tu guia es de una familia beduina de Bahariya que ha cruzado este desierto durante generaciones. 5,0 en TripAdvisor, 12 opiniones."], "it": ["Dicci la data: ti mandiamo il prezzo e ti teniamo il posto.", "Il 4x4 da Il Cairo e ritorno, la tua guida beduina, il campo e tutti i pasti sono inclusi. Paghi dopo il viaggio e scegli tu la data.", "La tua guida viene da una famiglia beduina di Bahariya che attraversa questo deserto da generazioni. 5,0 su TripAdvisor, 12 recensioni."], "pt": ["Diga a sua data: enviamos o preco e reservamos o dia.", "O 4x4 do Cairo e volta, o seu guia beduino, o acampamento e todas as refeicoes estao incluidos. Paga depois da viagem e e voce que escolhe a data.", "O seu guia e de uma familia beduina de Bahariya que atravessa este deserto ha geracoes. 5,0 no TripAdvisor, 12 avaliacoes."], "nl": ["Geef je datum door: wij sturen de prijs en houden de dag vrij.", "De 4x4 van Cairo en terug, je Bedoeienen-gids, het kamp en alle maaltijden zijn inbegrepen. Je betaalt na de reis en jij kiest de datum.", "Je gids komt uit een Bedoeienenfamilie in Bahariya die deze woestijn al generaties doorkruist. 5,0 op TripAdvisor, 12 reviews."], "pl": ["Podaj date: wyslemy cene i zarezerwujemy termin.", "4x4 z Kairu i z powrotem, beduinski przewodnik, oboz i wszystkie posilki sa w cenie. Placisz po wyjezdzie, a date wybierasz ty.", "Twoj przewodnik pochodzi z beduinskiej rodziny w Bahariya, ktora przemierza te pustynie od pokolen. 5,0 w TripAdvisor, 12 opinii."], "sv": ["Ge oss ditt datum: vi skickar priset och haller dagen.", "4x4 fran Kairo och tillbaka, din beduingguide, lagret och alla maltider ingar. Du betalar efter resan och du valjer datumet.", "Din guide kommer fran en beduinfamilj i Bahariya som har korsat den har oknen i generationer. 5,0 pa TripAdvisor, 12 omdomen."], "da": ["Giv os din dato: vi sender prisen og holder dagen.", "4x4 fra Kairo og retur, din beduin-guide, lejren og alle maltider er inkluderet. Du betaler efter turen, og du valger datoen.", "Din guide kommer fra en beduinfamilie i Bahariya, som har krydset denne orken i generationer. 5,0 pa TripAdvisor, 12 anmeldelser."], "cs": ["Napis nam datum: posleme cenu a termin podrzime.", "4x4 z Kahiry a zpet, vas beduinsky pruvodce, tabor a vsechna jidla jsou v cene. Platite po vyletu a datum si vybirate vy.", "Vas pruvodce pochazi z beduinske rodiny v Bahariji, ktera tuto poust prechazi po generace. 5,0 na TripAdvisoru, 12 recenzi."], "ru": ["Напишите нам дату: мы пришлём цену и придержим день.", "Внедорожник 4x4 из Каира и обратно, ваш бедуинский гид, лагерь и все приёмы пищи включены. Вы платите после поездки, и дату выбираете вы.", "Ваш гид из бедуинской семьи в Бахарии, которая пересекает эту пустыню из поколения в поколение. 5,0 на TripAdvisor, 12 отзывов."], "ar": ["أرسل لنا تاريخك وسنرسل السعر ونحفظ لك اليوم.", "السيارة الدفع الرباعي من القاهرة والعودة، والمرشد البدوي، والمخيم وكل الوجبات مشمولة. تدفع بعد الرحلة، وأنت تختار التاريخ.", "مرشدك من عائلة بدوية في الواحات البحرية تعبر هذه الصحراء منذ أجيال. 5.0 على Tripadvisor، 12 تقييمًا."], "tr": ["Tarihini yaz, fiyati gonderelim ve gunu senin icin tutalim.", "Kahire'den gidis-donus 4x4, Bedevi rehberin, kamp ve tum yemekler dahil. Odemeyi geziden sonra yapiyorsun ve tarihi sen seciyorsun.", "Rehberin, bu colu nesillerdir gecen Bahariye'deki bir Bedevi ailesinden. TripAdvisor'da 5,0, 12 yorum."], "ja": ["ご希望の日付をお知らせください。料金をお送りし、その日を押さえます。", "カイロからの往復4WD、ベドウィンガイド、キャンプ、食事はすべて含まれています。お支払いはツアー後、日付はご自身で選べます。", "ガイドはバハリヤのベドウィン一家の出身で、何世代にもわたりこの砂漠を案内してきました。TripAdvisor 5.0、12件のレビュー。"], "ko": ["희망 날짜를 알려주시면 가격을 보내고 그 날짜를 잡아둡니다.", "카이로 왕복 4WD, 베두인 가이드, 캠프, 모든 식사가 포함됩니다. 결제는 여행 후에 하시고, 날짜는 직접 고르십니다.", "가이드는 바하리야 베두인 가문 출신으로, 여러 세대에 걸쳐 이 사막을 안내해 왔습니다. TripAdvisor 5.0, 리뷰 12개."], "zh": ["告诉我们您的日期，我们会发送价格并为您留位。", "开罗往返的四驱车、贝都因向导、营地和全部餐食都包含在内。行程结束后付款，日期由您选择。", "您的向导来自巴哈里亚的贝都因家族，世代穿越这片沙漠。TripAdvisor 评分 5.0，12 条评价。"]};
+  var PH = {
+    en: {l:"Your WhatsApp number (with country code)", v:"", e:"Add your WhatsApp number with the country code so we can reply."},
+    de: {l:"Ihre WhatsApp-Nummer (mit Ländervorwahl)", v:"+49 ", e:"Bitte tragen Sie Ihre WhatsApp-Nummer mit Ländervorwahl ein, damit wir antworten können."},
+    fr: {l:"Votre numéro WhatsApp (avec indicatif)", v:"+33 ", e:"Merci d'indiquer votre numéro WhatsApp avec l'indicatif, pour que nous puissions répondre."},
+    es: {l:"Su número de WhatsApp (con prefijo)", v:"+34 ", e:"Indique su número de WhatsApp con el prefijo del país para que podamos responder."},
+    it: {l:"Il suo numero WhatsApp (con prefisso)", v:"+39 ", e:"Inserisca il suo numero WhatsApp con il prefisso internazionale, così possiamo rispondere."},
+    pt: {l:"O seu número de WhatsApp (com indicativo)", v:"+351 ", e:"Indique o seu número de WhatsApp com o indicativo do país, para podermos responder."},
+    nl: {l:"Uw WhatsApp-nummer (met landcode)", v:"+31 ", e:"Vul uw WhatsApp-nummer met landcode in, zodat we kunnen antwoorden."},
+    pl: {l:"Twój numer WhatsApp (z kierunkowym)", v:"+48 ", e:"Podaj numer WhatsApp z numerem kierunkowym kraju, żebyśmy mogli odpowiedzieć."},
+    sv: {l:"Ditt WhatsApp-nummer (med landskod)", v:"+46 ", e:"Ange ditt WhatsApp-nummer med landskod så att vi kan svara."},
+    da: {l:"Dit WhatsApp-nummer (med landekode)", v:"+45 ", e:"Skriv dit WhatsApp-nummer med landekode, så vi kan svare."},
+    cs: {l:"Vaše číslo WhatsApp (s předvolbou)", v:"+420 ", e:"Uveďte své číslo WhatsApp s mezinárodní předvolbou, abychom mohli odpovědět."},
+    ru: {l:"Ваш номер WhatsApp (с кодом страны)", v:"+7 ", e:"Укажите номер WhatsApp с кодом страны, чтобы мы могли ответить."},
+    ar: {l:"رقم واتساب الخاص بك (مع رمز الدولة)", v:"", e:"أضف رقم واتساب مع رمز الدولة حتى نتمكن من الرد."},
+    tr: {l:"WhatsApp numaranız (ülke koduyla)", v:"+90 ", e:"Yanıt verebilmemiz için WhatsApp numaranızı ülke koduyla yazın."},
+    ja: {l:"WhatsAppの電話番号（国番号つき）", v:"+81 ", e:"返信できるよう、国番号つきのWhatsApp番号をご記入ください。"},
+    ko: {l:"WhatsApp 전화번호 (국가번호 포함)", v:"+82 ", e:"답변드릴 수 있도록 국가번호를 포함한 WhatsApp 번호를 적어 주세요."},
+    zh: {l:"您的 WhatsApp 号码（含国家代码）", v:"+86 ", e:"请填写含国家代码的 WhatsApp 号码，以便我们回复。"}
+  };
   function availability() {
     if (document.getElementById("ewdAvail")) return;
     var t2 = T2[L] || T2.en;
+    var ph = PH[L] || PH.en;
     var anchor = document.querySelector('[data-offer="price"]');
     if (!anchor || !anchor.parentNode) return;
     var box = document.createElement("div");
@@ -153,7 +173,7 @@
       '<label id="ewdDateWrap" style="flex:1 1 140px;font-weight:700;font-size:.9rem">' + t.ws + '<span class="ewd-dwrap"><input id="ewdDate" type="date" style="' + FS + '"><em class="ewd-dph">' + t.dp + '</em></span></label>' +
       '<label style="flex:0 1 110px;font-weight:700;font-size:.9rem">' + t.ppl + '<select id="ewdPpl" style="' + FS + '"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>' +
       '<label style="flex:1 1 100%;font-size:.9rem;color:#5a5044;display:flex;gap:8px;align-items:center;font-weight:600"><input id="ewdUnsure" type="checkbox" style="width:18px;height:18px;accent-color:#1faa55"> ' + t.unsure + '</label>' +
-      '<label style="flex:1 1 100%;font-weight:600;font-size:.85rem;color:#5a5044">' + t.name + ' (' + (t.opt||'optional') + ')<input id="ewdName" type="text" autocomplete="name" placeholder="' + t.ph + '" style="' + FS + '"></label>' +'<a id="ewdGo" class="btn" rel="noopener" style="flex:1 1 100%;justify-content:center">' + t.go + '</a>' +
+      '<label style="flex:1 1 100%;font-weight:600;font-size:.85rem;color:#5a5044">' + t.name + ' (' + (t.opt||'optional') + ')<input id="ewdName" type="text" autocomplete="name" placeholder="' + t.ph + '" style="' + FS + '"></label>' +'<label style="flex:1 1 100%;font-weight:700;font-size:.9rem">' + ph.l + '<input id="ewdPhone" type="tel" inputmode="tel" autocomplete="tel" value="' + ph.v + '" placeholder="+20 100 123 4567" style="' + FS + '"><em id="ewdPhoneErr" style="display:none;font-style:normal;font-weight:600;color:#b3261e;font-size:.85rem;margin-top:6px">' + ph.e + '</em></label>' +'<a id="ewdGo" class="btn" rel="noopener" style="flex:1 1 100%;justify-content:center">' + t.go + '</a>' +
       '<div style="flex:1 1 100%;font-size:.9rem;color:#5a5044;line-height:1.55">' +
         '<span id="ewdPriceLine" style="font-weight:700;color:#2b1c10"></span> ' +
         t2[1] +
@@ -201,7 +221,17 @@
     box.querySelector("#ewdPpl").addEventListener("change", function () { refresh(); track("availability_box_used", { page: location.pathname, field: "people", people: this.value }); });
     var _goBusy = false;
     box.querySelector("#ewdGo").addEventListener("click", function (ev) {
-      var payload = {type:"availability box",date:box.querySelector("#ewdDate").value,people:box.querySelector("#ewdPpl").value,name:box.querySelector("#ewdName").value,page:location.pathname,lang:L};
+      var phEl = box.querySelector("#ewdPhone"), phErr = box.querySelector("#ewdPhoneErr");
+      var pv = (phEl && phEl.value || "").replace(/[^\d+]/g, "");
+      if (!/^\+\d{7,15}$/.test(pv)) {
+        ev.preventDefault();
+        if (phErr) phErr.style.display = "block";
+        if (phEl) { phEl.focus(); try { phEl.scrollIntoView({block:"center"}); } catch (e) {} }
+        track("availability_blocked", { page: location.pathname, reason: "no_phone" });
+        return;
+      }
+      if (phErr) phErr.style.display = "none";
+      var payload = {type:"availability box",date:box.querySelector("#ewdDate").value,people:box.querySelector("#ewdPpl").value,name:box.querySelector("#ewdName").value,phone:pv,page:location.pathname,lang:L};
       if (window.ewdLogRequest && !_goBusy && go && go.href && /^https?:/.test(go.href)) {
         ev.preventDefault();
         _goBusy = true;
