@@ -183,7 +183,7 @@
       '</div>';
     if(!document.getElementById("ewd-dcss")){var st=document.createElement("style");st.id="ewd-dcss";st.textContent="#ewdAvail{color:#2b1c10}#ewdAvail #ewdGo{background:#e9943a!important;color:#2a1604!important;box-shadow:none!important;border:0!important;border-radius:12px!important;padding:14px 18px!important;font-weight:700!important;font-size:1rem!important;text-decoration:none!important;display:flex!important;align-items:center!important;justify-content:center!important}#ewdAvail #ewdGo:hover{background:#f0a44f!important;transform:none!important}#ewdAvail .ewd-dwrap{position:relative;display:block}#ewdAvail input[type=date]{padding-right:36px!important}#ewdAvail .ewd-dph{position:absolute;left:12px;top:50%;transform:translateY(-50%);pointer-events:none;font-style:normal;font-weight:400;color:#6f6459;font-size:.95rem}#ewdAvail .ewd-dwrap.filled .ewd-dph{display:none}#ewdAvail .ewd-dwrap:not(.filled):not(:focus-within) input::-webkit-datetime-edit{color:transparent}";document.head.appendChild(st);}
     var h1 = document.querySelector("h1");
-    var host = (anchor && anchor.parentNode) ? anchor : h1;
+    var host = (h1 && h1.parentNode) ? h1 : anchor;
     if (host && host.parentNode) {
       host.parentNode.insertBefore(box, host.nextSibling);
       box.style.margin = "12px 0 16px";
