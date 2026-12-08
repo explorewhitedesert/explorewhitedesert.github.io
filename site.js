@@ -262,15 +262,16 @@ new IntersectionObserver(function(e){document.body.classList.toggle("ewd-pastcta
 (function(){var h=document.querySelector("header.hero h1,.hero h1");if(!h||h.querySelector(".ewd-acc"))return;var br=h.querySelector("br");if(!br)return;var sp=document.createElement("span");sp.className="ewd-acc";var n=br.nextSibling,nodes=[];while(n){nodes.push(n);n=n.nextSibling;}if(!nodes.length)return;nodes.forEach(function(x){sp.appendChild(x);});h.appendChild(sp);})();
 (function(){var h=document.querySelector(".subhero h1");if(!h||h.querySelector(".ewd-acc")||h.querySelector("br"))return;var t=h.textContent.trim().split(/\s+/);if(t.length<2)return;var last=t.pop();var node=h.lastChild;while(node&&node.nodeType===3&&!node.textContent.trim()){node=node.previousSibling;}if(!node||node.nodeType!==3)return;var m=node.textContent.match(/^(.*[\s])(\S+\s*)$/);if(!m)return;node.textContent=m[1];var sp=document.createElement("span");sp.className="ewd-acc";sp.textContent=m[2];h.insertBefore(sp,node.nextSibling);})();
 
-/* booking request log -> Formspree, fired in the background so the guest never waits.
+/* booking request log -> our own Google Form ('EWD Website Leads', in the site's own Google
+   account), fired in the background so the guest never waits.
    WhatsApp opens the moment the button is tapped, with the date and party size already in
    the message. The record post runs alongside it and never blocks or delays the open.
-   If the record fails it is queued in localStorage and re-sent on a later page load.
-   The Google Form is only used when WhatsApp itself cannot open, so a request is still
-   recorded when a browser blocks the popup. */
+   If the record cannot be sent it is queued in localStorage and re-sent on a later page load.
+   (2026-12-08: moved off the old third-party form service to this form, because nobody could
+   prove who owns that account.) */
 (function () {
-  var F = "https://docs.google.com/forms/d/e/1FAIpQLScr285SvRZLtcLHuscvp8WaDw4MYOe106y1rzm2TlaPdDwBdA/formResponse";
-  var FS = "https://formspree.io/f/xpprwpvl";
+  var F = "https://docs.google.com/forms/d/e/1FAIpQLSf-ukbLXpC4UqQMBjHrF0pYpE0o9QTgnPGENGoKSvuEMXvgEA/formResponse";
+  var F_PAGE = "entry.1115922708", F_SOURCE = "entry.2127690704", F_COUNTRY = "entry.587235531", F_DETAILS = "entry.155425549";
   var QK = "ewd_q_v1", last = null;
   var realOpen = window.open;
   window.open = function (u, n, f) {
@@ -283,39 +284,30 @@ new IntersectionObserver(function(e){document.body.classList.toggle("ewd-pastcta
   function device() { return /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) ? "mobile" : "desktop"; }
   function lang() { return document.documentElement.lang || ""; }
   function page() { return location.pathname; }
-  function body(d) {
-    var b = new URLSearchParams();
-    b.append("entry.1707130002", String(d.type || ""));
-    b.append("entry.511997336", String(d.date || ""));
-    b.append("entry.995732907", String(d.people || ""));
-    b.append("entry.555248337", String(d.name || ""));
-    b.append("entry.2060609980", String(d.page || page()));
-    b.append("entry.2126415358", String(d.lang || lang()));
-    b.append("entry.1466661442", device());
-    return b.toString();
+  /* the form has Page / Source / Country / Details columns: everything the guest typed goes in
+     Details, so the name and the WhatsApp number survive the move off Formspree */
+  function details(d) {
+    var p = ["booking"];
+    if (d.type) p.push("type=" + d.type);
+    if (d.date) p.push("date=" + d.date);
+    if (d.people) p.push("people=" + d.people);
+    if (d.name) p.push("name=" + d.name);
+    if (d.phone) p.push("phone=" + d.phone);
+    p.push("page=" + (d.page || page()));
+    p.push("lang=" + (d.lang || lang()));
+    p.push("device=" + device());
+    p.push("at=" + new Date().toISOString());
+    return p.join(" | ");
   }
-  function fsBody(d) {
-    return JSON.stringify({
-      type: String(d.type || ""),
-      date: String(d.date || ""),
-      people: String(d.people || ""),
-      name: String(d.name || ""),
-      phone: String(d.phone || ""),
-      page: String(d.page || page()),
-      lang: String(d.lang || lang()),
-      device: device(),
-      _subject: "Booking request: " + (d.date || "no date") + ", " + (d.people || "?") + " people"
-    });
-  }
-  function postFS(d) {
+  function post(d) {
     try {
-      return fetch(FS, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: fsBody(d), keepalive: true })
-        .then(function (r) { return !!r && r.ok; }, function () { return false; });
-    } catch (e) { return Promise.resolve(false); }
-  }
-  function postGF(d) {
-    try {
-      return fetch(F, { method: "POST", mode: "no-cors", headers: { "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8" }, body: body(d), keepalive: true })
+      var fd = new FormData();
+      fd.append(F_PAGE, String(d.page || page()));
+      fd.append(F_SOURCE, "wa-book-detail");
+      fd.append(F_COUNTRY, "?");
+      fd.append(F_DETAILS, details(d));
+      if (navigator.sendBeacon && navigator.sendBeacon(F, fd)) return Promise.resolve(true);
+      return fetch(F, { method: "POST", mode: "no-cors", body: fd, keepalive: true })
         .then(function () { return true; }, function () { return false; });
     } catch (e) { return Promise.resolve(false); }
   }
@@ -332,7 +324,7 @@ new IntersectionObserver(function(e){document.body.classList.toggle("ewd-pastcta
     } catch (e) {}
   }
   function whatsappBlocked(url) {
-    if (last) { try { postGF(last); } catch (e) {} }
+    if (last) { try { post(last); } catch (e) {} }
     fallback(url);
   }
   function flush() {
@@ -343,12 +335,12 @@ new IntersectionObserver(function(e){document.body.classList.toggle("ewd-pastcta
     (function next() {
       if (i >= q.length) { if (again.length) writeQ(again); return; }
       var d = q[i++];
-      postFS(d).then(function (ok) { if (!ok) again.push(d); next(); });
+      post(d).then(function (ok) { if (!ok) again.push(d); next(); });
     })();
   }
   window.ewdLogRequest = function (d, cb) {
     last = d;
-    var p = postFS(d).then(function (ok) {
+    var p = post(d).then(function (ok) {
       if (!ok) { var q = readQ(); q.push(d); writeQ(q); }
       return ok;
     });
