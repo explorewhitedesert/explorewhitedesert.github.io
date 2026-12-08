@@ -380,5 +380,5 @@ a:not(.btn):not([class*="ewd-"]):not(.wa-inline):hover{text-decoration-color:cur
 .subhero.photo-band::after{display:none}
 .subhero.photo-band .hero-inner{padding-top:34px!important;padding-bottom:36px!important}
 @media (min-width:761px){
-.subhero.photo-band img{height:min(46svh,500px);min-height:380px}
+.subhero.photo-band img{height:min(60svh,620px);min-height:460px}
 }
