@@ -93,7 +93,7 @@
       var pick = document.querySelector('a.btn[href*="wa.me/201278220004"][href*="text="]')
         || document.querySelector('a[href*="wa.me/201278220004"][href*="text="]')
         || document.querySelector('a[href*="wa.me/201278220004"]');
-      var href = pick ? pick.getAttribute('href') : 'https://wa.me/201278220004';
+      var href = pick ? pick.getAttribute('href') : 'https://wa.me/201278220004?text=' + encodeURIComponent("Hi, I'd like to ask about a White Desert trip from Cairo.");
       var label = 'Book on WhatsApp';
       if (pick && /btn/.test(pick.className)) {
         var t = (pick.textContent || '').trim();
