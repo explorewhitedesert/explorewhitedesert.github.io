@@ -26,6 +26,8 @@ p{line-height:1.65}
 footer{padding:clamp(44px,6vw,72px) 0 clamp(56px,9vw,96px)}
 footer .footnav{font-size:.95rem;gap:18px 22px}
 
-/* 2026-12-09: let the top strip wrap instead of clipping or widening the page on narrow phones */
+/* 2026-12-09: keep the top strip inside its own bar at every width. It was wrapping to a second row
+   and painting 58px of the contact link over the page content below the fixed 44px bar. */
 .ewd-top,.ewd-top>span,.wa-secondary{max-width:100%;min-width:0}
-@media(max-width:560px){.ewd-top{flex-wrap:wrap;row-gap:4px}.ewd-top>span{white-space:normal}.ewd-top a{white-space:normal}}
+@media(max-width:560px){.ewd-top{flex-wrap:nowrap;gap:6px;padding-left:8px;padding-right:8px;font-size:11px;overflow:hidden}.ewd-top>span:last-child{gap:6px}.ewd-top a[href^="tel:"]{margin-inline-end:6px!important}}
+@media(max-width:379px){.ewd-top{font-size:10px}.ewd-top a[href^="tel:"]{display:none}}
