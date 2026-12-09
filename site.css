@@ -458,9 +458,10 @@ p{
 .btn:hover{
   transform:translateY(-1px) !important;
 }
-/* .pg-head top padding intentionally NOT overridden: the pages' own value (120px) clears the fixed nav;
-   forcing a smaller floor pushed the eyebrow under the bar at 390. Bottom padding only. */
+/* Content clears the fixed header. Measured header height: 113px at 1920, 114px at 390 on /pl/kontakt/
+   and /contact/, so 114 + 24 = 138px leaves a 24px gap at both widths and never tucks the eyebrow under the bar. */
 .pg-head{
+  padding-top:138px !important;
   padding-bottom:clamp(18px,2.5vw,32px) !important;
 }
 .pg-head h1{
