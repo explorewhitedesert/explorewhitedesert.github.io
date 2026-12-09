@@ -466,6 +466,7 @@
       <label class="full">اسمك (اختياري)<input type="text" name="name" autocomplete="name" placeholder="الاسم"></label>
       <label class="full">من أين نستقبلك في القاهرة (اختياري)<input type="text" name="pickup" placeholder="الفندق أو العنوان"></label>
       <label class="check full"><input type="checkbox" name="unsure"> لم أحدد التاريخ بعد</label>
+      <label class="full days" hidden><span>تاريخك</span><input type="text" name="days" placeholder="e.g. 12-14 March"></label>
       <div class="full">
         <button type="submit" class="btn btn-wa">اعرف التاريخ والسعر على واتساب</button>
         <p class="promise-line">نرد على واتساب في غضون 10 دقائق، على مدار 24 ساعة.</p>
@@ -583,13 +584,15 @@
       e.preventDefault();
       var d=f.date.value||'',p=f.people.value||'2',nm=(f.name.value||'').trim(),pk=(f.pickup.value||'').trim();
       var t="Hi Explore White Desert! أرغب في حجز رحلة سفاري في الصحراء البيضاء من القاهرة.";
-      if(f.unsure.checked){t+="\nDate: not sure yet, these are the days I'm looking at:";}
+      if(f.unsure.checked){var dy=f.days?(f.days.value||'').trim():'';t+="\nDate: not sure yet"+(dy?", these are the days I'm looking at: "+dy:"");}
       else if(d){t+="\nDate: "+d;}
-      t+="\nPeople: "+p;
+      else {t+="\nDate: not set yet";}
+      if(!p||+p<1){p='1';}if(f.people){f.people.value=p;}t+="\nPeople: "+p;
       if(nm){t+="\nName: "+nm;}
       if(pk){t+="\nPickup in Cairo: "+pk;}
       window.location.href='https://wa.me/201278220004?text='+encodeURIComponent(t);
     });
+    if(f.unsure&&f.days){var dg=f.days.parentNode;var tg=function(){dg.hidden=!f.unsure.checked;};f.unsure.addEventListener('change',tg);tg();}
     f.addEventListener('focusin',function(){var sb=document.getElementById('stickyBar');if(sb){sb.classList.add('quiet')}});
     f.addEventListener('focusout',function(){setTimeout(function(){if(!f.contains(document.activeElement)){var sb=document.getElementById('stickyBar');if(sb){sb.classList.remove('quiet')}}},140)});
   }

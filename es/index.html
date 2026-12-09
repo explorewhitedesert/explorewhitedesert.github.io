@@ -466,6 +466,7 @@
       <label class="full">Tu nombre (opcional)<input type="text" name="name" autocomplete="name" placeholder="Nombre"></label>
       <label class="full">Dónde te recogemos en El Cairo (opcional)<input type="text" name="pickup" placeholder="Hotel o dirección"></label>
       <label class="check full"><input type="checkbox" name="unsure"> Todavía no sé la fecha</label>
+      <label class="full days" hidden><span>Tu fecha</span><input type="text" name="days" placeholder="e.g. 12-14 March"></label>
       <div class="full">
         <button type="submit" class="btn btn-wa">Recibir mi fecha y precio por WhatsApp</button>
         <p class="promise-line">Respondemos por WhatsApp en 10 minutos, 24 horas al día.</p>
@@ -583,13 +584,15 @@
       e.preventDefault();
       var d=f.date.value||'',p=f.people.value||'2',nm=(f.name.value||'').trim(),pk=(f.pickup.value||'').trim();
       var t="Hi Explore White Desert! Quiero reservar un safari por el Desierto Blanco desde El Cairo.";
-      if(f.unsure.checked){t+="\nDate: not sure yet, these are the days I'm looking at:";}
+      if(f.unsure.checked){var dy=f.days?(f.days.value||'').trim():'';t+="\nDate: not sure yet"+(dy?", these are the days I'm looking at: "+dy:"");}
       else if(d){t+="\nDate: "+d;}
-      t+="\nPeople: "+p;
+      else {t+="\nDate: not set yet";}
+      if(!p||+p<1){p='1';}if(f.people){f.people.value=p;}t+="\nPeople: "+p;
       if(nm){t+="\nName: "+nm;}
       if(pk){t+="\nPickup in Cairo: "+pk;}
       window.location.href='https://wa.me/201278220004?text='+encodeURIComponent(t);
     });
+    if(f.unsure&&f.days){var dg=f.days.parentNode;var tg=function(){dg.hidden=!f.unsure.checked;};f.unsure.addEventListener('change',tg);tg();}
     f.addEventListener('focusin',function(){var sb=document.getElementById('stickyBar');if(sb){sb.classList.add('quiet')}});
     f.addEventListener('focusout',function(){setTimeout(function(){if(!f.contains(document.activeElement)){var sb=document.getElementById('stickyBar');if(sb){sb.classList.remove('quiet')}}},140)});
   }

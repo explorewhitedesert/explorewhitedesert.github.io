@@ -466,6 +466,7 @@
       <label class="full">お名前（任意）<input type="text" name="name" autocomplete="name" placeholder="お名前"></label>
       <label class="full">カイロでのお迎え場所（任意）<input type="text" name="pickup" placeholder="ホテルまたは住所"></label>
       <label class="check full"><input type="checkbox" name="unsure"> 日程はまだ決めていません</label>
+      <label class="full days" hidden><span>ご希望の日付</span><input type="text" name="days" placeholder="e.g. 12-14 March"></label>
       <div class="full">
         <button type="submit" class="btn btn-wa">WhatsAppで日程と料金を受け取る</button>
         <p class="promise-line">WhatsAppなら10分以内に返信します。24時間いつでも。</p>
@@ -583,13 +584,15 @@
       e.preventDefault();
       var d=f.date.value||'',p=f.people.value||'2',nm=(f.name.value||'').trim(),pk=(f.pickup.value||'').trim();
       var t="Hi Explore White Desert! 白い砂漠のサファリをカイロから予約したいです。";
-      if(f.unsure.checked){t+="\nDate: not sure yet, these are the days I'm looking at:";}
+      if(f.unsure.checked){var dy=f.days?(f.days.value||'').trim():'';t+="\nDate: not sure yet"+(dy?", these are the days I'm looking at: "+dy:"");}
       else if(d){t+="\nDate: "+d;}
-      t+="\nPeople: "+p;
+      else {t+="\nDate: not set yet";}
+      if(!p||+p<1){p='1';}if(f.people){f.people.value=p;}t+="\nPeople: "+p;
       if(nm){t+="\nName: "+nm;}
       if(pk){t+="\nPickup in Cairo: "+pk;}
       window.location.href='https://wa.me/201278220004?text='+encodeURIComponent(t);
     });
+    if(f.unsure&&f.days){var dg=f.days.parentNode;var tg=function(){dg.hidden=!f.unsure.checked;};f.unsure.addEventListener('change',tg);tg();}
     f.addEventListener('focusin',function(){var sb=document.getElementById('stickyBar');if(sb){sb.classList.add('quiet')}});
     f.addEventListener('focusout',function(){setTimeout(function(){if(!f.contains(document.activeElement)){var sb=document.getElementById('stickyBar');if(sb){sb.classList.remove('quiet')}}},140)});
   }

@@ -455,6 +455,7 @@
       <label class="full">Dit navn (valgfrit)<input type="text" name="name" autocomplete="name" placeholder="Navn"></label>
       <label class="full">Hvor vi henter dig i Cairo (valgfrit)<input type="text" name="pickup" placeholder="Hotel eller adresse"></label>
       <label class="check full"><input type="checkbox" name="unsure"> Jeg kender ikke min dato endnu</label>
+      <label class="full days" hidden><span>Din dato</span><input type="text" name="days" placeholder="e.g. 12-14 March"></label>
       <div class="full">
         <button type="submit" class="btn btn-wa">Få min dato og pris på WhatsApp</button>
         <p class="promise-line">Vi svarer på WhatsApp inden for 10 minutter, 24 timer i døgnet.</p>
@@ -572,13 +573,15 @@
       e.preventDefault();
       var d=f.date.value||'',p=f.people.value||'2',nm=(f.name.value||'').trim(),pk=(f.pickup.value||'').trim();
       var t="Hi Explore White Desert! Jeg vil gerne booke en safari i Den Hvide Ørken fra Cairo.";
-      if(f.unsure.checked){t+="\nDate: not sure yet, these are the days I'm looking at:";}
+      if(f.unsure.checked){var dy=f.days?(f.days.value||'').trim():'';t+="\nDate: not sure yet"+(dy?", these are the days I'm looking at: "+dy:"");}
       else if(d){t+="\nDate: "+d;}
-      t+="\nPeople: "+p;
+      else {t+="\nDate: not set yet";}
+      if(!p||+p<1){p='1';}if(f.people){f.people.value=p;}t+="\nPeople: "+p;
       if(nm){t+="\nName: "+nm;}
       if(pk){t+="\nPickup in Cairo: "+pk;}
       window.location.href='https://wa.me/201278220004?text='+encodeURIComponent(t);
     });
+    if(f.unsure&&f.days){var dg=f.days.parentNode;var tg=function(){dg.hidden=!f.unsure.checked;};f.unsure.addEventListener('change',tg);tg();}
     f.addEventListener('focusin',function(){var sb=document.getElementById('stickyBar');if(sb){sb.classList.add('quiet')}});
     f.addEventListener('focusout',function(){setTimeout(function(){if(!f.contains(document.activeElement)){var sb=document.getElementById('stickyBar');if(sb){sb.classList.remove('quiet')}}},140)});
   }
