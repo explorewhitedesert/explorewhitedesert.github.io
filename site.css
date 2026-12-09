@@ -545,3 +545,7 @@ nav .nav-right a.wa-secondary svg{width:16px!important;height:16px!important;fle
    and the full padding plus side margins on phones. */
 .ewd-next.wrap{padding-top:24px!important;padding-bottom:24px!important}
 @media(max-width:600px){.ewd-next.wrap{padding:18px!important;margin-left:12px!important;margin-right:12px!important}}
+
+/* 2026-12-09: keep the top strip on one line on narrow phones; the WhatsApp link was being cut off */
+@media(max-width:379px){.ewd-top{gap:6px;padding-left:8px;padding-right:8px;font-size:10.5px}}
+@media(max-width:359px){.ewd-top a[href^="tel:"]{display:none}}
