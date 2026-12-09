@@ -10,11 +10,22 @@
     if(img.dataset.srcset){img.srcset=img.dataset.srcset;}
     if(img.dataset.src){img.src=img.dataset.src;}
   }
-  if(!('IntersectionObserver' in window)){imgs.forEach(show);return;}
-  var io=new IntersectionObserver(function(entries){
-    entries.forEach(function(e){
-      if(e.isIntersecting){show(e.target);io.unobserve(e.target);}
-    });
-  },{rootMargin:'600px 0px'});
-  imgs.forEach(function(img){io.observe(img);});
+  function check(){
+    var vh=window.innerHeight||document.documentElement.clientHeight;
+    for(var i=0;i<imgs.length;i++){
+      var img=imgs[i];
+      if(img.dataset.loaded)continue;
+      var r=img.getBoundingClientRect();
+      if(r.bottom>-600&&r.top<vh+600) show(img);
+    }
+  }
+  var queued=false;
+  function onScroll(){
+    if(queued)return;queued=true;
+    (window.requestAnimationFrame||function(f){setTimeout(f,16)})(function(){queued=false;check();});
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',onScroll,{passive:true});
+  window.addEventListener('load',check,{once:true});
+  check();
 })();
