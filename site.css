@@ -525,3 +525,8 @@ footer a.wa-secondary{background:transparent !important;color:inherit !important
   footer div:has(> a[href*="tourist.com"]) > a[href*="tourist.com"]{display:none !important}
   footer div:has(> a[href*="tourist.com"]) .fsep{display:none !important}
 }
+
+/* header WhatsApp pill: one line, compact, green; icon-only on phones */
+nav .nav-right a.wa-secondary{display:inline-flex!important;align-items:center!important;gap:6px!important;white-space:nowrap!important;background:#158443!important;color:#fff!important;border-radius:999px!important;padding:8px 14px!important;font-size:14px!important;font-weight:700!important;line-height:1.2!important;text-decoration:none!important;min-height:0!important}
+nav .nav-right a.wa-secondary svg{width:16px!important;height:16px!important;flex:none!important}
+@media (max-width:480px){nav .nav-right{flex-wrap:nowrap!important;gap:6px!important}nav .nav-right a.wa-secondary{width:38px!important;height:38px!important;padding:0!important;justify-content:center!important;font-size:0!important;gap:0!important}nav .nav-right a.wa-secondary svg{width:20px!important;height:20px!important}}
