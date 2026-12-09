@@ -567,6 +567,24 @@
   }
 })();
 </script>
+<script>/* EWD real-visit counter -> private dashboard (2026-12-09). Bot-filtered, no cookies, page + WhatsApp tap only. */
+(function(){try{
+var q=location.search;
+if(/[?&]ewdme=1/.test(q)){localStorage.setItem('ewd_me','1');}
+if(localStorage.getItem('ewd_me')==='1')return;
+if(/[?&](skipgc|nocount)=1/.test(q))return;
+if(navigator.webdriver)return;
+var ua=navigator.userAgent||'';
+if(/bot|crawl|spider|slurp|headless|lighthouse|pagespeed|semrush|ahrefs|bytespider|petalbot|yandex|baidu|facebookexternalhit|whatsapp|telegram|discord|slackbot|twitterbot|applebot|gtmetrix/i.test(ua))return;
+var EP='https://ewd-visits.touroperator256.workers.dev/hit';
+function send(k){try{
+var d=JSON.stringify({p:location.pathname,r:document.referrer?((document.referrer.split('/')[2])||''):'',l:navigator.language,m:/Mobi|Android/i.test(ua)?'mobile':'desktop',k:k});
+if(navigator.sendBeacon){navigator.sendBeacon(EP,new Blob([d],{type:'text/plain;charset=UTF-8'}));}
+else{fetch(EP,{method:'POST',body:d,keepalive:true,mode:'no-cors',headers:{'content-type':'text/plain'}});}
+}catch(e){}}
+send('pv');
+document.addEventListener('click',function(ev){var a=ev.target&&ev.target.closest?ev.target.closest('a[href*="wa.me/"]'):null;if(a)send('tap');},true);
+}catch(e){}})();</script>
 </body>
 
 </html>
