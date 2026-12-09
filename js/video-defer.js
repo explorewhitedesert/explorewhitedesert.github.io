@@ -23,6 +23,11 @@
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){start(e.target);io.unobserve(e.target);}});},{rootMargin:'600px'});
     vs.forEach(function(v){io.observe(v);});
   }
+  var near=[].slice.call(document.querySelectorAll('video[data-defer-near]'));
+  if(near.length&&'IntersectionObserver' in window){
+    var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){start(e.target);io2.unobserve(e.target);}});},{rootMargin:'600px'});
+    near.forEach(function(v){io2.observe(v);});
+  }
   var idle=function(){go();};
   if(vs.length){
     if(document.readyState==='complete'){if(window.requestIdleCallback)requestIdleCallback(idle,{timeout:3000});else setTimeout(idle,2000);}

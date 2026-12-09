@@ -52,7 +52,8 @@
 <link rel="stylesheet" href="/preview/v5/v5.css">
 <style>@media(min-width:760px){header.hero .hero-in{padding-bottom:clamp(48px,12vh,160px)}}</style>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="/img/hero-camp-night-900.webp" imagesrcset="/img/hero-camp-night-480.webp 480w, /img/hero-camp-night-900.webp 900w, /img/hero-camp-night-1350.webp 1350w" imagesizes="100vw" type="image/webp">
+<link rel="preload" as="image" media="(max-width:779px)" href="/img/hero-camp-night-m-780.webp" imagesrcset="/img/hero-camp-night-m-420.webp 420w, /img/hero-camp-night-m-780.webp 780w" imagesizes="100vw" type="image/webp">
+<link rel="preload" as="image" media="(min-width:780px)" href="/img/hero-camp-night-900.webp" imagesrcset="/img/hero-camp-night-480.webp 480w, /img/hero-camp-night-900.webp 900w, /img/hero-camp-night-1350.webp 1350w" imagesizes="100vw" type="image/webp">
 <script defer src="https://www.googletagmanager.com/gtag/js?id=G-X0FEBTB1J7"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X0FEBTB1J7');</script>
 <script data-goatcounter="https://explorewhitedesert-github.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -145,11 +146,11 @@
 </div>
 
 <section class="vband" aria-label="The White Desert at golden hour">
-  <video class="vband-v vband-desk" data-defer-hero muted loop playsinline preload="none" poster="/vid/poster-desktop.jpg" width="1280" height="720" aria-hidden="true" tabindex="-1">
+  <video class="vband-v vband-desk" data-defer-hero muted loop playsinline preload="none" data-poster="/vid/poster-desktop.jpg" width="1280" height="720" aria-hidden="true" tabindex="-1">
     <source src="/vid/hero-desktop-1280x720.mp4" type="video/mp4">
     <source src="/vid/hero-desktop-1280x720.webm" type="video/webm">
   </video>
-  <video class="vband-v vband-mob" data-defer-hero muted loop playsinline preload="none" poster="/vid/poster-mobile.jpg" width="720" height="1280" aria-hidden="true" tabindex="-1">
+  <video class="vband-v vband-mob" data-defer-hero muted loop playsinline preload="none" data-poster="/vid/poster-mobile.jpg" width="720" height="1280" aria-hidden="true" tabindex="-1">
     <source src="/vid/hero-mobile-720x1280.mp4" type="video/mp4">
     <source src="/vid/hero-mobile-720x1280.webm" type="video/webm">
   </video>
@@ -328,7 +329,7 @@
     <h2>Ten seconds in the White Desert.</h2>
     <p class="lede" style="margin:0 auto">No filters, no stock footage: this is what the drive and the camp look like from the 4x4.</p>
     <div class="vbox">
-      <video controls playsinline preload="none" poster="/img/hero-chalk-guest-900.webp" width="1080" height="1920">
+      <video controls playsinline preload="none" data-defer-near data-poster="/img/hero-chalk-guest-900.webp" width="1080" height="1920">
         <source src="/vid/4x4-white-desert-reel.mp4" type="video/mp4">
         Your browser cannot play this video. <a href="/vid/4x4-white-desert-reel.mp4">Download it here</a>.
       </video>
@@ -639,6 +640,7 @@
     if(o&&!o.paused) o.pause();
     if(o) o.removeAttribute('data-autoplay');
     if(!v) return;
+    if(v.dataset.poster&&!v.getAttribute('poster')) v.setAttribute('poster',v.dataset.poster);
     v.setAttribute('data-autoplay','');
     if(v.dataset.deferred){var p=v.play(); if(p&&p.catch) p.catch(function(){});}
   }
@@ -647,7 +649,7 @@
   if(mq.addEventListener) mq.addEventListener('change',pick); else if(mq.addListener) mq.addListener(pick);
 })();
 </script>
-<script src="/js/video-defer.js?v=20261209b" defer></script>
+<script src="/js/video-defer.js?v=20261209c" defer></script>
 <script src="/js/lead-track.js?v=20261208e" defer></script><script src="/js/wa-track.js" defer></script>
 <script src="/js/engage-beacon.js" defer></script></body>
 
