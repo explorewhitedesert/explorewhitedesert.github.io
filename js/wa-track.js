@@ -2,7 +2,15 @@
    Event 'whatsapp-click' (total, page path in the title) and 'wa-click-<page path>' (per page). Click-only, no personal data. */
 (function () {
   var GC = 'https://explorewhitedesert-github.goatcounter.com/count';
+  function optedOut() {
+    try {
+      if (location.search.indexOf('noga=1') > -1) return true;
+      if (localStorage.getItem('wd_noga') === '1') return true;
+    } catch (e) {}
+    return false;
+  }
   function ensure() {
+    if (optedOut()) return;
     if (window.goatcounter && window.goatcounter.count) return;
     if (document.querySelector('script[data-goatcounter]') || document.getElementById('ewd-gc')) return;
     var s = document.createElement('script');
@@ -15,6 +23,7 @@
   }
   ensure();
   document.addEventListener('click', function (ev) {
+    if (optedOut()) return;
     var a = ev.target && ev.target.closest ? ev.target.closest('a[href*="wa.me/"]') : null;
     if (!a || /wa\.me\/\?/.test(a.getAttribute('href') || '')) return;
     var page = location.pathname;
