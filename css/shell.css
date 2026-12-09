@@ -25,3 +25,7 @@ p{line-height:1.65}
 .pg-body h2{font-size:clamp(1.35rem,2.2vw,1.7rem);font-weight:500}
 footer{padding:clamp(44px,6vw,72px) 0 clamp(56px,9vw,96px)}
 footer .footnav{font-size:.95rem;gap:18px 22px}
+
+/* 2026-12-09: keep the top strip on one line on narrow phones; the WhatsApp link was being cut off */
+@media(max-width:379px){.ewd-top{gap:6px;padding-left:8px;padding-right:8px;font-size:10.5px}}
+@media(max-width:359px){.ewd-top a[href^="tel:"]{display:none}}
