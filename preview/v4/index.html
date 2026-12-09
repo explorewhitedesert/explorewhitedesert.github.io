@@ -402,7 +402,6 @@ h1{font-family:"Fraunces",Georgia,serif;font-weight:300;font-size:clamp(40px,6vw
       <div><dt>What is included?</dt><dd>The 4x4 and driver, the Bedouin guide, all meals from lunch on day one to breakfast on day two, the tent with mattresses and thick blankets, and the campfire. Bring a warm layer for the night, sunscreen and a camera.</dd></div>
       <div><dt>Is it good for solo travellers and women?</dt><dd>Yes. Groups stay small, so solo travellers join a friendly group for the whole trip, and many of our guests are women travelling alone from Europe. A private trip for your own group is also possible.</dd></div>
       <div><dt>When is the best time to come?</dt><dd>October to May: sunny days around 20&ndash;25&deg;C and crisp nights. December to February is the peak and books early. Summer trips run too, but the days are hot.</dd></div>
-      <div><dt>What if the weather turns?</dt><dd>The desert is dry almost all year. If a night is too windy we move the camp to a sheltered side of the chalk, and the 4x4 stays with the group the whole time.</dd></div>
     </dl>
   </div>
 </section>
@@ -510,7 +509,7 @@ if(f1) f1.addEventListener("submit", function(e){ e.preventDefault(); });
   if("IntersectionObserver" in window){
     var near = new IntersectionObserver(function(es){
       for(var i=0;i<es.length;i++){ if(es[i].isIntersecting){ load(); near.disconnect(); break; } }
-    }, {rootMargin:"100% 0px"});
+    }, {rootMargin:"200px 0px"});
     near.observe(band);
     var seen = new IntersectionObserver(function(es){
       for(var i=0;i<es.length;i++){
