@@ -1,6 +1,7 @@
+
 :root{
   --night:#0c0a08; --ink:#17130f; --paper:#fbf7f0; --sand:#efe6d6; --sand2:#f6efe3;
-  --soft:#5b5245; --line:rgba(23,19,15,.13); --accent:#b8501c; --accent2:#8f3d13; --wa:#1faa55;
+  --soft:#5b5245; --line:rgba(23,19,15,.13); --accent:#b8501c; --accent2:#8f3d13; --wa:#198844;
   --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
   --serif:"Fraunces",Georgia,"Times New Roman",serif;
   --pad:clamp(18px,4vw,44px);
@@ -431,4 +432,7 @@ p{margin:0 0 1em}
 
 @media(max-width:759px){
   .hero.hero-gara:after{background:linear-gradient(180deg,rgba(8,7,6,.74) 0%,rgba(8,7,6,.6) 42%,rgba(8,7,6,.5) 62%,rgba(8,7,6,.82) 100%)}
-       }
+}
+@media(max-width:759px){
+  .hero:after{background:linear-gradient(to top,rgba(6,5,4,.96) 0%,rgba(6,5,4,.9) 26%,rgba(6,5,4,.74) 46%,rgba(6,5,4,.58) 62%,rgba(6,5,4,.3) 80%,rgba(6,5,4,.42) 100%)}
+}
