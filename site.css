@@ -485,3 +485,15 @@ footer .footnav{
   font-size:.95rem !important;
   gap:18px 22px !important;
 }
+
+/* The pages' own footer rule is written as `footer.footnav` / `footer.social`, which never matches the
+   divs that actually carry those classes, so the links sat flush above 900px (HomeItineraryFAQGuides).
+   Same declarations, on a selector that matches. */
+footer .footnav,footer .social{
+  display:flex !important;
+  flex-wrap:wrap !important;
+  justify-content:center !important;
+}
+footer .social{
+  gap:10px 26px !important;
+}
