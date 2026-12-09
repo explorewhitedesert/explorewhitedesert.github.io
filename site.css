@@ -511,7 +511,7 @@ footer div:has(> a[href*="tourist.com"]){
   display:flex !important; flex-wrap:wrap !important; align-items:center !important;
   justify-content:center !important; gap:8px 22px !important;
 }
-footer div:has(> a[href*="tourist.com"]) > a[href*="tourist.com"]{display:inline-flex !important;flex:0 0 auto !important}
+footer div:has(> a[href*="tourist.com"]) > a[href*="tourist.com"]{display:inline-flex !important;flex:0 0 100% !important;justify-content:center !important}
 footer div:has(> a[href*="tourist.com"]) img{
   width:272px !important; height:36px !important; max-width:100% !important; object-fit:contain !important;
 }
