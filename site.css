@@ -500,7 +500,7 @@ footer .social{
 
 /* Footer separators. The badge and the two park links share one inline row, so the dot after the badge
    read as a stray leading separator; below 900px every dot was hidden, leaving the park links flush. */
-footer a[href*="tourist.com"] + .fsep{display:none !important}
+footer div:has(> a[href*="tourist.com"]) a[href*="tourist.com"] + .fsep{display:none !important}
 footer .findus .fsep{display:none !important}
 @media (max-width:899px){
   footer div:has(> a[href*="tourist.com"]) .fsep{display:inline !important}
