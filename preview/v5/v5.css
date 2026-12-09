@@ -436,3 +436,6 @@ p{margin:0 0 1em}
 @media(max-width:759px){
   .hero:after{background:linear-gradient(to top,rgba(6,5,4,.96) 0%,rgba(6,5,4,.9) 26%,rgba(6,5,4,.74) 46%,rgba(6,5,4,.58) 62%,rgba(6,5,4,.3) 80%,rgba(6,5,4,.42) 100%)}
 }
+
+:lang(ko) h1,:lang(ko) h2,:lang(ko) h3{word-break:keep-all}
+:lang(ja) h1,:lang(ja) h2,:lang(ja) h3{line-break:strict}
