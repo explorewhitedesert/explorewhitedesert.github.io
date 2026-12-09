@@ -518,3 +518,10 @@ footer div:has(> a[href*="tourist.com"]) img{
 
 /* The footer WhatsApp link is a plain link, not the green pill a11y.css puts on .wa-secondary. */
 footer a.wa-secondary{background:transparent !important;color:inherit !important;border-radius:0 !important}
+
+/* Phones: the badge SVG never arrives there (its lazy loading does not fire at 390), so hide it rather
+   than leave a reserved empty box; the two park links keep the row's 22px flex gap as their separator. */
+@media (max-width:899px){
+  footer div:has(> a[href*="tourist.com"]) > a[href*="tourist.com"]{display:none !important}
+  footer div:has(> a[href*="tourist.com"]) .fsep{display:none !important}
+}
