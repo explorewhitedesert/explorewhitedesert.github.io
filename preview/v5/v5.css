@@ -449,3 +449,8 @@ p{margin:0 0 1em}
   .vband .vband-desk{display:none}
   .vband .vband-mob{display:block}
 }
+
+/* RTL: mirror the hero photo so the tent sits away from the text column */
+html[dir="rtl"] .hero picture img{transform:scaleX(-1)}
+/* Anchor targets clear the fixed header (101px) */
+section[id]{scroll-margin-top:104px}
