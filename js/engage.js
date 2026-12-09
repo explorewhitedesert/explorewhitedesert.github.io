@@ -284,7 +284,7 @@ var MORE={en:'Add your date and phone (optional)',de:'Datum und Telefonnummer er
     if (!document.getElementById("ewd-wa-css")) {
       var st = document.createElement("style");
       st.id = "ewd-wa-css";
-      st.textContent = ".wa-secondary{background:none!important;border:0!important;box-shadow:none!important;color:inherit!important;padding:0!important;margin:0!important;display:inline!important;font-weight:600!important;font-size:.95em!important;line-height:1.5!important;text-decoration:underline!important;text-underline-offset:3px;transform:none!important;min-height:0!important;height:auto!important}.wa-secondary:hover{background:none!important;opacity:.85;transform:none!important}.wa-secondary svg{width:15px!important;height:15px!important;vertical-align:-3px!important;margin:0 4px 0 0!important}";
+      st.textContent = ".wa-secondary{background:none!important;border:0!important;box-shadow:none!important;color:inherit!important;padding:0!important;margin:0!important;display:inline!important;font-weight:600!important;font-size:.95em!important;line-height:1.5!important;text-decoration:underline!important;text-underline-offset:3px;transform:none!important;min-height:0!important;height:auto!important}.wa-secondary:hover{background:none!important;opacity:.85;transform:none!important}.cta-band .wa-secondary,.on-dark .wa-secondary{font-size:1.18rem!important;font-weight:800!important}.wa-secondary svg{width:15px!important;height:15px!important;vertical-align:-3px!important;margin:0 4px 0 0!important}";
       document.head.appendChild(st);
     }
   }
