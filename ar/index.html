@@ -144,11 +144,11 @@
 </div>
 
 <section class="vband" aria-label="The White Desert at golden hour">
-  <video class="vband-v vband-desk" muted loop playsinline preload="none" poster="/vid/poster-desktop.jpg" width="1280" height="720" aria-hidden="true" tabindex="-1">
+  <video class="vband-v vband-desk" data-defer-hero muted loop playsinline preload="none" poster="/vid/poster-desktop.jpg" width="1280" height="720" aria-hidden="true" tabindex="-1">
     <source src="/vid/hero-desktop-1280x720.mp4" type="video/mp4">
     <source src="/vid/hero-desktop-1280x720.webm" type="video/webm">
   </video>
-  <video class="vband-v vband-mob" muted loop playsinline preload="none" poster="/vid/poster-mobile.jpg" width="720" height="1280" aria-hidden="true" tabindex="-1">
+  <video class="vband-v vband-mob" data-defer-hero muted loop playsinline preload="none" poster="/vid/poster-mobile.jpg" width="720" height="1280" aria-hidden="true" tabindex="-1">
     <source src="/vid/hero-mobile-720x1280.mp4" type="video/mp4">
     <source src="/vid/hero-mobile-720x1280.webm" type="video/webm">
   </video>
@@ -603,18 +603,21 @@
 (function(){
   if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var mq=window.matchMedia('(max-width:759px)');
-  function start(){
+  function pick(){
     var v=document.querySelector(mq.matches?'.vband-mob':'.vband-desk');
     var o=document.querySelector(mq.matches?'.vband-desk':'.vband-mob');
     if(o&&!o.paused) o.pause();
+    if(o) o.removeAttribute('data-autoplay');
     if(!v) return;
-    v.autoplay=true;
-    var p=v.play(); if(p&&p.catch) p.catch(function(){});
+    v.setAttribute('data-autoplay','');
+    if(v.dataset.deferred){var p=v.play(); if(p&&p.catch) p.catch(function(){});}
   }
-  start();
-  if(mq.addEventListener) mq.addEventListener('change',start); else if(mq.addListener) mq.addListener(start);
+  window.ewdPickHero=pick;
+  pick();
+  if(mq.addEventListener) mq.addEventListener('change',pick); else if(mq.addListener) mq.addListener(pick);
 })();
 </script>
+<script src="/js/video-defer.js?v=20261209b" defer></script>
 <script src="/js/lead-track.js?v=20261208e" defer></script>
 <script src="/js/engage-beacon.js" defer></script></body>
 
