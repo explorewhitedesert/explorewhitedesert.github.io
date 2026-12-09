@@ -3,4 +3,8 @@
 .sec-dark .eyebrow,
 .on-dark .eyebrow{color:#e9b949!important}
 .ewd-rev a span{color:#a8441a!important}
-a.wa-secondary{background:#158443!important;color:#fff!important}
+/* .wa-secondary is engage.js's demoted WhatsApp link: a plain underlined text link.
+   This rule used to paint it green, and because a.wa-secondary (0,1,1) outranks the
+   .wa-secondary (0,1,0) rule engage.js injects, the pill rendered as a green bar
+   hugging the text with no padding. Measured 9 Dec: 9 links on 1 page. */
+a.wa-secondary{background:none!important;color:inherit!important}
