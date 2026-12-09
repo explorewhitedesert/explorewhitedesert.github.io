@@ -382,3 +382,104 @@ a:not(.btn):not([class*="ewd-"]):not(.wa-inline):hover{text-decoration-color:cur
 @media (min-width:761px){
 .subhero.photo-band img{height:min(60svh,620px);min-height:460px}
 }
+
+/* ===== New design override (type, colour, spacing) applied to the classes the old pages already use.
+   Marked !important so it beats each page's inline <style> block. Appended by hand; safe to remove as one block. ===== */
+/* New design tokens, applied to the classes the inner pages already use.
+   Type, colour and spacing only. No structural changes. */
+:root{
+  --paper:#fbf7f0 !important;
+  --night:#0c0a08 !important;
+  --ink:#17130f !important;
+  --soft:#5b5245 !important;
+  --sand:#efe6d6 !important;
+  --sand2:#f6efe3 !important;
+  --line:rgba(23,19,15,.13) !important;
+  --accent:#b8501c !important;
+  --accent2:#8f3d13 !important;
+  --wa:#198844 !important;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif !important;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif !important;
+  --pad:clamp(18px,4vw,44px) !important;
+}
+body{
+  background:var(--paper) !important;
+  color:var(--ink) !important;
+  font-family:var(--sans) !important;
+  line-height:1.6 !important;
+  -webkit-font-smoothing:antialiased !important;
+}
+h1,h2,h3,.disp{
+  font-family:var(--serif) !important;
+  letter-spacing:-.015em !important;
+  line-height:1.06 !important;
+}
+h1{
+  font-weight:400 !important;
+}
+h2{
+  font-weight:500 !important;
+  font-size:clamp(1.85rem,3.5vw,3rem) !important;
+  line-height:1.06 !important;
+  margin-bottom:.45em !important;
+  text-wrap:balance !important;
+}
+h3{
+  font-weight:500 !important;
+  font-size:clamp(1.1rem,1.5vw,1.35rem) !important;
+  line-height:1.25 !important;
+  margin-bottom:.4em !important;
+}
+p{
+  line-height:1.65 !important;
+}
+.wrap{
+  max-width:1280px !important;
+  padding:0 var(--pad) !important;
+}
+.nav-in{
+  max-width:1280px !important;
+  padding:12px var(--pad) !important;
+  gap:10px clamp(12px,2vw,30px) !important;
+}
+.nav-links{
+  font-size:.82rem !important;
+  letter-spacing:.1em !important;
+  text-transform:uppercase !important;
+  font-weight:700 !important;
+}
+.btn{
+  padding:.95em 1.5em !important;
+  font-size:.98rem !important;
+  font-weight:700 !important;
+  border-radius:999px !important;
+  transition:transform .18s,box-shadow .18s !important;
+}
+.btn:hover{
+  transform:translateY(-1px) !important;
+}
+.pg-head{
+  padding-top:clamp(104px,12vw,144px) !important;
+  padding-bottom:clamp(18px,2.5vw,32px) !important;
+}
+.pg-head h1{
+  font-size:clamp(2.05rem,4.6vw,3.3rem) !important;
+  font-weight:400 !important;
+  line-height:1.04 !important;
+  letter-spacing:-.02em !important;
+}
+.pg-body{
+  font-size:1.02rem !important;
+  line-height:1.7 !important;
+}
+.pg-body h2{
+  font-size:clamp(1.35rem,2.2vw,1.7rem) !important;
+  font-weight:500 !important;
+}
+footer{
+  padding:clamp(44px,6vw,72px) 0 clamp(56px,9vw,96px) !important;
+}
+footer .footnav{
+  font-size:.95rem !important;
+  gap:18px 22px !important;
+}
