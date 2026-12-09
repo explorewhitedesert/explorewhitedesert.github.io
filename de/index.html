@@ -598,14 +598,20 @@
 <script>
 (function(){
   if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  var mob=window.matchMedia('(max-width:759px)').matches;
-  var v=document.querySelector(mob?'.vband-mob':'.vband-desk');
-  if(!v) return;
-  v.autoplay=true;
-  var p=v.play(); if(p&&p.catch) p.catch(function(){});
+  var mq=window.matchMedia('(max-width:759px)');
+  function start(){
+    var v=document.querySelector(mq.matches?'.vband-mob':'.vband-desk');
+    var o=document.querySelector(mq.matches?'.vband-desk':'.vband-mob');
+    if(o&&!o.paused) o.pause();
+    if(!v) return;
+    v.autoplay=true;
+    var p=v.play(); if(p&&p.catch) p.catch(function(){});
+  }
+  start();
+  if(mq.addEventListener) mq.addEventListener('change',start); else if(mq.addListener) mq.addListener(start);
 })();
 </script>
 <script src="/js/lead-track.js?v=20261208e" defer></script><script src="/js/wa-track.js" defer></script>
-</body>
+<script src="/js/engage-beacon.js" defer></script></body>
 
 </html>
