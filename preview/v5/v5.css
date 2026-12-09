@@ -454,3 +454,10 @@ p{margin:0 0 1em}
 html[dir="rtl"] .hero picture img{transform:scaleX(-1)}
 /* Anchor targets clear the fixed header (101px) */
 section[id]{scroll-margin-top:104px}
+
+/* Guest photos beside the review cards */
+.rphotos{columns:3;column-gap:14px;margin:26px 0 0}
+.rphotos figure{margin:0 0 14px;break-inside:avoid}
+.rphotos img{width:100%;height:auto;display:block;border-radius:12px}
+.rphotos figcaption{font-size:.78rem;color:var(--soft);margin-top:6px;line-height:1.35}
+@media(max-width:759px){.rphotos{columns:2;column-gap:10px}.rphotos figcaption{font-size:.74rem}}
