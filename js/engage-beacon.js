@@ -1,35 +1,23 @@
-/* EWD engagement beacon: visible time-on-page + pages-per-session -> leads sheet (our own Google Form).
-   Tracker only: reads the clock and posts on pagehide. It never touches links or styling.
-   2026-12-08: repointed from a second form whose owner we could not name. Free, no cookies. */
+/* EWD tap counter: WhatsApp and call taps go to the visits Worker, so every tap lands in one dashboard.
+   Payload {"k":"tap","t":"wa"|"call","p":"<page path>"}. Fire and forget: the tap is never blocked.
+   The floating WhatsApp button is a <button>, not a link, so site.js counts that one itself. */
 (function () {
-  if (/[?&]skipgc/.test(location.search)) return; /* agent QA exclusion */
-  var EP = "https://docs.google.com/forms/d/e/1FAIpQLSf-ukbLXpC4UqQMBjHrF0pYpE0o9QTgnPGENGoKSvuEMXvgEA/formResponse";
-  var F_PAGE = "entry.1115922708", F_SRC = "entry.2127690704", F_CTY = "entry.587235531", F_DET = "entry.155425549";
-  try {
-    var t0 = performance.now(), vis = document.visibilityState === "visible", acc = 0, last = t0;
-    function tick() { var n = performance.now(); if (vis) acc += n - last; last = n; }
-    document.addEventListener("visibilitychange", function () { tick(); vis = document.visibilityState === "visible"; });
-    var pc = 1;
-    try { pc = (+sessionStorage.getItem("ewd_pc") || 0) + 1; sessionStorage.setItem("ewd_pc", pc); } catch (e) {}
-    var cty = ""; /* no third-party IP country lookup (removed 2026-12-05); language travels in the details */
-    var sent = false;
-    function send() {
-      tick();
-      if (sent) return; sent = true;
-      var sec = Math.round(acc / 1000);
-      var src = "direct", m = location.search.match(/utm_source=([^&]+)/);
-      if (m) src = decodeURIComponent(m[1]);
-      else if (document.referrer) { try { src = new URL(document.referrer).hostname; } catch (e) {} }
-      var mob = /Mobi|Android/i.test(navigator.userAgent) ? "mobile" : "desktop";
-      var det = "engagement | " + sec + "s visible | page " + pc + " in session | " + mob + " | lang=" + navigator.language;
-      try {
-        var fd = new FormData();
-        fd.append(F_PAGE, location.pathname);
-        fd.append(F_SRC, src);
-        fd.append(F_CTY, cty);
-        fd.append(F_DET, det);
-        navigator.sendBeacon(EP, fd);
-      } catch (e) {}
-    }
-    window.addEventListener("pagehide", send);
+  var EP = "https://ewd-visits.touroperator256.workers.dev/hit";
+  function send(t) {
+    try {
+      var body = JSON.stringify({ k: "tap", t: t, p: location.pathname });
+      if (navigator.sendBeacon) {
+        navigator.sendBeacon(EP, new Blob([body], { type: "text/plain;charset=UTF-8" }));
+        return;
+      }
+      fetch(EP, { method: "POST", mode: "no-cors", body: body, keepalive: true });
+    } catch (e) {}
+  }
+  document.addEventListener("click", function (ev) {
+    var a = ev.target && ev.target.closest ? ev.target.closest("a[href]") : null;
+    if (!a) return;
+    var h = a.getAttribute("href") || "";
+    if (h.indexOf("wa.me/") !== -1 || h.indexOf("api.whatsapp.com") !== -1) send("wa");
+    else if (h.indexOf("tel:") === 0) send("call");
+  }, true);
 })();
