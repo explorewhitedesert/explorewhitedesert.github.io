@@ -439,3 +439,11 @@ p{margin:0 0 1em}
 
 :lang(ko) h1,:lang(ko) h2,:lang(ko) h3{word-break:keep-all}
 :lang(ja) h1,:lang(ja) h2,:lang(ja) h3{line-break:strict}
+
+.vband{background:#080706}
+.vband .vband-v{display:block;width:100%;height:auto}
+.vband .vband-mob{display:none}
+@media (max-width:759px){
+  .vband .vband-desk{display:none}
+  .vband .vband-mob{display:block}
+}
