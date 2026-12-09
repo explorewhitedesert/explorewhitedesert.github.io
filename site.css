@@ -551,3 +551,6 @@ nav .nav-right a.wa-secondary svg{width:16px!important;height:16px!important;fle
 .ewd-top,.ewd-top>span,.wa-secondary{max-width:100%;min-width:0}
 @media(max-width:560px){.ewd-top{flex-wrap:nowrap;gap:6px;padding-left:8px;padding-right:8px;font-size:11px;overflow:hidden}.ewd-top>span:last-child{gap:6px}.ewd-top a[href^="tel:"]{margin-inline-end:6px!important}}
 @media(max-width:379px){.ewd-top{font-size:10px}.ewd-top a[href^="tel:"]{display:none}}
+
+/* the floating WhatsApp button must be tappable: its wrapper stays click-through so it never blocks the page, but the button itself takes the tap (the old rule matched .sticky.btn, which no page uses since the markup became <div class=sticky><a class=btn>) */
+body .sticky .btn{pointer-events:auto!important}
