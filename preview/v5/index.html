@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Preview v5: Explore White Desert (internal preview, not indexed)</title>
+<meta name="description" content="Internal preview of the rearranged homepage. Not indexed.">
+<meta name="theme-color" content="#0c0a08">
+<link rel="icon" href="/favicon-48.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="/img/v3-hero-night-desk.webp" media="(min-width:760px)">
+<link rel="preload" as="image" href="/img/guest-milkyway.webp" media="(max-width:759px)">
+<style>
+:root{
+  --night:#0c0a08; --ink:#17130f; --paper:#fbf7f0; --sand:#efe6d6; --sand2:#f6efe3;
+  --soft:#5b5245; --line:rgba(23,19,15,.13); --accent:#b8501c; --accent2:#8f3d13; --wa:#1faa55;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --pad:clamp(18px,4vw,44px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;line-height:1.6}
+img{max-width:100%;height:auto}
+a{color:inherit}
+.wrap{width:100%;max-width:1280px;margin:0 auto;padding:0 var(--pad)}
+.sec{padding:clamp(58px,7.5vw,112px) 0}
+.eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:800;margin:0 0 10px}
+h2{font-family:var(--serif);font-weight:500;font-size:clamp(1.85rem,3.5vw,3rem);line-height:1.06;letter-spacing:-.015em;margin:0 0 .45em;text-wrap:balance}
+h3{font-family:var(--serif);font-weight:500;font-size:clamp(1.1rem,1.5vw,1.35rem);line-height:1.25;margin:0 0 .4em}
+p{margin:0 0 1em}
+.lede{font-size:clamp(1rem,1.1vw,1.1rem);line-height:1.65;color:var(--soft);max-width:64ch}
+.head{max-width:760px;margin-bottom:clamp(28px,4vw,52px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;border-radius:999px;padding:.95em 1.5em;
+  font-weight:700;font-size:.98rem;text-decoration:none;border:1px solid transparent;transition:transform .18s,box-shadow .18s;cursor:pointer}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{transform:translateY(-1px);box-shadow:0 12px 26px rgba(31,170,85,.3)}
+.btn-line{border-color:rgba(255,255,255,.5);color:#fff}
+.btn-line:hover{background:rgba(255,255,255,.1)}
+.btn-ink{border-color:var(--line);color:var(--ink);background:#fff}
+.btn-ink:hover{border-color:var(--ink)}
+.link{font-weight:700;text-decoration:none;border-bottom:2px solid var(--accent);padding-bottom:1px;color:var(--accent2)}
+.link:hover{color:var(--accent)}
+
+/* ---------- header ---------- */
+.head-fix{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .25s,box-shadow .25s}
+.topline{background:#080706;color:rgba(244,236,224,.86);font-size:.8rem;letter-spacing:.02em}
+.topline .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:7px;padding-bottom:7px}
+.topline a{color:inherit;text-decoration:none}
+.topline a:hover{color:#fff}
+.topline .star{color:#e9b949}
+.nav{background:linear-gradient(rgba(10,8,7,.55),rgba(10,8,7,0));transition:background .25s}
+.head-fix.scrolled{background:rgba(10,8,7,.94);box-shadow:0 1px 0 rgba(255,255,255,.08);backdrop-filter:blur(10px)}
+.head-fix.scrolled .topline{display:none}
+.head-fix.scrolled .nav{background:none}
+.nav .wrap{display:flex;align-items:center;gap:clamp(12px,2vw,30px);padding-top:12px;padding-bottom:12px;color:#fff}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;letter-spacing:.01em;font-size:.98rem;flex:none}
+.brand img{width:34px;height:34px;border-radius:50%}
+.navlinks{display:none;gap:24px;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;opacity:.92}
+.navlinks a{text-decoration:none}
+.navlinks a:hover{opacity:.7}
+.nav-right{margin-left:auto;display:flex;align-items:center;gap:14px}
+.nav-right .btn{padding:.7em 1.15em;font-size:.85rem;border-color:rgba(255,255,255,.45)}
+.head-fix.scrolled .nav-right .btn{border-color:rgba(255,255,255,.35)}
+.menu{position:relative}
+.menu summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;opacity:.92}
+.menu summary::-webkit-details-marker{display:none}
+.lang .panel{left:0;right:auto}
+.panel{position:absolute;top:34px;right:0;z-index:60;min-width:230px;background:#0d0b09;border:1px solid rgba(255,255,255,.14);
+  border-radius:12px;padding:10px;display:flex;flex-direction:column}
+.panel a{padding:9px 11px;border-radius:7px;text-decoration:none;font-size:.85rem;letter-spacing:.02em;text-transform:none;font-weight:600;opacity:.9}
+.panel a:hover{background:rgba(255,255,255,.09);opacity:1}
+.langs{display:grid;grid-template-columns:repeat(3,1fr)}
+.menu-m{display:none}
+@media(max-width:999px){.navlinks{display:none}.menu-m{display:block}}
+@media(min-width:1000px){.navlinks{display:flex}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:clamp(600px,86svh,900px);display:grid;align-items:end;overflow:hidden;background:#080706;color:#fff}
+.hero picture{position:absolute;inset:0;display:block}
+.hero picture img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+@media(max-width:759px){.hero picture img{object-position:60% 42%}}
+.hero:after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(to top,rgba(6,5,4,.94) 0%,rgba(6,5,4,.62) 34%,rgba(6,5,4,.14) 62%,rgba(6,5,4,.5) 100%)}
+.hero-in{position:relative;z-index:2;padding-bottom:clamp(26px,4.5vh,52px);padding-top:120px}
+.hero-eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:800;color:rgba(255,255,255,.78);margin:0 0 18px}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.15rem,5.1vw,4.25rem);line-height:1.02;letter-spacing:-.02em;
+  margin:0 0 .55em;max-width:19ch;text-wrap:balance}
+.hero-sub{max-width:50ch;font-size:clamp(.98rem,1.25vw,1.12rem);line-height:1.6;color:rgba(255,255,255,.9);margin:0 0 26px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.hero-proof{margin:24px 0 0;display:flex;flex-wrap:wrap;gap:6px 20px;font-size:.87rem;color:rgba(255,255,255,.8)}
+.hero-proof a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35)}
+.hero-proof .star{color:#e9b949}
+.glance{background:#080706;color:#f2ebdf;border-top:1px solid rgba(255,255,255,.12)}
+.glance ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr)}
+.glance li{padding:18px clamp(10px,1.4vw,20px);border-left:1px solid rgba(255,255,255,.09);font-size:.88rem;line-height:1.35}
+.glance li:first-child{border-left:0}
+.glance b{display:block;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(242,235,223,.5);margin-bottom:5px;font-weight:800}
+
+/* ---------- proof ---------- */
+.proof{background:var(--paper)}
+.proof-top{display:grid;grid-template-columns:1fr;gap:clamp(24px,4vw,56px);align-items:center}
+.rating{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.rating .big{font-family:var(--serif);font-size:clamp(3rem,5vw,4rem);line-height:.9;font-weight:500}
+.rating .stars{color:var(--accent);font-size:1.05rem;letter-spacing:.12em}
+.rating small{display:block;color:var(--soft);font-size:.88rem}
+.trust{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:.95rem}
+.trust li{display:flex;gap:10px;align-items:flex-start}
+.trust svg{width:17px;height:17px;flex:none;margin-top:3px;color:var(--wa)}
+.quotes{display:grid;grid-template-columns:1fr;gap:14px;margin-top:clamp(28px,4vw,46px)}
+.quote{margin:0;background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px 22px;display:flex;flex-direction:column;gap:14px}
+.quote p{margin:0;font-family:var(--serif);font-size:1.04rem;line-height:1.5;letter-spacing:-.005em}
+.quote figcaption{font-size:.8rem;color:var(--soft);margin-top:auto}
+.strip{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:clamp(28px,4vw,46px)}
+.strip figure{margin:0;position:relative;overflow:hidden;border-radius:14px;background:#e7dccb}
+.strip img{width:100%;height:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.strip figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;font-size:.74rem;color:#fff;
+  background:linear-gradient(transparent,rgba(0,0,0,.72))}
+
+/* ---------- the choice ---------- */
+.choice{background:var(--sand)}
+.feat{display:grid;grid-template-columns:1fr;background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.feat-pic{position:relative;min-height:260px}
+.feat-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.feat-body{padding:clamp(22px,3vw,42px);display:flex;flex-direction:column}
+.feat-body .meta{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+.feat-body h3{font-size:clamp(1.45rem,2.4vw,2rem);margin:0 0 10px}
+.feat-body p{color:var(--soft);margin:0 0 16px;font-size:.98rem}
+.inc{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:7px;font-size:.94rem}
+.inc li{display:flex;gap:9px;align-items:flex-start}
+.inc li:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);flex:none;margin-top:8px}
+.feat-cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:auto}
+.tag{display:inline-block;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--accent2);
+  border:1px solid rgba(184,80,28,.45);border-radius:999px;padding:.4em .85em;background:rgba(184,80,28,.06)}
+.tag-solid{background:var(--accent);color:#fff;border-color:var(--accent)}
+.rows{display:grid;gap:12px;margin-top:14px}
+.row{display:grid;grid-template-columns:76px 1fr;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);
+  border-radius:16px;padding:12px;text-decoration:none;transition:transform .18s,box-shadow .18s}
+.row:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(23,19,15,.1)}
+.row img{width:76px;height:76px;object-fit:cover;border-radius:11px;display:block}
+.row h3{font-size:1.06rem;margin:0 0 4px}
+.row .adds{font-size:.88rem;color:var(--soft);margin:0}
+.row .adds b{color:var(--ink)}
+.row-go{display:none;font-weight:700;font-size:.85rem;color:var(--accent2);white-space:nowrap}
+.price-line{font-size:.92rem;color:var(--soft);margin:22px 0 0}
+.price-line a{color:var(--accent2);font-weight:700}
+
+/* ---------- nudge ---------- */
+.nudge{background:var(--night);color:#f4ece0}
+.nudge .eyebrow{color:#e9b949}
+.nudge h2{color:#fff}
+.nudge .lede{color:rgba(244,236,224,.78)}
+.steps{list-style:none;margin:clamp(22px,3vw,34px) 0 0;padding:0;display:grid;grid-template-columns:1fr;gap:20px;counter-reset:s}
+.steps li{counter-increment:s;border-top:1px solid rgba(255,255,255,.16);padding-top:16px}
+.steps li:before{content:"0" counter(s);display:block;font-size:.7rem;letter-spacing:.18em;font-weight:800;color:#e9b949;margin-bottom:8px}
+.steps b{display:block;font-family:var(--serif);font-size:1.1rem;font-weight:500;margin-bottom:4px;color:#fff}
+.steps span{font-size:.93rem;color:rgba(244,236,224,.72);line-height:1.55}
+.nudge-grid{display:grid;grid-template-columns:1fr;gap:clamp(26px,4vw,60px);align-items:start}
+.bookform{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:clamp(18px,2.6vw,30px);
+  display:grid;grid-template-columns:1fr;gap:14px}
+.bookform label{display:block;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;font-weight:800;color:rgba(244,236,224,.72)}
+.bookform input,.bookform select{display:block;width:100%;margin-top:7px;padding:13px 14px;border-radius:11px;border:1px solid rgba(255,255,255,.22);
+  background:rgba(255,255,255,.96);color:#17130f;font:inherit;font-size:.95rem}
+.bookform .check{display:flex;align-items:center;gap:9px;text-transform:none;letter-spacing:0;font-size:.9rem;font-weight:600;color:rgba(244,236,224,.85)}
+.bookform .check input{width:18px;height:18px;margin:0;accent-color:var(--wa);flex:none}
+.bookform .btn{width:100%;margin-top:4px}
+.bookform .fine{font-size:.82rem;color:rgba(244,236,224,.6);margin:0;text-align:center}
+
+/* ---------- the camp ---------- */
+.camp{background:#0c0a08;color:#f2ebdf}
+.camp .eyebrow{color:#e9b949}
+.camp h2{color:#fff}
+.camp-grid{display:grid;grid-template-columns:1fr;gap:clamp(26px,4vw,54px);align-items:start}
+.camp-text p{color:rgba(242,235,223,.8);font-size:1rem;line-height:1.7}
+.camp-shots{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;align-content:start}
+.camp-shots figure{margin:0;overflow:hidden;border-radius:12px}
+.camp-shots img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;display:block}
+.camp-cap{grid-column:1/-1;font-size:.78rem;color:rgba(242,235,223,.6);margin:2px 0 0}
+
+/* ---------- night band ---------- */
+.night{position:relative;min-height:clamp(460px,62vh,620px);display:grid;place-items:center;text-align:center;color:#fff;overflow:hidden;background:#05070c}
+.night img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 86%}
+.night:after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(5,7,12,.45),rgba(5,7,12,.55))}
+.night .wrap{position:relative;z-index:2;max-width:820px;padding-top:clamp(50px,8vw,90px);padding-bottom:clamp(50px,8vw,90px)}
+.night h2{color:#fff;font-size:clamp(1.9rem,4vw,3.2rem);margin-bottom:.4em}
+.night p{color:rgba(255,255,255,.85);max-width:56ch;margin:0 auto 26px}
+
+/* ---------- day by day ---------- */
+.days{background:var(--paper)}
+.day-cols{display:grid;grid-template-columns:1fr;gap:clamp(26px,4vw,52px)}
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{display:grid;grid-template-columns:62px 1fr;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);font-size:.96rem}
+.timeline li:last-child{border-bottom:0}
+.timeline b{font-size:.85rem;letter-spacing:.04em;color:var(--accent2);font-weight:800;padding-top:2px}
+.daycard{background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(20px,2.4vw,30px)}
+.daycard h3{display:flex;align-items:baseline;gap:10px;font-size:1.12rem;margin-bottom:14px}
+.daycard .n{font-size:.7rem;letter-spacing:.16em;font-weight:800;color:var(--accent)}
+
+/* ---------- journey ---------- */
+.journey{background:var(--sand2)}
+.jgrid{display:grid;grid-template-columns:1fr;gap:14px}
+.jcard{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.jcard img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.jcard .pad{padding:16px 16px 18px}
+.jcard h3{font-size:1.02rem;margin-bottom:5px}
+.jcard p{font-size:.9rem;color:var(--soft);margin:0}
+
+/* ---------- gallery ---------- */
+.gallery{background:var(--paper)}
+.ggrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.ggrid figure{margin:0;position:relative;overflow:hidden;border-radius:13px;background:#e7dccb}
+.ggrid img{width:100%;height:100%;aspect-ratio:4/5;object-fit:cover;display:block;transition:transform .5s}
+.ggrid figure:hover img{transform:scale(1.03)}
+.ggrid figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 12px 10px;font-size:.76rem;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.7))}
+.ggrid .wide{grid-column:1/-1}
+.ggrid .wide img{aspect-ratio:16/9}
+
+/* ---------- video ---------- */
+.video{background:var(--sand2);text-align:center}
+.video .wrap{max-width:900px}
+.vbox{max-width:320px;margin:clamp(20px,3vw,34px) auto 0;border-radius:20px;overflow:hidden;background:#000;box-shadow:0 18px 44px rgba(0,0,0,.22)}
+.vbox video{display:block;width:100%;height:auto}
+.vnote{font-size:.85rem;color:var(--soft);margin:14px 0 0}
+
+/* ---------- europe ---------- */
+.europe{background:var(--paper)}
+.euro-grid{display:grid;grid-template-columns:1fr;gap:clamp(26px,4vw,52px)}
+.euro-text h3{margin-top:1.5rem;font-size:1.08rem}
+.euro-text h3:first-child{margin-top:0}
+.euro-text p{color:var(--soft);font-size:.97rem;margin-bottom:.6em}
+.euro-photos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;align-content:start}
+.euro-photos img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px;display:block}
+
+/* ---------- season ---------- */
+.season{background:var(--sand);text-align:center}
+.season .wrap{max-width:780px}
+.season .tag{margin-bottom:14px}
+.season p{color:var(--soft);max-width:52ch;margin:0 auto 22px}
+
+/* ---------- reviews ---------- */
+.reviews{background:var(--paper)}
+.rgrid{display:grid;grid-template-columns:1fr;gap:14px}
+.rcard{margin:0;background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.rcard p{margin:0;font-size:.97rem;line-height:1.6}
+.rcard p:before{content:"\201C"}
+.rcard p:after{content:"\201D"}
+.rcard figcaption{font-size:.8rem;color:var(--soft);margin-top:auto}
+
+/* ---------- trips ---------- */
+.trips{background:#0c0a08;color:#f2ebdf}
+.trips h2{color:#fff}
+.trips .lede{color:rgba(242,235,223,.72)}
+.tgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:clamp(22px,3vw,34px)}
+.tgrid img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px;display:block}
+
+/* ---------- faq ---------- */
+.faq{background:var(--sand)}
+.faq details{border-bottom:1px solid rgba(23,19,15,.16);padding:18px 0}
+.faq details:first-of-type{border-top:1px solid rgba(23,19,15,.16)}
+.faq summary{list-style:none;cursor:pointer;display:flex;align-items:flex-start;justify-content:space-between;gap:18px;
+  font-family:var(--serif);font-size:clamp(1.02rem,1.4vw,1.16rem);font-weight:500;line-height:1.35}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";font-size:1.3rem;line-height:1;color:var(--accent2);flex:none}
+.faq details[open] summary:after{content:"\2013"}
+.faq .ans{padding:12px 0 0;max-width:72ch;font-size:.96rem;color:var(--soft)}
+.faq .ans p{margin:0 0 .8em}
+.faq .ans h4{margin:1.1em 0 .3em;font-size:.98rem;color:var(--ink)}
+.faq .ask{display:inline-block;margin-top:6px;font-size:.86rem;font-weight:700;color:var(--wa);text-decoration:none;border-bottom:1px solid rgba(31,170,85,.5)}
+
+/* ---------- explore ---------- */
+.explore{background:var(--paper)}
+.xlist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:10px 26px}
+.xlist a{text-decoration:none;font-size:.95rem;color:var(--ink);border-bottom:1px solid transparent;padding-bottom:2px}
+.xlist a:hover{border-color:var(--accent)}
+.xlangs{margin-top:26px;font-size:.9rem;color:var(--soft)}
+.xlangs a{color:var(--soft)}
+
+/* ---------- footer ---------- */
+.foot{background:#0a0908;color:#e6ddd0;padding:clamp(44px,6vw,72px) 0 28px;font-size:.92rem}
+.foot a{color:inherit;text-decoration:none}
+.foot a:hover{color:#fff;text-decoration:underline}
+.foot-brand{display:inline-flex;align-items:center;gap:11px;font-weight:700;margin-bottom:18px}
+.foot-brand img{width:42px;height:42px;border-radius:50%}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0 0 16px;font-size:.88rem}
+.foot-nav a{opacity:.86}
+.foot-meta{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.84rem;opacity:.72;margin-bottom:14px}
+.foot-find{font-size:.8rem;opacity:.6;line-height:1.9}
+.foot small{display:block;margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);opacity:.6;font-size:.8rem}
+.foot .confirm{opacity:.75;font-size:.84rem;margin:0 0 4px}
+
+/* ---------- sticky mobile cta ---------- */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:45;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  background:rgba(10,9,8,.94);backdrop-filter:blur(10px);border-top:1px solid rgba(255,255,255,.12);
+  display:flex;align-items:center;gap:12px;transform:translateY(120%);transition:transform .3s ease}
+.sticky.on{transform:none}
+.sticky .btn{flex:1}
+.sticky small{color:rgba(244,236,224,.7);font-size:.72rem;line-height:1.3}
+
+/* ---------- motion ---------- */
+.r{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
+.r.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.r{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* ---------- responsive ---------- */
+@media(min-width:640px){
+  .quotes{grid-template-columns:repeat(2,1fr)}
+  .jgrid{grid-template-columns:repeat(2,1fr)}
+  .rgrid{grid-template-columns:repeat(2,1fr)}
+  .bookform{grid-template-columns:1fr 1fr}
+  .bookform .full{grid-column:1/-1}
+  .xlist{grid-template-columns:repeat(2,1fr)}
+  .tgrid{grid-template-columns:repeat(3,1fr)}
+}
+@media(min-width:900px){
+  .nudge-grid{grid-template-columns:1fr 1fr}
+  .proof-top{grid-template-columns:1.05fr .95fr}
+  .quotes{grid-template-columns:repeat(3,1fr)}
+  .strip{grid-template-columns:repeat(4,1fr)}
+  .feat{grid-template-columns:1.02fr 1fr}
+  .feat-pic{min-height:100%}
+  .row{grid-template-columns:110px 1fr auto;padding:14px}
+  .row img{width:110px;height:92px}
+  .row-go{display:block}
+  .camp-grid{grid-template-columns:1.05fr .95fr}
+  .camp-shots{grid-template-columns:repeat(2,1fr)}
+  .day-cols{grid-template-columns:1fr 1fr}
+  .jgrid{grid-template-columns:repeat(4,1fr)}
+  .ggrid{grid-template-columns:repeat(4,1fr)}
+  .ggrid .wide{grid-column:span 2}
+  .ggrid .wide img{aspect-ratio:4/5}
+  .euro-grid{grid-template-columns:1.08fr .92fr}
+  .euro-photos{grid-template-columns:1fr;grid-template-rows:repeat(3,1fr)}
+  .euro-photos img{aspect-ratio:4/3;height:100%}
+  .rgrid{grid-template-columns:repeat(3,1fr)}
+  .tgrid{grid-template-columns:repeat(4,1fr)}
+  .xlist{grid-template-columns:repeat(3,1fr)}
+  .sticky{display:none}
+}
+@media(max-width:639px){
+  .topline{display:none}
+  .hero-cta{flex-direction:column;align-items:stretch;gap:6px}
+  .hero-cta .btn-wa{width:100%}
+  .hero-cta .btn-line{border:0;background:none;padding:.55em 0;justify-content:flex-start;text-decoration:underline;
+    text-underline-offset:4px;font-weight:700;opacity:.92;font-size:.95rem}
+  .nav-right .nav-cta{display:none}
+  .menu-m{display:block}
+  .hero-in{padding-top:96px}
+  .glance ul{grid-template-columns:repeat(2,1fr)}
+  .glance li{border-top:1px solid rgba(255,255,255,.09)}
+  .glance li:nth-child(odd){border-left:0}
+  .glance li:last-child{grid-column:1/-1}
+  .hero{min-height:88svh}
+  .camp-shots figure.wide img{aspect-ratio:4/3}
+  body{padding-bottom:0}
+}
+</style>
+</head>
+<body>
+
+<div class="head-fix" id="headFix">
+  <div class="topline"><div class="wrap">
+    <span>White Desert, Egypt &middot; open 24 hours, every day</span>
+    <span><a href="tel:+201278220004">Call +20 127 822 0004</a> &nbsp;&middot;&nbsp; <a href="https://wa.me/201278220004?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20a%20White%20Desert%20trip%20from%20Cairo." rel="noopener">WhatsApp</a></span>
+  </div></div>
+  <nav class="nav" aria-label="Main"><div class="wrap">
+    <a class="brand" href="/"><img src="/img/logo-96.webp" width="34" height="34" alt="" loading="eager"><span>Explore White Desert</span></a>
+    <details class="menu lang"><summary>EN</summary>
+      <div class="panel langs">
+        <a href="/" class="on">EN</a><a href="/de/">DE</a><a href="/fr/">FR</a><a href="/ja/">JA</a><a href="/ko/">KO</a><a href="/ru/">RU</a>
+        <a href="/pt/">PT</a><a href="/it/">IT</a><a href="/es/">ES</a><a href="/ar/">AR</a><a href="/tr/">TR</a><a href="/zh/">ZH</a>
+      </div>
+    </details>
+    <div class="navlinks">
+      <a href="#trips">The trips</a>
+      <a href="#camp">The camp</a>
+      <a href="#days">Day by day</a>
+      <a href="/gallery/">Photos</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+      <details class="menu"><summary>More</summary>
+        <div class="panel">
+          <a href="/about/">About</a><a href="/blog/">Blog</a><a href="/guides/">Guides</a>
+          <a href="/white-desert-from-hurghada/">From Hurghada</a><a href="/white-desert-from-sharm-el-sheikh/">From Sharm</a>
+          <a href="/white-desert-from-luxor/">From Luxor</a><a href="/white-desert-from-alexandria/">From Alexandria</a>
+          <a href="/white-desert-from-cairo-hotels/">Pickup in Cairo</a><a href="/white-desert-from-germany/">From Germany</a>
+          <a href="/white-desert-from-usa/">From the USA</a><a href="/white-desert-from-france/">From France</a>
+          <a href="/white-desert-from-switzerland/">From Switzerland</a><a href="/white-desert-from-netherlands/">From the Netherlands</a>
+          <a href="/contact/">Contact</a>
+        </div>
+      </details>
+    </div>
+    <div class="nav-right">
+      <details class="menu menu-m"><summary>Menu</summary>
+        <div class="panel">
+          <a href="#trips">The trips</a><a href="#camp">The camp</a><a href="#days">Day by day</a>
+          <a href="#photos">Photos</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a>
+          <a href="#book">Book it</a><a href="/about/">About</a><a href="/guides/">Guides</a><a href="/contact/">Contact</a>
+        </div>
+      </details>
+      <a class="btn btn-line nav-cta" href="https://wa.me/201278220004?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20a%20White%20Desert%20trip%20from%20Cairo." rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.3-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4 0-.5.1-.7l.4-.5c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.5 4 5.3 5.3 0 0 0 3.2.7 2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3z"/></svg>
+        Book on WhatsApp</a>
+    </div>
+  </div></nav>
+</div>
+
+<header class="hero" id="top">
+  <picture>
+    <source media="(max-width:759px)" srcset="/img/guest-milkyway.webp">
+    <img src="/img/v3-hero-night-desk.webp" width="1920" height="1080" fetchpriority="high"
+      alt="A guest standing on a dune under the Milky Way, White Desert, Egypt">
+  </picture>
+  <div class="wrap hero-in">
+    <p class="hero-eyebrow">Bahariya Oasis &middot; White Desert</p>
+    <h1>Sleep under the stars in the White Desert, a two&#8209;day trip from Cairo.</h1>
+    <p class="hero-sub">Two days and one night in the White Desert, four hours south of Cairo. 4x4, Bedouin guide, camp and all meals included.</p>
+    <div class="hero-cta">
+      <a class="btn btn-wa" href="https://wa.me/201278220004?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20a%20White%20Desert%20trip%20from%20Cairo." rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.3-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4 0-.5.1-.7l.4-.5c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.5 4 5.3 5.3 0 0 0 3.2.7 2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3z"/></svg>
+        Book on WhatsApp</a>
+      <a class="btn btn-line" href="#days">See the two days, hour by hour</a>
+    </div>
+    <p class="hero-proof">
+      <span><span class="star">&#9733;</span> <a href="https://www.tripadvisor.com/Attraction_Review-g303850-d32977405-Reviews-Explore_White_Desert_Bawiti-Bawiti_Giza_Governorate.html" rel="noopener">5.0 on TripAdvisor, 12 reviews</a></span>
+      <span>You choose the date</span>
+      <span>We collect you anywhere in Cairo</span>
+      <span>You pay after the trip</span>
+    </p>
+  </div>
+</header>
+
+<div class="glance">
+  <ul class="wrap">
+    <li><b>The trip</b>2 days, 1 night</li>
+    <li><b>Pickup</b>Anywhere in Cairo</li>
+    <li><b>Group size</b>1 to 10 people</li>
+    <li><b>Your guides</b>Arabic &amp; English</li>
+    <li><b>Season</b>Oct to May, summer on request</li>
+  </ul>
+</div>
+
+<section class="proof sec" id="proof">
+  <div class="wrap">
+    <div class="proof-top">
+      <div class="r">
+        <p class="eyebrow">Why people book us</p>
+        <h2>Five stars, twelve times over.</h2>
+        <div class="rating">
+          <span class="big">5.0</span>
+          <span><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <small>12 reviews on our independent TripAdvisor listing</small></span>
+        </div>
+        <p style="margin:16px 0 0"><a class="link" href="https://www.tripadvisor.com/Attraction_Review-g303850-d32977405-Reviews-Explore_White_Desert_Bawiti-Bawiti_Giza_Governorate.html" rel="noopener">Read all 12 on TripAdvisor</a></p>
+      </div>
+      <div class="r">
+        <ul class="trust">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Bedouin-run.</b> Local White Desert guides who live and work in Bahariya.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Every photo on this site is from our own trips.</b> No stock, no borrowed pictures.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>You talk directly with the team on WhatsApp.</b> No middlemen, no call centre.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="quotes">
+      <figure class="quote r"><p>&ldquo;Karim and his cousin made our trip of 4 women safe and enjoyable. White desert is so beautiful, no words can describe it. Food under stars and in his home was delicious.&rdquo;</p><figcaption>Kalina B &middot; November 2026 &middot; TripAdvisor</figcaption></figure>
+      <figure class="quote r"><p>&ldquo;Dinner was incredible: wood-fired meat, soup, vegetables and rice. An outstanding meal, worthy of a five-star restaurant!&rdquo;</p><figcaption>Ana&euml;lle O &middot; November 2026 &middot; TripAdvisor</figcaption></figure>
+      <figure class="quote r"><p>&ldquo;A beautiful, peaceful, moonlit night in the White Desert, with tea by the fire. Karim was a great guide, and I really appreciated the relaxed pace of the experience.&rdquo;</p><figcaption>Flo K &middot; November 2026 &middot; TripAdvisor</figcaption></figure>
+    </div>
+    <div class="strip r">
+      <figure><img src="/img/sunset-ledge-couple-480.webp" srcset="/img/sunset-ledge-couple-480.webp 480w, /img/sunset-ledge-couple.webp 1080w" sizes="(max-width:899px) 50vw, 25vw" width="1080" height="1440" loading="lazy" alt="Two guests watching the sun set from a white chalk ledge in the White Desert"><figcaption>Guests at sunset, on our own trip</figcaption></figure>
+      <figure><img src="/img/black-desert-heart-group-480.webp" srcset="/img/black-desert-heart-group-480.webp 480w, /img/black-desert-heart-group.webp 1280w" sizes="(max-width:899px) 50vw, 25vw" width="1280" height="960" loading="lazy" alt="Our guests inside a heart-shaped stone circle in the Black Desert"><figcaption>A heart of stones in the Black Desert</figcaption></figure>
+      <figure><img src="/img/campfire-colorful-tents-480.webp" srcset="/img/campfire-colorful-tents-480.webp 480w, /img/campfire-colorful-tents.webp 959w" sizes="(max-width:899px) 50vw, 25vw" width="959" height="960" loading="lazy" alt="Campfire in the sand in front of the row of tents at our desert camp"><figcaption>Campfire, before dinner</figcaption></figure>
+      <figure><img src="/img/kareem-with-guest-480.webp" srcset="/img/kareem-with-guest-480.webp 480w, /img/kareem-with-guest-960.webp 960w" sizes="(max-width:899px) 50vw, 25vw" width="960" height="768" loading="lazy" alt="Kareem, who runs Explore White Desert, with a guest in the White Desert"><figcaption>Kareem, who runs the trips, with a guest</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="choice sec" id="trips">
+  <div class="wrap">
+    <div class="head r">
+      <p class="eyebrow">The trips</p>
+      <h2>Four ways into the White Desert.</h2>
+      <p class="lede">Same Bedouin team, same 4x4, same pickup anywhere in Cairo. What changes is how many nights you spend out there, and what you add on the way. Every trip runs on the dates you choose, private or shared.</p>
+    </div>
+
+    <article class="feat r">
+      <div class="feat-pic"><img src="/img/chalk-sunset-wide-1200.webp" width="1200" height="920" loading="lazy" alt="Sunset over the white chalk field of the White Desert, with the mushroom formations in silhouette"></div>
+      <div class="feat-body">
+        <div class="meta"><span class="tag tag-solid">2 days / 1 night</span><span class="tag">The core trip</span></div>
+        <h3>White Desert Safari</h3>
+        <p>The one everything else is built on: the Black Desert, Crystal Mountain, Agabat Valley, and a night in the white chalk field.</p>
+        <ul class="inc">
+          <li>Black Desert volcanic hills, Crystal Mountain and the cold spring</li>
+          <li>Agabat Valley, sunset between the chalk formations, campfire and stargazing</li>
+          <li>Pickup and drop-off at any address in Cairo, 4x4 and Bedouin guide</li>
+          <li>Camp with mattresses and thick blankets, all meals cooked at the camp</li>
+        </ul>
+        <div class="feat-cta">
+          <a class="btn btn-ink" href="/white-desert-safari-2-days/">See the full program &rarr;</a>
+          <a class="btn btn-wa" href="https://wa.me/201278220004?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20the%202-day%20White%20Desert%20Safari." rel="noopener">Book on WhatsApp</a>
+        </div>
+      </div>
+    </article>
+
+    <div class="rows">
+      <a class="row r" href="/white-desert-explorer-3-days/">
+        <img src="/img/golden-mushroom-480.webp" width="480" height="480" loading="lazy" alt="Golden mushroom chalk formation in the White Desert">
+        <div>
+          <div class="meta"><span class="tag">3 days / 2 nights</span></div>
+          <h3>White Desert Explorer</h3>
+          <p class="adds"><b>Adds:</b> a second night in the desert, and a whole day among the formations.</p>
+        </div>
+        <span class="row-go">See the program &rarr;</span>
+      </a>
+      <a class="row r" href="/white-desert-bahariya-adventure-3-days/">
+        <img src="/img/black-desert-heart-group-480.webp" width="480" height="480" loading="lazy" alt="Guests inside a heart-shaped stone circle in the Black Desert">
+        <div>
+          <div class="meta"><span class="tag">3 days / 2 nights</span></div>
+          <h3>White Desert &amp; Bahariya Adventure</h3>
+          <p class="adds"><b>Adds:</b> the oasis on the way home: palm grove, old oasis, salt lake and English Mountain.</p>
+        </div>
+        <span class="row-go">See the program &rarr;</span>
+      </a>
+      <a class="row r" href="/white-desert-safari-3-days-gara-cave/">
+        <img src="/img/mushroom-chicken-rock-golden-480.webp" width="480" height="480" loading="lazy" alt="The Mushroom and Chicken Rock in golden light in the White Desert">
+        <div>
+          <div class="meta"><span class="tag">3 days / 2 nights</span></div>
+          <h3>White Desert &amp; Gara Cave</h3>
+          <p class="adds"><b>Adds:</b> the Gara Cave expedition on day two, and a second night in the desert.</p>
+        </div>
+        <span class="row-go">See the program &rarr;</span>
+      </a>
+    </div>
+    <p class="price-line">Prices per person, what each trip includes and what changes the price: <a href="/guides/white-desert-tour-price/">White Desert tour price from Cairo</a>.</p>
+  </div>
+</section>
+
+<section class="nudge sec" id="book">
+  <div class="wrap">
+    <div class="nudge-grid">
+    <div class="r">
+      <p class="eyebrow">Book it</p>
+      <h2>Tell us your date. We&rsquo;ll send the price.</h2>
+      <p class="lede">We confirm the date and the price on WhatsApp, and nothing is paid before the trip.</p>
+      <ol class="steps">
+      <li><b>Send your date</b><span>Tell us the day, how many of you, and where in Cairo to collect you.</span></li>
+      <li><b>We confirm on WhatsApp</b><span>You get the price for your group and the date confirmed.</span></li>
+        <li><b>You pay after the trip</b><span>No deposit and no card. If you cancel, you owe nothing.</span></li>
+      </ol>
+    </div>
+    <form class="bookform r" id="waBook" novalidate>
+      <label>Your date<input type="date" name="date"></label>
+      <label>People<input type="number" name="people" min="1" max="10" value="2"></label>
+      <label class="full">Your name (optional)<input type="text" name="name" autocomplete="name" placeholder="Name"></label>
+      <label class="full">Where we collect you in Cairo (optional)<input type="text" name="pickup" placeholder="Hotel or address"></label>
+      <label class="check full"><input type="checkbox" name="unsure"> I&rsquo;m not sure of my date yet</label>
+      <div class="full">
+        <button type="submit" class="btn btn-wa">Get my date and price on WhatsApp</button>
+        <p class="fine">This opens WhatsApp with your details already written in.</p>
+      </div>
+    </form>
+    </div>
+  </div>
+</section>
+
+<section class="camp sec" id="camp">
+  <div class="wrap">
+    <div class="camp-grid">
+      <div class="camp-text r">
+        <p class="eyebrow">The night</p>
+        <h2>What the camp actually is.</h2>
+        <p>Tents in the sand, set up by our own team before you arrive. Each one has a mattress and thick blankets; you sleep on the ground inside it, not on a bed. Dinner is cooked at the camp on the fire, and the fire stays lit while people are still awake.</p>
+        <p>There is a private toilet tent at the camp, and no shower: it is one night in a desert, and we would rather say that plainly than let you find out at midnight. Bring a head torch and a warm layer for the hours after sunset.</p>
+        <p style="margin-top:22px"><a class="btn btn-line" href="#book">Ask for your date</a></p>
+      </div>
+      <div class="camp-shots r">
+        <figure><img src="/img/camp-tents-dusk-680.webp" width="768" height="1151" loading="lazy" alt="The row of tents in front of the chalk formations at dusk"></figure>
+        <figure><img src="/img/camp-tent-lit-night-960.webp" width="960" height="1280" loading="lazy" alt="The lit orange tent at night with the campfire and people in the distance"></figure>
+        <figure><img src="/img/camp-tent-4x4-sunset-960.webp" width="960" height="720" loading="lazy" alt="The big tent and the 4x4 at sunset"></figure>
+        <figure><img src="/img/camp-dinner-bowls-800.webp" width="1200" height="1600" loading="lazy" alt="Dinner bowls on the rug at night, lit by candlelight"></figure>
+        <p class="camp-cap">Dinner at the camp, on the rug, by candlelight.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="night" aria-label="The night sky over the camp">
+  <img src="/img/camp-tents-starry-night.webp" width="1280" height="786" loading="lazy" alt="Tents and a campfire under a sky full of stars in the White Desert">
+  <div class="wrap">
+    <h2>A Bedouin camp under more stars than you knew existed.</h2>
+    <p>Sunset paints the white rocks gold, then pink, then silver. In the evening the fire is lit at camp. Then the sky takes over. No light pollution, no crowds, no noise. Just the starry sky over your tent.</p>
+    <a class="btn btn-wa" href="#book">Ask for dates</a>
+  </div>
+</section>
+
+<section class="days sec" id="days">
+  <div class="wrap">
+    <div class="head r">
+      <p class="eyebrow">Day by day</p>
+      <h2>Two days, hour by hour.</h2>
+      <p class="lede">This is the 2-day trip as it actually runs. The 3-day trips add a second night, and either the oasis or the Gara Cave on the way back.</p>
+    </div>
+    <div class="day-cols">
+      <div class="daycard r">
+        <h3><span class="n">DAY 1</span> Cairo &rarr; Bahariya &rarr; the White Desert</h3>
+        <ul class="timeline">
+          <li><b>07:00</b><span>Pickup from anywhere in Cairo: your hotel, the airport, or any address you choose. Drive south, 4-5 hours with a short stop.</span></li>
+          <li><b>11:30</b><span>Bahariya Oasis, switch to the 4x4.</span></li>
+          <li><b>13:00</b><span>Black Desert volcanic hills and the cold spring.</span></li>
+          <li><b>15:00</b><span>Crystal Mountain and the golden cliffs of Agabat Valley.</span></li>
+          <li><b>17:00</b><span>Sunset between the chalk formations of the White Desert.</span></li>
+          <li><b>19:00</b><span>Campfire at camp, stargazing, sleep under the stars.</span></li>
+        </ul>
+      </div>
+      <div class="daycard r">
+        <h3><span class="n">DAY 2</span> Sunrise &rarr; Mushroom Rock &rarr; Cairo</h3>
+        <ul class="timeline">
+          <li><b>06:00</b><span>Sunrise between the white rocks, morning at camp.</span></li>
+          <li><b>08:00</b><span>Mushroom and Chicken Rock, the Valley of the Tents.</span></li>
+          <li><b>09:30</b><span>Sandboarding on the dunes.</span></li>
+          <li><b>11:00</b><span>Drive back toward Bahariya.</span></li>
+          <li><b>17:00</b><span>Drop-off at any address in Cairo you choose.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="journey sec" id="journey">
+  <div class="wrap">
+    <div class="head r">
+      <p class="eyebrow">The journey</p>
+      <h2>Four to five hours from Cairo, another planet.</h2>
+      <p class="lede">The road south from Cairo crosses volcanic black hills, a cold spring hidden in the dunes and the golden cliffs of Agabat Valley, before the world turns white.</p>
+    </div>
+    <div class="jgrid">
+      <article class="jcard r"><img src="/img/black-desert-480.webp" srcset="/img/black-desert-480.webp 480w, /img/black-desert.webp 960w" sizes="(max-width:899px) 92vw, 25vw" width="960" height="1280" loading="lazy" alt="Black volcanic mountain rising over golden sand in Egypt's Black Desert"><div class="pad"><h3>The Black Desert</h3><p>Volcanic hills dusted in black basalt, formed around 180 million years ago.</p></div></article>
+      <article class="jcard r"><img src="/img/cold-spring-480.webp" srcset="/img/cold-spring-480.webp 480w, /img/cold-spring.webp 960w" sizes="(max-width:899px) 92vw, 25vw" width="960" height="1200" loading="lazy" alt="Guest splashing into a cold desert spring near Bahariya Oasis"><div class="pad"><h3>A cold spring swim</h3><p>A hidden natural spring in the dunes, the desert's own swimming pool.</p></div></article>
+      <article class="jcard r"><img src="/img/chalk-vista-480.webp" srcset="/img/chalk-vista-480.webp 480w, /img/chalk-vista.webp 1024w" sizes="(max-width:899px) 92vw, 25vw" width="1024" height="1280" loading="lazy" alt="White chalk patches and rippled sand stretching across the White Desert"><div class="pad"><h3>Agabat Valley</h3><p>Golden dunes pressed against white limestone cliffs. Most visitors rush past. We don't.</p></div></article>
+      <article class="jcard r"><img src="/img/mushroom-chicken-480.webp" srcset="/img/mushroom-chicken-480.webp 480w, /img/mushroom-chicken.webp 960w" sizes="(max-width:899px) 92vw, 25vw" width="960" height="1280" loading="lazy" alt="The famous Mushroom and Chicken Rock formation in the White Desert"><div class="pad"><h3>The White Desert</h3><p>Chalk mushrooms and monoliths sculpted by thousands of years of wind.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="gallery sec" id="photos">
+  <div class="wrap">
+    <div class="head r">
+      <p class="eyebrow">Photos</p>
+      <h2>Every photo here is real. Shot on our own trips.</h2>
+      <p class="lede">No stock, no filters, no bought pictures. This is the light you get, the camp you sleep in, and the people you sleep next to.</p>
+    </div>
+    <div class="ggrid">
+      <figure class="r"><img src="/img/golden-mushroom-480.webp" srcset="/img/golden-mushroom-480.webp 480w, /img/golden-mushroom.webp 1080w" sizes="(max-width:899px) 46vw, 24vw" width="1080" height="1080" loading="lazy" alt="Golden mushroom rock against a cloudy blue sky"><figcaption>Golden hour at Mushroom Rock</figcaption></figure>
+      <figure class="r"><img src="/img/sunset-silhouette-480.webp" srcset="/img/sunset-silhouette-480.webp 480w, /img/sunset-silhouette.webp 1080w" sizes="(max-width:899px) 46vw, 24vw" width="1080" height="1350" loading="lazy" alt="Mushroom and Chicken Rock silhouetted against the setting sun"><figcaption>Sunset silhouette</figcaption></figure>
+      <figure class="r"><img src="/img/camp-dusk-bluehour-480.webp" srcset="/img/camp-dusk-bluehour-480.webp 480w, /img/camp-dusk-bluehour.webp 1080w" sizes="(max-width:899px) 46vw, 24vw" width="1080" height="1440" loading="lazy" alt="Camp at dusk: tents, 4x4 and campfire under a deep blue sky"><figcaption>Camp at dusk</figcaption></figure>
+      <figure class="r"><img src="/img/couple-mushroom-480.webp" srcset="/img/couple-mushroom-480.webp 480w, /img/couple-mushroom.webp 960w" sizes="(max-width:899px) 46vw, 24vw" width="960" height="1280" loading="lazy" alt="Two guests leaning on a giant mushroom formation"><figcaption>Guests at Mushroom Rock</figcaption></figure>
+      <figure class="r"><img src="/img/tent-sunset-480.webp" srcset="/img/tent-sunset-480.webp 480w, /img/tent-sunset.webp 846w" sizes="(max-width:899px) 46vw, 24vw" width="846" height="1128" loading="lazy" alt="White mess tent and small campfire under a deep orange sunset"><figcaption>Camp at sunset</figcaption></figure>
+      <figure class="r"><img src="/img/couple-arch-480.webp" srcset="/img/couple-arch-480.webp 480w, /img/couple-arch.webp 959w" sizes="(max-width:899px) 46vw, 24vw" width="959" height="1280" loading="lazy" alt="Couple standing inside a natural chalk arch"><figcaption>The chalk arch</figcaption></figure>
+      <figure class="r"><img src="/img/campfire-night-480.webp" srcset="/img/campfire-night-480.webp 480w, /img/campfire-night.webp 1200w" sizes="(max-width:899px) 46vw, 24vw" width="1200" height="1593" loading="lazy" alt="Kettle heating over a real campfire at night"><figcaption>Campfire at the camp</figcaption></figure>
+      <figure class="r"><img src="/img/fruit-breakfast-spread-480.webp" srcset="/img/fruit-breakfast-spread-480.webp 480w, /img/fruit-breakfast-spread.webp 1080w" sizes="(max-width:899px) 46vw, 24vw" width="1080" height="1440" loading="lazy" alt="Morning at the Bedouin camp in the White Desert"><figcaption>Morning light in the dunes</figcaption></figure>
+    </div>
+    <p style="margin-top:26px"><a class="link" href="/gallery/">More real photos and trip videos &rarr;</a></p>
+  </div>
+</section>
+
+<section class="video sec" id="reel">
+  <div class="wrap">
+    <p class="eyebrow">Video</p>
+    <h2>Ten seconds in the White Desert.</h2>
+    <p class="lede" style="margin:0 auto">No filters, no stock footage: this is what the drive and the camp look like from the 4x4.</p>
+    <div class="vbox">
+      <video controls playsinline preload="metadata" poster="/vid/4x4-reel-poster.jpg" width="1080" height="1920">
+        <source src="/vid/4x4-white-desert-reel.mp4" type="video/mp4">
+        Your browser cannot play this video. <a href="/vid/4x4-white-desert-reel.mp4">Download it here</a>.
+      </video>
+    </div>
+    <p class="vnote">Ten seconds, filmed on one of our trips from the 4x4. Tap to play; the sound is the engine.</p>
+  </div>
+</section>
+
+<section class="europe sec" id="from-europe">
+  <div class="wrap">
+    <div class="head r">
+      <p class="eyebrow">Plan your trip from Europe</p>
+      <h2>A weekend from Europe, a lifetime of stories.</h2>
+    </div>
+    <div class="euro-grid">
+      <div class="euro-text r">
+        <h3>Fly to Cairo (CAI)</h3>
+        <p>Direct flights from most European capitals take 3.5 to 5 hours. Land in Cairo, sleep one night in the city, and we pick you up from anywhere in Cairo you choose at 7:00 the next morning. You are back at the address you choose in Cairo by the following evening.</p>
+        <h3>Visa</h3>
+        <p>Most European passports get an Egyptian visa on arrival at Cairo airport or an e-Visa online in advance. Check the rules for your nationality before you fly.</p>
+        <h3>When to come</h3>
+        <p>October to May is the season: sunny 20-25&deg;C days while Europe freezes. December to February is peak, book early.</p>
+        <h3>What to pack</h3>
+        <p>A warm layer for the desert night, sunscreen, sunglasses and a camera. You sleep in a tent with mattresses and thick blankets.</p>
+      </div>
+      <div class="euro-photos r">
+        <img src="/img/campfire-night-480.webp" srcset="/img/campfire-night-480.webp 480w, /img/campfire-night.webp 1200w" sizes="(max-width:899px) 32vw, 30vw" width="1200" height="1593" loading="lazy" alt="Kettle on the campfire at night in the White Desert camp">
+        <img src="/img/guest-selfie-480.webp" srcset="/img/guest-selfie-480.webp 480w, /img/guest-selfie.webp 960w" sizes="(max-width:899px) 32vw, 30vw" width="960" height="1280" loading="lazy" alt="Guest taking a selfie at sunset in the White Desert">
+        <img src="/img/black-desert-480.webp" srcset="/img/black-desert-480.webp 480w, /img/black-desert.webp 960w" sizes="(max-width:899px) 32vw, 30vw" width="960" height="1280" loading="lazy" alt="Black Desert volcanic mountain over golden sand, on the road from Cairo">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="season sec" id="december">
+  <div class="wrap r">
+    <span class="tag">December dates</span>
+    <h2>Christmas &amp; New Year in the White Desert</h2>
+    <p>Swap snow for sand this December: a campfire on Christmas Eve and New Year's Eve under a sky full of stars. Same 2-day trip, winter dates fill first.</p>
+    <a class="btn btn-ink" href="/christmas-new-year-white-desert/">See the Christmas &amp; New Year trip</a>
+  </div>
+</section>
+
+<section class="reviews sec" id="reviews">
+  <div class="wrap">
+    <div class="head r">
+      <p class="eyebrow">Reviews</p>
+      <h2>What guests say.</h2>
+      <p class="lede">5.0 &#9733; &middot; 12 reviews. Every line below is from our independent TripAdvisor listing, in the traveller's own words.</p>
+    </div>
+    <div class="rgrid">
+      <figure class="rcard r"><p>The price included transportation from Cairo, which was a huge plus! I would highly recommend this experience to anyone looking for a unique getaway filled with adventure, relaxation, and genuine Egyptian hospitality.</p><figcaption>Just J &middot; October 2026</figcaption></figure>
+      <figure class="rcard r"><p>Dinner was incredible: wood-fired meat, soup, vegetables and rice. An outstanding meal, worthy of a five-star restaurant!</p><figcaption>Ana&euml;lle O &middot; November 2026</figcaption></figure>
+      <figure class="rcard r"><p>The sunset, camping under the stars, Bedouin dinner, and 4x4 adventure were incredible. Highly recommended for anyone visiting Egypt!</p><figcaption>Departure15309584243 &middot; September 2026</figcaption></figure>
+      <figure class="rcard r"><p>Karim and his cousin made our trip of 4 women safe and enjoyable. White desert is so beautiful, no words can describe it. Food under stars and in his home was delicious.</p><figcaption>Kalina B &middot; November 2026</figcaption></figure>
+      <figure class="rcard r"><p>A beautiful, peaceful, moonlit night in the White Desert, with tea by the fire. Karim was a great guide, and I really appreciated the relaxed pace of the experience.</p><figcaption>Flo K &middot; November 2026</figcaption></figure>
+      <figure class="rcard r"><p>Everything was amazing! Stunning views, incredible people, excellent food and great guide!</p><figcaption>Aur&eacute;lien B &middot; October 2026</figcaption></figure>
+      <figure class="rcard r"><p>Above all, I was touched by the sincere way you guided us and treated the guests. Thank you so much, Mr. Karim, for letting us enjoy the countless stars in the night sky and the magnificent and vast nature of White Desert National Park.</p><figcaption>Coastal61097400166 &middot; November 2026 &middot; translated from Korean</figcaption></figure>
+      <figure class="rcard r"><p>Among the many tourist spots I visited in Egypt, I felt the most unforgettable emotion. Thank you to Kimo and Ahmed for preparing such a wonderful camping trip and allowing us to have a comfortable time. The food was also excellent.</p><figcaption>PARK BUMGYU &middot; November 2026 &middot; translated from Korean</figcaption></figure>
+    </div>
+    <p style="margin-top:26px"><a class="link" href="https://www.tripadvisor.com/Attraction_Review-g303850-d32977405-Reviews-Explore_White_Desert_Bawiti-Bawiti_Giza_Governorate.html" rel="noopener">All 12 reviews on TripAdvisor &rarr;</a></p>
+  </div>
+</section>
+
+<section class="trips sec" id="real-trips">
+  <div class="wrap">
+    <div class="head r">
+      <p class="eyebrow">Real trips</p>
+      <h2>Guests from past trips, in their own photographs.</h2>
+    </div>
+    <div class="tgrid r">
+      <img src="/img/trip-green-shirt.webp" srcset="/img/trip-green-shirt-450.webp 450w, /img/trip-green-shirt.webp 807w" sizes="(max-width:899px) 46vw, 24vw" width="807" height="900" loading="lazy" alt="A guest with his arms open on a white chalk mound, the mushroom field behind him">
+      <img src="/img/trip-cave-jump.webp" srcset="/img/trip-cave-jump-450.webp 450w, /img/trip-cave-jump.webp 675w" sizes="(max-width:899px) 46vw, 24vw" width="675" height="900" loading="lazy" alt="Four guests jumping together inside the cave arch, silhouetted against the cliff">
+      <img src="/img/trip-spring-group.webp" srcset="/img/trip-spring-group-450.webp 450w, /img/trip-spring-group.webp 900w" sizes="(max-width:899px) 46vw, 24vw" width="900" height="844" loading="lazy" alt="Eight guests sitting in a line along the cold spring with their feet in the water">
+      <img src="/img/trip-mushroom-trio.webp" srcset="/img/trip-mushroom-trio-450.webp 450w, /img/trip-mushroom-trio.webp 720w" sizes="(max-width:899px) 46vw, 24vw" width="720" height="900" loading="lazy" alt="Three guests standing in front of the big mushroom rock under a blue sky">
+      <img src="/img/trip-chalk-edge.webp" srcset="/img/trip-chalk-edge-450.webp 450w, /img/trip-chalk-edge.webp 675w" sizes="(max-width:899px) 46vw, 24vw" width="675" height="900" loading="lazy" alt="A guest sitting on the chalk edge with her back to us, looking out over the desert">
+      <img src="/img/trip-black-desert.webp" srcset="/img/trip-black-desert-450.webp 450w, /img/trip-black-desert.webp 900w" sizes="(max-width:899px) 46vw, 24vw" width="900" height="675" loading="lazy" alt="A guest crouching by the Gebel El Marsous sign with the black desert behind">
+      <img src="/img/trip-oasis-couple.webp" srcset="/img/trip-oasis-couple-450.webp 450w, /img/trip-oasis-couple.webp 900w" sizes="(max-width:899px) 46vw, 24vw" width="900" height="676" loading="lazy" alt="A couple sitting on the rugs by the oasis spring, green water in front">
+      <img src="/img/trip-1-sun-heart.webp" srcset="/img/trip-1-sun-heart-360.webp 360w, /img/trip-1-sun-heart.webp 720w" sizes="(max-width:899px) 46vw, 24vw" width="720" height="960" loading="lazy" alt="A guest sitting on the white chalk floor holding the setting sun between her hands">
+    </div>
+  </div>
+</section>
+
+<section class="faq sec" id="faq">
+  <div class="wrap">
+    <div class="head r">
+      <p class="eyebrow">Questions</p>
+      <h2>Before you ask.</h2>
+      <p class="lede">Tap a question to open it. Every one of them can also be sent straight to us on WhatsApp, already written out.</p>
+    </div>
+    <div class="r">
+      <details>
+        <summary>How much does it cost?</summary>
+        <div class="ans"><p>Both trips are priced per person, and we send you the price on WhatsApp. You pay after the trip. You choose the date: message us on WhatsApp and we confirm it.</p>
+        <a class="ask" href="https://wa.me/201278220004?text=Hi%2C%20how%20much%20does%20the%20White%20Desert%20trip%20cost%3F" rel="noopener">Ask this on WhatsApp &rarr;</a></div>
+      </details>
+      <details>
+        <summary>Where is the White Desert?</summary>
+        <div class="ans"><p>The White Desert (Sahara el Beyda) is a protected reserve near Farafra Oasis, about 370 km southwest of Cairo. Our route also covers Bahariya Oasis, the Black Desert and Agabat Valley.</p>
+        <a class="ask" href="https://wa.me/201278220004?text=Hi%2C%20where%20is%20the%20White%20Desert%3F" rel="noopener">Ask this on WhatsApp &rarr;</a></div>
+      </details>
+      <details>
+        <summary>When is the best time to visit?</summary>
+        <div class="ans"><p>October to May: mild sunny days around 20-25&deg;C and cool, crisp nights. It&rsquo;s the perfect winter-sun escape from Europe. Summer trips run too, but days are hot.</p>
+        <a class="ask" href="https://wa.me/201278220004?text=Hi%2C%20when%20is%20the%20best%20time%20to%20visit%20the%20White%20Desert%3F" rel="noopener">Ask this on WhatsApp &rarr;</a></div>
+      </details>
+      <details>
+        <summary>How do I book?</summary>
+        <div class="ans"><p>Message us on WhatsApp at +20 127 822 0004. We reply with the price, open dates and everything you need. You talk directly with the team that runs the trip, no middlemen. See our <a href="/booking-policy/">booking, payment and cancellation policy</a>.</p>
+        <a class="ask" href="https://wa.me/201278220004?text=Hi%2C%20I%27d%20like%20to%20book%20a%20White%20Desert%20trip." rel="noopener">Ask this on WhatsApp &rarr;</a></div>
+      </details>
+      <details>
+        <summary>Do I pay a deposit, and what if I cancel?</summary>
+        <div class="ans"><p>No deposit and no card: nothing is paid before the trip, you pay after it. If you cancel, you owe nothing. If we cancel the trip, you pay nothing for the trip. Full details in our <a href="/booking-policy/">booking and cancellation policy</a>.</p></div>
+      </details>
+      <details>
+        <summary>Can I book a private trip, or do I join a group?</summary>
+        <div class="ans"><p>A private trip runs on the dates you choose. Shared departures have no fixed calendar: the date is arranged over WhatsApp, so send us the days that suit you and we will tell you what is possible.</p></div>
+      </details>
+      <details>
+        <summary>Do I need camping or safari experience?</summary>
+        <div class="ans"><p>None. Our Bedouin guides handle the driving, the camp and the cooking. Bring warm layers for the night, sunscreen and a camera.</p>
+        <a class="ask" href="https://wa.me/201278220004?text=Hi%2C%20do%20I%20need%20camping%20experience%20for%20the%20White%20Desert%20trip%3F" rel="noopener">Ask this on WhatsApp &rarr;</a></div>
+      </details>
+      <details>
+        <summary>Is it good for solo travelers and women?</summary>
+        <div class="ans"><p>Yes. Trips run in small groups, so solo travelers join a friendly group the whole way, and a private trip for your own group is also possible. Many of our guests are women traveling solo from Europe.</p>
+        <a class="ask" href="https://wa.me/201278220004?text=Hi%2C%20is%20the%20White%20Desert%20trip%20good%20for%20solo%20travellers%3F" rel="noopener">Ask this on WhatsApp &rarr;</a></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="explore sec" id="explore-more" aria-label="More White Desert trips and guides">
+  <div class="wrap">
+    <div class="head r">
+      <p class="eyebrow">Explore more</p>
+      <h2>White Desert tours, camping and guides.</h2>
+    </div>
+    <ul class="xlist r">
+      <li><a href="/white-desert-safari-2-days/">White Desert safari from Cairo, 2 days / 1 night</a></li>
+      <li><a href="/white-desert-safari-3-days-gara-cave/">White Desert and Gara Cave, 3 days / 2 nights</a></li>
+      <li><a href="/white-desert-overnight-from-cairo/">White Desert overnight tour from Cairo</a></li>
+      <li><a href="/white-desert-safari-2-days/">White Desert camping from Cairo</a></li>
+      <li><a href="/white-desert-camping-bahariya/">White Desert camping in Bahariya Oasis</a></li>
+      <li><a href="/white-desert-stargazing/">White Desert stargazing night</a></li>
+      <li><a href="/white-desert-photography-tour/">White Desert photography tour</a></li>
+      <li><a href="/white-desert-honeymoon/">White Desert honeymoon night</a></li>
+      <li><a href="/guides/best-time-to-visit-white-desert/">Best time to visit the White Desert</a></li>
+      <li><a href="/guides/cairo-to-white-desert/">How to get from Cairo to the White Desert</a></li>
+      <li><a href="/guides/bahariya-oasis-guide/">Bahariya Oasis guide</a></li>
+      <li><a href="/guides/farafra-vs-bahariya-oasis/">Farafra vs Bahariya Oasis</a></li>
+      <li><a href="/guides/black-desert-egypt/">Black Desert, Egypt</a></li>
+      <li><a href="/faq/">White Desert tour FAQ</a></li>
+      <li><a href="/white-desert-from-uk/">White Desert tour from the UK</a></li>
+    </ul>
+    <p class="xlangs r">Also in: <a href="/fr/">Fran&ccedil;ais</a> &middot; <a href="/de/">Deutsch</a> &middot; <a href="/es/">Espa&ntilde;ol</a> &middot; <a href="/it/">Italiano</a> &middot; <a href="/pt/">Portugu&ecirc;s</a> &middot; <a href="/nl/">Nederlands</a> &middot; <a href="/pl/">Polski</a> &middot; <a href="/cs/">&#268;e&scaron;tina</a> &middot; <a href="/ar/">&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577;</a> &middot; <a href="/ja/">&#26085;&#26412;&#35486;</a> &middot; <a href="/ko/">&#54620;&#44397;&#50612;</a> &middot; <a href="/ru/">&#1056;&#1091;&#1089;&#1089;&#1082;&#1080;&#1081;</a> &middot; <a href="/da/">Dansk</a> &middot; <a href="/sv/">Svenska</a></p>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <a href="/" class="foot-brand"><img src="/img/logo-96.webp" width="42" height="42" alt="" loading="lazy"><span>Explore White Desert</span></a>
+    <p style="margin:0 0 14px;font-size:.9rem"><a href="https://telegra.ph/All-White-Desert-guides-in-English-12-04" target="_blank" rel="noopener">All White Desert guides in English</a> &middot; <a href="https://whitedesertegypttrips.wordpress.com/all-white-desert-guides/" target="_blank" rel="noopener">All White Desert guides on our blog</a></p>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="/">Home</a><a href="/booking-policy/">Booking policy</a><a href="#days">Itinerary</a><a href="/white-desert-safari-2-days/">Full program</a><a href="#faq">FAQ</a><a href="/guides/">Guides</a><a href="/gallery/">Photos</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/white-desert-honeymoon/">Honeymoon</a><a href="/links/">All links</a>
+    </nav>
+    <div class="foot-meta">
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Explore+white+desert&amp;query_place_id=ChIJ8f4VFl9NXRQR-iC_ZZ1KCP8" rel="noopener" target="_blank">Google Maps</a>
+      <a href="https://www.instagram.com/explore_white_desert/" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/WhiteDesertTours/" rel="noopener">Facebook</a>
+      <a href="https://www.tripadvisor.com/Attraction_Review-g303850-d32977405-Reviews-Explore_White_Desert_Bawiti-Bawiti_Giza_Governorate.html" rel="noopener">TripAdvisor</a>
+      <a href="https://wa.me/201278220004?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20a%20White%20Desert%20trip%20from%20Cairo." rel="noopener">WhatsApp +20 127 822 0004</a>
+      <a href="/stories/white-desert-safari/" rel="noopener">Web Story</a>
+    </div>
+    <p class="foot-find">Find us on: <a href="https://www.brownbook.net/business/56149864/explore-white-desert" rel="noopener">Brownbook</a> &middot; <a href="https://jointradel.com/providers/explore-white-desert" rel="noopener">Tradel</a> &middot; <a href="https://linktr.ee/explorewhitedesert" rel="noopener">Linktree</a> &middot; <a href="https://www.flickr.com/photos/205165954@N03/" rel="noopener">Flickr</a> &middot; <a href="https://www.reddit.com/user/ExploreWhiteDesert/" rel="noopener">Reddit</a> &middot; <a href="https://www.atlasobscura.com/users/explorewhitedesert" rel="noopener">Atlas Obscura</a> &middot; <a href="https://worldtouroperators.com" rel="noopener">WorldTourOperators</a> &middot; <a href="https://www.storeboard.com/explorewhitedesert" rel="noopener">Storeboard</a> &middot; <a href="https://www.jayde.com/profiles/01901720" rel="noopener">Jayde</a> &middot; <a href="https://www.linkcentre.com/profile/ewdbahariya2026/" rel="noopener">LinkCentre</a></p>
+    <p class="foot-find" style="margin-top:10px">
+      <a href="https://tourist.com/p/104937?s=website" target="_blank" rel="noopener"><img src="https://badge.tourist.com/badge/104937.svg?variant=verified&amp;theme=dark&amp;v=2" height="34" alt="Tourist.com partner since 2026" style="border:0;height:34px;width:auto;vertical-align:middle" loading="lazy"></a>
+      &nbsp;&middot;&nbsp; <a href="/white-desert-national-park/">White Desert National Park</a> &middot; <a href="/black-and-white-desert-tour/">Black and White Desert</a>
+    </p>
+    <p class="confirm">We confirm your date and price on WhatsApp.</p>
+    <small>&copy; 2026 Explore White Desert &middot; Cairo, Egypt &middot; Open 24 hours, every day &middot; All photos from our own trips</small>
+  </div>
+</footer>
+
+
+
+<div class="sticky" id="stickyBar">
+  <small>Dates you choose.<br>Pay after the trip.</small>
+  <a class="btn btn-wa" href="https://wa.me/201278220004?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20a%20White%20Desert%20trip%20from%20Cairo." rel="noopener">Book on WhatsApp</a>
+</div>
+
+<script>
+(function(){
+  var head=document.getElementById('headFix');
+  var onScroll=function(){head.classList.toggle('scrolled',window.scrollY>60)};
+  onScroll();window.addEventListener('scroll',onScroll,{passive:true});
+
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+    document.querySelectorAll('.r').forEach(function(el){io.observe(el)});
+    var hero=document.getElementById('top'),bar=document.getElementById('stickyBar');
+    new IntersectionObserver(function(es){es.forEach(function(e){bar.classList.toggle('on',!e.isIntersecting)})},{threshold:0}).observe(hero);
+  }else{
+    document.querySelectorAll('.r').forEach(function(el){el.classList.add('in')});
+  }
+
+  var f=document.getElementById('waBook');
+  if(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var d=f.date.value||'',p=f.people.value||'2',nm=(f.name.value||'').trim(),pk=(f.pickup.value||'').trim();
+      var t="Hi Explore White Desert! I'd like to book the 2-day White Desert safari from Cairo.";
+      if(f.unsure.checked){t+="\nDate: not sure yet, these are the days I'm looking at:";}
+      else if(d){t+="\nDate: "+d;}
+      t+="\nPeople: "+p;
+      if(nm){t+="\nName: "+nm;}
+      if(pk){t+="\nPickup in Cairo: "+pk;}
+      window.location.href='https://wa.me/201278220004?text='+encodeURIComponent(t);
+    });
+  }
+})();
+</script>
+</body>
+</html>
