@@ -296,25 +296,31 @@ var MORE={en:'Add your date and phone (optional)',de:'Datum und Telefonnummer er
 /* keep the floating CTA from covering anything tappable: lift it clear, hide only as a last resort */
 (function(){var s=document.querySelector('.sticky .btn');if(!s)return;
 var st=s.closest? s.closest('.sticky') : s.parentNode; if(!st) return;
-var t=null,busy=false;
+var t=null,busy=false,hard=false;
+var SEL='a,button,input,select,textarea,label,summary,[role=button],[contenteditable=true]';
+var HARD=/^(INPUT|SELECT|TEXTAREA|LABEL|SUMMARY)$/;
 function goUnder(){var g=document.getElementById('ewdGo');if(!g)return false;var r=s.getBoundingClientRect();if(!r.width)return false;var q=g.getBoundingClientRect();if(q.width<2)return false;return Math.min(q.right,r.right)-Math.max(q.left,r.left)>2&&Math.min(q.bottom,r.bottom)-Math.max(q.top,r.top)>2;}
-function overlaps(){var r=s.getBoundingClientRect();if(!r.width)return 0;
-var lift=0,n=document.querySelectorAll('a,button,input,select,textarea,label');
-for(var i=0;i<n.length;i++){var e=n[i];if(s.contains(e)||(e.closest&&e.closest('.sticky'))||e.id==='ewdGo')continue;var b=e.getBoundingClientRect();if(b.width<2||b.height<2)continue;if(Math.min(b.right,r.right)-Math.max(b.left,r.left)>2&&Math.min(b.bottom,r.bottom)-Math.max(b.top,r.top)>2){var need=Math.round(r.bottom-b.top)+14;if(need>lift)lift=need;}}
+function overlaps(){var r=s.getBoundingClientRect();if(!r.width)return 0;hard=false;
+var lift=0,n=document.querySelectorAll(SEL);
+for(var i=0;i<n.length;i++){var e=n[i];if(s.contains(e)||(e.closest&&e.closest('.sticky'))||e.id==='ewdGo')continue;var b=e.getBoundingClientRect();if(b.width<2||b.height<2)continue;if(Math.min(b.right,r.right)-Math.max(b.left,r.left)>2&&Math.min(b.bottom,r.bottom)-Math.max(b.top,r.top)>2){if(HARD.test(e.tagName))hard=true;var need=Math.round(r.bottom-b.top)+14;if(need>lift)lift=need;}}
 return lift;}
 function chk(){
   if(busy)return;busy=true;
   st.style.transform='';s.classList.remove('sticky-cover');
   var base=0,lift=overlaps(),k=0;
-  while(lift>0&&k<3&&base+lift<=170){base=base+lift;st.style.transform='translateY(-'+base+'px)';lift=overlaps();k++;}
-  if(lift>0||goUnder()){st.style.transform='';s.classList.add('sticky-cover');}
+  /* a form field or a summary is not something to climb over: hide instead of lifting */
+  if(!hard){while(lift>0&&k<3&&base+lift<=170){base=base+lift;st.style.transform='translateY(-'+base+'px)';lift=overlaps();k++;}}
+  if(lift>0||hard||goUnder()){st.style.transform='';s.classList.add('sticky-cover');}
   busy=false;
 }
 window.addEventListener('scroll',function(){if(t)clearTimeout(t);t=setTimeout(chk,70);},{passive:true});
 window.addEventListener('resize',function(){setTimeout(chk,150);});
 window.addEventListener('load',function(){setTimeout(chk,300);});
 if(window.ResizeObserver){try{new ResizeObserver(function(){setTimeout(chk,120);}).observe(document.body);}catch(e){}}
-[400,1200,2600].forEach(function(d){setTimeout(chk,d);});})();
+[400,1200,2600].forEach(function(d){setTimeout(chk,d);});
+/* content keeps settling after the first paint (lazy photos, opened accordions): re-check for a while so the bar never ends up parked over something tappable */
+var iv=0,ticks=0;try{iv=setInterval(function(){ticks++;chk();if(ticks>40)clearInterval(iv);},1200);}catch(e){}
+document.addEventListener('toggle',function(){setTimeout(chk,120);},true);})();
 
 /* EWD real-visit counter loader: the counter itself is served from the worker so it can change without a site commit. */
 (function(){try{if(document.getElementById('ewd-vc'))return;var s=document.createElement('script');s.id='ewd-vc';s.defer=true;s.src='https://ewd-visits.touroperator256.workers.dev/c.js';document.head.appendChild(s);}catch(e){}})();

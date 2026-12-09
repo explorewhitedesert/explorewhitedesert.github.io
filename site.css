@@ -554,3 +554,6 @@ nav .nav-right a.wa-secondary svg{width:16px!important;height:16px!important;fle
 
 /* the floating WhatsApp button must be tappable: its wrapper stays click-through so it never blocks the page, but the button itself takes the tap (the old rule matched .sticky.btn, which no page uses since the markup became <div class=sticky><a class=btn>) */
 body .sticky .btn{pointer-events:auto!important}
+
+/* the reply promise is the one line that carries a service commitment: never smaller than 13px, wherever the bar renders it */
+.sticky .promise,.sticky .promise-line{font-size:13px!important}
