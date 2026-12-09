@@ -142,6 +142,16 @@
   </ul>
 </div>
 
+<section class="vband" aria-label="The White Desert at golden hour">
+  <video class="vband-v vband-desk" muted loop playsinline preload="none" poster="/vid/poster-desktop.jpg" width="1280" height="720" aria-hidden="true" tabindex="-1">
+    <source src="/vid/hero-desktop-1280x720.mp4" type="video/mp4">
+    <source src="/vid/hero-desktop-1280x720.webm" type="video/webm">
+  </video>
+  <video class="vband-v vband-mob" muted loop playsinline preload="none" poster="/vid/poster-mobile.jpg" width="720" height="1280" aria-hidden="true" tabindex="-1">
+    <source src="/vid/hero-mobile-720x1280.mp4" type="video/mp4">
+    <source src="/vid/hero-mobile-720x1280.webm" type="video/webm">
+  </video>
+</section>
 <section class="proofline" id="proof">
   <div class="wrap">
     <p class="rate"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <b>5.0</b> na TripAdvisoru, 12 nezávislých recenzí
@@ -590,6 +600,16 @@ else{fetch(EP,{method:'POST',body:d,keepalive:true,mode:'no-cors',headers:{'cont
 send('pv');
 document.addEventListener('click',function(ev){var a=ev.target&&ev.target.closest?ev.target.closest('a[href*="wa.me/"]'):null;if(a)send('tap');},true);
 }catch(e){}})();</script>
+<script>
+(function(){
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var mob=window.matchMedia('(max-width:759px)').matches;
+  var v=document.querySelector(mob?'.vband-mob':'.vband-desk');
+  if(!v) return;
+  v.autoplay=true;
+  var p=v.play(); if(p&&p.catch) p.catch(function(){});
+})();
+</script>
 </body>
 
 </html>
