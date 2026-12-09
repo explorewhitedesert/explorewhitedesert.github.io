@@ -539,7 +539,9 @@ nav .nav-right a.wa-secondary svg{width:16px!important;height:16px!important;fle
 .ewd-next p[style*="flex"]{align-items:center!important}
 
 /* The reviews "You have read what they said" box is a .wrap, and .wrap's !important
-   padding (0 var(--pad)) strips the 24px the box asks for in its own inline style.
-   At phone width the card then runs edge to edge with its text hard against the
-   border. Restore the padding and give it side margins on phones. */
+   padding (0 var(--pad)) strips the 24px the box asks for in its own inline style:
+   at 1440 its first line sat on the top border, and at 390 the card ran edge to edge
+   with the text hard against the border. Restore the vertical padding at every width,
+   and the full padding plus side margins on phones. */
+.ewd-next.wrap{padding-top:24px!important;padding-bottom:24px!important}
 @media(max-width:600px){.ewd-next.wrap{padding:18px!important;margin-left:12px!important;margin-right:12px!important}}
