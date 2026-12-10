@@ -224,8 +224,6 @@ var MORE={en:'Add your date and phone (optional)',de:'Datum und Telefonnummer er
     }
     var go = box.querySelector("#ewdGo");
     var pl = box.querySelector("#ewdPriceLine");
-    var P95 = /^\/(white-desert-safari-2-days|guides\/white-desert-tour-price)\/?$/.test(location.pathname);
-    var PTXT = "";
     if (pl) pl.textContent = t2[0];
     var unsure = box.querySelector("#ewdUnsure"), dateWrap = box.querySelector("#ewdDateWrap");
     function refresh() {
@@ -238,7 +236,7 @@ var MORE={en:'Add your date and phone (optional)',de:'Datum und Telefonnummer er
       var dd = d;
       if (/^\d{4}-\d{2}-\d{2}$/.test(d)) { try { dd = new Date(d + "T12:00:00").toLocaleDateString(L, { day: "numeric", month: "long", year: "numeric" }); } catch (e) {} }
       var phv=(box.querySelector("#ewdPhone")&&box.querySelector("#ewdPhone").value||"").replace(/[^\d+]/g,"");var bits=[];if(n)bits.push(t.name+": "+n);if(/^\+\d{7,15}$/.test(phv))bits.push("WhatsApp: "+phv);if(flex)bits.push(t.date+": "+t.flex);else if(dd)bits.push(t.date+": "+dd);bits.push(t.ppl+": "+p);var msg = baseMsg().replace(/[.\s]+$/, "");
-      go.href = link(msg + (bits.length ? ". " + bits.join(". ") : "") + ". " + (P95 ? PTXT + ". " : "") + ((dd||flex) ? t.avail : ""));
+      go.href = link(msg + (bits.length ? ". " + bits.join(". ") : "") + ". " + ((dd||flex) ? t.avail : ""));
     }
     var _usedOnce=false;
     box.addEventListener("focusin", function (ev) { if(_usedOnce) return; _usedOnce=true; var tg=ev.target||{}; track("availability_box_used", { page: location.pathname, field: "focus", on: (tg.id||tg.name||tg.tagName||"") }); });
