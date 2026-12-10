@@ -9,6 +9,10 @@
    v4 (2026-12-04): the Source column now carries the event type as a fixed value ('wa-click', 'funnel', 'wa-book')
    so funnel steps can never be counted as leads; acquisition and other detail moved into the Details column. */
 (function () {
+  /* v8 (2026-12-10): write only from a production host. Local previews, file:// renders and
+     the netlify copy must never reach the leads sheet or the visit counters. */
+  var EWD_HOSTS = ['explorewhitedesert.com', 'www.explorewhitedesert.com', 'explorewhitedesert.github.io'];
+  if (EWD_HOSTS.indexOf(location.hostname) === -1) return;
   var ENDPOINT = 'https://docs.google.com/forms/d/e/1FAIpQLSf-ukbLXpC4UqQMBjHrF0pYpE0o9QTgnPGENGoKSvuEMXvgEA/formResponse';
   var F_PAGE = 'entry.1115922708', F_SOURCE = 'entry.2127690704', F_COUNTRY = 'entry.587235531', F_DETAILS = 'entry.155425549';
 

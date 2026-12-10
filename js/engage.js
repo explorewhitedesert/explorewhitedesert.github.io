@@ -1,6 +1,10 @@
 /* EWD engagement: visible time-on-page + pages-per-session -> leads sheet (our own Google Form).
    2026-12-08: repointed from a second form whose owner we could not name. Free, no cookies. */
 (function () {
+  /* v8 (2026-12-10): write only from a production host. Local previews, file:// renders and
+     the netlify copy must never reach the leads sheet or the visit counters. */
+  var EWD_HOSTS = ['explorewhitedesert.com', 'www.explorewhitedesert.com', 'explorewhitedesert.github.io'];
+  if (EWD_HOSTS.indexOf(location.hostname) === -1) return;
   if (/[?&]skipgc/.test(location.search)) return; /* agent QA exclusion */
   var EP = "https://docs.google.com/forms/d/e/1FAIpQLSf-ukbLXpC4UqQMBjHrF0pYpE0o9QTgnPGENGoKSvuEMXvgEA/formResponse";
   var F_PAGE = "entry.1115922708", F_SRC = "entry.2127690704", F_CTY = "entry.587235531", F_DET = "entry.155425549";

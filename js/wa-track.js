@@ -1,6 +1,10 @@
 /* EWD WhatsApp click counter (GoatCounter events). Counts taps on direct wa.me booking links.
    Event 'whatsapp-click' (total, page path in the title) and 'wa-click-<page path>' (per page). Click-only, no personal data. */
 (function () {
+  /* v8 (2026-12-10): write only from a production host. Local previews, file:// renders and
+     the netlify copy must never reach the leads sheet or the visit counters. */
+  var EWD_HOSTS = ['explorewhitedesert.com', 'www.explorewhitedesert.com', 'explorewhitedesert.github.io'];
+  if (EWD_HOSTS.indexOf(location.hostname) === -1) return;
   var GC = 'https://explorewhitedesert-github.goatcounter.com/count';
   function optedOut() {
     try {
