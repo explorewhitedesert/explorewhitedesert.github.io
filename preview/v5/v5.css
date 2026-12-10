@@ -354,8 +354,8 @@ p{margin:0 0 1em}
   .glance li:nth-child(odd){border-left:0}
   .glance li:last-child{grid-column:1/-1}
   .hero{min-height:88svh}
-  .hero.hero-home{min-height:132svh;align-items:start}
-  .hero.hero-home .hero-in{padding-top:96px;padding-bottom:40px}
+  .hero.hero-home{min-height:0;align-items:start}
+  .hero.hero-home .hero-in{padding-top:96px;padding-bottom:26px}
   .camp-shots figure.wide img{aspect-ratio:4/3}
   body{padding-bottom:124px}
   .row{grid-template-columns:96px 1fr;gap:14px;align-items:start;padding:12px}
