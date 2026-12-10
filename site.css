@@ -12,7 +12,7 @@
 .ewd-panel .ewd-close{position:absolute;top:10px;right:12px;background:none;border:none;font-size:1.2rem;cursor:pointer;color:#5a5044}
 .ewd-lang{position:fixed;left:14px;bottom:14px;z-index:9998;background:#140e08;border:1px solid #3a2f24;color:#f7f1e7;border-radius:999px;padding:8px 12px;font-size:.85rem;font-family:inherit}
 .ewd-share{margin:26px 0 0;font-size:.95rem;color:#5a5044}
-.ewd-share a{display:inline-block;margin-right:10px;color:#c1561f;text-decoration:none;font-weight:700}
+.ewd-share a{display:inline-block;margin-right:10px;color:#a8441a;text-decoration:none;font-weight:700}
 @media(max-width:720px){.ewd-wa-fab{right:14px;bottom:14px}}
 
 
@@ -481,6 +481,10 @@ p{
 footer{
   padding:clamp(44px,6vw,72px) 0 clamp(56px,9vw,96px) !important;
 }
+/* Footer sentence links keep an underline: several page families set .foot a to no underline,
+   which left colour as the only cue (a11y: link-in-text-block). */
+.foot p a{text-decoration:underline!important;text-decoration-thickness:1px;text-underline-offset:2px}
+
 footer .footnav{
   font-size:.95rem !important;
   gap:18px 22px !important;
