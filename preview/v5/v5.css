@@ -442,10 +442,10 @@ p{margin:0 0 1em}
 :lang(ko) h1,:lang(ko) h2,:lang(ko) h3{word-break:keep-all}
 :lang(ja) h1,:lang(ja) h2,:lang(ja) h3{line-break:strict}
 
-.vband{position:relative;height:220px;overflow:hidden;background:#080706}
-@media(min-width:780px){.vband{height:360px}}
-.vband img{display:block;width:100%;height:100%;object-fit:cover}
-.vband .vband-v{display:none}
+.vband{position:relative;width:100%;aspect-ratio:16/9;max-height:220px;overflow:hidden;background:#080706 url(/vid/poster-desktop.jpg) center/cover no-repeat}
+@media(min-width:780px){.vband{max-height:360px}}
+.vband img,.vband video{display:block;width:100%;height:100%;object-fit:cover}
+
 .vband .vband-mob{display:none}
 @media (max-width:759px){
   .vband .vband-desk{display:none}
