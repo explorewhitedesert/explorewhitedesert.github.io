@@ -131,10 +131,12 @@
   function link(text) {
     return "https://wa.me/" + NUM + "?text=" + encodeURIComponent(text);
   }
+  var CJK = (L === "ja" || L === "zh");
+  var SEP = CJK ? "\u3002" : ". ";
   function baseMsg() {
     var nm = tripName();
-    if (nm) return t.hi + " " + t.look + nm.replace(/[.!\s]+$/, "") + ". ";
-    return (GEN[L] || GEN.en) + " ";
+    if (nm) return t.hi + " " + t.look + nm.replace(/[.!\u3002\s]+$/, "") + SEP;
+    return (GEN[L] || GEN.en) + (CJK ? "" : " ");
   }
   function initSticky() {
     var a = document.querySelector('.sticky a[href*="wa.me/' + NUM + '"]');
@@ -235,8 +237,8 @@ var MORE={en:'Add your date and phone (optional)',de:'Datum und Telefonnummer er
       box.querySelector("#ewdDate").disabled = flex;
       var dd = d;
       if (/^\d{4}-\d{2}-\d{2}$/.test(d)) { try { dd = new Date(d + "T12:00:00").toLocaleDateString(L, { day: "numeric", month: "long", year: "numeric" }); } catch (e) {} }
-      var phv=(box.querySelector("#ewdPhone")&&box.querySelector("#ewdPhone").value||"").replace(/[^\d+]/g,"");var bits=[];if(n)bits.push(t.name+": "+n);if(/^\+\d{7,15}$/.test(phv))bits.push("WhatsApp: "+phv);if(flex)bits.push(t.date+": "+t.flex);else if(dd)bits.push(t.date+": "+dd);bits.push(t.ppl+": "+p);var msg = baseMsg().replace(/[.\s]+$/, "");
-      go.href = link(msg + (bits.length ? ". " + bits.join(". ") : "") + ". " + ((dd||flex) ? t.avail : ""));
+      var phv=(box.querySelector("#ewdPhone")&&box.querySelector("#ewdPhone").value||"").replace(/[^\d+]/g,"");var bits=[];if(n)bits.push(t.name+": "+n);if(/^\+\d{7,15}$/.test(phv))bits.push("WhatsApp: "+phv);if(flex)bits.push(t.date+": "+t.flex);else if(dd)bits.push(t.date+": "+dd);bits.push(t.ppl+": "+p);var msg = baseMsg().replace(/[.\u3002\s]+$/, "");
+      go.href = link(msg + (bits.length ? SEP + bits.join(SEP) : "") + SEP + ((dd||flex) ? t.avail : ""));
     }
     var _usedOnce=false;
     box.addEventListener("focusin", function (ev) { if(_usedOnce) return; _usedOnce=true; var tg=ev.target||{}; track("availability_box_used", { page: location.pathname, field: "focus", on: (tg.id||tg.name||tg.tagName||"") }); });
