@@ -33,4 +33,15 @@
     if(document.readyState==='complete'){if(window.requestIdleCallback)requestIdleCallback(idle,{timeout:3000});else setTimeout(idle,2000);}
     else window.addEventListener('load',function(){if(window.requestIdleCallback)requestIdleCallback(idle,{timeout:3000});else setTimeout(idle,2000);},{once:true});
   }
+
+  /* landscape band video: play as soon as it is near the viewport or the visitor touches the page */
+  var bands=[].slice.call(document.querySelectorAll('.vband video'));
+  if(bands.length){
+    function bandPlay(v){var p=v.play();if(p&&p.catch)p.catch(function(){});}
+    ['pointerdown','touchstart','scroll','keydown'].forEach(function(t){window.addEventListener(t,function(){bands.forEach(bandPlay);},{passive:true,once:true});});
+    if('IntersectionObserver' in window){
+      var io3=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){bandPlay(e.target);io3.unobserve(e.target);}});},{rootMargin:'200px'});
+      bands.forEach(function(v){io3.observe(v);});
+    } else { bands.forEach(bandPlay); }
+  }
 })();
