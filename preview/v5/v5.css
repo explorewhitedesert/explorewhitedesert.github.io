@@ -482,3 +482,8 @@ section[id]{scroll-margin-top:104px}
 @media(max-width:779px){
   .hero h1,.hero-sub,.hero-proof,.hero-eyebrow{text-shadow:0 1px 2px rgba(0,0,0,.55),0 4px 18px rgba(0,0,0,.5)}
 }
+/* price banner 2026-12-10 */
+.hero-price{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.95);color:#171008;border-radius:999px;padding:9px 15px;margin:0 0 16px;font-weight:800;font-size:.95rem;line-height:1.15;box-shadow:0 6px 20px rgba(0,0,0,.3);white-space:nowrap}
+.hero-price b{font-size:1.05rem}
+@media(max-width:779px){.hero-price{font-size:.98rem;padding:10px 16px;min-height:44px}}
+@media(max-width:380px){.hero-price{font-size:.9rem;white-space:normal}}
