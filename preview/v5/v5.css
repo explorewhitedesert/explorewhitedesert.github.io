@@ -526,3 +526,6 @@ section[id]{scroll-margin-top:104px}
 .hero-price .hp-l2{font-size:.75rem;font-weight:600;line-height:1.2}
 .hero-price .hp-l3{font-size:.7rem;font-weight:600;line-height:1.2;opacity:.92}
 .hero-price .hp-l2 .stars,.hero-price .hp-l2 b{font-size:inherit;color:inherit;background:none;-webkit-text-fill-color:currentColor;text-shadow:none;filter:none;-webkit-text-stroke:0;font-weight:700;letter-spacing:0}
+
+/* price number back to flat gold */
+.hero-price>b{background:none;background-image:none;-webkit-background-clip:border-box;background-clip:border-box;-webkit-text-fill-color:currentColor;color:#ffc247;-webkit-text-stroke:0;filter:none;text-shadow:0 2px 10px rgba(0,0,0,.7),0 0 24px rgba(0,0,0,.5)}
