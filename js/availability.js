@@ -91,7 +91,13 @@
   });
   render();
   fetch('/data/availability.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
-    (j.blocked || []).forEach(function (d) { blocked[d] = 1; });
+    var list = (j && j.blocked) || [];
+    if (!Array.isArray(list)) list = [];
+    list.forEach(function (d) {
+      if (typeof d !== 'string') return;
+      var v = d.trim();
+      if (/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(v)) blocked[v] = 1;
+    });
     render();
   }).catch(function () { statusEl.textContent = t.err; });
 })();
