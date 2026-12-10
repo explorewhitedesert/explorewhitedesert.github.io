@@ -506,3 +506,5 @@ section[id]{scroll-margin-top:104px}
 .step .b h3{font-size:1.08rem;line-height:1.25;margin:0 0 4px}
 .step .b p{font-size:.92rem;color:#5a5044;margin:0;line-height:1.45}
 @media(min-width:760px){.steps{grid-template-columns:1fr 1fr;gap:20px}}
+.steps>li::before,.steps>li::marker{content:none!important;display:none!important}
+.steps>li{list-style:none!important}
