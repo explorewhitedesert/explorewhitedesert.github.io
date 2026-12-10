@@ -76,7 +76,7 @@
           statusEl.textContent = label(date) + ' - ' + t.free;
           var msg = 'Hi, I would like the 2-day White Desert trip from Cairo on ' + label(date) + '.';
           if (L === 'ar') msg = 'مرحبًا، أريد رحلة يومين وليلة واحدة من القاهرة في ' + label(date) + '.';
-          sendEl.href = (base || 'https://wa.me/201278220004') + (base && base.indexOf('?') > -1 ? '&' : '?') + 'text=' + encodeURIComponent(msg);
+          sendEl.href = 'https://wa.me/201278220004?text=' + encodeURIComponent(msg);
         });
         grid.appendChild(b);
       })(day);
