@@ -486,16 +486,16 @@ section[id]{scroll-margin-top:104px}
 }
 /* price banner 2026-12-10 */
 .hero-price{position:relative;display:inline-flex;flex-wrap:nowrap;align-items:center;gap:10px;max-width:calc(100vw - 34px);margin:0 0 8px;padding:0;background:none;border:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;animation:wdPriceIn .7s cubic-bezier(.22,.8,.3,1) both}
-.hero-price b{font-size:2.6rem;line-height:1;font-weight:800;letter-spacing:-.02em;color:#ffc247;text-shadow:0 2px 10px rgba(0,0,0,.7),0 0 24px rgba(0,0,0,.5);animation:wdPriceGlow 5.6s ease-in-out infinite}
+.hero-price>b{font-size:2.6rem;line-height:1;font-weight:800;letter-spacing:-.02em;color:#ffc247;text-shadow:0 2px 10px rgba(0,0,0,.7),0 0 24px rgba(0,0,0,.5);animation:wdPriceGlow 5.6s ease-in-out infinite}
 .hero-price span{font-size:.85rem;font-weight:600;line-height:1.22;color:#fff6e6;text-shadow:0 1px 7px rgba(0,0,0,.8),0 0 18px rgba(0,0,0,.45);max-width:12.5em}
 .hero-rate{display:flex;align-items:center;gap:6px;margin:0 0 14px;font-size:.82rem;font-weight:600;color:#fff6e6;text-shadow:0 1px 7px rgba(0,0,0,.8)}
 .hero-rate .stars{color:#ffc247;font-size:.9rem;letter-spacing:1px}
 .sticky-price{color:#ffc247;font-weight:800}
 @keyframes wdPriceIn{from{opacity:0}to{opacity:1}}
 @keyframes wdPriceGlow{0%,100%{text-shadow:0 2px 10px rgba(0,0,0,.7),0 0 20px rgba(0,0,0,.45)}50%{text-shadow:0 2px 10px rgba(0,0,0,.7),0 0 30px rgba(255,190,64,.55)}}
-@media(max-width:779px){.hero-price{font-size:.98rem;gap:10px;min-height:0;flex-wrap:nowrap;align-items:center}.hero-price b{font-size:3.5rem;flex:0 0 auto}.hero-price span{max-width:calc(100vw - 150px);white-space:normal;font-size:.82rem;line-height:1.25}}
-@media(max-width:380px){.hero-price{font-size:.9rem;gap:8px}.hero-price b{font-size:3.5rem}.hero-price span{font-size:.8rem}}
-@media(prefers-reduced-motion:reduce){.hero-price,.hero-price b{animation:none}}
+@media(max-width:779px){.hero-price{font-size:.98rem;gap:10px;min-height:0;flex-wrap:nowrap;align-items:center}.hero-price>b{font-size:3.5rem;flex:0 0 auto}.hero-price span{max-width:calc(100vw - 150px);white-space:normal;font-size:.82rem;line-height:1.25}}
+@media(max-width:380px){.hero-price{font-size:.9rem;gap:8px}.hero-price>b{font-size:3.5rem}.hero-price span{font-size:.8rem}}
+@media(prefers-reduced-motion:reduce){.hero-price,.hero-price>b{animation:none}}
 
 /* photo steps (second screen) */
 .steps{list-style:none;display:grid;gap:16px;margin:26px 0 0;padding:0}
@@ -516,8 +516,8 @@ section[id]{scroll-margin-top:104px}
 .vband.vband-novideo .vband-v{visibility:hidden}
 
 /* metallic gold price number */
-.hero-price b{color:#e8a92b;background-image:linear-gradient(180deg,#fff7d6 0%,#ffdf86 26%,#f3b62e 58%,#c8871f 82%,#a86a15 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;text-shadow:none;-webkit-text-stroke:.45px rgba(104,62,6,.5);filter:drop-shadow(0 2px 5px rgba(0,0,0,.7)) drop-shadow(0 0 13px rgba(0,0,0,.4))}
-@supports not ((-webkit-background-clip:text) or (background-clip:text)){.hero-price b{-webkit-text-fill-color:currentColor;color:#ffc247;text-shadow:0 2px 10px rgba(0,0,0,.7),0 0 24px rgba(0,0,0,.5)}}
+.hero-price>b{color:#e8a92b;background-image:linear-gradient(180deg,#fff7d6 0%,#ffdf86 26%,#f3b62e 58%,#c8871f 82%,#a86a15 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;text-shadow:none;-webkit-text-stroke:.45px rgba(104,62,6,.5);filter:drop-shadow(0 2px 5px rgba(0,0,0,.7)) drop-shadow(0 0 13px rgba(0,0,0,.4))}
+@supports not ((-webkit-background-clip:text) or (background-clip:text)){.hero-price>b{-webkit-text-fill-color:currentColor;color:#ffc247;text-shadow:0 2px 10px rgba(0,0,0,.7),0 0 24px rgba(0,0,0,.5)}}
 
 /* price block: three small stacked lines beside the number */
 .hero-price .hp-lines{display:flex;flex-direction:column;gap:3px;align-items:flex-start;max-width:calc(100vw - 138px)}
@@ -525,3 +525,4 @@ section[id]{scroll-margin-top:104px}
 .hero-price .hp-l1{font-size:.82rem;font-weight:700;line-height:1.2}
 .hero-price .hp-l2{font-size:.75rem;font-weight:600;line-height:1.2}
 .hero-price .hp-l3{font-size:.7rem;font-weight:600;line-height:1.2;opacity:.92}
+.hero-price .hp-l2 .stars,.hero-price .hp-l2 b{font-size:inherit;color:inherit;background:none;-webkit-text-fill-color:currentColor;text-shadow:none;filter:none;-webkit-text-stroke:0;font-weight:700;letter-spacing:0}
