@@ -104,9 +104,9 @@ body .hero .btn-ghost{backdrop-filter:blur(6px);background:rgba(20,14,8,.25)}
 
 /* facts bar */
 body .facts .wrap{gap:0;background:none}
-body .fact{background:transparent;border-inline-end:1px solid rgba(247,241,231,.14);padding:26px 16px}
+body .facts .fact{background:transparent;border-inline-end:1px solid rgba(247,241,231,.14);padding:26px 16px}
 body .fact b{font-size:1.2rem;color:#fff}
-body .fact span{opacity:.7}
+body .facts .fact span{opacity:.7}
 
 /* cards */
 body .card{border-radius:22px;box-shadow:0 6px 24px rgba(33,28,22,.09)}
