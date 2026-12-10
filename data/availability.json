@@ -1,0 +1,5 @@
+{
+  "updated": "2026-12-10",
+  "blocked": [],
+  "note": "Add dates Kareem cannot take as YYYY-MM-DD strings in blocked. One line per date. Nothing else needs changing."
+}

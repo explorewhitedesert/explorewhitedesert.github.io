@@ -1,0 +1,97 @@
+/* Free-date picker. Reads /data/availability.json (dates Kareem has blocked), shows the next
+   three months, and puts the chosen date into the page's WhatsApp link. Never says a date is
+   confirmed: it says free to request, and the team confirms on WhatsApp. */
+(function () {
+  var host = document.querySelector('[data-cal]');
+  if (!host) return;
+  var L = (document.documentElement.lang || 'en').slice(0, 2);
+  var T = {
+    en:{pick:'Pick your date',hint:'Days already taken are crossed out. We confirm yours on WhatsApp.',free:'free to request',taken:'taken',choose:'Choose a date first',send:'Send this date on WhatsApp',prev:'Previous month',next:'Next month',err:'Could not load the calendar. Message us your date on WhatsApp instead.'},
+    ar:{pick:'اختر تاريخك',hint:'الأيام المحجوزة مشطوبة. نؤكد تاريخك على واتساب.',free:'متاح للطلب',taken:'محجوز',choose:'اختر تاريخًا أولًا',send:'أرسل هذا التاريخ على واتساب',prev:'الشهر السابق',next:'الشهر التالي',err:'تعذّر تحميل التقويم. أرسل لنا تاريخك على واتساب.'},
+    cs:{pick:'Vyberte datum',hint:'Obsazené dny jsou přeškrtnuté. Váš termín potvrdíme na WhatsAppu.',free:'volné k poptávce',taken:'obsazeno',choose:'Nejprve vyberte datum',send:'Poslat tento termín na WhatsApp',prev:'Předchozí měsíc',next:'Další měsíc',err:'Kalendář se nepodařilo načíst. Napište nám termín na WhatsApp.'},
+    da:{pick:'Vælg din dato',hint:'Optagede dage er streget over. Vi bekræfter din dato på WhatsApp.',free:'ledig til forespørgsel',taken:'optaget',choose:'Vælg en dato først',send:'Send denne dato på WhatsApp',prev:'Forrige måned',next:'Næste måned',err:'Kalenderen kunne ikke indlæses. Skriv din dato på WhatsApp.'},
+    de:{pick:'Datum wählen',hint:'Bereits vergebene Tage sind durchgestrichen. Wir bestätigen Ihren Termin per WhatsApp.',free:'frei auf Anfrage',taken:'vergeben',choose:'Bitte zuerst ein Datum wählen',send:'Dieses Datum per WhatsApp senden',prev:'Voriger Monat',next:'Nächster Monat',err:'Der Kalender konnte nicht geladen werden. Schreiben Sie uns Ihr Datum auf WhatsApp.'},
+    es:{pick:'Elige tu fecha',hint:'Los días ocupados están tachados. Confirmamos tu fecha por WhatsApp.',free:'libre para consultar',taken:'ocupado',choose:'Elige una fecha primero',send:'Enviar esta fecha por WhatsApp',prev:'Mes anterior',next:'Mes siguiente',err:'No se pudo cargar el calendario. Envíanos tu fecha por WhatsApp.'},
+    fr:{pick:'Choisissez votre date',hint:'Les jours déjà pris sont barrés. Nous confirmons votre date sur WhatsApp.',free:'libre à demander',taken:'pris',choose:'Choisissez d’abord une date',send:'Envoyer cette date sur WhatsApp',prev:'Mois précédent',next:'Mois suivant',err:'Le calendrier n’a pas pu se charger. Envoyez-nous votre date sur WhatsApp.'},
+    it:{pick:'Scegli la data',hint:'I giorni già presi sono barrati. Confermiamo la tua data su WhatsApp.',free:'libero su richiesta',taken:'occupato',choose:'Scegli prima una data',send:'Invia questa data su WhatsApp',prev:'Mese precedente',next:'Mese successivo',err:'Impossibile caricare il calendario. Scrivici la data su WhatsApp.'},
+    ja:{pick:'日程を選ぶ',hint:'予約済みの日は取り消し線です。確定はWhatsAppでご案内します。',free:'空き（要確認）',taken:'予約済み',choose:'先に日付を選んでください',send:'この日程をWhatsAppで送る',prev:'前の月',next:'次の月',err:'カレンダーを読み込めませんでした。WhatsAppで日程をお送りください。'},
+    ko:{pick:'날짜 선택',hint:'이미 예약된 날은 취소선으로 표시됩니다. 확정은 WhatsApp으로 안내합니다.',free:'가능(확인 필요)',taken:'예약됨',choose:'먼저 날짜를 선택하세요',send:'이 날짜를 WhatsApp으로 보내기',prev:'이전 달',next:'다음 달',err:'달력을 불러오지 못했습니다. WhatsApp으로 날짜를 보내주세요.'},
+    nl:{pick:'Kies je datum',hint:'Bezette dagen zijn doorgestreept. We bevestigen je datum op WhatsApp.',free:'vrij om aan te vragen',taken:'bezet',choose:'Kies eerst een datum',send:'Deze datum via WhatsApp sturen',prev:'Vorige maand',next:'Volgende maand',err:'De kalender kon niet laden. Stuur je datum via WhatsApp.'},
+    pl:{pick:'Wybierz datę',hint:'Zajęte dni są przekreślone. Termin potwierdzamy na WhatsAppie.',free:'wolne do zapytania',taken:'zajęte',choose:'Najpierw wybierz datę',send:'Wyślij tę datę na WhatsApp',prev:'Poprzedni miesiąc',next:'Następny miesiąc',err:'Nie udało się wczytać kalendarza. Napisz nam datę na WhatsAppie.'},
+    pt:{pick:'Escolha a sua data',hint:'Os dias ocupados estão riscados. Confirmamos a sua data no WhatsApp.',free:'livre para pedir',taken:'ocupado',choose:'Escolha primeiro uma data',send:'Enviar esta data no WhatsApp',prev:'Mês anterior',next:'Mês seguinte',err:'Não foi possível carregar o calendário. Envie-nos a data no WhatsApp.'},
+    ru:{pick:'Выберите дату',hint:'Занятые дни зачёркнуты. Дату подтверждаем в WhatsApp.',free:'свободно, по запросу',taken:'занято',choose:'Сначала выберите дату',send:'Отправить эту дату в WhatsApp',prev:'Предыдущий месяц',next:'Следующий месяц',err:'Не удалось загрузить календарь. Напишите нам дату в WhatsApp.'},
+    sv:{pick:'Välj datum',hint:'Upptagna dagar är överstrukna. Vi bekräftar ditt datum på WhatsApp.',free:'ledigt att fråga om',taken:'upptaget',choose:'Välj ett datum först',send:'Skicka detta datum på WhatsApp',prev:'Föregående månad',next:'Nästa månad',err:'Kalendern kunde inte laddas. Skicka ditt datum på WhatsApp.'},
+    tr:{pick:'Tarih seçin',hint:'Dolu günler üstü çizili. Tarihinizi WhatsApp\'ta onaylıyoruz.',free:'talep için boş',taken:'dolu',choose:'Önce bir tarih seçin',send:'Bu tarihi WhatsApp\'ta gönder',prev:'Önceki ay',next:'Sonraki ay',err:'Takvim yüklenemedi. Tarihinizi WhatsApp\'tan yazın.'},
+    zh:{pick:'选择日期',hint:'已预订的日期会划掉。我们在 WhatsApp 上确认您的日期。',free:'可申请',taken:'已订',choose:'请先选择日期',send:'在 WhatsApp 上发送这个日期',prev:'上个月',next:'下个月',err:'日历加载失败。请在 WhatsApp 上告诉我们日期。'}
+  };
+  var t = T[L] || T.en;
+  host.innerHTML = '<div class="cal-head"><button type="button" class="cal-nav" data-cal-prev aria-label="' + t.prev + '">&#8249;</button><strong data-cal-month></strong><button type="button" class="cal-nav" data-cal-next aria-label="' + t.next + '">&#8250;</button></div>' +
+    '<div class="cal-dow" data-cal-dow></div><div class="cal-grid" data-cal-grid></div>' +
+    '<p class="cal-status" data-cal-status aria-live="polite">' + t.choose + '</p>' +
+    '<a class="cal-send" data-cal-send href="#" rel="noopener">' + t.send + '</a>' +
+    '<p class="cal-hint">' + t.hint + '</p>';
+  var grid = host.querySelector('[data-cal-grid]'), monthEl = host.querySelector('[data-cal-month]'),
+      dowEl = host.querySelector('[data-cal-dow]'), statusEl = host.querySelector('[data-cal-status]'),
+      sendEl = host.querySelector('[data-cal-send]');
+  var blocked = {}, today = new Date(); today.setHours(0, 0, 0, 0);
+  var view = new Date(today.getFullYear(), today.getMonth(), 1);
+  var selected = null;
+  var base = null;
+  [].slice.call(document.querySelectorAll('a[href*="wa.me/201278220004"]')).forEach(function (a) { if (!base) base = a.getAttribute('href'); });
+  function iso(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+  function label(d) {
+    try { return d.toLocaleDateString(L, { weekday: 'long', day: 'numeric', month: 'long' }); }
+    catch (e) { return iso(d); }
+  }
+  function render() {
+    var y = view.getFullYear(), m = view.getMonth();
+    try { monthEl.textContent = view.toLocaleDateString(L, { month: 'long', year: 'numeric' }); }
+    catch (e) { monthEl.textContent = (m + 1) + '/' + y; }
+    dowEl.innerHTML = '';
+    var ref = new Date(2024, 0, 1); /* a Monday */
+    var firstDow = (new Date(y, m, 1).getDay() + 6) % 7;
+    for (var i = 0; i < 7; i++) {
+      var d = new Date(ref); d.setDate(ref.getDate() + i);
+      var s = document.createElement('span');
+      try { s.textContent = d.toLocaleDateString(L, { weekday: 'narrow' }); } catch (e) { s.textContent = 'MTWTFSS'[i]; }
+      dowEl.appendChild(s);
+    }
+    grid.innerHTML = '';
+    for (var k = 0; k < firstDow; k++) grid.appendChild(document.createElement('span'));
+    var days = new Date(y, m + 1, 0).getDate();
+    for (var day = 1; day <= days; day++) {
+      (function (day) {
+        var date = new Date(y, m, day), key = iso(date);
+        var b = document.createElement('button');
+        b.type = 'button'; b.className = 'cal-day'; b.textContent = day;
+        b.setAttribute('data-date', key);
+        if (date < today) { b.disabled = true; b.className += ' cal-past'; }
+        else if (blocked[key]) { b.disabled = true; b.className += ' cal-taken'; b.setAttribute('aria-label', day + ' ' + t.taken); }
+        else { b.className += ' cal-free'; b.setAttribute('aria-label', day + ' ' + t.free); }
+        if (selected && key === iso(selected)) b.className += ' cal-sel';
+        b.addEventListener('click', function () {
+          selected = date;
+          [].slice.call(grid.querySelectorAll('.cal-day')).forEach(function (x) { x.classList.remove('cal-sel'); });
+          b.classList.add('cal-sel');
+          statusEl.textContent = label(date) + ' - ' + t.free;
+          var msg = 'Hi, I would like the 2-day White Desert trip from Cairo on ' + label(date) + '.';
+          if (L === 'ar') msg = 'مرحبًا، أريد رحلة يومين وليلة واحدة من القاهرة في ' + label(date) + '.';
+          sendEl.href = (base || 'https://wa.me/201278220004') + (base && base.indexOf('?') > -1 ? '&' : '?') + 'text=' + encodeURIComponent(msg);
+        });
+        grid.appendChild(b);
+      })(day);
+    }
+  }
+  host.querySelector('[data-cal-prev]').addEventListener('click', function () {
+    var d = new Date(view); d.setMonth(d.getMonth() - 1);
+    if (d >= new Date(today.getFullYear(), today.getMonth(), 1)) { view = d; render(); }
+  });
+  host.querySelector('[data-cal-next]').addEventListener('click', function () {
+    var d = new Date(view); d.setMonth(d.getMonth() + 1); view = d; render();
+  });
+  render();
+  fetch('/data/availability.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
+    (j.blocked || []).forEach(function (d) { blocked[d] = 1; });
+    render();
+  }).catch(function () { statusEl.textContent = t.err; });
+})();
