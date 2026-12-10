@@ -102,23 +102,39 @@
     }
     return n;
   }
+  var GEN = {
+    en: "Hi, I'd like to ask about a White Desert trip from Cairo.",
+    ar: "\u0623\u0647\u0644\u0627\u064b\u060c \u0639\u0627\u064a\u0632 \u0623\u0633\u0623\u0644 \u0639\u0646 \u0631\u062d\u0644\u0629 \u0627\u0644\u0635\u062d\u0631\u0627\u0621 \u0627\u0644\u0628\u064a\u0636\u0627\u0621 \u0645\u0646 \u0627\u0644\u0642\u0627\u0647\u0631\u0629.",
+    de: "Hallo, ich m\u00f6chte nach einer Tour in die Wei\u00dfe W\u00fcste ab Kairo fragen.",
+    fr: "Bonjour, je voudrais me renseigner sur une excursion dans le D\u00e9sert Blanc au d\u00e9part du Caire.",
+    es: "Hola, quiero preguntar por una excursi\u00f3n al Desierto Blanco desde El Cairo.",
+    it: "Ciao, vorrei chiedere informazioni su un viaggio nel Deserto Bianco dal Cairo.",
+    pt: "Ol\u00e1, gostaria de perguntar sobre uma viagem ao Deserto Branco a partir do Cairo.",
+    nl: "Hallo, ik wil graag vragen naar een tocht naar de Witte Woestijn vanuit Ca\u00efro.",
+    pl: "Dzie\u0144 dobry, chcia\u0142bym zapyta\u0107 o wycieczk\u0119 na Bia\u0142\u0105 Pustyni\u0119 z Kairu.",
+    sv: "Hej, jag skulle vilja fr\u00e5ga om en resa till Vita \u00f6knen fr\u00e5n Kairo.",
+    da: "Hej, jeg vil gerne sp\u00f8rge om en tur til Den Hvide \u00d8rken fra Cairo.",
+    cs: "Dobr\u00fd den, cht\u011bl bych se zeptat na v\u00fdlet na B\u00edlou pou\u0161\u0165 z K\u00e1hiry.",
+    ru: "\u0417\u0434\u0440\u0430\u0432\u0441\u0442\u0432\u0443\u0439\u0442\u0435, \u0445\u043e\u0447\u0443 \u0443\u0437\u043d\u0430\u0442\u044c \u043e \u043f\u043e\u0435\u0437\u0434\u043a\u0435 \u0432 \u0411\u0435\u043b\u0443\u044e \u043f\u0443\u0441\u0442\u044b\u043d\u044e \u0438\u0437 \u041a\u0430\u0438\u0440\u0430.",
+    tr: "Merhaba, Kahire'den Beyaz \u00c7\u00f6l turu hakk\u0131nda bilgi almak istiyorum.",
+    ja: "\u3053\u3093\u306b\u3061\u306f\u3002\u30ab\u30a4\u30ed\u767a\u306e\u767d\u7802\u6f20\u30c4\u30a2\u30fc\u306b\u3064\u3044\u3066\u8cea\u554f\u3057\u305f\u3044\u3067\u3059\u3002",
+    ko: "\uc548\ub155\ud558\uc138\uc694. \uce74\uc774\ub85c \ucd9c\ubc1c \ud654\uc774\ud2b8 \ub370\uc800\ud2b8 \ud22c\uc5b4\uc5d0 \ub300\ud574 \ubb38\uc758\ud558\uace0 \uc2f6\uc2b5\ub2c8\ub2e4.",
+    zh: "\u4f60\u597d\uff0c\u6211\u60f3\u54a8\u8be2\u4ece\u5f00\u7f57\u51fa\u53d1\u7684\u767d\u6c99\u6f20\u884c\u7a0b\u3002"
+  };
   function tripName() {
-    var h = document.querySelector("h1");
-    var t = h ? h.innerHTML.replace(/<br\s*\/?>/gi, " ").replace(/<[^>]+>/g, "") : document.title;
-    t = (t || "White Desert trip").replace(/\s+/g, " ").trim();
-    return sentenceName(t.length > 90 ? t.slice(0, 90).trim() : t);
-  }
-  function price() {
-    var el = document.querySelector('[data-offer="price"]');
-    var src = el ? el.textContent : document.body.textContent.slice(0, 4000);
-    var m = src.match(/\$\s?(\d{2,4})/);
-    return m ? "$" + m[1] : "";
+    var el = document.querySelector("[data-trip-name]");
+    var n = el ? (el.getAttribute("data-trip-name") || "") : "";
+    n = n.replace(/\s+/g, " ").trim();
+    if (!n) return "";
+    return sentenceName(n.length > 90 ? n.slice(0, 90).trim() : n);
   }
   function link(text) {
     return "https://wa.me/" + NUM + "?text=" + encodeURIComponent(text);
   }
   function baseMsg() {
-    return t.hi + " " + t.look + tripName().replace(/[.!\s]+$/, "") + ". ";
+    var nm = tripName();
+    if (nm) return t.hi + " " + t.look + nm.replace(/[.!\s]+$/, "") + ". ";
+    return (GEN[L] || GEN.en) + " ";
   }
   function initSticky() {
     var a = document.querySelector('.sticky a[href*="wa.me/' + NUM + '"]');
