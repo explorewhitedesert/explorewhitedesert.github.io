@@ -91,11 +91,22 @@
     zh: { hi: "您好 Explore White Desert！", book: "在WhatsApp预订", look: "我感兴趣的是 ", name: "姓名", when: "您想什么时候去？", ppl: "人数", date: "日期", avail: "这个日期有空位吗？", flex: "还没确定，日期灵活", go: "在 WhatsApp 查询空位", unsure: "我的日期还没定", ph: "姓名" , ws: "日期", dp: "选择日期"}
   };
   var t = T[L] || T.en;
+  var ART = { en: ["The","A","An"], de: ["Der","Die","Das","Ein","Eine"], fr: ["Le","La","Les","L'","Un","Une","Des"], es: ["El","La","Los","Las","Un","Una"], it: ["Il","Lo","La","L'","I","Gli","Le","Un","Uno","Una"], pt: ["O","A","Os","As","Um","Uma"], nl: ["De","Het","Een"], sv: ["Den","Det","De","En","Ett"], da: ["Den","Det","De","En","Et"] };
+  function sentenceName(n) {
+    var list = ART[L] || [];
+    for (var i = 0; i < list.length; i++) {
+      var a = list[i];
+      if (n.slice(0, a.length) !== a) continue;
+      var next = n.charAt(a.length);
+      if (a.charAt(a.length - 1) === "'" || n.length === a.length || /\s/.test(next)) return a.toLowerCase() + n.slice(a.length);
+    }
+    return n;
+  }
   function tripName() {
     var h = document.querySelector("h1");
     var t = h ? h.innerHTML.replace(/<br\s*\/?>/gi, " ").replace(/<[^>]+>/g, "") : document.title;
     t = (t || "White Desert trip").replace(/\s+/g, " ").trim();
-    return t.length > 90 ? t.slice(0, 90).trim() : t;
+    return sentenceName(t.length > 90 ? t.slice(0, 90).trim() : t);
   }
   function price() {
     var el = document.querySelector('[data-offer="price"]');
