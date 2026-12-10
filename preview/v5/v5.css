@@ -508,3 +508,9 @@ section[id]{scroll-margin-top:104px}
 @media(min-width:760px){.steps{grid-template-columns:1fr 1fr;gap:20px}}
 .steps>li::before,.steps>li::marker{content:none!important;display:none!important}
 .steps>li{list-style:none!important}
+
+/* video band: painted poster underneath, video only when it has a frame */
+.vband{position:relative}
+.vband-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.vband-v{position:relative;z-index:1}
+.vband.vband-novideo .vband-v{visibility:hidden}

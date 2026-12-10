@@ -45,3 +45,19 @@
     } else { bands.forEach(bandPlay); }
   }
 })();
+
+/* Never show a black box: if the band video has no frame after 1.5s, keep the poster. */
+(function () {
+  function guard(v) {
+    var band = v.closest ? v.closest('.vband') : null;
+    if (!band) return;
+    var painted = false;
+    function ok() { painted = true; band.classList.remove('vband-novideo'); }
+    ['loadeddata', 'playing', 'timeupdate'].forEach(function (e) { v.addEventListener(e, ok, { once: true }); });
+    if (v.readyState >= 2) ok();
+    setTimeout(function () { if (!painted) band.classList.add('vband-novideo'); }, 1500);
+  }
+  function run() { [].slice.call(document.querySelectorAll('.vband video')).forEach(guard); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
+  else run();
+})();
