@@ -496,3 +496,13 @@ section[id]{scroll-margin-top:104px}
 @media(max-width:779px){.hero-price{font-size:.98rem;gap:10px;min-height:0;flex-wrap:nowrap;align-items:center}.hero-price b{font-size:3.5rem;flex:0 0 auto}.hero-price span{max-width:calc(100vw - 150px);white-space:normal;font-size:.82rem;line-height:1.25}}
 @media(max-width:380px){.hero-price{font-size:.9rem;gap:8px}.hero-price b{font-size:3.5rem}.hero-price span{font-size:.8rem}}
 @media(prefers-reduced-motion:reduce){.hero-price,.hero-price b{animation:none}}
+
+/* photo steps (second screen) */
+.steps{list-style:none;display:grid;gap:16px;margin:26px 0 0;padding:0}
+.step{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 6px 22px rgba(43,28,16,.10)}
+.step img{display:block;width:100%;height:200px;object-fit:cover}
+.step .b{padding:14px 16px 16px}
+.step .b .tag{margin:0 0 6px;font-size:.76rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#a8752c}
+.step .b h3{font-size:1.08rem;line-height:1.25;margin:0 0 4px}
+.step .b p{font-size:.92rem;color:#5a5044;margin:0;line-height:1.45}
+@media(min-width:760px){.steps{grid-template-columns:1fr 1fr;gap:20px}}
