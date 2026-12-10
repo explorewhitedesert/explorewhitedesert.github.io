@@ -476,3 +476,6 @@ section[id]{scroll-margin-top:104px}
   .nav-links a,.navlinks a,.panel a,.panel.langs a{min-height:44px;display:inline-flex;align-items:center}
   .brand{min-height:44px}
 }
+@media(max-width:779px){
+  .hero:after{background:linear-gradient(to top,rgba(6,5,4,.95) 0%,rgba(6,5,4,.78) 30%,rgba(6,5,4,.66) 58%,rgba(6,5,4,.7) 100%)}
+}
