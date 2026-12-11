@@ -94,6 +94,12 @@ body{padding-bottom:calc(var(--stickyh) + 14px)}
 .sticky-in{display:flex;align-items:center;gap:12px;flex-wrap:nowrap;padding:0}
 .sticky-in small{font-size:.76rem;line-height:1.3;flex:1 1 auto;min-width:0;white-space:normal}
 .sticky-in .btn{flex:0 0 auto;white-space:nowrap}
+@media(min-width:780px){
+  .hero-home .hero-in{max-width:760px}
+  .hero-home h1{max-width:20ch}
+  .hero-home .hero-sub{max-width:52ch}
+  .hero-home .hero-proof{max-width:52ch}
+}
 </style>
 <script>
 (function(){function set(){var h=document.getElementById('headFix'),s=document.getElementById('stickyBar');
