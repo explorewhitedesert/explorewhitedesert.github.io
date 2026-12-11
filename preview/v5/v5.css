@@ -529,3 +529,37 @@ section[id]{scroll-margin-top:104px}
 
 /* price number back to flat gold */
 .hero-price>b{background:none;background-image:none;-webkit-background-clip:border-box;background-clip:border-box;-webkit-text-fill-color:currentColor;color:#ffc247;-webkit-text-stroke:0;filter:none;text-shadow:0 2px 10px rgba(0,0,0,.7),0 0 24px rgba(0,0,0,.5)}
+
+
+/* ===== 20261211c: type scale, vertical rhythm, hero trim (same block as site.css 20261211b) ===== */
+:root{
+  --fs-display:clamp(2.7rem,4.6vw,4.1rem);
+  --fs-h1:clamp(2.1rem,3.4vw,2.9rem);
+  --fs-h2:clamp(1.4rem,2vw,1.75rem);
+  --fs-h3:clamp(1.12rem,1.5vw,1.28rem);
+  --fs-lead:clamp(1.05rem,1.35vw,1.2rem);
+  --fs-body:1.0625rem;
+  --fs-cap:.8125rem;
+  --lh-display:1.04; --lh-head:1.16; --lh-body:1.62;
+  --sp-1:.5rem; --sp-2:.85rem; --sp-3:1.3rem; --sp-4:2rem; --sp-5:3rem; --sp-6:4.4rem;
+}
+h1,h2,h3{font-family:var(--serif);letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:var(--fs-h1);line-height:var(--lh-head);margin:0 0 var(--sp-2)}
+h2{font-size:var(--fs-h2);line-height:var(--lh-head);margin:var(--sp-5) 0 var(--sp-2)}
+h3{font-size:var(--fs-h3);line-height:1.28;margin:var(--sp-4) 0 var(--sp-1)}
+p{font-size:var(--fs-body);line-height:var(--lh-body)}
+.hero-home h1{font-size:var(--fs-display);line-height:var(--lh-display);letter-spacing:-.028em}
+.hero h1{font-size:clamp(1.95rem,3vw,2.55rem);line-height:1.1;letter-spacing:-.022em}
+.lede{font-size:var(--fs-lead);line-height:1.5}
+/* homepage: close the dead space at the bottom of the hero */
+.hero-home{min-height:min(84vh,720px)!important}
+.hero-home .hero-in{padding-bottom:clamp(1.4rem,2.4vw,2.2rem)!important;padding-top:clamp(1.6rem,3vw,3rem)!important}
+/* trip page: even rhythm around the hero and the heading */
+.hero{margin-bottom:var(--sp-3)!important}
+article h1{margin-top:var(--sp-3)}
+article > .wrap > p:first-of-type{margin-top:0}
+/* captions and small print on one scale */
+.meta,.crumbs,figcaption,.waCta-p,.waHeroPromise{font-size:var(--fs-cap);letter-spacing:.01em}
+
+article h1{font-size:clamp(1.95rem,3vw,2.55rem)!important;line-height:1.1!important}
+
