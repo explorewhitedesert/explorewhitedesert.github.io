@@ -591,3 +591,4 @@ body .sticky .btn{pointer-events:auto!important}
 /* The first-screen WhatsApp button stays a button even where the site demotes extras */
 .waCta.waTop .waCta-b{background:#1faa55!important;color:#fff!important;padding:.8em 1.5em!important;border-radius:999px!important;box-shadow:0 8px 22px rgba(31,170,85,.28)!important}
 .waCta.waTop{margin:14px 0 18px}
+.waCta.waTop{max-width:1080px;margin:14px auto 18px!important;padding:0 18px}
