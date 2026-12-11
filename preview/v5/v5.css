@@ -594,12 +594,12 @@ html{scroll-padding-top:112px}
 @media (max-width:779px){section.days.sec{padding-bottom:0}}
 
 /* 20261211v: sticky bar redesigned - two zones, no promise sentence, shorter, price readable */
-.sticky{padding:8px 12px calc(8px + env(safe-area-inset-bottom))}
+.sticky{padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
 .sticky .promise{display:none}
 .sticky-in{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .sticky .price-zone{display:flex;flex-direction:column;align-items:flex-start;line-height:1.12;min-width:0}
-.sticky .sticky-price{font-size:1.3rem;font-weight:800;line-height:1.05}
-.sticky .pp{font-size:.66rem;color:rgba(244,236,224,.72);margin-top:1px}
-.sticky .pay{font-size:.72rem;color:rgba(244,236,224,.92);margin-top:3px;white-space:nowrap}
+.sticky .sticky-price{font-size:1.15rem;font-weight:800;line-height:1.05}
+.sticky .pp{font-size:.62rem;color:rgba(244,236,224,.72);margin-top:0}
+.sticky .pay{font-size:.7rem;color:rgba(244,236,224,.92);margin-top:2px;white-space:nowrap}
 .sticky .btn{flex:0 0 auto;padding:10px 14px;font-size:.85rem;min-height:0;white-space:nowrap}
 @media (max-width:360px){.sticky .btn{padding:9px 10px;font-size:.8rem}.sticky .sticky-price{font-size:1.18rem}}
