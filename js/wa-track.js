@@ -33,5 +33,8 @@
     var page = location.pathname;
     count({ path: 'whatsapp-click', title: page, event: true });
     count({ path: 'wa-click-' + page, title: page, event: true });
+    if (a.className && /(^|\s)waCta-g(\s|$)/.test(a.className)) {
+      count({ path: 'guide-request', title: page, event: true });
+    }
   }, true);
 })();
