@@ -587,7 +587,3 @@ html{scroll-padding-top:112px}
 .hero-cta .wa-tel{display:inline-block;margin:2px 0 0;font-size:.92rem;color:rgba(255,255,255,.92);text-decoration:underline;text-underline-offset:3px;font-weight:600;text-shadow:0 1px 6px rgba(0,0,0,.6)}
 @media(max-width:779px){.hero-cta .wa-tel{flex-basis:100%}}
 
-/* ===== 20261211i: phone fallback as its own quiet line under the button row, and in the sticky bar ===== */
-.wa-tel{margin:12px 0 0;font-size:.9rem;line-height:1.4;color:rgba(255,255,255,.85);text-shadow:0 1px 6px rgba(0,0,0,.6)}
-.wa-tel a{color:inherit;text-decoration:underline;text-underline-offset:3px;font-weight:600}
-.sticky-tel{display:block;margin:7px 0 0;font-size:.8rem;line-height:1.3;text-align:center;color:inherit;opacity:.85;text-decoration:underline;text-underline-offset:3px}
