@@ -263,6 +263,14 @@ var MORE={en:'Add your date and name (optional)',de:'Datum und Namen erg\u00e4nz
          they filled in, and their own WhatsApp carries the number. Phone stays an optional helper. */
       if (pv && !/^\+\d{7,15}$/.test(pv)) { track("availability_phone_odd", { page: location.pathname }); }
       if (phErr) phErr.style.display = "none";
+      try { var _p = location.pathname; var _d = !box.querySelector("#ewdDate").value, _n = !box.querySelector("#ewdPpl").value;
+        if (window.goatcounter && window.goatcounter.count) {
+          window.goatcounter.count({ path: "whatsapp-click", title: _p, event: true });
+          window.goatcounter.count({ path: "wa-click-" + _p, title: _p, event: true });
+          window.goatcounter.count({ path: "box-tap", title: _p, event: true });
+          window.goatcounter.count({ path: "box-tap-" + (_d ? "nodate" : "date") + "-" + (_n ? "nopeople" : "people"), title: _p, event: true });
+        }
+      } catch (e) {}
       track("whatsapp_click", { page: location.pathname, source: "box",
         date_empty: !box.querySelector("#ewdDate").value,
         people_empty: !box.querySelector("#ewdPpl").value });
