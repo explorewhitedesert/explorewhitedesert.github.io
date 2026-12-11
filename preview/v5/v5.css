@@ -586,3 +586,6 @@ html{scroll-padding-top:112px}
 [id]{scroll-margin-top:112px}
 .hero-cta .wa-tel{display:inline-block;margin:2px 0 0;font-size:.92rem;color:rgba(255,255,255,.92);text-decoration:underline;text-underline-offset:3px;font-weight:600;text-shadow:0 1px 6px rgba(0,0,0,.6)}
 @media(max-width:779px){.hero-cta .wa-tel{flex-basis:100%}}
+
+/* 20261211t: hero content clears the fixed nav at phone widths (badge was painting over the wordmark) */
+@media (max-width:779px){.hero-home .hero-in{padding-top:calc(68px + 20px + env(safe-area-inset-top))!important}}
