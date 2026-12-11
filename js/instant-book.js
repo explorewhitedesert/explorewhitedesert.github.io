@@ -1,10 +1,9 @@
 /* Instant date booking, beside the existing WhatsApp route.
-   Loaded only with ?booking=preview until it has been reviewed.
-   The WhatsApp link stays untouched: this adds a second, optional door. */
+   The WhatsApp link stays untouched: this adds a second, optional door.
+   Live for guests. The endpoint is fixed here on purpose: a link must not be able to
+   point a guest's booking somewhere else. */
 (function () {
-  var qs = new URLSearchParams(location.search);
-  if (qs.get('booking') !== 'preview') return;
-  var API = qs.get('bookapi') || 'https://ewd-visits.touroperator256.workers.dev';
+  var API = 'https://ewd-visits.touroperator256.workers.dev';
   var host = document.querySelector('[data-cal]');
   if (!host) return;
   var L = (document.documentElement.lang || 'en').slice(0, 2);
