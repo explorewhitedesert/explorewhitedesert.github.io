@@ -628,3 +628,7 @@ article h1{font-size:clamp(1.95rem,3vw,2.55rem)!important;line-height:1.1!import
 
 /* sticky-bar clearance: 140px on phones and tablets, never let content sit under the bar */
 @media (max-width:900px){body:has(.sticky){padding-bottom:140px!important}}
+
+/* ===== 20261211c: keep anchor targets clear of the fixed header ===== */
+html{scroll-padding-top:112px}
+[id]{scroll-margin-top:112px}
