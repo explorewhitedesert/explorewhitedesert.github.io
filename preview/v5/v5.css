@@ -571,3 +571,12 @@ article h1{font-size:clamp(1.95rem,3vw,2.55rem)!important;line-height:1.1!import
   .hero-home .hero-price .hp-lines{max-width:min(52vw,20em)}
   .hero-home h1{margin-top:0}
 }
+
+/* ===== 20261211f: tablet and phone hero spans the content width, left edge matching the facts strip below ===== */
+@media (max-width:900px){
+  .hero-home .hero-in{padding-left:clamp(10px,1.4vw,20px);padding-right:clamp(10px,1.4vw,20px)}
+  .hero-home h1{max-width:none;width:100%}
+  .hero-home .hero-sub{max-width:none;width:100%}
+  .hero-home .hero-eyebrow{margin-left:0}
+  .hero-home .hero-price{margin-left:0;padding-left:0}
+}
