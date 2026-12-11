@@ -576,3 +576,6 @@ body .sticky .btn{pointer-events:auto!important}
 /* Free guide link beside the WhatsApp block (2026-12-11) */
 .waCta-g{display:inline-flex;align-items:center;min-height:44px;padding:.7em 1.3em;border-radius:999px;border:1.5px solid currentColor;color:inherit;font-weight:700;text-decoration:none;font-size:.92rem}
 .waCta-g:hover{opacity:.85}
+
+/* Reply promise under the hero button (2026-12-11) */
+.waHeroPromise{font-size:.85rem;opacity:.8;margin:8px 0 0;line-height:1.35}
