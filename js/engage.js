@@ -213,7 +213,7 @@ var MORE={en:'Add your date and name (optional)',de:'Datum und Namen erg\u00e4nz
       '<label style="flex:1 1 100%;font-size:.9rem;color:#5a5044;display:flex;gap:8px;align-items:center;font-weight:600"><input id="ewdUnsure" type="checkbox" style="width:18px;height:18px;accent-color:#1faa55"> ' + t.unsure + '</label>' +
       '<label style="flex:1 1 100%;font-weight:600;font-size:.85rem;color:#5a5044">' + t.name + ' (' + (t.opt||'optional') + ')<input id="ewdName" type="text" autocomplete="name" placeholder="' + t.ph + '" style="' + FS + '"></label>' +
       '</div></details>' +
-      '<label style="flex:1 1 100%;font-weight:600;font-size:.85rem;color:#5a5044">' + ph.l + ' <span style="color:#b3261e">*</span> <span style="font-weight:400;color:#6f6459">(' + (ph.r||'required') + ')</span><input id="ewdPhone" type="tel" inputmode="tel" autocomplete="tel" required value="' + ph.v + '" placeholder="+20 100 123 4567" style="' + FS + '"><em id="ewdPhoneErr" style="display:none;font-style:normal;font-weight:600;color:#b3261e;font-size:.85rem;margin-top:6px">' + ph.e + '</em></label>' +
+      '<label style="flex:1 1 100%;font-weight:600;font-size:.85rem;color:#5a5044">' + ph.l + ' <span style="font-weight:400;color:#6f6459">(' + (t.opt||'optional') + ')</span><input id="ewdPhone" type="tel" inputmode="tel" autocomplete="tel" required value="' + ph.v + '" placeholder="+20 100 123 4567" style="' + FS + '"><em id="ewdPhoneErr" style="display:none;font-style:normal;font-weight:600;color:#b3261e;font-size:.85rem;margin-top:6px">' + ph.e + '</em></label>' +
       '<div style="flex:1 1 100%;font-size:.9rem;color:#5a5044;line-height:1.55">' +
         '<span id="ewdPriceLine" style="font-weight:700;color:#2b1c10"></span>' +
       '</div>' +
@@ -259,13 +259,13 @@ var MORE={en:'Add your date and name (optional)',de:'Datum und Namen erg\u00e4nz
     box.querySelector("#ewdGo").addEventListener("click", function (ev) {
       var phEl = box.querySelector("#ewdPhone"), phErr = box.querySelector("#ewdPhoneErr");
       var pv = (phEl && phEl.value || "").replace(/[^\d+]/g, "");
-      if (!/^\+\d{7,15}$/.test(pv)) {
-        ev.preventDefault();
-        if (phErr) phErr.style.display = "block";
-        if (phEl) { try { phEl.focus(); } catch (e) {} }
-        track("availability_submit_blocked", { page: location.pathname, reason: pv ? "phone_invalid" : "phone_missing" });
-        return;
-      }
+      /* Never block the button on the phone number: the guest goes to WhatsApp with whatever
+         they filled in, and their own WhatsApp carries the number. Phone stays an optional helper. */
+      if (pv && !/^\+\d{7,15}$/.test(pv)) { track("availability_phone_odd", { page: location.pathname }); }
+      if (phErr) phErr.style.display = "none";
+      track("whatsapp_click", { page: location.pathname, source: "box",
+        date_empty: !box.querySelector("#ewdDate").value,
+        people_empty: !box.querySelector("#ewdPpl").value });
       if (phErr) phErr.style.display = "none";
       var payload = {type:"availability box",date:box.querySelector("#ewdDate").value,people:box.querySelector("#ewdPpl").value,name:box.querySelector("#ewdName").value,phone:pv,page:location.pathname,lang:L};
       if (window.ewdLogRequest && !_goBusy && go && go.href && /^https?:/.test(go.href)) {
