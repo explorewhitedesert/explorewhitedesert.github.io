@@ -603,3 +603,11 @@ html{scroll-padding-top:112px}
 .sticky .pay{font-size:.7rem;color:rgba(244,236,224,.92);margin-top:2px;white-space:nowrap}
 .sticky .btn{flex:0 0 auto;padding:10px 14px;font-size:.85rem;min-height:0;white-space:nowrap}
 @media (max-width:360px){.sticky .btn{padding:9px 10px;font-size:.8rem}.sticky .sticky-price{font-size:1.18rem}}
+
+/* 20261211z: sticky bar as chosen - one row, compact price zone left, large button filling the rest */
+.sticky .sticky-in{display:flex;align-items:center;gap:8px}
+.sticky .price-zone{flex:0 0 auto;max-width:44%}
+.sticky .sticky-price{font-size:1.05rem}
+.sticky .pp{font-size:.6rem}
+.sticky .pay{font-size:.64rem;white-space:nowrap}
+.sticky .btn{flex:1 1 auto;min-height:48px;display:flex;align-items:center;justify-content:center;padding:12px 12px;font-size:.98rem}
