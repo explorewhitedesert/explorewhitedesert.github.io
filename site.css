@@ -561,3 +561,8 @@ body .sticky .btn{pointer-events:auto!important}
 
 /* the reply promise is the one line that carries a service commitment: never smaller than 13px, wherever the bar renders it */
 .sticky .promise,.sticky .promise-line{font-size:13px!important}
+
+/* WhatsApp conversion block (2026-12-11) */
+.waCta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:18px 0 22px}
+.waCta-b{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.8em 1.5em;border-radius:999px;background:#1faa55;color:#fff!important;font-weight:800;text-decoration:none;box-shadow:0 8px 22px rgba(31,170,85,.28)}
+.waCta-p{font-size:.85rem;opacity:.8;line-height:1.35}
