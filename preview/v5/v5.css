@@ -617,3 +617,16 @@ html{scroll-padding-top:112px}
 .hero-eyebrow{font-size:12.5px!important;letter-spacing:.16em!important;padding:7px 11px!important;background:rgba(12,10,8,.55)!important;border-radius:3px!important;color:#fff!important}
 @media(max-width:779px){section.sec{padding-top:44px!important;padding-bottom:44px!important}section.days.sec{padding-bottom:0!important}}
 .gallery img,.gallery figure img,.rphotos img,section.sec figure img{aspect-ratio:4/3!important;object-fit:cover!important;width:100%!important;height:auto!important}
+
+/* 20261211bb: craft pass - typography, image grade, spacing, motion (approved) */
+.hero h1{line-height:1.06;letter-spacing:-.012em}
+section.sec h2{font-size:24px;line-height:1.12}
+section.sec h3{font-size:17px;line-height:1.26}
+section.sec p{font-size:16px;line-height:1.55;max-width:36em}
+section.sec .wrap{padding-left:20px;padding-right:20px}
+section.sec p+p{margin-top:16px}
+.btn{transition:transform .15s ease,box-shadow .15s ease,background-color .15s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,0,0,.28)}
+section.sec.jsm{opacity:0;transform:translateY(14px)}
+section.sec.jsm.seen{opacity:1;transform:none;transition:opacity .55s cubic-bezier(.22,.8,.3,1),transform .55s cubic-bezier(.22,.8,.3,1)}
+@media(prefers-reduced-motion:reduce){section.sec.jsm{opacity:1!important;transform:none!important}.btn{transition:none!important}.btn:hover{transform:none!important;box-shadow:none!important}}
