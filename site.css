@@ -587,3 +587,7 @@ body .sticky .btn{pointer-events:auto!important}
 .wdSheet-b{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:999px;background:#1faa55;color:#fff!important;font-weight:800;text-decoration:none}
 .wdSheet-x{position:absolute;top:8px;right:10px;border:0;background:none;font-size:24px;line-height:1;color:#5a5044;cursor:pointer;padding:4px 8px}
 @media(min-width:781px){.wdSheet{align-items:center}.wdSheet-in{border-radius:16px;padding:22px 20px;max-width:400px}}
+
+/* The first-screen WhatsApp button stays a button even where the site demotes extras */
+.waCta.waTop .waCta-b{background:#1faa55!important;color:#fff!important;padding:.8em 1.5em!important;border-radius:999px!important;box-shadow:0 8px 22px rgba(31,170,85,.28)!important}
+.waCta.waTop{margin:14px 0 18px}
