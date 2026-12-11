@@ -589,3 +589,6 @@ html{scroll-padding-top:112px}
 
 /* 20261211t: hero content clears the fixed nav at phone widths (badge was painting over the wordmark) */
 @media (max-width:779px){.hero-home .hero-in{padding-top:calc(68px + 20px + env(safe-area-inset-top))!important}}
+
+/* 20261211u: the itinerary section ends on a card, so its 58px bottom padding plus the next section 58px top padding read as an empty band on phones */
+@media (max-width:779px){section.days.sec{padding-bottom:0}}
