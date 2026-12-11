@@ -563,3 +563,11 @@ article > .wrap > p:first-of-type{margin-top:0}
 
 article h1{font-size:clamp(1.95rem,3vw,2.55rem)!important;line-height:1.1!important}
 
+
+/* ===== 20261211e: tablet and phone, stack the hero into one left column: badge, price with caption, headline ===== */
+@media (max-width:900px){
+  .hero-home .hero-eyebrow{display:block;width:-moz-fit-content;width:fit-content;margin:0 0 12px}
+  .hero-home .hero-price{display:flex;flex-wrap:wrap;justify-content:flex-start;margin:0 0 14px}
+  .hero-home .hero-price .hp-lines{max-width:min(52vw,20em)}
+  .hero-home h1{margin-top:0}
+}
