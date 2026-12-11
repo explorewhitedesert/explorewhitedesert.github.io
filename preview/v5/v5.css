@@ -587,3 +587,11 @@ html{scroll-padding-top:112px}
 .hero-cta .wa-tel{display:inline-block;margin:2px 0 0;font-size:.92rem;color:rgba(255,255,255,.92);text-decoration:underline;text-underline-offset:3px;font-weight:600;text-shadow:0 1px 6px rgba(0,0,0,.6)}
 @media(max-width:779px){.hero-cta .wa-tel{flex-basis:100%}}
 
+
+/* ===== 20261211j: tablet and desktop hero reads as its own layout, not a stretched phone ===== */
+@media(min-width:780px){
+  .hero-home .hero-in{max-width:760px}
+  .hero-home h1{max-width:20ch}
+  .hero-home .hero-sub{max-width:52ch}
+  .hero-home .hero-proof{max-width:52ch}
+}
