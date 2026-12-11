@@ -633,3 +633,15 @@ article h1{font-size:clamp(1.95rem,3vw,2.55rem)!important;line-height:1.1!import
 html{scroll-padding-top:112px}
 [id]{scroll-margin-top:112px}
 
+
+/* ===== 20261211e: hero cleared of the fixed header, one column, one spacing scale ===== */
+.hero-home .hero-in{
+  padding-top:calc(var(--hdrh,97px) + 20px)!important;
+  padding-left:var(--pad)!important;padding-right:var(--pad)!important;
+  display:flex;flex-direction:column;align-items:flex-start
+}
+.hero-home .hero-eyebrow{display:inline-block;margin:0 0 16px}
+.hero-home h1{margin:0 0 16px;max-width:none;width:100%}
+.hero-home .hero-sub{margin:0 0 18px;max-width:54ch;width:100%}
+.hero-home .hero-cta{margin:0 0 16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+@media(max-width:779px){.hero-home .hero-cta{display:block}.hero-home .hero-cta .btn{display:flex;width:100%;justify-content:center;min-height:52px}.hero-home .hero-cta .btn+.btn{margin-top:10px}}
