@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<title>Book a White Desert trip from Cairo | Explore White Desert</title>
+<meta name="description" content="Send your date, group size, pickup point in Cairo and phone number. We reply on WhatsApp with availability and confirm your date.">
+<link rel="canonical" href="https://explorewhitedesert.com/book/">
+<link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/book/">
+<link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/book/">
+<style>
+:root{--sand:#f7f1e7;--ink:#211c16;--soft:#5a5044;--accent:#c1561f;--wa:#1faa55}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--sand);color:var(--ink);line-height:1.6}
+.wrap{max-width:640px;margin:0 auto;padding:0 18px}
+.top{background:#140e08;color:#fff;padding:10px 0;font-size:.85rem}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.top a{color:#fff;text-decoration:none}
+h1{font-size:clamp(1.6rem,6vw,2.2rem);line-height:1.15;margin:22px 0 8px}
+.lede{color:var(--soft);margin-bottom:18px}
+form{background:#fff;border:1px solid rgba(43,28,16,.12);border-radius:16px;padding:16px;display:grid;gap:12px}
+label{font-size:.85rem;font-weight:700;display:block;margin-bottom:4px}
+input,select{width:100%;padding:12px;border:1px solid rgba(43,28,16,.25);border-radius:10px;font-size:1rem;background:#fff;color:var(--ink)}
+button{width:100%;padding:15px;border:0;border-radius:999px;background:var(--wa);color:#fff;font-size:1.05rem;font-weight:800;cursor:pointer}
+.note{font-size:.85rem;color:var(--soft);margin-top:10px}
+.ok{display:none;background:#e8f7ee;border:1px solid #1faa55;border-radius:14px;padding:16px;margin-top:14px}
+.ok b{display:block;margin-bottom:6px}
+.wa-alt{display:block;text-align:center;margin-top:14px;font-size:.9rem;color:var(--soft)}
+.foot{margin:26px 0 30px;font-size:.85rem;color:var(--soft)}
+.foot a{color:var(--soft)}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><span>&#9733; 5.0 TripAdvisor (12)</span><span><a href="tel:+201278220004">+20 127 822 0004</a> &middot; <a href="https://wa.me/201278220004" rel="noopener">WhatsApp</a></span></div></div>
+<div class="wrap">
+<h1>Book your White Desert trip</h1>
+<p class="lede">Tell us the date and where to collect you in Cairo. We reply on WhatsApp with availability and confirm your date.</p>
+<form id="bk" method="post" target="sink" novalidate>
+  <div><label for="d">Date you want</label><input id="d" name="date" type="date" required></div>
+  <div><label for="p">Number of people</label><input id="p" name="people" type="number" min="1" max="10" value="2" required></div>
+  <div><label for="k">Pickup point in Cairo</label><input id="k" name="pickup" type="text" placeholder="Hotel name, address or Cairo airport" required></div>
+  <div><label for="n">Your name</label><input id="n" name="name" type="text" autocomplete="name" required></div>
+  <div><label for="t">Phone or WhatsApp number</label><input id="t" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="With country code" required></div>
+  <button type="submit">Send booking request</button>
+  <p class="note">Nothing is paid before the trip. You pay after it ends.</p>
+</form>
+<div class="ok" id="ok"><b>Thank you, we have your request.</b>We will reply on WhatsApp with availability and confirm your date.</div>
+<a class="wa-alt" id="waalt" href="https://wa.me/201278220004" rel="noopener">Prefer to chat? Message us on WhatsApp</a>
+<p class="foot">Explore White Desert &middot; Bedouin-run trips from Bawiti, Bahariya Oasis &middot; <a href="/">Home</a> &middot; <a href="/white-desert-safari-2-days/">The two-day trip</a> &middot; <a href="/booking-policy/">Booking and payment</a></p>
+</div>
+<iframe name="sink" id="sink" style="display:none" title="form target"></iframe>
+<script>
+(function(){
+  var ENDPOINT = ""; /* Apps Script web app URL goes here */
+  var f=document.getElementById('bk'), ok=document.getElementById('ok'), alt=document.getElementById('waalt'), sink=document.getElementById('sink');
+  function waText(){
+    var d=document.getElementById('d').value, p=document.getElementById('p').value,
+        k=document.getElementById('k').value, n=document.getElementById('n').value, t=document.getElementById('t').value;
+    return 'Booking request%0A'+(n?'Name: '+encodeURIComponent(n)+'%0A':'')+(d?'Date: '+encodeURIComponent(d)+'%0A':'')+
+      (p?'People: '+encodeURIComponent(p)+'%0A':'')+(k?'Pickup in Cairo: '+encodeURIComponent(k)+'%0A':'')+
+      (t?'Phone: '+encodeURIComponent(t):'');
+  }
+  f.addEventListener('submit', function(ev){
+    var d=document.getElementById('d').value, p=document.getElementById('p').value,
+        k=document.getElementById('k').value, n=document.getElementById('n').value, t=document.getElementById('t').value;
+    if(!d||!p||!k||!n||!t){ ev.preventDefault(); alert('Please fill in the date, the number of people, the pickup point, your name and a phone number.'); return; }
+    if(!ENDPOINT){ ev.preventDefault(); window.location.href='https://wa.me/201278220004?text='+waText(); return; }
+    f.setAttribute('action', ENDPOINT);
+    sink.onload=function(){ ok.style.display='block'; ok.scrollIntoView({block:'center'}); f.style.display='none'; };
+  });
+  alt.setAttribute('href','https://wa.me/201278220004');
+})();
+</script>
+</body>
+</html>
