@@ -632,3 +632,8 @@ article h1{font-size:clamp(1.95rem,3vw,2.55rem)!important;line-height:1.1!import
 /* ===== 20261211c: keep anchor targets clear of the fixed header ===== */
 html{scroll-padding-top:112px}
 [id]{scroll-margin-top:112px}
+
+/* ===== 20261211d: phone fallback link in the sticky bar ===== */
+.wa-tel{margin:12px 0 0;font-size:.9rem;line-height:1.4}
+.wa-tel a{color:inherit;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.sticky-tel{display:block;margin:7px 0 0;font-size:.8rem;line-height:1.3;text-align:center;color:inherit;opacity:.85;text-decoration:underline;text-underline-offset:3px}
