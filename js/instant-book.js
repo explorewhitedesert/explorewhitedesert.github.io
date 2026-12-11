@@ -27,13 +27,16 @@
   };
   var t = T[L] || T.en;
 
-  /* grey out dates already held */
+  /* grey out dates already held, in every month the guest pages to: hand the list to the
+     calendar so its own render applies it, and mark whatever is on screen right now */
   fetch(API + '/booked?from=' + new Date().toISOString().slice(0,10) + '&to=' + new Date(Date.now()+400*864e5).toISOString().slice(0,10), {cache:'no-store'})
     .then(function (r) { return r.json(); })
     .then(function (j) {
-      (j.dates || []).forEach(function (d) {
+      var list = j.dates || [];
+      if (window.ewdCalBlock) { window.ewdCalBlock(list); return; }
+      list.forEach(function (d) {
         var b = host.querySelector('.cal-day[data-date="' + d + '"]');
-        if (b) { b.disabled = true; b.className += ' cal-taken'; }
+        if (b) { b.disabled = true; b.classList.remove('cal-free'); b.className += ' cal-taken'; }
       });
     }).catch(function () {});
 

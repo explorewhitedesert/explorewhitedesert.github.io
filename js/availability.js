@@ -90,6 +90,18 @@
     var d = new Date(view); d.setMonth(d.getMonth() + 1); view = d; render();
   });
   render();
+  /* let the booking module hand over dates held in the live store, so they stay crossed out
+     in every month the guest pages to, not only the one on screen when the page loaded */
+  window.ewdCalBlock = function (list) {
+    if (!Array.isArray(list)) return;
+    var n = 0;
+    list.forEach(function (v) {
+      if (typeof v !== 'string') return;
+      v = v.trim();
+      if (/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(v) && !blocked[v]) { blocked[v] = 1; n++; }
+    });
+    if (n) render();
+  };
   fetch('/data/availability.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
     var list = (j && j.blocked) || [];
     if (!Array.isArray(list)) list = [];
