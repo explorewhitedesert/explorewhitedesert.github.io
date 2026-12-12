@@ -4,6 +4,8 @@
    point a guest's booking somewhere else. */
 (function () {
   var API = 'https://ewd-visits.touroperator256.workers.dev';
+  /* the business WhatsApp line, defined once: every link in this widget is built from it */
+  var WA = '201278220004';
   var host = document.querySelector('[data-cal]');
   if (!host) return;
   var L = (document.documentElement.lang || 'en').slice(0, 2);
@@ -11,71 +13,71 @@
     en: {cta:'Hold this date', name:'Your name', phone:'WhatsApp number', group:'People',
          send:'Hold my date', busy:'Holding your date...', ok:'Your date is held. Reference ',
          next:'We will message you on WhatsApp to confirm the details. Nothing to pay now: you pay after the trip.', bad:'We could not hold the date. Message us on WhatsApp instead.',
-         pick:'Choose a date first.', fill:'Please add your name and WhatsApp number.', na:'That date is not available.', ask:'Ask us about this date on WhatsApp', done:'Your date is requested', ref:'Reference', dt:'Date', wa2:'Message us about this date', reach:'A person from our team will message you on WhatsApp at {p}, usually within a few minutes. Have your pickup address in Cairo ready.'},
+         pick:'Choose a date first.', fill:'Please add your name and WhatsApp number.', na:'That date is not available.', ask:'Ask us about this date on WhatsApp', done:'Your date is requested', ref:'Reference', dt:'Date', wa2:'Message us about this date', reach:'A person from our team will message you on WhatsApp on the number you gave us ({p}), usually within a few minutes. Have your pickup address in Cairo ready.'},
     de: {cta:'Dieses Datum reservieren', name:'Ihr Name', phone:'WhatsApp-Nummer', group:'Personen',
          send:'Datum reservieren', busy:'Termin wird reserviert...', ok:'Ihr Termin ist reserviert. Referenz ',
          next:'Wir melden uns per WhatsApp, um die Details zu bestätigen. Jetzt nichts zahlen: Zahlung nach der Reise.', bad:'Wir konnten den Termin nicht reservieren. Schreiben Sie uns auf WhatsApp.',
-         pick:'Bitte zuerst ein Datum wählen.', fill:'Bitte Name und WhatsApp-Nummer ergänzen.', na:'Dieser Termin ist nicht verfügbar.', ask:'Fragen Sie uns zu diesem Termin auf WhatsApp', done:'Ihr Termin ist angefragt', ref:'Referenz', dt:'Datum', wa2:'Schreiben Sie uns zu diesem Termin', reach:'Jemand aus unserem Team schreibt Ihnen auf WhatsApp an {p}, meist innerhalb weniger Minuten. Halten Sie Ihre Abholadresse in Kairo bereit.'},
+         pick:'Bitte zuerst ein Datum wählen.', fill:'Bitte Name und WhatsApp-Nummer ergänzen.', na:'Dieser Termin ist nicht verfügbar.', ask:'Fragen Sie uns zu diesem Termin auf WhatsApp', done:'Ihr Termin ist angefragt', ref:'Referenz', dt:'Datum', wa2:'Schreiben Sie uns zu diesem Termin', reach:'Jemand aus unserem Team schreibt Ihnen auf WhatsApp auf die Nummer, die Sie angegeben haben ({p}), meist innerhalb weniger Minuten. Halten Sie Ihre Abholadresse in Kairo bereit.'},
     ar: {cta:'احجز هذا التاريخ', name:'اسمك', phone:'رقم واتساب', group:'عدد الأشخاص',
          send:'احجز تاريخي', busy:'جارٍ حجز تاريخك...', ok:'تم حجز تاريخك. رقم الحجز ',
          next:'سنراسلك على واتساب لتأكيد التفاصيل. لا تدفع شيئًا الآن: الدفع بعد الرحلة.', bad:'تعذّر حجز التاريخ. راسلنا على واتساب.',
-         pick:'اختر تاريخًا أولًا.', fill:'أضف اسمك ورقم واتساب.', na:'التاريخ ده مش متاح.', ask:'اسألنا عن التاريخ ده على واتساب', done:'تم تسجيل طلبك', ref:'رقم الحجز', dt:'التاريخ', wa2:'كلّمنا على واتساب عن التاريخ ده', reach:'حد من الفريق هيراسلك على واتساب على {p}، عادة في خلال كام دقيقة. جهّز عنوان الاستلام في القاهرة.'},
+         pick:'اختر تاريخًا أولًا.', fill:'أضف اسمك ورقم واتساب.', na:'التاريخ ده مش متاح.', ask:'اسألنا عن التاريخ ده على واتساب', done:'تم تسجيل طلبك', ref:'رقم الحجز', dt:'التاريخ', wa2:'كلّمنا على واتساب عن التاريخ ده', reach:'حد من الفريق هيراسلك على واتساب على الرقم اللي كتبته ({p})، عادة في خلال كام دقيقة. جهّز عنوان الاستلام في القاهرة.'},
     cs: {cta:'Rezervovat toto datum', name:'Jméno', phone:'Číslo WhatsApp', group:'Počet osob',
          send:'Rezervovat datum', busy:'Rezervujeme vaše datum...', ok:'Datum je rezervované. Reference ',
          next:'Ozveme se na WhatsAppu a potvrdíme podrobnosti. Nic neplatíte teď: platba po cestě.', bad:'Datum se nepodařilo rezervovat. Napište nám na WhatsApp.',
-         pick:'Nejprve vyberte datum.', fill:'Doplňte jméno a číslo WhatsApp.', na:'Toto datum není dostupné.', ask:'Zeptejte se nás na tento termín na WhatsAppu', done:'Váš termín je poptán', ref:'Reference', dt:'Datum', wa2:'Napište nám k tomuto termínu', reach:'Někdo z našeho týmu vám napíše na WhatsApp na {p}, obvykle do několika minut. Připravte si adresu vyzvednutí v Káhiře.'},
+         pick:'Nejprve vyberte datum.', fill:'Doplňte jméno a číslo WhatsApp.', na:'Toto datum není dostupné.', ask:'Zeptejte se nás na tento termín na WhatsAppu', done:'Váš termín je poptán', ref:'Reference', dt:'Datum', wa2:'Napište nám k tomuto termínu', reach:'Někdo z našeho týmu vám napíše na WhatsApp na číslo, které jste zadali ({p}), obvykle do několika minut. Připravte si adresu vyzvednutí v Káhiře.'},
     da: {cta:'Reserver denne dato', name:'Dit navn', phone:'WhatsApp-nummer', group:'Antal personer',
          send:'Reserver dato', busy:'Reserverer din dato...', ok:'Din dato er holdt. Reference ',
          next:'Vi skriver til dig på WhatsApp for at bekræfte detaljerne. Intet at betale nu: du betaler efter turen.', bad:'Vi kunne ikke holde datoen. Skriv til os på WhatsApp.',
-         pick:'Vælg først en dato.', fill:'Tilføj dit navn og WhatsApp-nummer.', na:'Denne dato er ikke ledig.', ask:'Spørg os om denne dato på WhatsApp', done:'Din dato er anmodet om', ref:'Reference', dt:'Dato', wa2:'Skriv til os om denne dato', reach:'En fra vores team skriver til dig på WhatsApp på {p}, normalt inden for få minutter. Hav din afhentningsadresse i Cairo klar.'},
+         pick:'Vælg først en dato.', fill:'Tilføj dit navn og WhatsApp-nummer.', na:'Denne dato er ikke ledig.', ask:'Spørg os om denne dato på WhatsApp', done:'Din dato er anmodet om', ref:'Reference', dt:'Dato', wa2:'Skriv til os om denne dato', reach:'En fra vores team skriver til dig på WhatsApp på det nummer, du har angivet ({p}), normalt inden for få minutter. Hav din afhentningsadresse i Cairo klar.'},
     es: {cta:'Reservar esta fecha', name:'Tu nombre', phone:'Número de WhatsApp', group:'Personas',
          send:'Reservar la fecha', busy:'Reservando tu fecha...', ok:'Tu fecha está reservada. Referencia ',
          next:'Te escribimos por WhatsApp para confirmar los detalles. No pagas nada ahora: pagas después del viaje.', bad:'No pudimos reservar la fecha. Escríbenos por WhatsApp.',
-         pick:'Elige una fecha primero.', fill:'Añade tu nombre y tu número de WhatsApp.', na:'Esa fecha no está disponible.', ask:'Pregúntanos por esta fecha en WhatsApp', done:'Tu fecha está solicitada', ref:'Referencia', dt:'Fecha', wa2:'Escríbenos sobre esta fecha', reach:'Alguien de nuestro equipo te escribirá por WhatsApp al {p}, normalmente en pocos minutos. Ten lista tu dirección de recogida en El Cairo.'},
+         pick:'Elige una fecha primero.', fill:'Añade tu nombre y tu número de WhatsApp.', na:'Esa fecha no está disponible.', ask:'Pregúntanos por esta fecha en WhatsApp', done:'Tu fecha está solicitada', ref:'Referencia', dt:'Fecha', wa2:'Escríbenos sobre esta fecha', reach:'Alguien de nuestro equipo te escribirá por WhatsApp al número que nos diste ({p}), normalmente en pocos minutos. Ten lista tu dirección de recogida en El Cairo.'},
     fr: {cta:'Réserver cette date', name:'Votre nom', phone:'Numéro WhatsApp', group:'Personnes',
          send:'Réserver la date', busy:'Réservation de votre date...', ok:'Votre date est réservée. Référence ',
          next:'Nous vous écrivons sur WhatsApp pour confirmer les détails. Rien à payer maintenant : vous payez après le voyage.', bad:'Nous n\'avons pas pu réserver la date. Écrivez-nous sur WhatsApp.',
-         pick:'Choisissez d\'abord une date.', fill:'Ajoutez votre nom et votre numéro WhatsApp.', na:'Cette date n\'est pas disponible.', ask:'Demandez-nous cette date sur WhatsApp', done:'Votre date est demandée', ref:'Référence', dt:'Date', wa2:'Écrivez-nous pour cette date', reach:'Une personne de notre équipe vous écrira sur WhatsApp au {p}, généralement en quelques minutes. Ayez votre adresse de prise en charge au Caire prête.'},
+         pick:'Choisissez d\'abord une date.', fill:'Ajoutez votre nom et votre numéro WhatsApp.', na:'Cette date n\'est pas disponible.', ask:'Demandez-nous cette date sur WhatsApp', done:'Votre date est demandée', ref:'Référence', dt:'Date', wa2:'Écrivez-nous pour cette date', reach:'Une personne de notre équipe vous écrira sur WhatsApp au numéro que vous nous avez donné ({p}), généralement en quelques minutes. Ayez votre adresse de prise en charge au Caire prête.'},
     it: {cta:'Prenota questa data', name:'Il tuo nome', phone:'Numero WhatsApp', group:'Persone',
          send:'Prenota la data', busy:'Prenotazione della data...', ok:'La tua data è prenotata. Riferimento ',
          next:'Ti scriviamo su WhatsApp per confermare i dettagli. Niente da pagare ora: paghi dopo il viaggio.', bad:'Non siamo riusciti a prenotare la data. Scrivici su WhatsApp.',
-         pick:'Scegli prima una data.', fill:'Aggiungi nome e numero WhatsApp.', na:'Questa data non è disponibile.', ask:'Chiedici di questa data su WhatsApp', done:'La tua data è richiesta', ref:'Riferimento', dt:'Data', wa2:'Scrivici per questa data', reach:'Una persona del nostro team ti scriverà su WhatsApp al {p}, di solito in pochi minuti. Tieni pronto l\'indirizzo di prelievo al Cairo.'},
+         pick:'Scegli prima una data.', fill:'Aggiungi nome e numero WhatsApp.', na:'Questa data non è disponibile.', ask:'Chiedici di questa data su WhatsApp', done:'La tua data è richiesta', ref:'Riferimento', dt:'Data', wa2:'Scrivici per questa data', reach:'Una persona del nostro team ti scriverà su WhatsApp al numero che ci hai dato ({p}), di solito in pochi minuti. Tieni pronto l\'indirizzo di prelievo al Cairo.'},
     ja: {cta:'この日付を押さえる', name:'お名前', phone:'WhatsApp番号', group:'人数',
          send:'日付を押さえる', busy:'日付を押さえています...', ok:'日付を押さえました。参照番号 ',
          next:'WhatsAppで詳細をご連絡します。今はお支払い不要です。お支払いは旅行後です。', bad:'日付を押さえられませんでした。WhatsAppでご連絡ください。',
-         pick:'先に日付を選んでください。', fill:'お名前とWhatsApp番号をご入力ください。', na:'この日付はご利用いただけません。', ask:'この日程についてWhatsAppでお問い合わせ', done:'日程を承りました', ref:'参照番号', dt:'日付', wa2:'この日程についてWhatsAppで連絡', reach:'担当者からWhatsApp（{p}）へ数分以内にご連絡します。カイロの送迎先住所をご用意ください。'},
+         pick:'先に日付を選んでください。', fill:'お名前とWhatsApp番号をご入力ください。', na:'この日付はご利用いただけません。', ask:'この日程についてWhatsAppでお問い合わせ', done:'日程を承りました', ref:'参照番号', dt:'日付', wa2:'この日程についてWhatsAppで連絡', reach:'担当者から、ご記入いただいた番号（{p}）のWhatsAppへ数分以内にご連絡します。カイロの送迎先住所をご用意ください。'},
     ko: {cta:'이 날짜 잡아 두기', name:'이름', phone:'WhatsApp 번호', group:'인원',
          send:'날짜 잡아 두기', busy:'날짜를 잡는 중...', ok:'날짜를 잡아 두었습니다. 참조 번호 ',
          next:'WhatsApp으로 세부 내용을 확인해 드립니다. 지금은 결제가 없습니다. 결제는 여행 후에 합니다.', bad:'날짜를 잡지 못했습니다. WhatsApp으로 연락해 주세요.',
-         pick:'먼저 날짜를 선택하세요.', fill:'이름과 WhatsApp 번호를 입력해 주세요.', na:'이 날짜는 예약할 수 없습니다.', ask:'이 날짜에 대해 WhatsApp으로 문의하기', done:'날짜 요청이 접수되었습니다', ref:'참조 번호', dt:'날짜', wa2:'이 날짜로 WhatsApp 문의', reach:'담당자가 WhatsApp({p})으로 보통 몇 분 안에 연락드립니다. 카이로 픽업 주소를 준비해 주세요.'},
+         pick:'먼저 날짜를 선택하세요.', fill:'이름과 WhatsApp 번호를 입력해 주세요.', na:'이 날짜는 예약할 수 없습니다.', ask:'이 날짜에 대해 WhatsApp으로 문의하기', done:'날짜 요청이 접수되었습니다', ref:'참조 번호', dt:'날짜', wa2:'이 날짜로 WhatsApp 문의', reach:'담당자가 입력하신 번호({p})의 WhatsApp으로 보통 몇 분 안에 연락드립니다. 카이로 픽업 주소를 준비해 주세요.'},
     nl: {cta:'Deze datum reserveren', name:'Je naam', phone:'WhatsApp-nummer', group:'Personen',
          send:'Datum reserveren', busy:'Je datum wordt gereserveerd...', ok:'Je datum is gereserveerd. Referentie ',
          next:'We sturen je op WhatsApp om de details te bevestigen. Nu niets betalen: je betaalt na de reis.', bad:'We konden de datum niet reserveren. Stuur ons een bericht op WhatsApp.',
-         pick:'Kies eerst een datum.', fill:'Vul je naam en WhatsApp-nummer in.', na:'Die datum is niet beschikbaar.', ask:'Vraag ons naar deze datum op WhatsApp', done:'Je datum is aangevraagd', ref:'Referentie', dt:'Datum', wa2:'Stuur ons een bericht over deze datum', reach:'Iemand van ons team stuurt je op WhatsApp op {p}, meestal binnen een paar minuten. Houd je ophaaladres in Caïro bij de hand.'},
+         pick:'Kies eerst een datum.', fill:'Vul je naam en WhatsApp-nummer in.', na:'Die datum is niet beschikbaar.', ask:'Vraag ons naar deze datum op WhatsApp', done:'Je datum is aangevraagd', ref:'Referentie', dt:'Datum', wa2:'Stuur ons een bericht over deze datum', reach:'Iemand van ons team stuurt je op WhatsApp op het nummer dat je hebt opgegeven ({p}), meestal binnen een paar minuten. Houd je ophaaladres in Caïro bij de hand.'},
     pl: {cta:'Zarezerwuj tę datę', name:'Imię', phone:'Numer WhatsApp', group:'Liczba osób',
          send:'Zarezerwuj datę', busy:'Rezerwujemy datę...', ok:'Twoja data jest zarezerwowana. Numer ',
          next:'Napiszemy na WhatsAppie, żeby potwierdzić szczegóły. Teraz nic nie płacisz: płatność po wyjeździe.', bad:'Nie udało się zarezerwować daty. Napisz do nas na WhatsAppie.',
-         pick:'Najpierw wybierz datę.', fill:'Podaj imię i numer WhatsApp.', na:'Ta data jest niedostępna.', ask:'Zapytaj nas o tę datę na WhatsAppie', done:'Twoja data jest zgłoszona', ref:'Numer', dt:'Data', wa2:'Napisz do nas o tej dacie', reach:'Ktoś z naszego zespołu napisze do Ciebie na WhatsApp na {p}, zwykle w ciągu kilku minut. Przygotuj adres odbioru w Kairze.'},
+         pick:'Najpierw wybierz datę.', fill:'Podaj imię i numer WhatsApp.', na:'Ta data jest niedostępna.', ask:'Zapytaj nas o tę datę na WhatsAppie', done:'Twoja data jest zgłoszona', ref:'Numer', dt:'Data', wa2:'Napisz do nas o tej dacie', reach:'Ktoś z naszego zespołu napisze do Ciebie na WhatsApp na numer, który podałeś ({p}), zwykle w ciągu kilku minut. Przygotuj adres odbioru w Kairze.'},
     pt: {cta:'Reservar esta data', name:'O teu nome', phone:'Número de WhatsApp', group:'Pessoas',
          send:'Reservar a data', busy:'A reservar a data...', ok:'A tua data está reservada. Referência ',
          next:'Escrevemos-te no WhatsApp para confirmar os detalhes. Nada a pagar agora: pagas depois da viagem.', bad:'Não conseguimos reservar a data. Fala connosco no WhatsApp.',
-         pick:'Escolhe primeiro uma data.', fill:'Indica o teu nome e o número de WhatsApp.', na:'Essa data não está disponível.', ask:'Pergunta-nos sobre esta data no WhatsApp', done:'A tua data está pedida', ref:'Referência', dt:'Data', wa2:'Fala connosco sobre esta data', reach:'Alguém da nossa equipa vai escrever-te no WhatsApp para {p}, normalmente em poucos minutos. Tem o endereço de recolha no Cairo pronto.'},
+         pick:'Escolhe primeiro uma data.', fill:'Indica o teu nome e o número de WhatsApp.', na:'Essa data não está disponível.', ask:'Pergunta-nos sobre esta data no WhatsApp', done:'A tua data está pedida', ref:'Referência', dt:'Data', wa2:'Fala connosco sobre esta data', reach:'Alguém da nossa equipa vai escrever-te no WhatsApp para o número que nos deste ({p}), normalmente em poucos minutos. Tem o endereço de recolha no Cairo pronto.'},
     ru: {cta:'Забронировать эту дату', name:'Ваше имя', phone:'Номер WhatsApp', group:'Человек',
          send:'Забронировать дату', busy:'Бронируем дату...', ok:'Дата забронирована. Номер ',
          next:'Мы напишем в WhatsApp, чтобы подтвердить детали. Сейчас платить не нужно: оплата после поездки.', bad:'Не удалось забронировать дату. Напишите нам в WhatsApp.',
-         pick:'Сначала выберите дату.', fill:'Укажите имя и номер WhatsApp.', na:'Эта дата недоступна.', ask:'Спросите нас об этой дате в WhatsApp', done:'Ваша дата запрошена', ref:'Номер', dt:'Дата', wa2:'Напишите нам об этой дате', reach:'Наш сотрудник напишет вам в WhatsApp на {p}, обычно в течение нескольких минут. Подготовьте адрес встречи в Каире.'},
+         pick:'Сначала выберите дату.', fill:'Укажите имя и номер WhatsApp.', na:'Эта дата недоступна.', ask:'Спросите нас об этой дате в WhatsApp', done:'Ваша дата запрошена', ref:'Номер', dt:'Дата', wa2:'Напишите нам об этой дате', reach:'Наш сотрудник напишет вам в WhatsApp на номер, который вы указали ({p}), обычно в течение нескольких минут. Подготовьте адрес встречи в Каире.'},
     sv: {cta:'Reservera detta datum', name:'Ditt namn', phone:'WhatsApp-nummer', group:'Antal personer',
          send:'Reservera datumet', busy:'Reserverar ditt datum...', ok:'Ditt datum är reserverat. Referens ',
          next:'Vi hör av oss på WhatsApp för att bekräfta detaljerna. Inget att betala nu: du betalar efter resan.', bad:'Vi kunde inte reservera datumet. Skriv till oss på WhatsApp.',
-         pick:'Välj ett datum först.', fill:'Fyll i namn och WhatsApp-nummer.', na:'Det datumet är inte tillgängligt.', ask:'Fråga oss om detta datum på WhatsApp', done:'Ditt datum är efterfrågat', ref:'Referens', dt:'Datum', wa2:'Skriv till oss om detta datum', reach:'Någon i vårt team skriver till dig på WhatsApp på {p}, oftast inom några minuter. Ha din upphämtningsadress i Kairo redo.'},
+         pick:'Välj ett datum först.', fill:'Fyll i namn och WhatsApp-nummer.', na:'Det datumet är inte tillgängligt.', ask:'Fråga oss om detta datum på WhatsApp', done:'Ditt datum är efterfrågat', ref:'Referens', dt:'Datum', wa2:'Skriv till oss om detta datum', reach:'Någon i vårt team skriver till dig på WhatsApp på numret du angav ({p}), oftast inom några minuter. Ha din upphämtningsadress i Kairo redo.'},
     tr: {cta:'Bu tarihi tut', name:'Adınız', phone:'WhatsApp numarası', group:'Kişi sayısı',
          send:'Tarihi tut', busy:'Tarihiniz tutuluyor...', ok:'Tarihiniz tutuldu. Referans ',
          next:'Ayrıntıları onaylamak için WhatsApp\'tan yazacağız. Şimdi ödeme yok: ödemeyi geziden sonra yaparsınız.', bad:'Tarih tutulamadı. WhatsApp\'tan bize yazın.',
-         pick:'Önce bir tarih seçin.', fill:'Adınızı ve WhatsApp numaranızı ekleyin.', na:'Bu tarih müsait değil.', ask:'Bu tarihi WhatsApp\'tan sorun', done:'Tarihiniz talep edildi', ref:'Referans', dt:'Tarih', wa2:'Bu tarih için bize yazın', reach:'Ekibimizden biri size WhatsApp\'tan {p} numarasına yazacak, genellikle birkaç dakika içinde. Kahire\'deki alım adresinizi hazır tutun.'},
+         pick:'Önce bir tarih seçin.', fill:'Adınızı ve WhatsApp numaranızı ekleyin.', na:'Bu tarih müsait değil.', ask:'Bu tarihi WhatsApp\'tan sorun', done:'Tarihiniz talep edildi', ref:'Referans', dt:'Tarih', wa2:'Bu tarih için bize yazın', reach:'Ekibimizden biri size verdiğiniz numaradan ({p}) WhatsApp\'tan yazacak, genellikle birkaç dakika içinde. Kahire\'deki alım adresinizi hazır tutun.'},
     zh: {cta:'锁定这个日期', name:'您的姓名', phone:'WhatsApp 号码', group:'人数',
          send:'锁定日期', busy:'正在锁定您的日期...', ok:'日期已为您锁定。编号 ',
          next:'我们会在 WhatsApp 上确认细节。现在无需付款：行程结束后付款。', bad:'未能锁定日期，请在 WhatsApp 上联系我们。',
-         pick:'请先选择日期。', fill:'请填写姓名和 WhatsApp 号码。', na:'该日期不可预订。', ask:'在 WhatsApp 上咨询这个日期', done:'您的日期已提交', ref:'编号', dt:'日期', wa2:'在 WhatsApp 上联系我们', reach:'我们团队的同事会通过 WhatsApp 联系您（{p}），通常几分钟内。请准备好开罗的接送地址。'}
+         pick:'请先选择日期。', fill:'请填写姓名和 WhatsApp 号码。', na:'该日期不可预订。', ask:'在 WhatsApp 上咨询这个日期', done:'您的日期已提交', ref:'编号', dt:'日期', wa2:'在 WhatsApp 上联系我们', reach:'我们团队的同事会通过 WhatsApp 联系您提供的号码（{p}），通常几分钟内。请准备好开罗的接送地址。'}
   };
   var t = T[L] || T.en;
 
@@ -168,9 +170,14 @@
               '<span style="display:block;font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5a5044">' + t.ref + '</span>' + j.ref + '</div>' +
             '<div style="margin:10px 0 0;font-size:.95rem;line-height:1.5">' + t.dt + ': <b>' + lab + '</b><br>' + t.group + ': <b>' + group + '</b></div>' +
             '<p style="margin:10px 0 0;font-size:.93rem;line-height:1.5">' + t.reach.replace('{p}', '<b>' + phone + '</b>') + '</p>' +
-            '<a target="_blank" rel="noopener" style="display:block;margin-top:12px;padding:11px 14px;border-radius:999px;background:#1faa55!important;color:#fff!important;font-weight:800;text-decoration:none;text-align:center" href="https://wa.me/201278220004?text=' + encodeURIComponent(wamsg) + '">' + t.wa2 + '</a>' +
+            '<a target="_blank" rel="noopener" style="display:block;margin-top:12px;padding:13px 16px;border-radius:999px;background:#158443!important;background-image:none!important;color:#fff!important;opacity:1!important;filter:none!important;font-weight:800;font-size:1rem;text-decoration:none;text-align:center;box-shadow:0 6px 18px rgba(21,132,67,.28)" href="https://wa.me/' + WA + '?text=' + encodeURIComponent(wamsg) + '">' + t.wa2 + '</a>' +
             '<p style="margin:10px 0 0;font-size:.9rem;line-height:1.5;color:#5a5044">' + t.next + '</p>';
           wrap.appendChild(box);
+          /* the phone layout has a fixed bar at the bottom: leave room to scroll past it */
+          var spacer = document.createElement('div');
+          spacer.setAttribute('aria-hidden', 'true');
+          spacer.style.cssText = 'height:130px';
+          wrap.appendChild(spacer);
           form.hidden = true;
           openBtn.style.display = 'none';
           var calSend2 = wrap.querySelector('.cal-send');
@@ -183,7 +190,7 @@
           try { lab = new Date(chosen + 'T12:00:00').toLocaleDateString(L, {weekday:'long', day:'numeric', month:'long'}); } catch (e) {}
           var txt = (L === 'ar') ? ('مرحبًا، هل تاريخ ' + lab + ' متاح لرحلة اليومين في الصحراء البيضاء؟')
                                  : ('Hi, is ' + lab + ' available for the 2-day White Desert trip?');
-          msg.innerHTML = '<b>' + t.na + '</b><br><a href="https://wa.me/201278220004?text=' + encodeURIComponent(txt) + '" target="_blank" rel="noopener" style="color:#1faa55;font-weight:700">' + t.ask + '</a>';
+          msg.innerHTML = '<b>' + t.na + '</b><br><a href="https://wa.me/' + WA + '?text=' + encodeURIComponent(txt) + '" target="_blank" rel="noopener" style="color:#1faa55;font-weight:700">' + t.ask + '</a>';
           chosen = null;
           return;
         }
