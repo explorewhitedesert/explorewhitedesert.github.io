@@ -170,7 +170,7 @@
               '<span style="display:block;font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5a5044">' + t.ref + '</span>' + j.ref + '</div>' +
             '<div style="margin:10px 0 0;font-size:.95rem;line-height:1.5">' + t.dt + ': <b>' + lab + '</b><br>' + t.group + ': <b>' + group + '</b></div>' +
             '<p style="margin:10px 0 0;font-size:.93rem;line-height:1.5">' + t.reach.replace('{p}', '<b>' + phone + '</b>') + '</p>' +
-            '<a target="_blank" rel="noopener" style="display:block;margin-top:12px;padding:13px 16px;border-radius:999px;background:#158443!important;background-image:none!important;color:#fff!important;opacity:1!important;filter:none!important;font-weight:800;font-size:1rem;text-decoration:none;text-align:center;box-shadow:0 6px 18px rgba(21,132,67,.28)" href="https://wa.me/' + WA + '?text=' + encodeURIComponent(wamsg) + '">' + t.wa2 + '</a>' +
+            '<a target="_blank" rel="noopener" style="display:block;margin-top:12px;padding:13px 16px;border-radius:999px;background:#1faa55!important;background-image:none!important;color:#fff!important;opacity:1!important;filter:none!important;font-weight:800;font-size:1rem;text-decoration:none;text-align:center;box-shadow:0 6px 18px rgba(31,170,85,.32)" href="https://wa.me/' + WA + '?text=' + encodeURIComponent(wamsg) + '">' + t.wa2 + '</a>' +
             '<p style="margin:10px 0 0;font-size:.9rem;line-height:1.5;color:#5a5044">' + t.next + '</p>';
           wrap.appendChild(box);
           /* the phone layout has a fixed bar at the bottom: leave room to scroll past it */
