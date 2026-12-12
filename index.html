@@ -57,7 +57,35 @@
 <script>(function(){var K='wd_consent',G='G-X0FEBTB1J7';function on(){try{window['ga-disable-'+G]=false}catch(e){}if(!document.getElementById('wd-ga')){var s=document.createElement('script');s.id='wd-ga';s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id='+G;document.head.appendChild(s)}window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}window.gtag=window.gtag||gtag;gtag('js',new Date());gtag('config',G)}function off(){window['ga-disable-'+G]=true}function hide(){var b=document.getElementById('wdCookie');if(b){b.hidden=true;b.setAttribute('hidden','')}document.documentElement.classList.remove('wd-cookie-open')}var q=location.search.indexOf("noga=1")>-1,c=null;try{if(q)localStorage.setItem(K,'0');c=localStorage.getItem(K)}catch(e){}if(c==='1'){on()}else{off()}window.wdConsent={accept:function(){try{localStorage.setItem(K,'1')}catch(e){}on();hide()},decline:function(){try{localStorage.setItem(K,'0')}catch(e){}off();hide()}}})();</script>
 <script>(function(){try{var q=location.search.indexOf("noga=1")>-1,s=false;try{s=localStorage.getItem("wd_noga")==="1"}catch(e){}if(q){try{localStorage.setItem("wd_noga","1")}catch(e){}s=true}if(q||s)return}catch(e){}var g=document.createElement("script");g.id="ewd-gc";g.async=1;g.setAttribute("data-goatcounter","https://explorewhitedesert-github.goatcounter.com/count");g.src="//gc.zgo.at/count.js";document.head.appendChild(g)})();</script>
 <link rel="stylesheet" href="/css/a11y.css">
-<link rel="alternate" hreflang="tr" href="https://explorewhitedesert.com/tr/beyaz-col-turu-fiyati/"><link rel="alternate" hreflang="tr" href="https://explorewhitedesert.com/tr/iletisim/"><link rel="alternate" hreflang="tr" href="https://explorewhitedesert.com/tr/hakkimizda/"><link rel="alternate" hreflang="tr" href="https://explorewhitedesert.com/tr/sikca-sorulan-sorular/"><link rel="alternate" hreflang="zh" href="https://explorewhitedesert.com/zh/baishamo-jiage/"><link rel="alternate" hreflang="zh" href="https://explorewhitedesert.com/zh/lianxi/"><script>(function(){function go(){var h=document.querySelector(".hero,.hero-home,header.hero");var t=h?Math.max(240,h.getBoundingClientRect().height*0.75):320;var on=window.scrollY>t;var els=document.querySelectorAll(".sticky");for(var i=0;i<els.length;i++){els[i].classList.toggle("show",on)}}window.addEventListener("scroll",go,{passive:true});window.addEventListener("resize",go);if(document.readyState!=="loading")go();else document.addEventListener("DOMContentLoaded",go)})();</script></head>
+<link rel="alternate" hreflang="tr" href="https://explorewhitedesert.com/tr/beyaz-col-turu-fiyati/"><link rel="alternate" hreflang="tr" href="https://explorewhitedesert.com/tr/iletisim/"><link rel="alternate" hreflang="tr" href="https://explorewhitedesert.com/tr/hakkimizda/"><link rel="alternate" hreflang="tr" href="https://explorewhitedesert.com/tr/sikca-sorulan-sorular/"><link rel="alternate" hreflang="zh" href="https://explorewhitedesert.com/zh/baishamo-jiage/"><link rel="alternate" hreflang="zh" href="https://explorewhitedesert.com/zh/lianxi/"><script>(function(){function go(){var h=document.querySelector(".hero,.hero-home,header.hero");var t=h?Math.max(240,h.getBoundingClientRect().height*0.75):320;var on=window.scrollY>t;var els=document.querySelectorAll(".sticky");for(var i=0;i<els.length;i++){els[i].classList.toggle("show",on)}}window.addEventListener("scroll",go,{passive:true});window.addEventListener("resize",go);if(document.readyState!=="loading")go();else document.addEventListener("DOMContentLoaded",go)})();</script><style>
+.hero-carousel{position:absolute;inset:0;overflow:hidden;z-index:0;touch-action:pan-y}
+.hc-track{position:absolute;inset:0}
+.hc-slide{position:absolute;inset:0;margin:0;opacity:0;transition:opacity .5s ease}
+.hc-slide.is-on{opacity:1}
+.hc-slide img{width:100%;height:100%;object-fit:cover;object-position:50% 55%;display:block}
+.hero .hero-in{position:relative;z-index:2}
+.hc-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:4;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:rgba(0,0,0,.52);color:#fff;font-size:22px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.hc-prev{left:10px}.hc-next{right:10px}
+.hc-arrow:hover,.hc-arrow:focus-visible{background:rgba(0,0,0,.58)}
+.hc-bar{position:absolute;left:0;right:0;bottom:10px;z-index:3;display:flex;align-items:center;justify-content:flex-end;gap:10px;padding:0 14px}
+.hc-dots{display:flex;gap:6px;flex-wrap:wrap;max-width:70%;justify-content:flex-end}
+.hc-dots button{width:8px;height:8px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.45);cursor:pointer}
+.hc-dots button[aria-current="true"]{background:#fff;transform:scale(1.3)}
+.hc-count{color:rgba(255,255,255,.85);font-size:.78rem;letter-spacing:.04em}
+@media (max-width:520px){.hc-arrow{width:34px;height:34px;font-size:19px}.hc-dots button{width:7px;height:7px}.hc-bar{bottom:8px;padding:0 10px}}
+@media (max-width:520px){
+.hero.hero-home .hero-in{padding-top:74px;padding-bottom:16px}
+.hero.hero-home h1{font-size:clamp(1.42rem,6.4vw,1.95rem);line-height:1.16;margin:6px 0 8px}
+.hero.hero-home .hero-sub{font-size:.92rem;line-height:1.45;margin:4px 0 10px}
+.hero.hero-home .hero-eyebrow{margin-bottom:8px}
+.hero.hero-home .hero-proof{display:none}
+.hero.hero-home .promise-line{display:none}
+.hero.hero-home .hero-cta{margin-top:8px;gap:6px}
+.hero.hero-home .hero-cta .btn-line{font-size:.85rem;padding:10px 14px}
+}
+html.wd-cookie-open .hero.hero-home .hero-in{padding-bottom:calc(var(--cookieH,0px) + 12px)}
+</style>
+</head>
 <body>
 
 <div class="head-fix" id="headFix">
@@ -108,15 +136,38 @@
 </div>
 
 <header class="hero hero-home" id="top">
-  <picture>
-    <source media="(max-width:779px)" type="image/webp" srcset="/img/hero-rabbit-sunset-420.webp 420w, /img/hero-rabbit-sunset-780.webp 780w" sizes="100vw">
-    <source type="image/webp" srcset="/img/hero-rabbit-sunset-480.webp 480w, /img/hero-rabbit-sunset-900.webp 900w, /img/hero-rabbit-sunset-1080.webp 1080w" sizes="100vw">
-    <img src="/img/hero-rabbit-sunset-1080.webp" width="1080" height="1350" style="object-position:50% 58%" fetchpriority="high"
-      alt="Rabbit rock silhouetted against a fiery sunset in the White Desert, Egypt">
-  </picture>
-  <video class="hero-video" data-defer data-autoplay muted loop playsinline preload="none" aria-hidden="true" width="1280" height="720"
-    poster="/img/hero-video-poster.webp" data-src="/vid/hero-white-desert-1280.mp4" data-poster="/img/hero-video-poster.webp"
-    style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0"></video>
+  <div class="hero-carousel" id="heroCarousel" aria-roledescription="carousel" aria-label="Photos from our White Desert trips">
+<div class="hc-track" id="hcTrack">
+<figure class="hc-slide is-on"><img srcset="/img/hero-rabbit-sunset-1080-780.webp 780w, /img/hero-rabbit-sunset-1080.webp 1080w" sizes="100vw" src="/img/hero-rabbit-sunset-1080.webp" width="1080" height="1350" alt="Sunset between the chalk formations in the White Desert" loading="eager" fetchpriority="high"></figure>
+<figure class="hc-slide"><img srcset="/img/chalk-sunset-wide-1200-780.webp 780w, /img/chalk-sunset-wide-1200.webp 1200w" sizes="100vw" src="/img/chalk-sunset-wide-1200.webp" width="1200" height="920" alt="The chalk field at sunset in the White Desert" loading="lazy" decoding="async"></figure>
+<figure class="hc-slide"><img srcset="/img/camp-tents-starry-night-780.webp 780w, /img/camp-tents-starry-night.webp 1280w" sizes="100vw" src="/img/camp-tents-starry-night.webp" width="1280" height="786" alt="Our camp under the stars in the White Desert" loading="lazy" decoding="async"></figure>
+<figure class="hc-slide"><img srcset="/img/guide-standing-pinnacle-780.webp 780w, /img/guide-standing-pinnacle.webp 1080w" sizes="100vw" src="/img/guide-standing-pinnacle.webp" width="1080" height="1457" alt="A guest standing on a chalk pinnacle in the White Desert" loading="lazy" decoding="async"></figure>
+<figure class="hc-slide"><img srcset="/img/camp-tent-4x4-sunset-960-780.webp 780w, /img/camp-tent-4x4-sunset-960.webp 960w" sizes="100vw" src="/img/camp-tent-4x4-sunset-960.webp" width="960" height="720" alt="The 4x4 and the tent at sunset in the White Desert" loading="lazy" decoding="async"></figure>
+<figure class="hc-slide"><img srcset="/img/camp-rugs-fire-780.webp 780w, /img/camp-rugs-fire.webp 1080w" sizes="100vw" src="/img/camp-rugs-fire.webp" width="1080" height="810" alt="Dinner on the fire at our Bedouin camp" loading="lazy" decoding="async"></figure>
+<figure class="hc-slide"><img srcset="/img/camp-dusk-bluehour-780.webp 780w, /img/camp-dusk-bluehour.webp 1080w" sizes="100vw" src="/img/camp-dusk-bluehour.webp" width="1080" height="1440" alt="Camp at dusk in the White Desert" loading="lazy" decoding="async"></figure>
+<figure class="hc-slide"><img srcset="/img/black-desert-volcano-wide-780.webp 780w, /img/black-desert-volcano-wide.webp 900w" sizes="100vw" src="/img/black-desert-volcano-wide.webp" width="900" height="1200" alt="The Black Desert volcanic hills on the way to Bahariya" loading="lazy" decoding="async"></figure>
+<figure class="hc-slide"><img srcset="/img/cold-spring-780.webp 780w, /img/cold-spring.webp 960w" sizes="100vw" src="/img/cold-spring.webp" width="960" height="1200" alt="The cold natural spring in the dunes near Bahariya" loading="lazy" decoding="async"></figure>
+<figure class="hc-slide"><img srcset="/img/agabat-valley-panorama-tiny-people-780.webp 780w, /img/agabat-valley-panorama-tiny-people.webp 1280w" sizes="100vw" src="/img/agabat-valley-panorama-tiny-people.webp" width="1280" height="960" alt="Agabat Valley and its golden cliffs" loading="lazy" decoding="async"></figure>
+<figure class="hc-slide"><img srcset="/img/golden-mushroom-780.webp 780w, /img/golden-mushroom.webp 1080w" sizes="100vw" src="/img/golden-mushroom.webp" width="1080" height="1080" alt="Mushroom Rock in golden light" loading="lazy" decoding="async"></figure>
+<figure class="hc-slide"><img srcset="/img/chicken-mushroom-daylight-780.webp 780w, /img/chicken-mushroom-daylight.webp 1080w" sizes="100vw" src="/img/chicken-mushroom-daylight.webp" width="1080" height="810" alt="The Mushroom and Chicken Rock in daylight" loading="lazy" decoding="async"></figure>
+<figure class="hc-slide"><img srcset="/img/campfire-colorful-tents-780.webp 780w, /img/campfire-colorful-tents.webp 959w" sizes="100vw" src="/img/campfire-colorful-tents.webp" width="959" height="960" alt="Campfire and tents at our camp" loading="lazy" decoding="async"></figure>
+<figure class="hc-slide"><img srcset="/img/guest-milkyway-780.webp 780w, /img/guest-milkyway.webp 886w" sizes="100vw" src="/img/guest-milkyway.webp" width="886" height="1200" alt="The Milky Way over the camp in the White Desert" loading="lazy" decoding="async"></figure>
+<figure class="hc-slide"><img srcset="/img/food-spread-780.webp 780w, /img/food-spread.webp 960w" sizes="100vw" src="/img/food-spread.webp" width="960" height="1280" alt="Meals at camp in the White Desert" loading="lazy" decoding="async"></figure>
+<figure class="hc-slide"><img srcset="/img/dune-ridge-tiny-figure-780.webp 780w, /img/dune-ridge-tiny-figure.webp 961w" sizes="100vw" src="/img/dune-ridge-tiny-figure.webp" width="961" height="1280" alt="A guest on a dune ridge in the White Desert" loading="lazy" decoding="async"></figure>
+<figure class="hc-slide"><img srcset="/img/camp-sunrise-tents-tables-780.webp 780w, /img/camp-sunrise-tents-tables.webp 1080w" sizes="100vw" src="/img/camp-sunrise-tents-tables.webp" width="1080" height="1350" alt="Sunrise at camp, breakfast between the formations" loading="lazy" decoding="async"></figure>
+<figure class="hc-slide"><img srcset="/img/couple-giant-mushroom-formation-780.webp 780w, /img/couple-giant-mushroom-formation.webp 960w" sizes="100vw" src="/img/couple-giant-mushroom-formation.webp" width="960" height="1280" alt="Two guests under a giant chalk formation" loading="lazy" decoding="async"></figure>
+<figure class="hc-slide"><img srcset="/img/guest-smiling-formations-780.webp 780w, /img/guest-smiling-formations.webp 1156w" sizes="100vw" src="/img/guest-smiling-formations.webp" width="1156" height="520" alt="A guest among the chalk formations" loading="lazy" decoding="async"></figure>
+<figure class="hc-slide"><img srcset="/img/cave-corridor-figure-780.webp 780w, /img/cave-corridor-figure.webp 1280w" sizes="100vw" src="/img/cave-corridor-figure.webp" width="1280" height="576" alt="Inside the Gara Cave" loading="lazy" decoding="async"></figure>
+<figure class="hc-slide"><img srcset="/img/chalk-spire-storm-clouds-780.webp 780w, /img/chalk-spire-storm-clouds.webp 1080w" sizes="100vw" src="/img/chalk-spire-storm-clouds.webp" width="1080" height="720" alt="A chalk spire under storm clouds" loading="lazy" decoding="async"></figure>
+<figure class="hc-slide"><img srcset="/img/guests-landcruiser-780.webp 780w, /img/guests-landcruiser.webp 960w" sizes="100vw" src="/img/guests-landcruiser.webp" width="960" height="1280" alt="Guests with the 4x4 in the desert" loading="lazy" decoding="async"></figure>
+<figure class="hc-slide"><img srcset="/img/campfire-kettle-night-780.webp 780w, /img/campfire-kettle-night.webp 1205w" sizes="100vw" src="/img/campfire-kettle-night.webp" width="1205" height="1600" alt="Tea on the fire at night" loading="lazy" decoding="async"></figure>
+<figure class="hc-slide"><img srcset="/img/chalk-vista-780.webp 780w, /img/chalk-vista.webp 1024w" sizes="100vw" src="/img/chalk-vista.webp" width="1024" height="1280" alt="The chalk field seen from a ridge in the White Desert" loading="lazy" decoding="async"></figure>
+</div>
+<button type="button" class="hc-arrow hc-prev" id="hcPrev" aria-label="Previous photo">&#8249;</button>
+<button type="button" class="hc-arrow hc-next" id="hcNext" aria-label="Next photo">&#8250;</button>
+<div class="hc-bar"><div class="hc-dots" id="hcDots"><button type="button" aria-label="Photo 1" aria-current="true"></button><button type="button" aria-label="Photo 2"></button><button type="button" aria-label="Photo 3"></button><button type="button" aria-label="Photo 4"></button><button type="button" aria-label="Photo 5"></button><button type="button" aria-label="Photo 6"></button><button type="button" aria-label="Photo 7"></button><button type="button" aria-label="Photo 8"></button><button type="button" aria-label="Photo 9"></button><button type="button" aria-label="Photo 10"></button><button type="button" aria-label="Photo 11"></button><button type="button" aria-label="Photo 12"></button><button type="button" aria-label="Photo 13"></button><button type="button" aria-label="Photo 14"></button><button type="button" aria-label="Photo 15"></button><button type="button" aria-label="Photo 16"></button><button type="button" aria-label="Photo 17"></button><button type="button" aria-label="Photo 18"></button><button type="button" aria-label="Photo 19"></button><button type="button" aria-label="Photo 20"></button><button type="button" aria-label="Photo 21"></button><button type="button" aria-label="Photo 22"></button><button type="button" aria-label="Photo 23"></button><button type="button" aria-label="Photo 24"></button></div><span class="hc-count" id="hcCount" aria-hidden="true">1 / 24</span></div>
+</div>
+  
   <div class="wrap hero-in">
     <p class="hero-eyebrow">Bahariya Oasis &middot; White Desert</p>
     <p class="hero-price"><b>$95</b><span class="hp-lines"><i class="hp-l1">1 night camping from Cairo</i><i class="hp-l2"><span class="stars">&#9733;</span> <b>5.0</b> &middot; 12 reviews on TripAdvisor</i><i class="hp-l3">per person</i></span></p>
@@ -147,7 +198,7 @@
   </ul>
 </div>
 
-<section class="vband" aria-label="The White Desert at golden hour"><img class="vband-poster" src="/vid/poster-desktop.jpg" alt="" aria-hidden="true" width="1280" height="720" loading="eager" decoding="async" fetchpriority="high"><video class="vband-v" autoplay muted loop playsinline preload="metadata" poster="/vid/poster-desktop.jpg" width="1280" height="720" aria-hidden="true" tabindex="-1"><source media="(max-width:779px)" src="/vid/hero-mobile-720x1280.mp4" type="video/mp4"><source media="(min-width:780px)" src="/vid/hero-desktop-1280x720.mp4" type="video/mp4"></video></section>
+
 <section class="proofline" id="proof">
   <div class="wrap">
     <p class="rate"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <b>5.0</b> on TripAdvisor, 12 independent reviews
@@ -187,6 +238,7 @@
     </div>
   </div>
 </section>
+<section class="vband" aria-label="The White Desert at golden hour"><img class="vband-poster" src="/vid/poster-desktop.jpg" alt="" aria-hidden="true" width="1280" height="720" loading="eager" decoding="async" fetchpriority="high"><video class="vband-v" autoplay muted loop playsinline preload="metadata" poster="/vid/poster-desktop.jpg" width="1280" height="720" aria-hidden="true" tabindex="-1"><source media="(max-width:779px)" src="/vid/hero-mobile-720x1280.mp4" type="video/mp4"><source media="(min-width:780px)" src="/vid/hero-desktop-1280x720.mp4" type="video/mp4"></video></section>
 
 <section class="sec" id="pickup">
   <div class="wrap">
@@ -1066,6 +1118,37 @@
 (function(){var v=document.querySelector('.hero-home .hero-video');if(!v)return;
 var c=navigator.connection||{};var slow=c.saveData===true||/slow-2g|(^|-)2g$/.test(c.effectiveType||'');
 if(slow||window.matchMedia('(max-width:779px)').matches){if(v.parentNode)v.parentNode.removeChild(v);}})();</script>
+<script>(function(){
+var root=document.getElementById('heroCarousel'); if(!root) return;
+var slides=[].slice.call(root.querySelectorAll('.hc-slide'));
+var dots=[].slice.call(root.querySelectorAll('#hcDots button'));
+var count=document.getElementById('hcCount');
+var i=0;
+function show(n){
+  i=(n+slides.length)%slides.length;
+  slides.forEach(function(sl,k){ sl.classList.toggle('is-on',k===i); });
+  dots.forEach(function(d,k){ if(k===i){ d.setAttribute('aria-current','true'); } else { d.removeAttribute('aria-current'); } });
+  if(count){ count.textContent=(i+1)+' / '+slides.length; }
+}
+var timer=null, resumeT=null;
+function start(){ stop(); timer=setInterval(function(){ show(i+1); },4000); }
+function stop(){ if(timer){ clearInterval(timer); timer=null; } if(resumeT){ clearTimeout(resumeT); resumeT=null; } }
+document.getElementById('hcPrev').addEventListener('click',function(){ show(i-1); });
+document.getElementById('hcNext').addEventListener('click',function(){ show(i+1); });
+dots.forEach(function(d,k){ d.addEventListener('click',function(){ show(k); }); });
+var x0=null,y0=null;
+root.addEventListener('touchstart',function(e){ stop(); var t=e.changedTouches[0]; x0=t.clientX; y0=t.clientY; },{passive:true});
+root.addEventListener('touchend',function(e){ if(x0===null){ return; } var t=e.changedTouches[0]; var dx=t.clientX-x0, dy=t.clientY-y0; x0=null; if(Math.abs(dx)>40 && Math.abs(dx)>Math.abs(dy)){ show(i+(dx<0?1:-1)); } stop(); resumeT=setTimeout(start,6000); },{passive:true});
+root.addEventListener('mouseenter',stop);
+root.addEventListener('mouseleave',start);
+root.addEventListener('focusin',stop);
+root.addEventListener('focusout',start);
+root.addEventListener('keydown',function(e){ if(e.key==='ArrowLeft'){ show(i-1); } else if(e.key==='ArrowRight'){ show(i+1); } });
+document.addEventListener('visibilitychange',function(){ if(document.hidden){ stop(); } else { start(); } });
+start();
+})();</script>
+<script>(function(){function set(){var c=document.getElementById('wdCookie');var open=c&&!c.hasAttribute('hidden');var h=open?Math.round(c.getBoundingClientRect().height):0;document.documentElement.style.setProperty('--cookieH',h+'px');}
+set();window.addEventListener('load',set);window.addEventListener('resize',set);})();</script>
 </body>
 
 </html>
