@@ -103,7 +103,7 @@
   wrap.className = 'ewd-book';
   wrap.style.cssText = 'margin-top:12px;padding:12px;border:1px solid rgba(43,28,16,.18);border-radius:10px;background:rgba(255,255,255,.6)';
   wrap.innerHTML =
-    '<button type="button" class="btn btn-wa ewd-book-open" style="width:100%;background:#1faa55;border-color:#1faa55;color:#fff">' + t.cta + '</button>' +
+    '<button type="button" class="btn btn-wa ewd-book-open" style="width:100%;background:#1faa55;border-color:#1faa55;color:#fff!important">' + t.cta + '</button>' +
     '<div class="ewd-book-form" hidden style="margin-top:10px">' +
       '<label style="display:block;font-size:.85rem;font-weight:600;margin-bottom:6px">' + t.name +
       '<input type="text" class="ewd-b-name" autocomplete="name" style="width:100%;padding:9px;margin-top:4px;border:1px solid rgba(43,28,16,.25);border-radius:8px"></label>' +
@@ -112,7 +112,7 @@
       '<label style="display:block;font-size:.85rem;font-weight:600;margin-bottom:6px">' + t.group +
       '<select class="ewd-b-group" style="width:100%;padding:9px;margin-top:4px;border:1px solid rgba(43,28,16,.25);border-radius:8px">' +
       '<option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>' +
-      '<button type="button" class="btn btn-wa ewd-b-go" style="width:100%;margin-top:6px;background:#1faa55;border-color:#1faa55;color:#fff">' + t.send + '</button>' +
+      '<button type="button" class="btn btn-wa ewd-b-go" style="width:100%;margin-top:6px;background:#1faa55;border-color:#1faa55;color:#fff!important">' + t.send + '</button>' +
       '<p class="ewd-b-msg" role="status" style="margin:10px 0 0;font-size:.9rem"></p>' +
     '</div>';
   host.appendChild(wrap);
