@@ -1064,7 +1064,7 @@
 <script>/* hero video: desktop only, and never on a slow or data-saving connection.
    Phones keep the existing still, so nothing extra is downloaded there. */
 (function(){var v=document.querySelector('.hero-home .hero-video');if(!v)return;
-var c=navigator.connection||{};var slow=c.saveData===true||/slow-2g|(^|-)2g$|^3g$/.test(c.effectiveType||'');
+var c=navigator.connection||{};var slow=c.saveData===true||/slow-2g|(^|-)2g$/.test(c.effectiveType||'');
 if(slow||window.matchMedia('(max-width:779px)').matches){if(v.parentNode)v.parentNode.removeChild(v);}})();</script>
 </body>
 
