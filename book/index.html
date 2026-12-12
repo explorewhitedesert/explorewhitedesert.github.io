@@ -27,7 +27,7 @@
 .bk .bwrap{max-width:1120px;margin:0 auto;padding:0 20px}
 /* HERO */
 .bk .bhero{position:relative;min-height:calc(100svh - 64px)}
-@media(min-width:780px){.bk .bhero{min-height:calc(100svh - 90px);display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+@media(min-width:780px){.bk .bhero{min-height:calc(100svh - 90px);display:flex;align-items:flex-end;color:#fff;overflow:hidden}}
 .bk .bhero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .bk .bhero:after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(14,9,4,.86) 0%,rgba(14,9,4,.45) 45%,rgba(14,9,4,.15) 100%)}
 .bk .bhero .bwrap{position:relative;z-index:2;padding-bottom:10px;padding-top:20px}
@@ -59,7 +59,9 @@
 @media(min-width:820px){.bk .days{grid-template-columns:1fr 1fr;gap:24px}}
 .bk .day{background:#fffdf9;border:1px solid rgba(43,28,16,.12);border-radius:16px;padding:22px}
 .bk .day h3{font-size:1.15rem;margin:0 0 .6em;font-weight:800}
-.bk .day ul{margin:0;padding-left:18px;list-style:disc}
+.bk .day ul{margin:0;padding-left:1.15em;list-style:disc;border:0!important;border-left:0!important;background:none!important}
+.bk .day li::before{content:none!important;display:none!important}
+.bk .day li{border-left:0!important}
 .bk .day li{margin:0 0 .45em;font-size:.96rem;background:none;border:0;border-radius:0;padding:0;box-shadow:none}
 /* included */
 .bk .cols{display:grid;gap:16px;grid-template-columns:1fr}
@@ -88,7 +90,10 @@
 /* ask form */
 .bk #askForm{display:grid;gap:10px;background:#fffdf9;border:1px solid rgba(43,28,16,.14);border-radius:16px;padding:18px;max-width:640px;margin:0 auto;text-align:left}
 .bk #askForm label{font-weight:600;font-size:.92rem}
-.bk #askForm input{display:block;width:100%;margin-top:6px;padding:12px;border:1px solid rgba(43,28,16,.25);border-radius:10px;font:inherit;background:#fff}
+.bk #askForm label{display:block!important;width:100%!important;float:none!important;margin:0!important;font-weight:600;font-size:.92rem}
+.bk #askForm input,.bk #askForm select,.bk #askForm textarea{display:block!important;width:100%!important;max-width:100%!important;min-width:0!important;float:none!important;margin:6px 0 0!important;padding:12px;border:1px solid rgba(43,28,16,.25);border-radius:10px;font:inherit;background:#fff;-webkit-appearance:none;appearance:none;height:auto}
+.bk #askForm .frow{display:grid!important;grid-template-columns:1fr!important;gap:14px!important;width:100%}
+.bk #askForm .frow label{flex:none!important;max-width:none!important}
 </style></head>
 <body data-trip-name="White Desert tour from the USA: 2 days, 1 night"><div class="ewd-top"><span>&#9733; 5.0 TripAdvisor (12)</span><span><a data-placement="in-text" href="https://wa.me/201278220004?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20a%20White%20Desert%20trip%20from%20Cairo." rel="noopener">WhatsApp</a></span></div>
 <nav><div class="wrap"><a href="/">Explore White Desert</a><div class="links"><a href="/white-desert-safari-2-days/">The trip</a><a href="/guides/">Guides</a><a href="/blog/">Blog</a></div></div></nav><div class="waCta waTop"><a class="waCta-b" href="https://wa.me/201278220004?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20a%20White%20Desert%20trip%20from%20Cairo." rel="noopener">WhatsApp</a><span class="waCta-p">&#9733; 5.0 TripAdvisor (12) &middot; We answer on WhatsApp within 10 minutes, 24 hours a day.</span></div>
@@ -138,7 +143,7 @@
 <form id="askForm" novalidate>
 <label>Your name<input name="name" type="text" autocomplete="name"></label>
 <label>Your email<input name="email" type="email" autocomplete="email"></label>
-<div style="display:flex;gap:10px;flex-wrap:wrap"><label style="flex:1 1 150px">Date<input name="date" type="date"></label><label style="flex:0 1 110px">People<input name="people" type="number" min="1" max="10" value="2"></label></div>
+<div class="frow"><label>Date<input name="date" type="date"></label><label>People<input name="people" type="number" min="1" max="10" value="2"></label></div>
 <label>Anything else<input name="note" type="text" placeholder="optional"></label>
 <button id="askSend" type="submit" hidden style="display:none;justify-content:center;align-items:center;background:#1faa55;color:#fff;border:0;border-radius:999px;padding:14px 24px;font-weight:800;font-size:1rem;cursor:pointer">Send by email</button>
 <p id="askMsg" style="margin:6px 0 0;font-size:.88rem;color:#5a5044"></p>
