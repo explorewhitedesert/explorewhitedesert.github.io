@@ -60,7 +60,7 @@
 <label style="font-weight:600;font-size:.92rem">Anything else<input name="note" type="text" placeholder="optional" style="display:block;width:100%;margin-top:6px;padding:11px 12px;border:1px solid rgba(43,28,16,.25);border-radius:10px;font:inherit"></label>
 <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:4px">
 <a id="askWa" class="btn" rel="noopener" style="background:#1faa55;border-color:#1faa55;color:#fff!important;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;border-radius:999px;font-weight:700">Send this on WhatsApp</a>
-<button id="askSend" type="submit" hidden style="display:none">Send by email</button>
+<button id="askSend" type="submit" hidden style="display:none;font:inherit;font-weight:700;font-size:.95rem;align-items:center;justify-content:center;padding:13px 22px;border-radius:999px;background:#fff;color:#2b1c10;border:1px solid rgba(43,28,16,.35);cursor:pointer">Send by email</button>
 </div>
 <p id="askMsg" style="margin:6px 0 0;font-size:.86rem;color:#5a5044"></p>
 </form>
@@ -68,7 +68,7 @@
  var EP="https://formspree.io/f/xpprwpvl"; /* the site's own Formspree form, delivers to whitedesert813@gmail.com */
  var f=document.getElementById("askForm"); if(!f) return;
  var wa=document.getElementById("askWa"), send=document.getElementById("askSend"), msg=document.getElementById("askMsg");
- if(EP){ send.hidden=false; send.style.display="inline-block"; }
+ if(EP){ send.hidden=false; send.style.display="inline-flex"; }
  function val(n){ var e=f.elements[n]; return e&&e.value?e.value.trim():""; }
  function waLink(){
    var parts=["Hello, I would like to book the White Desert trip."];
