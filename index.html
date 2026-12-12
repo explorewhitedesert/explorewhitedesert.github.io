@@ -50,7 +50,7 @@
 <link rel="icon" href="/favicon-48.png" type="image/png">
 <link rel="stylesheet" href="/preview/v5/v5.css?v=20261211bb">
 <link rel="stylesheet" href="/css/home-inline.css?v=20261211a">
-<link rel="preload" as="font" type="font/woff2" href="/fonts/fraunces-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/dm-serif-display-hero.woff2" crossorigin>
 
 <link rel="preload" as="image" media="(max-width:779px)" href="/img/hero-rabbit-sunset-780.webp" imagesrcset="/img/hero-rabbit-sunset-420.webp 420w, /img/hero-rabbit-sunset-780.webp 780w" imagesizes="100vw" type="image/webp">
 <link rel="preload" as="image" media="(min-width:780px)" href="/img/hero-rabbit-sunset-900.webp" imagesrcset="/img/hero-rabbit-sunset-480.webp 480w, /img/hero-rabbit-sunset-900.webp 900w, /img/hero-rabbit-sunset-1080.webp 1080w" imagesizes="100vw" type="image/webp">
@@ -85,6 +85,18 @@
 .hero.hero-home .hero-cta .btn-line{font-size:.85rem;padding:10px 14px}
 }
 html.wd-cookie-open .hero.hero-home .hero-in{padding-bottom:calc(var(--cookieH,0px) + 12px)}
+@font-face{font-family:"HeroDisplay";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/dm-serif-display-hero.woff2) format("woff2")}
+.hero.hero-home h1{font-family:"HeroDisplay",Fraunces,Georgia,serif;font-weight:400;letter-spacing:-.005em;
+background-image:linear-gradient(100deg,#e8c47a 0%,#f7e6b8 12%,#d9ab55 26%,#fff3cf 38%,#c99a42 52%,#f2d79a 66%,#e0bb6b 80%,#f7e6b8 92%,#e8c47a 100%);
+background-size:300% 100%;background-repeat:repeat;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;
+text-shadow:none;filter:drop-shadow(0 2px 8px rgba(0,0,0,.55));animation:heroShine 11s linear infinite}
+@keyframes heroShine{0%{background-position:0% 50%}100%{background-position:300% 50%}}
+@media (prefers-reduced-motion: reduce){
+.hero.hero-home h1{animation:none;background-image:none;color:#f0d18f;-webkit-text-fill-color:#f0d18f}
+}
+.hero.hero-home:before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(6,5,4,.78) 0%,rgba(6,5,4,.5) 34%,rgba(6,5,4,.12) 58%,rgba(6,5,4,0) 74%)}
+@media (max-width:779px){.hero.hero-home:before{background:linear-gradient(180deg,rgba(6,5,4,.55) 0%,rgba(6,5,4,.3) 42%,rgba(6,5,4,.62) 78%,rgba(6,5,4,.8) 100%)}}
+.hero.hero-home h1{filter:drop-shadow(0 1px 2px rgba(0,0,0,.85)) drop-shadow(0 4px 14px rgba(0,0,0,.7))}
 </style>
 </head>
 <body>
