@@ -149,7 +149,7 @@
     if (!name || !phone) { msg.textContent = t.fill; return; }
     msg.textContent = t.busy;
     fetch(API + '/book', {method:'POST', headers:{'Content-Type':'application/json'},
-      body: JSON.stringify({date: chosen, name: name, phone: phone, group: group, locale: L})})
+      body: JSON.stringify({date: chosen, name: name, phone: phone, group: group, locale: L, page: location.pathname, device: (/Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) ? 'mobile' : 'desktop')})})
       .then(function (r) {
         if (r.status === 200) return r.json().then(function (j) {
           msg.innerHTML = '<b>' + t.ok + j.ref + '</b><br>' + t.next;
