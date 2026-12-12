@@ -101,7 +101,8 @@
 
   var wrap = document.createElement('div');
   wrap.className = 'ewd-book';
-  wrap.style.cssText = 'margin-top:12px;padding:12px;border:1px solid rgba(43,28,16,.18);border-radius:10px;background:rgba(255,255,255,.6)';
+  /* no panel around it: the primary action should sit on the page like the page's own button */
+  wrap.style.cssText = 'margin-top:10px';
   wrap.innerHTML =
     '<button type="button" class="btn btn-wa ewd-book-open" style="width:100%;background:#1faa55;border-color:#1faa55;color:#fff!important">' + t.cta + '</button>' +
     '<div class="ewd-book-form" hidden style="margin-top:10px">' +
@@ -118,6 +119,24 @@
   host.appendChild(wrap);
 
   var form = wrap.querySelector('.ewd-book-form'), msg = wrap.querySelector('.ewd-b-msg');
+  /* One primary action (main, 2026-12-12 02:28): the calendar's own WhatsApp bar becomes a quiet
+     secondary link under the primary button, and the status line stays empty until a date is picked,
+     because "Choose a date first" reads as an error before the guest has done anything. */
+  var calSend = host.querySelector('.cal-send');
+  var calStatus = host.querySelector('.cal-status');
+  if (calStatus) calStatus.textContent = '';
+  if (calSend) {
+    calSend.style.cssText = 'display:block!important;width:auto!important;margin:8px auto 0!important;padding:6px 0!important;background:none!important;border:0!important;box-shadow:none!important;color:#5a5044!important;font-weight:600!important;font-size:.9rem!important;text-align:center!important;text-decoration:underline';
+    wrap.insertBefore(calSend, form);
+  }
+  var openBtn = wrap.querySelector('.ewd-book-open');
+  openBtn.disabled = true;
+  openBtn.style.opacity = '.55';
+  host.addEventListener('click', function (e) {
+    var d = e.target.closest && e.target.closest('.cal-day');
+    if (d && !d.disabled) { openBtn.disabled = false; openBtn.style.opacity = '1'; }
+  });
+
   wrap.querySelector('.ewd-book-open').addEventListener('click', function () {
     if (!chosen) { msg.textContent = t.pick; form.hidden = false; return; }
     form.hidden = false;
