@@ -1,0 +1,116 @@
+{
+ "note": "Vertical 1080x1920 clips hosted for YouTube Shorts. Native reels are preferred; b-roll entries are upscaled 720x1280 clips and are labelled as such.",
+ "count": 11,
+ "clips": [
+  {
+   "url": "https://explorewhitedesert.com/vid/white-desert-german-reel.mp4",
+   "kind": "reel",
+   "language": "de",
+   "width": 1080,
+   "height": 1920,
+   "duration_s": 15.0,
+   "bytes": 12611532,
+   "source": "native"
+  },
+  {
+   "url": "https://explorewhitedesert.com/vid/white-desert-italian-reel.mp4",
+   "kind": "reel",
+   "language": "it",
+   "width": 1080,
+   "height": 1920,
+   "duration_s": 15.008,
+   "bytes": 12355584,
+   "source": "native"
+  },
+  {
+   "url": "https://explorewhitedesert.com/vid/white-desert-polish-reel.mp4",
+   "kind": "reel",
+   "language": "pl",
+   "width": 1080,
+   "height": 1920,
+   "duration_s": 15.0,
+   "bytes": 10590848,
+   "source": "native"
+  },
+  {
+   "url": "https://explorewhitedesert.com/vid/white-desert-french-reel.mp4",
+   "kind": "reel",
+   "language": "fr",
+   "width": 1080,
+   "height": 1920,
+   "duration_s": 15.0,
+   "bytes": 12376757,
+   "source": "native"
+  },
+  {
+   "url": "https://explorewhitedesert.com/vid/white-desert-spanish-reel.mp4",
+   "kind": "reel",
+   "language": "es",
+   "width": 1080,
+   "height": 1920,
+   "duration_s": 15.0,
+   "bytes": 12223228,
+   "source": "native"
+  },
+  {
+   "url": "https://explorewhitedesert.com/vid/white-desert-broll-4x4-white-desert-reel-1080x1920.mp4",
+   "kind": "b-roll",
+   "width": 1080,
+   "height": 1920,
+   "duration_s": 20.433,
+   "bytes": 22877452,
+   "source": "upscaled from /vid/4x4-white-desert-reel.mp4 (720x1280, lanczos)",
+   "preferred": "native reel if one exists"
+  },
+  {
+   "url": "https://explorewhitedesert.com/vid/white-desert-broll-hero-dusk-loop-1080x1920.mp4",
+   "kind": "b-roll",
+   "width": 1080,
+   "height": 1920,
+   "duration_s": 6.0,
+   "bytes": 1445718,
+   "source": "upscaled from /vid/hero-dusk-loop.mp4 (720x1280, lanczos)",
+   "preferred": "native reel if one exists"
+  },
+  {
+   "url": "https://explorewhitedesert.com/vid/white-desert-broll-hero-mobile-720x1280-1080x1920.mp4",
+   "kind": "b-roll",
+   "width": 1080,
+   "height": 1920,
+   "duration_s": 12.2,
+   "bytes": 3659473,
+   "source": "upscaled from /vid/hero-mobile-720x1280.mp4 (720x1280, lanczos)",
+   "preferred": "native reel if one exists"
+  },
+  {
+   "url": "https://explorewhitedesert.com/vid/white-desert-broll-hero-sun-loop-1080x1920.mp4",
+   "kind": "b-roll",
+   "width": 1080,
+   "height": 1920,
+   "duration_s": 6.0,
+   "bytes": 1272550,
+   "source": "upscaled from /vid/hero-sun-loop.mp4 (720x1280, lanczos)",
+   "preferred": "native reel if one exists"
+  },
+  {
+   "url": "https://explorewhitedesert.com/vid/white-desert-broll-white-desert-4x4-dune-drive-1080x1920.mp4",
+   "kind": "b-roll",
+   "width": 1080,
+   "height": 1920,
+   "duration_s": 10.507,
+   "bytes": 5599004,
+   "source": "upscaled from /vid/white-desert-4x4-dune-drive.mp4 (720x1280, lanczos)",
+   "preferred": "native reel if one exists"
+  },
+  {
+   "url": "https://explorewhitedesert.com/vid/white-desert-broll-white-desert-showcase-sunset-camp-1080x1920.mp4",
+   "kind": "b-roll",
+   "width": 1080,
+   "height": 1920,
+   "duration_s": 20.0,
+   "bytes": 20961885,
+   "source": "upscaled from /vid/white-desert-showcase-sunset-camp.mp4 (720x1280, lanczos)",
+   "preferred": "native reel if one exists"
+  }
+ ]
+}
