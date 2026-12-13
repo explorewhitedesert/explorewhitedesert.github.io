@@ -267,3 +267,14 @@ body:has(.ewd-top) nav.nav .ewd-nav-btn{border-color:rgba(23,19,15,.35)!importan
   .nav-in>.nav-right .btn,.nav-in>.nav-right a.wa-secondary,.nav-in>.btn,.nav-in>.nl{display:none!important}
   .nav-in>.brand span{font-size:.86rem!important}
 }
+
+/* The availability widget on a phone: the people field, the orange button and the extras stack
+   full width instead of squeezing the button against the card edge, so its label always fits. */
+@media (max-width:700px){
+  #ewdAvail{flex-direction:column!important;align-items:stretch!important;gap:10px!important}
+  #ewdAvail>label,#ewdAvail>details,#ewdAvail>div{width:100%!important;min-width:0!important;box-sizing:border-box!important}
+  #ewdAvail select,#ewdAvail input{width:100%!important;max-width:100%!important;box-sizing:border-box!important}
+  #ewdAvail>#ewdGo{width:100%!important;max-width:100%!important;box-sizing:border-box!important;
+    justify-content:center!important;text-align:center!important;white-space:normal!important;
+    min-height:52px!important;padding:13px 16px!important;line-height:1.2!important}
+}
