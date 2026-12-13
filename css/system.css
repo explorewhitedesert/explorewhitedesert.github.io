@@ -112,3 +112,13 @@ html[dir="rtl"] body .glance li,html[dir="rtl"] body .facts .fact{padding:12px 0
   body{padding-bottom:0}
   body .sticky-bar,body .ewd-bar,body .wa-bar{display:none}
 }
+
+/* ---- header never covers the first line of the page --------------------- */
+body .hero .hero-inner,body .subhero .hero-inner{padding-top:calc(58px + env(safe-area-inset-top))}
+body .hero .hero-inner>h1:first-child,body .subhero .hero-inner>h1:first-child{margin-top:0}
+@media (min-width:720px){body .hero .hero-inner,body .subhero .hero-inner{padding-top:72px}}
+
+/* the trip label stays inside the screen, in both directions */
+body .trip-label{display:inline-block;max-width:100%;font-size:clamp(1.25rem,5.4vw,1.75rem);line-height:1.25;
+  letter-spacing:0;overflow-wrap:anywhere;white-space:normal}
+html[dir="rtl"] body .trip-label{font-size:clamp(1.2rem,5vw,1.6rem)}
