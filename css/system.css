@@ -181,7 +181,11 @@ body .hero-price .hp-lines i{font-style:normal}
 body .hero-price b.trip-label{font-size:clamp(1.35rem,4.8vw,1.9rem);letter-spacing:-.01em;line-height:1.15}
 body .trip-label{font-family:var(--sans);font-weight:800;letter-spacing:.02em}
 body .hero-price .hp-lines .stars{color:#f0c26a}
-body .hero-proof,body .hero .hero-proof{font-size:var(--fs-sm);color:rgba(255,255,255,.9)}
+body .hero-proof,body .hero .hero-proof{display:flex!important;flex-wrap:wrap;gap:2px 14px;margin:10px 0 0!important;
+  font-size:.9rem!important;color:rgba(255,255,255,.82)!important;list-style:none!important}
+body .hero-proof span{display:inline!important;padding:0!important;margin:0!important;font-size:.9rem!important;color:rgba(255,255,255,.82)!important;background:none!important;border:0!important}
+body .hero-proof span:before{content:none!important}
+body .hero-proof span+span:before{content:"\00b7  ";opacity:.55}
 body .hero-proof a{color:#f0c26a!important}
 
 /* the long hero paragraphs on the trip pages: readable, not a wall */
@@ -374,7 +378,7 @@ html[dir="rtl"] body .sticky .btn svg,body[dir="rtl"] .btn svg{transform:none}
 @media (max-width:719px){
   :root{--fs-body:1.0625rem;--bar-h:74px}
 
-  body .hero,body .hero-home,body .subhero,body .bhero{min-height:0;display:block;position:relative}
+  body .hero,body .hero-home,body .subhero,body .bhero{min-height:0!important;display:block;position:relative}
   body .hero.hero-home{display:flex;flex-direction:column}
   body .hero.hero-home>.hero-carousel{
     position:relative!important;inset:auto!important;width:100%!important;height:auto!important;
