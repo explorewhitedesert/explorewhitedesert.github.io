@@ -630,3 +630,6 @@ section.sec p+p{margin-top:16px}
 section.sec.jsm{opacity:0;transform:translateY(14px)}
 section.sec.jsm.seen{opacity:1;transform:none;transition:opacity .55s cubic-bezier(.22,.8,.3,1),transform .55s cubic-bezier(.22,.8,.3,1)}
 @media(prefers-reduced-motion:reduce){section.sec.jsm{opacity:1!important;transform:none!important}.btn{transition:none!important}.btn:hover{transform:none!important;box-shadow:none!important}}
+
+/* ===== 20261213b: one WhatsApp affordance per screen on mobile ===== */
+@media (max-width:900px){body:has(.sticky) .hero-cta .btn-wa{display:none!important}body:has(.sticky) .nav-right .btn{display:none!important}body:has(.sticky) .nav .btn.btn-sm{display:none!important}body:has(.sticky) .nav-right .wa-secondary{display:none!important}}
