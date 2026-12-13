@@ -8,6 +8,7 @@ import json, re, os, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TEMPLATE = os.path.join(ROOT, 'guides/white-desert-day-trip-vs-overnight/index.html')
+DEFAULT_TPL = TEMPLATE
 BASE = 'https://explorewhitedesert.com'
 
 def img_tag(rel, alt, w, h, cls='', fetch=False):
@@ -25,8 +26,8 @@ def img_tag(rel, alt, w, h, cls='', fetch=False):
             'src="%s" alt="%s"%s>' % (srcset, w, h, rel, alt, f))
 
 
-def build(slug, cfg):
-    tpl = open(TEMPLATE, encoding='utf-8').read()
+def build(slug, cfg, template=None):
+    tpl = open(template or TEMPLATE, encoding='utf-8').read()
     html = tpl
 
     html = re.sub(r'<title>.*?</title>', '<title>%s</title>' % cfg['title'], html, count=1, flags=re.S)
@@ -35,15 +36,18 @@ def build(slug, cfg):
     html = re.sub(r'(<meta property="og:description" content=")[^"]*(")',
                   lambda m: m.group(1) + cfg['desc'] + m.group(2), html, count=1)
 
-    url = BASE + '/guides/' + slug + '/'
+    url = cfg.get('url') or (BASE + '/guides/' + slug + '/')
     html = re.sub(r'(<link rel="canonical" href=")[^"]*(")', lambda m: m.group(1) + url + m.group(2), html, count=1)
 
     # replace the whole hreflang run with an English-only set until translations exist
-    alt = ('<link rel="alternate" hreflang="en" href="%s">\n'
-           '<link rel="alternate" hreflang="en-US" href="%s">\n'
-           '<link rel="alternate" hreflang="en-GB" href="%s">\n'
-           '<link rel="alternate" hreflang="en-AU" href="%s">\n'
-           '<link rel="alternate" hreflang="x-default" href="%s">' % (url, url, url, url, url))
+    if cfg.get('hreflang'):
+        alt = '\n'.join('<link rel="alternate" hreflang="%s" href="%s">' % (l, u) for l, u in cfg['hreflang'])
+    else:
+        alt = ('<link rel="alternate" hreflang="en" href="%s">\n'
+               '<link rel="alternate" hreflang="en-US" href="%s">\n'
+               '<link rel="alternate" hreflang="en-GB" href="%s">\n'
+               '<link rel="alternate" hreflang="en-AU" href="%s">\n'
+               '<link rel="alternate" hreflang="x-default" href="%s">' % (url, url, url, url, url))
     html = re.sub(r'<link rel="alternate" hreflang="en".*?hreflang="x-default" href="[^"]*">', alt, html, count=1, flags=re.S)
 
     html = re.sub(r'(<meta property="og:title" content=")[^"]*(")', lambda m: m.group(1) + cfg['title'] + m.group(2), html, count=1)
@@ -72,7 +76,7 @@ def build(slug, cfg):
     body = body.replace('{{CITE}}', cfg['cite'])
     html = re.sub(r'<article>.*?</article>', lambda m: '<article>' + body + '</article>', html, count=1, flags=re.S)
 
-    out = os.path.join(ROOT, 'guides', slug, 'index.html')
+    out = os.path.join(ROOT, slug, 'index.html') if os.sep in slug or '/' in slug else os.path.join(ROOT, 'guides', slug, 'index.html')
     os.makedirs(os.path.dirname(out), exist_ok=True)
     open(out, 'w', encoding='utf-8').write(html)
     opens, closes = html.count('<div'), html.count('</div>')
@@ -85,4 +89,5 @@ if __name__ == '__main__':
     for k in ('body', 'cite'):
         if cfg[k].startswith('@'):
             cfg[k] = open(cfg[k][1:], encoding='utf-8').read()
-    build(slug, cfg)
+    tpl = sys.argv[3] if len(sys.argv) > 3 else None
+    build(slug, cfg, tpl)
