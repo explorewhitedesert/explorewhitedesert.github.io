@@ -281,3 +281,7 @@ body:has(.ewd-top) nav.nav .ewd-nav-btn{border-color:rgba(23,19,15,.35)!importan
     justify-content:center!important;text-align:center!important;white-space:normal!important;
     flex:0 0 auto!important;min-height:52px!important;padding:13px 16px!important;line-height:1.2!important}
 }
+
+/* The trip hero still carries the padding it needed when the nav was fixed over the page. The nav
+   sits in the flow now, so that padding is a dead black band between the header and the photo. */
+body:has(.ewd-top) .subhero.photo-band{padding-top:0!important}
