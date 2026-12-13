@@ -96,6 +96,7 @@ body.append('<aside class="cite-us" style="margin-top:36px;background:#fffdf9;bo
 body.append('<p style="margin:18px 0">Weighing it against another Egyptian desert? See <a href="/guides/farafra-vs-bahariya-oasis/">Farafra or Bahariya</a>.</p>')
 body.append(plan([('/white-desert-safari-2-days/', '2-day White Desert safari from Cairo'),
                   ('/guides/how-many-days-white-desert/', 'How many days you need'),
+                  ('/guides/white-desert-or-fayoum/', 'White Desert or Fayoum'),
                   ('/guides/cairo-to-white-desert/', 'Cairo to the White Desert'),
                   ('/faq/', 'FAQ')]))
 body.append(WACTA)

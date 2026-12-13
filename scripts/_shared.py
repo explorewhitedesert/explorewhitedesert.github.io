@@ -1,3 +1,6 @@
+import os
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
 WA = 'https://wa.me/201278220004?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20a%20White%20Desert%20trip%20from%20Cairo.'
 WA2 = 'https://wa.me/201278220004?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20a%20White%20Desert%20trip%20from%20Cairo.'
 
@@ -26,7 +29,9 @@ def cards(items):
         stem, ext = rel.rsplit('.', 1)
         srcs = []
         for suf, width in (('-480', 480), ('-780', 780)):
-            srcs.append('%s%s.%s %dw' % (stem, suf, ext, width))
+            cand = '%s%s.%s' % (stem, suf, ext)
+            if os.path.exists(os.path.join(ROOT, cand.lstrip('/'))):
+                srcs.append('%s %dw' % (cand, width))
         srcs.append('%s %dw' % (rel, w))
         out += ('<a class="card" href="%s"><img srcset="%s" sizes="(max-width:760px) 46vw, 25vw" width="%d" height="%d" '
                 'src="%s" alt="%s" loading="lazy"><div class="b"><h3>%s</h3><p>%s</p></div></a>'
@@ -63,7 +68,11 @@ WACTA = ('<div class="ewd-wacta" style="max-width:760px;margin:26px auto;padding
 
 def hero(rel, alt, w, h):
     stem, ext = rel.rsplit('.', 1)
-    srcs = ['%s%s.%s %dw' % (stem, s, ext, wd) for s, wd in (('-480', 480), ('-780', 780))]
+    srcs = []
+    for suf, wd in (('-480', 480), ('-780', 780)):
+        cand = '%s%s.%s' % (stem, suf, ext)
+        if os.path.exists(os.path.join(ROOT, cand.lstrip('/'))):
+            srcs.append('%s %dw' % (cand, wd))
     srcs.append('%s %dw' % (rel, w))
     return ('<div class="hero"><img srcset="%s" sizes="(max-width:760px) 94vw, 60vw" width="%d" height="%d" src="%s" '
             'alt="%s" fetchpriority="high"></div>' % (', '.join(srcs), w, h, rel, alt))
