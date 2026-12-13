@@ -104,6 +104,7 @@ cfg = {
     ],
     'hreflang': [('en', URL), ('en-US', URL), ('en-GB', URL), ('en-AU', URL),
                  ('de', 'https://explorewhitedesert.com/de/guides/beste-wuestentouren-ab-kairo/'),
+                 ('ko', 'https://explorewhitedesert.com/ko/guides/kairo-hayan-sagmak-tueo-bigyo/'),
                  ('x-default', URL)],
     'body': '\n'.join(body),
     'cite': '',
