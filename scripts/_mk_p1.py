@@ -118,6 +118,7 @@ cfg = {
     ],
     'hreflang': [('en', URL), ('en-US', URL), ('en-GB', URL), ('en-AU', URL),
                  ('de', 'https://explorewhitedesert.com/de/guides/weisse-wueste-oder-siwa/'),
+                 ('ko', 'https://explorewhitedesert.com/ko/guides/hayan-sagmak-okineun-siwa/'),
                  ('x-default', URL)],
     'body': '\n'.join(body),
     'cite': '',
