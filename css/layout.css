@@ -415,3 +415,10 @@ body .sticky .btn svg{flex:0 0 auto}
   body .bk section:has(.strip){padding-bottom:12px!important}
   body .bk section:has(.strip)+section{padding-top:24px!important}
 }
+
+/* /book/ hides the dark top strip, but the header was still sticking 44px down from the
+   viewport edge, so page text scrolled through the gap above it. With no strip there,
+   the header belongs flush at the top. */
+@media (max-width:1024px){
+  body.book-page nav.nav{top:0!important}
+}
