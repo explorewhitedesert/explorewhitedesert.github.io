@@ -583,3 +583,22 @@ body .sticky:not(.bookcard) .btn{border-radius:4px!important}
   }
   body .hero.hero-home>.hero-carousel{aspect-ratio:4/3.1!important}
 }
+
+/* v2 corrections: no gradient type, no chips, no clipped labels */
+body .hero-price>b,body .hero-home h1,body .hero h1,body .subhero h1,body .bhero h1{
+  background-image:none!important;background:none!important;
+  -webkit-background-clip:border-box!important;background-clip:border-box!important;
+  -webkit-text-fill-color:currentColor!important;-webkit-text-stroke:0!important;
+  text-shadow:none!important;filter:none!important;
+}
+body .hero-price>b{color:var(--accent)!important}
+body .hero-eyebrow{background:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;padding:0!important;text-shadow:none!important;color:var(--accent)!important}
+body .hero-price .hp-l1,body .hero-price .hp-l3{display:none!important}
+body .hero-price .hp-l2{font-size:.78rem!important;color:var(--ink-3)!important}
+body .hero-price .hp-l2 b{color:var(--ink)!important;font-weight:800!important}
+body .hero-proof span+span:before{content:none!important}
+body .hero-proof{gap:4px 16px!important}
+body .glance li{padding:11px 12px!important}
+body .glance li:nth-child(even){padding-inline-start:12px!important}
+body .ig-carousel:after{background:linear-gradient(180deg,rgba(12,10,8,0) 26%,rgba(12,10,8,.62) 62%,rgba(12,10,8,.93) 100%)!important}
+body .ig-carousel .ig-sub{color:rgba(255,255,255,.9)!important}
