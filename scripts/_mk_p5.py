@@ -93,6 +93,7 @@ cfg = {
     ],
     'hreflang': [('en', URL), ('en-US', URL), ('en-GB', URL), ('en-AU', URL),
                  ('de', 'https://explorewhitedesert.com/de/guides/weisse-wueste-im-winter/'),
+                 ('ko', 'https://explorewhitedesert.com/ko/guides/hayan-sagmak-gyeoul-yeohaeng/'),
                  ('x-default', URL)],
     'body': '\n'.join(body),
     'cite': '',
