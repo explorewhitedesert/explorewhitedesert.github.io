@@ -351,3 +351,5 @@ body .nav .btn.btn-sm{
   box-shadow:none!important;white-space:nowrap!important;text-decoration:none!important
 }
 body .nav .btn.btn-sm svg{width:17px!important;height:17px!important;flex:0 0 auto!important;fill:currentColor!important;margin:0!important}
+/* the header pill was stretching to the height of the nav row instead of hugging its label */
+body .nav .btn.btn-sm{align-self:center!important;min-height:0!important}
