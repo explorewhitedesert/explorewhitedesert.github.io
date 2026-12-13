@@ -1,5 +1,9 @@
 /* Layout guards only. No palette, no fonts, no redesign.
-   Layer 1: nothing on the page sits behind the fixed bottom bar. */
+   1. Nothing on any page ends up behind the fixed bottom bar.
+   2. The hero label block never runs off the edge, in either direction. */
 @media (max-width:719px){
-  body{padding-bottom:calc(124px + env(safe-area-inset-bottom))}
+  body{padding-bottom:calc(128px + env(safe-area-inset-bottom))}
+  body .hero-price{max-width:100%!important;flex-wrap:wrap!important;gap:2px 10px!important}
+  body .hero-price b,body .hero-price span{max-width:100%!important;overflow-wrap:break-word!important;white-space:normal!important}
+  body .hero,body .subhero{overflow-x:clip}
 }
