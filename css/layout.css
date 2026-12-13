@@ -146,3 +146,22 @@ body:has(.ewd-top) .nav{position:sticky!important;top:44px!important;z-index:940
 /* The menu panel is opaque: nothing from the page reads through behind the links. */
 .ewd-nav-panel{background:#0c0a08!important;isolation:isolate}
 .ewd-nav-panel .ewd-nav-in{background:transparent}
+
+/* The about/contact header: the shell template's own nav had no layout rules left. */
+.nav-in{display:flex!important;align-items:center!important;gap:14px!important;flex-wrap:wrap!important;
+  max-width:1280px!important;margin:0 auto!important;padding:10px var(--pad,18px)!important}
+.nav-in .brand{display:flex!important;align-items:center!important;gap:9px!important;text-decoration:none!important;color:inherit!important;font-weight:700}
+.nav-in .brand-logo{width:34px!important;height:34px!important;border-radius:50%!important;flex:0 0 auto}
+.nav-links{display:flex!important;gap:16px!important;margin-inline-start:auto!important;flex-wrap:wrap!important;
+  font-size:.78rem!important;letter-spacing:.08em!important;text-transform:uppercase!important;font-weight:700!important}
+.nav-links a{text-decoration:none!important;color:inherit!important;white-space:nowrap}
+.nav-right{display:flex!important;align-items:center!important;gap:10px!important;margin-inline-start:12px!important}
+.langdd{position:relative}
+.langdd summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:7px 11px;
+  border-radius:999px;border:1px solid rgba(23,19,15,.2);font-size:12px;font-weight:700}
+.langdd summary::-webkit-details-marker{display:none}
+.langs{position:absolute;z-index:60;top:calc(100% + 6px);inset-inline-end:0;background:#fff;color:#17130f;
+  border:1px solid rgba(23,19,15,.15);border-radius:12px;padding:10px;display:grid;grid-template-columns:repeat(3,auto);
+  gap:6px 12px;font-size:12px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.langs a{text-decoration:none;color:inherit;padding:3px 2px}
+@media (max-width:900px){.nav-links{display:none!important}.nav-in{padding:8px 14px!important}.nav-right{margin-inline-start:auto!important}}
