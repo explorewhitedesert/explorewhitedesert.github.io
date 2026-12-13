@@ -609,3 +609,94 @@ body .hero-price .hp-lines i.hp-l2{display:inline!important;font-size:.78rem!imp
 body .hero-price .hp-lines i.hp-l2 b{color:var(--ink)!important}
 body .hero-price{display:flex!important;flex-wrap:wrap;align-items:baseline;gap:6px 10px;margin:0 0 14px!important}
 body .sticky:not(.bookcard) .promise:empty{display:none!important}
+
+/* ---- plain rules, no leftover cards, no bullets ------------------------- */
+/* the promise row behind the hero: no card, no chip, no bullets */
+body .hero-proof,body .hero .hero-proof,body .subhero .hero-proof{
+  background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;
+  padding:0!important;margin:12px 0 0!important;display:flex!important;flex-wrap:wrap;gap:4px 16px!important;
+  list-style:none!important;font-size:.8rem!important;color:var(--ink-3)!important;
+}
+body .hero-proof span,body .hero-proof li{
+  background:none!important;border:0!important;border-radius:0!important;padding:0!important;margin:0!important;
+  font-size:.8rem!important;color:var(--ink-3)!important;display:inline!important;
+}
+body .hero-proof span:before,body .hero-proof li:before{content:none!important}
+body .hero-proof span+span:before,body .hero-proof li+li:before{content:none!important}
+
+/* facts: plain two columns of text, hairline rules between rows, no boxes */
+body .glance{background:transparent!important;border:0!important;border-block:1px solid var(--line)!important;border-radius:0!important}
+body .glance ul{display:grid!important;grid-template-columns:1fr 1fr!important;gap:0!important;margin:0!important;padding:0!important}
+body .glance li{
+  background:none!important;border:0!important;border-top:1px solid var(--line)!important;border-radius:0!important;
+  padding:12px 14px 12px 0!important;font-size:.88rem!important;color:var(--ink)!important;line-height:1.4;
+}
+body .glance li:nth-child(-n+2){border-top:0!important}
+body .glance li:nth-child(even){padding-inline-start:14px!important;border-inline-start:1px solid var(--line)!important}
+body .facts{border:0!important;border-top:1px solid var(--line)!important;border-radius:0!important;background:none!important;box-shadow:none!important}
+body .facts .fact{background:none!important;border:0!important;border-top:1px solid var(--line)!important;border-radius:0!important;padding:12px 14px 12px 0!important}
+
+/* ---- the trip pages: the same cream, ink and terracotta ------------------ */
+body header.subhero .hero-inner>h1,body header.subhero .hero-inner h1,body .subhero .hero-inner h1 span{
+  color:var(--ink)!important;-webkit-text-fill-color:var(--ink)!important;text-shadow:none!important;
+}
+body header.subhero .hero-inner h1 span{color:var(--accent)!important;-webkit-text-fill-color:var(--accent)!important}
+body .subhero .hero-inner>h1{font-size:clamp(1.9rem,7.6vw,2.5rem)!important;line-height:1.05!important;letter-spacing:-.028em!important;margin:0 0 14px!important}
+
+/* the booking card: paper, hairline, one green action */
+body aside.bookcard{background:var(--paper-2)!important;border:0!important;border-top:1px solid var(--line-2)!important;
+  border-radius:0!important;box-shadow:none!important;padding:18px 0!important}
+body aside.bookcard .btn,body aside.bookcard a.btn,body .bookcard .btn{
+  background:var(--wa)!important;border-color:var(--wa)!important;color:#fff!important;border-radius:4px!important;
+  box-shadow:none!important;min-height:50px!important;font-size:.95rem!important;
+}
+body aside.bookcard input,body aside.bookcard select{border:1px solid var(--line-2)!important;border-radius:4px!important;background:#fff!important;min-height:46px}
+
+/* trust chips on the trip pages: a plain list with terracotta ticks */
+body .trust,body .trust li{background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+body .trust{display:grid!important;gap:10px!important;padding:0!important;margin:var(--sp-3) 0 0!important;list-style:none!important}
+body .trust li{display:flex!important;gap:10px;align-items:flex-start;padding:10px 0!important;border-top:1px solid var(--line)!important;font-size:.9rem!important;color:var(--ink-2)!important}
+body .trust li svg{flex:none;width:16px!important;height:16px!important;color:var(--accent)!important;stroke:var(--accent)!important;margin-top:3px}
+body .trust li b{color:var(--ink)!important}
+
+/* inline WhatsApp text links stay quiet */
+body a.wa-secondary{color:var(--accent)!important;text-decoration:underline;text-decoration-color:var(--line-2)!important}
+
+/* ---- trip pages: kill the pill spam, the white cards, the 3-up photo row -- */
+body p.wa-inline,body p.wa-inline a{
+  background:none!important;border:0!important;border-radius:0!important;padding:0!important;
+  color:var(--accent)!important;font-weight:600!important;font-size:.92rem!important;
+  text-decoration:underline!important;text-decoration-color:var(--line-2)!important;display:inline!important;
+}
+body .ewd-ask{background:none!important;border:0!important;border-block:1px solid var(--line)!important;border-radius:0!important;
+  padding:16px 0!important;margin:20px 0!important;text-align:start!important}
+body .ewd-ask a{color:var(--accent)!important;background:none!important;font-weight:600!important;text-decoration:underline!important}
+
+/* day photos: two up on a phone, never three */
+@media (max-width:719px){
+  body .photos,body .dayphotos,body .dayphotos figure{grid-template-columns:1fr 1fr!important;gap:8px!important}
+  body .photos img,body .dayphotos img{border-radius:3px!important;aspect-ratio:4/5!important}
+  body .dayphotos{display:grid!important;grid-template-columns:1fr!important}
+}
+
+/* faq rows: hairlines, no white cards */
+body details[style],body .faq details{
+  background:none!important;border:0!important;border-top:1px solid var(--line)!important;border-radius:0!important;
+  padding:14px 0!important;margin:0!important;box-shadow:none!important;
+}
+body details[style] summary{font-size:1rem!important;color:var(--ink)!important}
+body details[style] summary::marker{color:var(--accent)!important}
+
+/* the facts strip and the ask block already carry hairlines; align the labels */
+body .facts .fact b,body .glance li b{display:block;font-size:.7rem;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-3);margin-bottom:3px}
+
+/* highlight list: one column, hairline between lines */
+body ul.hili{list-style:none!important;padding:0!important;margin:var(--sp-2) 0 0!important;display:grid!important;gap:0!important}
+body ul.hili li{border-top:1px solid var(--line)!important;padding:11px 0!important;font-size:.92rem!important;color:var(--ink-2)!important}
+body ul.hili li:first-child{border-top:0!important}
+
+/* day headers and timeline: quiet, not boxed */
+body .dayhead{background:none!important;border:0!important;border-top:1px solid var(--line-2)!important;padding:16px 0!important}
+body .daynum{background:var(--accent)!important;color:#fff!important;border-radius:2px!important}
+body .tl-stop{border:0!important;background:none!important;padding:10px 0!important}
+body .when{color:var(--accent)!important;font-size:.74rem!important;letter-spacing:.06em!important;text-transform:uppercase!important}
