@@ -15,7 +15,7 @@ import glob
 import re
 import sys
 
-VERSION = "20261213a"
+VERSION = "20261213b"
 FONT_LINK = ('<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
              '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?'
              'family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">')
@@ -98,6 +98,8 @@ def process(path):
     if '/css/system.css' not in h:
         i = h.find('</head>')
         h = h[:i] + SYSTEM_LINK + h[i:]
+    else:
+        h = re.sub(r'/css/system\.css(\?v=[0-9a-z]+)?', f'/css/system.css?v={VERSION}', h)
     if h == orig:
         return None
     open(path, 'w', encoding='utf-8').write(h)
