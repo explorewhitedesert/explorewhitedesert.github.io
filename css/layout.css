@@ -276,5 +276,5 @@ body:has(.ewd-top) nav.nav .ewd-nav-btn{border-color:rgba(23,19,15,.35)!importan
   #ewdAvail select,#ewdAvail input{width:100%!important;max-width:100%!important;box-sizing:border-box!important}
   #ewdAvail>#ewdGo{width:100%!important;max-width:100%!important;box-sizing:border-box!important;
     justify-content:center!important;text-align:center!important;white-space:normal!important;
-    min-height:52px!important;padding:13px 16px!important;line-height:1.2!important}
+    flex:0 0 auto!important;min-height:52px!important;padding:13px 16px!important;line-height:1.2!important}
 }
