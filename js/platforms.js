@@ -7,9 +7,9 @@
    visible is worse than no button. */
 window.EWD_PLATFORMS = [
   {
-    name: 'Read our 12 reviews on TripAdvisor',
-    url: 'https://www.tripadvisor.com/Attraction_Review-g303850-d32977405-Reviews-White_Desert_Adventure-Bawiti_Giza_Governorate.html',
-    note: '5.0 from 12 reviews, #27 of 77 Outdoor Activities in Bawiti.'
+    name: 'Read our 15 reviews on TripAdvisor',
+    url: 'https://www.tripadvisor.com/Attraction_Review-g303850-d32977405-Reviews-Explore_White_Desert_Bawiti-Bawiti_Giza_Governorate.html',
+    note: '5.0 from 15 reviews on TripAdvisor.'
   },
   {
     name: 'Tour Directory profile',
