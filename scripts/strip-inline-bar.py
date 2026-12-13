@@ -40,7 +40,10 @@ def main():
     rolled, stripped, waiting = [], [], 0
     for path in sorted(glob.glob('**/index.html', recursive=True)):
         src = open(path, encoding='utf-8', errors='ignore').read()
-        has_system = 'css/system.css' in src
+        # Only strip when the page's own markup actually uses the class system.css styles
+        # (.sticky-bar). Linking system.css is not enough: while the markup still says
+        # class="sticky", the inline rules are the only thing rendering the bar.
+        has_system = 'css/system.css' in src and 'sticky-bar' in src.split('</head>')[-1]
         if has_system:
             rolled.append(path)
             if BAR in src:
