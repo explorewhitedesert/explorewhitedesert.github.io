@@ -326,3 +326,10 @@ body:has(.ewd-top) .subhero.photo-band{padding-top:0!important}
 @media (max-width:1199px){
   body .hero .hc-arrow{display:none!important}
 }
+
+/* The menu button sat flush against the dark top strip and, over a bright photo, its label lost
+   contrast because the button had no background of its own. */
+@media (min-width:901px){
+  body .nav>.ewd-nav-btn{margin-top:8px!important;background:rgba(10,8,7,.55)!important;color:#fff!important;
+    border-color:rgba(255,255,255,.45)!important}
+}
