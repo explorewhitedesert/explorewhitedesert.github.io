@@ -397,3 +397,21 @@ body .sticky .btn svg{flex:0 0 auto}
 @media (max-width:900px){
   body nav.nav a.btn,body nav.nav .btn.nav-cta,body nav.nav .nav-right .btn,body nav.nav .nav-in .btn,body nav.nav .nav-right a.nav-cta{display:none!important}
 }
+
+/* /book/ photo strip: below 900px the sideways carousel bled past the screen edge and left a
+   scrollbar under the strip, so it becomes a plain grid that fits the viewport, and the empty
+   band between the strip and the next section is closed up. */
+@media (max-width:900px){
+  body .bk .strip{display:grid!important;grid-template-columns:repeat(2,1fr)!important;gap:10px!important;
+    overflow:visible!important;padding:0 16px!important;max-width:100%!important;box-sizing:border-box!important;
+    scroll-snap-type:none!important}
+  body .bk .strip img{width:100%!important;max-width:100%!important;flex:none!important;
+    aspect-ratio:4/5!important;object-fit:cover!important;border-radius:14px!important}
+}
+@media (min-width:601px) and (max-width:900px){
+  body .bk .strip{grid-template-columns:repeat(3,1fr)!important}
+}
+@media (max-width:1024px){
+  body .bk section:has(.strip){padding-bottom:12px!important}
+  body .bk section:has(.strip)+section{padding-top:24px!important}
+}
