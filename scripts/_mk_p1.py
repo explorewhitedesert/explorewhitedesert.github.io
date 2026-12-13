@@ -97,6 +97,7 @@ body.append('<p style="margin:18px 0">Weighing it against another Egyptian deser
 body.append(plan([('/white-desert-safari-2-days/', '2-day White Desert safari from Cairo'),
                   ('/guides/how-many-days-white-desert/', 'How many days you need'),
                   ('/guides/white-desert-or-fayoum/', 'White Desert or Fayoum'),
+                  ('/guides/best-desert-trips-from-cairo/', 'All the desert trips from Cairo'),
                   ('/guides/cairo-to-white-desert/', 'Cairo to the White Desert'),
                   ('/faq/', 'FAQ')]))
 body.append(WACTA)

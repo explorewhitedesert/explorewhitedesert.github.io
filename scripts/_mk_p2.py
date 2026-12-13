@@ -86,6 +86,7 @@ body.append('<aside class="cite-us" style="margin-top:36px;background:#fffdf9;bo
     '&lt;a href=&quot;' + URL + '&quot;&gt;White Desert or Fayoum: two days against one - Explore White Desert&lt;/a&gt;</textarea>\n</aside>')
 body.append(plan([('/white-desert-safari-2-days/', '2-day White Desert safari from Cairo'),
                   ('/guides/white-desert-or-siwa/', 'White Desert or Siwa'),
+                  ('/guides/best-desert-trips-from-cairo/', 'All the desert trips from Cairo'),
                   ('/guides/cairo-to-white-desert/', 'Cairo to the White Desert'),
                   ('/faq/', 'FAQ')]))
 body.append(WACTA)
