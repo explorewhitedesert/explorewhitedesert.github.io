@@ -292,3 +292,15 @@ body:has(.ewd-top) .subhero.photo-band{padding-top:0!important}
 @media (min-width:1200px){
   .subhero.photo-band img{height:min(45svh,420px)!important;min-height:0!important}
 }
+
+/* On desktop the WhatsApp card floats at the bottom right, and body copy was running underneath it.
+   The article column now keeps a gutter as wide as the card, so no line of text ever sits behind it.
+   Phones and tablets keep the full-width bottom bar, which the page's own bottom padding clears. */
+@media (min-width:901px){
+  body:has(.ewd-top) article,
+  body:has(.ewd-top) section>.wrap,
+  body:has(.ewd-top)>div.wrap{padding-right:calc(min(420px,100vw - 36px) + 24px)!important}
+}
+@media (max-width:900px){
+  body:has(.ewd-top):has(.sticky){padding-bottom:calc(132px + env(safe-area-inset-bottom))!important}
+}
