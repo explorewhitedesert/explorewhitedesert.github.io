@@ -153,9 +153,9 @@ body .subhero>img,body .subhero>picture>img,body .bhero>img{
   position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
   object-fit:cover!important;object-position:50% 45%;z-index:-2;
 }
-body .hero-carousel,body .hero .hc-track,body .hero .hc-slide{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;margin:0}
+body .hero>.hero-carousel:not(.ig-carousel){position:absolute!important;inset:0!important;width:100%!important;height:100%!important;margin:0;z-index:-2}
+body .hero .hc-track,body .hero .hc-slide{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;margin:0}
 body .hero .hc-slide img{width:100%!important;height:100%!important;object-fit:cover!important}
-body .hero .hero-carousel{z-index:-2}
 body .hero:after,body .subhero:after,body .bhero:after,body .hero.hero-home:after{
   content:"";position:absolute;inset:0;z-index:-1;
   background:linear-gradient(180deg,rgba(12,10,8,.55) 0%,rgba(12,10,8,.28) 32%,rgba(12,10,8,.72) 74%,rgba(12,10,8,.94) 100%);
@@ -228,6 +228,12 @@ body .card,body .plat-card,body .step,body .trate,body .glance li,body .fact,bod
   background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh-1);
 }
 body .card .pad{padding:var(--sp-4)}
+body .glance{background:var(--paper-2)!important;color:var(--ink)!important;border-block:1px solid var(--line)!important}
+body .glance ul{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:0!important;margin:0;padding:0}
+body .glance li{background:transparent!important;border:0!important;border-top:1px solid var(--line)!important;padding:12px 14px!important;font-size:.9rem!important;color:var(--ink)!important;line-height:1.4}
+body .glance li:nth-child(odd){border-inline-start:0!important}
+body .glance li:nth-child(even){border-inline-start:1px solid var(--line)!important}
+body .glance b{color:var(--ink-3)!important;font-size:.66rem!important;letter-spacing:.14em!important;text-transform:uppercase;margin-bottom:3px!important;display:block}
 body .facts{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px!important;background:var(--line)!important;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin:var(--sp-4) 0!important}
 body .facts .wrap{display:contents!important;padding:0!important;max-width:none!important}
 body .fact{background:#fff!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:var(--sp-3)!important;margin:0!important}
@@ -239,6 +245,20 @@ body .trustbar b{color:#f0c26a}
 body .proofline{background:var(--paper-2);border-block:1px solid var(--line);padding:var(--sp-3) 0;text-align:center}
 body .proofline .rate{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;font-size:var(--fs-sm);color:var(--ink-2);margin:0}
 body .proofline .stars{color:#e0a32a;letter-spacing:.1em}
+
+/* the questions carousel on the homepages: sits in the flow, not over the hero */
+body .qstrip{padding:0!important;margin:0!important}
+body .qstrip .wrap{padding-inline:var(--pad)}
+body .ig-carousel{position:relative!important;inset:auto!important;width:100%!important;height:auto!important;
+  aspect-ratio:1.15/1;border-radius:var(--r)!important;overflow:hidden;background:var(--sand)!important;box-shadow:var(--sh-1)!important;margin:0 0 var(--sp-4)}
+body .ig-carousel .hc-slide img{width:100%!important;height:100%!important;object-fit:cover!important}
+body .ig-carousel .ig-cap{position:absolute!important;inset:auto 0 0 0!important;width:auto!important;padding:16px 18px!important;z-index:3;text-align:start}
+body .ig-carousel .ig-q{font-family:var(--serif)!important;font-weight:600!important;text-transform:none!important;letter-spacing:-.01em!important;font-size:clamp(1.3rem,5.4vw,1.75rem)!important;line-height:1.12!important;margin:8px 0 6px!important}
+body .ig-carousel .ig-sub{font-size:.92rem!important;line-height:1.45!important;color:rgba(255,255,255,.86)!important}
+body .ig-carousel .ig-kicker{font-size:var(--fs-eyebrow)!important}
+body .ig-carousel .ig-book{margin:10px 0 0!important}
+body .ig-carousel .hc-bar{bottom:8px!important;justify-content:flex-end!important;padding:0 12px!important}
+body .vband{background:var(--sand)!important;max-height:200px}
 
 /* --------------------------------------------------------------- tables --- */
 body table{width:100%;border-collapse:collapse;font-size:var(--fs-sm)}
@@ -363,9 +383,13 @@ html[dir="rtl"] body .sticky .btn svg,body[dir="rtl"] .btn svg{transform:none}
   body .hero .hc-slide img{aspect-ratio:4/3.4;height:auto!important}
   body .hero:after,body .subhero:after,body .bhero:after{content:none!important}
   body .hero .hero-in,body .subhero .hero-inner,body .bhero .bwrap{
-    padding:var(--sp-4) var(--pad) var(--sp-4)!important;
+    padding:18px var(--pad) 20px!important;
     background:var(--night);color:#fff;
   }
+  body .hero h1,body .subhero h1,body .bhero h1{margin-bottom:10px!important}
+  body .hero .hero-sub,body .subhero .hero-inner>p{font-size:.95rem!important;line-height:1.5!important}
+  body .hero-cta{margin-top:14px;gap:8px}
+  body .promise-line,body .subhero .hero-inner .promise-line{font-size:12.5px!important;margin:8px 0 0!important;opacity:.85}
   body .hero h1,body .subhero h1,body .bhero h1{font-size:clamp(1.75rem,7.4vw,2.3rem)!important}
 
   /* tables become readable cards, no sideways scrolling */
