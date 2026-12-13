@@ -13,6 +13,7 @@ Usage:
 Safe to run repeatedly: a page with nothing to strip is skipped.
 """
 import glob
+import re
 import sys
 
 BAR = (
@@ -43,7 +44,8 @@ def main():
         # Only strip when the page's own markup actually uses the class system.css styles
         # (.sticky-bar). Linking system.css is not enough: while the markup still says
         # class="sticky", the inline rules are the only thing rendering the bar.
-        has_system = 'css/system.css' in src and 'sticky-bar' in src.split('</head>')[-1]
+        body = src.split('</head>')[-1]
+        has_system = 'css/system.css' in src and re.search(r'class="[^"]*\bsticky-bar\b', body) is not None
         if has_system:
             rolled.append(path)
             if BAR in src:
