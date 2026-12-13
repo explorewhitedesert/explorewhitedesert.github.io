@@ -241,3 +241,6 @@ html[dir="rtl"] nav .ewd-nav-btn,html[dir="rtl"] header .ewd-nav-btn{margin:0 0 
 /* On the dark nav rows the menu button needs light type to be visible at all. */
 nav>.wrap>.ewd-nav-btn{color:#f6efe3!important;border-color:rgba(255,255,255,.45)!important}
 nav>.wrap>.ewd-nav-btn:hover{background:rgba(255,255,255,.12)!important}
+
+/* The menu label stays on one line inside the nav rows. */
+nav .ewd-nav-btn,header .ewd-nav-btn{white-space:nowrap!important;display:inline-flex!important;align-items:center!important;gap:6px!important;flex:0 0 auto!important}
