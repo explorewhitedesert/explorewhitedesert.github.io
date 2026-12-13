@@ -58,10 +58,17 @@
 /* Layer 2b: the Arabic hero label sits on clean lines; the notice anchors to the bottom. */
 @media (max-width:719px){
   html[dir="rtl"] body .hero-price,body[dir="rtl"] .hero-price{display:block!important;max-width:100%!important}
-  html[dir="rtl"] body .hero-price b,body[dir="rtl"] .hero-price b{
+  html[dir="rtl"] body .hero-price>b,body[dir="rtl"] .hero-price>b{
     display:block!important;font-size:clamp(1.35rem,6vw,1.8rem)!important;line-height:1.2!important;
     margin:0 0 8px!important;letter-spacing:0!important;white-space:normal!important;max-width:100%!important
   }
+  html[dir="rtl"] body .hero-price .hp-l2,body[dir="rtl"] .hero-price .hp-l2{
+    display:block!important;font-size:.88rem!important;line-height:1.4!important;margin:0 0 4px!important
+  }
+  html[dir="rtl"] body .hero-price .hp-l2 b,body[dir="rtl"] .hero-price .hp-l2 b{
+    display:inline!important;font-size:1em!important;margin:0!important;color:inherit!important
+  }
+  html[dir="rtl"] body .hero-price .hp-l2 .stars,body[dir="rtl"] .hero-price .hp-l2 .stars{font-size:1em!important}
   html[dir="rtl"] body .hero-price .hp-lines,body[dir="rtl"] .hero-price .hp-lines{
     display:block!important;margin:0!important;line-height:1.45!important
   }
