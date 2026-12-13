@@ -244,3 +244,25 @@ nav>.wrap>.ewd-nav-btn:hover{background:rgba(255,255,255,.12)!important}
 
 /* The menu label stays on one line inside the nav rows. */
 nav .ewd-nav-btn,header .ewd-nav-btn{white-space:nowrap!important;display:inline-flex!important;align-items:center!important;gap:6px!important;flex:0 0 auto!important}
+
+/* Inner-page nav rows: the shell's own nav declares white type, and the sticky row behind it is
+   paper, so on those pages the brand and the links came out white on cream. Dark type on paper. */
+body:has(.ewd-top) nav.nav,body:has(.ewd-top) nav.nav a,body:has(.ewd-top) nav.nav .brand span,
+body:has(.ewd-top) nav.nav .ewd-nav-btn{color:#17130f!important}
+body:has(.ewd-top) nav.nav .ewd-nav-btn{border-color:rgba(23,19,15,.35)!important}
+
+/* On a phone every inner-page header is one row: logo on one side, language chip and the menu
+   button on the other. The section links live in the menu panel, so nothing stacks into a pile. */
+@media (max-width:900px){
+  nav>.wrap{display:flex!important;flex-wrap:nowrap!important;align-items:center!important;gap:8px!important;padding:8px 12px!important}
+  nav>.wrap>a{order:1!important;min-width:0!important;flex:0 1 auto!important;overflow:hidden!important;text-overflow:ellipsis!important;white-space:nowrap!important}
+  nav>.wrap>.links{display:flex!important;flex-wrap:nowrap!important;align-items:center!important;gap:6px!important;
+    margin-inline-start:auto!important;order:8!important;width:auto!important;height:auto!important;flex:0 0 auto!important}
+  nav>.wrap>.links>a{display:none!important}
+  nav>.wrap>.ewd-nav-btn{order:9!important;margin:0!important;flex:0 0 auto!important}
+  .nav-in{flex-wrap:nowrap!important}
+  .nav-in>.brand{order:1!important;min-width:0!important;overflow:hidden!important;text-overflow:ellipsis!important;white-space:nowrap!important}
+  .nav-in>.ewd-nav-btn{order:9!important;margin:0!important;flex:0 0 auto!important}
+  .nav-in>.nav-right{order:8!important;margin-inline-start:auto!important;gap:6px!important;flex:0 0 auto!important}
+  .nav-in>.nav-right .btn,.nav-in>.btn,.nav-in>.nl{display:none!important}
+}
