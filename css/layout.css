@@ -212,3 +212,6 @@ img[srcset*="guide-standing-pinnacle"]{max-width:min(100%,820px)!important;heigh
 
 /* Content photos never render wider than the column, so a big landscape file cannot overflow the page. */
 body:has(.ewd-top) main img,body:has(.ewd-top) article img,body:has(.ewd-top) .wrap img{max-width:100%!important;height:auto!important}
+
+/* The about photo is a 16:9 frame whose subject sits low: show it as a band so the guest is on the first screen. */
+body:has(.ewd-top) img[src*="hero-desk-1920"]{width:100%!important;max-height:min(58vh,560px)!important;object-fit:cover!important;object-position:62% 74%!important}
