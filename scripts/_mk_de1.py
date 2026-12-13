@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from _shared import TH, TD, TDB, TBL, hero
+from _shared import TH, TD, TDB, TBL, hero, our_pick_de
 
 URL = 'https://explorewhitedesert.com/de/guides/weisse-wueste-oder-siwa/'
 WA = 'https://wa.me/201278220004?text=Hallo%2C%20ich%20m%C3%B6chte%20nach%20einer%20Tour%20in%20die%20Wei%C3%9Fe%20W%C3%BCste%20ab%20Kairo%20fragen.'
@@ -101,6 +101,7 @@ body.append('<h3 style="font-size:1.1rem;margin:22px 0 4px">Kann man Siwa und di
 body.append('<p>Nur als zwei getrennte Reisen mit einer Nacht in Kairo dazwischen, weil die direkte Straße zwischen Bahariya und Siwa nicht die Strecke für Touristenfahrzeuge ist. Rechnen Sie eine Woche.</p>')
 body.append('</div>')
 
+body.append(our_pick_de('Wenn Sie vier Tage oder mehr haben und Quellen, Salzseen und eine Stadt zum Herumlaufen wollen, ist Siwa die bessere Reise.'))
 body.append('<div class="wrap"><div class="cta"><h2>Zwei Tage reichen für die Weiße Wüste</h2>\n'
     '<p style="color:#d8cfc4">Abholung überall in Kairo oder Gizeh, eine Nacht zwischen der Kreide, am nächsten Abend zurück. Alles wird vorab schriftlich auf WhatsApp bestätigt.</p>\n'
     '<a data-placement="in-text" class="btn" href="' + WA + '" rel="noopener">Auf WhatsApp schreiben</a>'

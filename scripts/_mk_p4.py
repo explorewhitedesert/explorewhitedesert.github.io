@@ -110,6 +110,9 @@ cfg = {
         ('Is a cheap White Desert trip a bad one?', 'Not automatically. The things cut to make a trip cheap are the number of people in the car, the food, and the time in the park. Ask about those three and the cheap quote will tell you what it is.'),
         ('Do I need a tour to camp in the White Desert?', 'Yes. The park requires a guide, a permit and a registered vehicle, so you cannot camp in the White Desert on your own. What you can choose is who takes you.'),
     ],
+    'hreflang': [('en', URL), ('en-US', URL), ('en-GB', URL), ('en-AU', URL),
+                 ('de', 'https://explorewhitedesert.com/de/guides/weisse-wueste-veranstalter-waehlen/'),
+                 ('x-default', URL)],
     'body': '\n'.join(body),
     'cite': '',
 }

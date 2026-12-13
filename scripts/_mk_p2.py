@@ -105,6 +105,9 @@ cfg = {
         ('How far is Fayoum from Cairo?', 'About 100 km to Fayoum city, an hour and a half to two hours. Wadi El Rayan is around 130 to 170 km depending on the route, and Wadi El Hitan about 190 km, roughly three hours with the last part on a dirt road.'),
         ('Can you do Fayoum and the White Desert in one trip?', 'Yes, over three days: Fayoum as a day trip, then the White Desert as an overnight. They leave Cairo in different directions, so no driving is wasted between them.'),
     ],
+    'hreflang': [('en', URL), ('en-US', URL), ('en-GB', URL), ('en-AU', URL),
+                 ('de', 'https://explorewhitedesert.com/de/guides/weisse-wueste-oder-fayoum/'),
+                 ('x-default', URL)],
     'body': '\n'.join(body),
     'cite': '',
 }

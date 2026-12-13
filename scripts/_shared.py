@@ -90,3 +90,17 @@ def our_pick(concession, heading='Our pick for a two-day window: the White Deser
             '</ul>'
             '<p style="margin:0;color:#5a5044"><b>Where the other option genuinely fits better:</b> ' + concession + '</p>'
             '</div>')
+
+def our_pick_de(concession, heading='Unsere Empfehlung für zwei Tage: die Weiße Wüste'):
+    return ('<div class="ewd-pick" style="max-width:760px;margin:34px auto 0;padding:20px 22px;background:#fff;'
+            'border:1px solid rgba(43,28,16,.12);border-left:4px solid #c1561f;border-radius:14px">'
+            '<h2 style="font-size:1.15rem;margin:0 0 10px">' + heading + '</h2>'
+            '<p style="margin:0 0 8px">Wir fahren sie selbst, lesen Sie das also als unser Argument, nicht als Urteil.</p>'
+            '<ul style="margin:0 0 10px 20px">'
+            '<li>Wir sind der Veranstalter, nicht eine Agentur: ein Beduinenteam aus Bawiti führt die ganze Reise, von der Abholung in Kairo bis zum Camp.</li>'
+            '<li>Die Fahrer und die Guides kommen aus Bahariya und kennen diese Strecke seit ihrer Kindheit.</li>'
+            '<li>Keine Anzahlung, keine Karte. Sie halten den Termin per WhatsApp und zahlen nach der Reise; absagen können Sie jederzeit vor Ihrem Termin kostenlos.</li>'
+            '<li>5,0 bei TripAdvisor aus 16 Bewertungen, auf dem öffentlichen Profil.</li>'
+            '</ul>'
+            '<p style="margin:0;color:#5a5044"><b>Wo die andere Option wirklich besser passt:</b> ' + concession + '</p>'
+            '</div>')
