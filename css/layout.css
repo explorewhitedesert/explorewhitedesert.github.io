@@ -69,6 +69,14 @@
     display:inline!important;font-size:1em!important;margin:0!important;color:inherit!important
   }
   html[dir="rtl"] body .hero-price .hp-l2 .stars,body[dir="rtl"] .hero-price .hp-l2 .stars{font-size:1em!important}
+  /* the Arabic hero runs to the bar: lighter scrim, text sitting on the photo */
+  html[dir="rtl"] body .hero.hero-home:after,body[dir="rtl"] .hero.hero-home:after{
+    background:linear-gradient(to top,rgba(6,5,4,.88) 0%,rgba(6,5,4,.7) 30%,rgba(6,5,4,.42) 58%,rgba(6,5,4,.12) 82%,rgba(6,5,4,0) 100%)!important
+  }
+  html[dir="rtl"] body .hero.hero-home .hero-in,body[dir="rtl"] .hero.hero-home .hero-in{padding-bottom:2px!important}
+  html[dir="rtl"] body .hero.hero-home .hero-in *,body[dir="rtl"] .hero.hero-home .hero-in *{
+    text-shadow:0 1px 3px rgba(0,0,0,.92),0 2px 14px rgba(0,0,0,.8)!important
+  }
   html[dir="rtl"] body .hero-price .hp-lines,body[dir="rtl"] .hero-price .hp-lines{
     display:block!important;margin:0!important;line-height:1.45!important
   }
