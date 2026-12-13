@@ -215,3 +215,9 @@ body:has(.ewd-top) main img,body:has(.ewd-top) article img,body:has(.ewd-top) .w
 
 /* The about photo is a 16:9 frame whose subject sits low: show it as a band so the guest is on the first screen. */
 body:has(.ewd-top) img[src*="hero-desk-1920"]{width:100%!important;max-height:min(58vh,560px)!important;object-fit:cover!important;object-position:62% 74%!important}
+
+/* The menu button sits in the header row, so it never floats over the text on a long page. */
+.nav-in>.ewd-nav-btn,.nav>.ewd-nav-btn{position:static!important;left:auto!important;bottom:auto!important;top:auto!important;
+  margin:0 10px 0 0!important;padding:9px 12px!important;background:transparent!important;color:inherit!important;
+  border:1px solid currentColor!important;box-shadow:none!important;font:700 13px/1 inherit!important;order:-1}
+html[dir="rtl"] .nav-in>.ewd-nav-btn,html[dir="rtl"] .nav>.ewd-nav-btn{margin:0 0 0 10px!important}
