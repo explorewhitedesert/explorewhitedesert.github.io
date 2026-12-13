@@ -285,3 +285,10 @@ body:has(.ewd-top) nav.nav .ewd-nav-btn{border-color:rgba(23,19,15,.35)!importan
 /* The trip hero still carries the padding it needed when the nav was fixed over the page. The nav
    sits in the flow now, so that padding is a dead black band between the header and the photo. */
 body:has(.ewd-top) .subhero.photo-band{padding-top:0!important}
+
+/* Desktop program hero: the photo band ran to 60svh, which pushed the headline under the fold at
+   1366x768 and 1440x900. Phones and tablets keep the height Kareem approved; only >=1200px shortens,
+   so the kicker, the whole headline and the booking card are all on the first screen. */
+@media (min-width:1200px){
+  .subhero.photo-band img{height:min(45svh,420px)!important;min-height:0!important}
+}
