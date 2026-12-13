@@ -237,3 +237,7 @@ nav .ewd-nav-btn,header .ewd-nav-btn{position:static!important;left:auto!importa
   margin:0 10px 0 0!important;padding:9px 12px!important;background:transparent!important;color:inherit!important;
   border:1px solid currentColor!important;box-shadow:none!important;font:700 13px/1 inherit!important}
 html[dir="rtl"] nav .ewd-nav-btn,html[dir="rtl"] header .ewd-nav-btn{margin:0 0 0 10px!important}
+
+/* On the dark nav rows the menu button needs light type to be visible at all. */
+nav>.wrap>.ewd-nav-btn{color:#f6efe3!important;border-color:rgba(255,255,255,.45)!important}
+nav>.wrap>.ewd-nav-btn:hover{background:rgba(255,255,255,.12)!important}
