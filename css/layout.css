@@ -368,3 +368,20 @@ body .sticky .btn svg{flex:0 0 auto}
 @media (min-width:1100px){
   body > p{max-width:calc(100vw - 470px)!important;margin-left:calc((100vw - 1280px)/2)!important;margin-right:auto!important}
 }
+
+/* Mobile header row for the new nav template: one line, no wrapped link list.
+   The panel holds the links, so the desktop link row and the duplicate "more"/mobile
+   dropdowns are hidden below 900px and the row is brand + language + button. */
+@media (max-width:900px){
+  body nav.nav{display:flex!important;align-items:center!important;gap:8px!important;flex-wrap:nowrap!important;padding:8px 12px!important}
+  body nav.nav>.ewd-nav-btn{order:1!important;flex:0 0 auto!important;margin:0!important;position:static!important}
+  body nav.nav>.wrap{display:flex!important;align-items:center!important;gap:8px!important;flex:1 1 auto!important;min-width:0!important;flex-wrap:nowrap!important;padding:0!important;margin:0!important}
+  body nav.nav .navlinks{display:none!important}
+  body nav.nav .wrap details.menu:not(.lang){display:none!important}
+  body nav.nav .wrap .brand{min-width:0!important;flex:0 1 auto!important;overflow:hidden!important}
+  body nav.nav .wrap .brand img{width:28px!important;height:28px!important;flex:0 0 auto!important}
+  body nav.nav .wrap .brand span{white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;font-size:.88rem!important}
+  body nav.nav .wrap details.lang{margin-inline-start:auto!important;flex:0 0 auto!important}
+  body nav.nav .wrap .nav-right{margin-inline-start:0!important;flex:0 0 auto!important;gap:6px!important;flex-wrap:nowrap!important}
+  body nav.nav .wrap .nav-right .btn,body nav.nav .wrap .nav-right .nav-cta{white-space:nowrap!important;font-size:.72rem!important;padding:.5em .7em!important}
+}
