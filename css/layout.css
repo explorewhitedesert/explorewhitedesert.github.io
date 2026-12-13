@@ -304,3 +304,19 @@ body:has(.ewd-top) .subhero.photo-band{padding-top:0!important}
 @media (max-width:900px){
   body:has(.ewd-top):has(.sticky){padding-bottom:calc(132px + env(safe-area-inset-bottom))!important}
 }
+
+/* The homepage slides are absolutely positioned, so their copy does not push the hero taller: on a
+   short laptop the top of the copy slid up behind the nav row. The hero now keeps enough height for
+   the nav at any laptop height from 600px up, and no more than before on tall screens. */
+@media (min-width:901px){
+  body .hero.hero-home{min-height:max(660px,min(84vh,720px))!important}
+}
+
+/* Between 901 and 1150 the homepage nav row was too tight: eight links, the language chip and the
+   Book pill in one line, and the pill wrapped onto two. Tighter gaps, pill on one line. */
+@media (min-width:901px) and (max-width:1150px){
+  body .nav .wrap{gap:10px!important}
+  body .navlinks{gap:12px!important;font-size:.72rem!important;letter-spacing:.05em!important}
+  body .nav-right{gap:8px!important}
+  body .nav-right .btn,body .nav-right .nav-cta{white-space:nowrap!important;font-size:.76rem!important;padding:.6em .85em!important}
+}
