@@ -116,6 +116,9 @@ cfg = {
         ('How many days do you need in Siwa?', 'Four days for a comfortable trip, three if you accept two long drives back to back. Two of those days are mostly driving.'),
         ('Can you combine Siwa and the White Desert?', 'Only as two separate trips with a night in Cairo between them, because the direct road between Bahariya and Siwa is not the route tourist cars use. Allow a week.'),
     ],
+    'hreflang': [('en', URL), ('en-US', URL), ('en-GB', URL), ('en-AU', URL),
+                 ('de', 'https://explorewhitedesert.com/de/guides/weisse-wueste-oder-siwa/'),
+                 ('x-default', URL)],
     'body': '\n'.join(body),
     'cite': '',
 }
