@@ -165,3 +165,7 @@ body:has(.ewd-top) .nav{position:sticky!important;top:44px!important;z-index:940
   gap:6px 12px;font-size:12px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
 .langs a{text-decoration:none;color:inherit;padding:3px 2px}
 @media (max-width:900px){.nav-links{display:none!important}.nav-in{padding:8px 14px!important}.nav-right{margin-inline-start:auto!important}}
+
+/* About/contact: the bar button had no type size, and the heading sat far below the header. */
+body:has(.ewd-top) .sticky .btn{font-size:.98rem!important;line-height:1.1!important;white-space:nowrap}
+body:has(.ewd-top) .pg-head{padding-top:clamp(16px,3vw,28px)!important}
