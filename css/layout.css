@@ -340,3 +340,14 @@ body:has(.ewd-top) .subhero.photo-band{padding-top:0!important}
   html[dir="rtl"] body .hero.hero-home .hero-eyebrow{display:block!important;width:fit-content!important;margin:0 0 12px!important}
   html[dir="rtl"] body .hero.hero-home{min-height:max(720px,min(84vh,760px))!important}
 }
+
+/* One header button on every inner page and both languages: the same green WhatsApp pill the trip
+   page uses, white label with the icon beside it (in Arabic the icon used to land on the words). */
+body .nav .btn.btn-sm{
+  display:inline-flex!important;align-items:center!important;gap:7px!important;
+  background:rgb(21,132,67)!important;background-image:none!important;color:#fff!important;
+  border:0!important;border-radius:999px!important;padding:9px 16px!important;
+  font-weight:700!important;font-size:14px!important;line-height:1!important;letter-spacing:.01em!important;
+  box-shadow:none!important;white-space:nowrap!important;text-decoration:none!important
+}
+body .nav .btn.btn-sm svg{width:17px!important;height:17px!important;flex:0 0 auto!important;fill:currentColor!important;margin:0!important}
