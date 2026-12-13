@@ -1,4 +1,4 @@
-/* EWD WhatsApp click counter (GoatCounter events). Counts taps on direct wa.me booking links.
+/* EWD WhatsApp click counter (GoatCounter events). Counts taps on direct wa.me booking links, by page and by placement.
    Event 'whatsapp-click' (total, page path in the title) and 'wa-click-<page path>' (per page). Click-only, no personal data. */
 (function () {
   /* v8 (2026-12-10): write only from a production host. Local previews, file:// renders and
@@ -31,9 +31,13 @@
     var a = ev.target && ev.target.closest ? ev.target.closest('a[href*="wa.me/"]') : null;
     if (!a || /wa\.me\/\?/.test(a.getAttribute('href') || '')) return;
     var page = location.pathname;
+    /* v9 (2026-12-13): also count which placement was tapped, so the sticky button,
+       the top bar and the in-text links can be reported separately. */
+    var place = a.getAttribute('data-placement') || (a.className && /(^|\s)waCta-g(\s|$)/.test(a.className) ? 'guide' : 'other');
     count({ path: 'whatsapp-click', title: page, event: true });
     count({ path: 'wa-click-' + page, title: page, event: true });
-    if (a.className && /(^|\s)waCta-g(\s|$)/.test(a.className)) {
+    count({ path: 'wa-place-' + place, title: page, event: true });
+    if (place === 'guide') {
       count({ path: 'guide-request', title: page, event: true });
     }
   }, true);
