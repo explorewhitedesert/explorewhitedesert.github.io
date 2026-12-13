@@ -257,7 +257,19 @@ body .ig-carousel .ig-q{font-family:var(--serif)!important;font-weight:600!impor
 body .ig-carousel .ig-sub{font-size:.92rem!important;line-height:1.45!important;color:rgba(255,255,255,.86)!important}
 body .ig-carousel .ig-kicker{font-size:var(--fs-eyebrow)!important}
 body .ig-carousel .ig-book{margin:10px 0 0!important}
-body .ig-carousel .hc-bar{bottom:8px!important;justify-content:flex-end!important;padding:0 12px!important}
+body .ig-carousel .hc-bar{bottom:6px!important;justify-content:flex-end!important;padding:0 12px!important}
+body .ig-carousel .hc-dots{display:none!important}
+body .ig-carousel .hc-bar:after{content:"";}
+body .ig-carousel .hc-count,body .ig-carousel .hc-n{font-size:11px;color:rgba(255,255,255,.8)}
+body .ig-carousel:after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:linear-gradient(180deg,rgba(6,5,4,0) 34%,rgba(6,5,4,.55) 62%,rgba(6,5,4,.92) 100%)}
+body .ig-carousel .ig-cap{padding-bottom:24px!important}
+body .hero .hc-dots{display:none!important}
+body .hero .hc-bar{bottom:8px!important;justify-content:flex-end!important}
+body .hero .hero-in ul{list-style:none!important;padding:0!important;margin:10px 0 0!important;
+  display:flex!important;flex-wrap:wrap;gap:2px 14px;font-size:.9rem!important;color:rgba(255,255,255,.82)!important}
+body .hero .hero-in ul li{margin:0!important;font-size:.9rem!important;color:rgba(255,255,255,.82)!important}
+body .hero .hero-in ul li+li:before{content:"· ";opacity:.6}
 body .vband{background:var(--sand)!important;max-height:200px}
 
 /* --------------------------------------------------------------- tables --- */
