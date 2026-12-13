@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from _shared import ASK, WAINLINE, TH, TD, TDB, TBL, cards, cta, plan, WACTA, hero
+from _shared import ASK, WAINLINE, TH, TD, TDB, TBL, cards, cta, plan, WACTA, hero, our_pick
 
 URL = 'https://explorewhitedesert.com/guides/best-desert-trips-from-cairo/'
 
@@ -62,6 +62,7 @@ body.append('<h3 style="font-size:1.1rem;margin:22px 0 4px">Which desert trip is
 body.append('<p>Wadi Degla, on the southern edge of the city. After that, Fayoum at about 100 km, then Bahariya Oasis at 370 km, then Siwa at 750 km.</p>')
 body.append('</div>')
 
+body.append(our_pick('If another option on this list fits your days better, take it; the comparison is here to be used.'))
 body.append(cta('The two-day one',
                 'White Desert from Cairo: pickup at your address, a night among the chalk, back the next evening. Confirmed in writing on WhatsApp.',
                 '/white-desert-safari-2-days/', 'Read the full program'))

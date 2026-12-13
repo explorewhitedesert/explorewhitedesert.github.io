@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from _shared import ASK, WAINLINE, TH, TD, TDB, TBL, cards, cta, plan, WACTA, hero
+from _shared import ASK, WAINLINE, TH, TD, TDB, TBL, cards, cta, plan, WACTA, hero, our_pick
 
 URL = 'https://explorewhitedesert.com/guides/white-desert-in-winter/'
 
@@ -50,6 +50,7 @@ body.append('<h3 style="font-size:1.1rem;margin:22px 0 4px">Does it rain in the 
 body.append('<p>Almost never. Rain is rare enough that it is worth mentioning when it happens, and it does not close the park.</p>')
 body.append('</div>')
 
+body.append(our_pick('If you hate the cold, spring and autumn are milder at night, at the cost of the clearest skies.'))
 body.append(cta('Winter is the season for it',
                 'Two days from Cairo, one night at the camp, everything confirmed in writing on WhatsApp before you travel.',
                 '/white-desert-safari-2-days/', 'Read the full program'))

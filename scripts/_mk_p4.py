@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from _shared import ASK, WAINLINE, TH, TD, TDB, TBL, cards, cta, plan, WACTA, hero
+from _shared import ASK, WAINLINE, TH, TD, TDB, TBL, cards, cta, plan, WACTA, hero, our_pick
 
 URL = 'https://explorewhitedesert.com/guides/how-to-choose-white-desert-operator/'
 
@@ -68,6 +68,7 @@ body.append('<h3 style="font-size:1.1rem;margin:22px 0 4px">Do I need a tour at 
 body.append('<p>Yes. The park requires a guide, a permit and a registered vehicle, so you cannot camp in the White Desert on your own. What you can choose is who takes you. See <a href="/guides/camp-white-desert-without-tour/">camping without a tour</a>.</p>')
 body.append('</div>')
 
+body.append(our_pick('If you need a company invoice, a card payment or a group of thirty, a licensed Cairo agency is the right call.', 'Our pick, once you have the answers: the White Desert trip'))
 body.append(cta('Ask us the five questions',
                 'Message us on WhatsApp and we answer them in writing, before you decide anything. Nothing is paid in advance.',
                 '/white-desert-safari-2-days/', 'Read the full program'))

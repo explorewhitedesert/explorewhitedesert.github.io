@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from _shared import ASK, WAINLINE, TH, TD, TDB, TBL, cards, cta, plan, WACTA, hero
+from _shared import ASK, WAINLINE, TH, TD, TDB, TBL, cards, cta, plan, WACTA, hero, our_pick
 
 URL = 'https://explorewhitedesert.com/guides/white-desert-or-fayoum/'
 
@@ -63,6 +63,7 @@ body.append('<h3 style="font-size:1.1rem;margin:22px 0 4px">How far is Fayoum fr
 body.append('<p>About 100 km to Fayoum city, an hour and a half to two hours. Wadi El Rayan is around 130 to 170 km depending on the route, and Wadi El Hitan about 190 km, roughly three hours with the last part on a dirt road.</p>')
 body.append('</div>')
 
+body.append(our_pick('If you have one day, or someone in the group will not camp, Fayoum is the better call.'))
 body.append(cta('One night is what makes it',
                 'The White Desert in two days from Cairo, pickup at your address, back the next evening. Everything is confirmed in writing on WhatsApp.',
                 '/white-desert-safari-2-days/', 'Read the full program'))

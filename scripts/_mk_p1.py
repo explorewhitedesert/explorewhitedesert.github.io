@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from _shared import ASK, WAINLINE, TH, TD, TDB, TBL, cards, cta, plan, WACTA, hero
+from _shared import ASK, WAINLINE, TH, TD, TDB, TBL, cards, cta, plan, WACTA, hero, our_pick
 
 URL = 'https://explorewhitedesert.com/guides/white-desert-or-siwa/'
 
@@ -72,6 +72,7 @@ body.append('<h3 style="font-size:1.1rem;margin:22px 0 4px">Can you combine Siwa
 body.append('<p>Only as two separate trips with a night in Cairo between them, because the direct road between Bahariya and Siwa is not the route tourist cars use. Allow a week.</p>')
 body.append('</div>')
 
+body.append(our_pick('If you have four days or more and want springs, salt lakes and a town to walk around, Siwa is the better trip.'))
 body.append(cta('Two days is enough for the White Desert',
                 'Pickup anywhere in Cairo or Giza, one night among the chalk, back the next evening. Everything is confirmed in writing on WhatsApp.',
                 '/white-desert-safari-2-days/', 'Read the full program'))

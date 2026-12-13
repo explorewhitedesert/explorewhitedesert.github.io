@@ -76,3 +76,17 @@ def hero(rel, alt, w, h):
     srcs.append('%s %dw' % (rel, w))
     return ('<div class="hero"><img srcset="%s" sizes="(max-width:760px) 94vw, 60vw" width="%d" height="%d" src="%s" '
             'alt="%s" fetchpriority="high"></div>' % (', '.join(srcs), w, h, rel, alt))
+
+def our_pick(concession, heading='Our pick for a two-day window: the White Desert'):
+    return ('<div class="ewd-pick" style="max-width:760px;margin:34px auto 0;padding:20px 22px;background:#fff;'
+            'border:1px solid rgba(43,28,16,.12);border-left:4px solid #c1561f;border-radius:14px">'
+            '<h2 style="font-size:1.15rem;margin:0 0 10px">' + heading + '</h2>'
+            '<p style="margin:0 0 8px">We run it, so read this as our case rather than a verdict.</p>'
+            '<ul style="margin:0 0 10px 20px">'
+            '<li>We are the operator, not an agency: one Bedouin team in Bawiti runs the whole trip, from the pickup in Cairo to the camp.</li>'
+            '<li>The drivers and the guides are from Bahariya and grew up on this route.</li>'
+            '<li>No deposit and no card. You hold the date on WhatsApp and pay after the trip, and you can cancel any time before your date for nothing.</li>'
+            '<li>5.0 on TripAdvisor from 16 reviews, on the public listing.</li>'
+            '</ul>'
+            '<p style="margin:0;color:#5a5044"><b>Where the other option genuinely fits better:</b> ' + concession + '</p>'
+            '</div>')
