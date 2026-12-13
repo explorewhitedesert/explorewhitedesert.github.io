@@ -54,3 +54,16 @@
     -webkit-overflow-scrolling:touch;padding-bottom:2px
   }
 }
+
+/* Layer 2b: the Arabic hero label sits on clean lines; the notice anchors to the bottom. */
+@media (max-width:719px){
+  html[dir="rtl"] body .hero-price,body[dir="rtl"] .hero-price{display:block!important;max-width:100%!important}
+  html[dir="rtl"] body .hero-price b,body[dir="rtl"] .hero-price b{
+    display:block!important;font-size:clamp(1.35rem,6vw,1.8rem)!important;line-height:1.2!important;
+    margin:0 0 8px!important;letter-spacing:0!important;white-space:normal!important;max-width:100%!important
+  }
+  html[dir="rtl"] body .hero-price .hp-lines,body[dir="rtl"] .hero-price .hp-lines{
+    display:block!important;margin:0!important;line-height:1.45!important
+  }
+  body.wd-cookie-open .wd-cookie{bottom:calc(0px + env(safe-area-inset-bottom))!important;border-radius:0!important}
+}
