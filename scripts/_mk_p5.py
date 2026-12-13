@@ -91,6 +91,9 @@ cfg = {
         ('Is winter the best time to visit the White Desert?', 'For most people, yes: comfortable days, clear skies, the best stargazing. The trade is cold nights and short days. If you hate the cold, spring and autumn are milder at night.'),
         ('Does it rain in the White Desert in winter?', 'Almost never. Rain is rare enough that it is worth mentioning when it happens, and it does not close the park.'),
     ],
+    'hreflang': [('en', URL), ('en-US', URL), ('en-GB', URL), ('en-AU', URL),
+                 ('de', 'https://explorewhitedesert.com/de/guides/weisse-wueste-im-winter/'),
+                 ('x-default', URL)],
     'body': '\n'.join(body),
     'cite': '',
 }

@@ -102,6 +102,9 @@ cfg = {
         ('Can you see the desert in one day from Cairo?', 'Yes, in Fayoum, about two hours away, or in Wadi Degla on the city edge for a half day. The White Desert is not a one-day trip: it is 570 km and the best of it happens at night.'),
         ('Which desert trip is closest to Cairo?', 'Wadi Degla, on the southern edge of the city. After that, Fayoum at about 100 km, then Bahariya Oasis at 370 km, then Siwa at 750 km.'),
     ],
+    'hreflang': [('en', URL), ('en-US', URL), ('en-GB', URL), ('en-AU', URL),
+                 ('de', 'https://explorewhitedesert.com/de/guides/beste-wuestentouren-ab-kairo/'),
+                 ('x-default', URL)],
     'body': '\n'.join(body),
     'cite': '',
 }
