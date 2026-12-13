@@ -107,3 +107,8 @@
     font-size:50px!important;line-height:1.15!important
   }
 }
+
+/* Tablet: the WhatsApp bar sits flush to both edges instead of 12px off the right. */
+@media (max-width:900px){
+  body .sticky{left:0!important;right:0!important;width:100%!important;max-width:none!important;box-sizing:border-box!important}
+}
