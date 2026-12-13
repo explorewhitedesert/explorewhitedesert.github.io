@@ -447,3 +447,139 @@ html[dir="rtl"] body .sticky .btn svg,body[dir="rtl"] .btn svg{transform:none}
   body .sticky .btn{flex:0 0 auto!important;min-width:280px}
   body .sticky:not(.bookcard) .price-zone{flex:1 1 auto}
 }
+
+/* ==========================================================================
+   ART DIRECTION v2 (2026-12-13): cream and sand, near-black text, one deep
+   terracotta accent, photography carrying the drama, hairlines instead of
+   boxes, one action per screen, a single quiet trust line.
+   ========================================================================== */
+:root{
+  --paper:#f8f2e8; --paper-2:#f1e8d9; --sand:#e9dcc7;
+  --ink:#1a150f; --ink-2:#5f5445; --ink-3:#8b7d69;
+  --line:rgba(26,21,15,.14); --line-2:rgba(26,21,15,.26);
+  --accent:#a4421b; --accent-2:#7f3113;
+  --wa:#146b3d; --wa-dark:#0e5230;
+  --night:#f8f2e8;
+  --soft:var(--ink-2); --ink-soft:var(--ink-2); --sand-dark:var(--paper-2); --white:#fffdf9;
+}
+body{background:var(--paper);color:var(--ink)}
+
+/* every dark panel becomes cream or sand */
+body .camp,body .nudge,body .trips,body .qstrip,body .season,body .choice,
+body .days,body .journey,body .gallery,body .video,body .europe,body .reviews,
+body .explore,body .faq,body .sec,body .trustbar{
+  background:var(--paper)!important;color:var(--ink)!important;
+}
+body .camp,body .nudge,body .trips{background:var(--paper-2)!important}
+body .trustbar{background:var(--paper)!important;color:var(--ink-2)!important;border-block:1px solid var(--line)!important;font-size:.86rem!important}
+body .trustbar b{color:var(--accent)!important}
+body .trustbar span{opacity:1!important;color:var(--ink-2)!important}
+
+/* one quiet trust line */
+body .proofline{background:transparent!important;border:0!important;padding:14px 0 0!important}
+body .proofline .rate{font-size:.82rem!important;color:var(--ink-3)!important;gap:6px!important;letter-spacing:.01em}
+body .proofline .stars{color:var(--accent)!important;font-size:.8rem!important;letter-spacing:.14em!important}
+body .proofline .rate b{color:var(--ink)!important;font-weight:800}
+body .proofline .link{color:var(--ink-2)!important;font-weight:600;text-decoration:underline;text-decoration-color:var(--line-2)}
+
+/* header: cream, hairline, no black strip */
+body .topline,body .ewd-top{background:var(--paper)!important;color:var(--ink-3)!important;border-bottom:1px solid var(--line)!important;font-size:11.5px!important;font-weight:600;letter-spacing:.04em;padding:8px var(--pad)!important}
+body .topline a,body .ewd-top a{color:var(--ink-3)!important}
+body .nav,body nav.nav,body .head-fix .nav{background:var(--paper)!important;border-bottom:1px solid var(--line)!important}
+
+/* hero: photograph first, then the words on cream */
+body .hero .hero-in,body .subhero .hero-inner,body .bhero .bwrap{
+  background:var(--paper)!important;color:var(--ink)!important;
+}
+body .hero:after,body .subhero:after,body .bhero:after{content:none!important}
+body .hero h1,body .subhero h1,body .bhero h1,body .hero.hero-home h1{
+  color:var(--ink)!important;text-shadow:none!important;
+  font-family:var(--serif)!important;font-weight:600!important;
+  font-size:clamp(2.1rem,8.2vw,3.1rem)!important;line-height:1.02!important;letter-spacing:-.028em!important;
+  max-width:16em;
+}
+body .hero .hero-eyebrow,body .subhero .crumb,body .bhero .eyebrow,
+body .hero-eyebrow{color:var(--accent)!important;letter-spacing:.2em!important;font-size:.68rem!important;font-weight:800!important;text-transform:uppercase}
+body .subhero .crumb a{color:var(--accent)!important}
+body .hero-sub,body .subhero .hero-inner>p,body .subhero .hero-inner>p[style]{
+  color:var(--ink-2)!important;font-size:.98rem!important;line-height:1.6!important;text-shadow:none!important;max-width:34em!important;
+}
+body .subhero .hero-inner>p>b,body .subhero .hero-inner>p a{color:var(--ink)!important}
+body .subhero .hero-inner>p a{text-decoration:underline;text-decoration-color:var(--line-2)}
+
+/* the trip label: a quiet label, not a yellow display number */
+body .hero-price{display:block!important;margin:0 0 12px!important}
+body .hero-price b,body .hero .hero-price>b,body .hero-price b.trip-label{
+  display:inline!important;font-family:var(--sans)!important;font-size:.78rem!important;font-weight:800!important;
+  letter-spacing:.16em!important;text-transform:uppercase;color:var(--accent)!important;line-height:1.3;
+}
+body .hero-price .hp-lines{display:inline!important;font-size:.78rem!important;color:var(--ink-3)!important;letter-spacing:.02em}
+body .hero-price .hp-lines i{display:inline!important}
+body .hero-price .hp-lines i+i:before{content:" \00b7 ";opacity:.6}
+body .hero-price .hp-lines .stars{color:var(--accent)!important}
+body .hero-price .hp-lines br{display:none}
+
+/* promise + proof: one quiet line each */
+body .promise-line,body .hero .promise-line{color:var(--ink-3)!important;font-size:.8rem!important;margin:12px 0 0!important}
+body .hero-proof span,body .hero-proof{color:var(--ink-3)!important;font-size:.8rem!important}
+body .hero-proof span+span:before{content:"\00b7 "!important;opacity:.5}
+
+/* buttons: calmer, one shape */
+body .btn{border-radius:4px!important;font-size:.95rem!important;font-weight:700!important;letter-spacing:.01em;min-height:50px}
+body .btn-wa,body .btn[href*="wa.me"],body .sticky .btn,body .bbtn,body .waCta{
+  background:var(--wa)!important;border-color:var(--wa)!important;box-shadow:none!important;color:#fff!important;
+}
+body .btn-line,body .btn-ghost{background:transparent!important;color:var(--ink)!important;border:1px solid var(--line-2)!important}
+body .hero .btn-line,body .subhero .btn-line{color:var(--ink)!important;border-color:var(--line-2)!important}
+body .hero-cta .btn-line{display:none!important}
+
+/* cards: hairlines, not boxes */
+body .card,body .plat-card,body .step,body .trate,body .fact,body .jcard{
+  background:transparent!important;border:0!important;border-top:1px solid var(--line)!important;
+  border-radius:0!important;box-shadow:none!important;padding:18px 0!important;
+}
+body .facts{background:transparent!important;border:0!important;border-top:1px solid var(--line)!important;border-radius:0!important;gap:0!important}
+body .facts .fact{border-top:0!important;padding:14px 14px 14px 0!important}
+body .fact b{color:var(--ink-3)!important;letter-spacing:.14em!important}
+body .glance{background:var(--paper)!important;border-block:1px solid var(--line)!important}
+body .glance li{background:transparent!important;color:var(--ink)!important;border-top:1px solid var(--line)!important}
+body .glance b{color:var(--ink-3)!important}
+
+/* images: one treatment - square corners, no shadows, captions in small sans */
+body img,body .hero picture img,body article img{border-radius:0!important}
+body figcaption,body .camp-cap,body .gal figcaption{font-family:var(--sans)!important;font-size:.78rem!important;color:var(--ink-3)!important;letter-spacing:.01em;margin-top:8px!important}
+body .ig-carousel{border-radius:0!important;box-shadow:none!important}
+body .ig-carousel .ig-kicker{color:var(--accent)!important}
+
+/* footer: sand, hairlines, quiet */
+body footer,body footer.foot{background:var(--paper-2)!important;color:var(--ink)!important;border-top:1px solid var(--line)!important}
+body footer a{color:var(--ink-2)!important}
+body footer p,body footer span,body footer li,body footer address{color:var(--ink-2)!important}
+body footer .footnav:before,body footer .social:before{color:var(--ink-3)!important}
+
+/* the bar: paper, hairline, one action */
+body .sticky:not(.bookcard):not(aside){background:var(--paper)!important;border-top:1px solid var(--line)!important;box-shadow:none!important}
+body .sticky:not(.bookcard) .promise,body .sticky:not(.bookcard) .sticky-in small,body .sticky:not(.bookcard) .sticky-price{color:var(--ink-3)!important;font-size:11.5px!important}
+body .sticky:not(.bookcard) .btn{border-radius:4px!important}
+
+@media (max-width:719px){
+  body .hero .hero-in,body .subhero .hero-inner,body .bhero .bwrap{padding:20px var(--pad) 22px!important}
+  body .hero h1,body .subhero h1,body .bhero h1{font-size:clamp(1.85rem,7.8vw,2.4rem)!important;line-height:1.04!important}
+  body section{padding-block:clamp(34px,9vw,52px)}
+  body .glance ul{grid-template-columns:1fr 1fr!important}
+  body .glance li{padding:11px 12px 11px 0!important;font-size:.86rem!important}
+  body .glance li:nth-child(even){padding-inline-start:14px!important;border-inline-start:1px solid var(--line)!important}
+}
+
+/* phones: photo band, then the words, stacked - no flex squeezing, no clipping */
+@media (max-width:719px){
+  body .hero,body .hero.hero-home,body .subhero,body .bhero{
+    display:block!important;height:auto!important;max-height:none!important;min-height:0!important;overflow:visible!important;
+  }
+  body .hero>picture,body .subhero>picture{display:block!important;width:100%!important;height:auto!important;position:relative!important}
+  body .hero>picture>img,body .subhero>picture>img{
+    display:block!important;position:relative!important;width:100%!important;height:auto!important;
+    aspect-ratio:4/3.1;object-fit:cover!important;
+  }
+  body .hero.hero-home>.hero-carousel{aspect-ratio:4/3.1!important}
+}
