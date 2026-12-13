@@ -1,0 +1,5 @@
+/* Layout guards only. No palette, no fonts, no redesign.
+   Layer 1: nothing on the page sits behind the fixed bottom bar. */
+@media (max-width:719px){
+  body{padding-bottom:calc(124px + env(safe-area-inset-bottom))}
+}
