@@ -391,3 +391,9 @@ body .sticky .btn svg{flex:0 0 auto}
   body nav.nav .wrap .nav-right{order:3!important}
   body nav.nav .wrap .nav-right .btn,body nav.nav .wrap .nav-right .nav-cta{white-space:nowrap!important;font-size:.72rem!important;padding:.5em .7em!important}
 }
+
+/* Below 900px the bottom bar already carries the full-width green WhatsApp button, so the
+   header pill is removed: it duplicates that action and squeezes the brand name out of the row. */
+@media (max-width:900px){
+  body nav.nav a.btn,body nav.nav .btn.nav-cta,body nav.nav .nav-right .btn,body nav.nav .nav-in .btn,body nav.nav .nav-right a.nav-cta{display:none!important}
+}
