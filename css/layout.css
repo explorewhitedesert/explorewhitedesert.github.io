@@ -140,3 +140,9 @@ body:has(.sticky) .ewd-nav-btn{bottom:calc(140px + env(safe-area-inset-bottom))}
   .ewd-langs{width:100%;margin:6px 0 0;padding-top:8px;border-top:1px solid rgba(255,255,255,.1)}
   .ewd-nav-close{position:static;margin-left:auto;order:99}
 }
+
+/* Shell pages: the nav sticks under the fixed top strip instead of sliding behind it. */
+body:has(.ewd-top) .nav{position:sticky!important;top:44px!important;z-index:940!important;background:var(--paper,#fbf7f0)!important}
+/* The menu panel is opaque: nothing from the page reads through behind the links. */
+.ewd-nav-panel{background:#0c0a08!important;isolation:isolate}
+.ewd-nav-panel .ewd-nav-in{background:transparent}
