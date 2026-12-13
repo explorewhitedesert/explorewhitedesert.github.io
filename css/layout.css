@@ -353,3 +353,9 @@ body .nav .btn.btn-sm{
 body .nav .btn.btn-sm svg{width:17px!important;height:17px!important;flex:0 0 auto!important;fill:currentColor!important;margin:0!important}
 /* the header pill was stretching to the height of the nav row instead of hugging its label */
 body .nav .btn.btn-sm{align-self:center!important;min-height:0!important}
+
+/* nav 901-1150: keep the header pill on the same row as the links (Arabic inner pages wrapped it to a second row at 1024) */
+@media (min-width:901px) and (max-width:1150px){
+  body .nav-in{gap:8px!important;padding-left:18px!important;padding-right:18px!important}
+  body .nav-links{gap:11px!important}
+}
