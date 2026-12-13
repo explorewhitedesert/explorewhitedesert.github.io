@@ -602,3 +602,10 @@ body .glance li{padding:11px 12px!important}
 body .glance li:nth-child(even){padding-inline-start:12px!important}
 body .ig-carousel:after{background:linear-gradient(180deg,rgba(12,10,8,0) 26%,rgba(12,10,8,.62) 62%,rgba(12,10,8,.93) 100%)!important}
 body .ig-carousel .ig-sub{color:rgba(255,255,255,.9)!important}
+
+/* one quiet label row in the hero, nothing else */
+body .hero-price .hp-lines i.hp-l1,body .hero-price .hp-lines i.hp-l3{display:none!important}
+body .hero-price .hp-lines i.hp-l2{display:inline!important;font-size:.78rem!important;color:var(--ink-3)!important}
+body .hero-price .hp-lines i.hp-l2 b{color:var(--ink)!important}
+body .hero-price{display:flex!important;flex-wrap:wrap;align-items:baseline;gap:6px 10px;margin:0 0 14px!important}
+body .sticky:not(.bookcard) .promise:empty{display:none!important}
