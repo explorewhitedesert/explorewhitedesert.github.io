@@ -89,7 +89,7 @@
    e.preventDefault();
    if(!EP){ msg.textContent="Email is not switched on yet. Use the WhatsApp button and we will answer in minutes."; return; }
    fetch(EP,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:val("name"),email:val("email"),date:val("date"),people:val("people"),note:val("note"),page:location.pathname})})
-     .then(function(){ msg.textContent="Thank you. We have it and we will reply today."; f.reset(); })
+     .then(function(){ msg.textContent="Thank you. We have it and we will reply within one working day."; f.reset(); })
      .catch(function(){ msg.textContent="That did not go through. Please use WhatsApp."; });
  });
 })();</script>
