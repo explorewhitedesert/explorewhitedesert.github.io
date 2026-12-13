@@ -333,3 +333,10 @@ body:has(.ewd-top) .subhero.photo-band{padding-top:0!important}
   body .nav>.ewd-nav-btn{margin-top:8px!important;background:rgba(10,8,7,.55)!important;color:#fff!important;
     border-color:rgba(255,255,255,.45)!important}
 }
+
+/* Arabic desktop: the location tag shared a line with the gold trip label and crowded it. It gets its
+   own line above the label, and the Arabic hero keeps enough height to stay clear of the nav. */
+@media (min-width:901px){
+  html[dir="rtl"] body .hero.hero-home .hero-eyebrow{display:block!important;width:fit-content!important;margin:0 0 12px!important}
+  html[dir="rtl"] body .hero.hero-home{min-height:max(720px,min(84vh,760px))!important}
+}
