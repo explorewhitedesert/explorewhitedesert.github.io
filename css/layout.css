@@ -7,3 +7,50 @@
   body .hero-price b,body .hero-price span{max-width:100%!important;overflow-wrap:break-word!important;white-space:normal!important}
   body .hero,body .subhero{overflow-x:clip}
 }
+
+/* Layer 2: the four audited mobile defects, site-wide. */
+@media (max-width:719px){
+
+  /* 1. the cookie notice sits above the bar and stays tappable; the bar steps aside */
+  body .wd-cookie{
+    position:fixed!important;inset-inline:8px!important;left:8px!important;right:8px!important;
+    bottom:calc(132px + env(safe-area-inset-bottom))!important;width:auto!important;max-width:calc(100vw - 16px)!important;
+    box-sizing:border-box!important;z-index:10001!important;max-height:60vh;overflow-y:auto
+  }
+  body .wd-cookie button{min-height:44px!important;padding:10px 14px!important;font-size:.82rem!important}
+  body .wd-cookie .wd-btns{flex-wrap:wrap}
+  body.wd-cookie-open div.sticky{display:none!important}
+
+  /* 2. the bar and its button fit the screen, never 418px in a 390px viewport */
+  body div.sticky,body .sticky{
+    left:0!important;right:0!important;inset-inline:0!important;width:100%!important;max-width:100vw!important;
+    box-sizing:border-box!important;padding-inline:12px!important;overflow:hidden!important
+  }
+  body div.sticky .btn,body div.sticky a.btn,body div.sticky button{
+    width:100%!important;max-width:100%!important;min-width:0!important;box-sizing:border-box!important;
+    display:flex!important;align-items:center;justify-content:center;text-align:center
+  }
+  body div.sticky *{max-width:100%!important;box-sizing:border-box}
+
+  /* 3. tables: stack when the cells carry their column label, shrink to fit otherwise,
+        and always show that the box can be swiped */
+  body table:has(td[data-label]){
+    display:block!important;width:100%!important;min-width:0!important;max-width:100%!important;border:0
+  }
+  body table:has(td[data-label]) thead{display:none}
+  body table:has(td[data-label]) tbody,body table:has(td[data-label]) tr,body table:has(td[data-label]) td{
+    display:block!important;width:100%!important;min-width:0!important
+  }
+  body table:has(td[data-label]) tr{border-top:1px solid rgba(0,0,0,.14);padding:10px 0}
+  body table:has(td[data-label]) td{border:0;padding:4px 0;text-align:start!important}
+  body table:has(td[data-label]) td[data-label]:before{
+    content:attr(data-label);display:block;font-size:.7rem;letter-spacing:.08em;
+    text-transform:uppercase;opacity:.65;margin-bottom:2px
+  }
+  body table{min-width:0!important;max-width:100%!important;font-size:.88rem}
+  body td,body th{word-break:break-word}
+  body [style*="overflow-x:auto"],body .table-wrap{
+    background:linear-gradient(to left,rgba(0,0,0,.10),rgba(0,0,0,0) 22px) right/22px 100% no-repeat!important;
+    -webkit-overflow-scrolling:touch;padding-bottom:2px
+  }
+}
