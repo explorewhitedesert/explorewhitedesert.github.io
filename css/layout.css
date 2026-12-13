@@ -209,3 +209,6 @@ body:has(.ewd-top) .sticky .btn svg{width:19px!important;height:19px!important;f
 
 /* The about photo was being drawn wider than the copy the CDN sent, so it went soft on desktop. */
 img[srcset*="guide-standing-pinnacle"]{max-width:min(100%,820px)!important;height:auto!important;margin-inline:auto!important}
+
+/* Content photos never render wider than the column, so a big landscape file cannot overflow the page. */
+body:has(.ewd-top) main img,body:has(.ewd-top) article img,body:has(.ewd-top) .wrap img{max-width:100%!important;height:auto!important}
