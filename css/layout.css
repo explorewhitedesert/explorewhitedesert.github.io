@@ -112,3 +112,31 @@
 @media (max-width:900px){
   body .sticky{left:0!important;right:0!important;width:100%!important;max-width:none!important;box-sizing:border-box!important}
 }
+
+/* Nav: one button, one panel, plain links. It opens over the page and never moves the hero. */
+.ewd-nav-btn{position:fixed;left:12px;bottom:14px;z-index:9990;display:flex;align-items:center;gap:7px;
+  padding:11px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(18,14,10,.92);
+  color:#f6efe3;font:700 13px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;letter-spacing:.02em;
+  cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.ewd-nav-btn:focus-visible{outline:2px solid #e9b949;outline-offset:2px}
+body:has(.sticky) .ewd-nav-btn{bottom:calc(140px + env(safe-area-inset-bottom))}
+@media (max-width:900px){body:has(.sticky) .ewd-nav-btn{bottom:calc(150px + env(safe-area-inset-bottom))}}
+.ewd-nav-panel{position:fixed;inset:0;z-index:9995;background:rgba(12,10,8,.97);color:#f6efe3;
+  display:flex;flex-direction:column;justify-content:center;padding:24px 18px;overflow:auto}
+.ewd-nav-panel[hidden]{display:none}
+.ewd-nav-in{max-width:640px;margin:0 auto;width:100%}
+.ewd-nav-in a{display:block;padding:13px 4px;color:#f6efe3;text-decoration:none;font:600 17px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;border-bottom:1px solid rgba(255,255,255,.12)}
+.ewd-nav-in a:hover,.ewd-nav-in a:focus-visible{color:#e9b949}
+.ewd-nav-in a.lead{color:#e9b949}
+.ewd-nav-close{position:absolute;top:14px;right:14px;background:none;border:1px solid rgba(255,255,255,.3);color:#f6efe3;
+  border-radius:999px;padding:9px 13px;font:700 13px/1 -apple-system,sans-serif;cursor:pointer}
+.ewd-langs{display:flex;flex-wrap:wrap;gap:6px 12px;margin:18px 0 0;font:500 13px/1.4 -apple-system,sans-serif}
+.ewd-langs a{display:inline;border:0;padding:2px 0;color:rgba(246,239,227,.78);font-size:13px;font-weight:500}
+@media (min-width:1024px){
+  .ewd-nav-btn{bottom:18px;left:18px}
+  .ewd-nav-panel{inset:auto 0 0 0;justify-content:flex-start;padding:0;background:#0c0a08;border-top:1px solid rgba(255,255,255,.14)}
+  .ewd-nav-in{max-width:none;display:flex;flex-wrap:wrap;gap:0 22px;align-items:center;padding:14px 18px}
+  .ewd-nav-in a{border:0;padding:6px 0;font-size:14px}
+  .ewd-langs{width:100%;margin:6px 0 0;padding-top:8px;border-top:1px solid rgba(255,255,255,.1)}
+  .ewd-nav-close{position:static;margin-left:auto;order:99}
+}
