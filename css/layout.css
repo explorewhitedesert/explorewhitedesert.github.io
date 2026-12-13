@@ -363,3 +363,8 @@ body .nav .btn.btn-sm{align-self:center!important;min-height:0!important}
 /* Arabic bottom bar: the label squashed together and showed an underline; restore normal word/letter spacing */
 body .sticky .btn{letter-spacing:normal!important;word-spacing:normal!important;text-decoration:none!important;gap:10px!important}
 body .sticky .btn svg{flex:0 0 auto}
+
+/* desktop: the floating WhatsApp card sits in the bottom-right corner, so trailing body text keeps clear of it */
+@media (min-width:1100px){
+  body > p{max-width:calc(100vw - 470px)!important;margin-left:calc((100vw - 1280px)/2)!important;margin-right:auto!important}
+}
