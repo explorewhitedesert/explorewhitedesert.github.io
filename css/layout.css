@@ -97,3 +97,10 @@
   body article .wrap,body .trip-main .wrap{padding-inline:18px!important}
   body.wd-cookie-open{padding-bottom:calc(76px + env(safe-area-inset-bottom))!important}
 }
+
+/* The translation homepages: the hero photo fills the first screen like the English one. */
+@media (max-width:719px){
+  html:not([lang="en"]):not([lang="ar"]) body .hero.hero-home{
+    min-height:min(680px,80svh)!important
+  }
+}
