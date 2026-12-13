@@ -1,3 +1,13 @@
+#!/usr/bin/env python3
+"""Run every cycle, before anything else is reported.
+
+1. Static: broken internal page links, grouped by language cluster. Any hit is drift.
+2. Live: HTTP status of each language's 2-day trip page. Any non-200 goes at the TOP
+   of the report to main, above everything else, because a language whose main trip
+   link 404s is a lost booking.
+
+Run from the repo root: python3 scripts/langcheck.py
+"""
 import re,os,glob,subprocess,collections
 BASE='https://explorewhitedesert.com'
 # 1. static: broken internal page links per language cluster
