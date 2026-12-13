@@ -68,23 +68,17 @@
   body.wd-cookie-open .wd-cookie{bottom:calc(0px + env(safe-area-inset-bottom))!important;border-radius:0!important}
 }
 
-/* Layer 3: one type scale and one spacing scale on phones, on top of the site's own look. */
+/* Layer 3: one type scale and one spacing scale on the content pages.
+   The homepages keep their own rhythm; this is for article, guide and trip copy. */
 @media (max-width:719px){
-  body main p:not([class]),body .wrap p:not([class]),body section p:not([class]),
-  body article p,body .lede{
+  body article p,body .prose p,body .trip-main p:not([class]),body .guide p{
     font-size:1rem!important;line-height:1.62!important;margin:0 0 14px!important
   }
-  body article li,body main ul:not([class]) li,body main ol:not([class]) li{font-size:1rem!important;line-height:1.6!important}
-
-  body h2,body h2[class]{font-size:clamp(1.4rem,5.4vw,1.85rem)!important;line-height:1.2!important;
-    letter-spacing:-.01em!important;margin:26px 0 10px!important}
-  body h3,body h3[class]{font-size:1.12rem!important;line-height:1.35!important;margin:20px 0 8px!important}
-  body h2:first-child,body h3:first-child{margin-top:0!important}
-
-  body section{padding-block:32px!important}
-  body section:first-of-type{padding-top:20px!important}
-  body .wrap{padding-inline:18px!important}
-  body figure,body img{margin-block:14px}
-
+  body article li,body .trip-main li:not([class]){font-size:1rem!important;line-height:1.6!important}
+  body article h2,body .trip-main h2{font-size:clamp(1.4rem,5.4vw,1.85rem)!important;
+    line-height:1.2!important;letter-spacing:-.01em!important;margin:26px 0 10px!important}
+  body article h3,body .trip-main h3{font-size:1.12rem!important;line-height:1.35!important;margin:20px 0 8px!important}
+  body article section,body .trip-main section{padding-block:32px!important}
+  body article .wrap,body .trip-main .wrap{padding-inline:18px!important}
   body.wd-cookie-open{padding-bottom:calc(76px + env(safe-area-inset-bottom))!important}
 }
