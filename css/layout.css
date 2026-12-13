@@ -320,3 +320,9 @@ body:has(.ewd-top) .subhero.photo-band{padding-top:0!important}
   body .nav-right{gap:8px!important}
   body .nav-right .btn,body .nav-right .nav-cta{white-space:nowrap!important;font-size:.76rem!important;padding:.6em .85em!important}
 }
+
+/* Homepage hero carousel arrows sat on the copy below 1200px: at 1024 the left arrow covered the
+   first letters of the headline. The dots still switch the photo, so the arrows go where they collide. */
+@media (max-width:1199px){
+  body .hero .hc-arrow{display:none!important}
+}
