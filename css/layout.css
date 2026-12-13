@@ -359,3 +359,7 @@ body .nav .btn.btn-sm{align-self:center!important;min-height:0!important}
   body .nav-in{gap:8px!important;padding-left:18px!important;padding-right:18px!important}
   body .nav-links{gap:11px!important}
 }
+
+/* Arabic bottom bar: the label squashed together and showed an underline; restore normal word/letter spacing */
+body .sticky .btn{letter-spacing:normal!important;word-spacing:normal!important;text-decoration:none!important;gap:10px!important}
+body .sticky .btn svg{flex:0 0 auto}
