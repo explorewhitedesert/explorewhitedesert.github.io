@@ -384,3 +384,29 @@ new IntersectionObserver(function(e){document.body.classList.toggle("ewd-pastcta
   if (document.readyState !== 'loading') go(); else document.addEventListener('DOMContentLoaded', go);
   window.addEventListener('resize', go, { passive: true });
 })();
+
+/* The guides family and the translated pages still carry the older <nav> markup. Give that nav the
+   same green WhatsApp pill the other templates have, built from the page's own WhatsApp link and its
+   own button label, so nothing is invented and the tracking placement matches the rest of the site. */
+(function () {
+  function pill() {
+    var nav = document.querySelector('body > nav:not(.nav)');
+    if (!nav) return;
+    var wrap = nav.querySelector('.wrap');
+    if (!wrap || wrap.querySelector('.ewd-hdr-wa')) return;
+    var stripLink = document.querySelector('.ewd-top a[href*="wa.me"]');
+    var labelSrc = document.querySelector('.waCta-b') || document.querySelector('.waCta a[href*="wa.me"]');
+    if (!stripLink || !labelSrc) return;
+    var a = document.createElement('a');
+    a.className = 'btn btn-sm ewd-hdr-wa';
+    a.href = stripLink.getAttribute('href');
+    a.setAttribute('data-placement', 'header');
+    a.setAttribute('rel', 'noopener');
+    a.textContent = (labelSrc.textContent || '').trim() || 'Book on WhatsApp';
+    var ld = wrap.querySelector('.langdd');
+    if (ld && ld.parentNode === wrap) wrap.insertBefore(a, ld.nextSibling);
+    else wrap.appendChild(a);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', pill);
+  else pill();
+})();
