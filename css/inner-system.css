@@ -91,3 +91,40 @@ body:not(.home):not([data-trip-kind="program"]) nav.nav::after{content:none!impo
 @media (max-width:899px){
   body:not(.home):not([data-trip-kind="program"]) .hero:has(>img){padding-top:0!important}
 }
+
+/* 20261215e home header parity: the homepage header is the reference on every inner page.
+   Pill before the circle, the pill readable on the paper header, the circle only on a phone,
+   and one bordered button on a wide screen. */
+body:not(.home):not([data-trip-kind="program"]) nav.nav .nav-right{display:flex!important;align-items:center!important;gap:8px!important}
+body:not(.home):not([data-trip-kind="program"]) nav.nav .nav-right .langdd{order:1!important;display:inline-flex!important;align-items:center!important;width:auto!important;height:auto!important;min-width:0!important;background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
+body:not(.home):not([data-trip-kind="program"]) nav.nav .nav-right .nav-wa{order:2!important}
+body:not(.home):not([data-trip-kind="program"]) nav.nav .nav-right a.wa-secondary:not(.nav-wa){order:3!important}
+body:not(.home):not([data-trip-kind="program"]) nav.nav .langdd>summary{background:rgba(255,255,255,.72)!important;color:#2b1c10!important;border:1px solid rgba(43,28,16,.22)!important;
+  font-family:system-ui,-apple-system,"Segoe UI",sans-serif!important;font-weight:700!important;letter-spacing:.02em!important;
+  border-radius:999px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  width:auto!important;height:auto!important;min-width:0!important;min-height:0!important;box-shadow:none!important}
+@media (max-width:900px){
+  body:not(.home):not([data-trip-kind="program"]) nav.nav{padding:8px!important}
+  body:not(.home):not([data-trip-kind="program"]) nav.nav .nav-in{flex:1 1 auto!important;width:auto!important;padding:0!important;gap:8px!important;min-height:0!important;align-items:center!important}
+  body:not(.home):not([data-trip-kind="program"]) nav.nav .nav-in>.nav-right{margin-inline-start:auto!important}
+  body:not(.home):not([data-trip-kind="program"]) nav.nav .brand{gap:6px!important}
+  body:not(.home):not([data-trip-kind="program"]) nav.nav .brand-logo{width:24px!important;height:24px!important}
+  body:not(.home):not([data-trip-kind="program"]) nav.nav .brand span{font-size:13.12px!important;font-weight:700!important}
+  body:not(.home):not([data-trip-kind="program"]) nav.nav .langdd>summary{font-size:11px!important;padding:5px 9px!important}
+  body:not(.home):not([data-trip-kind="program"]) nav.nav .nav-wa{width:40px!important;height:40px!important;background:#158443!important}
+  body:not(.home):not([data-trip-kind="program"]) nav.nav .nav-wa svg{width:20px!important;height:20px!important}
+}
+@media (min-width:901px){
+  body:not(.home):not([data-trip-kind="program"]) nav.nav .nav-wa{display:none!important}
+  body:not(.home):not([data-trip-kind="program"]) nav.nav .nav-in{padding:12px 44px!important;gap:14px!important}
+  body:not(.home):not([data-trip-kind="program"]) nav.nav .brand-logo{width:34px!important;height:34px!important}
+  body:not(.home):not([data-trip-kind="program"]) nav.nav .brand span{font-size:15.68px!important;font-weight:700!important}
+  body:not(.home):not([data-trip-kind="program"]) nav.nav .langdd>summary{font-size:13.12px!important;padding:9px 10px!important}
+  body:not(.home):not([data-trip-kind="program"]) nav.nav .nav-right a.wa-secondary:not(.nav-wa){display:inline-flex!important;align-items:center!important;gap:8px!important;
+    background:transparent!important;color:#2b1c10!important;border:1px solid rgba(43,28,16,.32)!important;
+    border-radius:999px!important;font-size:13.6px!important;font-weight:700!important;line-height:1.7!important;
+    padding:9.52px 15.64px!important;box-shadow:none!important}
+  body:not(.home):not([data-trip-kind="program"]) nav.nav .nav-right a.wa-secondary:not(.nav-wa) svg{width:16px!important;height:16px!important}
+}
+/* the floating 'we answer on WhatsApp' card belongs to the homepage only */
+body:not(.home):not([data-trip-kind="program"]) .ewd-rail{display:none!important}
