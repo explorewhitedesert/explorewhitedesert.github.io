@@ -639,3 +639,11 @@ section.sec.jsm.seen{opacity:1;transform:none;transition:opacity .55s cubic-bezi
 .price-strip p{margin:0;text-align:center;font-size:clamp(.8rem,1.02vw,1rem);line-height:1.4;color:#4a4137}
 .price-strip b{color:#241d15}
 @media (max-width:899px){.price-strip{padding:12px 0}.price-strip p{font-size:.9rem;line-height:1.45;max-width:34em;margin:0 auto;padding:0 14px}}
+
+/* Timeline on the homepage: a row without a time keeps the full-width text column on a phone */
+@media(max-width:760px){
+.timeline li{display:block;grid-template-columns:none;gap:0;padding:12px 0}
+.timeline li b{display:block;padding-top:0;margin-bottom:2px}
+.timeline li span{display:block;width:auto;max-width:100%}
+.timeline li img,.daycard img,.day-cols img{max-width:100%;height:auto}
+}
