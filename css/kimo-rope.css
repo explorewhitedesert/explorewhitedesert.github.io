@@ -73,7 +73,7 @@
 [dir=rtl] .kimo-x{right:auto;left:6px}
 .kimo-line:first-child{padding-inline-end:26px}
 .kimo-line+.kimo-line{margin-top:7px}
-.kimo-chat{padding:9px 12px 10px}
+.kimo-chat{padding:9px 12px 10px;z-index:4}
 .kimo-x:hover{background:#fffdf8}
 .kimo-lines{display:block}
 .kimo-line{display:none;color:#241708;font-size:.85rem;line-height:1.34;margin:0;font-weight:500;
