@@ -248,7 +248,7 @@
   if (!f) return;
   var msg = document.getElementById('askMsg');
   var btn = f.querySelector('button[type=submit]');
-  [].forEach.call(f.querySelectorAll('[data-enq]'), function (el) {
+  [].forEach.call(document.querySelectorAll('[data-enq]'), function (el) {
     var k = el.getAttribute('data-enq');
     if (T[k]) el.textContent = T[k];
   });
