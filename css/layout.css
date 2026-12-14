@@ -766,3 +766,79 @@ footer.foot>.wrap>address.nap,footer .wrap>address.nap,address.nap{grid-column:1
 @media(max-width:760px){
 .dayhead .daynum,details.dayacc summary .daynum{width:42px!important;height:42px!important;min-width:42px!important;min-height:42px!important;font-size:1.05rem!important}
 }
+
+/* Phone pass, 14 Dec, from the user's own 360px screenshots and a headless measure of the live page.
+   Nothing here changes copy: it stops photo rows running off the screen, stops the booking card
+   floating over the photos, and turns three stacked fixed bars into one row. */
+@media (max-width:900px){
+
+  /* 1. Photo rows. A track declared `1fr` takes its minimum from the image's intrinsic width, so
+     #program .photos measured 181.25px x3 inside a 322px container (568px of content) and the third
+     photo was clipped at the screen edge. Zero the items' minimum, cap the images, and state the
+     three columns explicitly. */
+  html body .photos{min-width:0!important;max-width:100%!important}
+  html body .photos>*{min-width:0!important;max-width:100%!important}
+  html body .photos img,html body .photos video{width:100%!important;max-width:100%!important;height:auto!important;display:block!important}
+  html body #program .photos{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+  html body .split.photos{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+
+  /* 2. The booking card is position:sticky below 980px: the plain `.bookcard{position:sticky}` rule
+     comes after the 980px media query in the page's own style, so it won and the card pinned itself
+     over the photo sections, leaving a strip of photo beside it. In the flow it covers nothing. */
+  html body .bookcard{position:static!important;top:auto!important}
+
+  /* 3. ONE bottom bar, ONE row: price on the left where the template has one, a short green pill on
+     the right. The "we answer within 10 minutes" line leaves the bar. */
+  html.wd-cookie-open body .sticky{display:none!important}
+  html body:has(.ewd-pb) .sticky{display:none!important}
+  html body .ewd-pb{bottom:0!important}
+  html body:has(.ewd-top) .sticky{
+    display:flex!important;flex-direction:row!important;align-items:center!important;
+    justify-content:flex-end!important;gap:10px!important;
+    padding:8px 12px calc(8px + env(safe-area-inset-bottom))!important
+  }
+  html body .sticky .promise,html body .sticky .promise-line,html body .sticky .sticky-in small,
+  html body .sticky.bkbar .bkbar-line{display:none!important}
+  html body .sticky .sticky-in{
+    display:flex!important;flex-direction:row!important;align-items:center!important;
+    justify-content:space-between!important;gap:10px!important;width:100%!important
+  }
+  html body .sticky .price-zone{
+    display:flex!important;flex-direction:row!important;align-items:baseline!important;gap:6px!important;
+    flex-wrap:nowrap!important;min-width:0!important;overflow:hidden!important;white-space:nowrap!important
+  }
+  html body .sticky .price-zone>*{min-width:0!important;overflow:hidden!important;text-overflow:ellipsis}
+  html body:has(.ewd-top) .sticky .btn,html body .sticky.bkbar .btn,html body .sticky.bkbar .bkbar-btn{
+    width:auto!important;max-width:none!important;flex:0 0 auto!important;
+    min-height:46px!important;padding:11px 18px!important;font-size:.95rem!important;
+    border-radius:999px!important;white-space:nowrap!important
+  }
+  html body .sticky.bkbar .bkbar-in{
+    flex-direction:row!important;align-items:center!important;flex-wrap:nowrap!important;gap:10px!important
+  }
+  html body .sticky.bkbar .bkbar-info{align-items:flex-start!important;text-align:left!important;min-width:0!important}
+  html body .sticky.bkbar .bkbar-date{align-self:flex-start!important}
+  html body .ewd-pb .ewd-pb-p{min-width:0!important}
+  html body .ewd-pb .ewd-pb-b{min-height:44px!important;padding:0 14px!important;font-size:13.5px!important}
+
+  /* The page keeps room for the one bar, and the floating nav button sits above it. */
+  html body,html body:has(.ewd-top):has(.sticky),html body:has(.sticky .sticky-in),
+  html body:has(.sticky.bkbar){padding-bottom:calc(76px + env(safe-area-inset-bottom))!important}
+  html body:has(.sticky) .ewd-nav-btn{bottom:calc(84px + env(safe-area-inset-bottom))!important}
+
+  /* 4. The cookie notice: one compact row at the bottom, and never stacked on top of the bar. */
+  html body .wd-cookie{
+    left:0!important;right:0!important;inset-inline:0!important;bottom:0!important;
+    width:auto!important;max-width:none!important;max-height:none!important;
+    display:flex!important;flex-wrap:nowrap!important;align-items:center!important;gap:8px!important;
+    padding:8px 10px calc(8px + env(safe-area-inset-bottom))!important;border-radius:0!important;
+    box-sizing:border-box!important;z-index:10001!important;overflow:visible!important
+  }
+  html body .wd-cookie p{
+    flex:1 1 auto!important;min-width:0!important;margin:0!important;font-size:.76rem!important;
+    line-height:1.25!important;display:-webkit-box!important;-webkit-line-clamp:2!important;
+    -webkit-box-orient:vertical!important;overflow:hidden!important
+  }
+  html body .wd-cookie .wd-btns{flex:0 0 auto!important;flex-wrap:nowrap!important;margin:0!important;gap:6px!important}
+  html body .wd-cookie button{min-height:40px!important;padding:8px 12px!important;font-size:.78rem!important;white-space:nowrap!important}
+}
