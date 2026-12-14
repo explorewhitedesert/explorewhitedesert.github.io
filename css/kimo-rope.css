@@ -105,4 +105,12 @@ body .sticky .pay{font-size:10px!important;line-height:1.3!important;letter-spac
 
 /* right-to-left pages: the text column starts at the right edge, so the rope moves to the left gutter */
 [dir=rtl] .kimo-rope{right:auto;left:0}
+/* on RTL the headline runs to the left edge, so the title and the review line take a left
+   inset that keeps the rope's ring in clear space (measured: h1 [142,88,238,90], rope [0,56,132,200]) */
+[dir=rtl] .hero.hero-home .hero-in>.hero-h1-a,
+[dir=rtl] .hero.hero-home .hero-in>.hero-kicker,
+[dir=rtl] .hero.hero-home .hero-in>.hero-rev{padding-left:142px;box-sizing:border-box}
+@media (min-width:901px){[dir=rtl] .hero.hero-home .hero-in>.hero-h1-a,
+[dir=rtl] .hero.hero-home .hero-in>.hero-kicker,
+[dir=rtl] .hero.hero-home .hero-in>.hero-rev{padding-left:0}}
 @media (min-width:901px){[dir=rtl] .kimo-rope{right:auto;left:clamp(28px,7vw,120px)}}
