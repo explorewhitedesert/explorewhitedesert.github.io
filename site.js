@@ -452,3 +452,25 @@ new IntersectionObserver(function(e){document.body.classList.toggle("ewd-pastcta
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
   else run();
 })();
+
+/* Item 4: on the localized pages the price sits in a beige card inside the hero photo. Lift it out
+   and render it as the same full-width cream strip the English template uses below the hero. The
+   wording is the page's own; only the position and the styling change. */
+(function () {
+  function run() {
+    var p = document.querySelector('p[data-offer="price"]');
+    if (!p || p.closest('.price-strip')) return;
+    var hero = p.closest('header');
+    p.removeAttribute('style');
+    var strip = document.createElement('div');
+    strip.className = 'price-strip';
+    strip.id = 'price';
+    var inner = document.createElement('div');
+    inner.className = 'wrap';
+    inner.appendChild(p);
+    strip.appendChild(inner);
+    if (hero && hero.parentNode) hero.parentNode.insertBefore(strip, hero.nextSibling);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
+  else run();
+})();

@@ -1154,3 +1154,22 @@ body:has(.ewd-top)>nav:not(.nav) .langdd .langs a:hover{background:rgba(255,255,
 /* The promise row sat flush to the left edge, outside the container the page content uses. */
 body:has(.ewd-top) .waCta.waTop{box-sizing:border-box!important;max-width:1280px!important;
   margin-inline:auto!important;padding-inline:var(--pad,18px)!important}
+
+/* Item 4: the localized programme heroes printed a beige card between the breadcrumb and the H1
+   that the English template does not have. */
+body:has(.ewd-top) header.subhero .offer-line,
+body:has(.ewd-top) header.hero .offer-line{display:none!important}
+
+/* Item 6: the related card rows had no layout of their own - the cards stacked at full width with
+   images far taller than the card. Fill the container, equalise the cards, crop the images. */
+.cards{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(0,1fr))!important;
+  gap:22px!important;align-items:stretch!important;margin:22px 0!important}
+@media (min-width:700px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media (max-width:699px){.cards{grid-template-columns:1fr!important}}
+.cards .card{display:flex!important;flex-direction:column!important;min-width:0!important;
+  height:100%!important;text-decoration:none!important;overflow:hidden!important}
+.cards .card img{width:100%!important;height:auto!important;aspect-ratio:4/3!important;
+  object-fit:cover!important;border-radius:14px!important;display:block!important}
+.cards .card .b{display:flex!important;flex-direction:column!important;gap:6px!important;padding:12px 2px 0!important}
+.cards .card h3{font-size:1.02rem!important;line-height:1.28!important;margin:0!important}
+.cards .card p{margin:0!important;font-size:.92rem!important;line-height:1.45!important}
