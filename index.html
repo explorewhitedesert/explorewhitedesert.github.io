@@ -968,7 +968,6 @@ body.kimo-open #kimoPop{opacity:0!important;visibility:hidden!important}
 <script>
 (function(){
 var el=document.getElementById('kimoPop'); if(!el) return;
-try{ if(sessionStorage.getItem('kimoPop')) return; }catch(e){}
 var say=el.querySelector('.kp-say'), txt='push on me', n=0, shown=false;
 say.textContent='';
 function set(on){el.classList.toggle('on',on);el.setAttribute('aria-hidden',on?'false':'true');}
@@ -978,10 +977,7 @@ function start(){
   if(shown) return; shown=true;
   n=0; say.textContent='';
   set(true); type();
-  setTimeout(function(){
-    set(false);
-    try{ sessionStorage.setItem('kimoPop','1'); }catch(e){}
-  },5000);
+  setTimeout(function(){ set(false); },5000);
 }
 function visible(){
   /* only once the band is really being looked at: the photo wholly on screen and the band
