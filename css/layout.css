@@ -1143,3 +1143,10 @@ body.book-page .sticky.bkbar.show{opacity:1!important;visibility:visible!importa
   body.book-page .sticky.bkbar{left:0!important;right:0!important;width:100%!important;
     max-width:none!important;bottom:0!important;border-radius:0!important}
 }
+
+/* The old-nav language panel is a dark sheet: its links were near-black on near-black. */
+body:has(.ewd-top)>nav:not(.nav) .langdd .langs a,
+body:has(.ewd-top)>nav:not(.nav) .langdd .langs a:visited{color:#f6efe6!important;text-decoration:none!important}
+body:has(.ewd-top)>nav:not(.nav) .langdd .langs a.on,
+body:has(.ewd-top)>nav:not(.nav) .langdd .langs a[aria-current]{color:#ffc247!important;font-weight:800!important}
+body:has(.ewd-top)>nav:not(.nav) .langdd .langs a:hover{background:rgba(255,255,255,.08)!important;border-radius:8px!important}
