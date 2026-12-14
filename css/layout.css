@@ -963,3 +963,29 @@ body,body *{-webkit-text-size-adjust:100%!important;text-size-adjust:100%!import
   .langdd summary,.nav-in .langdd summary{min-height:44px!important;min-width:44px!important;padding:10px 12px!important;font-size:12.5px!important}
   .ewd-nav-btn{min-height:44px!important;padding:12px 16px!important}
 }
+
+/* /book/ had no language switcher at all. It now carries the same nav block as the other
+   templates - the pill and the 17-language panel - and needs the pill's own styling, because the
+   homepage stylesheet that dresses it elsewhere is not loaded on this page. */
+body.book-page .menu.lang{position:relative;margin-inline-end:8px}
+body.book-page .menu.lang summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;
+  min-height:44px;padding:10px 12px;border-radius:999px;border:1px solid rgba(23,19,15,.2);
+  font:700 12.5px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:inherit}
+body.book-page .menu.lang summary::-webkit-details-marker{display:none}
+body.book-page .menu.lang .panel.langs{position:absolute;z-index:80;top:calc(100% + 6px);inset-inline-end:0;
+  background:#fff;color:#17130f;border:1px solid rgba(23,19,15,.15);border-radius:12px;padding:10px;
+  display:grid;grid-template-columns:repeat(3,auto);gap:6px 12px;font-size:12px;
+  box-shadow:0 10px 30px rgba(0,0,0,.18)}
+body.book-page .menu.lang:not([open]) .panel.langs{display:none!important}
+body.book-page .menu.lang[open] .panel.langs{display:grid!important}
+@media (max-width:900px){
+  body.book-page .menu.lang .panel.langs{
+    position:fixed!important;left:8px!important;right:8px!important;inset-inline:8px!important;
+    top:calc(env(safe-area-inset-top,0px) + 58px)!important;width:auto!important;min-width:0!important;
+    max-width:calc(100vw - 16px)!important;box-sizing:border-box!important;
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:4px 8px!important;padding:10px!important;
+    max-height:calc(100vh - 140px)!important;overflow-y:auto!important;z-index:10002!important;border-radius:14px!important
+  }
+  body.book-page .menu.lang .panel.langs a{display:flex!important;align-items:center!important;min-height:44px!important;
+    padding:8px 10px!important;font-size:13.5px!important;white-space:nowrap!important}
+}
