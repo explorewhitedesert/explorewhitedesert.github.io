@@ -463,3 +463,11 @@ html.wd-cookie-open .ewd-pb{display:none!important}
   body .hero.hero-home .promise-line{grid-column:2!important;min-width:0!important}
   body .hero.hero-home h1{grid-column:1/-1!important}
 }
+
+/* The bottom bar on the 16 homepage variants was gated behind a scroll class, and the hero's own
+   WhatsApp button is hidden below 900px, so the first phone screen had no WhatsApp action at all.
+   The bar shows from the first pixel now, and the page keeps enough room for it at the end. */
+@media (max-width:900px){
+  body .sticky{transform:none!important}
+  body:has(.sticky .sticky-in){padding-bottom:calc(180px + env(safe-area-inset-bottom))!important}
+}
