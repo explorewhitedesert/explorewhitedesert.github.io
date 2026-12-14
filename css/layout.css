@@ -716,3 +716,23 @@ html body .sticky.bkbar .bkbar-in{max-width:1180px;margin:0 auto;display:flex;al
 html body .sticky.bkbar .bkbar-btn{flex:none!important;width:auto!important;max-width:none!important;min-height:48px!important;padding:12px 22px!important;border-radius:14px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;box-shadow:none!important;pointer-events:auto}
 @media(max-width:640px){html body .sticky.bkbar .bkbar-in{flex-direction:column;align-items:stretch;gap:10px}html body .sticky.bkbar .bkbar-btn{width:100%!important}}
 @media(min-width:641px){html body .sticky.bkbar .bkbar-btn,html body .sticky.bkbar .btn{width:auto!important;max-width:none!important;flex:0 0 auto!important}}
+
+/* TIMELINE (programme pages) on phones: one column, label above the text, never a narrow label column */
+@media(max-width:760px){
+html body .tl{display:block!important;grid-template-columns:none!important;padding-inline-start:22px!important;max-width:100%!important;overflow:visible!important}
+html body .tl-stop{display:block!important;grid-template-columns:none!important;grid-auto-flow:row!important;float:none!important;width:auto!important;max-width:100%!important;margin-inline:0!important}
+html body .tl-stop>*{float:none!important;width:auto!important;max-width:100%!important;min-width:0!important;flex:none!important;grid-column:auto!important;grid-row:auto!important;margin-inline:0!important}
+html body .tl-stop .when,html body .tl-stop time,html body .tl-stop .tl-when{display:block!important;margin:0 0 4px!important;white-space:normal!important;text-align:start!important}
+html body .tl-stop p,html body .tl-stop ul,html body .tl-stop ol,html body .tl-stop h3,html body .tl-stop h4,html body .tl-stop h5{width:auto!important;max-width:100%!important}
+html body .tl-stop img,html body .tl-stop figure,html body .tl-stop picture,html body .tl-stop video{max-width:100%!important;width:auto!important;height:auto!important;float:none!important}
+}
+/* Header on small phones: the menu button must stay inside the screen */
+@media(max-width:400px){
+html body .nav{padding-left:8px!important;padding-right:8px!important}
+html body .nav-in{padding:8px 8px!important;gap:6px!important;max-width:100%!important;min-width:0!important;box-sizing:border-box!important}
+html body .nav-in .brand{font-size:.86rem!important;min-width:0!important}
+html body .nav-in .brand-logo{width:28px!important;height:28px!important}
+html body .nav-in>.ewd-nav-btn{padding:8px 9px!important;font-size:11.5px!important}
+}
+/* A phone never scrolls sideways */
+@media(max-width:760px){html,body{max-width:100%;overflow-x:clip}}
