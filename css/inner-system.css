@@ -139,7 +139,8 @@ body:not(.home):not([data-trip-kind="program"]) .waCta-p{display:none!important}
 body:not(.home):not([data-trip-kind="program"]) .waCta.waTop{display:none!important}
 /* one booking button, the homepage's: transparent, a 1px ink hairline, ink label */
 body:not(.home):not([data-trip-kind="program"]) nav.nav .nav-right a.btn,
-body:not(.home):not([data-trip-kind="program"]) nav.nav>.wrap>.nav-right a.btn{
+body:not(.home):not([data-trip-kind="program"]) nav.nav>.wrap>.nav-right a.btn,
+body:not(.home):not([data-trip-kind="program"]) nav.nav a.nav-cta{
   background:transparent!important;background-color:transparent!important;border:1px solid rgba(43,28,16,.32)!important;
   color:#2b1c10!important;font-weight:700!important;box-shadow:none!important;border-radius:999px!important}
 /* the header row is one fixed height, so the page always starts at the same line:
@@ -151,4 +152,5 @@ body:not(.home):not([data-trip-kind="program"]) nav.nav>.wrap>.nav-right a.btn{
   body:not(.home):not([data-trip-kind="program"]) nav.nav{height:60px!important;min-height:60px!important;max-height:60px!important}
 }
 body:not(.home):not([data-trip-kind="program"]) nav.nav .nav-right a.btn,
-body:not(.home):not([data-trip-kind="program"]) nav.nav>.wrap>.nav-right a.btn{box-sizing:border-box!important}
+body:not(.home):not([data-trip-kind="program"]) nav.nav>.wrap>.nav-right a.btn,
+body:not(.home):not([data-trip-kind="program"]) nav.nav a.nav-cta{box-sizing:border-box!important}
