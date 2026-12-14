@@ -158,6 +158,10 @@ body:has(.ewd-top)>nav:not(.nav) .links{display:flex!important;align-items:cente
   margin-inline-start:auto!important;flex-wrap:wrap!important;font-size:.78rem!important;
   letter-spacing:.08em!important;text-transform:uppercase!important;font-weight:700!important}
 body:has(.ewd-top)>nav:not(.nav) .links a{text-decoration:none!important;color:inherit!important;white-space:nowrap}
+body:has(.ewd-top)>nav:not(.nav){padding:0!important}
+body:has(.ewd-top)>nav:not(.nav) .links>.langdd{flex:0 0 auto!important;align-self:center!important}
+body:has(.ewd-top)>nav:not(.nav) .langdd summary{display:inline-flex!important;align-items:center!important;
+  gap:6px!important;padding:7px 11px!important;white-space:nowrap!important;font-size:.78rem!important}
 /* The menu panel is opaque: nothing from the page reads through behind the links. */
 .ewd-nav-panel{background:#0c0a08!important;isolation:isolate}
 .ewd-nav-panel .ewd-nav-in{background:transparent}
