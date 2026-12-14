@@ -150,3 +150,10 @@ body:not(.home) nav.nav>.wrap>.navlinks>details.menu>summary{font-weight:800!imp
   html body:not(.home) .sticky.bar-hidden{display:none!important;visibility:hidden!important}
   html body:not(.home) .sticky{display:none!important}
 }
+@media (min-width:901px){
+  /* where the wrap pages now carry a header button, the row reads brand, links, pill, button */
+  html body:not(.home) nav.nav>.wrap>.brand{order:1!important}
+  html body:not(.home) nav.nav>.wrap>.navlinks{order:2!important}
+  html body:not(.home) nav.nav>.wrap>.menu.lang{order:3!important;margin-inline-start:auto!important}
+  html body:not(.home) nav.nav>.wrap>.nav-right{order:4!important;margin-inline-start:0!important}
+}
