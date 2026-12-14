@@ -178,6 +178,7 @@
   }
 
   /* ---------- the chat reveal: one fixed box, one line at a time ---------- */
+  var autoOpen=false;
   var lines=[].slice.call(stage.querySelectorAll('.kimo-line'));
   lines.forEach(function(el){ el.dataset.text=el.textContent.replace(/\s+/g,' ').trim(); el.textContent=''; });
   var timers=[], typing=false, idx=0, hold=null;
@@ -355,7 +356,7 @@
     placeChat();
     setTimeout(placeChat,60);
     setTimeout(placeChat,1000);
-    if(reduce) fillAll(); else { runLines(); }
+    if(reduce||autoOpen) fillAll(); else { runLines(); }
   }
   function hide(){
     revealed=false;
@@ -378,6 +379,22 @@
   if(document.fonts&&document.fonts.ready) document.fonts.ready.then(function(){
     if(revealed) placeChat();
   });
+  /* the bubble does not wait for a click: open it a second after load with the whole text already in place,
+     hold it five seconds, then close. Closing it keeps it away for the rest of the session. */
+  try{
+    stage.querySelector('.kimo-x').addEventListener('click',function(){ try{ sessionStorage.setItem('ewdKimoSeen','1'); }catch(e){} });
+    if(!sessionStorage.getItem('ewdKimoSeen')){
+      setTimeout(function(){
+        if(revealed) return;
+        autoOpen=true;
+        reveal();
+        setTimeout(function(){
+          try{ sessionStorage.setItem('ewdKimoSeen','1'); }catch(e){}
+          if(revealed) hide();
+        },5200);
+      },1000);
+    }
+  }catch(e){}
   stage.querySelector('.kimo-x').addEventListener('click',hide);
   document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&revealed) hide(); });
 
