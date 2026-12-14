@@ -1370,3 +1370,17 @@ footer .waCta-p{color:#4a3a28!important;text-shadow:none!important}
 .nudge span,.nudge li,.nudge ul,.nudge ul.trust,.nudge ul.trust-book,.nudge .trust li{color:#4a3a28!important}
 .nudge ul.trust b,.nudge ul.trust-book b,.nudge li b{color:#2b1c10!important}
 .nudge .btn,.nudge .btn span,.nudge .btn b,.nudge button span,.nudge a.btn{color:#fff!important}
+
+/* ===== 20261214bl: hero headline block, order and treatment, all 17 language homepages.
+   Headline first with no eyebrow, warm cream type, only the word for "stars" in gold italic;
+   the promise line sits under it where the old facts line was, then the rating, then the paragraph.
+   The gold sweep across the whole line is off: the gold is one word now, not a moving band. ===== */
+.hero .hero-eyebrow{display:none!important}
+.hero h1.hero-h1-a,body.home .hero.hero-home h1.hero-h1-a{
+  animation:none!important;background-image:none!important;
+  color:#fff8ec!important;-webkit-text-fill-color:#fff8ec!important;text-align:left!important}
+.hero h1.hero-h1-a .h1-gold,body.home .hero.hero-home h1.hero-h1-a .h1-gold{
+  color:#f2b01e!important;-webkit-text-fill-color:#f2b01e!important;font-style:italic!important;
+  font-family:inherit!important}
+.hero .hero-promise{color:#fff8ec!important;font-size:.95rem!important;letter-spacing:.02em}
+.hero .hero-kicker{color:#fff8ec!important}
