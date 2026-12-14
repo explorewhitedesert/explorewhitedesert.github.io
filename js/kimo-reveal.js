@@ -234,14 +234,14 @@
         var h=el.offsetHeight;
         if(h!==lastH){ lastH=h; placeChat(); }
         if(c<txt.length){
-          var ch=txt.charAt(c-1), d=30+Math.random()*6-3;
+          var ch=txt.charAt(c-1), d=55+Math.random()*6-3;
           if(ch===',') d+=170;
           else if(ch==='.'||ch==='!'||ch==='?') d+=290;
           timers.push(setTimeout(tick,d));
         } else {
           typing=false;
           placeChat();
-          if(n<lines.length-1) hold=setTimeout(function(){ nextLine(); },1950+Math.min(300,txt.length*3));
+          if(n<lines.length-1) hold=setTimeout(function(){ nextLine(); },1800);
           else hold=setTimeout(showWa,500);
         }
       })();

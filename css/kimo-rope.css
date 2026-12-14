@@ -55,7 +55,7 @@
 .hero.hero-home.kimo-on .hc-slide.kimo-pin{opacity:1 !important}
 
 /* the chat bubble: no header row, just the line, a floating close control and a tail */
-.kimo-chat{position:absolute;left:22px;top:74px;width:253px;max-width:none;margin:0;
+.kimo-chat{position:absolute;left:auto;right:calc(100% - 275px);top:74px;width:max-content;max-width:253px;margin:0;
   padding:7px 10px;border-radius:14px 14px 4px 14px;
   background:linear-gradient(180deg,#fdf9f2 0%,#fbf3e6 100%);
   border:1px solid rgba(74,42,12,.17);
@@ -170,6 +170,4 @@ body .sticky .pay{font-size:10px!important;line-height:1.3!important;letter-spac
   .kimo-wa{min-height:38px;font-size:.8rem;margin-top:4px}
 }
 
-@media (max-width:640px){
-  .kimo-chat{min-height:132px}
-}
+
