@@ -110,7 +110,12 @@ if(document.readyState!=='loading')go();else document.addEventListener('DOMConte
 .hub-card h3{font-family:var(--serif,Georgia,serif);font-weight:500;font-size:1.02rem;line-height:1.28;margin:0;color:inherit}
 .hub-card p{margin:0;font-size:.92rem;line-height:1.45;color:#5b5245}
 .hub-card .hprice{margin-top:2px;font-weight:800;color:#b8501c}
-.hub-card .hlang{font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8a7f70}
+.hub-card .hlang{font-size:.82rem;font-weight:700;color:#8a7f70}
+.hub-thumb{position:relative;display:block}
+.hlang-badge{position:absolute;top:10px;inset-inline-start:10px;background:rgba(12,10,8,.82);color:#fff;font:800 .72rem/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;letter-spacing:.1em;padding:7px 9px;border-radius:8px}
+.hub-empty{flex:1 1 100%;margin:16px 0 0;padding:18px 20px;background:#fffdf9;border:1px solid rgba(23,19,15,.14);border-radius:14px}
+.hub-empty p{margin:0 0 10px;font-weight:600}
+.hub-reset{font:inherit;font-weight:700;background:#17130f;color:#fbf7f0;border:0;border-radius:999px;padding:10px 18px;cursor:pointer}
 .hub-card[hidden]{display:none!important}
 .hub-sub{margin-top:34px}
 @media(max-width:760px){.hub-filters{gap:8px 14px}.hub-filters .fcount{margin:0}}
@@ -129,30 +134,35 @@ if(document.readyState!=='loading')go();else document.addEventListener('DOMConte
 <button data-f="dest" data-v="crystal-mountain">Křišťálová hora</button>
 <button data-f="dest" data-v="gara-cave">Jeskyně Gara</button>
 <button data-f="dest" data-v="agabat-valley">Údolí Agabat</button>
-<button data-f="dest" data-v="hot-springs">Horké prameny</button>
+<button data-f="dest" data-v="springs">Prameny</button>
 </div>
-<p class="fcount" id="hubCount" data-tpl="{n} zájezdů">8 zájezdů</p>
+<p class="fcount" id="hubCount" data-many="{n} zájezdů" data-one="{n} zájezd">8 zájezdů</p>
+<div class="hub-empty" id="hubEmpty" hidden><p>Žádný zájezd tomuto výběru neodpovídá.</p><button type="button" class="hub-reset" id="hubReset">Zobrazit vše</button></div>
 </div>
 <div id="hubGrid"><div class="hub-grid">
-<a class="hub-card" data-days="2" data-dest="white-desert black-desert crystal-mountain agabat-valley" href="/cs/bila-poust-safari-2-dny/"><img width="1080" height="810" src="/img/mushroom-rock-sunset-pano.webp" alt="Safari poušť Egypt 2 dny: Bílá poušť z Káhiry" loading="lazy"><div class="b"><h3>Safari poušť Egypt 2 dny: Bílá poušť z Káhiry</h3><p>Safari poušť Egypt 2 dny / 1 noc z Káhiry: Bílá poušť výlet, oáza Baharija, nocleg pod hvězdami s beduínským průvodcem. Rezervace přes WhatsApp.</p></div></a>
-<a class="hub-card" data-days="3" data-dest="white-desert" href="/white-desert-explorer-3-days/"><img width="1080" height="810" src="/img/white-chalk-field-mounds.webp" alt="White Desert Explorer, 3 days" loading="lazy"><div class="b"><h3>White Desert Explorer, 3 days</h3><p><span class="hlang">v angličtině</span></p></div></a>
-<a class="hub-card" data-days="3" data-dest="white-desert bahariya" href="/white-desert-bahariya-adventure-3-days/"><img width="1080" height="810" src="/img/golden-sky-oasis-view.webp" alt="White Desert and Bahariya, 3 days" loading="lazy"><div class="b"><h3>White Desert and Bahariya, 3 days</h3><p><span class="hlang">v angličtině</span></p></div></a>
-<a class="hub-card" data-days="3" data-dest="white-desert gara-cave" href="/white-desert-safari-3-days-gara-cave/"><img width="1080" height="810" src="/img/p07-gara-cave.webp" alt="White Desert and Gara Cave, 3 days" loading="lazy"><div class="b"><h3>White Desert and Gara Cave, 3 days</h3><p><span class="hlang">v angličtině</span></p></div></a>
-<a class="hub-card" data-days="2" data-dest="white-desert" href="/nye/"><img width="1080" height="810" src="/img/camp-night-fire.webp" alt="New Year's Eve in the desert" loading="lazy"><div class="b"><h3>New Year's Eve in the desert</h3><p><span class="hlang">v angličtině</span></p></div></a>
-<a class="hub-card" data-days="2" data-dest="white-desert" href="/valentines/"><img width="1080" height="810" src="/img/couple-giant-mushroom-formation.webp" alt="Valentine's Day in the desert" loading="lazy"><div class="b"><h3>Valentine's Day in the desert</h3><p><span class="hlang">v angličtině</span></p></div></a>
-<a class="hub-card" data-days="2" data-dest="white-desert" href="/cs/vanoce-novy-rok-bila-poust/"><img width="1080" height="810" src="/img/camp-dusk-bluehour.webp" alt="Vánoce a Nový rok na Bílé poušti, Egypt" loading="lazy"><div class="b"><h3>Vánoce a Nový rok na Bílé poušti, Egypt</h3><p>Stravte Vánoce nebo Nový rok kempováním na Bílé poušti v Egyptě: 2 dny z Káhiry, táborák, křídové skály, hvězdná obloha.</p></div></a>
-<a class="hub-card" data-days="2" data-dest="white-desert" href="/orthodox-christmas/"><img width="1080" height="810" src="/img/camp-tents-starry-night.webp" alt="Orthodox Christmas, 7 January" loading="lazy"><div class="b"><h3>Orthodox Christmas, 7 January</h3><p><span class="hlang">v angličtině</span></p></div></a>
+<a class="hub-card" data-days="2" data-dest="white-desert black-desert crystal-mountain agabat-valley springs" href="/cs/bila-poust-safari-2-dny/"><span class="hub-thumb"><img width="1080" height="810" src="/img/mushroom-rock-sunset-pano.webp" alt="Safari poušť Egypt 2 dny: Bílá poušť z Káhiry" loading="lazy"></span><div class="b"><h3>Safari poušť Egypt 2 dny: Bílá poušť z Káhiry</h3><p>Safari poušť Egypt 2 dny / 1 noc z Káhiry: Bílá poušť výlet, oáza Baharija, nocleg pod hvězdami s beduínským průvodcem. Rezervace přes WhatsApp.</p></div></a>
+<a class="hub-card" data-days="3" data-dest="white-desert" href="/white-desert-explorer-3-days/"><span class="hub-thumb"><img width="1080" height="810" src="/img/white-chalk-field-mounds.webp" alt="White Desert Explorer, 3 days" loading="lazy"><span class="hlang-badge" aria-hidden="true">EN</span></span><div class="b"><h3>White Desert Explorer, 3 days</h3><p><span class="hlang">Tato stránka je jen v angličtině.</span></p></div></a>
+<a class="hub-card" data-days="3" data-dest="white-desert bahariya springs" href="/white-desert-bahariya-adventure-3-days/"><span class="hub-thumb"><img width="1080" height="810" src="/img/golden-sky-oasis-view.webp" alt="White Desert and Bahariya, 3 days" loading="lazy"><span class="hlang-badge" aria-hidden="true">EN</span></span><div class="b"><h3>White Desert and Bahariya, 3 days</h3><p><span class="hlang">Tato stránka je jen v angličtině.</span></p></div></a>
+<a class="hub-card" data-days="3" data-dest="white-desert gara-cave" href="/white-desert-safari-3-days-gara-cave/"><span class="hub-thumb"><img width="1080" height="810" src="/img/p07-gara-cave.webp" alt="White Desert and Gara Cave, 3 days" loading="lazy"><span class="hlang-badge" aria-hidden="true">EN</span></span><div class="b"><h3>White Desert and Gara Cave, 3 days</h3><p><span class="hlang">Tato stránka je jen v angličtině.</span></p></div></a>
+<a class="hub-card" data-days="2" data-dest="white-desert" href="/nye/"><span class="hub-thumb"><img width="1080" height="810" src="/img/camp-night-fire.webp" alt="New Year's Eve in the desert" loading="lazy"><span class="hlang-badge" aria-hidden="true">EN</span></span><div class="b"><h3>New Year's Eve in the desert</h3><p><span class="hlang">Tato stránka je jen v angličtině.</span></p></div></a>
+<a class="hub-card" data-days="2" data-dest="white-desert" href="/valentines/"><span class="hub-thumb"><img width="1080" height="810" src="/img/couple-giant-mushroom-formation.webp" alt="Valentine's Day in the desert" loading="lazy"><span class="hlang-badge" aria-hidden="true">EN</span></span><div class="b"><h3>Valentine's Day in the desert</h3><p><span class="hlang">Tato stránka je jen v angličtině.</span></p></div></a>
+<a class="hub-card" data-days="2" data-dest="white-desert" href="/cs/vanoce-novy-rok-bila-poust/"><span class="hub-thumb"><img width="1080" height="810" src="/img/camp-dusk-bluehour.webp" alt="Vánoce a Nový rok na Bílé poušti, Egypt" loading="lazy"></span><div class="b"><h3>Vánoce a Nový rok na Bílé poušti, Egypt</h3><p>Stravte Vánoce nebo Nový rok kempováním na Bílé poušti v Egyptě: 2 dny z Káhiry, táborák, křídové skály, hvězdná obloha.</p></div></a>
+<a class="hub-card" data-days="2" data-dest="white-desert" href="/orthodox-christmas/"><span class="hub-thumb"><img width="1080" height="810" src="/img/camp-tents-starry-night.webp" alt="Orthodox Christmas, 7 January" loading="lazy"><span class="hlang-badge" aria-hidden="true">EN</span></span><div class="b"><h3>Orthodox Christmas, 7 January</h3><p><span class="hlang">Tato stránka je jen v angličtině.</span></p></div></a>
 </div></div>
 <script>(function(){var b=document.querySelectorAll('.hub-filters button');
 if(!b.length)return;var c=[].slice.call(document.querySelectorAll('#hubGrid .hub-card'));
-var cnt=document.getElementById('hubCount');var f={days:'all',dest:'all'};
+var cnt=document.getElementById('hubCount'),empty=document.getElementById('hubEmpty'),rst=document.getElementById('hubReset');
+var f={days:'all',dest:'all'};
 function apply(){var n=0;c.forEach(function(el){var ok=true;
 if(f.days!=='all'&&el.getAttribute('data-days')!==f.days)ok=false;
 if(ok&&f.dest!=='all'&&(el.getAttribute('data-dest')||'').split(' ').indexOf(f.dest)<0)ok=false;
-el.hidden=!ok;if(ok)n++;});if(cnt)cnt.textContent=cnt.getAttribute('data-tpl').replace('{n}',n);}
-b.forEach(function(btn){btn.addEventListener('click',function(){
-var g=btn.getAttribute('data-f');f[g]=btn.getAttribute('data-v');
-b.forEach(function(x){if(x.getAttribute('data-f')===g)x.classList.toggle('on',x===btn)});apply();});});
+el.hidden=!ok;if(ok)n++;});
+if(cnt){var t=(n===1?cnt.getAttribute('data-one'):cnt.getAttribute('data-many'))||'';
+cnt.textContent=t.replace('{n}',n);}
+if(empty)empty.hidden=n>0;}
+function pick(g,v){f[g]=v;b.forEach(function(x){if(x.getAttribute('data-f')===g)x.classList.toggle('on',x.getAttribute('data-v')===v)});apply();}
+b.forEach(function(btn){btn.addEventListener('click',function(){pick(btn.getAttribute('data-f'),btn.getAttribute('data-v'));});});
+if(rst)rst.addEventListener('click',function(){pick('days','all');pick('dest','all');});
 apply();})();</script>
 <p class="hub-more"><a href="/cs/destination/">Místa</a> &middot; <a href="/cs/tour-types/">Typy cest</a></p>
 </div>

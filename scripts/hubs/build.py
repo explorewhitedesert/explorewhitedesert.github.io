@@ -187,7 +187,10 @@ def build_head(sh, lang, url, title, desc, jsonld, cluster=None):
 
 # ---------------------------------------------------------------- cards
 
-def card_html(lang, entry, kind, alt, price):
+DEST_KEYS = ['white-desert', 'bahariya', 'black-desert', 'crystal-mountain', 'gara-cave', 'agabat-valley', 'hot-springs']
+
+
+def card_html(lang, entry, kind, alt, price, L):
     if kind == 'tours':
         key, en_url, days, dest_keys, title, desc, img = entry
         days, dests = str(days), ' '.join(dest_keys)
@@ -208,12 +211,15 @@ def card_html(lang, entry, kind, alt, price):
     if dests:
         attrs += ' data-dest="%s"' % dests
     p = '<p class="hprice">%s</p>' % esc(price) if (price and lang == 'en' and key == 'safari-2') else ''
+    badge = ''
     if lang != 'en' and not amap.get(lang):
-        # the trip exists only in English: name it, say so, invent nothing
-        desc = '<span class="hlang">%s</span>' % esc(ENGLISH_NOTE[lang])
-    return ('<a class="hub-card"%s href="%s"><img width="1080" height="810" src="%s" alt="%s" loading="lazy">'
+        # the page exists only in English: say so on the card, not after the click
+        badge = '<span class="hlang-badge" aria-hidden="true">EN</span>'
+        desc = '<span class="hlang">%s</span>' % esc(L['en_only'])
+    return ('<a class="hub-card"%s href="%s"><span class="hub-thumb"><img width="1080" height="810" src="%s" '
+            'alt="%s" loading="lazy">%s</span>'
             '<div class="b"><h3>%s</h3><p>%s</p>%s</div></a>'
-            % (attrs, url, img, esc(title), esc(title), desc, p))
+            % (attrs, url, img, esc(title), badge, esc(title), desc, p))
 
 
 def grid(items):
@@ -235,7 +241,12 @@ FILTER_CSS = """<style id="hub-css">
 .hub-card h3{font-family:var(--serif,Georgia,serif);font-weight:500;font-size:1.02rem;line-height:1.28;margin:0;color:inherit}
 .hub-card p{margin:0;font-size:.92rem;line-height:1.45;color:#5b5245}
 .hub-card .hprice{margin-top:2px;font-weight:800;color:#b8501c}
-.hub-card .hlang{font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8a7f70}
+.hub-card .hlang{font-size:.82rem;font-weight:700;color:#8a7f70}
+.hub-thumb{position:relative;display:block}
+.hlang-badge{position:absolute;top:10px;inset-inline-start:10px;background:rgba(12,10,8,.82);color:#fff;font:800 .72rem/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;letter-spacing:.1em;padding:7px 9px;border-radius:8px}
+.hub-empty{flex:1 1 100%;margin:16px 0 0;padding:18px 20px;background:#fffdf9;border:1px solid rgba(23,19,15,.14);border-radius:14px}
+.hub-empty p{margin:0 0 10px;font-weight:600}
+.hub-reset{font:inherit;font-weight:700;background:#17130f;color:#fbf7f0;border:0;border-radius:999px;padding:10px 18px;cursor:pointer}
 .hub-card[hidden]{display:none!important}
 .hub-sub{margin-top:34px}
 @media(max-width:760px){.hub-filters{gap:8px 14px}.hub-filters .fcount{margin:0}}
@@ -244,14 +255,18 @@ FILTER_CSS = """<style id="hub-css">
 
 FILTER_JS = """<script>(function(){var b=document.querySelectorAll('.hub-filters button');
 if(!b.length)return;var c=[].slice.call(document.querySelectorAll('#hubGrid .hub-card'));
-var cnt=document.getElementById('hubCount');var f={days:'all',dest:'all'};
+var cnt=document.getElementById('hubCount'),empty=document.getElementById('hubEmpty'),rst=document.getElementById('hubReset');
+var f={days:'all',dest:'all'};
 function apply(){var n=0;c.forEach(function(el){var ok=true;
 if(f.days!=='all'&&el.getAttribute('data-days')!==f.days)ok=false;
 if(ok&&f.dest!=='all'&&(el.getAttribute('data-dest')||'').split(' ').indexOf(f.dest)<0)ok=false;
-el.hidden=!ok;if(ok)n++;});if(cnt)cnt.textContent=cnt.getAttribute('data-tpl').replace('{n}',n);}
-b.forEach(function(btn){btn.addEventListener('click',function(){
-var g=btn.getAttribute('data-f');f[g]=btn.getAttribute('data-v');
-b.forEach(function(x){if(x.getAttribute('data-f')===g)x.classList.toggle('on',x===btn)});apply();});});
+el.hidden=!ok;if(ok)n++;});
+if(cnt){var t=(n===1?cnt.getAttribute('data-one'):cnt.getAttribute('data-many'))||'';
+cnt.textContent=t.replace('{n}',n);}
+if(empty)empty.hidden=n>0;}
+function pick(g,v){f[g]=v;b.forEach(function(x){if(x.getAttribute('data-f')===g)x.classList.toggle('on',x.getAttribute('data-v')===v)});apply();}
+b.forEach(function(btn){btn.addEventListener('click',function(){pick(btn.getAttribute('data-f'),btn.getAttribute('data-v'));});});
+if(rst)rst.addEventListener('click',function(){pick('days','all');pick('dest','all');});
 apply();})();</script>"""
 
 
@@ -268,8 +283,12 @@ def filter_block(L, dests_labels, total):
     for key, label in dests_labels:
         out.append('<button data-f="dest" data-v="%s">%s</button>' % (key, esc(label)))
     out.append('</div>')
-    out.append('<p class="fcount" id="hubCount" data-tpl="%s">%s</p>' % (
-        esc(L.get('lbl_count', '{n} trips')), (L.get('lbl_count', '{n} trips')).replace('{n}', str(total))))
+    out.append('<p class="fcount" id="hubCount" data-many="%s" data-one="%s">%s</p>' % (
+        esc(L.get('lbl_count', '{n} trips')), esc(L.get('count_one', '{n} trip')),
+        (L.get('lbl_count', '{n} trips') if total != 1 else L.get('count_one', '{n} trip')).replace('{n}', str(total))))
+    out.append('<div class="hub-empty" id="hubEmpty" hidden><p>%s</p>'
+               '<button type="button" class="hub-reset" id="hubReset">%s</button></div>'
+               % (esc(L.get('no_match', 'No trips match this combination.')), esc(L.get('reset', 'Show all'))))
     out.append('</div>')
     return '\n'.join(out)
 
@@ -314,6 +333,11 @@ def langdata(lang):
     L['lbl_length'], L['lbl_dest'], L['lbl_count'], L['lbl_types'] = LBL[lang]
     L['dates_heading'] = msgs.DATES_HEADING[lang]
     L['wa_message'] = msgs.WA[lang]
+    L['no_match'] = msgs.NO_MATCH[lang]
+    L['reset'] = msgs.RESET[lang]
+    L['en_only'] = msgs.EN_ONLY[lang]
+    L['count_one'] = msgs.COUNT_ONE[lang]
+    L['springs'] = msgs.SPRINGS[lang]
     return L
 
 
@@ -361,23 +385,23 @@ def build_page(lang, kind, alt, prices):
     items = []
     body.append(FILTER_CSS)
     if kind == 'tours':
-        dl = [(k, L['dests'][i]) for i, k in enumerate(
-            ['white-desert', 'bahariya', 'black-desert', 'crystal-mountain', 'gara-cave', 'agabat-valley', 'hot-springs'])]
+        dl = [(k, L['dests'][i]) for i, k in enumerate(DEST_KEYS)]
+        dl[-1] = ('springs', L['springs'])
         body.append(filter_block(L, dl, len(cards.TRIPS)))
         for t in cards.TRIPS:
-            items.append(card_html(lang, t, 'tours', alt, prices.get(t[1], '')))
+            items.append(card_html(lang, t, 'tours', alt, prices.get(t[1], ''), L))
         body.append('<div id="hubGrid">' + grid(items) + '</div>')
         body.append(FILTER_JS)
     elif kind == 'destination':
         for d in cards.DESTS:
-            items.append(card_html(lang, d, 'destination', alt, ''))
+            items.append(card_html(lang, d, 'destination', alt, '', L))
         body.append(grid(items))
     else:
         for t in cards.TYPES:
-            items.append(card_html(lang, t, 'types', alt, ''))
+            items.append(card_html(lang, t, 'types', alt, '', L))
         body.append(grid(items))
         body.append('<h2 class="hub-sub">%s</h2>' % esc(L['dates_heading']))
-        body.append(grid([card_html(lang, d, 'types', alt, '') for d in cards.DATES]))
+        body.append(grid([card_html(lang, d, 'types', alt, '', L) for d in cards.DATES]))
 
     more = []
     if kind != 'destination':

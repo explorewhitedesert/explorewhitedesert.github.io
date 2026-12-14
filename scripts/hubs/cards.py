@@ -29,7 +29,7 @@ ORDER = ['en', 'de', 'fr', 'es', 'it', 'pt', 'nl', 'ar', 'ru', 'pl', 'sv', 'da',
 # key: (english page path, days, destination keys, english card title, english card text, image)
 TRIPS = [
     ('safari-2', '/white-desert-safari-2-days/', 2,
-     ['white-desert', 'black-desert', 'crystal-mountain', 'agabat-valley'],
+     ['white-desert', 'black-desert', 'crystal-mountain', 'agabat-valley', 'springs'],
      'White Desert Safari, 2 days',
      'The core trip: the Black Desert, Crystal Mountain, the Agabat Valley, and a night in the white chalk field.',
      '/img/mushroom-rock-sunset-pano.webp'),
@@ -39,7 +39,7 @@ TRIPS = [
      'Adds a second night in the desert and a whole day among the formations.',
      '/img/white-chalk-field-mounds.webp'),
     ('bahariya-3', '/white-desert-bahariya-adventure-3-days/', 3,
-     ['white-desert', 'bahariya'],
+     ['white-desert', 'bahariya', 'springs'],
      'White Desert and Bahariya, 3 days',
      'Adds the oasis on the way home: palm grove, old oasis, salt lake and English Mountain.',
      '/img/golden-sky-oasis-view.webp'),

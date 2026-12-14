@@ -76,19 +76,24 @@ if(document.readyState!=='loading')go();else document.addEventListener('DOMConte
 .hub-card h3{font-family:var(--serif,Georgia,serif);font-weight:500;font-size:1.02rem;line-height:1.28;margin:0;color:inherit}
 .hub-card p{margin:0;font-size:.92rem;line-height:1.45;color:#5b5245}
 .hub-card .hprice{margin-top:2px;font-weight:800;color:#b8501c}
-.hub-card .hlang{font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8a7f70}
+.hub-card .hlang{font-size:.82rem;font-weight:700;color:#8a7f70}
+.hub-thumb{position:relative;display:block}
+.hlang-badge{position:absolute;top:10px;inset-inline-start:10px;background:rgba(12,10,8,.82);color:#fff;font:800 .72rem/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;letter-spacing:.1em;padding:7px 9px;border-radius:8px}
+.hub-empty{flex:1 1 100%;margin:16px 0 0;padding:18px 20px;background:#fffdf9;border:1px solid rgba(23,19,15,.14);border-radius:14px}
+.hub-empty p{margin:0 0 10px;font-weight:600}
+.hub-reset{font:inherit;font-weight:700;background:#17130f;color:#fbf7f0;border:0;border-radius:999px;padding:10px 18px;cursor:pointer}
 .hub-card[hidden]{display:none!important}
 .hub-sub{margin-top:34px}
 @media(max-width:760px){.hub-filters{gap:8px 14px}.hub-filters .fcount{margin:0}}
 </style>
 <div class="hub-grid">
-<a class="hub-card" href="/white-desert/"><img width="1080" height="810" src="/img/chalk-vista.webp" alt="The White Desert" loading="lazy"><div class="b"><h3>The White Desert</h3><p><span class="hlang">en inglés</span></p></div></a>
-<a class="hub-card" href="/bahariya-oasis-tour/"><img width="1080" height="810" src="/img/guest-two-palms-oasis.webp" alt="Bahariya Oasis" loading="lazy"><div class="b"><h3>Bahariya Oasis</h3><p><span class="hlang">en inglés</span></p></div></a>
-<a class="hub-card" href="/black-desert/"><img width="1080" height="810" src="/img/black-desert-volcano-wide.webp" alt="The Black Desert" loading="lazy"><div class="b"><h3>The Black Desert</h3><p><span class="hlang">en inglés</span></p></div></a>
-<a class="hub-card" href="/es/montana-de-cristal/"><img width="1080" height="810" src="/img/cold-spring.webp" alt="Montaña de Cristal Egipto: la colina de cuarzo del desierto" loading="lazy"><div class="b"><h3>Montaña de Cristal Egipto: la colina de cuarzo del desierto</h3><p>La Montaña de Cristal en Egipto: una colina de cuarzo junto a la pista entre Bahariya y el Desierto Blanco, a 10 km de Bawiti. Qué es, qué se ve y dónde encaja...</p></div></a>
-<a class="hub-card" href="/gara-cave/"><img width="1080" height="810" src="/img/prog-gara-cave.webp" alt="The Gara Cave" loading="lazy"><div class="b"><h3>The Gara Cave</h3><p><span class="hlang">en inglés</span></p></div></a>
-<a class="hub-card" href="/agabat-valley/"><img width="1080" height="810" src="/img/agabat-valley-panorama-tiny-people.webp" alt="The Agabat Valley" loading="lazy"><div class="b"><h3>The Agabat Valley</h3><p><span class="hlang">en inglés</span></p></div></a>
-<a class="hub-card" href="/hot-springs/"><img width="1080" height="810" src="/img/k26-hot-spring-guests.webp" alt="Hot springs" loading="lazy"><div class="b"><h3>Hot springs</h3><p><span class="hlang">en inglés</span></p></div></a>
+<a class="hub-card" href="/white-desert/"><span class="hub-thumb"><img width="1080" height="810" src="/img/chalk-vista.webp" alt="The White Desert" loading="lazy"><span class="hlang-badge" aria-hidden="true">EN</span></span><div class="b"><h3>The White Desert</h3><p><span class="hlang">Esta página solo está en inglés.</span></p></div></a>
+<a class="hub-card" href="/bahariya-oasis-tour/"><span class="hub-thumb"><img width="1080" height="810" src="/img/guest-two-palms-oasis.webp" alt="Bahariya Oasis" loading="lazy"><span class="hlang-badge" aria-hidden="true">EN</span></span><div class="b"><h3>Bahariya Oasis</h3><p><span class="hlang">Esta página solo está en inglés.</span></p></div></a>
+<a class="hub-card" href="/black-desert/"><span class="hub-thumb"><img width="1080" height="810" src="/img/black-desert-volcano-wide.webp" alt="The Black Desert" loading="lazy"><span class="hlang-badge" aria-hidden="true">EN</span></span><div class="b"><h3>The Black Desert</h3><p><span class="hlang">Esta página solo está en inglés.</span></p></div></a>
+<a class="hub-card" href="/es/montana-de-cristal/"><span class="hub-thumb"><img width="1080" height="810" src="/img/cold-spring.webp" alt="Montaña de Cristal Egipto: la colina de cuarzo del desierto" loading="lazy"></span><div class="b"><h3>Montaña de Cristal Egipto: la colina de cuarzo del desierto</h3><p>La Montaña de Cristal en Egipto: una colina de cuarzo junto a la pista entre Bahariya y el Desierto Blanco, a 10 km de Bawiti. Qué es, qué se ve y dónde encaja...</p></div></a>
+<a class="hub-card" href="/gara-cave/"><span class="hub-thumb"><img width="1080" height="810" src="/img/prog-gara-cave.webp" alt="The Gara Cave" loading="lazy"><span class="hlang-badge" aria-hidden="true">EN</span></span><div class="b"><h3>The Gara Cave</h3><p><span class="hlang">Esta página solo está en inglés.</span></p></div></a>
+<a class="hub-card" href="/agabat-valley/"><span class="hub-thumb"><img width="1080" height="810" src="/img/agabat-valley-panorama-tiny-people.webp" alt="The Agabat Valley" loading="lazy"><span class="hlang-badge" aria-hidden="true">EN</span></span><div class="b"><h3>The Agabat Valley</h3><p><span class="hlang">Esta página solo está en inglés.</span></p></div></a>
+<a class="hub-card" href="/hot-springs/"><span class="hub-thumb"><img width="1080" height="810" src="/img/k26-hot-spring-guests.webp" alt="Hot springs" loading="lazy"><span class="hlang-badge" aria-hidden="true">EN</span></span><div class="b"><h3>Hot springs</h3><p><span class="hlang">Esta página solo está en inglés.</span></p></div></a>
 </div>
 <p class="hub-more"><a href="/es/tours/">Viajes</a></p>
 </div>

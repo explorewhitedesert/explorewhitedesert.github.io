@@ -97,25 +97,30 @@ if(document.readyState!=='loading')go();else document.addEventListener('DOMConte
 .hub-card h3{font-family:var(--serif,Georgia,serif);font-weight:500;font-size:1.02rem;line-height:1.28;margin:0;color:inherit}
 .hub-card p{margin:0;font-size:.92rem;line-height:1.45;color:#5b5245}
 .hub-card .hprice{margin-top:2px;font-weight:800;color:#b8501c}
-.hub-card .hlang{font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8a7f70}
+.hub-card .hlang{font-size:.82rem;font-weight:700;color:#8a7f70}
+.hub-thumb{position:relative;display:block}
+.hlang-badge{position:absolute;top:10px;inset-inline-start:10px;background:rgba(12,10,8,.82);color:#fff;font:800 .72rem/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;letter-spacing:.1em;padding:7px 9px;border-radius:8px}
+.hub-empty{flex:1 1 100%;margin:16px 0 0;padding:18px 20px;background:#fffdf9;border:1px solid rgba(23,19,15,.14);border-radius:14px}
+.hub-empty p{margin:0 0 10px;font-weight:600}
+.hub-reset{font:inherit;font-weight:700;background:#17130f;color:#fbf7f0;border:0;border-radius:999px;padding:10px 18px;cursor:pointer}
 .hub-card[hidden]{display:none!important}
 .hub-sub{margin-top:34px}
 @media(max-width:760px){.hub-filters{gap:8px 14px}.hub-filters .fcount{margin:0}}
 </style>
 <div class="hub-grid">
-<a class="hub-card" href="/white-desert-honeymoon/"><img width="1080" height="810" src="/img/couple-giant-mushroom-formation.webp" alt="Honeymoon" loading="lazy"><div class="b"><h3>Honeymoon</h3><p><span class="hlang">英語ページ</span></p></div></a>
-<a class="hub-card" href="/white-desert-photography-tour/"><img width="1080" height="810" src="/img/k28-photographer-chalk-rock.webp" alt="Photography" loading="lazy"><div class="b"><h3>Photography</h3><p><span class="hlang">英語ページ</span></p></div></a>
-<a class="hub-card" href="/white-desert-stargazing/"><img width="1080" height="810" src="/img/milky-way-rock-stargazer.webp" alt="Stargazing" loading="lazy"><div class="b"><h3>Stargazing</h3><p><span class="hlang">英語ページ</span></p></div></a>
-<a class="hub-card" href="/guides/white-desert-family-trip-cairo/"><img width="1080" height="810" src="/img/sandboarding-couple-dunes.webp" alt="Family trip" loading="lazy"><div class="b"><h3>Family trip</h3><p><span class="hlang">英語ページ</span></p></div></a>
-<a class="hub-card" href="/white-desert-private-tour/"><img width="1080" height="810" src="/img/jeep-white-desert.webp" alt="Private tour" loading="lazy"><div class="b"><h3>Private tour</h3><p><span class="hlang">英語ページ</span></p></div></a>
-<a class="hub-card" href="/ja/hakusabaku-safari-2nichi/"><img width="1080" height="810" src="/img/white-formations-field-hero.webp" alt="エジプト ホワイトデザート 白砂漠サファリ1泊2日｜カイロ発の詳しい行程 - Explore White Desert" loading="lazy"><div class="b"><h3>エジプト ホワイトデザート 白砂漠サファリ1泊2日｜カイロ発の詳しい行程 - Explore White Desert</h3><p>カイロ発・1泊2日の白砂漠サファリの詳しい行程。黒砂漠、冷たい泉、クリスタルマウンテン、アガバット渓谷、星空の下のキャンプ、マッシュルームロック、サンドボードまで。</p></div></a>
+<a class="hub-card" href="/white-desert-honeymoon/"><span class="hub-thumb"><img width="1080" height="810" src="/img/couple-giant-mushroom-formation.webp" alt="Honeymoon" loading="lazy"><span class="hlang-badge" aria-hidden="true">EN</span></span><div class="b"><h3>Honeymoon</h3><p><span class="hlang">このページは英語のみです。</span></p></div></a>
+<a class="hub-card" href="/white-desert-photography-tour/"><span class="hub-thumb"><img width="1080" height="810" src="/img/k28-photographer-chalk-rock.webp" alt="Photography" loading="lazy"><span class="hlang-badge" aria-hidden="true">EN</span></span><div class="b"><h3>Photography</h3><p><span class="hlang">このページは英語のみです。</span></p></div></a>
+<a class="hub-card" href="/white-desert-stargazing/"><span class="hub-thumb"><img width="1080" height="810" src="/img/milky-way-rock-stargazer.webp" alt="Stargazing" loading="lazy"><span class="hlang-badge" aria-hidden="true">EN</span></span><div class="b"><h3>Stargazing</h3><p><span class="hlang">このページは英語のみです。</span></p></div></a>
+<a class="hub-card" href="/guides/white-desert-family-trip-cairo/"><span class="hub-thumb"><img width="1080" height="810" src="/img/sandboarding-couple-dunes.webp" alt="Family trip" loading="lazy"><span class="hlang-badge" aria-hidden="true">EN</span></span><div class="b"><h3>Family trip</h3><p><span class="hlang">このページは英語のみです。</span></p></div></a>
+<a class="hub-card" href="/white-desert-private-tour/"><span class="hub-thumb"><img width="1080" height="810" src="/img/jeep-white-desert.webp" alt="Private tour" loading="lazy"><span class="hlang-badge" aria-hidden="true">EN</span></span><div class="b"><h3>Private tour</h3><p><span class="hlang">このページは英語のみです。</span></p></div></a>
+<a class="hub-card" href="/ja/hakusabaku-safari-2nichi/"><span class="hub-thumb"><img width="1080" height="810" src="/img/white-formations-field-hero.webp" alt="エジプト ホワイトデザート 白砂漠サファリ1泊2日｜カイロ発の詳しい行程 - Explore White Desert" loading="lazy"></span><div class="b"><h3>エジプト ホワイトデザート 白砂漠サファリ1泊2日｜カイロ発の詳しい行程 - Explore White Desert</h3><p>カイロ発・1泊2日の白砂漠サファリの詳しい行程。黒砂漠、冷たい泉、クリスタルマウンテン、アガバット渓谷、星空の下のキャンプ、マッシュルームロック、サンドボードまで。</p></div></a>
 </div>
 <h2 class="hub-sub">記念日の旅</h2>
 <div class="hub-grid">
-<a class="hub-card" href="/ja/nye/"><img width="1080" height="810" src="/img/camp-night-fire.webp" alt="ホワイト砂漠（ホワイトデザート・白砂漠）で迎える年末年始 2026 | 星空の下で2027年へ" loading="lazy"><div class="b"><h3>ホワイト砂漠（ホワイトデザート・白砂漠）で迎える年末年始 2026 | 星空の下で2027年へ</h3><p>2026年12月31日:エジプトのホワイト砂漠でベドウィンの焚き火を囲んで新年をカウントダウン。カイロ発2日間サファリ。料金と日程はWhatsAppで。</p></div></a>
-<a class="hub-card" href="/ja/valentines/"><img width="1080" height="810" src="/img/couple-giant-mushroom-formation.webp" alt="ホワイト砂漠（ホワイトデザート・白砂漠）で過ごすバレンタイン 2027 | カイロ発、二人だけの一夜" loading="lazy"><div class="b"><h3>ホワイト砂漠（ホワイトデザート・白砂漠）で過ごすバレンタイン 2027 | カイロ発、二人だけの一夜</h3><p>2027年2月14日:混んだレストランの代わりに、エジプトのホワイト砂漠でプライベートな焚き火を。カイロ発カップル向け2日間サファリ。料金と日程はWhatsAppで。</p></div></a>
-<a class="hub-card" href="/ja/kurisumasu-shinnen-hakusabaku/"><img width="1080" height="810" src="/img/camp-dusk-bluehour.webp" alt="白砂漠（ホワイトデザート）のクリスマスと年越し｜カイロ発1泊2日キャンプ - Explore White Desert" loading="lazy"><div class="b"><h3>白砂漠（ホワイトデザート）のクリスマスと年越し｜カイロ発1泊2日キャンプ - Explore White Desert</h3><p>白砂漠でクリスマスと年越しを。カイロ発1泊2日のキャンプツアー、焚き火を囲む夜、満天の星、白い岩のあいだから昇る日の出。日程はご希望で、お支払いは旅行のあとです。</p></div></a>
-<a class="hub-card" href="/orthodox-christmas/"><img width="1080" height="810" src="/img/camp-tents-starry-night.webp" alt="Orthodox Christmas" loading="lazy"><div class="b"><h3>Orthodox Christmas</h3><p><span class="hlang">英語ページ</span></p></div></a>
+<a class="hub-card" href="/ja/nye/"><span class="hub-thumb"><img width="1080" height="810" src="/img/camp-night-fire.webp" alt="ホワイト砂漠（ホワイトデザート・白砂漠）で迎える年末年始 2026 | 星空の下で2027年へ" loading="lazy"></span><div class="b"><h3>ホワイト砂漠（ホワイトデザート・白砂漠）で迎える年末年始 2026 | 星空の下で2027年へ</h3><p>2026年12月31日:エジプトのホワイト砂漠でベドウィンの焚き火を囲んで新年をカウントダウン。カイロ発2日間サファリ。料金と日程はWhatsAppで。</p></div></a>
+<a class="hub-card" href="/ja/valentines/"><span class="hub-thumb"><img width="1080" height="810" src="/img/couple-giant-mushroom-formation.webp" alt="ホワイト砂漠（ホワイトデザート・白砂漠）で過ごすバレンタイン 2027 | カイロ発、二人だけの一夜" loading="lazy"></span><div class="b"><h3>ホワイト砂漠（ホワイトデザート・白砂漠）で過ごすバレンタイン 2027 | カイロ発、二人だけの一夜</h3><p>2027年2月14日:混んだレストランの代わりに、エジプトのホワイト砂漠でプライベートな焚き火を。カイロ発カップル向け2日間サファリ。料金と日程はWhatsAppで。</p></div></a>
+<a class="hub-card" href="/ja/kurisumasu-shinnen-hakusabaku/"><span class="hub-thumb"><img width="1080" height="810" src="/img/camp-dusk-bluehour.webp" alt="白砂漠（ホワイトデザート）のクリスマスと年越し｜カイロ発1泊2日キャンプ - Explore White Desert" loading="lazy"></span><div class="b"><h3>白砂漠（ホワイトデザート）のクリスマスと年越し｜カイロ発1泊2日キャンプ - Explore White Desert</h3><p>白砂漠でクリスマスと年越しを。カイロ発1泊2日のキャンプツアー、焚き火を囲む夜、満天の星、白い岩のあいだから昇る日の出。日程はご希望で、お支払いは旅行のあとです。</p></div></a>
+<a class="hub-card" href="/orthodox-christmas/"><span class="hub-thumb"><img width="1080" height="810" src="/img/camp-tents-starry-night.webp" alt="Orthodox Christmas" loading="lazy"><span class="hlang-badge" aria-hidden="true">EN</span></span><div class="b"><h3>Orthodox Christmas</h3><p><span class="hlang">このページは英語のみです。</span></p></div></a>
 </div>
 <p class="hub-more"><a href="/ja/destination/">目的地</a> &middot; <a href="/ja/tours/">ツアー</a></p>
 </div>

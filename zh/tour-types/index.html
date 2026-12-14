@@ -323,25 +323,30 @@ if(document.readyState!=='loading')go();else document.addEventListener('DOMConte
 .hub-card h3{font-family:var(--serif,Georgia,serif);font-weight:500;font-size:1.02rem;line-height:1.28;margin:0;color:inherit}
 .hub-card p{margin:0;font-size:.92rem;line-height:1.45;color:#5b5245}
 .hub-card .hprice{margin-top:2px;font-weight:800;color:#b8501c}
-.hub-card .hlang{font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8a7f70}
+.hub-card .hlang{font-size:.82rem;font-weight:700;color:#8a7f70}
+.hub-thumb{position:relative;display:block}
+.hlang-badge{position:absolute;top:10px;inset-inline-start:10px;background:rgba(12,10,8,.82);color:#fff;font:800 .72rem/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;letter-spacing:.1em;padding:7px 9px;border-radius:8px}
+.hub-empty{flex:1 1 100%;margin:16px 0 0;padding:18px 20px;background:#fffdf9;border:1px solid rgba(23,19,15,.14);border-radius:14px}
+.hub-empty p{margin:0 0 10px;font-weight:600}
+.hub-reset{font:inherit;font-weight:700;background:#17130f;color:#fbf7f0;border:0;border-radius:999px;padding:10px 18px;cursor:pointer}
 .hub-card[hidden]{display:none!important}
 .hub-sub{margin-top:34px}
 @media(max-width:760px){.hub-filters{gap:8px 14px}.hub-filters .fcount{margin:0}}
 </style>
 <div class="hub-grid">
-<a class="hub-card" href="/white-desert-honeymoon/"><img width="1080" height="810" src="/img/couple-giant-mushroom-formation.webp" alt="Honeymoon" loading="lazy"><div class="b"><h3>Honeymoon</h3><p><span class="hlang">英文页面</span></p></div></a>
-<a class="hub-card" href="/white-desert-photography-tour/"><img width="1080" height="810" src="/img/k28-photographer-chalk-rock.webp" alt="Photography" loading="lazy"><div class="b"><h3>Photography</h3><p><span class="hlang">英文页面</span></p></div></a>
-<a class="hub-card" href="/white-desert-stargazing/"><img width="1080" height="810" src="/img/milky-way-rock-stargazer.webp" alt="Stargazing" loading="lazy"><div class="b"><h3>Stargazing</h3><p><span class="hlang">英文页面</span></p></div></a>
-<a class="hub-card" href="/guides/white-desert-family-trip-cairo/"><img width="1080" height="810" src="/img/sandboarding-couple-dunes.webp" alt="Family trip" loading="lazy"><div class="b"><h3>Family trip</h3><p><span class="hlang">英文页面</span></p></div></a>
-<a class="hub-card" href="/white-desert-private-tour/"><img width="1080" height="810" src="/img/jeep-white-desert.webp" alt="Private tour" loading="lazy"><div class="b"><h3>Private tour</h3><p><span class="hlang">英文页面</span></p></div></a>
-<a class="hub-card" href="/zh/baishamo-2tian-safari/"><img width="1080" height="810" src="/img/white-formations-field-hero.webp" alt="白色沙漠2天1夜行程 | 开罗出发 - Explore White Desert" loading="lazy"><div class="b"><h3>白色沙漠2天1夜行程 | 开罗出发 - Explore White Desert</h3><p>开罗出发的白色沙漠2天1夜行程：逐小时安排、包含项目、沙漠营地、黑沙漠、水晶山和阿加巴特山谷。日期由您决定，行程结束后再付款。</p></div></a>
+<a class="hub-card" href="/white-desert-honeymoon/"><span class="hub-thumb"><img width="1080" height="810" src="/img/couple-giant-mushroom-formation.webp" alt="Honeymoon" loading="lazy"><span class="hlang-badge" aria-hidden="true">EN</span></span><div class="b"><h3>Honeymoon</h3><p><span class="hlang">本页面仅有英文。</span></p></div></a>
+<a class="hub-card" href="/white-desert-photography-tour/"><span class="hub-thumb"><img width="1080" height="810" src="/img/k28-photographer-chalk-rock.webp" alt="Photography" loading="lazy"><span class="hlang-badge" aria-hidden="true">EN</span></span><div class="b"><h3>Photography</h3><p><span class="hlang">本页面仅有英文。</span></p></div></a>
+<a class="hub-card" href="/white-desert-stargazing/"><span class="hub-thumb"><img width="1080" height="810" src="/img/milky-way-rock-stargazer.webp" alt="Stargazing" loading="lazy"><span class="hlang-badge" aria-hidden="true">EN</span></span><div class="b"><h3>Stargazing</h3><p><span class="hlang">本页面仅有英文。</span></p></div></a>
+<a class="hub-card" href="/guides/white-desert-family-trip-cairo/"><span class="hub-thumb"><img width="1080" height="810" src="/img/sandboarding-couple-dunes.webp" alt="Family trip" loading="lazy"><span class="hlang-badge" aria-hidden="true">EN</span></span><div class="b"><h3>Family trip</h3><p><span class="hlang">本页面仅有英文。</span></p></div></a>
+<a class="hub-card" href="/white-desert-private-tour/"><span class="hub-thumb"><img width="1080" height="810" src="/img/jeep-white-desert.webp" alt="Private tour" loading="lazy"><span class="hlang-badge" aria-hidden="true">EN</span></span><div class="b"><h3>Private tour</h3><p><span class="hlang">本页面仅有英文。</span></p></div></a>
+<a class="hub-card" href="/zh/baishamo-2tian-safari/"><span class="hub-thumb"><img width="1080" height="810" src="/img/white-formations-field-hero.webp" alt="白色沙漠2天1夜行程 | 开罗出发 - Explore White Desert" loading="lazy"></span><div class="b"><h3>白色沙漠2天1夜行程 | 开罗出发 - Explore White Desert</h3><p>开罗出发的白色沙漠2天1夜行程：逐小时安排、包含项目、沙漠营地、黑沙漠、水晶山和阿加巴特山谷。日期由您决定，行程结束后再付款。</p></div></a>
 </div>
 <h2 class="hub-sub">重要的日子</h2>
 <div class="hub-grid">
-<a class="hub-card" href="/nye/"><img width="1080" height="810" src="/img/camp-night-fire.webp" alt="New Year's Eve" loading="lazy"><div class="b"><h3>New Year's Eve</h3><p><span class="hlang">英文页面</span></p></div></a>
-<a class="hub-card" href="/valentines/"><img width="1080" height="810" src="/img/couple-giant-mushroom-formation.webp" alt="Valentine's Day" loading="lazy"><div class="b"><h3>Valentine's Day</h3><p><span class="hlang">英文页面</span></p></div></a>
-<a class="hub-card" href="/christmas-new-year-white-desert/"><img width="1080" height="810" src="/img/camp-dusk-bluehour.webp" alt="Christmas" loading="lazy"><div class="b"><h3>Christmas</h3><p><span class="hlang">英文页面</span></p></div></a>
-<a class="hub-card" href="/orthodox-christmas/"><img width="1080" height="810" src="/img/camp-tents-starry-night.webp" alt="Orthodox Christmas" loading="lazy"><div class="b"><h3>Orthodox Christmas</h3><p><span class="hlang">英文页面</span></p></div></a>
+<a class="hub-card" href="/nye/"><span class="hub-thumb"><img width="1080" height="810" src="/img/camp-night-fire.webp" alt="New Year's Eve" loading="lazy"><span class="hlang-badge" aria-hidden="true">EN</span></span><div class="b"><h3>New Year's Eve</h3><p><span class="hlang">本页面仅有英文。</span></p></div></a>
+<a class="hub-card" href="/valentines/"><span class="hub-thumb"><img width="1080" height="810" src="/img/couple-giant-mushroom-formation.webp" alt="Valentine's Day" loading="lazy"><span class="hlang-badge" aria-hidden="true">EN</span></span><div class="b"><h3>Valentine's Day</h3><p><span class="hlang">本页面仅有英文。</span></p></div></a>
+<a class="hub-card" href="/christmas-new-year-white-desert/"><span class="hub-thumb"><img width="1080" height="810" src="/img/camp-dusk-bluehour.webp" alt="Christmas" loading="lazy"><span class="hlang-badge" aria-hidden="true">EN</span></span><div class="b"><h3>Christmas</h3><p><span class="hlang">本页面仅有英文。</span></p></div></a>
+<a class="hub-card" href="/orthodox-christmas/"><span class="hub-thumb"><img width="1080" height="810" src="/img/camp-tents-starry-night.webp" alt="Orthodox Christmas" loading="lazy"><span class="hlang-badge" aria-hidden="true">EN</span></span><div class="b"><h3>Orthodox Christmas</h3><p><span class="hlang">本页面仅有英文。</span></p></div></a>
 </div>
 <p class="hub-more"><a href="/zh/destination/">目的地</a> &middot; <a href="/zh/tours/">行程</a></p>
 </div>

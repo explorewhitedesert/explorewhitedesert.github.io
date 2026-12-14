@@ -31,3 +31,45 @@ WA = {
  'ko': '안녕하세요! explorewhitedesert.com의 "%s" 페이지를 읽었고 날짜와 가격을 문의하고 싶습니다.',
  'zh': '您好！我看了 explorewhitedesert.com 上的“%s”页面，想询问日期和价格。',
 }
+
+NO_MATCH = {
+ 'en': 'No trips match this combination.', 'de': 'Keine Reise passt zu dieser Kombination.',
+ 'fr': 'Aucun voyage ne correspond à cette combinaison.', 'es': 'Ningún viaje coincide con esta combinación.',
+ 'it': 'Nessun viaggio corrisponde a questa combinazione.', 'pt': 'Nenhuma viagem corresponde a esta combinação.',
+ 'nl': 'Geen reis past bij deze combinatie.', 'ar': 'لا توجد رحلة تطابق هذا الاختيار.',
+ 'ru': 'Нет поездок с таким набором.', 'pl': 'Żaden wyjazd nie pasuje do tego wyboru.',
+ 'sv': 'Ingen resa matchar det här urvalet.', 'da': 'Ingen tur passer til dette valg.',
+ 'cs': 'Žádný zájezd tomuto výběru neodpovídá.', 'tr': 'Bu seçime uyan tur yok.',
+ 'ja': 'この条件に合うツアーはありません。', 'ko': '이 조건에 맞는 투어가 없습니다.', 'zh': '没有符合这个条件的行程。',
+}
+
+RESET = {
+ 'en': 'Show all', 'de': 'Alle zeigen', 'fr': 'Tout afficher', 'es': 'Ver todos', 'it': 'Mostra tutti',
+ 'pt': 'Ver todas', 'nl': 'Alles tonen', 'ar': 'اعرض الكل', 'ru': 'Показать все', 'pl': 'Pokaż wszystkie',
+ 'sv': 'Visa alla', 'da': 'Vis alle', 'cs': 'Zobrazit vše', 'tr': 'Tümünü göster', 'ja': 'すべて表示',
+ 'ko': '전체 보기', 'zh': '显示全部',
+}
+
+EN_ONLY = {
+ 'en': 'This page is in English only.', 'de': 'Diese Seite gibt es nur auf Englisch.',
+ 'fr': "Cette page est uniquement en anglais.", 'es': 'Esta página solo está en inglés.',
+ 'it': 'Questa pagina è solo in inglese.', 'pt': 'Esta página está apenas em inglês.',
+ 'nl': 'Deze pagina is alleen in het Engels.', 'ar': 'هذه الصفحة بالإنجليزية فقط.',
+ 'ru': 'Эта страница только на английском.', 'pl': 'Ta strona jest tylko po angielsku.',
+ 'sv': 'Den här sidan finns bara på engelska.', 'da': 'Denne side findes kun på engelsk.',
+ 'cs': 'Tato stránka je jen v angličtině.', 'tr': 'Bu sayfa yalnızca İngilizce.',
+ 'ja': 'このページは英語のみです。', 'ko': '이 페이지는 영어로만 제공됩니다.', 'zh': '本页面仅有英文。',
+}
+
+COUNT_ONE = {
+ 'en': '{n} trip', 'de': '{n} Reise', 'fr': '{n} voyage', 'es': '{n} viaje', 'it': '{n} viaggio',
+ 'pt': '{n} viagem', 'nl': '{n} reis', 'ar': 'رحلة واحدة', 'ru': '{n} поездка', 'pl': '{n} wyjazd',
+ 'sv': '{n} resa', 'da': '{n} tur', 'cs': '{n} zájezd', 'tr': '{n} tur', 'ja': '{n}件のツアー',
+ 'ko': '투어 {n}개', 'zh': '{n} 条行程',
+}
+
+SPRINGS = {
+ 'en': 'Springs', 'de': 'Quellen', 'fr': 'Sources', 'es': 'Manantiales', 'it': 'Sorgenti',
+ 'pt': 'Fontes', 'nl': 'Bronnen', 'ar': 'العيون', 'ru': 'Источники', 'pl': 'Źródła', 'sv': 'Källor',
+ 'da': 'Kilder', 'cs': 'Prameny', 'tr': 'Kaynaklar', 'ja': '泉', 'ko': '샘', 'zh': '泉水',
+}

@@ -76,7 +76,12 @@ if(document.readyState!=='loading')go();else document.addEventListener('DOMConte
 .hub-card h3{font-family:var(--serif,Georgia,serif);font-weight:500;font-size:1.02rem;line-height:1.28;margin:0;color:inherit}
 .hub-card p{margin:0;font-size:.92rem;line-height:1.45;color:#5b5245}
 .hub-card .hprice{margin-top:2px;font-weight:800;color:#b8501c}
-.hub-card .hlang{font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8a7f70}
+.hub-card .hlang{font-size:.82rem;font-weight:700;color:#8a7f70}
+.hub-thumb{position:relative;display:block}
+.hlang-badge{position:absolute;top:10px;inset-inline-start:10px;background:rgba(12,10,8,.82);color:#fff;font:800 .72rem/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;letter-spacing:.1em;padding:7px 9px;border-radius:8px}
+.hub-empty{flex:1 1 100%;margin:16px 0 0;padding:18px 20px;background:#fffdf9;border:1px solid rgba(23,19,15,.14);border-radius:14px}
+.hub-empty p{margin:0 0 10px;font-weight:600}
+.hub-reset{font:inherit;font-weight:700;background:#17130f;color:#fbf7f0;border:0;border-radius:999px;padding:10px 18px;cursor:pointer}
 .hub-card[hidden]{display:none!important}
 .hub-sub{margin-top:34px}
 @media(max-width:760px){.hub-filters{gap:8px 14px}.hub-filters .fcount{margin:0}}
@@ -95,30 +100,35 @@ if(document.readyState!=='loading')go();else document.addEventListener('DOMConte
 <button data-f="dest" data-v="crystal-mountain">Montagna di Cristallo</button>
 <button data-f="dest" data-v="gara-cave">Grotta di Gara</button>
 <button data-f="dest" data-v="agabat-valley">Valle di Agabat</button>
-<button data-f="dest" data-v="hot-springs">Sorgenti calde</button>
+<button data-f="dest" data-v="springs">Sorgenti</button>
 </div>
-<p class="fcount" id="hubCount" data-tpl="{n} viaggi">8 viaggi</p>
+<p class="fcount" id="hubCount" data-many="{n} viaggi" data-one="{n} viaggio">8 viaggi</p>
+<div class="hub-empty" id="hubEmpty" hidden><p>Nessun viaggio corrisponde a questa combinazione.</p><button type="button" class="hub-reset" id="hubReset">Mostra tutti</button></div>
 </div>
 <div id="hubGrid"><div class="hub-grid">
-<a class="hub-card" data-days="2" data-dest="white-desert black-desert crystal-mountain agabat-valley" href="/it/safari-deserto-bianco-2-giorni/"><img width="1080" height="810" src="/img/mushroom-rock-sunset-pano.webp" alt="Deserto Bianco Egitto Tour dal Cairo: 2 giorni, 1 notte" loading="lazy"><div class="b"><h3>Deserto Bianco Egitto Tour dal Cairo: 2 giorni, 1 notte</h3><p>Deserto Bianco in Egitto dal Cairo: due giorni e una notte al campo beduino. 4x4, guida e pasti inclusi. Pagamento dopo il viaggio.</p></div></a>
-<a class="hub-card" data-days="3" data-dest="white-desert" href="/white-desert-explorer-3-days/"><img width="1080" height="810" src="/img/white-chalk-field-mounds.webp" alt="White Desert Explorer, 3 days" loading="lazy"><div class="b"><h3>White Desert Explorer, 3 days</h3><p><span class="hlang">in inglese</span></p></div></a>
-<a class="hub-card" data-days="3" data-dest="white-desert bahariya" href="/white-desert-bahariya-adventure-3-days/"><img width="1080" height="810" src="/img/golden-sky-oasis-view.webp" alt="White Desert and Bahariya, 3 days" loading="lazy"><div class="b"><h3>White Desert and Bahariya, 3 days</h3><p><span class="hlang">in inglese</span></p></div></a>
-<a class="hub-card" data-days="3" data-dest="white-desert gara-cave" href="/it/safari-deserto-bianco-3-giorni-grotta-gara/"><img width="1080" height="810" src="/img/p07-gara-cave.webp" alt="Deserto Bianco 3 giorni con grotta di Gara dal Cairo" loading="lazy"><div class="b"><h3>Deserto Bianco 3 giorni con grotta di Gara dal Cairo</h3><p>Safari di 3 giorni / 2 notti nel Deserto Bianco dal Cairo con la grotta di Gara: programma, pagamento dopo il viaggio.</p></div></a>
-<a class="hub-card" data-days="2" data-dest="white-desert" href="/it/nye/"><img width="1080" height="810" src="/img/camp-night-fire.webp" alt="Capodanno nel Deserto Bianco 2026" loading="lazy"><div class="b"><h3>Capodanno nel Deserto Bianco 2026</h3><p>31 dicembre 2026: il conto alla rovescia per il 2027 intorno a un falò beduino nel Deserto Bianco d'Egitto. Safari di 2 giorni dal Cairo.</p></div></a>
-<a class="hub-card" data-days="2" data-dest="white-desert" href="/it/valentines/"><img width="1080" height="810" src="/img/couple-giant-mushroom-formation.webp" alt="San Valentino nel Deserto Bianco 2027" loading="lazy"><div class="b"><h3>San Valentino nel Deserto Bianco 2027</h3><p>14 febbraio 2027: un falò privato nel Deserto Bianco d'Egitto invece di un ristorante affollato. Safari di coppia di 2 giorni dal Cairo.</p></div></a>
-<a class="hub-card" data-days="2" data-dest="white-desert" href="/it/natale-capodanno-deserto-bianco/"><img width="1080" height="810" src="/img/camp-dusk-bluehour.webp" alt="Capodanno in Egitto nel deserto bianco: Natale e anno nuovo" loading="lazy"><div class="b"><h3>Capodanno in Egitto nel deserto bianco: Natale e anno nuovo</h3><p>Passa il Natale o il Capodanno in campeggio nel Deserto Bianco d'Egitto: 2 giorni dal Cairo, cena sul falò, formazioni di gesso, cielo stellato.</p></div></a>
-<a class="hub-card" data-days="2" data-dest="white-desert" href="/orthodox-christmas/"><img width="1080" height="810" src="/img/camp-tents-starry-night.webp" alt="Orthodox Christmas, 7 January" loading="lazy"><div class="b"><h3>Orthodox Christmas, 7 January</h3><p><span class="hlang">in inglese</span></p></div></a>
+<a class="hub-card" data-days="2" data-dest="white-desert black-desert crystal-mountain agabat-valley springs" href="/it/safari-deserto-bianco-2-giorni/"><span class="hub-thumb"><img width="1080" height="810" src="/img/mushroom-rock-sunset-pano.webp" alt="Deserto Bianco Egitto Tour dal Cairo: 2 giorni, 1 notte" loading="lazy"></span><div class="b"><h3>Deserto Bianco Egitto Tour dal Cairo: 2 giorni, 1 notte</h3><p>Deserto Bianco in Egitto dal Cairo: due giorni e una notte al campo beduino. 4x4, guida e pasti inclusi. Pagamento dopo il viaggio.</p></div></a>
+<a class="hub-card" data-days="3" data-dest="white-desert" href="/white-desert-explorer-3-days/"><span class="hub-thumb"><img width="1080" height="810" src="/img/white-chalk-field-mounds.webp" alt="White Desert Explorer, 3 days" loading="lazy"><span class="hlang-badge" aria-hidden="true">EN</span></span><div class="b"><h3>White Desert Explorer, 3 days</h3><p><span class="hlang">Questa pagina è solo in inglese.</span></p></div></a>
+<a class="hub-card" data-days="3" data-dest="white-desert bahariya springs" href="/white-desert-bahariya-adventure-3-days/"><span class="hub-thumb"><img width="1080" height="810" src="/img/golden-sky-oasis-view.webp" alt="White Desert and Bahariya, 3 days" loading="lazy"><span class="hlang-badge" aria-hidden="true">EN</span></span><div class="b"><h3>White Desert and Bahariya, 3 days</h3><p><span class="hlang">Questa pagina è solo in inglese.</span></p></div></a>
+<a class="hub-card" data-days="3" data-dest="white-desert gara-cave" href="/it/safari-deserto-bianco-3-giorni-grotta-gara/"><span class="hub-thumb"><img width="1080" height="810" src="/img/p07-gara-cave.webp" alt="Deserto Bianco 3 giorni con grotta di Gara dal Cairo" loading="lazy"></span><div class="b"><h3>Deserto Bianco 3 giorni con grotta di Gara dal Cairo</h3><p>Safari di 3 giorni / 2 notti nel Deserto Bianco dal Cairo con la grotta di Gara: programma, pagamento dopo il viaggio.</p></div></a>
+<a class="hub-card" data-days="2" data-dest="white-desert" href="/it/nye/"><span class="hub-thumb"><img width="1080" height="810" src="/img/camp-night-fire.webp" alt="Capodanno nel Deserto Bianco 2026" loading="lazy"></span><div class="b"><h3>Capodanno nel Deserto Bianco 2026</h3><p>31 dicembre 2026: il conto alla rovescia per il 2027 intorno a un falò beduino nel Deserto Bianco d'Egitto. Safari di 2 giorni dal Cairo.</p></div></a>
+<a class="hub-card" data-days="2" data-dest="white-desert" href="/it/valentines/"><span class="hub-thumb"><img width="1080" height="810" src="/img/couple-giant-mushroom-formation.webp" alt="San Valentino nel Deserto Bianco 2027" loading="lazy"></span><div class="b"><h3>San Valentino nel Deserto Bianco 2027</h3><p>14 febbraio 2027: un falò privato nel Deserto Bianco d'Egitto invece di un ristorante affollato. Safari di coppia di 2 giorni dal Cairo.</p></div></a>
+<a class="hub-card" data-days="2" data-dest="white-desert" href="/it/natale-capodanno-deserto-bianco/"><span class="hub-thumb"><img width="1080" height="810" src="/img/camp-dusk-bluehour.webp" alt="Capodanno in Egitto nel deserto bianco: Natale e anno nuovo" loading="lazy"></span><div class="b"><h3>Capodanno in Egitto nel deserto bianco: Natale e anno nuovo</h3><p>Passa il Natale o il Capodanno in campeggio nel Deserto Bianco d'Egitto: 2 giorni dal Cairo, cena sul falò, formazioni di gesso, cielo stellato.</p></div></a>
+<a class="hub-card" data-days="2" data-dest="white-desert" href="/orthodox-christmas/"><span class="hub-thumb"><img width="1080" height="810" src="/img/camp-tents-starry-night.webp" alt="Orthodox Christmas, 7 January" loading="lazy"><span class="hlang-badge" aria-hidden="true">EN</span></span><div class="b"><h3>Orthodox Christmas, 7 January</h3><p><span class="hlang">Questa pagina è solo in inglese.</span></p></div></a>
 </div></div>
 <script>(function(){var b=document.querySelectorAll('.hub-filters button');
 if(!b.length)return;var c=[].slice.call(document.querySelectorAll('#hubGrid .hub-card'));
-var cnt=document.getElementById('hubCount');var f={days:'all',dest:'all'};
+var cnt=document.getElementById('hubCount'),empty=document.getElementById('hubEmpty'),rst=document.getElementById('hubReset');
+var f={days:'all',dest:'all'};
 function apply(){var n=0;c.forEach(function(el){var ok=true;
 if(f.days!=='all'&&el.getAttribute('data-days')!==f.days)ok=false;
 if(ok&&f.dest!=='all'&&(el.getAttribute('data-dest')||'').split(' ').indexOf(f.dest)<0)ok=false;
-el.hidden=!ok;if(ok)n++;});if(cnt)cnt.textContent=cnt.getAttribute('data-tpl').replace('{n}',n);}
-b.forEach(function(btn){btn.addEventListener('click',function(){
-var g=btn.getAttribute('data-f');f[g]=btn.getAttribute('data-v');
-b.forEach(function(x){if(x.getAttribute('data-f')===g)x.classList.toggle('on',x===btn)});apply();});});
+el.hidden=!ok;if(ok)n++;});
+if(cnt){var t=(n===1?cnt.getAttribute('data-one'):cnt.getAttribute('data-many'))||'';
+cnt.textContent=t.replace('{n}',n);}
+if(empty)empty.hidden=n>0;}
+function pick(g,v){f[g]=v;b.forEach(function(x){if(x.getAttribute('data-f')===g)x.classList.toggle('on',x.getAttribute('data-v')===v)});apply();}
+b.forEach(function(btn){btn.addEventListener('click',function(){pick(btn.getAttribute('data-f'),btn.getAttribute('data-v'));});});
+if(rst)rst.addEventListener('click',function(){pick('days','all');pick('dest','all');});
 apply();})();</script>
 <p class="hub-more"><a href="/it/destination/">Destinazioni</a> &middot; <a href="/it/tour-types/">Tipi di viaggio</a></p>
 </div>
