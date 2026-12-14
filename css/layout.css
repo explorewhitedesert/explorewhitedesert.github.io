@@ -1625,3 +1625,7 @@ body.home .hero.hero-home .hero-in>h1.hero-h1-a>span{text-align:center!important
    and fades to nothing at the last, so there is no horizontal edge and the middle of the frame
    stays light. This has to live here: the rule at the top of this file is the one that wins. ===== */
 body.home .hero.hero-home::after{background:linear-gradient(180deg,rgba(0,0,0,.70) 0%,rgba(0,0,0,.64) 28%,rgba(0,0,0,.60) 52%,rgba(0,0,0,.58) 76%,rgba(0,0,0,.58) 90%,rgba(0,0,0,.56) 100%)!important}
+
+/* the reviews pages stack a hero section and a section under it, and both carry the section
+   padding, so 174px of empty cream opened between the intro and the first review box */
+.page-hero{padding-block:0 12px!important}
