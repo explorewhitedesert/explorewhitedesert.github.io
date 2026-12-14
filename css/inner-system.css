@@ -131,7 +131,32 @@ body:not(.home):not([data-trip-kind="program"]) .ewd-rail{display:none!important
 /* the strip above the header was fixed and out of flow, so the sticky header painted 44px below
    its own flow slot and covered the first line of every inner page. In flow, the strip holds
    that 44px, the header paints where it sits, and the page starts under both. */
-body:not(.home):not([data-trip-kind="program"]) .ewd-top{position:sticky!important;top:0!important;z-index:950!important}
+body:not(.home):not([data-trip-kind="program"]):not(:has(nav.nav>.wrap)) .ewd-top{position:sticky!important;top:0!important;z-index:950!important}
 /* the 'we answer on WhatsApp within 10 minutes' line is homepage copy; on the inner pages the
    header already carries the booking button and the line sat bare above the hero */
 body:not(.home):not([data-trip-kind="program"]) .waCta-p{display:none!important}
+/* the floating 'we answer on WhatsApp' card is a homepage element, box and all */
+body:not(.home):not([data-trip-kind="program"]) .waCta.waTop{display:none!important}
+/* one booking button, the homepage's: transparent, a 1px ink hairline, ink label */
+body:not(.home):not([data-trip-kind="program"]) nav.nav .nav-right a.btn,
+body:not(.home):not([data-trip-kind="program"]) nav.nav>.wrap>.nav-right a.btn,
+body:not(.home):not([data-trip-kind="program"]) nav.nav a.nav-cta{
+  background:transparent!important;background-color:transparent!important;border:1px solid rgba(43,28,16,.32)!important;
+  color:#2b1c10!important;font-weight:700!important;box-shadow:none!important;border-radius:999px!important}
+/* the header row is one fixed height, so the page always starts at the same line:
+   117 at a wide screen (44 strip + 73) and 104 on a phone (44 + 60) */
+@media (min-width:901px){
+  body:not(.home):not([data-trip-kind="program"]) nav.nav{height:73px!important;min-height:73px!important;max-height:73px!important}
+}
+@media (max-width:900px){
+  body:not(.home):not([data-trip-kind="program"]) nav.nav{height:60px!important;min-height:60px!important;max-height:60px!important}
+}
+body:not(.home):not([data-trip-kind="program"]) nav.nav .nav-right a.btn,
+body:not(.home):not([data-trip-kind="program"]) nav.nav>.wrap>.nav-right a.btn,
+body:not(.home):not([data-trip-kind="program"]) nav.nav a.nav-cta{box-sizing:border-box!important}
+/* the bottom booking bar stays the only booking control on a phone; on a wide screen the
+   header button carries it and the bar floats over the copy */
+@media (min-width:901px){
+  body:not(.home):not([data-trip-kind="program"]) .sticky{display:none!important}
+}
+html body{padding-top:0!important}
