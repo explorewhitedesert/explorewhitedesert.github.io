@@ -85,15 +85,21 @@ if(document.readyState!=='loading')go();else document.addEventListener('DOMConte
 <style id="hub-css">
 .hub-filters{margin:22px 0 8px;display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center}
 .hub-filters .frow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.hub-filters .flab{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:var(--soft,#5b5245)}
+.hub-filters .flab{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:#5b5245}
 .hub-filters button{font:inherit;font-size:.9rem;font-weight:600;border:1px solid rgba(23,19,15,.18);background:#fffdf9;color:inherit;padding:8px 14px;border-radius:999px;cursor:pointer;line-height:1}
 .hub-filters button.on{background:#17130f;border-color:#17130f;color:#fbf7f0}
-.hub-filters .fcount{font-size:.85rem;color:var(--soft,#5b5245);margin:0 0 0 auto}
-.hub-grid{margin-top:18px}
-.hub-card{display:block}
-.hub-card .b{gap:8px}
-.hub-card .hprice{margin-top:2px!important;font-weight:800;color:#b8501c}
+.hub-filters .fcount{font-size:.85rem;color:#5b5245;margin:0 0 0 auto}
+.hub-grid{display:grid;gap:22px;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;margin:18px 0 6px}
+@media(max-width:699px){.hub-grid{grid-template-columns:1fr}}
+.hub-card{display:flex;flex-direction:column;min-width:0;text-decoration:none;color:inherit}
+.hub-card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:14px;display:block}
+.hub-card .b{display:flex;flex-direction:column;gap:6px;padding:12px 2px 0}
+.hub-card h3{font-family:var(--serif,Georgia,serif);font-weight:500;font-size:1.02rem;line-height:1.28;margin:0;color:inherit}
+.hub-card p{margin:0;font-size:.92rem;line-height:1.45;color:#5b5245}
+.hub-card .hprice{margin-top:2px;font-weight:800;color:#b8501c}
+.hub-card .hlang{font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8a7f70}
 .hub-card[hidden]{display:none!important}
+.hub-sub{margin-top:34px}
 @media(max-width:760px){.hub-filters{gap:8px 14px}.hub-filters .fcount{margin:0}}
 </style>
 <div class="hub-filters" role="group">
@@ -114,15 +120,15 @@ if(document.readyState!=='loading')go();else document.addEventListener('DOMConte
 </div>
 <p class="fcount" id="hubCount" data-tpl="{n}件のツアー">8件のツアー</p>
 </div>
-<div id="hubGrid"><div class="cards hub-grid">
-<a class="card hub-card" data-days="2" data-dest="white-desert black-desert crystal-mountain agabat-valley" href="/ja/hakusabaku-safari-2nichi/"><img width="1080" height="810" src="/img/mushroom-rock-sunset-pano.webp" alt="エジプト ホワイトデザート 白砂漠サファリ1泊2日｜カイロ発の詳しい行程 - Explore White Desert" loading="lazy"><div class="b"><h3>エジプト ホワイトデザート 白砂漠サファリ1泊2日｜カイロ発の詳しい行程 - Explore White Desert</h3><p>カイロ発・1泊2日の白砂漠サファリの詳しい行程。黒砂漠、冷たい泉、クリスタルマウンテン、アガバット渓谷、星空の下のキャンプ、マッシュルームロック、サンドボードまで。</p></div></a>
-<a class="card hub-card" data-days="3" data-dest="white-desert" href="/white-desert-explorer-3-days/"><img width="1080" height="810" src="/img/white-chalk-field-mounds.webp" alt="White Desert Explorer, 3 days" loading="lazy"><div class="b"><h3>White Desert Explorer, 3 days</h3><p><span class="hlang">英語ページ</span></p></div></a>
-<a class="card hub-card" data-days="3" data-dest="white-desert bahariya" href="/white-desert-bahariya-adventure-3-days/"><img width="1080" height="810" src="/img/golden-sky-oasis-view.webp" alt="White Desert and Bahariya, 3 days" loading="lazy"><div class="b"><h3>White Desert and Bahariya, 3 days</h3><p><span class="hlang">英語ページ</span></p></div></a>
-<a class="card hub-card" data-days="3" data-dest="white-desert gara-cave" href="/ja/hakusabaku-safari-3nichi-gara/"><img width="1080" height="810" src="/img/p07-gara-cave.webp" alt="白砂漠（ホワイトデザート）2泊3日 ガラ洞窟付き カイロ発サファリ" loading="lazy"><div class="b"><h3>白砂漠（ホワイトデザート）2泊3日 ガラ洞窟付き カイロ発サファリ</h3><p>カイロ発の白砂漠サファリ2泊3日、ガラ洞窟付き。行程、お支払いは旅行のあと。ご予約はWhatsAppで。</p></div></a>
-<a class="card hub-card" data-days="2" data-dest="white-desert" href="/ja/nye/"><img width="1080" height="810" src="/img/camp-night-fire.webp" alt="ホワイト砂漠（ホワイトデザート・白砂漠）で迎える年末年始 2026 | 星空の下で2027年へ" loading="lazy"><div class="b"><h3>ホワイト砂漠（ホワイトデザート・白砂漠）で迎える年末年始 2026 | 星空の下で2027年へ</h3><p>2026年12月31日:エジプトのホワイト砂漠でベドウィンの焚き火を囲んで新年をカウントダウン。カイロ発2日間サファリ。料金と日程はWhatsAppで。</p></div></a>
-<a class="card hub-card" data-days="2" data-dest="white-desert" href="/ja/valentines/"><img width="1080" height="810" src="/img/couple-giant-mushroom-formation.webp" alt="ホワイト砂漠（ホワイトデザート・白砂漠）で過ごすバレンタイン 2027 | カイロ発、二人だけの一夜" loading="lazy"><div class="b"><h3>ホワイト砂漠（ホワイトデザート・白砂漠）で過ごすバレンタイン 2027 | カイロ発、二人だけの一夜</h3><p>2027年2月14日:混んだレストランの代わりに、エジプトのホワイト砂漠でプライベートな焚き火を。カイロ発カップル向け2日間サファリ。料金と日程はWhatsAppで。</p></div></a>
-<a class="card hub-card" data-days="2" data-dest="white-desert" href="/ja/kurisumasu-shinnen-hakusabaku/"><img width="1080" height="810" src="/img/camp-dusk-bluehour.webp" alt="白砂漠（ホワイトデザート）のクリスマスと年越し｜カイロ発1泊2日キャンプ - Explore White Desert" loading="lazy"><div class="b"><h3>白砂漠（ホワイトデザート）のクリスマスと年越し｜カイロ発1泊2日キャンプ - Explore White Desert</h3><p>白砂漠でクリスマスと年越しを。カイロ発1泊2日のキャンプツアー、焚き火を囲む夜、満天の星、白い岩のあいだから昇る日の出。日程はご希望で、お支払いは旅行のあとです。</p></div></a>
-<a class="card hub-card" data-days="2" data-dest="white-desert" href="/orthodox-christmas/"><img width="1080" height="810" src="/img/camp-tents-starry-night.webp" alt="Orthodox Christmas, 7 January" loading="lazy"><div class="b"><h3>Orthodox Christmas, 7 January</h3><p><span class="hlang">英語ページ</span></p></div></a>
+<div id="hubGrid"><div class="hub-grid">
+<a class="hub-card" data-days="2" data-dest="white-desert black-desert crystal-mountain agabat-valley" href="/ja/hakusabaku-safari-2nichi/"><img width="1080" height="810" src="/img/mushroom-rock-sunset-pano.webp" alt="エジプト ホワイトデザート 白砂漠サファリ1泊2日｜カイロ発の詳しい行程 - Explore White Desert" loading="lazy"><div class="b"><h3>エジプト ホワイトデザート 白砂漠サファリ1泊2日｜カイロ発の詳しい行程 - Explore White Desert</h3><p>カイロ発・1泊2日の白砂漠サファリの詳しい行程。黒砂漠、冷たい泉、クリスタルマウンテン、アガバット渓谷、星空の下のキャンプ、マッシュルームロック、サンドボードまで。</p></div></a>
+<a class="hub-card" data-days="3" data-dest="white-desert" href="/white-desert-explorer-3-days/"><img width="1080" height="810" src="/img/white-chalk-field-mounds.webp" alt="White Desert Explorer, 3 days" loading="lazy"><div class="b"><h3>White Desert Explorer, 3 days</h3><p><span class="hlang">英語ページ</span></p></div></a>
+<a class="hub-card" data-days="3" data-dest="white-desert bahariya" href="/white-desert-bahariya-adventure-3-days/"><img width="1080" height="810" src="/img/golden-sky-oasis-view.webp" alt="White Desert and Bahariya, 3 days" loading="lazy"><div class="b"><h3>White Desert and Bahariya, 3 days</h3><p><span class="hlang">英語ページ</span></p></div></a>
+<a class="hub-card" data-days="3" data-dest="white-desert gara-cave" href="/ja/hakusabaku-safari-3nichi-gara/"><img width="1080" height="810" src="/img/p07-gara-cave.webp" alt="白砂漠（ホワイトデザート）2泊3日 ガラ洞窟付き カイロ発サファリ" loading="lazy"><div class="b"><h3>白砂漠（ホワイトデザート）2泊3日 ガラ洞窟付き カイロ発サファリ</h3><p>カイロ発の白砂漠サファリ2泊3日、ガラ洞窟付き。行程、お支払いは旅行のあと。ご予約はWhatsAppで。</p></div></a>
+<a class="hub-card" data-days="2" data-dest="white-desert" href="/ja/nye/"><img width="1080" height="810" src="/img/camp-night-fire.webp" alt="ホワイト砂漠（ホワイトデザート・白砂漠）で迎える年末年始 2026 | 星空の下で2027年へ" loading="lazy"><div class="b"><h3>ホワイト砂漠（ホワイトデザート・白砂漠）で迎える年末年始 2026 | 星空の下で2027年へ</h3><p>2026年12月31日:エジプトのホワイト砂漠でベドウィンの焚き火を囲んで新年をカウントダウン。カイロ発2日間サファリ。料金と日程はWhatsAppで。</p></div></a>
+<a class="hub-card" data-days="2" data-dest="white-desert" href="/ja/valentines/"><img width="1080" height="810" src="/img/couple-giant-mushroom-formation.webp" alt="ホワイト砂漠（ホワイトデザート・白砂漠）で過ごすバレンタイン 2027 | カイロ発、二人だけの一夜" loading="lazy"><div class="b"><h3>ホワイト砂漠（ホワイトデザート・白砂漠）で過ごすバレンタイン 2027 | カイロ発、二人だけの一夜</h3><p>2027年2月14日:混んだレストランの代わりに、エジプトのホワイト砂漠でプライベートな焚き火を。カイロ発カップル向け2日間サファリ。料金と日程はWhatsAppで。</p></div></a>
+<a class="hub-card" data-days="2" data-dest="white-desert" href="/ja/kurisumasu-shinnen-hakusabaku/"><img width="1080" height="810" src="/img/camp-dusk-bluehour.webp" alt="白砂漠（ホワイトデザート）のクリスマスと年越し｜カイロ発1泊2日キャンプ - Explore White Desert" loading="lazy"><div class="b"><h3>白砂漠（ホワイトデザート）のクリスマスと年越し｜カイロ発1泊2日キャンプ - Explore White Desert</h3><p>白砂漠でクリスマスと年越しを。カイロ発1泊2日のキャンプツアー、焚き火を囲む夜、満天の星、白い岩のあいだから昇る日の出。日程はご希望で、お支払いは旅行のあとです。</p></div></a>
+<a class="hub-card" data-days="2" data-dest="white-desert" href="/orthodox-christmas/"><img width="1080" height="810" src="/img/camp-tents-starry-night.webp" alt="Orthodox Christmas, 7 January" loading="lazy"><div class="b"><h3>Orthodox Christmas, 7 January</h3><p><span class="hlang">英語ページ</span></p></div></a>
 </div></div>
 <script>(function(){var b=document.querySelectorAll('.hub-filters button');
 if(!b.length)return;var c=[].slice.call(document.querySelectorAll('#hubGrid .hub-card'));

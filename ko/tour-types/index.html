@@ -82,20 +82,40 @@ if(document.readyState!=='loading')go();else document.addEventListener('DOMConte
 <div class="crumbs"><a href="/ko/">홈</a> &rsaquo; 여행 스타일</div>
 <h1>하얀 사막을 즐기는 방법</h1>
 <p class="lede">같은 사막, 다른 여행: 허니문, 사진 촬영 주말, 별빛 아래 하룻밤, 가족 여행, 또는 의미 있는 날짜.</p>
-<div class="cards hub-grid">
-<a class="card hub-card" href="/white-desert-honeymoon/"><img width="1080" height="810" src="/img/couple-giant-mushroom-formation.webp" alt="Honeymoon" loading="lazy"><div class="b"><h3>Honeymoon</h3><p><span class="hlang">영어 페이지</span></p></div></a>
-<a class="card hub-card" href="/white-desert-photography-tour/"><img width="1080" height="810" src="/img/k28-photographer-chalk-rock.webp" alt="Photography" loading="lazy"><div class="b"><h3>Photography</h3><p><span class="hlang">영어 페이지</span></p></div></a>
-<a class="card hub-card" href="/white-desert-stargazing/"><img width="1080" height="810" src="/img/milky-way-rock-stargazer.webp" alt="Stargazing" loading="lazy"><div class="b"><h3>Stargazing</h3><p><span class="hlang">영어 페이지</span></p></div></a>
-<a class="card hub-card" href="/guides/white-desert-family-trip-cairo/"><img width="1080" height="810" src="/img/sandboarding-couple-dunes.webp" alt="Family trip" loading="lazy"><div class="b"><h3>Family trip</h3><p><span class="hlang">영어 페이지</span></p></div></a>
-<a class="card hub-card" href="/white-desert-private-tour/"><img width="1080" height="810" src="/img/jeep-white-desert.webp" alt="Private tour" loading="lazy"><div class="b"><h3>Private tour</h3><p><span class="hlang">영어 페이지</span></p></div></a>
-<a class="card hub-card" href="/ko/hayan-sagmak-safari-2il/"><img width="1080" height="810" src="/img/white-formations-field-hero.webp" alt="화이트 데저트 백사막 사파리 1박 2일 | 카이로 출발 상세 일정 - Explore White Desert" loading="lazy"><div class="b"><h3>화이트 데저트 백사막 사파리 1박 2일 | 카이로 출발 상세 일정 - Explore White Desert</h3><p>카이로 출발 1박 2일 백사막 사파리의 상세 일정. 흑사막, 차가운 샘, 크리스털 마운틴, 아가바트 계곡, 별 아래 캠핑, 머쉬룸 락, 샌드보딩까지.</p></div></a>
+<style id="hub-css">
+.hub-filters{margin:22px 0 8px;display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center}
+.hub-filters .frow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.hub-filters .flab{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:#5b5245}
+.hub-filters button{font:inherit;font-size:.9rem;font-weight:600;border:1px solid rgba(23,19,15,.18);background:#fffdf9;color:inherit;padding:8px 14px;border-radius:999px;cursor:pointer;line-height:1}
+.hub-filters button.on{background:#17130f;border-color:#17130f;color:#fbf7f0}
+.hub-filters .fcount{font-size:.85rem;color:#5b5245;margin:0 0 0 auto}
+.hub-grid{display:grid;gap:22px;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;margin:18px 0 6px}
+@media(max-width:699px){.hub-grid{grid-template-columns:1fr}}
+.hub-card{display:flex;flex-direction:column;min-width:0;text-decoration:none;color:inherit}
+.hub-card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:14px;display:block}
+.hub-card .b{display:flex;flex-direction:column;gap:6px;padding:12px 2px 0}
+.hub-card h3{font-family:var(--serif,Georgia,serif);font-weight:500;font-size:1.02rem;line-height:1.28;margin:0;color:inherit}
+.hub-card p{margin:0;font-size:.92rem;line-height:1.45;color:#5b5245}
+.hub-card .hprice{margin-top:2px;font-weight:800;color:#b8501c}
+.hub-card .hlang{font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8a7f70}
+.hub-card[hidden]{display:none!important}
+.hub-sub{margin-top:34px}
+@media(max-width:760px){.hub-filters{gap:8px 14px}.hub-filters .fcount{margin:0}}
+</style>
+<div class="hub-grid">
+<a class="hub-card" href="/white-desert-honeymoon/"><img width="1080" height="810" src="/img/couple-giant-mushroom-formation.webp" alt="Honeymoon" loading="lazy"><div class="b"><h3>Honeymoon</h3><p><span class="hlang">영어 페이지</span></p></div></a>
+<a class="hub-card" href="/white-desert-photography-tour/"><img width="1080" height="810" src="/img/k28-photographer-chalk-rock.webp" alt="Photography" loading="lazy"><div class="b"><h3>Photography</h3><p><span class="hlang">영어 페이지</span></p></div></a>
+<a class="hub-card" href="/white-desert-stargazing/"><img width="1080" height="810" src="/img/milky-way-rock-stargazer.webp" alt="Stargazing" loading="lazy"><div class="b"><h3>Stargazing</h3><p><span class="hlang">영어 페이지</span></p></div></a>
+<a class="hub-card" href="/guides/white-desert-family-trip-cairo/"><img width="1080" height="810" src="/img/sandboarding-couple-dunes.webp" alt="Family trip" loading="lazy"><div class="b"><h3>Family trip</h3><p><span class="hlang">영어 페이지</span></p></div></a>
+<a class="hub-card" href="/white-desert-private-tour/"><img width="1080" height="810" src="/img/jeep-white-desert.webp" alt="Private tour" loading="lazy"><div class="b"><h3>Private tour</h3><p><span class="hlang">영어 페이지</span></p></div></a>
+<a class="hub-card" href="/ko/hayan-sagmak-safari-2il/"><img width="1080" height="810" src="/img/white-formations-field-hero.webp" alt="화이트 데저트 백사막 사파리 1박 2일 | 카이로 출발 상세 일정 - Explore White Desert" loading="lazy"><div class="b"><h3>화이트 데저트 백사막 사파리 1박 2일 | 카이로 출발 상세 일정 - Explore White Desert</h3><p>카이로 출발 1박 2일 백사막 사파리의 상세 일정. 흑사막, 차가운 샘, 크리스털 마운틴, 아가바트 계곡, 별 아래 캠핑, 머쉬룸 락, 샌드보딩까지.</p></div></a>
 </div>
 <h2 class="hub-sub">기념일 여행</h2>
-<div class="cards hub-grid">
-<a class="card hub-card" href="/ko/nye/"><img width="1080" height="810" src="/img/camp-night-fire.webp" alt="화이트 사막(화이트 데저트)에서 맞는 새해 2026 | 별 아래에서 2027년을" loading="lazy"><div class="b"><h3>화이트 사막(화이트 데저트)에서 맞는 새해 2026 | 별 아래에서 2027년을</h3><p>2026년 12월 31일: 이집트 화이트 사막에서 베두인 모닥불과 함께 새해 카운트다운. 카이로 출발 2일 사파리. 가격과 일정은 WhatsApp으로 문의하세요.</p></div></a>
-<a class="card hub-card" href="/ko/valentines/"><img width="1080" height="810" src="/img/couple-giant-mushroom-formation.webp" alt="화이트 사막(화이트 데저트)에서 맞는 발렌타인데이 2027 | 카이로 출발, 둘만의 하룻밤" loading="lazy"><div class="b"><h3>화이트 사막(화이트 데저트)에서 맞는 발렌타인데이 2027 | 카이로 출발, 둘만의 하룻밤</h3><p>2027년 2월 14일: 붐비는 레스토랑 대신 이집트 화이트 사막에서 프라이빗 모닥불을. 카이로 출발 커플 2일 사파리. 가격과 일정은 WhatsApp으로 문의하세요.</p></div></a>
-<a class="card hub-card" href="/christmas-new-year-white-desert/"><img width="1080" height="810" src="/img/camp-dusk-bluehour.webp" alt="Christmas" loading="lazy"><div class="b"><h3>Christmas</h3><p><span class="hlang">영어 페이지</span></p></div></a>
-<a class="card hub-card" href="/orthodox-christmas/"><img width="1080" height="810" src="/img/camp-tents-starry-night.webp" alt="Orthodox Christmas" loading="lazy"><div class="b"><h3>Orthodox Christmas</h3><p><span class="hlang">영어 페이지</span></p></div></a>
+<div class="hub-grid">
+<a class="hub-card" href="/ko/nye/"><img width="1080" height="810" src="/img/camp-night-fire.webp" alt="화이트 사막(화이트 데저트)에서 맞는 새해 2026 | 별 아래에서 2027년을" loading="lazy"><div class="b"><h3>화이트 사막(화이트 데저트)에서 맞는 새해 2026 | 별 아래에서 2027년을</h3><p>2026년 12월 31일: 이집트 화이트 사막에서 베두인 모닥불과 함께 새해 카운트다운. 카이로 출발 2일 사파리. 가격과 일정은 WhatsApp으로 문의하세요.</p></div></a>
+<a class="hub-card" href="/ko/valentines/"><img width="1080" height="810" src="/img/couple-giant-mushroom-formation.webp" alt="화이트 사막(화이트 데저트)에서 맞는 발렌타인데이 2027 | 카이로 출발, 둘만의 하룻밤" loading="lazy"><div class="b"><h3>화이트 사막(화이트 데저트)에서 맞는 발렌타인데이 2027 | 카이로 출발, 둘만의 하룻밤</h3><p>2027년 2월 14일: 붐비는 레스토랑 대신 이집트 화이트 사막에서 프라이빗 모닥불을. 카이로 출발 커플 2일 사파리. 가격과 일정은 WhatsApp으로 문의하세요.</p></div></a>
+<a class="hub-card" href="/christmas-new-year-white-desert/"><img width="1080" height="810" src="/img/camp-dusk-bluehour.webp" alt="Christmas" loading="lazy"><div class="b"><h3>Christmas</h3><p><span class="hlang">영어 페이지</span></p></div></a>
+<a class="hub-card" href="/orthodox-christmas/"><img width="1080" height="810" src="/img/camp-tents-starry-night.webp" alt="Orthodox Christmas" loading="lazy"><div class="b"><h3>Orthodox Christmas</h3><p><span class="hlang">영어 페이지</span></p></div></a>
 </div>
 <p class="hub-more"><a href="/ko/destination/">여행지</a> &middot; <a href="/ko/tours/">투어</a></p>
 </div>

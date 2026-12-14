@@ -211,29 +211,36 @@ def card_html(lang, entry, kind, alt, price):
     if lang != 'en' and not amap.get(lang):
         # the trip exists only in English: name it, say so, invent nothing
         desc = '<span class="hlang">%s</span>' % esc(ENGLISH_NOTE[lang])
-    return ('<a class="card hub-card"%s href="%s"><img width="1080" height="810" src="%s" alt="%s" loading="lazy">'
+    return ('<a class="hub-card"%s href="%s"><img width="1080" height="810" src="%s" alt="%s" loading="lazy">'
             '<div class="b"><h3>%s</h3><p>%s</p>%s</div></a>'
             % (attrs, url, img, esc(title), esc(title), desc, p))
 
 
 def grid(items):
-    return '<div class="cards hub-grid">\n' + '\n'.join(items) + '\n</div>'
+    return '<div class="hub-grid">\n' + '\n'.join(items) + '\n</div>'
 
 
 FILTER_CSS = """<style id="hub-css">
 .hub-filters{margin:22px 0 8px;display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center}
 .hub-filters .frow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.hub-filters .flab{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:var(--soft,#5b5245)}
+.hub-filters .flab{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:#5b5245}
 .hub-filters button{font:inherit;font-size:.9rem;font-weight:600;border:1px solid rgba(23,19,15,.18);background:#fffdf9;color:inherit;padding:8px 14px;border-radius:999px;cursor:pointer;line-height:1}
 .hub-filters button.on{background:#17130f;border-color:#17130f;color:#fbf7f0}
-.hub-filters .fcount{font-size:.85rem;color:var(--soft,#5b5245);margin:0 0 0 auto}
-.hub-grid{margin-top:18px}
-.hub-card{display:block}
-.hub-card .b{gap:8px}
-.hub-card .hprice{margin-top:2px!important;font-weight:800;color:#b8501c}
+.hub-filters .fcount{font-size:.85rem;color:#5b5245;margin:0 0 0 auto}
+.hub-grid{display:grid;gap:22px;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;margin:18px 0 6px}
+@media(max-width:699px){.hub-grid{grid-template-columns:1fr}}
+.hub-card{display:flex;flex-direction:column;min-width:0;text-decoration:none;color:inherit}
+.hub-card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:14px;display:block}
+.hub-card .b{display:flex;flex-direction:column;gap:6px;padding:12px 2px 0}
+.hub-card h3{font-family:var(--serif,Georgia,serif);font-weight:500;font-size:1.02rem;line-height:1.28;margin:0;color:inherit}
+.hub-card p{margin:0;font-size:.92rem;line-height:1.45;color:#5b5245}
+.hub-card .hprice{margin-top:2px;font-weight:800;color:#b8501c}
+.hub-card .hlang{font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8a7f70}
 .hub-card[hidden]{display:none!important}
+.hub-sub{margin-top:34px}
 @media(max-width:760px){.hub-filters{gap:8px 14px}.hub-filters .fcount{margin:0}}
 </style>"""
+
 
 FILTER_JS = """<script>(function(){var b=document.querySelectorAll('.hub-filters button');
 if(!b.length)return;var c=[].slice.call(document.querySelectorAll('#hubGrid .hub-card'));
@@ -352,10 +359,10 @@ def build_page(lang, kind, alt, prices):
     body.append('<p class="lede">%s</p>' % esc(L['lede']))
 
     items = []
+    body.append(FILTER_CSS)
     if kind == 'tours':
         dl = [(k, L['dests'][i]) for i, k in enumerate(
             ['white-desert', 'bahariya', 'black-desert', 'crystal-mountain', 'gara-cave', 'agabat-valley', 'hot-springs'])]
-        body.append(FILTER_CSS)
         body.append(filter_block(L, dl, len(cards.TRIPS)))
         for t in cards.TRIPS:
             items.append(card_html(lang, t, 'tours', alt, prices.get(t[1], '')))

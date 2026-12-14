@@ -308,14 +308,34 @@ if(document.readyState!=='loading')go();else document.addEventListener('DOMConte
 <div class="crumbs"><a href="/zh/">Home</a> &rsaquo; 目的地</div>
 <h1>我们去的地方：白沙漠与巴哈里亚</h1>
 <p class="lede">行程真正到访的地方，以及在每个地方看到什么、在一天中的什么时候到达。</p>
-<div class="cards hub-grid">
-<a class="card hub-card" href="/white-desert/"><img width="1080" height="810" src="/img/chalk-vista.webp" alt="The White Desert" loading="lazy"><div class="b"><h3>The White Desert</h3><p><span class="hlang">英文页面</span></p></div></a>
-<a class="card hub-card" href="/bahariya-oasis-tour/"><img width="1080" height="810" src="/img/guest-two-palms-oasis.webp" alt="Bahariya Oasis" loading="lazy"><div class="b"><h3>Bahariya Oasis</h3><p><span class="hlang">英文页面</span></p></div></a>
-<a class="card hub-card" href="/zh/hei-shamo/"><img width="1080" height="810" src="/img/black-desert-volcano-wide.webp" alt="黑沙漠（埃及）：它是什么，为什么它不是火山" loading="lazy"><div class="b"><h3>黑沙漠（埃及）：它是什么，为什么它不是火山</h3><p>黑沙漠是巴哈里亚绿洲和白沙漠之间那一条黑色山丘。很多人看到照片就搜“埃及火山”。这里没有火山：岩石是玄武岩和辉绿岩，被侵蚀露出来。它是什么、为什么是黑的、行程里在哪一段。</p></div></a>
-<a class="card hub-card" href="/zh/shuijing-shan/"><img width="1080" height="810" src="/img/cold-spring.webp" alt="水晶山（巴哈里亚绿洲）：它是什么，路上怎么看" loading="lazy"><div class="b"><h3>水晶山（巴哈里亚绿洲）：它是什么，路上怎么看</h3><p>水晶山是巴哈里亚绿洲去白沙漠公路旁的一座石英小丘，离巴维提约十公里。停车十五到二十分钟就够，不用买票。它是什么、为什么露出来、一天里什么时候经过。</p></div></a>
-<a class="card hub-card" href="/gara-cave/"><img width="1080" height="810" src="/img/prog-gara-cave.webp" alt="The Gara Cave" loading="lazy"><div class="b"><h3>The Gara Cave</h3><p><span class="hlang">英文页面</span></p></div></a>
-<a class="card hub-card" href="/zh/ajabate-xiagu/"><img width="1080" height="810" src="/img/agabat-valley-panorama-tiny-people.webp" alt="阿加巴特谷：白沙漠之前的白色峡谷" loading="lazy"><div class="b"><h3>阿加巴特谷：白沙漠之前的白色峡谷</h3><p>阿加巴特谷是黑沙漠和白沙漠之间的一段路：白垩崖壁贴着金色沙丘，傍晚最后一段光最好看。它在两天行程的哪一段、为什么长成这样、要注意什么。</p></div></a>
-<a class="card hub-card" href="/hot-springs/"><img width="1080" height="810" src="/img/k26-hot-spring-guests.webp" alt="Hot springs" loading="lazy"><div class="b"><h3>Hot springs</h3><p><span class="hlang">英文页面</span></p></div></a>
+<style id="hub-css">
+.hub-filters{margin:22px 0 8px;display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center}
+.hub-filters .frow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.hub-filters .flab{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:#5b5245}
+.hub-filters button{font:inherit;font-size:.9rem;font-weight:600;border:1px solid rgba(23,19,15,.18);background:#fffdf9;color:inherit;padding:8px 14px;border-radius:999px;cursor:pointer;line-height:1}
+.hub-filters button.on{background:#17130f;border-color:#17130f;color:#fbf7f0}
+.hub-filters .fcount{font-size:.85rem;color:#5b5245;margin:0 0 0 auto}
+.hub-grid{display:grid;gap:22px;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;margin:18px 0 6px}
+@media(max-width:699px){.hub-grid{grid-template-columns:1fr}}
+.hub-card{display:flex;flex-direction:column;min-width:0;text-decoration:none;color:inherit}
+.hub-card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:14px;display:block}
+.hub-card .b{display:flex;flex-direction:column;gap:6px;padding:12px 2px 0}
+.hub-card h3{font-family:var(--serif,Georgia,serif);font-weight:500;font-size:1.02rem;line-height:1.28;margin:0;color:inherit}
+.hub-card p{margin:0;font-size:.92rem;line-height:1.45;color:#5b5245}
+.hub-card .hprice{margin-top:2px;font-weight:800;color:#b8501c}
+.hub-card .hlang{font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8a7f70}
+.hub-card[hidden]{display:none!important}
+.hub-sub{margin-top:34px}
+@media(max-width:760px){.hub-filters{gap:8px 14px}.hub-filters .fcount{margin:0}}
+</style>
+<div class="hub-grid">
+<a class="hub-card" href="/white-desert/"><img width="1080" height="810" src="/img/chalk-vista.webp" alt="The White Desert" loading="lazy"><div class="b"><h3>The White Desert</h3><p><span class="hlang">英文页面</span></p></div></a>
+<a class="hub-card" href="/bahariya-oasis-tour/"><img width="1080" height="810" src="/img/guest-two-palms-oasis.webp" alt="Bahariya Oasis" loading="lazy"><div class="b"><h3>Bahariya Oasis</h3><p><span class="hlang">英文页面</span></p></div></a>
+<a class="hub-card" href="/zh/hei-shamo/"><img width="1080" height="810" src="/img/black-desert-volcano-wide.webp" alt="黑沙漠（埃及）：它是什么，为什么它不是火山" loading="lazy"><div class="b"><h3>黑沙漠（埃及）：它是什么，为什么它不是火山</h3><p>黑沙漠是巴哈里亚绿洲和白沙漠之间那一条黑色山丘。很多人看到照片就搜“埃及火山”。这里没有火山：岩石是玄武岩和辉绿岩，被侵蚀露出来。它是什么、为什么是黑的、行程里在哪一段。</p></div></a>
+<a class="hub-card" href="/zh/shuijing-shan/"><img width="1080" height="810" src="/img/cold-spring.webp" alt="水晶山（巴哈里亚绿洲）：它是什么，路上怎么看" loading="lazy"><div class="b"><h3>水晶山（巴哈里亚绿洲）：它是什么，路上怎么看</h3><p>水晶山是巴哈里亚绿洲去白沙漠公路旁的一座石英小丘，离巴维提约十公里。停车十五到二十分钟就够，不用买票。它是什么、为什么露出来、一天里什么时候经过。</p></div></a>
+<a class="hub-card" href="/gara-cave/"><img width="1080" height="810" src="/img/prog-gara-cave.webp" alt="The Gara Cave" loading="lazy"><div class="b"><h3>The Gara Cave</h3><p><span class="hlang">英文页面</span></p></div></a>
+<a class="hub-card" href="/zh/ajabate-xiagu/"><img width="1080" height="810" src="/img/agabat-valley-panorama-tiny-people.webp" alt="阿加巴特谷：白沙漠之前的白色峡谷" loading="lazy"><div class="b"><h3>阿加巴特谷：白沙漠之前的白色峡谷</h3><p>阿加巴特谷是黑沙漠和白沙漠之间的一段路：白垩崖壁贴着金色沙丘，傍晚最后一段光最好看。它在两天行程的哪一段、为什么长成这样、要注意什么。</p></div></a>
+<a class="hub-card" href="/hot-springs/"><img width="1080" height="810" src="/img/k26-hot-spring-guests.webp" alt="Hot springs" loading="lazy"><div class="b"><h3>Hot springs</h3><p><span class="hlang">英文页面</span></p></div></a>
 </div>
 <p class="hub-more"><a href="/zh/tours/">行程</a></p>
 </div>

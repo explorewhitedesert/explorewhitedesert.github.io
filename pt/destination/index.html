@@ -61,14 +61,34 @@ if(document.readyState!=='loading')go();else document.addEventListener('DOMConte
 <div class="crumbs"><a href="/pt/">Início</a> &rsaquo; Destinos</div>
 <h1>Onde vamos: o Deserto Branco e Bahariya</h1>
 <p class="lede">Os lugares que as nossas viagens visitam de verdade, com o que vês em cada um e em que momento do dia encaixa.</p>
-<div class="cards hub-grid">
-<a class="card hub-card" href="/white-desert/"><img width="1080" height="810" src="/img/chalk-vista.webp" alt="The White Desert" loading="lazy"><div class="b"><h3>The White Desert</h3><p><span class="hlang">em inglês</span></p></div></a>
-<a class="card hub-card" href="/bahariya-oasis-tour/"><img width="1080" height="810" src="/img/guest-two-palms-oasis.webp" alt="Bahariya Oasis" loading="lazy"><div class="b"><h3>Bahariya Oasis</h3><p><span class="hlang">em inglês</span></p></div></a>
-<a class="card hub-card" href="/black-desert/"><img width="1080" height="810" src="/img/black-desert-volcano-wide.webp" alt="The Black Desert" loading="lazy"><div class="b"><h3>The Black Desert</h3><p><span class="hlang">em inglês</span></p></div></a>
-<a class="card hub-card" href="/crystal-mountain/"><img width="1080" height="810" src="/img/cold-spring.webp" alt="Crystal Mountain" loading="lazy"><div class="b"><h3>Crystal Mountain</h3><p><span class="hlang">em inglês</span></p></div></a>
-<a class="card hub-card" href="/gara-cave/"><img width="1080" height="810" src="/img/prog-gara-cave.webp" alt="The Gara Cave" loading="lazy"><div class="b"><h3>The Gara Cave</h3><p><span class="hlang">em inglês</span></p></div></a>
-<a class="card hub-card" href="/agabat-valley/"><img width="1080" height="810" src="/img/agabat-valley-panorama-tiny-people.webp" alt="The Agabat Valley" loading="lazy"><div class="b"><h3>The Agabat Valley</h3><p><span class="hlang">em inglês</span></p></div></a>
-<a class="card hub-card" href="/hot-springs/"><img width="1080" height="810" src="/img/k26-hot-spring-guests.webp" alt="Hot springs" loading="lazy"><div class="b"><h3>Hot springs</h3><p><span class="hlang">em inglês</span></p></div></a>
+<style id="hub-css">
+.hub-filters{margin:22px 0 8px;display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center}
+.hub-filters .frow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.hub-filters .flab{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:#5b5245}
+.hub-filters button{font:inherit;font-size:.9rem;font-weight:600;border:1px solid rgba(23,19,15,.18);background:#fffdf9;color:inherit;padding:8px 14px;border-radius:999px;cursor:pointer;line-height:1}
+.hub-filters button.on{background:#17130f;border-color:#17130f;color:#fbf7f0}
+.hub-filters .fcount{font-size:.85rem;color:#5b5245;margin:0 0 0 auto}
+.hub-grid{display:grid;gap:22px;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;margin:18px 0 6px}
+@media(max-width:699px){.hub-grid{grid-template-columns:1fr}}
+.hub-card{display:flex;flex-direction:column;min-width:0;text-decoration:none;color:inherit}
+.hub-card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:14px;display:block}
+.hub-card .b{display:flex;flex-direction:column;gap:6px;padding:12px 2px 0}
+.hub-card h3{font-family:var(--serif,Georgia,serif);font-weight:500;font-size:1.02rem;line-height:1.28;margin:0;color:inherit}
+.hub-card p{margin:0;font-size:.92rem;line-height:1.45;color:#5b5245}
+.hub-card .hprice{margin-top:2px;font-weight:800;color:#b8501c}
+.hub-card .hlang{font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8a7f70}
+.hub-card[hidden]{display:none!important}
+.hub-sub{margin-top:34px}
+@media(max-width:760px){.hub-filters{gap:8px 14px}.hub-filters .fcount{margin:0}}
+</style>
+<div class="hub-grid">
+<a class="hub-card" href="/white-desert/"><img width="1080" height="810" src="/img/chalk-vista.webp" alt="The White Desert" loading="lazy"><div class="b"><h3>The White Desert</h3><p><span class="hlang">em inglês</span></p></div></a>
+<a class="hub-card" href="/bahariya-oasis-tour/"><img width="1080" height="810" src="/img/guest-two-palms-oasis.webp" alt="Bahariya Oasis" loading="lazy"><div class="b"><h3>Bahariya Oasis</h3><p><span class="hlang">em inglês</span></p></div></a>
+<a class="hub-card" href="/black-desert/"><img width="1080" height="810" src="/img/black-desert-volcano-wide.webp" alt="The Black Desert" loading="lazy"><div class="b"><h3>The Black Desert</h3><p><span class="hlang">em inglês</span></p></div></a>
+<a class="hub-card" href="/crystal-mountain/"><img width="1080" height="810" src="/img/cold-spring.webp" alt="Crystal Mountain" loading="lazy"><div class="b"><h3>Crystal Mountain</h3><p><span class="hlang">em inglês</span></p></div></a>
+<a class="hub-card" href="/gara-cave/"><img width="1080" height="810" src="/img/prog-gara-cave.webp" alt="The Gara Cave" loading="lazy"><div class="b"><h3>The Gara Cave</h3><p><span class="hlang">em inglês</span></p></div></a>
+<a class="hub-card" href="/agabat-valley/"><img width="1080" height="810" src="/img/agabat-valley-panorama-tiny-people.webp" alt="The Agabat Valley" loading="lazy"><div class="b"><h3>The Agabat Valley</h3><p><span class="hlang">em inglês</span></p></div></a>
+<a class="hub-card" href="/hot-springs/"><img width="1080" height="810" src="/img/k26-hot-spring-guests.webp" alt="Hot springs" loading="lazy"><div class="b"><h3>Hot springs</h3><p><span class="hlang">em inglês</span></p></div></a>
 </div>
 <p class="hub-more"><a href="/pt/tours/">Viagens</a></p>
 </div>

@@ -66,15 +66,21 @@ if(document.readyState!=='loading')go();else document.addEventListener('DOMConte
 <style id="hub-css">
 .hub-filters{margin:22px 0 8px;display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center}
 .hub-filters .frow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.hub-filters .flab{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:var(--soft,#5b5245)}
+.hub-filters .flab{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:#5b5245}
 .hub-filters button{font:inherit;font-size:.9rem;font-weight:600;border:1px solid rgba(23,19,15,.18);background:#fffdf9;color:inherit;padding:8px 14px;border-radius:999px;cursor:pointer;line-height:1}
 .hub-filters button.on{background:#17130f;border-color:#17130f;color:#fbf7f0}
-.hub-filters .fcount{font-size:.85rem;color:var(--soft,#5b5245);margin:0 0 0 auto}
-.hub-grid{margin-top:18px}
-.hub-card{display:block}
-.hub-card .b{gap:8px}
-.hub-card .hprice{margin-top:2px!important;font-weight:800;color:#b8501c}
+.hub-filters .fcount{font-size:.85rem;color:#5b5245;margin:0 0 0 auto}
+.hub-grid{display:grid;gap:22px;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;margin:18px 0 6px}
+@media(max-width:699px){.hub-grid{grid-template-columns:1fr}}
+.hub-card{display:flex;flex-direction:column;min-width:0;text-decoration:none;color:inherit}
+.hub-card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:14px;display:block}
+.hub-card .b{display:flex;flex-direction:column;gap:6px;padding:12px 2px 0}
+.hub-card h3{font-family:var(--serif,Georgia,serif);font-weight:500;font-size:1.02rem;line-height:1.28;margin:0;color:inherit}
+.hub-card p{margin:0;font-size:.92rem;line-height:1.45;color:#5b5245}
+.hub-card .hprice{margin-top:2px;font-weight:800;color:#b8501c}
+.hub-card .hlang{font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8a7f70}
 .hub-card[hidden]{display:none!important}
+.hub-sub{margin-top:34px}
 @media(max-width:760px){.hub-filters{gap:8px 14px}.hub-filters .fcount{margin:0}}
 </style>
 <div class="hub-filters" role="group">
@@ -95,15 +101,15 @@ if(document.readyState!=='loading')go();else document.addEventListener('DOMConte
 </div>
 <p class="fcount" id="hubCount" data-tpl="{n} رحلات">8 رحلات</p>
 </div>
-<div id="hubGrid"><div class="cards hub-grid">
-<a class="card hub-card" data-days="2" data-dest="white-desert black-desert crystal-mountain agabat-valley" href="/ar/safari-al-sahra-al-bayda-yawman/"><img width="1080" height="810" src="/img/mushroom-rock-sunset-pano.webp" alt="رحلة سفاري الصحراء البيضاء ليومين من القاهرة" loading="lazy"><div class="b"><h3>رحلة سفاري الصحراء البيضاء ليومين من القاهرة</h3><p>برنامج يوم بيوم لرحلتنا سفاري الصحراء البيضاء ليومين من القاهرة: الصحراء السوداء، وادي عجبات، التخييم تحت النجوم، صخرة المشروم والتزلج على الرمال.</p></div></a>
-<a class="card hub-card" data-days="3" data-dest="white-desert" href="/white-desert-explorer-3-days/"><img width="1080" height="810" src="/img/white-chalk-field-mounds.webp" alt="White Desert Explorer, 3 days" loading="lazy"><div class="b"><h3>White Desert Explorer, 3 days</h3><p><span class="hlang">بالإنجليزية</span></p></div></a>
-<a class="card hub-card" data-days="3" data-dest="white-desert bahariya" href="/white-desert-bahariya-adventure-3-days/"><img width="1080" height="810" src="/img/golden-sky-oasis-view.webp" alt="White Desert and Bahariya, 3 days" loading="lazy"><div class="b"><h3>White Desert and Bahariya, 3 days</h3><p><span class="hlang">بالإنجليزية</span></p></div></a>
-<a class="card hub-card" data-days="3" data-dest="white-desert gara-cave" href="/ar/safari-al-sahra-al-bayda-thalatha-ayyam-kahf-gara/"><img width="1080" height="810" src="/img/p07-gara-cave.webp" alt="الصحراء البيضاء 3 أيام مع كهف جارا من القاهرة" loading="lazy"><div class="b"><h3>الصحراء البيضاء 3 أيام مع كهف جارا من القاهرة</h3><p>سفاري الصحراء البيضاء 3 أيام / ليلتان من القاهرة مع كهف جارا: البرنامج، السعر على واتساب، الدفع بعد الرحلة. الحجز عبر واتساب.</p></div></a>
-<a class="card hub-card" data-days="2" data-dest="white-desert" href="/nye/"><img width="1080" height="810" src="/img/camp-night-fire.webp" alt="New Year's Eve in the desert" loading="lazy"><div class="b"><h3>New Year's Eve in the desert</h3><p><span class="hlang">بالإنجليزية</span></p></div></a>
-<a class="card hub-card" data-days="2" data-dest="white-desert" href="/valentines/"><img width="1080" height="810" src="/img/couple-giant-mushroom-formation.webp" alt="Valentine's Day in the desert" loading="lazy"><div class="b"><h3>Valentine's Day in the desert</h3><p><span class="hlang">بالإنجليزية</span></p></div></a>
-<a class="card hub-card" data-days="2" data-dest="white-desert" href="/christmas-new-year-white-desert/"><img width="1080" height="810" src="/img/camp-dusk-bluehour.webp" alt="Christmas and New Year" loading="lazy"><div class="b"><h3>Christmas and New Year</h3><p><span class="hlang">بالإنجليزية</span></p></div></a>
-<a class="card hub-card" data-days="2" data-dest="white-desert" href="/orthodox-christmas/"><img width="1080" height="810" src="/img/camp-tents-starry-night.webp" alt="Orthodox Christmas, 7 January" loading="lazy"><div class="b"><h3>Orthodox Christmas, 7 January</h3><p><span class="hlang">بالإنجليزية</span></p></div></a>
+<div id="hubGrid"><div class="hub-grid">
+<a class="hub-card" data-days="2" data-dest="white-desert black-desert crystal-mountain agabat-valley" href="/ar/safari-al-sahra-al-bayda-yawman/"><img width="1080" height="810" src="/img/mushroom-rock-sunset-pano.webp" alt="رحلة سفاري الصحراء البيضاء ليومين من القاهرة" loading="lazy"><div class="b"><h3>رحلة سفاري الصحراء البيضاء ليومين من القاهرة</h3><p>برنامج يوم بيوم لرحلتنا سفاري الصحراء البيضاء ليومين من القاهرة: الصحراء السوداء، وادي عجبات، التخييم تحت النجوم، صخرة المشروم والتزلج على الرمال.</p></div></a>
+<a class="hub-card" data-days="3" data-dest="white-desert" href="/white-desert-explorer-3-days/"><img width="1080" height="810" src="/img/white-chalk-field-mounds.webp" alt="White Desert Explorer, 3 days" loading="lazy"><div class="b"><h3>White Desert Explorer, 3 days</h3><p><span class="hlang">بالإنجليزية</span></p></div></a>
+<a class="hub-card" data-days="3" data-dest="white-desert bahariya" href="/white-desert-bahariya-adventure-3-days/"><img width="1080" height="810" src="/img/golden-sky-oasis-view.webp" alt="White Desert and Bahariya, 3 days" loading="lazy"><div class="b"><h3>White Desert and Bahariya, 3 days</h3><p><span class="hlang">بالإنجليزية</span></p></div></a>
+<a class="hub-card" data-days="3" data-dest="white-desert gara-cave" href="/ar/safari-al-sahra-al-bayda-thalatha-ayyam-kahf-gara/"><img width="1080" height="810" src="/img/p07-gara-cave.webp" alt="الصحراء البيضاء 3 أيام مع كهف جارا من القاهرة" loading="lazy"><div class="b"><h3>الصحراء البيضاء 3 أيام مع كهف جارا من القاهرة</h3><p>سفاري الصحراء البيضاء 3 أيام / ليلتان من القاهرة مع كهف جارا: البرنامج، السعر على واتساب، الدفع بعد الرحلة. الحجز عبر واتساب.</p></div></a>
+<a class="hub-card" data-days="2" data-dest="white-desert" href="/nye/"><img width="1080" height="810" src="/img/camp-night-fire.webp" alt="New Year's Eve in the desert" loading="lazy"><div class="b"><h3>New Year's Eve in the desert</h3><p><span class="hlang">بالإنجليزية</span></p></div></a>
+<a class="hub-card" data-days="2" data-dest="white-desert" href="/valentines/"><img width="1080" height="810" src="/img/couple-giant-mushroom-formation.webp" alt="Valentine's Day in the desert" loading="lazy"><div class="b"><h3>Valentine's Day in the desert</h3><p><span class="hlang">بالإنجليزية</span></p></div></a>
+<a class="hub-card" data-days="2" data-dest="white-desert" href="/christmas-new-year-white-desert/"><img width="1080" height="810" src="/img/camp-dusk-bluehour.webp" alt="Christmas and New Year" loading="lazy"><div class="b"><h3>Christmas and New Year</h3><p><span class="hlang">بالإنجليزية</span></p></div></a>
+<a class="hub-card" data-days="2" data-dest="white-desert" href="/orthodox-christmas/"><img width="1080" height="810" src="/img/camp-tents-starry-night.webp" alt="Orthodox Christmas, 7 January" loading="lazy"><div class="b"><h3>Orthodox Christmas, 7 January</h3><p><span class="hlang">بالإنجليزية</span></p></div></a>
 </div></div>
 <script>(function(){var b=document.querySelectorAll('.hub-filters button');
 if(!b.length)return;var c=[].slice.call(document.querySelectorAll('#hubGrid .hub-card'));
