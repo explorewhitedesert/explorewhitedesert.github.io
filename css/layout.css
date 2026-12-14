@@ -855,3 +855,27 @@ footer.foot>.wrap>address.nap,footer .wrap>address.nap,address.nap{grid-column:1
    Declaring it at 100% turns the boost off, so the copy renders at the size the CSS asks for. */
 html{-webkit-text-size-adjust:100%!important;text-size-adjust:100%!important}
 body,body *{-webkit-text-size-adjust:100%!important;text-size-adjust:100%!important}
+
+/* The bottom bar's row, hardened: the label takes the leftover space and truncates, the green
+   button keeps its own width and can never be pushed past the right edge by a long label
+   (the home page bar reads "2 Days / One Night Camping · 1 night · Pay after the trip"). */
+@media (max-width:900px){
+  html body .sticky .sticky-in{
+    display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;align-items:center!important;
+    gap:8px!important;width:100%!important;min-width:0!important;box-sizing:border-box!important
+  }
+  html body .sticky .price-zone{
+    flex:1 1 0%!important;min-width:0!important;max-width:none!important;display:flex!important;
+    flex-direction:row!important;flex-wrap:nowrap!important;align-items:baseline!important;gap:6px!important;
+    overflow:hidden!important;white-space:nowrap!important
+  }
+  html body .sticky .price-zone>*{
+    min-width:0!important;overflow:hidden!important;text-overflow:ellipsis!important;white-space:nowrap!important
+  }
+  html body .sticky .btn,html body .sticky a.btn,html body .sticky button{
+    flex:0 0 auto!important;width:auto!important;max-width:54vw!important;min-width:0!important;
+    display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;
+    min-height:46px!important;padding:11px 16px!important;font-size:.95rem!important;border-radius:999px!important;
+    white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;box-sizing:border-box!important
+  }
+}
