@@ -36,3 +36,12 @@
   /* every page except the home keeps exactly one WhatsApp control: the circle */
   body:not(.home) nav.nav .nav-cta{display:none!important}
 }
+/* above the phone breakpoint the header keeps its own button, not the circle */
+@media (min-width:900px){ nav.nav a.nav-wa{display:none!important} }
+@media (max-width:899px){
+  /* the name must never be cut, and the circle must never sit under the menu button */
+  nav.nav .brand span{overflow:visible!important;text-overflow:clip!important;white-space:nowrap!important}
+  nav.nav .brand{min-width:0!important;flex:0 1 auto!important}
+  nav.nav .nav-right{display:flex!important;align-items:center!important;gap:8px!important;flex:0 0 auto!important}
+  nav.nav .ewd-nav-btn{position:static!important;margin:0!important;flex:0 0 auto!important}
+}
