@@ -268,17 +268,23 @@
     var mouthX=figL+figW*edgeAt(MOUTH);
     var minTop=sr.top+58;                            /* 12px clear of the Menu button */
     var right=Math.round(mouthX-34);                 /* fixed edge for every line: no sideways jump */
-    var w=Math.max(180,Math.min(430,right-(sr.left+12)));
-    chat.style.width=w+'px';
-    var h=chat.offsetHeight||54;
-    /* the lowest y where his body is still 6px clear of the bubble edge */
-    var bottom=Math.round(mouthY);
-    for(var y=Math.round(mouthY);y<figT+figH;y++){
-      if(figL+figW*edgeAt((y-figT)/figH) < right+6) break;
-      bottom=y;
+    var w,h,bottom,top;
+    for(var pass=0;pass<6;pass++){
+      w=Math.max(180,Math.min(430,right-(sr.left+12)));
+      chat.style.width=w+'px';
+      h=chat.offsetHeight||54;
+      /* the lowest y where his body is still 6px clear of the bubble edge */
+      bottom=Math.round(mouthY);
+      for(var y=Math.round(mouthY);y<figT+figH;y++){
+        if(figL+figW*edgeAt((y-figT)/figH) < right+6) break;
+        bottom=y;
+      }
+      top=Math.max(Math.round(minTop),Math.round(bottom-h));
+      /* the bubble's whole height must clear the shoulder: otherwise pull the right edge in */
+      var lowEdge=figL+figW*edgeAt(Math.min(0.999,(top+h-figT)/figH));
+      if(lowEdge>=right+8||w<=180) break;
+      right=Math.round(lowEdge-10);
     }
-    var top=Math.round(bottom-h);
-    if(top<minTop) top=Math.round(minTop);
     chat.style.left=Math.round(right-w-sr.left)+'px';
     chat.style.top=Math.round(top-sr.top)+'px';
     var tail=Math.min(h-12,Math.round(mouthY-top));
