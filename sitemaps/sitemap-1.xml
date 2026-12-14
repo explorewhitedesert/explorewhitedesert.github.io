@@ -1971,6 +1971,11 @@
 <url>
   <loc>https://explorewhitedesert.com/book/</loc>
   <lastmod>2026-12-14</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/book/"/>
+  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/book/"/>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/book/"/>
+  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/book/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/book/"/>
  </url>
  <url>
   <loc>https://explorewhitedesert.com/white-desert-from-uk/camping/</loc>
