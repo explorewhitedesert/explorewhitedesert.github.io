@@ -1540,7 +1540,7 @@ details.menu.lang[open]>.panel.langs{display:grid!important;position:absolute!im
 /* the header was white type sitting straight on the photo, legible only on the night frames.
    A cream bar with ink links reads on every frame, bright or dark, and matches the scrolled state. */
 @media (min-width:900px){
-  body .head-fix{background:rgba(251,247,240,.95)!important;box-shadow:0 1px 0 rgba(43,28,16,.12)!important;
+  body .head-fix{background:#fbf7f0!important;box-shadow:0 1px 0 rgba(43,28,16,.12)!important;
     -webkit-backdrop-filter:blur(10px)!important;backdrop-filter:blur(10px)!important}
   body .head-fix .navlinks a,body .head-fix .nav a:not(.btn),body .head-fix .nav .brand,
   body .head-fix .nav-right a:not(.btn){color:#2b1c10!important}
@@ -1557,4 +1557,9 @@ details.menu.lang[open]>.panel.langs{display:grid!important;position:absolute!im
 }
 @media (max-width:899px){
   body.home .hero.hero-home::after{background:linear-gradient(180deg,rgba(0,0,0,.18) 0%,rgba(0,0,0,.06) 16%,rgba(0,0,0,.42) 44%,rgba(0,0,0,.66) 74%,rgba(0,0,0,.74) 100%)!important}
+}
+
+/* the Thursday line was ink for a cream page; on the hero photo it needs to read as light ink */
+@media (min-width:900px){
+  body.home .hero.hero-home .hero-thursday{color:rgba(255,255,255,.88)!important}
 }
