@@ -1065,3 +1065,29 @@ html[dir="rtl"] body .ewd-top>span,html[dir="rtl"] body .trustbar>span,html[lang
   }
   html body:has(.ewd-top) article{max-width:none!important;margin-inline:0!important}
 }
+
+/* The rail card itself, built by site.js on article templates at 1200px and up. It sits in the
+   grid's rail column, sticks below the strip and the nav, and carries the same WhatsApp action.
+   The fixed card is suppressed there so there is only ever one. */
+@media (min-width:1200px){
+  html body.ewd-rail-on .sticky{display:none!important}
+  html body .ewd-rail{
+    grid-column:2!important;grid-row:1!important;align-self:start!important;
+    position:sticky!important;top:160px!important;
+    width:340px!important;max-width:340px!important;box-sizing:border-box!important
+  }
+  html body .ewd-rail-in{
+    background:#fff;border:1px solid rgba(23,19,15,.12);border-radius:18px;padding:18px;
+    box-shadow:0 14px 34px rgba(0,0,0,.10)
+  }
+  html body .ewd-rail .promise{
+    display:block!important;margin:0 0 10px!important;color:#5a5044!important;
+    font-size:12.5px!important;line-height:1.35!important;text-align:left!important
+  }
+  html body .ewd-rail .btn{
+    display:flex!important;align-items:center!important;justify-content:center!important;gap:9px!important;
+    width:100%!important;max-width:100%!important;min-height:50px!important;padding:13px 16px!important;
+    border-radius:14px!important;background:#25D366!important;color:#fff!important;font-weight:800!important;
+    font-size:.95rem!important;text-decoration:none!important;white-space:nowrap!important;box-sizing:border-box!important
+  }
+}
