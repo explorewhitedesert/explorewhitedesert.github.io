@@ -1609,3 +1609,14 @@ body .sticky .btn:not(.btn-wa){color:#2b1c10!important}
    centre rule in site-home.css: line one sat at the left edge while line two was centred. ===== */
 body.home .hero.hero-home .hero-in>h1.hero-h1-a,
 body.home .hero.hero-home .hero-in>h1.hero-h1-a>span{text-align:center!important}
+
+/* ===== 20261214cs: the business name never gets cut. No ellipsis, no clipped overflow: the name
+   shows whole on a phone, and if the row is tight the type and the mark give way first. ===== */
+@media (max-width:520px){
+  nav.nav .wrap .brand,body nav.nav .wrap .brand{overflow:visible!important;min-width:0!important}
+  nav.nav .wrap .brand span,body nav.nav .wrap .brand span{
+    overflow:visible!important;text-overflow:clip!important;white-space:nowrap!important;
+    font-size:12.5px!important;letter-spacing:0!important}
+  nav.nav .wrap .brand img,body nav.nav .wrap .brand img{width:24px!important;height:24px!important}
+  nav.nav .wrap .brand{gap:6px!important}
+}
