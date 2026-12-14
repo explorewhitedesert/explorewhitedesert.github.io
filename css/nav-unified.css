@@ -6,7 +6,7 @@
   nav.nav .nav-cta,
   nav.nav a.nav-wa{
     display:inline-flex!important;align-items:center!important;justify-content:center!important;
-    width:34px!important;height:34px!important;min-width:34px!important;min-height:34px!important;
+    width:40px!important;height:40px!important;min-width:40px!important;min-height:40px!important;
     padding:0!important;margin:0!important;border:0!important;border-radius:50%!important;
     background:#25d366!important;color:#fff!important;
     font-size:0!important;line-height:0!important;letter-spacing:0!important;
@@ -15,7 +15,7 @@
   }
   nav.nav .nav-right a[href*="wa.me/"] svg,
   nav.nav .nav-cta svg,
-  nav.nav a.nav-wa svg{width:18px!important;height:18px!important;fill:currentColor!important;color:#fff!important;display:block!important}
+  nav.nav a.nav-wa svg{width:20px!important;height:20px!important;fill:currentColor!important;color:#fff!important;display:block!important}
   /* only one WhatsApp control in the header */
   nav.nav .nav-right a[href*="wa.me/"]~a[href*="wa.me/"]{display:none!important}
   /* order: brand, pill, circle, menu */
@@ -27,8 +27,8 @@
   /* one circle only: the older text button goes when the circle is there */
   nav.nav:has(.nav-wa) .nav-cta{display:none!important}
   /* the language pill sits between the name and the circle, same height as the circle */
-  nav.nav .nav-right .langdd{order:1!important;height:34px!important;align-self:center!important;display:inline-flex!important;align-items:center!important}
-  nav.nav .nav-right .langdd>summary{height:34px!important;display:inline-flex!important;align-items:center!important;padding:0 11px!important;border-radius:999px!important}
+  nav.nav .nav-right .langdd{order:1!important;height:40px!important;align-self:center!important;display:inline-flex!important;align-items:center!important}
+  nav.nav .nav-right .langdd>summary{height:40px!important;display:inline-flex!important;align-items:center!important;padding:0 11px!important;border-radius:999px!important}
   nav.nav .nav-right .nav-wa{order:2!important}
   nav.nav .nav-right .menu.lang{order:1!important}
 }
