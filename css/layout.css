@@ -1119,3 +1119,27 @@ html[dir="rtl"] body .ewd-top>span,html[dir="rtl"] body .trustbar>span,html[lang
     font-size:.95rem!important;text-decoration:none!important;white-space:nowrap!important;box-sizing:border-box!important
   }
 }
+
+/* Item 7: the desktop small print sat below a readable size. */
+@media (min-width:901px){
+  .hp-l3{font-size:13px!important;line-height:1.45!important}
+  .glance li b{font-size:12px!important}
+}
+
+/* Item 13: an inline link on the dark hero band fell back to the browser's blue. */
+header.hero p a,header.hero p a:not([class]){color:inherit!important;text-decoration:underline!important;
+  text-decoration-color:rgba(255,255,255,.55)!important;text-underline-offset:3px!important;font-weight:600!important}
+
+/* /book/ price bar: the same rule as every other template - out of the way at the top of the page,
+   in when the guest scrolls, bottom right, never over a line of body text. */
+body.book-page .sticky.bkbar{left:auto!important;right:24px!important;width:340px!important;
+  max-width:calc(100vw - 48px)!important;bottom:20px!important;border-radius:16px!important;
+  box-shadow:0 18px 40px rgba(0,0,0,.35)!important}
+body.book-page .sticky.bkbar.bar-hidden{opacity:0!important;visibility:hidden!important;
+  transform:translateY(140%)!important;pointer-events:none!important}
+body.book-page .sticky.bkbar.show{opacity:1!important;visibility:visible!important;
+  transform:none!important;pointer-events:auto!important}
+@media (max-width:900px){
+  body.book-page .sticky.bkbar{left:0!important;right:0!important;width:100%!important;
+    max-width:none!important;bottom:0!important;border-radius:0!important}
+}

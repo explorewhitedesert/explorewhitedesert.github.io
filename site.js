@@ -410,3 +410,35 @@ new IntersectionObserver(function(e){document.body.classList.toggle("ewd-pastcta
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', pill);
   else pill();
 })();
+
+/* Old-nav pages: the language pill listed bare two-letter codes. Give it the same native names the
+   rest of the site uses, and the two locales its list was missing, so the pill reads the same
+   everywhere. The links stay the page's own. */
+(function () {
+  var NAMES = {en:'English',ar:'\u0627\u0644\u0639\u0631\u0628\u064a\u0629',de:'Deutsch',fr:'Fran\u00e7ais',es:'Espa\u00f1ol',it:'Italiano',pt:'Portugu\u00eas',nl:'Nederlands',da:'Dansk',sv:'Svenska',pl:'Polski',cs:'\u010ce\u0161tina',ru:'\u0420\u0443\u0441\u0441\u043a\u0438\u0439',tr:'T\u00fcrk\u00e7e',ja:'\u65e5\u672c\u8a9e',ko:'\ud55c\uad6d\uc5b4',zh:'\u4e2d\u6587'};
+  function run() {
+    var dd = document.querySelector('body > nav:not(.nav) details.langdd');
+    if (!dd) return;
+    var box = dd.querySelector('.langs');
+    if (!box || box.getAttribute('data-native') === '1') return;
+    var have = {};
+    [].forEach.call(box.querySelectorAll('a'), function (a) {
+      var m = (a.getAttribute('href') || '').match(/^\/([a-z]{2})(\/|$)/);
+      var code = m ? m[1] : 'en';
+      have[code] = 1;
+      if (NAMES[code]) a.textContent = NAMES[code];
+      a.setAttribute('hreflang', code);
+    });
+    ['tr', 'zh'].forEach(function (code) {
+      if (have[code]) return;
+      var a = document.createElement('a');
+      a.href = '/' + code + '/';
+      a.textContent = NAMES[code];
+      a.setAttribute('hreflang', code);
+      box.appendChild(a);
+    });
+    box.setAttribute('data-native', '1');
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
+  else run();
+})();
