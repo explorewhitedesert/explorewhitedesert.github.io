@@ -471,3 +471,12 @@ html.wd-cookie-open .ewd-pb{display:none!important}
   body .sticky{transform:none!important}
   body:has(.sticky .sticky-in){padding-bottom:calc(180px + env(safe-area-inset-bottom))!important}
 }
+
+/* LINE sits beside WhatsApp as a second, clearly secondary way to reach us. It is never the green
+   primary action and never replaces the WhatsApp button. */
+.line-pill{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin:10px 0 0 10px;
+  padding:.8em 1.25em;border-radius:999px;border:2px solid #06c755;background:#fff;color:#06a244;
+  font:800 .95rem/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;text-decoration:none;
+  vertical-align:middle}
+.line-pill:hover{background:#eafaf0}
+footer .line-pill{border:0;background:none;padding:0;margin:0;font-weight:700;color:inherit;text-decoration:none;border-bottom:1px solid currentColor}
