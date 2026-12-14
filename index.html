@@ -282,7 +282,7 @@ html.wd-cookie-open body{padding-bottom:var(--cookieH,96px)}
   </div>
 <div id="kimoPop" aria-hidden="true">
   <img class="kp-photo" src="/img/kimo-pop-2x.png" alt="Kareem, your guide in the White Desert" width="143" height="196">
-  <span class="kp-say">push on me</span>
+  <span class="kp-say">Click on me</span>
 </div>
 </header>
 
@@ -969,7 +969,7 @@ body.kimo-open #kimoPop{opacity:0!important;visibility:hidden!important}
 <script>
 (function(){
 var el=document.getElementById('kimoPop'); if(!el) return;
-var say=el.querySelector('.kp-say'), txt='push on me', n=0, shown=false;
+var say=el.querySelector('.kp-say'), txt='Click on me', n=0, shown=false;
 say.textContent='';
 function set(on){el.classList.toggle('on',on);el.setAttribute('aria-hidden',on?'false':'true');}
 function type(){ if(n<=txt.length){ say.textContent=txt.slice(0,n); n++; setTimeout(type,60); } }
