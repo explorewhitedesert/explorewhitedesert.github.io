@@ -2,19 +2,21 @@
    overflow, which the hero already needs for its carousel. */
 .hero.hero-home{overflow:hidden}
 
-.kimo-rope{position:absolute;right:0;top:0;width:44px;height:214px;z-index:5;
+.kimo-rope{position:absolute;right:10px;top:50px;width:60px;height:176px;z-index:5;
   touch-action:none;cursor:grab;background:none;border:0;padding:0;display:flex;
-  justify-content:flex-end;align-items:flex-start}
+  justify-content:center;align-items:flex-start;
+  animation:kimoDrop 1.9s cubic-bezier(.22,.9,.28,1) both}
+@keyframes kimoDrop{0%{transform:translateY(-120%)}58%{transform:translateY(3%)}78%{transform:translateY(-1%)}100%{transform:none}}
 .kimo-rope:active{cursor:grabbing}
 .kimo-rope:focus-visible{outline:2px solid #c9a227;outline-offset:2px;border-radius:10px}
 .kimo-rope canvas{display:none}
-.kimo-cord{display:block;width:22px;height:210px;pointer-events:none;
+.kimo-cord{display:block;width:15px;height:142px;pointer-events:none;
   transform-origin:top center;will-change:transform;
   filter:drop-shadow(3px 5px 4px rgba(0,0,0,.38)) drop-shadow(0 1px 2px rgba(0,0,0,.26));
-  animation:kimoCord 9.5s cubic-bezier(.42,0,.38,1) infinite}
+  animation:kimoCord 9.5s cubic-bezier(.42,0,.38,1) 1.9s infinite}
 /* the lower half lags behind the top, which is what makes a hanging rope read as a rope */
 .kimo-cord i{display:block;width:100%;height:100%;transform-origin:top center;
-  animation:kimoCordLag 9.5s cubic-bezier(.42,0,.38,1) infinite}
+  animation:kimoCordLag 9.5s cubic-bezier(.42,0,.38,1) 1.9s infinite}
 @keyframes kimoCord{
   0%{transform:rotate(-.55deg)}
   14%{transform:rotate(.85deg)}
@@ -116,8 +118,7 @@
 .kimo-stage.on .kimo-ground{opacity:1}
 
 @media (min-width:901px){
-  .kimo-rope{right:clamp(28px,7vw,120px);top:0;width:44px;height:214px}
-  .kimo-cord{width:22px;height:210px}
+  .kimo-rope{right:clamp(28px,7vw,120px);top:60px}
   .kimo-stage{gap:26px;padding:0 40px}
   .kimo-line{font-size:.95rem}
   .kimo-figwrap{height:min(470px,80%);aspect-ratio:428/1360}
@@ -148,3 +149,12 @@ body .sticky .pay{font-size:10px!important;line-height:1.3!important;letter-spac
 [dir=rtl] .hero.hero-home .hero-in>.hero-kicker,
 [dir=rtl] .hero.hero-home .hero-in>.hero-rev{padding-left:0}}
 @media (min-width:901px){[dir=rtl] .kimo-rope{right:auto;left:clamp(28px,7vw,120px)}}
+
+/* curtain cord label: small, gold, under the cord, appears after the cord has dropped */
+.kimo-pull{position:absolute;left:50%;top:146px;width:74px;transform:translateX(-50%);text-align:center;
+  font:600 10px/1.15 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.12em;text-transform:uppercase;
+  color:#f0cf7a;text-shadow:0 1px 3px rgba(0,0,0,.85),0 0 8px rgba(0,0,0,.5);pointer-events:none;
+  opacity:0;animation:kimoPullIn .8s ease 2.2s forwards}
+@keyframes kimoPullIn{to{opacity:1}}
+[dir=rtl] .kimo-rope{right:auto;left:26px}
+@media (prefers-reduced-motion:reduce){.kimo-rope{animation:none}.kimo-pull{animation:none;opacity:1}}
