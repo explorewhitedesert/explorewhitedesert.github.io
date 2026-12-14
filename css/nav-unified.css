@@ -1,0 +1,38 @@
+/* One header shape for every page and every language.
+   Mobile: logo at the left, the language pill, one green WhatsApp circle, the menu button.
+   The circle is always the same size, the same green, in the same place; only the language changes. */
+@media (max-width:899px){
+  nav.nav .nav-right a[href*="wa.me/"],
+  nav.nav .nav-cta,
+  nav.nav a.nav-wa{
+    display:inline-flex!important;align-items:center!important;justify-content:center!important;
+    width:34px!important;height:34px!important;min-width:34px!important;min-height:34px!important;
+    padding:0!important;margin:0!important;border:0!important;border-radius:50%!important;
+    background:#25d366!important;color:#fff!important;
+    font-size:0!important;line-height:0!important;letter-spacing:0!important;
+    box-shadow:0 4px 12px rgba(16,110,60,.30)!important;
+    flex:0 0 auto!important;overflow:hidden!important;text-decoration:none!important;
+  }
+  nav.nav .nav-right a[href*="wa.me/"] svg,
+  nav.nav .nav-cta svg,
+  nav.nav a.nav-wa svg{width:18px!important;height:18px!important;fill:currentColor!important;color:#fff!important;display:block!important}
+  /* only one WhatsApp control in the header */
+  nav.nav .nav-right a[href*="wa.me/"]~a[href*="wa.me/"]{display:none!important}
+  /* order: brand, pill, circle, menu */
+  nav.nav .nav-in>.brand{order:1!important}
+  nav.nav .nav-in>.nav-right{order:8!important;margin-inline-start:auto!important;gap:6px!important;flex:0 0 auto!important}
+  nav.nav .nav-in>.ewd-nav-btn{order:9!important}
+}
+@media (max-width:899px){
+  /* one circle only: the older text button goes when the circle is there */
+  nav.nav:has(.nav-wa) .nav-cta{display:none!important}
+  /* the language pill sits between the name and the circle, same height as the circle */
+  nav.nav .nav-right .langdd{order:1!important;height:34px!important;align-self:center!important;display:inline-flex!important;align-items:center!important}
+  nav.nav .nav-right .langdd>summary{height:34px!important;display:inline-flex!important;align-items:center!important;padding:0 11px!important;border-radius:999px!important}
+  nav.nav .nav-right .nav-wa{order:2!important}
+  nav.nav .nav-right .menu.lang{order:1!important}
+}
+@media (max-width:899px){
+  /* every page except the home keeps exactly one WhatsApp control: the circle */
+  body:not(.home) nav.nav .nav-cta{display:none!important}
+}
