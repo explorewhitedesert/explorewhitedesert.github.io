@@ -512,19 +512,80 @@ footer .kakao-pill{border:0;background:none;padding:0;margin:0;font-weight:700;c
   .contact-duo{grid-template-columns:minmax(0,1fr) auto}
 }
 
-/* Phone footer: it read as one long centred link dump. The footer's own two groups become two
-   labelled blocks side by side, so the eye has somewhere to land. Desktop keeps the row shape. */
+/* Footer as one aligned structure: the logo, three labelled columns, the contact block, then the
+   legal row attached to it instead of floating below in dead space. */
+footer .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 28px;align-items:start;text-align:left}
+footer .wrap>.foot-logo{grid-column:1/-1;margin:0}
+footer .footcols{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 28px;align-items:start}
+footer .footnav,footer .footguides,footer .social:not(.findus){display:flex!important;flex-direction:column;
+  align-items:flex-start;gap:0;margin:0;text-align:left;justify-content:flex-start!important}
+footer .footnav a,footer .footguides a,footer .social a{display:block;padding:5px 0!important;min-height:0!important;text-align:left}
+footer .footcols .fsep{display:none!important}
+footer .social.findus,footer .wrap>div:not(.footcols):not(.foot-meta),footer .wrap>small,footer .foot-meta{grid-column:1/-1}
+footer .foot-meta{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 24px;align-items:start;
+  border-top:1px solid rgba(23,19,15,.14);margin:6px 0 0;padding:14px 0 0}
+footer .foot-meta .wd-legal{margin:0!important;text-align:right}
+
+/* One label per column, one string per language. Swap a line to change a label. */
+footer .footnav::before,footer .footguides::before,footer .social:not(.findus)::before{
+  display:block;font:800 .7rem/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  letter-spacing:.12em;text-transform:uppercase;opacity:.62;margin:0 0 8px}
+footer .footnav::before{content:"The trip"}
+footer .footguides::before{content:"Guides"}
+footer .social:not(.findus)::before{content:"Follow us"}
+html[lang^="de"] footer .footnav::before{content:"Die Reise"}
+html[lang^="de"] footer .footguides::before{content:"Ratgeber"}
+html[lang^="de"] footer .social:not(.findus)::before{content:"Folgen Sie uns"}
+html[lang^="fr"] footer .footnav::before{content:"Le voyage"}
+html[lang^="fr"] footer .footguides::before{content:"Guides"}
+html[lang^="fr"] footer .social:not(.findus)::before{content:"Suivez-nous"}
+html[lang^="es"] footer .footnav::before{content:"El viaje"}
+html[lang^="es"] footer .footguides::before{content:"Guías"}
+html[lang^="es"] footer .social:not(.findus)::before{content:"Síguenos"}
+html[lang^="it"] footer .footnav::before{content:"Il viaggio"}
+html[lang^="it"] footer .footguides::before{content:"Guide"}
+html[lang^="it"] footer .social:not(.findus)::before{content:"Seguici"}
+html[lang^="pt"] footer .footnav::before{content:"A viagem"}
+html[lang^="pt"] footer .footguides::before{content:"Guias"}
+html[lang^="pt"] footer .social:not(.findus)::before{content:"Siga-nos"}
+html[lang^="nl"] footer .footnav::before{content:"De reis"}
+html[lang^="nl"] footer .footguides::before{content:"Gidsen"}
+html[lang^="nl"] footer .social:not(.findus)::before{content:"Volg ons"}
+html[lang^="da"] footer .footnav::before{content:"Rejsen"}
+html[lang^="da"] footer .footguides::before{content:"Guides"}
+html[lang^="da"] footer .social:not(.findus)::before{content:"Følg os"}
+html[lang^="sv"] footer .footnav::before{content:"Resan"}
+html[lang^="sv"] footer .footguides::before{content:"Guider"}
+html[lang^="sv"] footer .social:not(.findus)::before{content:"Följ oss"}
+html[lang^="cs"] footer .footnav::before{content:"Zájezd"}
+html[lang^="cs"] footer .footguides::before{content:"Průvodce"}
+html[lang^="cs"] footer .social:not(.findus)::before{content:"Sledujte nás"}
+html[lang^="pl"] footer .footnav::before{content:"Wycieczka"}
+html[lang^="pl"] footer .footguides::before{content:"Poradniki"}
+html[lang^="pl"] footer .social:not(.findus)::before{content:"Obserwuj nas"}
+html[lang^="ar"] footer .footnav::before{content:"الرحلة"}
+html[lang^="ar"] footer .footguides::before{content:"الأدلة"}
+html[lang^="ar"] footer .social:not(.findus)::before{content:"تابعنا"}
+html[lang^="ru"] footer .footnav::before{content:"Поездка"}
+html[lang^="ru"] footer .footguides::before{content:"Гиды"}
+html[lang^="ru"] footer .social:not(.findus)::before{content:"Подписывайтесь"}
+html[lang^="tr"] footer .footnav::before{content:"Tur"}
+html[lang^="tr"] footer .footguides::before{content:"Rehberler"}
+html[lang^="tr"] footer .social:not(.findus)::before{content:"Bizi takip edin"}
+html[lang^="ja"] footer .footnav::before{content:"ツアー"}
+html[lang^="ja"] footer .footguides::before{content:"ガイド"}
+html[lang^="ja"] footer .social:not(.findus)::before{content:"SNSでフォロー"}
+html[lang^="ko"] footer .footnav::before{content:"투어"}
+html[lang^="ko"] footer .footguides::before{content:"가이드"}
+html[lang^="ko"] footer .social:not(.findus)::before{content:"SNS 팔로우"}
+html[lang^="zh"] footer .footnav::before{content:"行程"}
+html[lang^="zh"] footer .footguides::before{content:"指南"}
+html[lang^="zh"] footer .social:not(.findus)::before{content:"关注我们"}
+
+/* Phones: two columns of labels, the contact block stacked under them. */
 @media (max-width:899px){
-  footer .wrap{display:grid!important;grid-template-columns:1fr 1fr;gap:18px 16px;align-items:start;text-align:left}
-  footer .wrap>.foot-logo,footer .wrap>.foot-brand,footer .wrap>.wrap.foot{grid-column:1/-1}
-  footer .footnav,footer .social{display:flex!important;flex-direction:column;align-items:flex-start!important;
-    gap:0!important;text-align:left;justify-content:flex-start!important;margin:0!important}
-  footer .footnav a,footer .social a{padding:6px 0!important;min-height:0!important;text-align:left}
-  footer .social .fsep{display:none!important}
-  footer .social.findus{grid-column:1/-1;flex-direction:row!important;flex-wrap:wrap;gap:2px 10px!important;align-items:center}
-  footer .social.findus a{padding:4px 0!important}
-  html[lang^="en"] footer .footnav::before{content:"The trip";display:block;font:800 .72rem/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
-    letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin:0 0 6px}
-  html[lang^="en"] footer .social:not(.findus)::before{content:"Follow us";display:block;font:800 .72rem/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
-    letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin:0 0 6px}
+  footer .wrap{grid-template-columns:1fr}
+  footer .footcols{grid-template-columns:1fr 1fr;gap:18px 16px}
+  footer .foot-meta{grid-template-columns:1fr}
+  footer .foot-meta .wd-legal{text-align:left}
 }
