@@ -706,22 +706,26 @@ body.home .hero.hero-home h1.hero-h1-a{
   text-shadow:0 2px 18px rgba(0,0,0,.58),0 1px 3px rgba(0,0,0,.42);
   color:#fffdf7!important;
   background-color:transparent!important;
-  background-image:linear-gradient(100deg,#fffdf7 0%,#fffdf7 34%,#f3b62e 44%,#ffeec2 50%,#f3b62e 56%,#fffdf7 66%,#fffdf7 100%)!important;
-  background-size:300% 100%!important;background-repeat:no-repeat!important;
-  background-position:100% 0;
+  /* two layers clipped to the text: a solid warm white underneath, and a narrow gold
+     band above it that starts off the box and travels across. At rest only the white
+     layer is over the letters, so the headline reads white between passes. */
+  background-image:linear-gradient(100deg,rgba(243,182,46,0) 0%,rgba(243,182,46,0) 26%,#e8a92b 42%,#fff3cc 50%,#e8a92b 58%,rgba(243,182,46,0) 74%,rgba(243,182,46,0) 100%),linear-gradient(#fffdf7,#fffdf7)!important;
+  background-size:34% 100%,100% 100%!important;
+  background-repeat:no-repeat,no-repeat!important;
+  background-position:-45% 0,0 0;
   -webkit-background-clip:text!important;background-clip:text!important;
   -webkit-text-fill-color:transparent!important;
   animation:h1shine 12s ease-in-out infinite;
 }
 @keyframes h1shine{
-  0%,10%{background-position:100% 0}
-  44%{background-position:0% 0}
-  100%{background-position:0% 0}
+  0%,10%{background-position:-45% 0,0 0}
+  44%{background-position:145% 0,0 0}
+  100%{background-position:145% 0,0 0}
 }
 @keyframes h1shineR{
-  0%,10%{background-position:0% 0}
-  44%{background-position:100% 0}
-  100%{background-position:100% 0}
+  0%,10%{background-position:145% 0,0 0}
+  44%{background-position:-45% 0,0 0}
+  100%{background-position:-45% 0,0 0}
 }
 html[dir="rtl"] body.home .hero.hero-home h1.hero-h1-a{animation-name:h1shineR}
 @media (max-width:899px){
