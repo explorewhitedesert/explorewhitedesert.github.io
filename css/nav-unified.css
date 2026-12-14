@@ -166,3 +166,5 @@ body:not(.home) .head-fix>.topline{height:44px!important;min-height:44px!importa
 body:not(.home) .head-fix>.topline>.wrap{display:flex!important;align-items:center!important;justify-content:space-between!important;width:100%!important}
 /* inside .head-fix the strip is in flow, so the header carries no 44px offset */
 body:not(.home) .head-fix nav.nav{margin-top:0!important;top:auto!important;position:static!important}
+/* the strip is one 44px band on every inner page */
+body:not(.home) .ewd-top{height:44px!important;min-height:44px!important;max-height:44px!important;box-sizing:border-box!important}
