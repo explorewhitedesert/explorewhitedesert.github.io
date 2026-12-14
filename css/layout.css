@@ -780,6 +780,12 @@ footer.foot>.wrap>address.nap,footer .wrap>address.nap,address.nap{grid-column:1
   html body .photos>*{min-width:0!important;max-width:100%!important}
   html body .photos img,html body .photos video{width:100%!important;max-width:100%!important;height:auto!important;display:block!important}
   html body #program .photos{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+
+  /* 2. The booking card is position:sticky below 980px (a plain rule after the 980px media query
+     wins over its `position:static`), so it pins at top:96px and a full-bleed .vband photo slides
+     up underneath it: at 360 the card is 472px tall and pinned while the band passes behind it.
+     In the flow no band can pass under it. Desktop keeps the sticky card. */
+  html body .bookcard{position:static!important;top:auto!important}
   html body .split.photos{grid-template-columns:repeat(2,minmax(0,1fr))!important}
 
 
