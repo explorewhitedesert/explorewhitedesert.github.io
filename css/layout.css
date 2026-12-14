@@ -1384,3 +1384,12 @@ footer .waCta-p{color:#4a3a28!important;text-shadow:none!important}
   font-family:inherit!important}
 .hero .hero-promise{color:#fff8ec!important;font-size:.95rem!important;letter-spacing:.02em}
 .hero .hero-kicker{color:#fff8ec!important}
+
+/* ===== 20261214bn: the hero slider stays, but the text no longer depends on the frame being dark.
+   The left scrim is deep enough to hold cream type over a bright sunset frame, and the frames that
+   carried a grey cast are out of the set. Slower cross-fade so it reads as a showcase. ===== */
+.hero.hero-home:before{background:linear-gradient(90deg,rgba(6,5,4,.86) 0%,rgba(6,5,4,.6) 40%,rgba(6,5,4,.2) 64%,rgba(6,5,4,0) 80%)!important}
+.hero .hero-in{text-shadow:0 1px 2px rgba(6,5,4,.45)}
+.hero .hero-in h1,.hero .hero-in .hero-promise,.hero .hero-in .hero-sub,.hero .hero-in .hero-rev,
+.hero .hero-in .hero-proof{text-shadow:0 1px 3px rgba(6,5,4,.55)}
+.hc-slide{transition:opacity 1.2s ease!important}
