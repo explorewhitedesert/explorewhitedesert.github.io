@@ -1362,3 +1362,11 @@ footer .waCta-p{color:#4a3a28!important;text-shadow:none!important}
     border-radius:0!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
     width:100vw!important;gap:8px!important}
 }
+
+/* 20261214bk: the newsletter band's numbered steps and its trust list carried their own white and
+   near-white rules (bare <b>, <span>, ul.trust), which the first pass missed and which left them
+   invisible on the cream. Restated here, with the buttons inside the band kept white on green. */
+.nudge b,.nudge strong{color:#2b1c10!important}
+.nudge span,.nudge li,.nudge ul,.nudge ul.trust,.nudge ul.trust-book,.nudge .trust li{color:#4a3a28!important}
+.nudge ul.trust b,.nudge ul.trust-book b,.nudge li b{color:#2b1c10!important}
+.nudge .btn,.nudge .btn span,.nudge .btn b,.nudge button span,.nudge a.btn{color:#fff!important}
