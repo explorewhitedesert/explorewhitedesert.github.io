@@ -924,3 +924,15 @@ body,body *{-webkit-text-size-adjust:100%!important;text-size-adjust:100%!import
     padding-right:min(calc(min(420px,100vw - 36px) + 24px),max(0px,100vw - 741px))!important
   }
 }
+
+/* The trip page's article column kept the card gutter on its own inner wrappers even after the
+   outer wrapper dropped it, so at 1024 the copy was 236px wide inside a 592px column. Inside the
+   two-column layout the book card is the right-hand column, so the article needs no gutter at all:
+   its inner wrappers keep their normal 18px padding and take the full column. */
+@media (min-width:901px){
+  html body:has(.ewd-top) .cols>.trip-main .wrap,
+  html body:has(.ewd-top) .cols>.trip-main section>.wrap,
+  html body:has(.ewd-top) .cols>.trip-main div.wrap{
+    padding-right:18px!important;max-width:none!important;width:auto!important
+  }
+}
