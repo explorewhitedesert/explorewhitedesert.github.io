@@ -289,6 +289,9 @@
     var onSlide=hero.querySelector('.hc-slide.is-on');
     if(onSlide) onSlide.classList.add('kimo-pin');
     loadPhoto();
+    /* the foreground crest is the same photo, scaled and blurred, so it always matches the frame on screen */
+    var fg=stage.querySelector('.kimo-fg'), onImg=onSlide&&onSlide.querySelector('img');
+    if(fg&&onImg){ fg.src=onImg.currentSrc||onImg.src; }
     stage.classList.add('on');
     hero.classList.add('kimo-on');
     stage.removeAttribute('aria-hidden');
