@@ -36,11 +36,26 @@
     window.addEventListener('resize', place, { passive: true });
     window.addEventListener('scroll', place, { passive: true });
 
+    /* Hide while the booking form is on screen. Checked on scroll rather than with an
+       IntersectionObserver, because the deferred photos above it shift the page as they load. */
     var tgt = document.querySelector(target);
-    if (tgt && 'IntersectionObserver' in window) {
-      new IntersectionObserver(function (entries) {
-        entries.forEach(function (x) { bar.classList.toggle('hide', x.isIntersecting); });
-      }, { threshold: 0.05 }).observe(tgt);
+    var ticking = false;
+    function inView() {
+      if (!tgt) return false;
+      var r = tgt.getBoundingClientRect();
+      return r.top < window.innerHeight - 120 && r.bottom > 0;
     }
+    function sync() {
+      bar.classList.toggle('hide', inView());
+      ticking = false;
+    }
+    function queue() {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(sync);
+    }
+    sync();
+    window.addEventListener('scroll', queue, { passive: true });
+    window.addEventListener('resize', queue, { passive: true });
   });
 })();
