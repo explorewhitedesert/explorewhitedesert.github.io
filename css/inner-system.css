@@ -70,3 +70,8 @@ body.guide-page .nav .langdd>summary{display:inline-flex!important;align-items:c
   width:auto!important;height:auto!important;min-width:0!important;padding:7px 11px!important;border-radius:999px!important;
   background:rgba(43,28,16,.06)!important;color:#2b1c10!important;font:800 12px/1 system-ui,-apple-system,"Segoe UI",sans-serif!important;letter-spacing:.02em!important;box-shadow:none!important}
 body.guide-page .nav .langdd>summary svg{display:none!important}
+
+/* Arabic: the review line is longer than English and wraps to two lines, pushing the whole
+   hero down 29px. One size step down keeps it on one line so every block below lands on the
+   English pixel. Reported as a deliberate trade-off. */
+[dir="rtl"] .hero-rev{font-size:13.7px!important}
