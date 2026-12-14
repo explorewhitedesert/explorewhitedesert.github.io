@@ -21,7 +21,6 @@ h3{font-size:1.1rem!important;line-height:1.2!important}
 @media (max-width:420px){.nav .nav-wa{width:34px;height:34px}.nav .nav-wa svg{width:18px;height:18px}}
 .nav .nav-right a.nav-wa{display:inline-flex!important}
 .subhero .crumbs,.subhero .breadcrumbs,.subhero nav[aria-label*="readcrumb"]{display:none!important}
-body .ewd-top,html body .ewd-top{display:none!important;height:0!important;overflow:hidden!important}
 .subhero .crumb::before,.subhero .crumb::after{content:none!important;display:none!important}
 .nav .langdd>summary svg{display:none!important}
 .nav .langdd>summary{border-radius:999px!important;padding:6px 12px!important;background:rgba(43,28,16,.08)!important;font:800 12.5px/1 system-ui,-apple-system,"Segoe UI",sans-serif!important;letter-spacing:.02em;border:0!important;list-style:none}
@@ -79,9 +78,6 @@ body.guide-page .nav .langdd>summary svg{display:none!important}
 /* the "cite this guide" snippet: wrap inside the box instead of running off the screen */
 body.guide-page textarea{white-space:pre-wrap!important;overflow-wrap:anywhere!important;word-break:break-word!important;height:auto!important;min-height:92px!important}
 
-/* the shell reserves a 44px sticky offset for the old top strip; it is hidden on guide pages,
-   so the header has to sit at the very top while scrolling */
-body.guide-page .nav{top:0!important}
 
 /* the guide header has to match the home header: full width, same height, logo at the left
    edge, then the language pill, the WhatsApp circle and the menu */
@@ -99,3 +95,5 @@ body.guide-page .nav{top:0!important}
 /* the language list is a dropdown, not a permanent column: closed it must not sit over the page */
 .nav .langdd .langs{display:none!important}
 .nav .langdd[open] .langs{display:grid!important}
+/* the top strip is back on every page, so the sticky header parks under it */
+body.guide-page .nav{top:44px!important}

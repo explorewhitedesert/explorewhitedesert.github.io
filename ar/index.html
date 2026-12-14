@@ -664,6 +664,16 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})
 #kimoPop .kp-say{position:absolute;right:62px;top:16px;box-sizing:border-box;text-align:left;background:#fffdf8;color:#241708;border:0;border-radius:14px;padding:8px 12px;font:700 13px/1.15 system-ui,-apple-system,"Segoe UI",sans-serif;white-space:nowrap;box-shadow:0 6px 18px rgba(58,24,4,.20)}
 #kimoPop .kp-say:after{content:"";position:absolute;right:-7px;bottom:6px;width:0;height:0;border:7px solid transparent;border-left-color:#fffdf8;border-right:0}
 body.kimo-open #kimoPop{opacity:0!important;visibility:hidden!important}
+
+@media (max-width:430px){
+  /* at 390 the hero has no free space: the words land on the last text line and on the button,
+     so on a phone the photograph alone carries the invitation and pulses gently */
+  #kimoPop{bottom:0!important;right:4px!important}
+  #kimoPop .kp-say{display:none!important}
+  #kimoPop .kp-photo{height:84px!important;animation:kpPulse 2.6s ease-in-out infinite}
+}
+@keyframes kpPulse{0%,100%{transform:scale(1);opacity:.96}50%{transform:scale(1.04);opacity:1}}
+@media (prefers-reduced-motion:reduce){#kimoPop .kp-photo{animation:none}}
 </style>
 <script>
 (function(){
