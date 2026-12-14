@@ -159,3 +159,4 @@ body:not(.home):not([data-trip-kind="program"]) nav.nav a.nav-cta{box-sizing:bor
 @media (min-width:901px){
   body:not(.home):not([data-trip-kind="program"]) .sticky{display:none!important}
 }
+html body{padding-top:0!important}
