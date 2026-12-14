@@ -659,3 +659,28 @@ footer .waCta .waCta-b,footer .waCta .waCta-g{text-decoration:underline;text-und
 footer .waCta .waCta-p{opacity:.85}
 /* On desktop the fixed bar never shows, so the space it reserved under the page goes away. */
 @media (min-width:901px){body:has(.sticky){padding-bottom:0!important}}
+
+/* homepage footer: one footer, not two stacked. Three labelled groups, then the
+   trust / confirm / WhatsApp rows, and the copyright last. Phone: two columns. */
+footer.foot>.wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 28px;align-items:start}
+footer.foot>.wrap>.foot-brand{grid-column:1;order:1}
+footer.foot>.wrap>p:first-of-type{grid-column:1;order:2}
+footer.foot>.wrap>.foot-nav{grid-column:2;order:3}
+footer.foot>.wrap>.foot-meta{grid-column:3;order:4}
+footer.foot>.wrap>address.nap{grid-column:3;order:5;margin:14px 0 0}
+footer.foot>.wrap>.more-pages{grid-column:3;order:6}
+footer.foot>.wrap>.foot-find,footer.foot>.wrap>.foot-trust,footer.foot>.wrap>.confirm,footer.foot>.wrap>.waCta,footer.foot>.wrap>small{grid-column:1/-1}
+footer.foot>.wrap>.foot-find{order:7}
+footer.foot>.wrap>.foot-trust{order:8}
+footer.foot>.wrap>.confirm{order:9}
+footer.foot>.wrap>.waCta{order:10}
+footer.foot>.wrap>small{order:11;margin-top:6px}
+@media(max-width:640px){
+ footer.foot>.wrap{grid-template-columns:1fr 1fr;gap:8px 16px}
+ footer.foot>.wrap>.foot-brand{grid-column:1/-1;order:1}
+ footer.foot>.wrap>.foot-nav{grid-column:1;order:2}
+ footer.foot>.wrap>p:first-of-type{grid-column:2;order:3}
+ footer.foot>.wrap>.foot-meta{grid-column:1/-1;order:4}
+ footer.foot>.wrap>address.nap{grid-column:1/-1;order:5}
+ footer.foot>.wrap>.more-pages{grid-column:1/-1;order:6}
+}
