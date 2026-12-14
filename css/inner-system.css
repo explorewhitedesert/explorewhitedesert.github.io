@@ -154,3 +154,8 @@ body:not(.home):not([data-trip-kind="program"]) nav.nav a.nav-cta{
 body:not(.home):not([data-trip-kind="program"]) nav.nav .nav-right a.btn,
 body:not(.home):not([data-trip-kind="program"]) nav.nav>.wrap>.nav-right a.btn,
 body:not(.home):not([data-trip-kind="program"]) nav.nav a.nav-cta{box-sizing:border-box!important}
+/* the bottom booking bar stays the only booking control on a phone; on a wide screen the
+   header button carries it and the bar floats over the copy */
+@media (min-width:901px){
+  body:not(.home):not([data-trip-kind="program"]) .sticky{display:none!important}
+}
