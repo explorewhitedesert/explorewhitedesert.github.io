@@ -1258,3 +1258,18 @@ body.home .hero.hero-home .hero-in{text-shadow:0 1px 2px rgba(0,0,0,.35)}
   .crumbs::-webkit-scrollbar,.breadcrumb::-webkit-scrollbar,.breadcrumbs::-webkit-scrollbar{display:none}
   .crumbs>*,.breadcrumb>*,.breadcrumbs>*{white-space:nowrap!important;flex:0 0 auto!important}
 }
+
+/* ===== 20261214bg: palette, surface 1 of 3. The five-fact band under the hero was a black slab.
+   It is now a cream surface with dark ink, the labels in a small dark gold, and thin hairlines
+   instead of the white ones. Every rule inside it is flipped in the same block so nothing that
+   was white on black is left white on cream. ===== */
+.glance{background:#f7f1e4!important;color:#2b1c10!important;
+  border-top:1px solid rgba(43,28,16,.14)!important;border-bottom:1px solid rgba(43,28,16,.1)!important}
+.glance li{color:#2b1c10!important;border-left:1px solid rgba(43,28,16,.14)!important}
+.glance li:first-child{border-left:0!important}
+.glance b{color:#8a6524!important}
+@media (max-width:900px){
+  .glance li{border-top:1px solid rgba(43,28,16,.14)!important;border-left:1px solid rgba(43,28,16,.14)!important}
+  .glance li:first-child{border-left:0!important}
+  .glance li:nth-child(odd){border-left:0!important}
+}
