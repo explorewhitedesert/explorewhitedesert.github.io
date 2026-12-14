@@ -1041,3 +1041,27 @@ html[dir="rtl"] body .ewd-top>span,html[dir="rtl"] body .trustbar>span,html[lang
   html body table:not(:has(td[data-label]))>thead,
   html body table:not(:has(td[data-label]))>tbody{display:table!important;width:100%!important}
 }
+
+/* Item 15 and 6: the article templates were pinned left with a 444px band of empty cream down the
+   right, because that gutter only reserved space for a card that sits in the corner of the viewport.
+   From 1200px up the page wrapper is now a real two-column grid: an 820px content column and a
+   360px rail, the pair centred, and the WhatsApp card is moved into the rail band instead of the
+   corner, so the band carries the card and no line of text ever sits under it. Below 1200 nothing
+   changes. */
+@media (min-width:1200px){
+  html body:has(.ewd-top)>div.wrap:not(:has(.cols)){
+    padding-right:0!important;padding-left:0!important;
+    display:grid!important;
+    grid-template-columns:minmax(0,820px) 360px!important;
+    column-gap:40px!important;justify-content:center!important;
+    max-width:1240px!important;margin-inline:auto!important;box-sizing:border-box!important
+  }
+  html body:has(.ewd-top)>div.wrap:not(:has(.cols))>*{
+    grid-column:1!important;min-width:0!important;max-width:100%!important
+  }
+  html body:has(.ewd-top) .sticky{
+    right:calc((100vw - min(100vw,1240px)) / 2 + 10px)!important;
+    width:340px!important;max-width:340px!important
+  }
+  html body:has(.ewd-top) article{max-width:none!important;margin-inline:0!important}
+}
