@@ -49,9 +49,10 @@ def build(variant, lang):
     block = m.group(0)
     rev = re.search(r'<i class="hp-l2">(.*?)</i>', block, re.S)
     rev_html = rev.group(1).strip() if rev else ''
+    rev_text = re.sub(r'^[\s\u2605\u00b7]+', '', re.sub(r'<[^>]+>', '', rev_html)).strip()
     review = ('<p class="pv-rev"><span class="pv-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>'
               ' <a href="https://www.tripadvisor.com/Attraction_Review-g303850-d32977405-Reviews-Explore_White_Desert_Bawiti-Bawiti_Giza_Governorate.html"'
-              ' rel="noopener" target="_blank">%s</a></p>' % re.sub(r'<[^>]+>', '', rev_html))
+              ' rel="noopener" target="_blank">%s</a></p>' % rev_text)
     kicker = '<p class="pv-kicker">%s</p>' % cfg['kicker']
     s = s.replace(block, kicker + review, 1)
     # the headline itself
