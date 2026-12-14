@@ -709,7 +709,7 @@ body.home .hero.hero-home h1.hero-h1-a{
   /* two layers clipped to the text: a solid warm white underneath, and a narrow gold
      band above it that starts off the box and travels across. At rest only the white
      layer is over the letters, so the headline reads white between passes. */
-  background-image:linear-gradient(100deg,rgba(243,182,46,0) 0%,rgba(243,182,46,0) 26%,#e8a92b 42%,#fff3cc 50%,#e8a92b 58%,rgba(243,182,46,0) 74%,rgba(243,182,46,0) 100%),linear-gradient(#fffdf7,#fffdf7)!important;
+  background-image:linear-gradient(100deg,rgba(245,196,74,0) 0%,rgba(245,196,74,0) 26%,#f2b01e 42%,#fff6d8 50%,#f2b01e 58%,rgba(245,196,74,0) 74%,rgba(245,196,74,0) 100%),linear-gradient(#fffdf7,#fffdf7)!important;
   background-size:34% 100%,100% 100%!important;
   background-repeat:no-repeat,no-repeat!important;
   background-position:-45% 0,0 0;
