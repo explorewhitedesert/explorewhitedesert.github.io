@@ -730,7 +730,7 @@ body.home .hero.hero-home h1.hero-h1-a{
 html[dir="rtl"] body.home .hero.hero-home h1.hero-h1-a{animation-name:h1shineR}
 @media (max-width:899px){
   body.home .hero.hero-home h1.hero-h1-a{
-    font-size:min(1.9rem,calc((100vw - 44px)/var(--h1em,14)*1.9))!important; line-height:1.04!important; margin:0 0 .28em!important;
+    font-size:min(1.62rem,calc((100vw - 108px)/var(--h1em,14)*1.9))!important; line-height:1.04!important; margin:0 0 .28em!important;
     text-wrap:balance;
   }
 }

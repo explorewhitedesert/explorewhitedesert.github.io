@@ -134,3 +134,9 @@ html body .hero.hero-home{align-items:start!important}
    gradient that is strongest behind the text and gone by the horizon line */
 .hc-slide.hc-veil::after{content:"";position:absolute;inset:0;pointer-events:none;
   background:linear-gradient(180deg,rgba(6,5,4,0) 0%,rgba(6,5,4,.04) 30%,rgba(6,5,4,.30) 46%,rgba(6,5,4,.42) 62%,rgba(6,5,4,.46) 84%,rgba(6,5,4,.30) 100%)}
+
+/* the rope owns a 64px column on the right (left in RTL); no hero text may enter it */
+@media (max-width:779px){
+  html body .hero.hero-home .hero-in{padding-right:64px!important;box-sizing:border-box!important}
+  html[dir=rtl] body .hero.hero-home .hero-in{padding-right:0!important;padding-left:64px!important}
+}
