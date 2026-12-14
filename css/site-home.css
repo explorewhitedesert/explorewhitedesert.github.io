@@ -647,3 +647,26 @@ section.sec.jsm.seen{opacity:1;transform:none;transition:opacity .55s cubic-bezi
 .timeline li span{display:block;width:auto;max-width:100%}
 .timeline li img,.daycard img,.day-cols img{max-width:100%;height:auto}
 }
+
+/* 20261214: homepage first screen. Below 900px every booking pill was hidden (the rule above
+   leaves only the sticky bar, which appears on scroll), so the first screen had no way to book.
+   The homepage keeps one booking action in the header at every width, and on phones the brand
+   wordmark gives up its room instead. The phone scrim is also lighter so the desert reads
+   behind the copy; the photo itself is untouched. */
+@media (max-width:900px){
+  body.home nav.nav .wrap .nav-right a.nav-cta{display:inline-flex!important;align-items:center!important;justify-content:center!important;
+    gap:6px!important;font-size:.72rem!important;line-height:1!important;padding:.62em .85em!important;white-space:nowrap!important;
+    background:#158443!important;color:#fff!important;border:0!important;border-radius:999px!important;text-decoration:none!important;
+    box-shadow:0 4px 12px rgba(31,170,85,.28)!important}
+  body.home nav.nav .wrap .nav-right a.nav-cta svg{width:14px!important;height:14px!important;flex:0 0 auto!important}
+  body.home nav.nav .wrap .nav-right{gap:8px!important}
+}
+@media (max-width:520px){
+  body.home nav.nav .wrap .brand span{display:none!important}
+  body.home nav.nav .wrap .brand{min-width:0!important}
+}
+@media (max-width:779px){
+  body.home .hero.hero-home::after{background:linear-gradient(180deg,rgba(0,0,0,.30),rgba(0,0,0,.08) 46%,rgba(0,0,0,.40))!important}
+  body.home .hero.hero-home h1{text-shadow:0 2px 16px rgba(0,0,0,.60),0 1px 3px rgba(0,0,0,.45)}
+  body.home .hero.hero-home .hero-sub,body.home .hero.hero-home .hero-proof,body.home .hero.hero-home .promise-line{text-shadow:0 1px 10px rgba(0,0,0,.65)}
+}
