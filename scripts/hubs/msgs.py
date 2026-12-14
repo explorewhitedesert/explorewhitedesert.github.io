@@ -73,3 +73,47 @@ SPRINGS = {
  'pt': 'Fontes', 'nl': 'Bronnen', 'ar': 'العيون', 'ru': 'Источники', 'pl': 'Źródła', 'sv': 'Källor',
  'da': 'Kilder', 'cs': 'Prameny', 'tr': 'Kaynaklar', 'ja': '泉', 'ko': '샘', 'zh': '泉水',
 }
+
+# "2 days" / "3 days" badge on the trip photos, per language
+DAYS = {
+ 'en': {2: '2 days', 3: '3 days'}, 'de': {2: '2 Tage', 3: '3 Tage'}, 'fr': {2: '2 jours', 3: '3 jours'},
+ 'es': {2: '2 días', 3: '3 días'}, 'it': {2: '2 giorni', 3: '3 giorni'}, 'pt': {2: '2 dias', 3: '3 dias'},
+ 'nl': {2: '2 dagen', 3: '3 dagen'}, 'ar': {2: 'يومان', 3: '3 أيام'}, 'ru': {2: '2 дня', 3: '3 дня'},
+ 'pl': {2: '2 dni', 3: '3 dni'}, 'sv': {2: '2 dagar', 3: '3 dagar'}, 'da': {2: '2 dage', 3: '3 dage'},
+ 'cs': {2: '2 dny', 3: '3 dny'}, 'tr': {2: '2 gün', 3: '3 gün'}, 'ja': {2: '2日間', 3: '3日間'},
+ 'ko': {2: '2일', 3: '3일'}, 'zh': {2: '2 天', 3: '3 天'},
+}
+
+# review proof beside the H1 on every tour page
+REVIEW = {
+ 'en': '5.0 · 15 reviews on TripAdvisor', 'de': '5,0 · 15 Bewertungen auf TripAdvisor',
+ 'fr': '5,0 · 15 avis sur TripAdvisor', 'es': '5,0 · 15 opiniones en TripAdvisor',
+ 'it': '5,0 · 15 recensioni su TripAdvisor', 'pt': '5,0 · 15 avaliações no TripAdvisor',
+ 'nl': '5,0 · 15 beoordelingen op TripAdvisor', 'ar': '5.0 · 15 تقييمًا على TripAdvisor',
+ 'ru': '5,0 · 15 отзывов на TripAdvisor', 'pl': '5,0 · 15 opinii na TripAdvisor',
+ 'sv': '5,0 · 15 omdömen på TripAdvisor', 'da': '5,0 · 15 anmeldelser på TripAdvisor',
+ 'cs': '5,0 · 15 recenzí na TripAdvisor', 'tr': "5,0 · TripAdvisor'da 15 yorum",
+ 'ja': '5.0 · TripAdvisorの15件のレビュー', 'ko': '5.0 · TripAdvisor 리뷰 15개',
+ 'zh': '5.0 · TripAdvisor 15 条评价',
+}
+
+ALL_PHOTOS = {
+ 'en': 'All photos', 'de': 'Alle Fotos', 'fr': 'Toutes les photos', 'es': 'Todas las fotos',
+ 'it': 'Tutte le foto', 'pt': 'Todas as fotos', 'nl': 'Alle foto\u2019s', 'ar': 'كل الصور',
+ 'ru': 'Все фото', 'pl': 'Wszystkie zdjęcia', 'sv': 'Alla foton', 'da': 'Alle fotos',
+ 'cs': 'Všechny fotky', 'tr': 'Tüm fotoğraflar', 'ja': 'すべての写真', 'ko': '모든 사진', 'zh': '全部照片',
+}
+
+# "from $265 per person", the same shape the site already uses in English.
+# The dollar figure is written exactly as the site writes it.
+PRICE = {
+ 'en': 'From $%d per person', 'de': 'ab $%d pro Person', 'fr': 'à partir de $%d par personne',
+ 'es': 'desde $%d por persona', 'it': 'da $%d a persona', 'pt': 'desde $%d por pessoa',
+ 'nl': 'vanaf $%d per persoon', 'ar': 'من $%d للفرد', 'ru': 'от $%d с человека',
+ 'pl': 'od $%d za osobę', 'sv': 'från $%d per person', 'da': 'fra $%d per person',
+ 'cs': 'od $%d na osobu', 'tr': "kişi başı $%d'den itibaren", 'ja': '1名あたり$%dから',
+ 'ko': '1인 $%d부터', 'zh': '每人 $%d 起',
+}
+
+# program key -> price per person (Kareem's December 7 list)
+PROGRAM_PRICE = {'safari-2': 125, 'gara-3': 265, 'bahariya-3': 245, 'explorer-3': 235}

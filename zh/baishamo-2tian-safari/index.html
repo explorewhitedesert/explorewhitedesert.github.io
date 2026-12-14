@@ -281,10 +281,10 @@ if(document.readyState!=='loading')go();else document.addEventListener('DOMConte
     </div>
   </div></nav>
 <header class="subhero">
-  <img srcset="/img/tent-sunset-480.webp 480w, /img/tent-sunset.webp 1200w" sizes="(max-width:760px) 94vw, 60vw" width="1200" height="1593" src="/img/tent-sunset.webp" alt="橙色落日下的沙漠帐篷" fetchpriority="high">
+  <div class="pgrid gal-grid"><a class="pg-t" href="/img/tent-sunset.webp"><img src="/img/tent-sunset.webp" alt="橙色落日下的沙漠帐篷" loading="eager" decoding="async"></a><a class="pg-t" href="/img/camp-night-fire.webp"><img src="/img/camp-night-fire.webp" alt="夜晚帐篷旁围坐篝火的客人" loading="lazy" decoding="async"></a><a class="pg-t" href="/img/telescope-stars.webp"><img src="/img/telescope-stars.webp" alt="白色沙漠银河下架设的望远镜" loading="lazy" decoding="async"></a><a class="pg-t pg-more" href="/img/tent-sunset.webp"><span>全部照片<br><b>7</b></span></a><a class="pg-extra" href="/img/chalk-vista.webp"><img src="/img/chalk-vista.webp" alt="" loading="lazy"></a><a class="pg-extra" href="/img/black-desert-volcano-wide.webp"><img src="/img/black-desert-volcano-wide.webp" alt="" loading="lazy"></a><a class="pg-extra" href="/img/agabat-valley-panorama-tiny-people.webp"><img src="/img/agabat-valley-panorama-tiny-people.webp" alt="" loading="lazy"></a></div>
   <div class="hero-inner wrap" style="padding:0 20px 56px">
     <div class="crumb"><a href="/zh/">首页</a> &middot; 2天1夜行程</div>
-    <p class="offer-line" style="margin:10px 0 14px;padding:12px 14px;background:#efe6d6;color:#2b1c10;border-radius:10px;font-weight:600;line-height:1.45">开罗出发2天1晚，按人计价。行程结束后付款。日期任选，可从酒店或开罗机场接送。</p><h1>两天一夜：完整行程。</h1>
+    <p class="offer-line" style="margin:10px 0 14px;padding:12px 14px;background:#efe6d6;color:#2b1c10;border-radius:10px;font-weight:600;line-height:1.45">开罗出发2天1晚，按人计价。行程结束后付款。日期任选，可从酒店或开罗机场接送。</p><h1>两天一夜：完整行程。</h1><p class="rev-proof"><span class="rev-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <a href="https://www.tripadvisor.com/Attraction_Review-g303850-d32977405-Reviews-Explore_White_Desert_Bawiti-Bawiti_Giza_Governorate.html" rel="noopener" target="_blank">5.0 · TripAdvisor 15 条评价</a></p>
 
     <p style="font-size:clamp(1rem,2.4vw,1.25rem);max-width:36em;margin:.7em 0 1.3em;text-shadow:0 1px 12px rgba(0,0,0,.55)">从第一天在开罗接您，到第二天送您回去，中间发生的每一件事，都是我们实际带团的样子。</p>
     <p style="margin-top:1em;font-size:.98rem;color:#fff;opacity:.95;text-shadow:0 1px 12px rgba(0,0,0,.6)">行程结束后再付款，日期由您决定。</p>
@@ -389,5 +389,24 @@ if(document.readyState!=='loading')go();else document.addEventListener('DOMConte
 if(!b||!p)return;function set(o){p.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');document.documentElement.style.overflow=o?'hidden':''}
 b.addEventListener('click',function(){set(p.hidden)});
 p.addEventListener('click',function(e){if(e.target===p||e.target.closest('.ewd-nav-close'))set(false)});
-document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();</script></body>
+document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();</script><style id="tourproof-css">
+.rev-proof{margin:.15em 0 .9em;font-size:.95rem;color:inherit;opacity:.95;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.rev-proof .rev-stars{color:#f2b01e;letter-spacing:.06em;font-size:1rem;text-shadow:0 1px 6px rgba(0,0,0,.25)}
+.rev-proof a{color:inherit;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.pgrid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:3px;width:100%}
+.pgrid a.pg-t{display:block;aspect-ratio:4/3;overflow:hidden;background:#1b140d}
+.pgrid a.pg-t img{width:100%;height:100%;object-fit:cover;display:block}
+.pgrid a.pg-extra{display:none}
+.pg-more{display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+ background:#17130f!important;color:#fbf7f0!important;text-decoration:none;font-weight:800;font-size:.92rem;text-align:center;line-height:1.25}
+.pg-more b{font-size:1.5rem;font-weight:800;letter-spacing:-.02em}
+.pg-more:hover{background:#241d16!important}
+.subhero.photo-band .pgrid{height:min(42svh,360px);min-height:300px;grid-template-rows:1fr 1fr}
+.subhero.photo-band .pgrid a.pg-t{aspect-ratio:auto;height:100%}
+@media(max-width:699px){.subhero.photo-band .pgrid{height:min(34svh,300px);min-height:250px}}
+@media(min-width:700px){
+ .pgrid{grid-template-columns:repeat(4,1fr)}
+ .subhero.photo-band .pgrid{grid-template-rows:1fr}
+}
+</style><script src="/js/lightbox.js?v=20261214a" defer></script></body>
 </html>

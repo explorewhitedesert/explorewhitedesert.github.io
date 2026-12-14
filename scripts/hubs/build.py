@@ -210,11 +210,15 @@ def card_html(lang, entry, kind, alt, price, L):
         attrs += ' data-days="%s"' % days
     if dests:
         attrs += ' data-dest="%s"' % dests
-    p = '<p class="hprice">%s</p>' % esc(price) if (price and lang == 'en' and key == 'safari-2') else ''
+    amount = msgs.PROGRAM_PRICE.get(key)
+    p = '<p class="hprice">%s</p>' % esc(L['price_tmpl'] % amount) if amount else ''
     badge = ''
+    dnum = int(days) if days else 2
+    if dnum in L['days_badge']:
+        badge = '<span class="hdays">%s</span>' % esc(L['days_badge'][dnum])
     if lang != 'en' and not amap.get(lang):
         # the page exists only in English: say so on the card, not after the click
-        badge = '<span class="hlang-badge" aria-hidden="true">EN</span>'
+        badge += '<span class="hlang-badge" aria-hidden="true">EN</span>'
         desc = '<span class="hlang">%s</span>' % esc(L['en_only'])
     return ('<a class="hub-card"%s href="%s"><span class="hub-thumb"><img width="1080" height="810" src="%s" '
             'alt="%s" loading="lazy">%s</span>'
@@ -243,6 +247,7 @@ FILTER_CSS = """<style id="hub-css">
 .hub-card .hprice{margin-top:2px;font-weight:800;color:#b8501c}
 .hub-card .hlang{font-size:.82rem;font-weight:700;color:#8a7f70}
 .hub-thumb{position:relative;display:block}
+.hdays{position:absolute;bottom:10px;inset-inline-end:10px;background:rgba(251,247,240,.94);color:#17130f;font:800 .76rem/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;letter-spacing:.02em;padding:8px 11px;border-radius:999px;box-shadow:0 2px 10px rgba(0,0,0,.18)}
 .hlang-badge{position:absolute;top:10px;inset-inline-start:10px;background:rgba(12,10,8,.82);color:#fff;font:800 .72rem/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;letter-spacing:.1em;padding:7px 9px;border-radius:8px}
 .hub-empty{flex:1 1 100%;margin:16px 0 0;padding:18px 20px;background:#fffdf9;border:1px solid rgba(23,19,15,.14);border-radius:14px}
 .hub-empty p{margin:0 0 10px;font-weight:600}
@@ -338,6 +343,8 @@ def langdata(lang):
     L['en_only'] = msgs.EN_ONLY[lang]
     L['count_one'] = msgs.COUNT_ONE[lang]
     L['springs'] = msgs.SPRINGS[lang]
+    L['days_badge'] = msgs.DAYS[lang]
+    L['price_tmpl'] = msgs.PRICE[lang]
     return L
 
 
