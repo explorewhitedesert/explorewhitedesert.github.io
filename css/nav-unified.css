@@ -168,3 +168,7 @@ body:not(.home) .head-fix>.topline>.wrap{display:flex!important;align-items:cent
 body:not(.home) .head-fix nav.nav{margin-top:0!important;top:auto!important;position:static!important}
 /* the strip is one 44px band on every inner page */
 body:not(.home) .ewd-top{height:44px!important;min-height:44px!important;max-height:44px!important;box-sizing:border-box!important}
+/* where the header button ended up as a direct child of .wrap, it belongs at the right end */
+@media (min-width:901px){
+  html body:not(.home) nav.nav>.wrap>a.btn{order:4!important;margin-inline-start:8px!important}
+}
