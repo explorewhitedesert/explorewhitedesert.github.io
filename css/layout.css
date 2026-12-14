@@ -709,3 +709,9 @@ body:has(.sticky.bkbar){padding-bottom:190px!important}
    thirteen links. Three labels stay exactly as given. */
 footer.foot>.wrap>.foot-nav{display:grid;grid-template-columns:1fr 1fr;gap:2px 18px;align-content:start}
 @media(max-width:640px){footer.foot>.wrap>.foot-nav{grid-template-columns:1fr}}
+
+/* /book/ bar: beat the page's own inset card rules. */
+html body .sticky.bkbar{display:block!important;position:fixed!important;left:0!important;right:0!important;bottom:0!important;width:100%!important;max-width:none!important;transform:none!important;visibility:visible!important;background:#140e08!important;padding:10px 16px calc(10px + env(safe-area-inset-bottom))!important;box-shadow:0 -8px 24px rgba(0,0,0,.35)!important;z-index:9980!important;pointer-events:auto!important;border-radius:0!important}
+html body .sticky.bkbar .bkbar-in{max-width:1180px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:14px 24px;flex-wrap:wrap;width:100%}
+html body .sticky.bkbar .bkbar-btn{flex:none!important;width:auto!important;max-width:none!important;min-height:48px!important;padding:12px 22px!important;border-radius:14px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;box-shadow:none!important;pointer-events:auto}
+@media(max-width:640px){html body .sticky.bkbar .bkbar-in{flex-direction:column;align-items:stretch;gap:10px}html body .sticky.bkbar .bkbar-btn{width:100%!important}}
