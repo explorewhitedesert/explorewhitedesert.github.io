@@ -879,3 +879,16 @@ body,body *{-webkit-text-size-adjust:100%!important;text-size-adjust:100%!import
     white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;box-sizing:border-box!important
   }
 }
+
+/* Below 480px the bar's label block is only ~134px wide, and an ellipsis there reads as
+   "2 Days / ... 1. Pay ...". The two secondary spans leave the bar on a narrow phone and the
+   title takes the whole block on two lines, so the label is readable next to a whole button. */
+@media (max-width:480px){
+  html body .sticky .price-zone{flex-wrap:wrap!important;align-items:center!important;gap:0 6px!important}
+  html body .sticky .price-zone .pp,html body .sticky .price-zone .pay{display:none!important}
+  html body .sticky .price-zone b,html body .sticky .price-zone .sticky-price{
+    white-space:normal!important;text-overflow:clip!important;max-width:100%!important;
+    display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;
+    overflow:hidden!important;line-height:1.15!important
+  }
+}
