@@ -1273,3 +1273,22 @@ body.home .hero.hero-home .hero-in{text-shadow:0 1px 2px rgba(0,0,0,.35)}
   .glance li:first-child{border-left:0!important}
   .glance li:nth-child(odd){border-left:0!important}
 }
+
+/* ===== 20261214bh: palette, surface 2 of 3. The footer was a black wall. It is now the same cream
+   as the fact band, with dark ink, dark hairlines on the phone chips, and gold only on hover.
+   Every colour rule inside the footer is restated here so no light text is left on a light surface. */
+footer,footer.foot{background:#f7f1e4!important;color:#2b1c10!important;
+  border-top:1px solid rgba(43,28,16,.14)!important}
+footer a,footer.foot a{color:#2b1c10!important}
+footer a:hover,footer.foot a:hover{color:#8a6524!important}
+footer .foot-find,footer small,footer .nap,footer address,footer .confirm,footer p,footer li,
+footer .waCta-p,footer .foot-brand span{color:#4a3a28!important}
+footer .foot-brand span{color:#2b1c10!important}
+footer .foot-nav a,footer .foot-meta a,footer .footnav a,footer .footguides a,footer .social a,
+footer.foot .foot-nav a,footer.foot .foot-meta a{border-color:rgba(43,28,16,.22)!important}
+footer .foot-nav::before,footer .foot-meta::before,footer .footnav::before,
+footer .footguides::before,footer .social::before,footer.foot .wrap>p:first-of-type::before{
+  color:#8a6524!important}
+footer .waCta-b{background:#158443!important;color:#fff!important;border-color:#158443!important}
+footer .waCta-g{color:#2b1c10!important;border-color:rgba(43,28,16,.3)!important}
+footer hr,footer .foot-trust{border-color:rgba(43,28,16,.14)!important}
