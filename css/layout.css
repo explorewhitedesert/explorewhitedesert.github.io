@@ -907,3 +907,20 @@ body,body *{-webkit-text-size-adjust:100%!important;text-size-adjust:100%!import
   html body .cols>.bookcard{width:340px!important;max-width:340px!important}
   html body .cols>.trip-main{width:auto!important;max-width:none!important}
 }
+
+/* Tablet and desktop: the gutter that keeps body copy clear of the floating WhatsApp card was
+   taking 444px of every page wrapper from 901px up, so at 1024 the trip page's content column was
+   524px wide (article 148px, two words to a line) and the other pages lost a third of the screen
+   to empty space. Two corrections: a wrapper that already holds the two-column trip layout needs
+   no gutter, because its own book card is the right-hand column; and everywhere else the gutter
+   is bounded so the content column never falls below about 700px. */
+@media (min-width:901px){
+  html body:has(.ewd-top)>div.wrap:has(.cols),
+  html body:has(.ewd-top) section:has(.cols)>.wrap,
+  html body:has(.ewd-top) div.wrap:has(.cols){padding-right:0!important}
+  html body:has(.ewd-top) article,
+  html body:has(.ewd-top) section>.wrap,
+  html body:has(.ewd-top)>div.wrap{
+    padding-right:min(calc(min(420px,100vw - 36px) + 24px),max(0px,100vw - 741px))!important
+  }
+}
