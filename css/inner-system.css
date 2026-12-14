@@ -31,3 +31,35 @@ body .ewd-top,html body .ewd-top{display:none!important;height:0!important;overf
 .subhero .crumb a,.hero-inner .crumb a{border-bottom:0!important;text-decoration:none!important}
 /* language dropdown: the summary is the pill, the <details> itself carries no box */
 .nav .langdd{background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
+
+/* Guide pages: the photograph is the band, the title and the facts sit under it on the cream page */
+body.guide-page .waCta.waTop{display:none!important}
+body.guide-page article>.wrap>.crumbs{text-align:center!important;font-size:11.5px!important;letter-spacing:.07em!important;text-transform:uppercase!important;color:#7a6d5d!important;margin:16px auto 12px!important}
+body.guide-page article>.wrap>.hero{width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;border-radius:0!important;overflow:hidden!important}
+body.guide-page article>.wrap>.hero img{width:100%!important;height:auto!important;max-height:58vh!important;object-fit:cover!important;display:block!important}
+@media (max-width:899px){
+  body.guide-page article>.wrap>h1{font-size:34px!important;line-height:1.08!important;letter-spacing:-.01em!important;text-align:center!important;margin:.6em auto .12em!important;max-width:20em}
+  body.guide-page article>.wrap>.last-updated,body.guide-page article>.wrap>.meta{text-align:center!important}
+}
+
+/* guide pages at 390: the header row has to hold the name, the WhatsApp circle, the pill and the menu */
+@media (max-width:899px){
+  body.guide-page .hero{padding:0!important;margin:0!important;min-height:0!important}
+  body.guide-page .nav .nav-in{gap:4px!important}
+  body.guide-page .nav .nav-right{gap:5px!important}
+  body.guide-page .nav .nav-wa{width:34px!important;height:34px!important}
+  body.guide-page .nav .nav-wa svg{width:18px!important;height:18px!important}
+  body.guide-page .nav .langdd>summary{padding:6px 9px!important;font-size:12px!important}
+  body.guide-page .nav .brand{gap:6px!important}
+  body.guide-page .nav .brand span{font-size:12.4px!important;overflow:visible!important;text-overflow:clip!important}
+  body.guide-page article>.wrap>.hero img{max-height:46vh!important}
+}
+body.guide-page article>.wrap>.crumbs{display:block!important;white-space:normal!important;overflow:visible!important;line-height:1.5!important}
+
+/* clear the sticky header on guide pages, and keep the trail on one line at 390 */
+body.guide-page article{padding-top:26px!important}
+body.guide-page article>.wrap>.crumbs{margin-top:0!important;font-size:10.5px!important;letter-spacing:.02em!important}
+
+/* the trail reads as one quiet line above the photograph, not as a wrapped headline */
+body.guide-page article>.wrap>.crumbs{text-transform:none!important;font-size:11px!important;letter-spacing:.01em!important;color:#8a7c6b!important}
+body.guide-page article>.wrap>.crumbs a{color:#6b5c4a!important;border-bottom:0!important;text-decoration:none!important}
