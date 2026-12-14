@@ -280,6 +280,10 @@ html.wd-cookie-open body{padding-bottom:var(--cookieH,96px)}
       </picture>
     </div>
   </div>
+<div id="kimoPop" aria-hidden="true">
+  <img class="kp-photo" src="/img/kimo-pop-2x.png" alt="Kareem, your guide in the White Desert" width="143" height="196">
+  <span class="kp-say">push on me</span>
+</div>
 </header>
 
 <div class="price-strip" id="price">
@@ -295,10 +299,7 @@ html.wd-cookie-open body{padding-bottom:var(--cookieH,96px)}
     <li><b>Season</b>Oct to May, summer on request</li>
     
   </ul>
-    <div id="kimoPop" aria-hidden="true">
-  <img class="kp-photo" src="/img/kimo-pop-2x.png" alt="Kareem, your guide in the White Desert" width="143" height="196">
-  <span class="kp-say">push on me</span>
-</div>
+    
 </div>
 
 
@@ -958,11 +959,11 @@ p.addEventListener('click',function(e){if(e.target===p||e.target.closest('.ewd-n
 document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();</script><style>
 .glance{position:relative!important}
 @media (min-width:901px){.glance li.glance-kimo{display:none!important}}
-#kimoPop{position:absolute;right:0;bottom:0;height:130px;opacity:0;transform:translateX(105%);transition:transform .4s cubic-bezier(.2,.8,.3,1),opacity .4s ease;pointer-events:none}
+#kimoPop{position:absolute;right:8px;bottom:60px;height:110px;z-index:6;opacity:0;transform:translateX(105%);transition:transform .4s cubic-bezier(.2,.8,.3,1),opacity .4s ease;pointer-events:none}
 #kimoPop.on{opacity:1;transform:none}
-#kimoPop .kp-photo{height:130px;width:auto;display:block;cursor:pointer;pointer-events:auto;filter:drop-shadow(-1px 0 0 rgba(255,216,158,.55))}
-#kimoPop .kp-say{position:absolute;right:57px;top:34px;width:96px;box-sizing:border-box;text-align:left;background:#fffdf8;color:#241708;border:1px solid rgba(74,42,12,.18);border-radius:12px 12px 4px 12px;padding:5px 8px;font:700 10.5px/1.15 system-ui,-apple-system,"Segoe UI",sans-serif;white-space:nowrap;box-shadow:0 6px 16px rgba(58,24,4,.22)}
-#kimoPop .kp-say:after{content:"";position:absolute;right:-6px;bottom:8px;width:0;height:0;border:6px solid transparent;border-left-color:#fffdf8;border-right:0}
+#kimoPop .kp-photo{height:110px;width:auto;display:block;cursor:pointer;pointer-events:auto;filter:drop-shadow(-1px 0 0 rgba(255,216,158,.55))}
+#kimoPop .kp-say{position:absolute;right:62px;top:26px;box-sizing:border-box;text-align:left;background:#fffdf8;color:#241708;border:0;border-radius:14px;padding:8px 12px;font:700 13px/1.15 system-ui,-apple-system,"Segoe UI",sans-serif;white-space:nowrap;box-shadow:0 6px 18px rgba(58,24,4,.20)}
+#kimoPop .kp-say:after{content:"";position:absolute;right:-7px;bottom:10px;width:0;height:0;border:7px solid transparent;border-left-color:#fffdf8;border-right:0}
 body.kimo-open #kimoPop{opacity:0!important;visibility:hidden!important}
 </style>
 <script>
@@ -973,9 +974,18 @@ say.textContent='';
 function set(on){el.classList.toggle('on',on);el.setAttribute('aria-hidden',on?'false':'true');}
 function type(){ if(n<=txt.length){ say.textContent=txt.slice(0,n); n++; setTimeout(type,60); } }
 /* the 5 seconds start when the band is actually on screen, not when the page loads */
+function place(){
+  var dots=document.querySelector('.hc-dots'), hv=document.querySelector('header.hero')||document.querySelector('.hero');
+  if(!dots||!hv) return;
+  var hr=hv.getBoundingClientRect();
+  var dr=dots.getBoundingClientRect();
+  var b=Math.round(hr.bottom-dr.top+8);
+  if(b>0) el.style.bottom=b+'px';
+}
 function start(){
   if(shown) return; shown=true;
   n=0; say.textContent='';
+  place();
   set(true); type();
   setTimeout(function(){ set(false); },5000);
 }
