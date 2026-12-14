@@ -1576,3 +1576,44 @@ body .sticky,body .sticky.show,body .sticky.bkbar{background:#f7f1e7!important;
 body .sticky .sticky-price{color:#2b1c10!important}
 body .sticky .pay,body .sticky .promise,body .sticky .promise-line,body .sticky .sticky-in small{color:#5a5044!important}
 body .sticky .btn:not(.btn-wa){color:#2b1c10!important}
+
+/* ===== 20261214cf: the rope on the hero. Additive only: a canvas pendulum in the sky at the
+   top right, clear of the header chips, the carousel arrows and the CTA. Pull it and Kimo's
+   portrait rises with a chat that speaks one line at a time. ===== */
+.hero.hero-home{position:relative}
+.hero.hero-home .rope-w{position:absolute;right:4px;top:calc(var(--headH,68px) + 2px);width:60px;height:150px;
+  z-index:4;touch-action:none;cursor:grab;-webkit-user-select:none;user-select:none;outline:none}
+.hero.hero-home .rope-w:focus-visible{outline:2px solid #e9b949;outline-offset:2px;border-radius:8px}
+.hero.hero-home .rope-w canvas{width:60px;height:150px;display:block;pointer-events:none}
+.hero.hero-home .rope-hint{position:absolute;left:50%;transform:translateX(-50%);bottom:-2px;
+  font:700 9px/1 var(--sans,system-ui);letter-spacing:.16em;text-transform:uppercase;
+  color:rgba(255,255,255,.82);text-shadow:0 1px 6px rgba(0,0,0,.6);pointer-events:none}
+.hero.hero-home .rope-w.dragging{cursor:grabbing}
+
+.who-reveal{position:absolute;left:0;right:0;bottom:0;z-index:6;
+  transform:translateY(104%);transition:transform .6s cubic-bezier(.22,.85,.24,1);
+  background:linear-gradient(180deg,#fbf7f0 0%,#f7f1e7 100%);border-top-left-radius:18px;border-top-right-radius:18px;
+  box-shadow:0 -14px 34px rgba(23,19,15,.22);padding:14px 16px calc(16px + env(safe-area-inset-bottom))}
+.who-reveal.on{transform:translateY(0)}
+.who-reveal .who-x{position:absolute;top:8px;right:8px;width:34px;height:34px;border:0;border-radius:50%;
+  background:rgba(43,28,16,.07);color:#2b1c10;font-size:20px;line-height:1;cursor:pointer}
+.who-reveal .who-in{display:flex;flex-direction:column;gap:10px;align-items:stretch}
+.who-reveal .who-chat{display:flex;flex-direction:column;gap:7px;min-height:112px;justify-content:flex-end}
+.who-reveal .who-line{max-width:86%;align-self:flex-start;background:#fffdf9;border:1px solid rgba(43,28,16,.10);
+  border-radius:14px 14px 14px 4px;padding:8px 12px;color:#2b1c10;font-size:.9rem;line-height:1.32;
+  box-shadow:0 2px 8px rgba(43,28,16,.06);opacity:0;transform:translateY(6px);
+  transition:opacity .32s ease,transform .32s ease}
+.who-reveal .who-line.on{opacity:1;transform:none}
+.who-reveal .who-photo{position:relative;height:132px;border-radius:14px;overflow:hidden;
+  background:linear-gradient(160deg,#e8dcc6,#d9c9ac);display:flex;align-items:center;justify-content:center}
+.who-reveal .who-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.who-reveal .who-photo span{font:900 40px/1 "PlayfairHero",Georgia,serif;color:#8a6524;letter-spacing:.02em}
+.who-reveal .who-photo::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(43,28,16,.10);border-radius:14px}
+@media (max-width:899px){
+  .who-reveal{max-height:64svh}
+  .who-reveal .who-photo{height:118px}
+}
+@media (prefers-reduced-motion:reduce){
+  .who-reveal{transition:none}
+  .who-reveal .who-line{transition:none;opacity:1;transform:none}
+}
