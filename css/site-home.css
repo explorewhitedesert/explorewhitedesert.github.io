@@ -883,3 +883,7 @@ body.home .hero.hero-home h1.hero-h1-a .h1-l2{text-align:center!important}
 .wdSheet-b{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:999px;background:#1faa55;color:#fff!important;font-weight:800;text-decoration:none}
 .wdSheet-x{position:absolute;top:8px;right:10px;border:0;background:none;font-size:24px;line-height:1;color:#5a5044;cursor:pointer;padding:4px 8px}
 @media(min-width:781px){.wdSheet{align-items:center}.wdSheet-in{border-radius:16px;padding:22px 20px;max-width:400px}}
+
+/* the last footer line is a real link row, so it has to read as links, not as loose text */
+.more-pages a{text-decoration:underline!important;text-underline-offset:2px;text-decoration-thickness:1px}
+.more-pages{line-height:1.9}

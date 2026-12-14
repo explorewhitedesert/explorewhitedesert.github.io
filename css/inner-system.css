@@ -78,3 +78,10 @@ body.guide-page .nav .langdd>summary svg{display:none!important}
 
 /* the "cite this guide" snippet: wrap inside the box instead of running off the screen */
 body.guide-page textarea{white-space:pre-wrap!important;overflow-wrap:anywhere!important;word-break:break-word!important;height:auto!important;min-height:92px!important}
+
+/* the shell reserves a 44px sticky offset for the old top strip; it is hidden on guide pages,
+   so the header has to sit at the very top while scrolling */
+body.guide-page .nav{top:0!important}
+/* the booking-and-payment link sits alone on its line and reads like an empty heading,
+   so that one link is underlined; the pill links keep their pills */
+body.guide-page footer a[href="/booking-policy/"],body.guide-page .foot a[href="/booking-policy/"]{text-decoration:underline!important;text-underline-offset:2px}
