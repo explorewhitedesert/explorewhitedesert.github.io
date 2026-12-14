@@ -892,3 +892,18 @@ body,body *{-webkit-text-size-adjust:100%!important;text-size-adjust:100%!import
     overflow:hidden!important;line-height:1.15!important
   }
 }
+
+/* Tablet and desktop: the trip page's two columns were shrink-wrapping. `.cols` is a grid of
+   `1fr 340px` inside a wrapper that lets it size to content, so at 1024 it measured 524px wide
+   with the article column at 148px - the body copy ran two words to a line - and at 1440 the
+   article column was 401px with the rest of the screen empty. The grid now takes the full
+   column and the article gets everything the card does not. */
+@media (min-width:980px){
+  html body .cols{
+    width:100%!important;max-width:100%!important;box-sizing:border-box!important;
+    grid-template-columns:minmax(0,1fr) 340px!important;gap:36px!important;align-items:start!important
+  }
+  html body .cols>*{min-width:0!important}
+  html body .cols>.bookcard{width:340px!important;max-width:340px!important}
+  html body .cols>.trip-main{width:auto!important;max-width:none!important}
+}
