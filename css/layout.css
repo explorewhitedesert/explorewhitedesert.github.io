@@ -438,3 +438,19 @@ body .sticky .btn svg{flex:0 0 auto}
 }
 @media (min-width:901px){.ewd-pb{display:none}}
 html.wd-cookie-open .ewd-pb{display:none!important}
+
+/* Homepage hero at desktop widths: the right-hand column was sized to its longest line, so the
+   left column collapsed to about 150px and the eyebrow slid up under the header row (the Menu
+   button covered its first letters and the logo sat on top of it). Cap the right column and start
+   the hero below the header. */
+@media (min-width:900px){
+  body .hero.hero-home .wrap.hero-in,
+  body .hero.hero-home .hero-in{
+    grid-template-columns:minmax(0,1fr) minmax(260px,36ch)!important;
+    column-gap:clamp(24px,3vw,56px)!important;
+    padding-top:calc(var(--headH,142px) + 14px)!important;
+  }
+  body .hero.hero-home .hero-proof,
+  body .hero.hero-home .promise-line{grid-column:2!important;min-width:0!important}
+  body .hero.hero-home h1{grid-column:1/-1!important}
+}
