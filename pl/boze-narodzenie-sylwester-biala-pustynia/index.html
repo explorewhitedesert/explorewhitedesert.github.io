@@ -214,13 +214,16 @@ function go(){
  if(!bars.length)collect();
  var y=window.scrollY,dy=y-lastY;lastY=y;
  if(y<=8){clearTimeout(timer);shown=false;hide();return;}
+ var gl=document.querySelector('.glance');
+ if(gl){var gb=gl.getBoundingClientRect();
+  if(gb.top<innerHeight&&gb.bottom>innerHeight-96){clearTimeout(timer);shown=false;hide();return;}}
  if(Math.abs(dy)<4)return;
  if(!shown){shown=true;show();arm();}
 }
 window.addEventListener('scroll',go,{passive:true});
 window.addEventListener('resize',go);
 if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go);
-})();</script><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="/css/layout.css?v=20261214bs"></head>
+})();</script><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="/css/layout.css?v=20261214bt"></head>
 <body><div class="ewd-top"><span>&#9733; 5.0 on TripAdvisor</span><span><a data-placement="in-text" href="https://wa.me/201278220004?text=Dzie%C5%84%20dobry%21%20Przeczyta%C5%82em%20stron%C4%99%20%E2%80%9EBo%C5%BCe%20Narodzenie%20pod%20miliardem%20gwiazd.%E2%80%9D%20na%20explorewhitedesert.com%20i%20chc%C4%99%20zapyta%C4%87%20o%20terminy%20i%20cen%C4%99.&utm_source=website&utm_medium=whatsapp&utm_campaign=pl-boze-narodzenie-sylwester-biala-pustynia" rel="noopener">WhatsApp</a></span></div>
 <nav class="nav" aria-label="Menu główne"><button class="ewd-nav-btn" id="ewdNavBtn" aria-expanded="false" aria-controls="ewdNavPanel" type="button">☰ Menu</button><div class="wrap">
     <a class="brand" href="/pl/"><img src="/img/logo-96.webp" width="34" height="34" alt="" loading="eager"><span>Explore White Desert</span></a>
@@ -263,7 +266,7 @@ if(document.readyState!=='loading')go();else document.addEventListener('DOMConte
   </div></nav>
 
 <header class="subhero">
-  <div class="pgrid gal-grid"><a class="pg-t" href="/img/campfire-night.webp"><img src="/img/campfire-night.webp" alt="Kettle over a campfire at night in the White Desert camp" loading="eager" decoding="async"></a><a class="pg-t" href="/img/campfire-tents.webp"><img src="/img/campfire-tents.webp" alt="Ognisko i namioty nocą na Pustyni Białej" loading="lazy" decoding="async"></a><a class="pg-t" href="/img/tent-sunset.webp"><img src="/img/tent-sunset.webp" alt="Tent under a deep orange desert sunset" loading="lazy" decoding="async"></a><a class="pg-t pg-more" href="/img/campfire-night.webp"><span>Wszystkie zdjęcia<br><b>4</b></span></a></div>
+  <div class="pgrid gal-grid"><a class="pg-t" href="/img/campfire-night.webp?v=20261214a"><img src="/img/campfire-night.webp?v=20261214a" alt="Kettle over a campfire at night in the White Desert camp" loading="eager" decoding="async"></a><a class="pg-t" href="/img/campfire-tents.webp?v=20261214a"><img src="/img/campfire-tents.webp?v=20261214a" alt="Ognisko i namioty nocą na Pustyni Białej" loading="eager" decoding="async"></a><a class="pg-t" href="/img/tent-sunset.webp?v=20261214a"><img src="/img/tent-sunset.webp?v=20261214a" alt="Tent under a deep orange desert sunset" loading="eager" decoding="async"></a><a class="pg-t pg-more" href="/img/campfire-night.webp"><span>Wszystkie zdjęcia<br><b>4</b></span></a></div>
   <div class="hero-inner wrap">
     <div class="crumb"><a href="/pl/">Start</a> &middot; Boże Narodzenie i Sylwester</div>
     <h1>Boże Narodzenie pod miliardem gwiazd.</h1><p class="rev-proof"><span class="rev-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <a href="https://www.tripadvisor.com/Attraction_Review-g303850-d32977405-Reviews-Explore_White_Desert_Bawiti-Bawiti_Giza_Governorate.html" rel="noopener" target="_blank">5,0 · 15 opinii na TripAdvisor</a></p>

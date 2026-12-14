@@ -30,6 +30,9 @@ function go(){
  if(!bars.length)collect();
  var y=window.scrollY,dy=y-lastY;lastY=y;
  if(y<=8){clearTimeout(timer);shown=false;hide();return;}
+ var gl=document.querySelector('.glance');
+ if(gl){var gb=gl.getBoundingClientRect();
+  if(gb.top<innerHeight&&gb.bottom>innerHeight-96){clearTimeout(timer);shown=false;hide();return;}}
  if(Math.abs(dy)<4)return;
  if(!shown){shown=true;show();arm();}
 }

@@ -1419,3 +1419,12 @@ footer .waCta-p{color:#4a3a28!important;text-shadow:none!important}
 .hero h1.hero-h1-a .h1-gold,body.home .hero.hero-home h1.hero-h1-a .h1-gold{
   font-family:inherit!important;font-weight:900!important;font-style:italic!important}
 @media (max-width:779px){.hero h1.hero-h1-a,body.home .hero.hero-home h1.hero-h1-a{line-height:1.04!important}}
+
+/* ===== 20261214bt: four defects found on a 390px phone.
+   1. A hero-mosaic tile that has not painted yet shows sand, never a hole in the grid.
+   2. The trip photo mosaic was a 142px strip on a phone: give the frames real height. ===== */
+.pgrid a.pg-t:has(img){background:#efe6d5!important}
+@media (max-width:779px){
+  .pgrid.gal-grid{height:clamp(340px,50svh,470px)!important;min-height:0!important}
+  .pgrid a.pg-t{height:100%!important}
+}

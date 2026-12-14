@@ -72,6 +72,9 @@ function go(){
  if(!bars.length)collect();
  var y=window.scrollY,dy=y-lastY;lastY=y;
  if(y<=8){clearTimeout(timer);shown=false;hide();return;}
+ var gl=document.querySelector('.glance');
+ if(gl){var gb=gl.getBoundingClientRect();
+  if(gb.top<innerHeight&&gb.bottom>innerHeight-96){clearTimeout(timer);shown=false;hide();return;}}
  if(Math.abs(dy)<4)return;
  if(!shown){shown=true;show();arm();}
 }
@@ -162,7 +165,7 @@ html.wd-cookie-open .hero.hero-home .hero-in{padding-bottom:14px}
 .wd-cookie button{min-height:38px;padding:9px 11px;font-size:.76rem;border-radius:9px}
 html.wd-cookie-open body{padding-bottom:var(--cookieH,96px)}
 }
-</style><link rel="stylesheet" href="/css/layout.css?v=20261214bs"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap"></head>
+</style><link rel="stylesheet" href="/css/layout.css?v=20261214bt"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap"></head>
 <body class="home">
 
 <div class="head-fix" id="headFix">

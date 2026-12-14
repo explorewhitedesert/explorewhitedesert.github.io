@@ -38,13 +38,16 @@ function go(){
  if(!bars.length)collect();
  var y=window.scrollY,dy=y-lastY;lastY=y;
  if(y<=8){clearTimeout(timer);shown=false;hide();return;}
+ var gl=document.querySelector('.glance');
+ if(gl){var gb=gl.getBoundingClientRect();
+  if(gb.top<innerHeight&&gb.bottom>innerHeight-96){clearTimeout(timer);shown=false;hide();return;}}
  if(Math.abs(dy)<4)return;
  if(!shown){shown=true;show();arm();}
 }
 window.addEventListener('scroll',go,{passive:true});
 window.addEventListener('resize',go);
 if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go);
-})();</script><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="/css/layout.css?v=20261214bs"><meta name="twitter:card" content="summary_large_image">
+})();</script><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="/css/layout.css?v=20261214bt"><meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Biała Pustynia z Szarm el-Szejk | 2 dni">
 <meta name="twitter:description" content="Jesteś w Szarm el-Szejk? 2-dniowe safari na Białą Pustynię: lot lub autobus do Kairu, odbiór z miejsca, które wybierzesz, 4x4, obóz pod gwiazdami.">
 <meta name="twitter:image" content="https://explorewhitedesert.com/img/og-image.jpg">

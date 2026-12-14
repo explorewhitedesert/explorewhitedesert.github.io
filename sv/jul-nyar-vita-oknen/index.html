@@ -213,13 +213,16 @@ function go(){
  if(!bars.length)collect();
  var y=window.scrollY,dy=y-lastY;lastY=y;
  if(y<=8){clearTimeout(timer);shown=false;hide();return;}
+ var gl=document.querySelector('.glance');
+ if(gl){var gb=gl.getBoundingClientRect();
+  if(gb.top<innerHeight&&gb.bottom>innerHeight-96){clearTimeout(timer);shown=false;hide();return;}}
  if(Math.abs(dy)<4)return;
  if(!shown){shown=true;show();arm();}
 }
 window.addEventListener('scroll',go,{passive:true});
 window.addEventListener('resize',go);
 if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go);
-})();</script><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="/css/shell.css"><link rel="stylesheet" href="/css/layout.css?v=20261214bs"></head>
+})();</script><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="/css/shell.css"><link rel="stylesheet" href="/css/layout.css?v=20261214bt"></head>
 <body data-trip-name="Jul & Nyår i Vita öknen"><div class="ewd-top"><span>&#9733; 5.0 on TripAdvisor</span><span><a data-placement="in-text" href="https://wa.me/201278220004?text=Hej%21%20Jag%20l%C3%A4ste%20sidan%20%E2%80%9DJul%20under%20en%20miljard%20stj%C3%A4rnor.%E2%80%9D%20p%C3%A5%20explorewhitedesert.com%20och%20vill%20fr%C3%A5ga%20om%20datum%20och%20pris.&utm_source=website&utm_medium=whatsapp&utm_campaign=sv-jul-nyar-vita-oknen" rel="noopener">WhatsApp</a></span></div>
 <nav class="nav" aria-label="Huvudmeny"><button class="ewd-nav-btn" id="ewdNavBtn" aria-expanded="false" aria-controls="ewdNavPanel" type="button">☰ Meny</button><div class="wrap">
     <a class="brand" href="/sv/"><img src="/img/logo-96.webp" width="34" height="34" alt="" loading="eager"><span>Explore White Desert</span></a>
@@ -262,7 +265,7 @@ if(document.readyState!=='loading')go();else document.addEventListener('DOMConte
   </div></nav>
 
 <header class="subhero">
-  <div class="pgrid gal-grid"><a class="pg-t" href="/img/campfire-night.webp"><img src="/img/campfire-night.webp" alt="Kettle over a campfire at night in the White Desert camp" loading="eager" decoding="async"></a><a class="pg-t" href="/img/campfire-tents.webp"><img src="/img/campfire-tents.webp" alt="Lägereld och tält på natten i Vita öknen" loading="lazy" decoding="async"></a><a class="pg-t" href="/img/tent-sunset.webp"><img src="/img/tent-sunset.webp" alt="Tent under a deep orange desert sunset" loading="lazy" decoding="async"></a><a class="pg-t pg-more" href="/img/campfire-night.webp"><span>Alla foton<br><b>4</b></span></a></div>
+  <div class="pgrid gal-grid"><a class="pg-t" href="/img/campfire-night.webp?v=20261214a"><img src="/img/campfire-night.webp?v=20261214a" alt="Kettle over a campfire at night in the White Desert camp" loading="eager" decoding="async"></a><a class="pg-t" href="/img/campfire-tents.webp?v=20261214a"><img src="/img/campfire-tents.webp?v=20261214a" alt="Lägereld och tält på natten i Vita öknen" loading="eager" decoding="async"></a><a class="pg-t" href="/img/tent-sunset.webp?v=20261214a"><img src="/img/tent-sunset.webp?v=20261214a" alt="Tent under a deep orange desert sunset" loading="eager" decoding="async"></a><a class="pg-t pg-more" href="/img/campfire-night.webp"><span>Alla foton<br><b>4</b></span></a></div>
   <div class="hero-inner wrap">
     <div class="crumb"><a href="/sv/">Hem</a> &middot; Jul &amp; Nyår</div>
     <h1>Jul under en miljard stjärnor.</h1><p class="rev-proof"><span class="rev-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <a href="https://www.tripadvisor.com/Attraction_Review-g303850-d32977405-Reviews-Explore_White_Desert_Bawiti-Bawiti_Giza_Governorate.html" rel="noopener" target="_blank">5,0 · 15 omdömen på TripAdvisor</a></p>

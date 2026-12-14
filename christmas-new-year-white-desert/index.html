@@ -214,13 +214,16 @@ function go(){
  if(!bars.length)collect();
  var y=window.scrollY,dy=y-lastY;lastY=y;
  if(y<=8){clearTimeout(timer);shown=false;hide();return;}
+ var gl=document.querySelector('.glance');
+ if(gl){var gb=gl.getBoundingClientRect();
+  if(gb.top<innerHeight&&gb.bottom>innerHeight-96){clearTimeout(timer);shown=false;hide();return;}}
  if(Math.abs(dy)<4)return;
  if(!shown){shown=true;show();arm();}
 }
 window.addEventListener('scroll',go,{passive:true});
 window.addEventListener('resize',go);
 if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go);
-})();</script><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="/css/layout.css?v=20261214bs"></head>
+})();</script><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="/css/layout.css?v=20261214bt"></head>
 <body data-trip-name="Christmas in the White Desert"><div class="ewd-top"><span>&#9733; 5.0 on TripAdvisor</span><span><a data-placement="in-text" href="https://wa.me/201278220004?text=Hello%21%20I%20was%20reading%20%22Christmas%20under%20a%20billion%20stars.%22%20on%20explorewhitedesert.com%20and%20I%20would%20like%20to%20ask%20about%20dates%20and%20the%20price.&utm_source=website&utm_medium=whatsapp&utm_campaign=christmas-new-year-white-desert" rel="noopener">WhatsApp</a></span></div>
 <nav class="nav"><div class="nav-in"><button class="ewd-nav-btn" id="ewdNavBtn" aria-expanded="false" aria-controls="ewdNavPanel" type="button">☰ Menu</button>
 <a class="brand" href="/"><img src="/img/logo-96.webp" width="38" height="38" alt="" class="brand-logo"><span>Explore White Desert</span></a>
@@ -229,7 +232,7 @@ if(document.readyState!=='loading')go();else document.addEventListener('DOMConte
 </div></nav>
 
 <header class="subhero">
-  <div class="pgrid gal-grid"><a class="pg-t" href="/img/campfire-night.webp"><img src="/img/campfire-night.webp" alt="Kettle over a campfire at night in the White Desert camp" loading="eager" decoding="async"></a><a class="pg-t" href="/img/campfire-tents.webp"><img src="/img/campfire-tents.webp" alt="Campfire and tents at night in the White Desert" loading="lazy" decoding="async"></a><a class="pg-t" href="/img/tent-sunset.webp"><img src="/img/tent-sunset.webp" alt="Tent under a deep orange desert sunset" loading="lazy" decoding="async"></a><a class="pg-t pg-more" href="/img/campfire-night.webp"><span>All photos<br><b>4</b></span></a></div>
+  <div class="pgrid gal-grid"><a class="pg-t" href="/img/campfire-night.webp?v=20261214a"><img src="/img/campfire-night.webp?v=20261214a" alt="Kettle over a campfire at night in the White Desert camp" loading="eager" decoding="async"></a><a class="pg-t" href="/img/campfire-tents.webp?v=20261214a"><img src="/img/campfire-tents.webp?v=20261214a" alt="Campfire and tents at night in the White Desert" loading="eager" decoding="async"></a><a class="pg-t" href="/img/tent-sunset.webp?v=20261214a"><img src="/img/tent-sunset.webp?v=20261214a" alt="Tent under a deep orange desert sunset" loading="eager" decoding="async"></a><a class="pg-t pg-more" href="/img/campfire-night.webp"><span>All photos<br><b>4</b></span></a></div>
   <div class="hero-inner wrap">
     <div class="crumb"><a href="/">Home</a> &middot; Christmas &amp; New Year</div>
     <h1>Christmas under a billion stars.</h1><p class="rev-proof"><span class="rev-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <a href="https://www.tripadvisor.com/Attraction_Review-g303850-d32977405-Reviews-Explore_White_Desert_Bawiti-Bawiti_Giza_Governorate.html" rel="noopener" target="_blank">5.0 · 15 reviews on TripAdvisor</a></p><p data-wa-topline="1" style="margin:.5em 0 0;font-size:.95rem;color:#5a5044">We answer on WhatsApp within 10 minutes, 24 hours a day. No deposit, and you can cancel any time before your date for free. <a data-placement="in-text" href="https://wa.me/201278220004?text=Hello%21%20I%20was%20reading%20%22Christmas%20under%20a%20billion%20stars.%22%20on%20explorewhitedesert.com%20and%20I%20would%20like%20to%20ask%20about%20dates%20and%20the%20price.&utm_source=website&utm_medium=whatsapp&utm_campaign=christmas-new-year-white-desert" rel="noopener" style="color:#1faa55;font-weight:700;text-decoration:none">Ask us on WhatsApp &rarr;</a></p>

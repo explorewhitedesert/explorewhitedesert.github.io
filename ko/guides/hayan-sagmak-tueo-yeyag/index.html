@@ -30,13 +30,16 @@ function go(){
  if(!bars.length)collect();
  var y=window.scrollY,dy=y-lastY;lastY=y;
  if(y<=8){clearTimeout(timer);shown=false;hide();return;}
+ var gl=document.querySelector('.glance');
+ if(gl){var gb=gl.getBoundingClientRect();
+  if(gb.top<innerHeight&&gb.bottom>innerHeight-96){clearTimeout(timer);shown=false;hide();return;}}
  if(Math.abs(dy)<4)return;
  if(!shown){shown=true;show();arm();}
 }
 window.addEventListener('scroll',go,{passive:true});
 window.addEventListener('resize',go);
 if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go);
-})();</script><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="/css/shell.css"><link rel="stylesheet" href="/css/layout.css?v=20261214bs"><meta name="twitter:card" content="summary_large_image">
+})();</script><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="/css/shell.css"><link rel="stylesheet" href="/css/layout.css?v=20261214bt"><meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="백사막 투어 예약 방법: 정확한 진행 방식 | Explore White Desert">
 <meta name="twitter:description" content="예약 엔진도 카드 양식도 없습니다. WhatsApp으로 날짜와 인원, 카이로 숙소를 보내주시면 정확한 가격과 내용을 안내하고 당일 픽업합니다.">
 <meta name="twitter:image" content="https://explorewhitedesert.com/img/og-image.jpg">

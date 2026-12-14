@@ -34,13 +34,16 @@ function go(){
  if(!bars.length)collect();
  var y=window.scrollY,dy=y-lastY;lastY=y;
  if(y<=8){clearTimeout(timer);shown=false;hide();return;}
+ var gl=document.querySelector('.glance');
+ if(gl){var gb=gl.getBoundingClientRect();
+  if(gb.top<innerHeight&&gb.bottom>innerHeight-96){clearTimeout(timer);shown=false;hide();return;}}
  if(Math.abs(dy)<4)return;
  if(!shown){shown=true;show();arm();}
 }
 window.addEventListener('scroll',go,{passive:true});
 window.addEventListener('resize',go);
 if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go);
-})();</script><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="/css/shell.css"><link rel="stylesheet" href="/css/layout.css?v=20261214bs"><meta name="twitter:card" content="summary_large_image">
+})();</script><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="/css/shell.css"><link rel="stylesheet" href="/css/layout.css?v=20261214bt"><meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="白砂漠（ホワイトデザート）フォトグラフィーガイド:光、奇岩、星空 | Explore White Desert">
 <meta name="twitter:description" content="白砂漠の撮影方法:ベストな光、定番の奇岩、星空の下での夜景撮影、毎日現地に行くガイドによるスマホ撮影のコツ。">
 <meta name="twitter:image" content="https://explorewhitedesert.com/img/og-image.jpg">
