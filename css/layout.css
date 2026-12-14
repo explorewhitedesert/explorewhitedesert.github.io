@@ -989,3 +989,15 @@ body.book-page .menu.lang[open] .panel.langs{display:grid!important}
   body.book-page .menu.lang .panel.langs a{display:flex!important;align-items:center!important;min-height:44px!important;
     padding:8px 10px!important;font-size:13.5px!important;white-space:nowrap!important}
 }
+
+/* Item 2, the TripAdvisor/WhatsApp strip. The nav reserves a 44px sticky offset on every template,
+   but the strip above it is 34px tall at 1280 and 44px at 390, and on the price guide, the country
+   pages and the facts page it is position:fixed while the blog post's is relative. So the nav's
+   reserved band and the strip disagree by 10px at desktop width: page content scrolls through that
+   band and the strip's own line sits partly inside the space the nav claims. Pinning the strip to
+   the 44px the nav offsets by, centred, makes the two agree at every width. */
+html body .ewd-top{
+  min-height:44px!important;display:flex!important;align-items:center!important;
+  box-sizing:border-box!important;padding-block:4px!important
+}
+html body .ewd-top>*{min-height:0!important;align-self:center!important}
