@@ -44,31 +44,18 @@ body.guide-page article>.wrap>.hero img{width:100%!important;height:auto!importa
 /* guide pages at 390: the header row has to hold the name, the WhatsApp circle, the pill and the menu */
 @media (max-width:899px){
   body.guide-page .hero{padding:0!important;margin:0!important;min-height:0!important}
-  body.guide-page .nav .nav-in{gap:4px!important}
-  body.guide-page .nav .nav-right{gap:5px!important}
-  body.guide-page .nav .nav-wa{width:34px!important;height:34px!important}
-  body.guide-page .nav .nav-wa svg{width:18px!important;height:18px!important}
-  body.guide-page .nav .langdd>summary{padding:6px 9px!important;font-size:12px!important}
-  body.guide-page .nav .brand{gap:6px!important}
-  body.guide-page .nav .brand span{font-size:12.4px!important;overflow:visible!important;text-overflow:clip!important}
   body.guide-page article>.wrap>.hero img{max-height:46vh!important}
 }
 body.guide-page article>.wrap>.crumbs{display:block!important;white-space:normal!important;overflow:visible!important;line-height:1.5!important}
 
 /* clear the sticky header on guide pages, and keep the trail on one line at 390 */
-body.guide-page article{padding-top:26px!important}
+body.guide-page article{padding-top:70px!important}
 body.guide-page article>.wrap>.crumbs{margin-top:0!important;font-size:10.5px!important;letter-spacing:.02em!important}
 
 /* the trail reads as one quiet line above the photograph, not as a wrapped headline */
 body.guide-page article>.wrap>.crumbs{text-transform:none!important;font-size:11px!important;letter-spacing:.01em!important;color:#8a7c6b!important}
 body.guide-page article>.wrap>.crumbs a{color:#6b5c4a!important;border-bottom:0!important;text-decoration:none!important}
 
-/* the language control on guide pages: a small pill with the code, no grey disc */
-body.guide-page .nav .langdd{width:auto!important;height:auto!important;min-width:0!important;background:none!important;border:0!important;box-shadow:none!important}
-body.guide-page .nav .langdd>summary{display:inline-flex!important;align-items:center!important;justify-content:center!important;
-  width:auto!important;height:auto!important;min-width:0!important;padding:7px 11px!important;border-radius:999px!important;
-  background:rgba(43,28,16,.06)!important;color:#2b1c10!important;font:800 12px/1 system-ui,-apple-system,"Segoe UI",sans-serif!important;letter-spacing:.02em!important;box-shadow:none!important}
-body.guide-page .nav .langdd>summary svg{display:none!important}
 
 /* Arabic: the review line is longer than English and wraps to two lines, pushing the whole
    hero down 29px. One size step down keeps it on one line so every block below lands on the
@@ -79,21 +66,22 @@ body.guide-page .nav .langdd>summary svg{display:none!important}
 body.guide-page textarea{white-space:pre-wrap!important;overflow-wrap:anywhere!important;word-break:break-word!important;height:auto!important;min-height:92px!important}
 
 
-/* the guide header has to match the home header: full width, same height, logo at the left
-   edge, then the language pill, the WhatsApp circle and the menu */
-@media (max-width:899px){
-  body.guide-page .nav{position:sticky!important;top:0!important;left:0!important;right:0!important;
-    width:100%!important;max-width:none!important;margin:0!important;padding:8px!important;min-height:0!important}
-  body.guide-page .nav .nav-in{padding:0!important;gap:8px!important;min-height:44px!important;align-items:center!important}
-  body.guide-page .nav .brand{margin:0!important}
-  body.guide-page{margin:0!important;padding-left:0!important;padding-right:0!important}
-  body.guide-page .nav .nav-in{width:100%!important;flex:1 1 auto!important;padding:8px!important}
-  body.guide-page .nav{padding:0!important;width:100vw!important;max-width:100vw!important;margin:0!important;left:0!important;right:0!important;border-radius:0!important}
-  body.guide-page .nav .langdd{height:34px!important;align-self:center!important;display:inline-flex!important;align-items:center!important}
-  body.guide-page .nav .langdd>summary{height:34px!important;display:inline-flex!important;align-items:center!important;padding:0 11px!important}
-}
+body.guide-page{margin:0!important;padding-left:0!important;padding-right:0!important}
 /* the language list is a dropdown, not a permanent column: closed it must not sit over the page */
 .nav .langdd .langs{display:none!important}
 .nav .langdd[open] .langs{display:grid!important}
 /* the top strip is back on every page, so the sticky header parks under it */
 body.guide-page .nav{top:44px!important}
+
+/* 20261215d header parity: the inner pages' own inline header rules reserved 48px for the old
+   fixed strip, and pages with no reset of their own inherited an 8px body margin and a
+   content-box model. The unified header is sticky under the strip, so the row carries no offset. */
+@media (min-width:901px){
+  body:not(.home):not([data-trip-kind="program"]) nav.nav{padding:0!important}
+}
+html body{margin:0!important}
+body:not(.home):not([data-trip-kind="program"]) nav.nav,body:not(.home):not([data-trip-kind="program"]) nav.nav *{box-sizing:border-box}
+html:not([dir="rtl"]) body:not(.home):not([data-trip-kind="program"]) nav.nav .brand{font-family:"Bricolage Grotesque",sans-serif;font-weight:800}
+/* the old nav painted an 18px dark gradient under itself; on the light sticky header it
+   washes out the breadcrumb line that sits right below it */
+body:not(.home):not([data-trip-kind="program"]) nav.nav::after{content:none!important}
