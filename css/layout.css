@@ -1467,3 +1467,22 @@ body .head-fix.scrolled .nav{background:none!important}
 body .head-fix.scrolled .nav a:not(.btn),body .head-fix.scrolled .nav .brand,
 body .head-fix.scrolled .nav-right a:not(.btn){color:#2b1c10!important}
 body .head-fix.scrolled .nav .brand svg,body .head-fix.scrolled .nav a:not(.btn) svg{fill:#2b1c10!important}
+@font-face{font-family:"PlayfairHero";src:url(/fonts/playfair-italic-cyrillic.woff2) format("woff2");
+  font-weight:400 900;font-style:italic;font-display:block;
+  unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:"PlayfairHero";src:url(/fonts/playfair-normal-cyrillic.woff2) format("woff2");
+  font-weight:400 900;font-style:normal;font-display:block;
+  unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+
+/* ===== 20261214bx: he picked the Didone. The headline face is Playfair Display 900 on every language
+   homepage, weight genuinely at 900, the gold word in the real italic file (synthesis off so a fake
+   slant can never appear), same order and hierarchy as before. ===== */
+.hero h1.hero-h1-a,body.home .hero.hero-home h1.hero-h1-a{
+  font-family:"PlayfairHero","Playfair Display",Georgia,serif!important;
+  font-weight:900!important;font-style:normal!important;font-synthesis:none!important;
+  letter-spacing:-.015em!important;line-height:1.04!important}
+.hero h1.hero-h1-a .h1-gold,body.home .hero.hero-home h1.hero-h1-a .h1-gold{
+  font-family:inherit!important;font-weight:900!important;font-style:italic!important;font-synthesis:none!important}
+@media (max-width:779px){
+  .hero h1.hero-h1-a,body.home .hero.hero-home h1.hero-h1-a{line-height:1.06!important}
+}
