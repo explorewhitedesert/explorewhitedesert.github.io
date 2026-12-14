@@ -135,4 +135,5 @@ body:not(.home):not([data-trip-kind="program"]) .ewd-top{position:sticky!importa
 /* the 'we answer on WhatsApp within 10 minutes' line is homepage copy; on the inner pages the
    header already carries the booking button and the line sat bare above the hero */
 body:not(.home):not([data-trip-kind="program"]) .waCta-p{display:none!important}
-
+/* the floating 'we answer on WhatsApp' card is a homepage element, box and all */
+body:not(.home):not([data-trip-kind="program"]) .waCta.waTop{display:none!important}
