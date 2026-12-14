@@ -760,3 +760,9 @@ footer.foot .foot-nav::before{grid-column:1/-1!important}
 
 /* Footer address: always a full-width row under the groups, never squeezed into one column */
 footer.foot>.wrap>address.nap,footer .wrap>address.nap,address.nap{grid-column:1/-1!important;max-width:100%!important;min-width:0!important;overflow-wrap:break-word!important;word-break:normal!important;writing-mode:horizontal-tb!important;text-orientation:mixed!important;white-space:normal!important}
+
+/* Day number badge: a true circle at every width and in every language, label above the timeline text */
+.dayhead .daynum,details.dayacc summary .daynum{flex:0 0 auto!important;width:56px!important;height:56px!important;min-width:56px!important;min-height:56px!important;aspect-ratio:1/1!important;border-radius:50%!important;padding:0!important;display:flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important}
+@media(max-width:760px){
+.dayhead .daynum,details.dayacc summary .daynum{width:42px!important;height:42px!important;min-width:42px!important;min-height:42px!important;font-size:1.05rem!important}
+}
