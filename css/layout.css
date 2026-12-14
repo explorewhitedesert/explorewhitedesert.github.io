@@ -936,3 +936,30 @@ body,body *{-webkit-text-size-adjust:100%!important;text-size-adjust:100%!import
     padding-right:18px!important;max-width:none!important;width:auto!important
   }
 }
+
+/* The language switcher, phone and tablet. The panel is absolutely positioned against the pill and
+   was landing at x=258 with its right edge 98px off a 390px screen, so eleven of the twenty
+   languages could not be reached and the open panel sat over the hero headline. On a phone it is
+   now a panel pinned to the viewport itself - both edges 8px in, whatever the anchor does, in LTR
+   and RTL alike - in three equal columns, scrollable if the screen is short, with 44px rows. */
+@media (max-width:900px){
+  .langs,.nav-in .langs,details.langdd>.langs{
+    position:fixed!important;
+    left:8px!important;right:8px!important;inset-inline:8px!important;
+    top:calc(env(safe-area-inset-top,0px) + 58px)!important;
+    width:auto!important;min-width:0!important;max-width:calc(100vw - 16px)!important;
+    box-sizing:border-box!important;
+    display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    gap:4px 8px!important;padding:10px!important;
+    max-height:calc(100vh - 140px)!important;overflow-y:auto!important;
+    z-index:10002!important;border-radius:14px!important
+  }
+  .langs a,.nav-in .langs a{
+    display:flex!important;align-items:center!important;justify-content:flex-start!important;
+    min-height:44px!important;padding:8px 10px!important;font-size:13.5px!important;
+    line-height:1.2!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important
+  }
+  /* The pill and the Menu button are the way in and out of that panel: give both a real tap target. */
+  .langdd summary,.nav-in .langdd summary{min-height:44px!important;min-width:44px!important;padding:10px 12px!important;font-size:12.5px!important}
+  .ewd-nav-btn{min-height:44px!important;padding:12px 16px!important}
+}
