@@ -334,6 +334,15 @@ body:has(.ewd-top) .subhero.photo-band{padding-top:0!important}
     border-color:rgba(255,255,255,.45)!important}
 }
 
+/* Same fix on the phone: below 901px the button kept the inner-page rule (transparent, dark ink),
+   so on the homepage it was dark type on a dark sky. It gets the same dark pill the desktop row uses. */
+@media (max-width:900px){
+  body nav.nav>.ewd-nav-btn,body nav.nav .nav-in>.ewd-nav-btn{
+    background:rgba(10,8,7,.8)!important;color:#fff!important;
+    border-color:rgba(255,255,255,.55)!important;box-shadow:0 2px 10px rgba(0,0,0,.4)!important
+  }
+}
+
 /* Arabic desktop: the location tag shared a line with the gold trip label and crowded it. It gets its
    own line above the label, and the Arabic hero keeps enough height to stay clear of the nav. */
 @media (min-width:901px){
