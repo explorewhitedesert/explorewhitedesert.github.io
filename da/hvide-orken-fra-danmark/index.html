@@ -192,7 +192,7 @@
       if(!p||+p<1){p='1';}if(f.people){f.people.value=p;}t+="\nPeople: "+p;
       if(nm){t+="\nName: "+nm;}
       if(pk){t+="\nPickup in Cairo: "+pk;}
-      window.location.href='https://wa.me/201278220004?text='+encodeURIComponent(t);
+      window.location.href='https://wa.me/201278220004?text='+encodeURIComponent(t)+'&utm_source=website&utm_medium=whatsapp&utm_campaign='+encodeURIComponent(location.pathname.replace(/^\/|\/$/g,'').replace(/\//g,'-')||'home');
     });
     if(f.unsure&&f.days){var dg=f.days.parentNode;var tg=function(){dg.hidden=!f.unsure.checked;};f.unsure.addEventListener('change',tg);tg();}
     f.addEventListener('focusin',function(){var sb=document.getElementById('stickyBar');if(sb){sb.classList.add('quiet')}});
