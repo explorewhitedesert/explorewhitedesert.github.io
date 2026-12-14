@@ -143,6 +143,21 @@ body:has(.sticky) .ewd-nav-btn{bottom:calc(140px + env(safe-area-inset-bottom))}
 
 /* Shell pages: the nav sticks under the fixed top strip instead of sliding behind it. */
 body:has(.ewd-top) .nav{position:sticky!important;top:44px!important;z-index:940!important;background:var(--paper,#fbf7f0)!important}
+/* The guides family and the translated pages still carry the older <nav> markup.
+   Give that nav the same sticky row, the same logo and the same link row as every other template. */
+body:has(.ewd-top)>nav:not(.nav){position:sticky!important;top:44px!important;z-index:940!important;
+  background:var(--paper,#fbf7f0)!important;border-bottom:1px solid rgba(23,19,15,.08)!important}
+body:has(.ewd-top)>nav:not(.nav)>.wrap{display:flex!important;align-items:center!important;gap:16px!important;
+  flex-wrap:wrap!important;max-width:1280px!important;margin:0 auto!important;padding:10px var(--pad,18px)!important}
+body:has(.ewd-top)>nav:not(.nav)>.wrap>a:first-of-type{display:inline-flex!important;align-items:center!important;
+  gap:9px!important;font-weight:700!important;text-decoration:none!important;color:inherit!important}
+body:has(.ewd-top)>nav:not(.nav)>.wrap>a:first-of-type::before{content:"";display:inline-block!important;
+  width:34px!important;height:34px!important;flex:0 0 auto!important;border-radius:50%!important;
+  background:url("/img/logo-96.webp") center/cover no-repeat!important}
+body:has(.ewd-top)>nav:not(.nav) .links{display:flex!important;align-items:center!important;gap:16px!important;
+  margin-inline-start:auto!important;flex-wrap:wrap!important;font-size:.78rem!important;
+  letter-spacing:.08em!important;text-transform:uppercase!important;font-weight:700!important}
+body:has(.ewd-top)>nav:not(.nav) .links a{text-decoration:none!important;color:inherit!important;white-space:nowrap}
 /* The menu panel is opaque: nothing from the page reads through behind the links. */
 .ewd-nav-panel{background:#0c0a08!important;isolation:isolate}
 .ewd-nav-panel .ewd-nav-in{background:transparent}
