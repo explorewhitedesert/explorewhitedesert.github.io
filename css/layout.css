@@ -1576,3 +1576,15 @@ body .sticky,body .sticky.show,body .sticky.bkbar{background:#f7f1e7!important;
 body .sticky .sticky-price{color:#2b1c10!important}
 body .sticky .pay,body .sticky .promise,body .sticky .promise-line,body .sticky .sticky-in small{color:#5a5044!important}
 body .sticky .btn:not(.btn-wa){color:#2b1c10!important}
+
+/* 20261214: the business name next to the logo, readable on a phone, in every language.
+   The header button loses its label at this width (the sticky bar still carries it), which
+   is what makes room for the name. */
+@media (max-width:520px){
+  html body.home nav.nav .wrap .brand span,html body nav.nav .wrap .brand span{display:inline!important;
+    font-size:.82rem!important;line-height:1.1!important;letter-spacing:-.01em!important;
+    white-space:nowrap!important;overflow:visible!important;text-overflow:clip!important;max-width:none!important}
+  nav.nav .wrap .brand,.nav .wrap .brand{gap:7px!important;min-width:0!important;overflow:visible!important}
+  html body.home nav.nav .wrap .nav-right a.btn.nav-cta,html body nav.nav .wrap .nav-right a.btn.nav-cta{display:none!important}
+  html body nav.nav .wrap .nav-right .nav-cta svg{width:20px!important;height:20px!important;margin:0!important}
+}

@@ -116,3 +116,21 @@ html.wd-cookie-open body{padding-bottom:var(--cookieH,96px)}
 
 /* lighter phone scrim: the old gradient made every photo dark */
 @media (max-width:779px){.hero.hero-home:before{background:linear-gradient(180deg,rgba(6,5,4,.08) 0%,rgba(6,5,4,.18) 20%,rgba(6,5,4,.26) 50%,rgba(6,5,4,.40) 85%,rgba(6,5,4,.55) 100%)}}
+
+/* 20261214: the hero text starts at the same distance from the top in every language.
+   The hero grid used to align its content to the bottom, so a longer headline pushed the
+   whole block up or down depending on the language. */
+html body .hero.hero-home{align-items:start!important}
+@media (max-width:779px){
+  html body .hero.hero-home{min-height:640px!important}
+  html body .hero.hero-home .hero-in{padding-top:88px!important}
+}
+@media (min-width:780px){
+  html body .hero.hero-home .hero-in{padding-top:120px!important}
+}
+.hc-count{direction:ltr!important;unicode-bidi:isolate!important}
+
+/* the sunset slide: its sky is bright exactly where the headline sits, so the veil is a
+   gradient that is strongest behind the text and gone by the horizon line */
+.hc-slide.hc-veil::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(6,5,4,0.36) 0%,rgba(6,5,4,0.33) 58%,rgba(6,5,4,0.18) 78%,rgba(6,5,4,0) 92%)}
