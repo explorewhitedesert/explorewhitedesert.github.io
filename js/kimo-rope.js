@@ -163,20 +163,23 @@
     if(e.key==='Enter'||e.key===' '){ e.preventDefault(); reveal(); }
   });
 
-  /* ---------- the chat reveal ---------- */
+  /* ---------- the chat reveal: one fixed box, one line at a time ---------- */
   var lines=[].slice.call(stage.querySelectorAll('.kimo-line'));
-  lines.forEach(function(el){ el.dataset.text=el.textContent.replace(/\s+/g,' ').trim(); });
-  var timers=[], typing=false;
+  lines.forEach(function(el){ el.dataset.text=el.textContent.replace(/\s+/g,' ').trim(); el.textContent=''; });
+  var timers=[], typing=false, idx=0, hold=null;
 
   function clearTimers(){ timers.forEach(clearTimeout); timers=[]; }
-  function fillAll(){
-    clearTimers(); typing=false;
-    lines.forEach(function(el){
-      el.classList.remove('typing');
-      el.textContent=el.dataset.text;
-      el.classList.add('show');
-    });
+  function showOnly(n){
+    lines.forEach(function(el,i){ el.classList.toggle('show',i===n); });
   }
+  function fillLine(n){
+    clearTimers(); typing=false;
+    showOnly(n);
+    var el=lines[n];
+    el.classList.remove('typing');
+    el.textContent=el.dataset.text;
+  }
+  function fillAll(){ fillLine(lines.length-1); idx=lines.length-1; }
   function loadPhoto(){
     var img=stage.querySelector('.kimo-fig'), pic=stage.querySelector('.kimo-pic');
     if(pic&&!pic.dataset.loaded){
@@ -187,51 +190,88 @@
     }
     if(img&&!img.getAttribute('src')&&img.dataset.src) img.src=img.dataset.src;
   }
-  function typeAll(){
+  function typeLine(n){
+    showOnly(n);
+    var el=lines[n];
+    el.classList.add('typing');
+    el.innerHTML='<span class="kimo-dots"><i></i><i></i><i></i></span>';
     typing=true;
-    var i=0;
-    function next(){
-      if(i>=lines.length){ typing=false; return; }
-      var el=lines[i];
-      el.classList.add('show','typing');
-      el.innerHTML='<span class="kimo-dots"><i></i><i></i><i></i></span>';
-      timers.push(setTimeout(function(){
-        el.classList.remove('typing');
-        var txt=el.dataset.text, n=0;
-        (function tick(){
-          n+=2;
-          el.textContent=txt.slice(0,n);
-          if(n<txt.length) timers.push(setTimeout(tick,24));
-          else { i++; timers.push(setTimeout(next,340)); }
-        })();
-      },430));
-    }
-    next();
+    timers.push(setTimeout(function(){
+      el.classList.remove('typing');
+      var txt=el.dataset.text, c=0;
+      (function tick(){
+        c+=2;
+        el.textContent=txt.slice(0,c);
+        if(c<txt.length) timers.push(setTimeout(tick,24));
+        else {
+          typing=false;
+          if(n<lines.length-1) hold=setTimeout(function(){ nextLine(); },1150);
+        }
+      })();
+    },430));
+  }
+  function nextLine(){
+    if(idx>=lines.length-1) return;
+    idx++;
+    typeLine(idx);
+  }
+  function skip(){
+    /* tap: finish this line now, then run the rest of the sequence quickly */
+    if(typing){ fillLine(idx); }
+    if(idx<lines.length-1){ clearTimers(); timers.push(setTimeout(nextLine,700)); }
+  }
+  function placeChat(){
+    var wrap=stage.querySelector('.kimo-figwrap'), chat=stage.querySelector('.kimo-chat');
+    if(!wrap||!chat) return;
+    var wr=wrap.getBoundingClientRect(), sr=stage.getBoundingClientRect();
+    var fig=wrap.querySelector('.kimo-fig');
+    var figW=(fig&&fig.offsetWidth)||wr.width, figH=wr.height;
+    var figL=wr.right-figW, figT=wr.top;
+    var mouthY=figT+figH*0.126, headL=figL+figW*0.386;
+    var maxRight=headL-6, padL=sr.left+12;
+    var w=Math.max(196,Math.min(263,maxRight-padL));
+    chat.style.width=w+'px';
+    chat.style.left=Math.round(maxRight-w-sr.left)+'px';
+    var h=chat.offsetHeight||138;
+    var top=Math.round(mouthY-h*0.5);
+    var minTop=sr.top+60, maxTop=sr.bottom-h-14;
+    if(top<minTop) top=minTop;
+    if(top>maxTop) top=maxTop;
+    chat.style.top=Math.round(top-sr.top)+'px';
+    var tail=Math.round(mouthY-top);
+    chat.style.setProperty('--tail', Math.max(26,Math.min(h-22,tail))+'px');
   }
   function reveal(){
     if(revealed) return;
     revealed=true;
     stop();
+    /* freeze the photo that is showing so the hero does not slide to a night frame under the panel */
+    var onSlide=hero.querySelector('.hc-slide.is-on');
+    if(onSlide) onSlide.classList.add('kimo-pin');
     loadPhoto();
     stage.classList.add('on');
     hero.classList.add('kimo-on');
     stage.removeAttribute('aria-hidden');
     rope.setAttribute('aria-expanded','true');
-    if(reduce) fillAll(); else typeAll();
+    placeChat();
+    setTimeout(placeChat,60);
+    setTimeout(placeChat,1000);
+    if(reduce) fillAll(); else { idx=0; typeLine(0); }
   }
   function hide(){
     revealed=false;
-    clearTimers(); typing=false;
+    clearTimers(); typing=false; idx=0;
     stage.classList.remove('on');
     hero.classList.remove('kimo-on');
+    var pin=hero.querySelector('.hc-slide.kimo-pin'); if(pin) pin.classList.remove('kimo-pin');
     stage.setAttribute('aria-hidden','true');
     rope.setAttribute('aria-expanded','false');
-    lines.forEach(function(el){ el.classList.remove('show','typing'); });
+    lines.forEach(function(el){ el.classList.remove('show','typing'); el.textContent=''; });
     start();
   }
   stage.addEventListener('click',function(e){
     if(e.target.closest('.kimo-x')) return;
-    if(typing){ e.preventDefault(); e.stopPropagation(); fillAll(); return; }
+    if(typing||idx<lines.length-1){ e.preventDefault(); e.stopPropagation(); skip(); return; }
     if(e.target===stage) hide();
   },true);
   stage.querySelector('.kimo-x').addEventListener('click',hide);
@@ -247,6 +287,7 @@
   }
   position();
   window.addEventListener('resize',position);
+  window.addEventListener('resize',function(){ if(revealed) placeChat(); });
 
   /* the figure is fetched only when the rope is pulled, then kept warm */
   function prefetch(){
