@@ -796,3 +796,35 @@ body.home .hero.hero-home h1.hero-h1-a .h1-l2{text-align:center!important}
   .hero.hero-home .hero-in>.hero-proof{margin:0 0 10px!important}
   .hero.hero-home .hero-in>.hero-thursday{margin:0!important}
 }
+/* 20261214p2: the hero frames read brighter. The flat darkening layer over the whole photo is
+   gone; what is left is a vertical gradient under the copy, and the text shadow carries the
+   contrast. Nothing is applied to the copy itself, only to the photograph. */
+.hero.hero-home .hc-slide img{filter:brightness(1.12) saturate(1.06) contrast(1.02)!important}
+.hero.hero-home:before{background:none!important}
+.hero.hero-home:after{background:linear-gradient(to top,rgba(6,5,4,.88) 0%,rgba(6,5,4,.72) 22%,rgba(6,5,4,.42) 46%,rgba(6,5,4,.10) 70%,rgba(6,5,4,0) 88%)!important}
+.hero.hero-home .hero-in h1.hero-h1-a,
+.hero.hero-home .hero-in .hero-kicker,
+.hero.hero-home .hero-in .hero-promise,
+.hero.hero-home .hero-in .hero-rev,
+.hero.hero-home .hero-in .hero-sub,
+.hero.hero-home .hero-in .hero-proof,
+.hero.hero-home .hero-in .hero-dates{text-shadow:0 1px 3px rgba(6,5,4,.92),0 2px 12px rgba(6,5,4,.62)!important}
+
+/* the centred headline needs an axis that is itself clear of the cord: with the line box running
+   the full hero width, a centred line long enough to be readable reaches under the cord. The
+   headline therefore centres inside the copy area left of the cord (10..302, axis 156), which
+   keeps every line at least 12px clear while the copy block keeps its full width. */
+@media (max-width:899px){
+  html:not([dir="rtl"]) body.home .hero.hero-home .hero-in>h1.hero-h1-a{padding-right:78px!important;box-sizing:border-box!important}
+}
+
+/* 20261214p5: the Thursday line exists in every language now, as the last copy element, in the
+   same cream as the rest. The counter and the dots get their own row: the copy stops above them
+   with a clear gap instead of running into them on a long language. */
+.hero.hero-home .hero-in>.hero-thursday{color:#fff8ec!important;font-size:.95rem!important;line-height:1.35!important}
+@media (max-width:899px){
+  .hero.hero-home .hero-in{padding-bottom:34px!important}
+}
+@media (max-width:899px){
+  html[dir="rtl"] body.home .hero.hero-home .hero-in{padding-bottom:44px!important}
+}
