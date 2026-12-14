@@ -12,7 +12,7 @@
 
     var bar = document.createElement('div');
     bar.className = 'ewd-pb';
-    bar.innerHTML = '<span class="ewd-pb-p">from <b>$95</b> per person</span>' +
+    bar.innerHTML = '<span class="ewd-pb-p">from <b>$125</b> per person</span>' +
       '<a class="ewd-pb-b" href="' + target + '">See dates and book</a>';
     document.body.appendChild(bar);
 
