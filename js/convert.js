@@ -20,13 +20,17 @@
     var p = document.querySelector('.promise');
     return p ? p.textContent.trim() : '';
   }
+  function confirmText() {
+    var c = document.querySelector('.confirm') || document.querySelector('.waCta-p');
+    return c ? c.textContent.trim() : '';
+  }
   function build() {
     var d = document.createElement('div');
     d.className = 'wdSheet';
     d.setAttribute('role', 'dialog');
     d.innerHTML = '<div class="wdSheet-in"><button class="wdSheet-x" type="button" aria-label="Close">&times;</button>' +
                   '<p class="wdSheet-t"></p><a class="wdSheet-b" rel="noopener"></a></div>';
-    var t = promise();
+    var t = promise() || confirmText();
     var tp = d.querySelector('.wdSheet-t');
     if (t) tp.textContent = t; else tp.style.display = 'none';
     var b = d.querySelector('.wdSheet-b');
@@ -38,16 +42,7 @@
   }
   var done = false;
   function once() { if (done) return; done = true; build(); }
-  document.addEventListener('mouseout', function (e) {
-    if (!e.relatedTarget && e.clientY <= 0 && window.innerWidth > 780) once();
-  });
-  window.addEventListener('scroll', function () {
-    if (window.innerWidth > 780) return;
-    var h = document.documentElement;
-    var p = (h.scrollTop + h.clientHeight) / h.scrollHeight;
-    /* never at the very end of the page: there the sticky bar and the footer button are the
-       call to action, and a sheet on top of them reads as a second, broken booking button */
-    if (h.scrollHeight - (h.scrollTop + h.clientHeight) < 240) return;
-    if (p > 0.65) once();
-  }, { passive: true });
+  /* the sheet never opens on its own: no exit intent, no deep-scroll trigger. It only appears
+     when something on the page asks for it, through window.ewdOpenSheet(). */
+  window.ewdOpenSheet = once;
 })();

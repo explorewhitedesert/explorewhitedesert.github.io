@@ -82,6 +82,20 @@ body.guide-page textarea{white-space:pre-wrap!important;overflow-wrap:anywhere!i
 /* the shell reserves a 44px sticky offset for the old top strip; it is hidden on guide pages,
    so the header has to sit at the very top while scrolling */
 body.guide-page .nav{top:0!important}
-/* the booking-and-payment link sits alone on its line and reads like an empty heading,
-   so that one link is underlined; the pill links keep their pills */
-body.guide-page footer a[href="/booking-policy/"],body.guide-page .foot a[href="/booking-policy/"]{text-decoration:underline!important;text-underline-offset:2px}
+
+/* the guide header has to match the home header: full width, same height, logo at the left
+   edge, then the language pill, the WhatsApp circle and the menu */
+@media (max-width:899px){
+  body.guide-page .nav{position:sticky!important;top:0!important;left:0!important;right:0!important;
+    width:100%!important;max-width:none!important;margin:0!important;padding:8px!important;min-height:0!important}
+  body.guide-page .nav .nav-in{padding:0!important;gap:8px!important;min-height:44px!important;align-items:center!important}
+  body.guide-page .nav .brand{margin:0!important}
+  body.guide-page{margin:0!important;padding-left:0!important;padding-right:0!important}
+  body.guide-page .nav .nav-in{width:100%!important;flex:1 1 auto!important;padding:8px!important}
+  body.guide-page .nav{padding:0!important;width:100vw!important;max-width:100vw!important;margin:0!important;left:0!important;right:0!important;border-radius:0!important}
+  body.guide-page .nav .langdd{height:34px!important;align-self:center!important;display:inline-flex!important;align-items:center!important}
+  body.guide-page .nav .langdd>summary{height:34px!important;display:inline-flex!important;align-items:center!important;padding:0 11px!important}
+}
+/* the language list is a dropdown, not a permanent column: closed it must not sit over the page */
+.nav .langdd .langs{display:none!important}
+.nav .langdd[open] .langs{display:grid!important}
