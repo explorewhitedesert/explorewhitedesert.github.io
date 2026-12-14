@@ -403,6 +403,23 @@
   var popEl=document.getElementById('kimoPop');
   if(popEl){
     var popPhoto=popEl.querySelector('.kp-photo');
-    if(popPhoto){ popPhoto.addEventListener('click',function(e){ e.preventDefault(); reveal(); }); }
+    if(popPhoto){ popPhoto.addEventListener('click',function(e){
+      e.preventDefault();
+      /* the reveal plays in front of the hero: lift the page there first if the visitor is down at the band */
+      var y=window.pageYOffset||document.documentElement.scrollTop||0;
+      if(y>12){
+        try{ window.scrollTo({top:0,behavior:'smooth'}); }catch(err){ window.scrollTo(0,0); }
+        var opened=false, open=function(){
+          if(opened) return; opened=true;
+          window.removeEventListener('scrollend',open);
+          window.removeEventListener('scroll',onScroll);
+          reveal();
+        };
+        var onScroll=function(){ if((window.pageYOffset||0)<=12) open(); };
+        if('onscrollend' in window) window.addEventListener('scrollend',open);
+        window.addEventListener('scroll',onScroll,{passive:true});
+        setTimeout(open,450);
+      } else { reveal(); }
+    }); }
   }
 })();
