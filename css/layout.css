@@ -1177,3 +1177,39 @@ body:has(.ewd-top) header.hero .offer-line{display:none!important}
 /* The price now rides the cream strip below the hero on the localized pages, so the copy of it left
    inside the hero goes: one price per screen. */
 body:has(.price-strip) header [data-offer="price"]{display:none!important}
+
+/* ===== 20261214bb: phone layout repairs. The footer was a three-column grid at every width, so on
+   a phone its columns collapsed into floating words with big gaps and the address block repeated.
+   On a phone it is now one column, tight, with the link groups as wrapped chips; the WhatsApp number
+   never breaks mid-number; and the fixed booking bar no longer sits on top of the footer text. ===== */
+@media (max-width:779px){
+  footer.foot .wrap,footer:not(.foot) .wrap{display:block!important;text-align:left!important;
+    padding-bottom:104px!important}
+  footer.foot .wrap>*,footer:not(.foot) .wrap>*{grid-column:auto!important;margin:0 0 14px!important}
+  footer.foot .foot-brand{display:flex!important;align-items:center;gap:8px;margin:0 0 14px!important}
+  footer.foot .foot-nav,footer.foot .foot-meta,
+  footer:not(.foot) .footnav,footer:not(.foot) .footguides,footer:not(.foot) .social{
+    display:flex!important;flex-direction:row!important;flex-wrap:wrap!important;gap:6px 8px!important;
+    align-items:flex-start!important;margin:0 0 14px!important;border:0!important;padding:0!important}
+  footer.foot .foot-nav a,footer.foot .foot-meta a,
+  footer:not(.foot) .footnav a,footer:not(.foot) .footguides a,footer:not(.foot) .social a{
+    display:inline-block!important;padding:6px 10px!important;min-height:0!important;
+    border:1px solid rgba(255,255,255,.2)!important;border-radius:999px!important;
+    font-size:.8rem!important;line-height:1.15!important;text-align:left!important;white-space:nowrap!important}
+  footer.foot .wrap>p:first-of-type a{display:inline-block!important;padding:3px 0!important}
+  footer.foot .foot-find,footer:not(.foot) .foot-find{font-size:.8rem!important;line-height:1.75!important;
+    margin:0 0 14px!important}
+  footer.foot .foot-trust .tbadge,footer .foot-trust img{display:none!important}
+  footer .nap,footer address{font-size:.8rem!important;line-height:1.65!important;white-space:normal!important;
+    margin:0 0 14px!important}
+  footer .nap a,footer address a,footer a[href*="wa.me"]{white-space:nowrap!important}
+  footer .waCta{display:flex!important;flex-direction:column!important;align-items:stretch!important;
+    gap:8px!important;margin:0 0 14px!important}
+  footer .waCta-b,footer .waCta-g,footer .waCta-p{text-align:center!important}
+  footer .confirm{font-size:.85rem!important;margin:0 0 10px!important}
+  footer small{display:block!important;font-size:.78rem!important;line-height:1.6!important;opacity:.82}
+  footer .foot-brand span{font-size:1rem!important}
+  /* the wordmark gives up its room before the language and menu buttons do */
+  nav.nav .wrap .brand span,.nav .wrap .brand span{display:none!important}
+  nav.nav .wrap .brand,.nav .wrap .brand{min-width:0!important}
+}
