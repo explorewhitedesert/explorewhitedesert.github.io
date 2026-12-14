@@ -1384,13 +1384,3 @@ footer .waCta-p{color:#4a3a28!important;text-shadow:none!important}
   font-family:inherit!important}
 .hero .hero-promise{color:#fff8ec!important;font-size:.95rem!important;letter-spacing:.02em}
 .hero .hero-kicker{color:#fff8ec!important}
-
-/* ===== 20261214bm: the 35-frame hero slider is gone. One strong image per page type.
-   The homepage hero keeps its first frame (the starry camp) and nothing rotates behind the text:
-   every other slide is taken out of the flow, the arrows, dots and frame counter are removed, and
-   the left scrim is deepened so the headline and the promise line never sit on a bright sky. ===== */
-.hero-carousel .hc-slide{display:none!important}
-.hero-carousel .hc-slide:first-child{display:block!important;opacity:1!important}
-.hero-carousel .hc-slide:first-child img{opacity:1!important;object-position:50% 50%!important}
-.hc-arrow,.hc-bar,.hc-dots,.hc-count{display:none!important}
-.hero.hero-home:before{background:linear-gradient(90deg,rgba(6,5,4,.84) 0%,rgba(6,5,4,.58) 38%,rgba(6,5,4,.18) 62%,rgba(6,5,4,0) 78%)!important}
