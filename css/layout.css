@@ -1001,3 +1001,23 @@ html body .ewd-top{
   box-sizing:border-box!important;padding-block:4px!important
 }
 html body .ewd-top>*{min-height:0!important;align-self:center!important}
+
+/* Items 5, 8 and 12, the three small desktop and language faults.
+   8: the Menu pill was still showing at 1280 on the same row as the visible desktop nav links,
+      where it opens a panel that repeats them. It is a phone control: gone from 901px up.
+   5: Japanese wrapped mid-word because nothing set a line-breaking rule - "2日間 / 1泊キャ" then
+      "ンプ" on the home page, and サファリ split on the programme page. `line-break:strict` keeps
+      small kana and the like off a line start, and `word-break:auto-phrase` lets Chrome break at
+      phrase boundaries instead of inside a word.
+   12: the Japanese header logo rendered 28x28 with square corners while every other language used
+      the round crop, because the size and radius were set per template. Both are stated here. */
+@media (min-width:901px){
+  html body .nav-in .ewd-nav-btn,html body nav.nav .ewd-nav-btn,html body .ewd-nav-btn{display:none!important}
+}
+html[lang="ja"] body h1,html[lang="ja"] body h2,html[lang="ja"] body h3,
+html[lang="ja"] body p,html[lang="ja"] body li,html[lang="ja"] body summary{
+  line-break:strict!important;word-break:auto-phrase!important;overflow-wrap:normal!important
+}
+html[lang="ja"] body .brand-logo,html[lang="ja"] body nav img,html[lang="ja"] body .brand img{
+  width:38px!important;height:38px!important;border-radius:50%!important;object-fit:cover!important
+}
