@@ -122,7 +122,7 @@ html.wd-cookie-open body{padding-bottom:var(--cookieH,96px)}
    whole block up or down depending on the language. */
 html body .hero.hero-home{align-items:start!important}
 @media (max-width:779px){
-  html body .hero.hero-home{min-height:640px!important}
+  html body .hero.hero-home{min-height:0!important}
   html body .hero.hero-home .hero-in{padding-top:88px!important}
 }
 @media (min-width:780px){
@@ -133,4 +133,4 @@ html body .hero.hero-home{align-items:start!important}
 /* the sunset slide: its sky is bright exactly where the headline sits, so the veil is a
    gradient that is strongest behind the text and gone by the horizon line */
 .hc-slide.hc-veil::after{content:"";position:absolute;inset:0;pointer-events:none;
-  background:linear-gradient(180deg,rgba(6,5,4,.08) 0%%,rgba(6,5,4,.12) 30%%,rgba(6,5,4,.40) 40%%,rgba(6,5,4,.40) 72%%,rgba(6,5,4,.16) 86%%,rgba(6,5,4,0) 100%%)}
+  background:linear-gradient(180deg,rgba(6,5,4,0) 0%,rgba(6,5,4,.04) 30%,rgba(6,5,4,.30) 46%,rgba(6,5,4,.42) 62%,rgba(6,5,4,.46) 84%,rgba(6,5,4,.30) 100%)}
