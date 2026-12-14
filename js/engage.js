@@ -275,7 +275,7 @@ var MORE={en:'Add your date and name (optional)',de:'Datum und Namen erg\u00e4nz
         date_empty: !box.querySelector("#ewdDate").value,
         people_empty: !box.querySelector("#ewdPpl").value });
       if (phErr) phErr.style.display = "none";
-      var payload = {type:"availability box",date:box.querySelector("#ewdDate").value,people:box.querySelector("#ewdPpl").value,name:box.querySelector("#ewdName").value,phone:pv,page:location.pathname,lang:L};
+      var payload = {type:"availability box",placement:"availability_box",date:box.querySelector("#ewdDate").value,people:box.querySelector("#ewdPpl").value,name:box.querySelector("#ewdName").value,phone:pv,page:location.pathname,lang:L};
       if (window.ewdLogRequest && !_goBusy && go && go.href && /^https?:/.test(go.href)) {
         ev.preventDefault();
         _goBusy = true;
@@ -289,6 +289,7 @@ var MORE={en:'Add your date and name (optional)',de:'Datum und Namen erg\u00e4nz
       }
       track("availability_submit", {
         page: location.pathname,
+        placement: "availability_box",
         has_date: !!box.querySelector("#ewdDate").value,
         has_name: !!box.querySelector("#ewdName").value.trim(),
         unsure: !!box.querySelector("#ewdUnsure").checked,
