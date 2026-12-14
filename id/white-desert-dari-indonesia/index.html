@@ -121,4 +121,16 @@ if(document.readyState!=='loading')go();else document.addEventListener('DOMConte
 if(!b||!p)return;function set(o){p.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');document.documentElement.style.overflow=o?'hidden':''}
 b.addEventListener('click',function(){set(p.hidden)});
 p.addEventListener('click',function(e){if(e.target===p||e.target.closest('.ewd-nav-close'))set(false)});
-document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();</script></body></html>
+document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();</script><style id="id-nav-fix">
+@media (max-width:900px){
+  nav.nav{min-height:64px!important;padding-top:6px!important;padding-bottom:6px!important;overflow:visible!important}
+  nav.nav>.wrap{display:flex!important;align-items:center!important;gap:10px!important;padding:0 12px!important;min-height:52px!important;overflow:visible!important}
+  nav.nav .brand{flex:0 0 auto!important;display:flex!important;align-items:center!important;overflow:visible!important;min-height:40px!important;min-width:40px!important}
+  nav.nav .brand img{width:34px!important;height:34px!important;display:block!important;object-fit:contain!important;max-width:none!important}
+  nav.nav .brand span{display:none!important}
+  nav.nav .menu.lang{flex:0 0 auto!important}
+  nav.nav .menu.lang>summary{display:inline-flex!important;align-items:center!important;justify-content:center!important;
+    min-height:36px!important;padding:0 14px!important;line-height:1!important}
+}
+</style>
+</body></html>
