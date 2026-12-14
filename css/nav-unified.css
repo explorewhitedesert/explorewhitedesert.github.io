@@ -52,3 +52,7 @@ nav.nav .langdd:not([open])>span{display:none!important}
 nav.nav .langdd:not([open]){background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
 nav.nav .langdd:not([open])>summary{background:rgba(255,255,255,.86)!important;color:#2b1c10!important;border:0!important;box-shadow:none!important;border-radius:999px!important}nav.nav details.menu.lang:not([open]){background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
 nav.nav details.menu.lang:not([open])>summary{background:rgba(255,255,255,.86)!important;color:#2b1c10!important;border:0!important;box-shadow:none!important;border-radius:999px!important;height:40px!important;display:inline-flex!important;align-items:center!important;padding:0 11px!important}
+@media (max-width:899px){
+  /* where the page has its own header button, that button is the circle: no second one */
+  nav.nav .nav-right:has(.nav-cta) a.nav-wa{display:none!important}
+}
