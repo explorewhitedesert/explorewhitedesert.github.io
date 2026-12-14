@@ -1150,3 +1150,7 @@ body:has(.ewd-top)>nav:not(.nav) .langdd .langs a:visited{color:#f6efe6!importan
 body:has(.ewd-top)>nav:not(.nav) .langdd .langs a.on,
 body:has(.ewd-top)>nav:not(.nav) .langdd .langs a[aria-current]{color:#ffc247!important;font-weight:800!important}
 body:has(.ewd-top)>nav:not(.nav) .langdd .langs a:hover{background:rgba(255,255,255,.08)!important;border-radius:8px!important}
+
+/* The promise row sat flush to the left edge, outside the container the page content uses. */
+body:has(.ewd-top) .waCta.waTop{box-sizing:border-box!important;max-width:1280px!important;
+  margin-inline:auto!important;padding-inline:var(--pad,18px)!important}
