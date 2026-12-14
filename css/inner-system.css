@@ -49,7 +49,7 @@ body.guide-page article>.wrap>.hero img{width:100%!important;height:auto!importa
 body.guide-page article>.wrap>.crumbs{display:block!important;white-space:normal!important;overflow:visible!important;line-height:1.5!important}
 
 /* clear the sticky header on guide pages, and keep the trail on one line at 390 */
-body.guide-page article{padding-top:70px!important}
+body.guide-page article{padding-top:26px!important}
 body.guide-page article>.wrap>.crumbs{margin-top:0!important;font-size:10.5px!important;letter-spacing:.02em!important}
 
 /* the trail reads as one quiet line above the photograph, not as a wrapped headline */
@@ -128,3 +128,7 @@ body:not(.home):not([data-trip-kind="program"]) nav.nav .langdd>summary{backgrou
 }
 /* the floating 'we answer on WhatsApp' card belongs to the homepage only */
 body:not(.home):not([data-trip-kind="program"]) .ewd-rail{display:none!important}
+/* the strip above the header was fixed and out of flow, so the sticky header painted 44px below
+   its own flow slot and covered the first line of every inner page. In flow, the strip holds
+   that 44px, the header paints where it sits, and the page starts under both. */
+body:not(.home):not([data-trip-kind="program"]) .ewd-top{position:sticky!important;top:0!important;z-index:950!important}
