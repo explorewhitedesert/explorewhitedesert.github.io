@@ -633,3 +633,9 @@ section.sec.jsm.seen{opacity:1;transform:none;transition:opacity .55s cubic-bezi
 
 /* ===== 20261213b: one WhatsApp affordance per screen on mobile ===== */
 @media (max-width:900px){body:has(.sticky) .hero-cta .btn-wa{display:none!important}body:has(.sticky) .nav-right .btn{display:none!important}body:has(.sticky) .nav .btn.btn-sm{display:none!important}body:has(.sticky) .nav-right .wa-secondary{display:none!important}}
+
+/* ===== 20261214a: the starting price sits in its own full-width row under the hero, not inside it ===== */
+.price-strip{background:#fbf6ef;border-top:1px solid #e6d9c8;border-bottom:1px solid #e6d9c8;padding:11px 0}
+.price-strip p{margin:0;text-align:center;font-size:clamp(.8rem,1.02vw,1rem);line-height:1.4;color:#4a4137}
+.price-strip b{color:#241d15}
+@media (max-width:899px){.price-strip{padding:12px 0}.price-strip p{font-size:.9rem;line-height:1.45;max-width:34em;margin:0 auto;padding:0 14px}}
