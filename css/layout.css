@@ -1674,5 +1674,5 @@ html[dir="rtl"] footer .confirm,html[dir="rtl"] footer .more-pages{text-align:ri
 html[dir="rtl"] footer .nap{direction:ltr;unicode-bidi:isolate;text-align:right!important}
 
 /* Arabic timeline: the dot sits inside the card instead of being clipped at its edge. */
-html[dir="rtl"] .tl{padding-inline-start:34px}
+html[dir="rtl"] .tl{padding-inline-start:36px!important}
 html[dir="rtl"] .tl-stop::before{inset-inline-start:-24px}
