@@ -1304,3 +1304,18 @@ footer .waCta a.waCta-g,footer.foot .waCta a.waCta-g{
   font-weight:600!important;text-decoration:none!important;line-height:1.1!important}
 footer .waCta a.waCta-b:hover,footer .waCta a.waCta-g:hover{text-decoration:none!important}
 footer .waCta-p{color:#4a3a28!important;text-shadow:none!important}
+
+/* ===== 20261214bj: palette, surface 3 of 3, the rest of the homepage. The top strip, the camp
+   section and the trips section were black bands; they are cream now with dark ink, and every
+   text rule inside them is restated so nothing stays light on a light surface. The night-sky
+   band stays photographic: it is a photo, not a black panel. ===== */
+.topline{background:#f7f1e4!important;color:#5a4a36!important;border-bottom:1px solid rgba(43,28,16,.12)!important}
+.topline a:hover{color:#2b1c10!important}
+.topline .star{color:#b07d1e!important}
+.camp,.trips{background:#f7f1e4!important;color:#2b1c10!important}
+.camp h2,.trips h2{color:#2b1c10!important}
+.camp .eyebrow,.trips .eyebrow{color:#8a6524!important}
+.camp-text p{color:#4a3a28!important}
+.camp-cap{color:#6b5a45!important}
+.trips .lede{color:#4a3a28!important}
+.camp .btn-line,.trips .btn-line{color:#2b1c10!important;border-color:rgba(43,28,16,.3)!important}
