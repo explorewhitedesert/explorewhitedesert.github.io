@@ -115,3 +115,38 @@ body:not(.home) nav.nav:has(>.wrap){position:sticky!important;top:44px!important
 /* the strip is fixed on these pages except a few where it sits in flow; one position for all,
    so the header's 44px offset always lands right under it */
 body:not(.home):has(nav.nav>.wrap) .ewd-top{position:fixed!important;top:0!important;left:0!important;right:0!important;z-index:60!important}
+
+/* The trip pages carry their own header link styling (lighter and larger than the rest of the
+   site). The header row keeps the site's weight and size on every page. */
+body:not(.home) nav.nav .nav-links>a{font-size:12.48px!important;font-weight:800!important}
+body:not(.home) nav.nav>.wrap>.navlinks>a,
+body:not(.home) nav.nav>.wrap>.navlinks>details.menu>summary{font-weight:800!important}
+/* on the .wrap pages the language pill belongs at the right edge, as it sits on the rest */
+@media (min-width:901px){
+  body:not(.home) nav.nav>.wrap>.menu.lang{margin-inline-start:auto!important}
+}
+/* the trip pages reserve 16px of vertical padding for the old fixed strip; the row is 12px,
+   the same as every other page, so the header bottom lands on 117 at 1440 */
+@media (min-width:901px){
+  html body:not(.home) nav.nav>.wrap{padding:12px 44px!important;min-height:0!important;max-height:none!important}
+}
+@media (min-width:901px){
+  /* the trip pages build a second line out of a stray flex item; the row is one line of 43px */
+  html body:not(.home) nav.nav>.wrap{height:43px!important;min-height:43px!important;max-height:43px!important;flex-wrap:nowrap!important}
+  /* and where a trip page keeps its own header button, it is the same bordered white button */
+  html body:not(.home) nav.nav>.wrap .nav-cta{
+    height:44px!important;min-height:44px!important;box-sizing:border-box!important;
+    background:rgba(0,0,0,0)!important;border:1px solid rgba(43,28,16,.32)!important;color:#2b1c10!important;
+    font-weight:700!important;font-size:14px!important;border-radius:999px!important;
+    padding:0 18px!important;display:inline-flex!important;align-items:center!important;gap:7px!important}
+}
+@media (min-width:901px){
+  /* the row keeps the site's 15px of air above and below, so the header bottom is 117 */
+  html body:not(.home) nav.nav:has(>.wrap){padding:15px 0!important}
+}
+/* the trip pages embed their own copy of the bottom booking bar with !important; on a wide
+   screen the header button carries the booking, so the bar goes, as it does on every other page */
+@media (min-width:901px){
+  html body:not(.home) .sticky.bar-hidden{display:none!important;visibility:hidden!important}
+  html body:not(.home) .sticky{display:none!important}
+}
