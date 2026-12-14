@@ -98,11 +98,10 @@
   body.wd-cookie-open{padding-bottom:calc(76px + env(safe-area-inset-bottom))!important}
 }
 
-/* The translation homepages: the hero photo fills the first screen like the English one. */
+/* Translation homepages: the hero block starts at the same distance from the top as English and Arabic.
+   The old rule forced a tall min-height here, which pushed each language's headline to a different
+   height (bottom-aligned in a 680px band) and made the carousel dots collide with the H1. */
 @media (max-width:719px){
-  html:not([lang="en"]):not([lang="ar"]) body .hero.hero-home{
-    min-height:min(680px,80svh)!important
-  }
   html:not([lang="en"]):not([lang="ar"]) body .hero.hero-home .hero-price>b{
     font-size:50px!important;line-height:1.15!important
   }
