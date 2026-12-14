@@ -1603,3 +1603,9 @@ body .sticky .btn:not(.btn-wa){color:#2b1c10!important}
   html body.home nav.nav .wrap .nav-right a.btn.nav-cta,html body nav.nav .wrap .nav-right a.btn.nav-cta{
     width:auto!important;border-radius:999px!important;padding:0 12px!important;font-size:.72rem!important;gap:6px!important}
 }
+
+/* ===== 20261214cr: the headline is two centred lines. The left-align above was written for the
+   old single-line headline and, being later in the cascade with the same weight, was beating the
+   centre rule in site-home.css: line one sat at the left edge while line two was centred. ===== */
+body.home .hero.hero-home .hero-in>h1.hero-h1-a,
+body.home .hero.hero-home .hero-in>h1.hero-h1-a>span{text-align:center!important}
