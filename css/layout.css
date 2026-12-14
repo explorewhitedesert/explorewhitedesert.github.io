@@ -1021,3 +1021,23 @@ html[lang="ja"] body p,html[lang="ja"] body li,html[lang="ja"] body summary{
 html[lang="ja"] body .brand-logo,html[lang="ja"] body nav img,html[lang="ja"] body .brand img{
   width:38px!important;height:38px!important;border-radius:50%!important;object-fit:cover!important
 }
+
+/* Item 11: on Arabic pages the top strip read "on TripAdvisor 5.0 *" with the star stranded on the
+   wrong side, because the Latin rating ran inside an RTL paragraph. The Latin run is isolated and
+   set left-to-right, so every Arabic page reads "5.0 on TripAdvisor" with the star first. */
+html[dir="rtl"] body .ewd-top>span,html[dir="rtl"] body .trustbar>span,html[lang="ar"] body .ewd-top>span{
+  unicode-bidi:isolate!important;direction:ltr!important
+}
+
+/* Item 10: the price comparison table was 336px of content inside a 308px box on a 360 screen, with
+   nothing to show it could scroll, so sentences looked cut off. On a narrow phone the table sets
+   smaller type and tighter cells so it fits the box, and if it still cannot fit it scrolls inside
+   its own frame rather than being clipped. */
+@media (max-width:520px){
+  html body table{font-size:.86rem!important;max-width:100%!important}
+  html body table th,html body table td{padding:8px 6px!important;line-height:1.3!important}
+  html body table:not(:has(td[data-label])){display:block!important;width:100%!important;max-width:100%!important;
+    overflow-x:auto!important;-webkit-overflow-scrolling:touch!important}
+  html body table:not(:has(td[data-label]))>thead,
+  html body table:not(:has(td[data-label]))>tbody{display:table!important;width:100%!important}
+}
