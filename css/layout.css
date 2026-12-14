@@ -757,3 +757,6 @@ footer.foot .wrap{grid-template-columns:minmax(0,.9fr) minmax(0,1.7fr) minmax(0,
 footer.foot .foot-nav{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:0 20px!important;align-items:start!important}
 footer.foot .foot-nav::before{grid-column:1/-1!important}
 }
+
+/* Footer address: always a full-width row under the groups, never squeezed into one column */
+footer.foot>.wrap>address.nap,footer .wrap>address.nap,address.nap{grid-column:1/-1!important;max-width:100%!important;min-width:0!important;overflow-wrap:break-word!important;word-break:normal!important;writing-mode:horizontal-tb!important;text-orientation:mixed!important;white-space:normal!important}
