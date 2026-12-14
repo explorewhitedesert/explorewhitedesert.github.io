@@ -50,5 +50,5 @@ nav.nav .langdd:not([open]) .langs{display:none!important}
 nav.nav .langdd:not([open])>span{display:none!important}
 /* the closed language control is the pill alone: no grey box around it */
 nav.nav .langdd:not([open]){background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
-nav.nav .langdd:not([open])>summary{background:rgba(43,28,16,.06)!important;border:0!important;box-shadow:none!important;border-radius:999px!important}nav.nav details.menu.lang:not([open]){background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
-nav.nav details.menu.lang:not([open])>summary{background:rgba(43,28,16,.06)!important;border:0!important;box-shadow:none!important;border-radius:999px!important;height:40px!important;display:inline-flex!important;align-items:center!important;padding:0 11px!important}
+nav.nav .langdd:not([open])>summary{background:rgba(255,255,255,.86)!important;color:#2b1c10!important;border:0!important;box-shadow:none!important;border-radius:999px!important}nav.nav details.menu.lang:not([open]){background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
+nav.nav details.menu.lang:not([open])>summary{background:rgba(255,255,255,.86)!important;color:#2b1c10!important;border:0!important;box-shadow:none!important;border-radius:999px!important;height:40px!important;display:inline-flex!important;align-items:center!important;padding:0 11px!important}
