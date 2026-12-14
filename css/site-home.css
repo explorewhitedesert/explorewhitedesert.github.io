@@ -870,3 +870,10 @@ body.home .hero.hero-home h1.hero-h1-a .h1-l2{text-align:center!important}
 .hero.hero-home .hero-in .hero-sub,
 .hero.hero-home .hero-in .hero-proof,
 .hero.hero-home .hero-in .hero-thursday{text-shadow:0 2px 14px rgba(0,0,0,.92),0 1px 3px rgba(0,0,0,.85)!important}
+
+/* 20261214ph: one continuous gradient over the hero instead of a block. It starts at the first
+   pixel of the hero and fades to nothing at the last, so there is no horizontal edge anywhere,
+   and the middle and bottom of the photograph stay light. */
+.hero.hero-home:after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;
+  background:linear-gradient(180deg,rgba(0,0,0,.74) 0%,rgba(0,0,0,.62) 25%,rgba(0,0,0,.42) 50%,rgba(0,0,0,.18) 75%,rgba(0,0,0,0) 100%)!important}
+.hero.hero-home .hero-in{position:relative;z-index:4}

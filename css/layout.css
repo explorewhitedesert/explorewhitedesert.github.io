@@ -1620,3 +1620,8 @@ body.home .hero.hero-home .hero-in>h1.hero-h1-a>span{text-align:center!important
   nav.nav .wrap .brand img,body nav.nav .wrap .brand img{width:24px!important;height:24px!important}
   nav.nav .wrap .brand{gap:6px!important}
 }
+
+/* ===== 20261214ct: one continuous gradient over the hero. It starts dark at the very first pixel
+   and fades to nothing at the last, so there is no horizontal edge and the middle of the frame
+   stays light. This has to live here: the rule at the top of this file is the one that wins. ===== */
+body.home .hero.hero-home::after{background:linear-gradient(180deg,rgba(0,0,0,.78) 0%,rgba(0,0,0,.70) 28%,rgba(0,0,0,.62) 52%,rgba(0,0,0,.58) 76%,rgba(0,0,0,.58) 90%,rgba(0,0,0,.56) 100%)!important}
