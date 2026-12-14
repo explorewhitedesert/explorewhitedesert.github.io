@@ -2,16 +2,39 @@
    overflow, which the hero already needs for its carousel. */
 .hero.hero-home{overflow:hidden}
 
-.kimo-rope{position:absolute;right:0;top:56px;width:132px;height:200px;z-index:5;
-  touch-action:none;cursor:grab;background:none;border:0;padding:0;display:block}
+.kimo-rope{position:absolute;right:0;top:56px;width:132px;height:224px;z-index:5;
+  touch-action:none;cursor:grab;background:none;border:0;padding:0;display:block;
+  perspective:520px;perspective-origin:50% 0%}
 .kimo-rope:active{cursor:grabbing}
 .kimo-rope:focus-visible{outline:2px solid #c9a227;outline-offset:2px;border-radius:10px}
-.kimo-rope canvas{display:block;width:132px;height:200px;pointer-events:none}
-.kimo-hint{position:absolute;right:52px;top:2px;
-  font:800 11px/1 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;
-  color:#2b1c10;background:#fbf7f0;padding:5px 10px;border-radius:999px;width:max-content;
-  border:1px solid rgba(201,162,39,.55);box-shadow:0 2px 8px rgba(23,19,15,.35);
-  pointer-events:none;white-space:nowrap}
+.kimo-rope-scene{position:absolute;inset:0;display:block;pointer-events:none}
+/* the rope hangs from a fixed point: every transform pivots there */
+.kimo-rope-3d{position:absolute;left:auto;right:13px;top:0;width:26px;height:100%;display:block;overflow:visible;
+  transform-style:preserve-3d;will-change:transform;transform-origin:50% 0%;
+  transform:rotateZ(var(--rz,0deg)) rotateX(var(--rx,0deg)) translateZ(var(--tz,0px)) scaleY(var(--sy,1))}
+/* pull-cord: cord + crystal bead + cream tassel, cream knot at the suspension point */
+.kimo-rope-3d{--cw:22px;--tw:38px;--th:88px;--bw:20px;--bh:27px}
+.kimo-rope-img{position:absolute;left:50%;top:0;width:var(--cw);height:100%;max-width:none;display:block;
+  transform:translateX(-50%);filter:drop-shadow(3px 4px 4px rgba(32,17,6,.34))}
+.kimo-knot{position:absolute;left:50%;top:-11px;width:26px;height:26px;max-width:none;display:block;transform:translateX(-50%)}
+  transform:translateX(-50%);filter:drop-shadow(2px 3px 3px rgba(32,17,6,.28))}
+/* a travelling sheen so the twist reads as round, not flat */
+.kimo-rope-sheen{position:absolute;left:50%;top:0;height:100%;width:var(--cw);max-width:none;display:block;pointer-events:none;
+  transform:translateX(-50%) translateX(var(--sheen,0px));mix-blend-mode:screen;opacity:.8;
+  background:linear-gradient(97deg,transparent 28%,rgba(255,244,220,.34) 45%,rgba(255,252,240,.10) 55%,transparent 72%)}
+/* the shadow the rope throws, moving with the sway */
+.kimo-rope-shadow{position:absolute;left:auto;right:26px;top:30px;width:13px;height:152px;border-radius:50%;display:block;
+  background:rgba(28,14,4,.34);filter:blur(7px);pointer-events:none;
+  transform:translateX(var(--shx,9px)) rotate(var(--shrz,0deg)) scaleY(var(--shsy,1))}
+.kimo-hint{position:absolute;right:47px;top:11px;width:max-content;max-width:none;
+  font:500 11px/1.4 Georgia,"Iowan Old Style","Times New Roman",serif;
+  letter-spacing:.22em;text-transform:uppercase;text-align:right;
+  color:#ecd6a2;background:none;border:0;padding:0;
+  text-shadow:0 1px 4px rgba(24,12,4,.62),0 0 12px rgba(24,12,4,.35);
+  animation:kimoHintGlint 7s ease-in-out infinite;pointer-events:none;white-space:nowrap}
+.kimo-hint::after{content:"";display:block;width:24px;height:1px;margin:7px 0 0 auto;
+  background:linear-gradient(to right,rgba(236,214,162,0),rgba(236,214,162,.85))}
+@keyframes kimoHintGlint{0%,86%,100%{opacity:.8}91%{opacity:1}}
 
 .kimo-stage{position:absolute;inset:0;z-index:6;display:flex;flex-direction:row;
   justify-content:center;align-items:flex-end;gap:10px;padding:0 12px;
@@ -68,11 +91,12 @@
   height:88%;aspect-ratio:428/1360;width:auto}
 .kimo-pic{display:block;height:100%;width:100%}
 .kimo-fig{display:block;height:100%;width:100%;object-fit:contain;
-  transform:translateY(calc(62% - 6px));transition:transform .9s cubic-bezier(.2,.82,.24,1);
+  opacity:0;transform:translateY(calc(62% - 6px));
+  transition:transform 1.55s cubic-bezier(.16,.70,.22,1),opacity 1.15s ease .18s;
   filter:drop-shadow(13px 8px 15px rgba(34,18,6,.30)) drop-shadow(0 2px 5px rgba(34,18,6,.20))}
-.kimo-stage.on .kimo-fig{transform:translateY(-6px)}
+.kimo-stage.on .kimo-fig{transform:translateY(-6px);opacity:1}
 .kimo-ground{position:absolute;left:50%;bottom:1px;width:186%;height:34px;
-  transform:translateX(-50%);pointer-events:none;opacity:0;transition:opacity .6s ease .55s;
+  transform:translateX(-50%);pointer-events:none;opacity:0;transition:opacity .95s ease .5s;
   background:
     radial-gradient(closest-side at 60% 50%,rgba(28,14,4,.52),rgba(28,14,4,.20) 55%,rgba(28,14,4,0) 100%),
     radial-gradient(closest-side at 50% 58%,rgba(16,8,2,.62),rgba(16,8,2,0) 100%);
@@ -82,19 +106,35 @@
   filter:blur(2px) saturate(.97) brightness(.97);
   -webkit-mask-image:linear-gradient(to top,#000 0 1.2%,rgba(0,0,0,.42) 3%,rgba(0,0,0,0) 9%);
   mask-image:linear-gradient(to top,#000 0 1.2%,rgba(0,0,0,.42) 3%,rgba(0,0,0,0) 9%);
-  opacity:0;transition:opacity .7s ease .45s}
+  opacity:0;transition:opacity .95s ease .45s}
 .kimo-stage.on .kimo-fg{opacity:1}
 .kimo-stage.on .kimo-ground{opacity:1}
 
 @media (min-width:901px){
-  .kimo-rope{right:clamp(28px,7vw,120px);top:12px;width:132px;height:200px}
-  .kimo-rope canvas{width:132px;height:200px}
+  .kimo-rope{right:clamp(28px,7vw,120px);top:12px;width:132px;height:224px}
   .kimo-stage{gap:26px;padding:0 40px}
   .kimo-line{font-size:.95rem}
   .kimo-figwrap{height:min(470px,80%);aspect-ratio:428/1360}
 }
 
 @media (prefers-reduced-motion:reduce){
+  .kimo-hint{animation:none}
   .kimo-fig,.kimo-line,.kimo-stage,.kimo-ground{transition:none}
   .kimo-dots i{animation:none}
 }
+
+/* pull-cord tassel: swings on its own lagged spring, origin at the cord's end */
+.kimo-bead{position:absolute;left:50%;bottom:calc(var(--th) - 14px);width:var(--bw);height:var(--bh);max-width:none;display:block;transform:translateX(-50%);filter:drop-shadow(0 1px 2px rgba(70,50,20,.25))}
+.kimo-tassel{position:absolute;left:50%;bottom:-2px;width:var(--tw);height:var(--th);max-width:none;display:block;
+  transform:translateX(-50%) rotate(var(--tz,0deg));transform-origin:50% 6px;will-change:transform;
+  filter:drop-shadow(0 2px 3px rgba(60,40,12,.28))}
+
+.kimo-rope,.kimo-rope-scene{overflow:visible}
+
+/* sticky bar: luxe gold label type to match the rope label (bar geometry untouched) */
+body .sticky .sticky-price,body .sticky .pay{
+  font-family:Georgia,"Times New Roman",serif!important;
+  color:#7d5f28!important;-webkit-text-fill-color:#7d5f28!important;
+  text-transform:uppercase!important;letter-spacing:.13em!important;font-weight:400!important}
+body .sticky .sticky-price{font-size:12.5px!important;line-height:1.25!important}
+body .sticky .pay{font-size:10px!important;line-height:1.3!important;letter-spacing:.15em!important}
