@@ -1213,3 +1213,14 @@ body:has(.price-strip) header [data-offer="price"]{display:none!important}
   nav.nav .wrap .brand span,.nav .wrap .brand span{display:none!important}
   nav.nav .wrap .brand,.nav .wrap .brand{min-width:0!important}
 }
+
+/* ===== 20261214bc: the "Traveling from somewhere else?" block was white text on the cream page,
+   and its links ran together as one paragraph of prose. It is now dark ink on the page colour and
+   a wrapped list of chips. ===== */
+.fromh{color:#2b1c10!important}
+.fromchips{margin:8px 0 18px!important;display:flex!important;flex-wrap:wrap!important;gap:7px 8px!important;
+  font-size:.85rem!important;line-height:1.2!important;color:#2b1c10!important}
+.fromchips a{display:inline-block!important;padding:6px 11px!important;border:1px solid rgba(43,28,16,.2)!important;
+  border-radius:999px!important;color:#2b1c10!important;text-decoration:none!important;
+  background:rgba(43,28,16,.045)!important;white-space:nowrap!important}
+@media (max-width:779px){.fromchips{gap:6px!important}.fromchips a{padding:5px 9px!important;font-size:.8rem!important}}
