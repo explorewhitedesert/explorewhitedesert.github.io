@@ -13,7 +13,7 @@
   var dpr=Math.min(window.devicePixelRatio||1,2);
   cv.width=W*dpr; cv.height=H*dpr; g.scale(dpr,dpr);
 
-  var pts=[], old=[], dragIdx=-1, dragX=0, dragY=0, grabX=0, dragging=false, revealed=false;
+  var pts=[], old=[], dragIdx=-1, dragX=0, dragY=0, grabX=0, grabY=0, dragging=false, revealed=false;
   var t0=performance.now(), raf=null, onScreen=true;
   for(var i=0;i<=N;i++){ pts.push({x:ax,y:i*seg}); old.push({x:ax,y:i*seg}); }
 
@@ -52,60 +52,69 @@
   function strand(off,phase,t,style,width){
     g.beginPath();
     for(var i=0;i<=N;i++){
-      var o=off+Math.sin(i/N*9-phase)*1.5;
+      var o=off+Math.sin(i/N*11-phase)*2.6;
       var p=perpAt(i), x=pts[i].x+p.x*o, y=pts[i].y+p.y*o;
       i?g.lineTo(x,y):g.moveTo(x,y);
     }
     g.strokeStyle=style; g.lineWidth=width; g.stroke();
   }
 
-  /* ---------- rope drawing: three shaded strands, travelling highlight, brass ring ---------- */
+  /* ---------- rope drawing: a thin cream curtain cord ---------- */
   function draw(){
     g.clearRect(0,0,W,H);
     var t=(performance.now()-t0)/1000;
     var ph=t*2.4;
     g.lineCap='round'; g.lineJoin='round';
 
-    /* dark backing so the rope separates from a bright sky */
+    /* soft dark backing so the cord separates from a bright sky */
     g.beginPath(); g.moveTo(pts[0].x,pts[0].y);
     for(var i=1;i<=N;i++) g.lineTo(pts[i].x,pts[i].y);
-    g.strokeStyle='rgba(24,15,7,.40)'; g.lineWidth=16; g.stroke();
+    g.strokeStyle='rgba(24,15,7,.34)'; g.lineWidth=10.5; g.stroke();
 
-    var body=['#e2ba86','#b0854e','#5b3d1d'];
-    var lit=['rgba(255,247,222,','rgba(255,240,206,','rgba(246,222,178,'];
-    for(var s=0;s<3;s++){
-      var off=(s-1)*5.7;
-      strand(off,ph,t,body[s],6.8);
-      strand(off-2.1,ph,t,lit[s]+(0.44+0.30*Math.max(0,Math.sin(t*1.5-s*1.2))).toFixed(2)+')',2.2);
-      strand(off+3.1,ph,t,'rgba(26,15,5,.58)',2.2);
+    var body=['#efe2c6','#cbb08a','#7a6242'];
+    var lit=['rgba(255,252,240,','rgba(255,246,224,','rgba(248,236,210,'];
+    for(var s2=0;s2<3;s2++){
+      var off=(s2-1)*5.0;
+      strand(off,ph,t,body[s2],5.0);
+      strand(off-1.3,ph,t,lit[s2]+(0.40+0.28*Math.max(0,Math.sin(t*1.5-s2*1.2))).toFixed(2)+')',1.5);
+      strand(off+2.0,ph,t,'rgba(26,15,5,.50)',1.5);
     }
     /* glint sliding down the lit strand */
     var j=((t*0.5)%1)*N, i0=Math.floor(j), i1=Math.min(N,i0+2);
     g.beginPath();
     for(var i=i0;i<=i1;i++){
-      var p=perpAt(i), o=-6.3-1.4;
+      var p=perpAt(i), o=-4.1;
       var x=pts[i].x+p.x*o, y=pts[i].y+p.y*o;
       i===i0?g.moveTo(x,y):g.lineTo(x,y);
     }
-    g.strokeStyle='rgba(255,251,238,.5)'; g.lineWidth=2.6; g.stroke();
+    g.strokeStyle='rgba(255,251,238,.5)'; g.lineWidth=1.8; g.stroke();
 
-    /* brass ring, shaded, with a highlight that leans with the sway */
+    /* brass ferrule at the tip, then a short tassel that lags behind the cord */
     var e=pts[N], tilt=Math.max(-1,Math.min(1,(e.x-ax)/40));
-    var rx=e.x, ry=e.y+9.4;
-    g.beginPath(); g.arc(rx,ry,11.4,0,Math.PI*2);
-    var rg=g.createRadialGradient(rx-3.8+tilt*1.6,ry-3.6,1.2,rx,ry,11.2);
-    rg.addColorStop(0,'#fff8de'); rg.addColorStop(.34,'#f2cf66');
-    rg.addColorStop(.7,'#b98a1f'); rg.addColorStop(1,'#674410');
-    g.fillStyle=rg; g.fill();
-    g.strokeStyle='rgba(42,26,8,.8)'; g.lineWidth=1.5; g.stroke();
-    g.beginPath(); g.arc(rx-3.6+tilt*1.6,ry-3.4,2.2,0,Math.PI*2);
-    g.fillStyle='rgba(255,254,240,.95)'; g.fill();
-    g.beginPath(); g.arc(rx+2.4,ry+4.2,4.2,0,Math.PI*2);
-    g.fillStyle='rgba(70,42,10,.20)'; g.fill();
-    /* knot where the rope meets the ring */
-    g.beginPath(); g.arc(e.x,e.y+1.5,5.4,0,Math.PI*2);
-    g.fillStyle='#8a5f30'; g.fill();
-    g.strokeStyle='rgba(40,25,10,.55)'; g.lineWidth=1.2; g.stroke();
+    var pn=perpAt(N);
+    var fx=e.x, fy=e.y;
+    g.save();
+    g.translate(fx,fy);
+    g.rotate(Math.atan2(e.x-pts[N-3].x, Math.max(1,(e.y-pts[N-3].y))));
+    /* ferrule */
+    g.beginPath(); g.rect(-4.6,-2.0,9.2,13.0);
+    var fg=g.createLinearGradient(-4.6,0,4.6,0);
+    fg.addColorStop(0,'#8d6a24'); fg.addColorStop(.32,'#f6df9a');
+    fg.addColorStop(.58,'#c9a34a'); fg.addColorStop(1,'#6f4f16');
+    g.fillStyle=fg; g.fill();
+    g.strokeStyle='rgba(42,26,8,.7)'; g.lineWidth=1; g.stroke();
+    /* tassel: a few short strands fanning out */
+    var sway=Math.sin(t*1.6)*1.5+tilt*2.2;
+    for(var k=-2;k<=2;k++){
+      g.beginPath();
+      g.moveTo(k*1.5,10.6);
+      g.quadraticCurveTo(k*2.6+sway*0.5,17.5,k*3.4+sway,24.5-Math.abs(k)*1.4);
+      g.strokeStyle=k===0?'#efe2c6':(k<0?'#d8c2a0':'#c3aa84');
+      g.lineWidth=2.3; g.stroke();
+    }
+    g.beginPath(); g.rect(-3.4,8.6,6.8,3.4);
+    g.fillStyle='#b08a35'; g.fill();
+    g.restore();
   }
 
   function step(){ simulate(); draw(); raf=(onScreen&&!revealed)?requestAnimationFrame(step):null; }
@@ -128,11 +137,12 @@
   }
   function local(e){
     var r=cv.getBoundingClientRect();
-    return {x:e.clientX-r.left, y:e.clientY-r.top};
+    return {x:(e.clientX-r.left)*(W/r.width), y:(e.clientY-r.top)*(H/r.height)};
   }
   rope.addEventListener('pointerdown',function(e){
+    if(rope.parentNode) rope.parentNode.classList.add('kimo-grabbed');
     var p=local(e);
-    dragIdx=nearest(p.x,p.y); dragging=true; grabX=p.x;
+    dragIdx=nearest(p.x,p.y); dragging=true; grabX=p.x; grabY=p.y;
     dragX=Math.max(9,Math.min(W-9,p.x)); dragY=Math.max(0,Math.min(H-4,p.y));
     try{ rope.setPointerCapture(e.pointerId); }catch(err){}
     if(reduce){ simulate(); draw(); }
@@ -143,14 +153,14 @@
     var p=local(e);
     dragX=Math.max(9,Math.min(W-9,p.x));
     dragY=Math.max(0,Math.min(H-4,p.y));
-    if(Math.abs(dragX-grabX)>30) reveal();
+    if(dragY-grabY>80) reveal();
     if(reduce){ simulate(); draw(); }
     e.preventDefault();
   });
   function release(){
     if(!dragging) return;
     dragging=false;
-    var pull=Math.abs(dragX-grabX);
+    var pull=dragY-grabY;
     dragIdx=-1;
     if(pull>18) reveal();
     start();

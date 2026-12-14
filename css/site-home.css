@@ -746,3 +746,30 @@ html[dir="rtl"] body.home .hero.hero-home h1.hero-h1-a{animation-name:h1shineR}
   body.home .hero.hero-home h1.hero-h1-a{background-image:none!important;animation:none!important;
     -webkit-text-fill-color:CanvasText!important;color:CanvasText!important}
 }
+
+/* 20261214: the headline is two fixed lines, both centred: the length of the trip, then
+   the rest. Sizing per language lives in the block below the fold of this file. */
+body.home .hero.hero-home h1.hero-h1-a{text-align:center!important}
+body.home .hero.hero-home h1.hero-h1-a>span{display:block!important}
+body.home .hero.hero-home h1.hero-h1-a .h1-l2{text-align:center!important}
+
+/* per-language headline size: the largest that keeps the longer line clear of the cord */
+@media (max-width:899px){
+  body.home .hero.hero-home h1.hero-h1-a{font-size:27.5px!important;line-height:1.06!important}
+  html[lang="ar"] body.home .hero.hero-home h1.hero-h1-a{font-size:34px!important}
+  html[lang="cs"] body.home .hero.hero-home h1.hero-h1-a{font-size:26.5px!important}
+  html[lang="da"] body.home .hero.hero-home h1.hero-h1-a{font-size:25.5px!important}
+  html[lang="de"] body.home .hero.hero-home h1.hero-h1-a{font-size:25.5px!important}
+  html[lang="es"] body.home .hero.hero-home h1.hero-h1-a{font-size:22.5px!important}
+  html[lang="fr"] body.home .hero.hero-home h1.hero-h1-a{font-size:25px!important}
+  html[lang="it"] body.home .hero.hero-home h1.hero-h1-a{font-size:25px!important}
+  html[lang="ja"] body.home .hero.hero-home h1.hero-h1-a{font-size:34px!important}
+  html[lang="ko"] body.home .hero.hero-home h1.hero-h1-a{font-size:34px!important}
+  html[lang="nl"] body.home .hero.hero-home h1.hero-h1-a{font-size:24.5px!important}
+  html[lang="pl"] body.home .hero.hero-home h1.hero-h1-a{font-size:26px!important}
+  html[lang="pt"] body.home .hero.hero-home h1.hero-h1-a{font-size:21px!important}
+  html[lang="ru"] body.home .hero.hero-home h1.hero-h1-a{font-size:27px!important}
+  html[lang="sv"] body.home .hero.hero-home h1.hero-h1-a{font-size:21.5px!important}
+  html[lang="tr"] body.home .hero.hero-home h1.hero-h1-a{font-size:28px!important}
+  html[lang="zh"] body.home .hero.hero-home h1.hero-h1-a{font-size:34px!important}
+}

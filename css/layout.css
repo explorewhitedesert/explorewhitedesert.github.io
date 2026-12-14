@@ -1591,3 +1591,15 @@ body .sticky .btn:not(.btn-wa){color:#2b1c10!important}
   html body nav.nav .wrap .nav-right a.btn.nav-cta svg{width:19px!important;height:19px!important;margin:0!important}
   html body nav.nav .wrap .nav-right .nav-cta svg{width:20px!important;height:20px!important;margin:0!important}
 }
+
+/* 20261214: menu button is an icon on a phone; the WhatsApp button keeps its label from 420px */
+@media (max-width:520px){
+  html body nav.nav .ewd-nav-btn{font-size:0!important;width:44px!important;height:44px!important;min-width:0!important;
+    padding:0!important;border-radius:50%!important;justify-content:center!important;display:inline-flex!important;
+    align-items:center!important}
+  html body nav.nav .ewd-nav-btn:before{content:"\2630";font-size:19px!important;line-height:1}
+}
+@media (min-width:421px) and (max-width:520px){
+  html body.home nav.nav .wrap .nav-right a.btn.nav-cta,html body nav.nav .wrap .nav-right a.btn.nav-cta{
+    width:auto!important;border-radius:999px!important;padding:0 12px!important;font-size:.72rem!important;gap:6px!important}
+}

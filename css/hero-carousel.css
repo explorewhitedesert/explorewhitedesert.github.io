@@ -137,3 +137,9 @@ html body .hero.hero-home{align-items:start!important}
 
 /* the rope owns a 64px column on the right (left in RTL); no hero text may enter it */
 /* no reserved column: the headline is sized so its longest line clears the rope */
+
+/* room for the dots under the last line of the hero copy */
+@media (max-width:779px){
+  html body .hero.hero-home{min-height:0!important;height:auto!important}
+  html body .hero.hero-home .hero-in{padding-bottom:46px!important}
+}
