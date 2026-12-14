@@ -1393,3 +1393,15 @@ footer .waCta-p{color:#4a3a28!important;text-shadow:none!important}
 .hero .hero-in h1,.hero .hero-in .hero-promise,.hero .hero-in .hero-sub,.hero .hero-in .hero-rev,
 .hero .hero-in .hero-proof{text-shadow:0 1px 3px rgba(6,5,4,.55)}
 .hc-slide{transition:opacity 1.2s ease!important}
+
+/* ===== 20261214bo: the headline is a heavy geometric display sans now, not the quiet serif.
+   Archivo Black, sentence case, large, tight tracking, only the word for "stars" in gold italic. ===== */
+.hero h1.hero-h1-a,body.home .hero.hero-home h1.hero-h1-a{
+  font-family:"Archivo Black","Poppins",system-ui,-apple-system,"Segoe UI",sans-serif!important;
+  font-weight:900!important;letter-spacing:-.02em!important;line-height:1.02!important;
+  text-transform:none!important;font-style:normal!important}
+.hero h1.hero-h1-a .h1-gold,body.home .hero.hero-home h1.hero-h1-a .h1-gold{
+  font-family:inherit!important;font-weight:900!important;font-style:italic!important;letter-spacing:-.02em!important}
+@media (max-width:779px){
+  .hero h1.hero-h1-a,body.home .hero.hero-home h1.hero-h1-a{line-height:1.06!important;letter-spacing:-.025em!important}
+}
