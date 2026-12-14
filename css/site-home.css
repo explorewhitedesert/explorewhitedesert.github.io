@@ -757,34 +757,27 @@ body.home .hero.hero-home h1.hero-h1-a .h1-l2{text-align:center!important}
    below it (.8em). Both are centred, and each size is the largest that keeps its own line
    clear of the cord by at least 12px: budget 296px of text width at 390 (cord left edge 318). */
 @media (max-width:899px){
-  body.home .hero.hero-home h1.hero-h1-a{font-size:32.5px!important;line-height:1.04!important}
+  body.home .hero.hero-home h1.hero-h1-a{font-size:39px!important;line-height:1.04!important}
   body.home .hero.hero-home h1.hero-h1-a .h1-l1{font-size:1em!important;line-height:1.02!important}
   body.home .hero.hero-home h1.hero-h1-a .h1-l2{font-size:.8em!important;line-height:1.06!important}
   html[lang="ar"] body.home .hero.hero-home h1.hero-h1-a{font-size:40px!important}
-  html[lang="cs"] body.home .hero.hero-home h1.hero-h1-a{font-size:31px!important}
-  html[lang="da"] body.home .hero.hero-home h1.hero-h1-a{font-size:30.5px!important}
-  html[lang="de"] body.home .hero.hero-home h1.hero-h1-a{font-size:29px!important}
-  html[lang="es"] body.home .hero.hero-home h1.hero-h1-a{font-size:29px!important}
-  html[lang="fr"] body.home .hero.hero-home h1.hero-h1-a{font-size:29.5px!important}
-  html[lang="it"] body.home .hero.hero-home h1.hero-h1-a{font-size:28px!important}
+  html[lang="cs"] body.home .hero.hero-home h1.hero-h1-a{font-size:37.5px!important}
+  html[lang="da"] body.home .hero.hero-home h1.hero-h1-a{font-size:36.5px!important}
+  html[lang="de"] body.home .hero.hero-home h1.hero-h1-a{font-size:35px!important}
+  html[lang="es"] body.home .hero.hero-home h1.hero-h1-a{font-size:34.5px!important}
+  html[lang="fr"] body.home .hero.hero-home h1.hero-h1-a{font-size:35.5px!important}
+  html[lang="it"] body.home .hero.hero-home h1.hero-h1-a{font-size:34px!important}
   html[lang="ja"] body.home .hero.hero-home h1.hero-h1-a{font-size:40px!important}
   html[lang="ko"] body.home .hero.hero-home h1.hero-h1-a{font-size:40px!important}
-  html[lang="nl"] body.home .hero.hero-home h1.hero-h1-a{font-size:28px!important}
-  html[lang="pl"] body.home .hero.hero-home h1.hero-h1-a{font-size:31px!important}
-  html[lang="pt"] body.home .hero.hero-home h1.hero-h1-a{font-size:29px!important}
-  html[lang="ru"] body.home .hero.hero-home h1.hero-h1-a{font-size:29.5px!important}
-  html[lang="sv"] body.home .hero.hero-home h1.hero-h1-a{font-size:29px!important}
-  html[lang="tr"] body.home .hero.hero-home h1.hero-h1-a{font-size:33px!important}
+  html[lang="nl"] body.home .hero.hero-home h1.hero-h1-a{font-size:33.5px!important}
+  html[lang="pl"] body.home .hero.hero-home h1.hero-h1-a{font-size:37px!important}
+  html[lang="pt"] body.home .hero.hero-home h1.hero-h1-a{font-size:34.5px!important}
+  html[lang="ru"] body.home .hero.hero-home h1.hero-h1-a{font-size:35.5px!important}
+  html[lang="sv"] body.home .hero.hero-home h1.hero-h1-a{font-size:34.5px!important}
+  html[lang="tr"] body.home .hero.hero-home h1.hero-h1-a{font-size:39.5px!important}
   html[lang="zh"] body.home .hero.hero-home h1.hero-h1-a{font-size:40px!important}
 }
 
-/* the centred headline needs an axis that is itself clear of the cord: with the line box running
-   the full hero width, a centred line long enough to be readable reaches under the cord. The
-   headline therefore centres inside the copy area left of the cord (10..302, axis 156), which
-   keeps every line at least 12px clear while the copy block keeps its full width. */
-@media (max-width:899px){
-  html:not([dir="rtl"]) body.home .hero.hero-home .hero-in>h1.hero-h1-a{padding-right:78px!important;box-sizing:border-box!important}
-}
 
 /* 20261214p3: the copy under the headline is five elements in a fixed order - promise line,
    rating, short paragraph, the two facts, then the Thursday line. The gaps are set here so the
@@ -810,13 +803,6 @@ body.home .hero.hero-home h1.hero-h1-a .h1-l2{text-align:center!important}
 .hero.hero-home .hero-in .hero-proof,
 .hero.hero-home .hero-in .hero-dates{text-shadow:0 1px 3px rgba(6,5,4,.92),0 2px 12px rgba(6,5,4,.62)!important}
 
-/* the centred headline needs an axis that is itself clear of the cord: with the line box running
-   the full hero width, a centred line long enough to be readable reaches under the cord. The
-   headline therefore centres inside the copy area left of the cord (10..302, axis 156), which
-   keeps every line at least 12px clear while the copy block keeps its full width. */
-@media (max-width:899px){
-  html:not([dir="rtl"]) body.home .hero.hero-home .hero-in>h1.hero-h1-a{padding-right:78px!important;box-sizing:border-box!important}
-}
 
 /* 20261214p5: the Thursday line exists in every language now, as the last copy element, in the
    same cream as the rest. The counter and the dots get their own row: the copy stops above them
@@ -827,4 +813,29 @@ body.home .hero.hero-home h1.hero-h1-a .h1-l2{text-align:center!important}
 }
 @media (max-width:899px){
   html[dir="rtl"] body.home .hero.hero-home .hero-in{padding-bottom:44px!important}
+}
+
+/* 20261214p7: headline tuning round - hero side padding 16px, the rope's horizontal footprint
+   capped at 44px, and the two lines set as one block: 1.02 on the first line, .95 between them. */
+@media (max-width:899px){
+  body.home .hero.hero-home .hero-in{padding-left:16px!important;padding-right:16px!important}
+  body.home .hero.hero-home h1.hero-h1-a .h1-l1{line-height:1.02!important}
+  body.home .hero.hero-home h1.hero-h1-a .h1-l2{line-height:0.95!important}
+}
+
+/* the rope is gone: the headline now uses the whole width, 16px in from each edge, centred on the
+   screen axis. Each language keeps the two sizes - line one larger, line two one clear step below. */
+@media (max-width:899px){
+  html:not([dir="rtl"]) body.home .hero.hero-home .hero-in>h1.hero-h1-a{padding-right:0!important}
+}
+
+/* 20261214p9: with the rope gone the copy under the headline sits on the screen axis too, in the
+   same order with the same gaps, and anything that does not fit one line balances to two even lines. */
+@media (max-width:899px){
+  .hero.hero-home .hero-in>.hero-kicker,
+  .hero.hero-home .hero-in>.hero-rev,
+  .hero.hero-home .hero-in>.hero-sub,
+  .hero.hero-home .hero-in>.hero-proof,
+  .hero.hero-home .hero-in>.hero-thursday{text-align:center!important;text-wrap:balance;margin-left:auto!important;margin-right:auto!important}
+  .hero.hero-home .hero-in>.hero-proof{display:block!important}
 }
