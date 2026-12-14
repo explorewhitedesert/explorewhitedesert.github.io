@@ -848,3 +848,10 @@ footer.foot>.wrap>address.nap,footer .wrap>address.nap,address.nap{grid-column:1
   html body .wd-cookie .wd-btns{flex:0 0 auto!important;flex-wrap:nowrap!important;margin:0!important;gap:6px!important}
   html body .wd-cookie button{min-height:40px!important;padding:8px 12px!important;font-size:.78rem!important;white-space:nowrap!important}
 }
+
+/* Chrome on Android boosts the text size inside wide blocks (Font Boosting / text autosizing) when
+   a page does not declare a text-size-adjust, which inflates the copy past the container and clips
+   it at the screen edge on the guest's own phone while a headless 360px viewport looks fine.
+   Declaring it at 100% turns the boost off, so the copy renders at the size the CSS asks for. */
+html{-webkit-text-size-adjust:100%!important;text-size-adjust:100%!important}
+body,body *{-webkit-text-size-adjust:100%!important;text-size-adjust:100%!important}
