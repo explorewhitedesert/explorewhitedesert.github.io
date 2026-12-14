@@ -266,7 +266,7 @@ p{margin:0 0 1em}
 .faq .ans{padding:12px 0 0;max-width:72ch;font-size:.96rem;color:var(--soft)}
 .faq .ans p{margin:0 0 .8em}
 .faq .ans h4{margin:1.1em 0 .3em;font-size:.98rem;color:var(--ink)}
-.faq .ask{display:inline-block;margin-top:6px;font-size:.86rem;font-weight:700;color:var(--wa);text-decoration:none;border-bottom:1px solid rgba(31,170,85,.5)}
+.faq .ask{display:inline-block;margin-top:6px;font-size:.86rem;font-weight:700;color:#14713c;text-decoration:none;border-bottom:1px solid rgba(31,170,85,.5)}
 
 /* ---------- explore ---------- */
 .explore{background:var(--paper)}

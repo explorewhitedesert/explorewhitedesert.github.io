@@ -1,5 +1,5 @@
 /* Contrast fixes measured with Lighthouse on 9 Dec 2026. Ratios after: 10.8, 5.3, 4.8, 16.5 (AA needs 4.5). */
-#real-trips .eyebrow,
+#real-trips .eyebrow{color:#7d5f28!important}
 .sec-dark .eyebrow,
 .on-dark .eyebrow{color:#e9b949!important}
 .ewd-rev a span{color:#a8441a!important}

@@ -1,46 +1,116 @@
-/* Hero rope: a photograph of a real hemp rope hung from a fixed point and moved with CSS 3D
-   transforms - pendulum sway while it hangs, a lean and a slight stretch while it is pulled, then a
-   spring back. Kimo's chat reveal follows the same pull. No canvas, no WebGL, transforms only. */
+/* Hero rope: a hanging three-strand rope simulated as a segmented chain (verlet, free in two
+   axes, wind on the tail, secondary motion after a pull) and Kimo's chat reveal.
+   No libraries, nothing loads until the rope is pulled. */
 (function(){
   var hero=document.querySelector('.hero.hero-home');
   var rope=document.getElementById('kimoRopeBtn');
   var stage=document.getElementById('kimoStage');
   if(!hero||!rope||!stage) return;
 
-  var r3d=rope.querySelector('.kimo-rope-3d');
+  var cv=rope.querySelector('canvas'), g=cv.getContext('2d');
+  var W=132,H=200,L=118,ax=104,N=18,seg=L/N;
   var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var raf=null, onScreen=true, revealed=false;
-  var rz=0,tz=0,vtz=0, vrz=0, rx=0, vrx=0, sy=1, vsy=0, dragging=false, startX=0, dragDx=0;
+  var dpr=Math.min(window.devicePixelRatio||1,2);
+  cv.width=W*dpr; cv.height=H*dpr; g.scale(dpr,dpr);
 
-  function clamp(v,a,b){ return v<a?a:(v>b?b:v); }
-  function setVars(){
-    r3d.style.setProperty('--rz',rz.toFixed(3)+'deg');
-    r3d.style.setProperty('--rx',rx.toFixed(3)+'deg');
-    r3d.style.setProperty('--sy',sy.toFixed(4));
-    rope.style.setProperty('--shx',(9+rz*0.62).toFixed(2)+'px');
-    rope.style.setProperty('--shrz',(rz*0.45).toFixed(2)+'deg');
-    rope.style.setProperty('--shsy',(0.96+(sy-1)*1.4).toFixed(3));
-    r3d.style.setProperty('--sheen',(rz*0.30).toFixed(2)+'px');
-    // tassel trails the cord: slower spring, fed by the cord's current angle
-    vtz=(vtz+(rz-tz)*0.085)*0.875; tz+=vtz;
-    rope.style.setProperty('--tz',(tz*1.15).toFixed(3)+'deg');
+  var pts=[], old=[], dragIdx=-1, dragX=0, dragY=0, grabX=0, dragging=false, revealed=false;
+  var t0=performance.now(), raf=null, onScreen=true;
+  for(var i=0;i<=N;i++){ pts.push({x:ax,y:i*seg}); old.push({x:ax,y:i*seg}); }
+
+  /* ---------- rope simulation ---------- */
+  function simulate(){
+    var t=(performance.now()-t0)/1000;
+    for(var i=1;i<=N;i++){
+      var vx=pts[i].x-old[i].x, vy=pts[i].y-old[i].y;
+      old[i].x=pts[i].x; old[i].y=pts[i].y;
+      var wind=(Math.sin(t*0.85+i*0.19)*0.07+Math.sin(t*2.05+i*0.43)*0.03)*(i/N);
+      pts[i].x+=vx*0.984+wind*0.9;
+      pts[i].y+=vy*0.984+0.62;
+    }
+    for(var it=0;it<6;it++){
+      pts[0].x=ax; pts[0].y=0;
+      for(var i=0;i<N;i++){
+        var a=pts[i], b=pts[i+1];
+        var dx=b.x-a.x, dy=b.y-a.y, d=Math.sqrt(dx*dx+dy*dy)||1e-6;
+        var f=(d-seg)/d*(i?0.5:1);
+        var ox=dx*f, oy=dy*f;
+        if(i){ a.x+=ox; a.y+=oy; b.x-=ox; b.y-=oy; } else { b.x-=ox; b.y-=oy; }
+      }
+      if(dragIdx>=0){ pts[dragIdx].x=dragX; pts[dragIdx].y=dragY; }
+    }
+    for(var i=1;i<=N;i++){
+      pts[i].x=Math.max(9,Math.min(W-9,pts[i].x));
+      pts[i].y=Math.min(H-4,pts[i].y);
+    }
   }
-  /* idle: a slow pendulum. pulled: it leans and stretches with the finger.
-     Either way the values are driven by a spring, so the release overshoots and settles. */
-  function frame(now){
-    var t=now/1000;
-    var tRz = dragging ? clamp(dragDx*0.22,-17,17) : 1.7*Math.sin(t*0.62)+0.55*Math.sin(t*1.43+1.1);
-    var tRx = dragging ? clamp(Math.abs(dragDx)*0.30,0,14) : 1.0*Math.sin(t*0.47+0.6);
-    var tSy = dragging ? 1+clamp(Math.abs(dragDx)/220,0,0.055) : 1;
-    vrz=(vrz+(tRz-rz)*0.16)*0.80; rz+=vrz;
-    vrx=(vrx+(tRx-rx)*0.16)*0.80; rx+=vrx;
-    vsy=(vsy+(tSy-sy)*0.14)*0.74; sy+=vsy;
-    setVars();
-    raf=(onScreen&&!revealed)?requestAnimationFrame(frame):null;
+
+  function perpAt(i){
+    var a=pts[Math.max(0,i-1)], b=pts[Math.min(N,i+1)];
+    var dx=b.x-a.x, dy=b.y-a.y, d=Math.sqrt(dx*dx+dy*dy)||1;
+    return {x:-dy/d,y:dx/d};
   }
-  function start(){ if(!raf&&!reduce&&!revealed) raf=requestAnimationFrame(frame); }
+  function strand(off,phase,t,style,width){
+    g.beginPath();
+    for(var i=0;i<=N;i++){
+      var o=off+Math.sin(i/N*9-phase)*1.5;
+      var p=perpAt(i), x=pts[i].x+p.x*o, y=pts[i].y+p.y*o;
+      i?g.lineTo(x,y):g.moveTo(x,y);
+    }
+    g.strokeStyle=style; g.lineWidth=width; g.stroke();
+  }
+
+  /* ---------- rope drawing: three shaded strands, travelling highlight, brass ring ---------- */
+  function draw(){
+    g.clearRect(0,0,W,H);
+    var t=(performance.now()-t0)/1000;
+    var ph=t*2.4;
+    g.lineCap='round'; g.lineJoin='round';
+
+    /* dark backing so the rope separates from a bright sky */
+    g.beginPath(); g.moveTo(pts[0].x,pts[0].y);
+    for(var i=1;i<=N;i++) g.lineTo(pts[i].x,pts[i].y);
+    g.strokeStyle='rgba(24,15,7,.40)'; g.lineWidth=16; g.stroke();
+
+    var body=['#e2ba86','#b0854e','#5b3d1d'];
+    var lit=['rgba(255,247,222,','rgba(255,240,206,','rgba(246,222,178,'];
+    for(var s=0;s<3;s++){
+      var off=(s-1)*5.7;
+      strand(off,ph,t,body[s],6.8);
+      strand(off-2.1,ph,t,lit[s]+(0.44+0.30*Math.max(0,Math.sin(t*1.5-s*1.2))).toFixed(2)+')',2.2);
+      strand(off+3.1,ph,t,'rgba(26,15,5,.58)',2.2);
+    }
+    /* glint sliding down the lit strand */
+    var j=((t*0.5)%1)*N, i0=Math.floor(j), i1=Math.min(N,i0+2);
+    g.beginPath();
+    for(var i=i0;i<=i1;i++){
+      var p=perpAt(i), o=-6.3-1.4;
+      var x=pts[i].x+p.x*o, y=pts[i].y+p.y*o;
+      i===i0?g.moveTo(x,y):g.lineTo(x,y);
+    }
+    g.strokeStyle='rgba(255,251,238,.5)'; g.lineWidth=2.6; g.stroke();
+
+    /* brass ring, shaded, with a highlight that leans with the sway */
+    var e=pts[N], tilt=Math.max(-1,Math.min(1,(e.x-ax)/40));
+    var rx=e.x, ry=e.y+9.4;
+    g.beginPath(); g.arc(rx,ry,11.4,0,Math.PI*2);
+    var rg=g.createRadialGradient(rx-3.8+tilt*1.6,ry-3.6,1.2,rx,ry,11.2);
+    rg.addColorStop(0,'#fff8de'); rg.addColorStop(.34,'#f2cf66');
+    rg.addColorStop(.7,'#b98a1f'); rg.addColorStop(1,'#674410');
+    g.fillStyle=rg; g.fill();
+    g.strokeStyle='rgba(42,26,8,.8)'; g.lineWidth=1.5; g.stroke();
+    g.beginPath(); g.arc(rx-3.6+tilt*1.6,ry-3.4,2.2,0,Math.PI*2);
+    g.fillStyle='rgba(255,254,240,.95)'; g.fill();
+    g.beginPath(); g.arc(rx+2.4,ry+4.2,4.2,0,Math.PI*2);
+    g.fillStyle='rgba(70,42,10,.20)'; g.fill();
+    /* knot where the rope meets the ring */
+    g.beginPath(); g.arc(e.x,e.y+1.5,5.4,0,Math.PI*2);
+    g.fillStyle='#8a5f30'; g.fill();
+    g.strokeStyle='rgba(40,25,10,.55)'; g.lineWidth=1.2; g.stroke();
+  }
+
+  function step(){ simulate(); draw(); raf=(onScreen&&!revealed)?requestAnimationFrame(step):null; }
+  function start(){ if(!raf&&!reduce&&!revealed) raf=requestAnimationFrame(step); }
   function stop(){ if(raf){ cancelAnimationFrame(raf); raf=null; } }
-  setVars();
 
   if('IntersectionObserver' in window){
     new IntersectionObserver(function(es){ onScreen=es[0].isIntersecting; if(onScreen) start(); else stop(); },{threshold:0}).observe(hero);
@@ -48,23 +118,40 @@
   document.addEventListener('visibilitychange',function(){ document.hidden?stop():start(); });
 
   /* ---------- drag ---------- */
+  function nearest(x,y){
+    var best=1,bd=1e9;
+    for(var i=1;i<=N;i++){
+      var dx=pts[i].x-x, dy=pts[i].y-y, d=dx*dx+dy*dy;
+      if(d<bd){ bd=d; best=i; }
+    }
+    return best;
+  }
+  function local(e){
+    var r=cv.getBoundingClientRect();
+    return {x:e.clientX-r.left, y:e.clientY-r.top};
+  }
   rope.addEventListener('pointerdown',function(e){
-    dragging=true; startX=e.clientX; dragDx=0;
+    var p=local(e);
+    dragIdx=nearest(p.x,p.y); dragging=true; grabX=p.x;
+    dragX=Math.max(9,Math.min(W-9,p.x)); dragY=Math.max(0,Math.min(H-4,p.y));
     try{ rope.setPointerCapture(e.pointerId); }catch(err){}
+    if(reduce){ simulate(); draw(); }
     e.preventDefault();
   });
   rope.addEventListener('pointermove',function(e){
     if(!dragging) return;
-    dragDx=e.clientX-startX;
-    if(reduce){ rz=clamp(dragDx*0.22,-17,17); setVars(); }
-    if(Math.abs(dragDx)>34) reveal();
+    var p=local(e);
+    dragX=Math.max(9,Math.min(W-9,p.x));
+    dragY=Math.max(0,Math.min(H-4,p.y));
+    if(Math.abs(dragX-grabX)>30) reveal();
+    if(reduce){ simulate(); draw(); }
     e.preventDefault();
   });
   function release(){
     if(!dragging) return;
     dragging=false;
-    var pull=Math.abs(dragDx);
-    dragDx=0;
+    var pull=Math.abs(dragX-grabX);
+    dragIdx=-1;
     if(pull>18) reveal();
     start();
   }
@@ -133,15 +220,15 @@
         var h=el.offsetHeight;
         if(h!==lastH){ lastH=h; placeChat(); }
         if(c<txt.length){
-          var ch=txt.charAt(c-1), d=34+Math.random()*16-8;
+          var ch=txt.charAt(c-1), d=30+Math.random()*6-3;
           if(ch===',') d+=170;
           else if(ch==='.'||ch==='!'||ch==='?') d+=290;
           timers.push(setTimeout(tick,d));
         } else {
           typing=false;
           placeChat();
-          if(n<lines.length-1) hold=setTimeout(function(){ nextLine(); },1500+Math.min(1100,txt.length*9));
-          else hold=setTimeout(showWa,700);
+          if(n<lines.length-1) hold=setTimeout(function(){ nextLine(); },1950+Math.min(300,txt.length*3));
+          else hold=setTimeout(showWa,500);
         }
       })();
     },820));
