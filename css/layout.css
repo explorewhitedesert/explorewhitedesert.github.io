@@ -1531,9 +1531,9 @@ details.menu.lang[open]>.panel.langs{display:grid!important;position:absolute!im
 
 /* ===== 20261214bx: desktop hero trust lines on one line; the header gets a real surface ===== */
 @media (min-width:900px){
-  body.home .hero.hero-home .hero-proof{grid-column:1!important;display:flex!important;flex-wrap:wrap!important;
-    align-items:baseline!important;gap:0!important;margin:0 0 14px!important;font-size:.9rem!important;
-    line-height:1.4!important;color:rgba(255,255,255,.9)!important}
+  body.home .hero.hero-home .hero-proof{grid-column:1!important;display:flex!important;flex-direction:row!important;
+    flex-wrap:wrap!important;align-items:baseline!important;gap:0!important;margin:0 0 14px!important;
+    font-size:.9rem!important;line-height:1.4!important;color:rgba(255,255,255,.9)!important}
   body.home .hero.hero-home .hero-proof>span{display:inline!important;margin:0!important}
   body.home .hero.hero-home .hero-proof>span+span::before{content:"·";margin:0 9px;opacity:.6}
 }
