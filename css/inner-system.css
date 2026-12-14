@@ -132,3 +132,6 @@ body:not(.home):not([data-trip-kind="program"]) .ewd-rail{display:none!important
    its own flow slot and covered the first line of every inner page. In flow, the strip holds
    that 44px, the header paints where it sits, and the page starts under both. */
 body:not(.home):not([data-trip-kind="program"]) .ewd-top{position:sticky!important;top:0!important;z-index:950!important}
+/* the 'we answer on WhatsApp within 10 minutes' line is homepage copy; on the inner pages the
+   header already carries the booking button and the line sat bare above the hero */
+body:not(.home):not([data-trip-kind="program"]) .waCta-p{display:none!important}
