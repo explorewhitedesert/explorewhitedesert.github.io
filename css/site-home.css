@@ -849,3 +849,24 @@ body.home .hero.hero-home h1.hero-h1-a .h1-l2{text-align:center!important}
   .hero.hero-home .hero-in>.hero-rev{display:flex!important;flex-wrap:wrap!important;align-items:center!important;justify-content:center!important;gap:4px 6px!important}
   .hero.hero-home .hero-in>.hero-proof{display:flex!important;flex-wrap:wrap!important;justify-content:center!important;gap:2px 10px!important}
 }
+/* 20261214pc: brighter still, by request. The photograph carries almost no veil now; the copy is
+   held by its own shadow instead, which is what makes the type readable over a light frame. */
+.hero.hero-home .hc-slide img{filter:brightness(1.22) saturate(1.12) contrast(1.04)!important}
+.hero.hero-home:after{background:linear-gradient(to bottom,rgba(6,5,4,.30) 0%,rgba(6,5,4,.24) 30%,rgba(6,5,4,.16) 58%,rgba(6,5,4,.12) 78%,rgba(6,5,4,.30) 100%)!important}
+.hero.hero-home .hero-in h1.hero-h1-a,
+.hero.hero-home .hero-in .hero-kicker,
+.hero.hero-home .hero-in .hero-promise,
+.hero.hero-home .hero-in .hero-rev,
+.hero.hero-home .hero-in .hero-sub,
+.hero.hero-home .hero-in .hero-proof,
+.hero.hero-home .hero-in .hero-thursday{text-shadow:0 1px 2px rgba(6,5,4,.98),0 2px 6px rgba(6,5,4,.9),0 3px 16px rgba(6,5,4,.75)!important}
+/* 20261214pg: brighter frames by request, and the copy held by its own shadow. */
+.hero.hero-home .hc-slide img{filter:brightness(1.22) saturate(1.12) contrast(1.04)!important}
+.hero.hero-home:after{background:linear-gradient(to bottom,rgba(6,5,4,.30) 0%,rgba(6,5,4,.24) 30%,rgba(6,5,4,.16) 58%,rgba(6,5,4,.12) 78%,rgba(6,5,4,.30) 100%)!important}
+.hero.hero-home .hero-in h1.hero-h1-a,
+.hero.hero-home .hero-in .hero-kicker,
+.hero.hero-home .hero-in .hero-promise,
+.hero.hero-home .hero-in .hero-rev,
+.hero.hero-home .hero-in .hero-sub,
+.hero.hero-home .hero-in .hero-proof,
+.hero.hero-home .hero-in .hero-thursday{text-shadow:0 2px 14px rgba(0,0,0,.92),0 1px 3px rgba(0,0,0,.85)!important}
