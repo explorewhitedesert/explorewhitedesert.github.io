@@ -603,3 +603,11 @@ html[lang^="zh"] footer:not(.foot) .social:not(.findus)::before,footer.foot .foo
   footer:not(.foot) .foot-meta{grid-template-columns:1fr}
   footer:not(.foot) .foot-meta .wd-legal{text-align:left}
 }
+
+/* The old bottom strip is the footer's last row now: attached, left-aligned, no detached gap. */
+footer .waCta,footer.foot .waCta{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-start;
+  gap:8px 22px;border-top:1px solid rgba(23,19,15,.14);margin:14px 0 0;padding:14px 0 0;text-align:left;font-size:.86rem}
+footer .waCta .waCta-b,footer .waCta .waCta-g{text-decoration:underline;text-underline-offset:3px;color:inherit}
+footer .waCta .waCta-p{opacity:.85}
+/* On desktop the fixed bar never shows, so the space it reserved under the page goes away. */
+@media (min-width:901px){body:has(.sticky){padding-bottom:0!important}}
