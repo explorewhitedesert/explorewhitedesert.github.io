@@ -1336,3 +1336,10 @@ footer .waCta-p{color:#4a3a28!important;text-shadow:none!important}
     border:1px solid rgba(43,28,16,.2)!important;border-radius:999px!important;
     text-decoration:none!important;white-space:nowrap!important}
 }
+
+/* 20261214bl: the middot separators between those chips are text nodes, so they cannot be hidden
+   directly; the group is set to zero type and the links get their size back, which leaves clean chips. */
+@media (max-width:779px){
+  footer .foot-trust .trust-links{font-size:0!important;gap:6px 7px!important}
+  footer .foot-trust .trust-links a{font-size:.78rem!important}
+}
