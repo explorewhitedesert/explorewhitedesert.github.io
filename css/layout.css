@@ -782,10 +782,6 @@ footer.foot>.wrap>address.nap,footer .wrap>address.nap,address.nap{grid-column:1
   html body #program .photos{grid-template-columns:repeat(3,minmax(0,1fr))!important}
   html body .split.photos{grid-template-columns:repeat(2,minmax(0,1fr))!important}
 
-  /* 2. The booking card is position:sticky below 980px: the plain `.bookcard{position:sticky}` rule
-     comes after the 980px media query in the page's own style, so it won and the card pinned itself
-     over the photo sections, leaving a strip of photo beside it. In the flow it covers nothing. */
-  html body .bookcard{position:static!important;top:auto!important}
 
   /* 3. ONE bottom bar, ONE row: price on the left where the template has one, a short green pill on
      the right. The "we answer within 10 minutes" line leaves the bar. */
