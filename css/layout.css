@@ -1173,3 +1173,7 @@ body:has(.ewd-top) header.hero .offer-line{display:none!important}
 .cards .card .b{display:flex!important;flex-direction:column!important;gap:6px!important;padding:12px 2px 0!important}
 .cards .card h3{font-size:1.02rem!important;line-height:1.28!important;margin:0!important}
 .cards .card p{margin:0!important;font-size:.92rem!important;line-height:1.45!important}
+
+/* The price now rides the cream strip below the hero on the localized pages, so the copy of it left
+   inside the hero goes: one price per screen. */
+body:has(.price-strip) header [data-offer="price"]{display:none!important}
