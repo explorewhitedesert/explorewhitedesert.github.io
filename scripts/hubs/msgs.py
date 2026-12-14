@@ -115,8 +115,7 @@ PRICE = {
  'ko': '1인 $%d부터', 'zh': '每人 $%d 起',
 }
 
-# program key -> price per person.
-# HELD: Kareem has not confirmed the 3-day mapping yet. The proposed mapping, ready
-# to apply in one commit when he answers, is:
-#   safari-2 125 (already live on the page itself), gara-3 265, bahariya-3 245, explorer-3 235
-PROGRAM_PRICE = {}
+# program key -> price per person. Kareem confirmed this mapping on 14 Dec:
+# Gara 3 days 265, Bahariya 3 days 245, Explorer 3 days 235. The 2-day core trip
+# already shows 125 on its own page. /white-desert-camping-bahariya/ stays without a price.
+PROGRAM_PRICE = {'safari-2': 125, 'gara-3': 265, 'bahariya-3': 245, 'explorer-3': 235}
