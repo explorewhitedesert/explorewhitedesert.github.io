@@ -68,10 +68,10 @@
   height:88%;max-width:46%}
 .kimo-pic{display:block;height:100%;width:auto}
 .kimo-fig{display:block;height:100%;width:auto;max-width:100%;
-  transform:translateY(62%);transition:transform .9s cubic-bezier(.2,.82,.24,1);
+  transform:translateY(calc(62% - 6px));transition:transform .9s cubic-bezier(.2,.82,.24,1);
   filter:drop-shadow(13px 8px 15px rgba(34,18,6,.30)) drop-shadow(0 2px 5px rgba(34,18,6,.20))}
-.kimo-stage.on .kimo-fig{transform:translateY(0)}
-.kimo-ground{position:absolute;left:50%;bottom:-5px;width:186%;height:34px;
+.kimo-stage.on .kimo-fig{transform:translateY(-6px)}
+.kimo-ground{position:absolute;left:50%;bottom:1px;width:186%;height:34px;
   transform:translateX(-50%);pointer-events:none;opacity:0;transition:opacity .6s ease .55s;
   background:
     radial-gradient(closest-side at 60% 50%,rgba(28,14,4,.52),rgba(28,14,4,.20) 55%,rgba(28,14,4,0) 100%),
@@ -80,8 +80,8 @@
 .kimo-fg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%;
   z-index:3;pointer-events:none;transform:scale(1.05) translateY(1.2%);
   filter:blur(2px) saturate(.97) brightness(.97);
-  -webkit-mask-image:linear-gradient(to top,#000 0 5%,rgba(0,0,0,.55) 8%,rgba(0,0,0,0) 15%);
-  mask-image:linear-gradient(to top,#000 0 5%,rgba(0,0,0,.55) 8%,rgba(0,0,0,0) 15%);
+  -webkit-mask-image:linear-gradient(to top,#000 0 1.2%,rgba(0,0,0,.42) 3%,rgba(0,0,0,0) 9%);
+  mask-image:linear-gradient(to top,#000 0 1.2%,rgba(0,0,0,.42) 3%,rgba(0,0,0,0) 9%);
   opacity:0;transition:opacity .7s ease .45s}
 .kimo-stage.on .kimo-fg{opacity:1}
 .kimo-stage.on .kimo-ground{opacity:1}
