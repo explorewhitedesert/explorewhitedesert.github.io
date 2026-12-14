@@ -750,3 +750,10 @@ html body .ewd-pb .ewd-pb-price{font-size:12.5px;color:#e8ded0;white-space:nowra
 @media(prefers-reduced-motion:reduce){
 html body .sticky,html body .ewd-pb{transition:none!important}
 }
+
+/* Homepage footer on desktop: the trip list runs in two sub-columns under its label, so the three groups carry a similar amount */
+@media(min-width:761px){
+footer.foot .wrap{grid-template-columns:minmax(0,.9fr) minmax(0,1.7fr) minmax(0,1fr)!important}
+footer.foot .foot-nav{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:0 20px!important;align-items:start!important}
+footer.foot .foot-nav::before{grid-column:1/-1!important}
+}
