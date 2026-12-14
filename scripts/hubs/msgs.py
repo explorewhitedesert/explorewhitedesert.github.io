@@ -69,7 +69,7 @@ COUNT_ONE = {
 }
 
 SPRINGS = {
- 'en': 'Springs', 'de': 'Quellen', 'fr': 'Sources', 'es': 'Manantiales', 'it': 'Sorgenti',
+ 'en': 'Hot springs', 'de': 'Quellen', 'fr': 'Sources', 'es': 'Manantiales', 'it': 'Sorgenti',
  'pt': 'Fontes', 'nl': 'Bronnen', 'ar': 'العيون', 'ru': 'Источники', 'pl': 'Źródła', 'sv': 'Källor',
  'da': 'Kilder', 'cs': 'Prameny', 'tr': 'Kaynaklar', 'ja': '泉', 'ko': '샘', 'zh': '泉水',
 }
@@ -107,12 +107,12 @@ ALL_PHOTOS = {
 # "from $265 per person", the same shape the site already uses in English.
 # The dollar figure is written exactly as the site writes it.
 PRICE = {
- 'en': 'From $%d per person', 'de': 'ab $%d pro Person', 'fr': 'à partir de $%d par personne',
- 'es': 'desde $%d por persona', 'it': 'da $%d a persona', 'pt': 'desde $%d por pessoa',
- 'nl': 'vanaf $%d per persoon', 'ar': 'من $%d للفرد', 'ru': 'от $%d с человека',
- 'pl': 'od $%d za osobę', 'sv': 'från $%d per person', 'da': 'fra $%d per person',
- 'cs': 'od $%d na osobu', 'tr': "kişi başı $%d'den itibaren", 'ja': '1名あたり$%dから',
- 'ko': '1인 $%d부터', 'zh': '每人 $%d 起',
+ 'en': 'From $%d per person', 'de': 'Ab %d USD pro Person', 'fr': 'À partir de %d USD par personne',
+ 'es': 'Desde %d USD por persona', 'it': 'Da %d USD a persona', 'pt': 'A partir de %d USD por pessoa',
+ 'nl': 'Vanaf %d USD per persoon', 'ar': 'من %d دولارًا للشخص', 'ru': 'От %d USD с человека',
+ 'pl': 'Od %d USD za osobę', 'sv': 'Från %d USD per person', 'da': 'Fra %d USD pr. person',
+ 'cs': 'Od %d USD na osobu', 'tr': "Kişi başı %d USD'den", 'ja': '1名あたり%dドルから',
+ 'ko': '1인당 %d달러부터', 'zh': '每人 %d 美元起',
 }
 
 # program key -> price per person. Kareem confirmed this mapping on 14 Dec:

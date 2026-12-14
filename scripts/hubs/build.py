@@ -126,7 +126,11 @@ def shell(lang):
     if wrap < 0 or wrap > tail_at:
         wrap = tail_at
     home = re.search(r'<div class="crumbs"><a href="([^"]+)">(.*?)</a>', src, re.S)
-    return dict(src=src, head=src[:head_end], top=src[head_end:wrap], tail=src[tail_at:],
+    top = src[head_end:wrap]
+    # some languages only have a tour page to borrow the shell from: its programme hero
+    # (photo band, offer line, tour headline) does not belong on a hub page
+    top = re.sub(r'<header class="subhero">.*?</header>', '', top, flags=re.S)
+    return dict(src=src, head=src[:head_end], top=top, tail=src[tail_at:],
                 home_href=home.group(1) if home else ('/' if lang == 'en' else '/%s/' % lang),
                 home_label=re.sub(r'<[^>]+>', '', home.group(2)).strip() if home else 'Home')
 
@@ -203,6 +207,10 @@ def card_html(lang, entry, kind, alt, price, L):
         t, d = page_title_desc(url)
         title = re.sub(r'\s*\|\s*Explore White Desert\s*$', '', t or '') or title
         desc = d or desc
+    if amount:
+        # a card that shows a price no longer tells the reader the price is on WhatsApp
+        desc = desc.replace('السعر على واتساب، ', '').replace('السعر على واتساب', '')
+        desc = desc.replace('price on WhatsApp, ', '').replace('price on WhatsApp', '')
     if len(desc) > 165:
         desc = desc[:162].rsplit(' ', 1)[0] + '...'
     attrs = ''
