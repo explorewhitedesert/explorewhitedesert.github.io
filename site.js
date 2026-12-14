@@ -417,9 +417,10 @@ new IntersectionObserver(function(e){document.body.classList.toggle("ewd-pastcta
 (function () {
   var NAMES = {en:'English',ar:'\u0627\u0644\u0639\u0631\u0628\u064a\u0629',de:'Deutsch',fr:'Fran\u00e7ais',es:'Espa\u00f1ol',it:'Italiano',pt:'Portugu\u00eas',nl:'Nederlands',da:'Dansk',sv:'Svenska',pl:'Polski',cs:'\u010ce\u0161tina',ru:'\u0420\u0443\u0441\u0441\u043a\u0438\u0439',tr:'T\u00fcrk\u00e7e',ja:'\u65e5\u672c\u8a9e',ko:'\ud55c\uad6d\uc5b4',zh:'\u4e2d\u6587'};
   function run() {
-    var dd = document.querySelector('body > nav:not(.nav) details.langdd');
-    if (!dd) return;
-    var box = dd.querySelector('.langs');
+    var boxes = document.querySelectorAll('body > nav details.langdd .langs, body > nav details.menu.lang .panel.langs, body > nav details.menu.lang .langs');
+    [].forEach.call(boxes, fill);
+  }
+  function fill(box) {
     if (!box || box.getAttribute('data-native') === '1') return;
     var have = {};
     [].forEach.call(box.querySelectorAll('a'), function (a) {
