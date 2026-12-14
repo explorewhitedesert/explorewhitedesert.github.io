@@ -311,20 +311,25 @@
 
   /* one line at a time: typed, held, erased, then the next one in the same fixed box */
   function runLines(){
+    /* the three lines stay on screen and are typed one after the other, so the bubble
+       grows to the full message and the WhatsApp button comes after the last line */
     var i=0;
     function step(){
       if(i>=lines.length){ showWa(); return; }
       var el=lines[i];
-      lines.forEach(function(l,j){ l.classList.toggle('show', j===i); });
-      var txt=el.dataset.text||'', c=0;
+      el.classList.add('show');
       el.textContent='';
+      placeChat();
+      var txt=el.dataset.text||'', c=0;
       (function tick(){
         c++;
         el.textContent=txt.slice(0,c);
+        if(c%20===0) placeChat();
         if(c<txt.length){ timers.push(setTimeout(tick,22)); }
-        else if(i===lines.length-1){ showWa(); }
         else {
-          timers.push(setTimeout(function(){ el.textContent=''; el.classList.remove('show'); i++; step(); },1500));
+          placeChat();
+          if(i===lines.length-1){ showWa(); }
+          else { timers.push(setTimeout(function(){ i++; step(); },650)); }
         }
       })();
     }
