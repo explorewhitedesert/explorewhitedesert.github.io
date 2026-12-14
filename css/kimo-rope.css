@@ -87,6 +87,8 @@
   box-shadow:0 4px 12px rgba(16,110,60,.34), inset 0 1px 0 rgba(255,255,255,.22)}
 .kimo-wa.on{display:flex;animation:kimoWa .34s cubic-bezier(.2,.8,.3,1) both}
 .kimo-wa svg{width:18px;height:18px;fill:currentColor;flex:0 0 auto}
+.kimo-wa span{white-space:normal;text-align:center;line-height:1.15}
+
 @keyframes kimoWa{from{opacity:0;transform:translateY(7px) scale(.98)}to{opacity:1;transform:none}}
 .kimo-dots{display:inline-flex;gap:4px;align-items:center;height:10px}
 .kimo-dots i{width:6px;height:6px;border-radius:50%;background:#a8977c;animation:kimoDot 1s infinite}
