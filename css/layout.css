@@ -1658,3 +1658,15 @@ html[lang="ko"] footer .foot-trust::before{content:"\ac00\uc774\ub4dc \ub354 \ub
 html[lang="zh"] footer .foot-trust::before{content:"\66f4\591a\6307\u5357"}
 html[lang="tr"] footer .foot-trust::before{content:"Daha fazla rehber"}
 html[lang="ar"] footer .foot-trust::before{content:"\0623\062f\0644\0629 \u0623\u062e\u0631\u0649"}
+
+/* The full-screen menu is cream, not a black wall. */
+.ewd-nav-panel{background:#faf5ec!important;color:#17130f!important}
+.ewd-nav-in a{color:#17130f!important;border-bottom-color:rgba(23,19,15,.14)!important}
+.ewd-nav-in a:hover,.ewd-nav-in a:focus-visible{color:#9a7420!important}
+.ewd-nav-in a.lead{color:#9a7420!important}
+.ewd-nav-close{background:#fff!important;border-color:rgba(23,19,15,.3)!important;color:#17130f!important}
+.ewd-langs a{color:rgba(23,19,15,.74)!important}
+@media (min-width:1024px){
+  .ewd-nav-panel{background:#faf5ec!important;border-top-color:rgba(23,19,15,.14)!important}
+  .ewd-langs{border-top-color:rgba(23,19,15,.12)!important}
+}
