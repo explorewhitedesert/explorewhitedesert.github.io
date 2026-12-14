@@ -1,4 +1,5 @@
 /* Explore White Desert - sitewide conversion layer (no dependencies) */
+function ewdUtm(){try{var p=location.pathname.replace(/^\/|\/$/g,"").replace(/\//g,"-")||"home";return "&utm_source=website&utm_medium=whatsapp&utm_campaign="+encodeURIComponent(p);}catch(e){return "";}}
 (function(){
 "use strict";
 var WA = "201278220004";
@@ -21,7 +22,7 @@ var T = {
 };
 var t = T[lang] || T.en; window.__EWD_T = T;
 function countBookingWa(){ try{ if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({path: "booking-whatsapp", event: true}); }catch(e){} }
-function openWa(text){ countBookingWa(); try{ if (window.goatcounter && window.goatcounter.count){ window.goatcounter.count({path:"whatsapp-click", title:location.pathname, event:true}); window.goatcounter.count({path:"wa-click:"+location.pathname, title:location.pathname, event:true}); } }catch(e){} try{navigator.sendBeacon('https://ewd-visits.touroperator256.workers.dev/hit',new Blob([JSON.stringify({k:'tap',p:location.pathname,m:/Mobi|Android/i.test(navigator.userAgent)?'mobile':'desktop',l:navigator.language})],{type:'text/plain;charset=UTF-8'}));}catch(e){} window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(text), "_blank", "noopener"); }
+function openWa(text){ countBookingWa(); try{ if (window.goatcounter && window.goatcounter.count){ window.goatcounter.count({path:"whatsapp-click", title:location.pathname, event:true}); window.goatcounter.count({path:"wa-click:"+location.pathname, title:location.pathname, event:true}); } }catch(e){} try{navigator.sendBeacon('https://ewd-visits.touroperator256.workers.dev/hit',new Blob([JSON.stringify({k:'tap',p:location.pathname,m:/Mobi|Android/i.test(navigator.userAgent)?'mobile':'desktop',l:navigator.language})],{type:'text/plain;charset=UTF-8'}));}catch(e){} window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(text)+ewdUtm(), "_blank", "noopener"); }
 
 /* Floating WhatsApp button + inquiry panel */
 var fab = document.createElement("button");
@@ -203,7 +204,7 @@ if(hero&&!document.querySelector(".ewd-bar")&&!document.querySelector('[data-off
   try{if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:"hero-bar-whatsapp",title:location.pathname,event:true});}}catch(e){}
   try{if(window.gtag)window.gtag("event","availability_submit",{page:location.pathname,has_date:!!rawD,has_name:!!n,people:g,placement:"hero_bar"});}catch(e){}
   try{var _dev=/Mobi|Android|iPhone|iPad/i.test(navigator.userAgent)?"mobile":"desktop";var _p={event:"whatsapp_click",page:location.pathname,device:_dev,placement:"quick_bar"};window.dataLayer=window.dataLayer||[];window.dataLayer.push(_p);if(window.gtag)window.gtag("event","whatsapp_click",{page:_p.page,device:_dev,placement:"quick_bar"});}catch(e){}
-  window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(msg),"_blank","noopener");
+  window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(msg)+ewdUtm(),"_blank","noopener");
  });
  bar.addEventListener("focusin",function(){try{if(window.gtag)window.gtag("event","availability_box_used",{page:location.pathname,field:"hero_bar"});}catch(e){}},{once:true});
  var _h1=inner.querySelector("h1");if(_h1&&window.matchMedia("(max-width:899px)").matches){var _pr=inner.querySelector("p[data-offer]");var _anc=_h1;if(_pr){inner.insertBefore(_pr,_h1.nextSibling);_anc=_pr;}inner.insertBefore(bar,_anc.nextSibling);}else{inner.appendChild(bar);}
