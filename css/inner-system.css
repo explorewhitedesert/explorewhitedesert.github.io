@@ -21,3 +21,13 @@ h3{font-size:1.1rem!important;line-height:1.2!important}
 @media (max-width:420px){.nav .nav-wa{width:34px;height:34px}.nav .nav-wa svg{width:18px;height:18px}}
 .nav .nav-right a.nav-wa{display:inline-flex!important}
 .subhero .crumbs,.subhero .breadcrumbs,.subhero nav[aria-label*="readcrumb"]{display:none!important}
+body .ewd-top,html body .ewd-top{display:none!important;height:0!important;overflow:hidden!important}
+.subhero .crumb::before,.subhero .crumb::after{content:none!important;display:none!important}
+.nav .langdd>summary svg{display:none!important}
+.nav .langdd>summary{border-radius:999px!important;padding:6px 12px!important;background:rgba(43,28,16,.08)!important;font:800 12.5px/1 system-ui,-apple-system,"Segoe UI",sans-serif!important;letter-spacing:.02em;border:0!important;list-style:none}
+.nav .langdd>summary::-webkit-details-marker{display:none}
+
+/* crumb link: no dotted underline (it reads as a stray small line at 390) */
+.subhero .crumb a,.hero-inner .crumb a{border-bottom:0!important;text-decoration:none!important}
+/* language dropdown: the summary is the pill, the <details> itself carries no box */
+.nav .langdd{background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
