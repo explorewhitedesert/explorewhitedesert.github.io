@@ -1556,7 +1556,7 @@ details.menu.lang[open]>.panel.langs{display:grid!important;position:absolute!im
     background:linear-gradient(96deg,rgba(12,10,8,.8) 0%,rgba(12,10,8,.66) 30%,rgba(12,10,8,.28) 55%,rgba(12,10,8,0) 74%),linear-gradient(180deg,rgba(12,10,8,.42) 0%,rgba(12,10,8,.16) 26%,rgba(12,10,8,0) 52%)}
 }
 @media (max-width:899px){
-  body.home .hero.hero-home::after{background:linear-gradient(180deg,rgba(0,0,0,.18) 0%,rgba(0,0,0,.06) 16%,rgba(0,0,0,.42) 44%,rgba(0,0,0,.66) 74%,rgba(0,0,0,.74) 100%)!important}
+  body.home .hero.hero-home::after{background:linear-gradient(180deg,rgba(0,0,0,.70) 0%,rgba(0,0,0,.64) 28%,rgba(0,0,0,.60) 52%,rgba(0,0,0,.58) 76%,rgba(0,0,0,.58) 90%,rgba(0,0,0,.56) 100%)!important}
 }
 
 /* the Thursday line was ink for a cream page; on the hero photo it needs to read as light ink */
@@ -1624,4 +1624,4 @@ body.home .hero.hero-home .hero-in>h1.hero-h1-a>span{text-align:center!important
 /* ===== 20261214ct: one continuous gradient over the hero. It starts dark at the very first pixel
    and fades to nothing at the last, so there is no horizontal edge and the middle of the frame
    stays light. This has to live here: the rule at the top of this file is the one that wins. ===== */
-body.home .hero.hero-home::after{background:linear-gradient(180deg,rgba(0,0,0,.78) 0%,rgba(0,0,0,.70) 28%,rgba(0,0,0,.62) 52%,rgba(0,0,0,.58) 76%,rgba(0,0,0,.58) 90%,rgba(0,0,0,.56) 100%)!important}
+body.home .hero.hero-home::after{background:linear-gradient(180deg,rgba(0,0,0,.70) 0%,rgba(0,0,0,.64) 28%,rgba(0,0,0,.60) 52%,rgba(0,0,0,.58) 76%,rgba(0,0,0,.58) 90%,rgba(0,0,0,.56) 100%)!important}
