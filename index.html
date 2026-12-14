@@ -931,6 +931,48 @@ start();
 if(!b||!p)return;function set(o){p.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');document.documentElement.style.overflow=o?'hidden':''}
 b.addEventListener('click',function(){set(p.hidden)});
 p.addEventListener('click',function(e){if(e.target===p||e.target.closest('.ewd-nav-close'))set(false)});
-document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();</script></body>
+document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();</script><style>
+#kimoPop{position:fixed;right:0;top:338px;z-index:9998;height:98px;pointer-events:none;transform:translateX(105%);opacity:0;transition:transform .4s cubic-bezier(.2,.8,.3,1),opacity .4s ease}
+#kimoPop.on{transform:none;opacity:1}
+#kimoPop .kp-photo{height:98px;width:auto;display:block;cursor:pointer;pointer-events:auto;filter:drop-shadow(-1px 0 0 rgba(255,216,158,.75))}
+#kimoPop .kp-say{position:absolute;right:58px;top:8px;background:#fffdf8;color:#241708;border:1px solid rgba(74,42,12,.18);border-radius:14px 14px 4px 14px;padding:6px 10px;font:700 12px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;white-space:nowrap;box-shadow:0 8px 20px rgba(58,24,4,.28)}
+#kimoPop .kp-say:after{content:"";position:absolute;right:-6px;bottom:6px;width:0;height:0;border:7px solid transparent;border-left-color:#fffdf8;border-right:0}
+#kimoSheet{position:fixed;inset:0;z-index:10000;background:rgba(12,6,2,.55);display:none;align-items:flex-end;justify-content:center}
+#kimoSheet.on{display:flex}
+#kimoSheet .ks-card{position:relative;width:100%;max-width:390px;background:#fffdf8;border-radius:18px 18px 0 0;padding:18px 18px 22px;box-sizing:border-box;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#241708;box-shadow:0 -10px 40px rgba(0,0,0,.35)}
+#kimoSheet .ks-photo{width:104px;height:104px;border-radius:50%;object-fit:cover;object-position:50% 16%;display:block;margin:0 auto 10px;border:3px solid #c9a227;background:#1a1208}
+#kimoSheet h3{margin:0;font-size:18px;text-align:center}
+#kimoSheet .ks-bub{margin:10px auto 0;background:#f3ead9;border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.35;max-width:300px}
+#kimoSheet p{margin:10px 0 0;font-size:13px;line-height:1.45;color:#4a3a28;text-align:center}
+#kimoSheet .ks-wa{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:14px;background:#1faa53;color:#fff;text-decoration:none;border-radius:12px;padding:13px;font-weight:700;font-size:15px}
+#kimoSheet .ks-x{position:absolute;right:14px;top:14px;width:32px;height:32px;border:0;border-radius:50%;background:rgba(0,0,0,.08);font-size:18px;line-height:32px;text-align:center;color:#241708;cursor:pointer}
+</style>
+<div id="kimoPop" aria-hidden="true">
+  <img class="kp-photo" src="/img/kimo-pop-2x.png" alt="Kareem, your guide in the White Desert" width="143" height="196">
+  <span class="kp-say">push on me</span>
+</div>
+<div id="kimoSheet" role="dialog" aria-modal="true" aria-label="Kareem, your guide">
+  <div class="ks-card">
+    <button class="ks-x" id="ksX" aria-label="Close">×</button>
+    <img class="ks-photo" src="/img/kimo-pop-2x.png" alt="Kareem">
+    <h3>Kareem (Kimo) Nasr</h3>
+    <div class="ks-bub">Hey, I'm Kareem.</div>
+    <p>Your Bedouin guide in the White Desert. I take small groups out for two days and one night, everything included.</p>
+    <a class="ks-wa" href="https://wa.me/201278220004?text=Hello%21%20I%20would%20like%20to%20ask%20about%20dates%20and%20the%20price.">Chat with me on WhatsApp</a>
+  </div>
+</div>
+<script>
+(function(){try{if(sessionStorage.getItem('kimoPop'))return;sessionStorage.setItem('kimoPop','1')}catch(e){}
+var el=document.getElementById('kimoPop');
+function set(on){el.classList.toggle('on',on);el.setAttribute('aria-hidden',on?'false':'true');}
+setTimeout(function(){set(true)},1200);
+setTimeout(function(){set(false)},6200);
+var sh=document.getElementById('kimoSheet');
+el.querySelector('.kp-photo').addEventListener('click',function(){sh.classList.add('on')});
+document.getElementById('ksX').addEventListener('click',function(){sh.classList.remove('on')});
+sh.addEventListener('click',function(e){if(e.target===sh)sh.classList.remove('on')});
+})();
+</script>
+</body>
 
 </html>
