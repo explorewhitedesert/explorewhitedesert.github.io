@@ -1343,3 +1343,22 @@ footer .waCta-p{color:#4a3a28!important;text-shadow:none!important}
   footer .foot-trust .trust-links{font-size:0!important;gap:6px 7px!important}
   footer .foot-trust .trust-links a{font-size:.78rem!important}
 }
+
+/* ===== 20261214bj: palette, surfaces 5 and 6, plus the tour mosaic.
+   The newsletter band (.nudge) on the non-English homepages was a black slab taller than the hero;
+   it is now the same cream as the rest of the palette, with every light rule inside it restated.
+   The tour page mosaic was two 220px rows, which cropped the photos into letterboxes; the rows are
+   taller now and the mosaic runs edge to edge instead of sitting inside the text column. ===== */
+.nudge,.nudge.sec{background:#f7f1e4!important;color:#2b1c10!important;
+  border-top:1px solid rgba(43,28,16,.12)!important;border-bottom:1px solid rgba(43,28,16,.12)!important}
+.nudge .eyebrow{color:#8a6524!important}
+.nudge h2,.nudge h3,.nudge p,.nudge .lede,.nudge label,.nudge small{color:#2b1c10!important}
+.nudge .lede{color:#4a3a28!important}
+.nudge input,.nudge select,.nudge textarea{background:#fffdf8!important;color:#2b1c10!important;
+  border:1px solid rgba(43,28,16,.25)!important}
+.nudge .btn,.nudge button[type=submit]{color:#fff!important}
+@media (min-width:780px){
+  .tgal{grid-template-rows:clamp(260px,30vw,420px) clamp(260px,30vw,420px)!important;
+    border-radius:0!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+    width:100vw!important;gap:8px!important}
+}
