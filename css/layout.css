@@ -1292,3 +1292,15 @@ footer .footguides::before,footer .social::before,footer.foot .wrap>p:first-of-t
 footer .waCta-b{background:#158443!important;color:#fff!important;border-color:#158443!important}
 footer .waCta-g{color:#2b1c10!important;border-color:rgba(43,28,16,.3)!important}
 footer hr,footer .foot-trust{border-color:rgba(43,28,16,.14)!important}
+
+/* 20261214bi: the footer's two buttons keep their own colours inside the cream footer. */
+footer .waCta a.waCta-b,footer.foot .waCta a.waCta-b{
+  background:#158443!important;color:#fff!important;border:1px solid #158443!important;
+  display:inline-block!important;padding:12px 20px!important;border-radius:999px!important;
+  font-weight:700!important;text-decoration:none!important;line-height:1.1!important}
+footer .waCta a.waCta-g,footer.foot .waCta a.waCta-g{
+  background:transparent!important;color:#2b1c10!important;border:1px solid rgba(43,28,16,.32)!important;
+  display:inline-block!important;padding:11px 18px!important;border-radius:999px!important;
+  font-weight:600!important;text-decoration:none!important;line-height:1.1!important}
+footer .waCta a.waCta-b:hover,footer .waCta a.waCta-g:hover{text-decoration:none!important}
+footer .waCta-p{color:#4a3a28!important;text-shadow:none!important}
