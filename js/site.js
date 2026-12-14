@@ -8,7 +8,7 @@
   var timer = null;
   function build() {
     var wide = window.matchMedia('(min-width:1200px)').matches;
-    var wrap = document.querySelector('body > div.wrap');
+    var wrap = document.querySelector('body > article') || document.querySelector('article');
     var src = document.querySelector('.sticky');
     var isArticle = !!wrap && !document.querySelector('.cols') && !!document.querySelector('article, main h1, h1');
     var rail = document.querySelector('.ewd-rail');
