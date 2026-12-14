@@ -1072,6 +1072,7 @@ html[dir="rtl"] body .ewd-top>span,html[dir="rtl"] body .trustbar>span,html[lang
    The fixed card is suppressed there so there is only ever one. */
 @media (min-width:1200px){
   html body.ewd-rail-on .sticky{display:none!important}
+  html body:has(.ewd-top)>article>.ewd-rail,
   html body .ewd-rail{
     grid-column:2!important;grid-row:1!important;align-self:start!important;
     position:sticky!important;top:160px!important;
