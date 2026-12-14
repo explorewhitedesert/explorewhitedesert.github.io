@@ -115,5 +115,8 @@ PRICE = {
  'ko': '1인 $%d부터', 'zh': '每人 $%d 起',
 }
 
-# program key -> price per person (Kareem's December 7 list)
-PROGRAM_PRICE = {'safari-2': 125, 'gara-3': 265, 'bahariya-3': 245, 'explorer-3': 235}
+# program key -> price per person.
+# HELD: Kareem has not confirmed the 3-day mapping yet. The proposed mapping, ready
+# to apply in one commit when he answers, is:
+#   safari-2 125 (already live on the page itself), gara-3 265, bahariya-3 245, explorer-3 235
+PROGRAM_PRICE = {}
