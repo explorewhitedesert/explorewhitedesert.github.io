@@ -680,3 +680,17 @@ section.sec.jsm.seen{opacity:1;transform:none;transition:opacity .55s cubic-bezi
   html[dir="rtl"] body.home .hero.hero-home .hero-in::before{content:"";position:absolute;inset:-14px -12px 0 -12px;z-index:-1;pointer-events:none;border-radius:16px;
     background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.34) 26%,rgba(0,0,0,.46))}
 }
+
+/* 20261214: Kareem picked variant A. The heavy display line is gone; a small facts
+   kicker and the review line carry the numbers, and one serif headline in mixed case
+   carries the promise. Warm white with the copy shadow, over the phone scrim. */
+.hero-kicker{margin:0 0 .5em;font-size:.8rem;font-weight:700;letter-spacing:.12em;color:rgba(255,255,255,.94);
+  text-shadow:0 1px 10px rgba(0,0,0,.62)}
+.hero-rev{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 1em;font-size:.95rem;color:#fffdf7;
+  text-shadow:0 1px 10px rgba(0,0,0,.62)}
+.hero-rev .hero-rev-stars{color:#f2b01e;letter-spacing:.06em;font-size:1rem}
+.hero-rev a{color:inherit;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.hero-home h1.hero-h1-a{font-family:var(--serif,Georgia,"Times New Roman",serif);font-weight:500;letter-spacing:-.015em;
+  line-height:1.08;color:#fffdf7;margin:0 0 .55em;font-size:clamp(2.05rem,8.2vw,3.4rem);
+  text-shadow:0 2px 18px rgba(0,0,0,.58),0 1px 3px rgba(0,0,0,.42)}
+@media (max-width:779px){.hero-home h1.hero-h1-a{font-size:clamp(1.95rem,7.8vw,2.6rem)}}
