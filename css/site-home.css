@@ -674,4 +674,9 @@ section.sec.jsm.seen{opacity:1;transform:none;transition:opacity .55s cubic-bezi
   body.home .hero.hero-home h1{text-shadow:0 2px 16px rgba(0,0,0,.60),0 1px 3px rgba(0,0,0,.45)}
   body.home .hero.hero-home .hero-sub,body.home .hero.hero-home .hero-proof,body.home .hero.hero-home .promise-line{text-shadow:0 1px 10px rgba(0,0,0,.65)}
   body.home .hero.hero-home .hero-thursday{color:#fff!important;opacity:.92!important}
+  /* Arabic carries its own bottom-heavy scrim for RTL copy; it gets the same treatment */
+  html[dir="rtl"] body.home .hero.hero-home::after{background:linear-gradient(180deg,rgba(0,0,0,.34) 0%,rgba(0,0,0,.12) 34%,rgba(0,0,0,.52) 70%,rgba(0,0,0,.62) 100%)!important}
+  html[dir="rtl"] body.home .hero.hero-home .hero-in{position:relative}
+  html[dir="rtl"] body.home .hero.hero-home .hero-in::before{content:"";position:absolute;inset:-14px -12px 0 -12px;z-index:-1;pointer-events:none;border-radius:16px;
+    background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.34) 26%,rgba(0,0,0,.46))}
 }
