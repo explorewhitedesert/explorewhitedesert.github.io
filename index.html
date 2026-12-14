@@ -955,20 +955,22 @@ if(!b||!p)return;function set(o){p.hidden=!o;b.setAttribute('aria-expanded',o?'t
 b.addEventListener('click',function(){set(p.hidden)});
 p.addEventListener('click',function(e){if(e.target===p||e.target.closest('.ewd-nav-close'))set(false)});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();</script><style>
-.glance li.glance-kimo{position:relative!important;padding:0!important;overflow:hidden;min-height:110px;grid-column:auto!important}
+.glance li.glance-kimo{position:relative!important;padding:0!important;overflow:hidden;min-height:110px;height:110px;grid-column:auto!important}
 @media (min-width:901px){.glance li.glance-kimo{display:none!important}}
 #kimoPop{position:absolute;right:0;bottom:0;height:104px;opacity:0;transform:translateX(105%);transition:transform .4s cubic-bezier(.2,.8,.3,1),opacity .4s ease;pointer-events:none}
 #kimoPop.on{opacity:1;transform:none}
 #kimoPop .kp-photo{height:104px;width:auto;display:block;cursor:pointer;pointer-events:auto;filter:drop-shadow(-1px 0 0 rgba(255,216,158,.55))}
-#kimoPop .kp-say{position:absolute;right:66px;top:0;background:#fffdf8;color:#241708;border:1px solid rgba(74,42,12,.18);border-radius:12px 12px 4px 12px;padding:5px 8px;font:700 10.5px/1.15 system-ui,-apple-system,"Segoe UI",sans-serif;white-space:nowrap;box-shadow:0 6px 16px rgba(58,24,4,.22)}
+#kimoPop .kp-say{position:absolute;right:66px;top:0;width:96px;box-sizing:border-box;text-align:left;background:#fffdf8;color:#241708;border:1px solid rgba(74,42,12,.18);border-radius:12px 12px 4px 12px;padding:5px 8px;font:700 10.5px/1.15 system-ui,-apple-system,"Segoe UI",sans-serif;white-space:nowrap;box-shadow:0 6px 16px rgba(58,24,4,.22)}
 #kimoPop .kp-say:after{content:"";position:absolute;right:-6px;bottom:5px;width:0;height:0;border:6px solid transparent;border-left-color:#fffdf8;border-right:0}
 body.kimo-open #kimoPop{opacity:0!important;visibility:hidden!important}
 </style>
 <script>
 (function(){try{if(sessionStorage.getItem('kimoPop'))return;sessionStorage.setItem('kimoPop','1')}catch(e){}
-var el=document.getElementById('kimoPop');
+var el=document.getElementById('kimoPop'), say=el.querySelector('.kp-say'), txt='push on me', n=0;
+say.textContent='';
 function set(on){el.classList.toggle('on',on);el.setAttribute('aria-hidden',on?'false':'true');}
-setTimeout(function(){set(true)},1200);
+function type(){ if(n<=txt.length){ say.textContent=txt.slice(0,n); n++; setTimeout(type,60); } }
+setTimeout(function(){set(true);type();},1200);
 setTimeout(function(){set(false)},6200);})();
 </script>
 <script src="/js/kimo-reveal.js?v=20261214k1" defer></script></body>
