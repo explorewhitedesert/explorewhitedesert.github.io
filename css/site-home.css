@@ -785,3 +785,14 @@ body.home .hero.hero-home h1.hero-h1-a .h1-l2{text-align:center!important}
 @media (max-width:899px){
   html:not([dir="rtl"]) body.home .hero.hero-home .hero-in>h1.hero-h1-a{padding-right:78px!important;box-sizing:border-box!important}
 }
+
+/* 20261214p3: the copy under the headline is five elements in a fixed order - promise line,
+   rating, short paragraph, the two facts, then the Thursday line. The gaps are set here so the
+   rhythm is the same in every language: 8px, 12px, 10px, 10px. */
+@media (max-width:899px){
+  .hero.hero-home .hero-in>.hero-kicker{margin:0 0 8px!important;text-wrap:balance}
+  .hero.hero-home .hero-in>.hero-rev{margin:0 0 12px!important}
+  .hero.hero-home .hero-in>.hero-sub{margin:0 0 10px!important}
+  .hero.hero-home .hero-in>.hero-proof{margin:0 0 10px!important}
+  .hero.hero-home .hero-in>.hero-thursday{margin:0!important}
+}
