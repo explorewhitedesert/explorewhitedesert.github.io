@@ -736,3 +736,17 @@ html body .nav-in>.ewd-nav-btn{padding:8px 9px!important;font-size:11.5px!import
 }
 /* A phone never scrolls sideways */
 @media(max-width:760px){html,body{max-width:100%;overflow-x:clip}}
+
+/* Bottom bars on phones: slide in when the guest scrolls, hide themselves after five seconds, come back on the next scroll */
+@media(max-width:900px){
+html body .sticky{transition:transform .3s ease,opacity .3s ease!important;will-change:transform}
+html body .sticky.bar-hidden{transform:translateY(150%)!important;opacity:0!important;visibility:hidden!important;pointer-events:none!important}
+html body .ewd-pb{transition:transform .3s ease,opacity .3s ease;will-change:transform}
+html body .ewd-pb.bar-hidden{transform:translateY(240%)!important;opacity:0!important;pointer-events:none!important}
+html body .ewd-pb .ewd-pb-in{display:flex;flex-direction:column;gap:2px;min-width:0;line-height:1.2}
+html body .ewd-pb .ewd-pb-d{font-size:11.5px;color:#e8ded0;text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
+html body .ewd-pb .ewd-pb-price{font-size:12.5px;color:#e8ded0;white-space:nowrap}
+}
+@media(prefers-reduced-motion:reduce){
+html body .sticky,html body .ewd-pb{transition:none!important}
+}
