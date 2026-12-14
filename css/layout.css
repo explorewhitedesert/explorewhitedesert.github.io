@@ -1667,3 +1667,8 @@ html[lang="ar"] footer .foot-trust::before{content:"\0623\062f\0644\0629 \u0623\
   .ewd-nav-panel{background:#faf5ec!important;border-top-color:rgba(23,19,15,.14)!important}
   .ewd-langs{border-top-color:rgba(23,19,15,.12)!important}
 }
+
+/* Arabic footer: right-aligned like the rest of the page, and the address keeps its Latin order. */
+html[dir="rtl"] footer p,html[dir="rtl"] footer small,html[dir="rtl"] footer .foot-find,
+html[dir="rtl"] footer .confirm,html[dir="rtl"] footer .more-pages{text-align:right!important}
+html[dir="rtl"] footer .nap{direction:ltr;unicode-bidi:isolate;text-align:right!important}
