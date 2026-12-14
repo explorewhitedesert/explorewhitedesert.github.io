@@ -45,6 +45,9 @@
     if (window.innerWidth > 780) return;
     var h = document.documentElement;
     var p = (h.scrollTop + h.clientHeight) / h.scrollHeight;
+    /* never at the very end of the page: there the sticky bar and the footer button are the
+       call to action, and a sheet on top of them reads as a second, broken booking button */
+    if (h.scrollHeight - (h.scrollTop + h.clientHeight) < 240) return;
     if (p > 0.65) once();
   }, { passive: true });
 })();

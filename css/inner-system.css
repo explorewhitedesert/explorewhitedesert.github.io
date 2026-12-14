@@ -75,3 +75,6 @@ body.guide-page .nav .langdd>summary svg{display:none!important}
    hero down 29px. One size step down keeps it on one line so every block below lands on the
    English pixel. Reported as a deliberate trade-off. */
 [dir="rtl"] .hero-rev{font-size:13.7px!important}
+
+/* the "cite this guide" snippet: wrap inside the box instead of running off the screen */
+body.guide-page textarea{white-space:pre-wrap!important;overflow-wrap:anywhere!important;word-break:break-word!important;height:auto!important;min-height:92px!important}
