@@ -174,12 +174,24 @@
   }
   function fillLine(n){
     clearTimers(); typing=false;
-    showOnly(n);
     var el=lines[n];
+    showOnly(n);
     el.classList.remove('typing');
     el.textContent=el.dataset.text;
+    placeChat();
   }
-  function fillAll(){ fillLine(lines.length-1); idx=lines.length-1; }
+  var wa=stage.querySelector('.kimo-wa');
+  var waSrc=document.querySelector('.sticky a[href*="wa.me/"]:not(.kimo-wa)')||
+            document.querySelector('a[href*="wa.me/"]:not(.kimo-wa)');
+  if(wa){ if(waSrc){ wa.setAttribute('href',waSrc.getAttribute('href')); } else { wa.parentNode.removeChild(wa); wa=null; } }
+  function showWa(){
+    if(!wa||wa.classList.contains('on')) return;
+    wa.classList.add('on');
+    placeChat();
+    timers.push(setTimeout(placeChat,140));
+    timers.push(setTimeout(placeChat,400));
+  }
+  function fillAll(){ fillLine(lines.length-1); idx=lines.length-1; showWa(); }
   function loadPhoto(){
     var img=stage.querySelector('.kimo-fig'), pic=stage.querySelector('.kimo-pic');
     if(pic&&!pic.dataset.loaded){
@@ -191,21 +203,28 @@
     if(img&&!img.getAttribute('src')&&img.dataset.src) img.src=img.dataset.src;
   }
   function typeLine(n){
+    var el=lines[n], lastH=0;
     showOnly(n);
-    var el=lines[n];
+    el.classList.remove('typing');
+    el.textContent='';
     el.classList.add('typing');
     el.innerHTML='<span class="kimo-dots"><i></i><i></i><i></i></span>';
     typing=true;
+    placeChat();
     timers.push(setTimeout(function(){
       el.classList.remove('typing');
       var txt=el.dataset.text, c=0;
       (function tick(){
         c+=2;
         el.textContent=txt.slice(0,c);
+        var h=el.offsetHeight;
+        if(h!==lastH){ lastH=h; placeChat(); }
         if(c<txt.length) timers.push(setTimeout(tick,24));
         else {
           typing=false;
+          placeChat();
           if(n<lines.length-1) hold=setTimeout(function(){ nextLine(); },1150);
+          else hold=setTimeout(showWa,430);
         }
       })();
     },430));
@@ -219,6 +238,19 @@
     /* tap: finish this line now, then run the rest of the sequence quickly */
     if(typing){ fillLine(idx); }
     if(idx<lines.length-1){ clearTimers(); timers.push(setTimeout(nextLine,700)); }
+    else { clearTimers(); showWa(); }
+  }
+  /* silhouette of the cutout, as fractions of its box: [y, left edge] measured from the alpha channel */
+  var EDGE=[[0.008,0.577],[0.038,0.451],[0.086,0.430],[0.124,0.458],[0.144,0.401],[0.153,0.359],
+            [0.173,0.261],[0.190,0.204],[0.210,0.148],[0.230,0.120],[0.30,0.052],[0.45,0.020],[1,0.020]];
+  function edgeAt(f){
+    for(var i=1;i<EDGE.length;i++){
+      if(f<=EDGE[i][0]){
+        var a=EDGE[i-1],b=EDGE[i],t=(f-a[0])/((b[0]-a[0])||1);
+        return a[1]+(b[1]-a[1])*t;
+      }
+    }
+    return EDGE[EDGE.length-1][1];
   }
   function placeChat(){
     var wrap=stage.querySelector('.kimo-figwrap'), chat=stage.querySelector('.kimo-chat');
@@ -227,19 +259,27 @@
     var fig=wrap.querySelector('.kimo-fig');
     var figW=(fig&&fig.offsetWidth)||wr.width, figH=wr.height;
     var figL=wr.right-figW, figT=wr.top;
-    var mouthY=figT+figH*0.126, headL=figL+figW*0.386;
-    var maxRight=headL-6, padL=sr.left+12;
-    var w=Math.max(196,Math.min(263,maxRight-padL));
+    var MOUTH=0.126;
+    var mouthY=figT+figH*MOUTH;
+    var mouthX=figL+figW*edgeAt(MOUTH);
+    var minTop=sr.top+58;                            /* 12px clear of the Menu button */
+    var right=Math.round(mouthX-34);                 /* fixed edge for every line: no sideways jump */
+    var w=Math.max(180,Math.min(430,right-(sr.left+12)));
     chat.style.width=w+'px';
-    chat.style.left=Math.round(maxRight-w-sr.left)+'px';
-    var h=chat.offsetHeight||138;
-    var top=Math.round(mouthY-h*0.5);
-    var minTop=sr.top+60, maxTop=sr.bottom-h-14;
-    if(top<minTop) top=minTop;
-    if(top>maxTop) top=maxTop;
+    var h=chat.offsetHeight||54;
+    /* the lowest y where his body is still 6px clear of the bubble edge */
+    var bottom=Math.round(mouthY);
+    for(var y=Math.round(mouthY);y<figT+figH;y++){
+      if(figL+figW*edgeAt((y-figT)/figH) < right+6) break;
+      bottom=y;
+    }
+    var top=Math.round(bottom-h);
+    if(top<minTop) top=Math.round(minTop);
+    chat.style.left=Math.round(right-w-sr.left)+'px';
     chat.style.top=Math.round(top-sr.top)+'px';
-    var tail=Math.round(mouthY-top);
-    chat.style.setProperty('--tail', Math.max(26,Math.min(h-22,tail))+'px');
+    var tail=Math.min(h-12,Math.round(mouthY-top));
+    chat.style.setProperty('--tail', Math.max(18,tail)+'px');
+    chat.setAttribute('data-shoulder', String(Math.round(figL+figW*edgeAt(Math.min(0.999,(top+h-figT)/figH))-right)));
   }
   function reveal(){
     if(revealed) return;
@@ -266,6 +306,7 @@
     var pin=hero.querySelector('.hc-slide.kimo-pin'); if(pin) pin.classList.remove('kimo-pin');
     stage.setAttribute('aria-hidden','true');
     rope.setAttribute('aria-expanded','false');
+    if(wa) wa.classList.remove('on');
     lines.forEach(function(el){ el.classList.remove('show','typing'); el.textContent=''; });
     start();
   }
@@ -274,6 +315,9 @@
     if(typing||idx<lines.length-1){ e.preventDefault(); e.stopPropagation(); skip(); return; }
     if(e.target===stage) hide();
   },true);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(function(){
+    if(revealed) placeChat();
+  });
   stage.querySelector('.kimo-x').addEventListener('click',hide);
   document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&revealed) hide(); });
 
