@@ -499,3 +499,15 @@ footer .kakao-pill{border:0;background:none;padding:0;margin:0;font-weight:700;c
 .wechat-block span,.qr-block span{font-size:.78rem;line-height:1.3;color:#5a5147;text-align:center}
 /* the KakaoTalk code sits on its own line under the WeChat card */
 .qr-block{display:flex;width:max-content}
+
+/* Contact page: the buttons and the number on one side, the two chat codes on the other, so the
+   page reads as a designed block instead of one narrow column with half the screen empty. */
+.contact-duo{display:grid;gap:26px;align-items:start;margin:8px 0 0}
+.contact-duo-main>p:first-child{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:0}
+.contact-duo-main>p:first-child .line-pill,.contact-duo-main>p:first-child .kakao-pill{margin:0}
+.contact-duo-main>p+p{margin:14px 0 0}
+.contact-duo-codes{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start}
+.contact-duo-codes .wechat-block,.contact-duo-codes .qr-block{margin:0}
+@media (min-width:900px){
+  .contact-duo{grid-template-columns:minmax(0,1fr) auto}
+}
