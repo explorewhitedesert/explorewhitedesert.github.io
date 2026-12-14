@@ -85,3 +85,9 @@ html:not([dir="rtl"]) body:not(.home):not([data-trip-kind="program"]) nav.nav .b
 /* the old nav painted an 18px dark gradient under itself; on the light sticky header it
    washes out the breadcrumb line that sits right below it */
 body:not(.home):not([data-trip-kind="program"]) nav.nav::after{content:none!important}
+/* the hero reserves 92px at the top for a header that used to float over it. The header is in
+   flow now, so on the pages whose hero holds the photograph as its own child that space is an
+   empty band between the breadcrumb and the photo. */
+@media (max-width:899px){
+  body:not(.home):not([data-trip-kind="program"]) .hero:has(>img){padding-top:0!important}
+}
