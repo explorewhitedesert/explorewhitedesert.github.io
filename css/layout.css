@@ -1563,3 +1563,8 @@ details.menu.lang[open]>.panel.langs{display:grid!important;position:absolute!im
 @media (min-width:900px){
   body.home .hero.hero-home .hero-thursday{color:rgba(255,255,255,.88)!important}
 }
+
+/* the nav carried its own dark gradient tuned for a photo; on the cream bar it turned the bar grey */
+@media (min-width:900px){
+  body .head-fix .nav{background:none!important}
+}
