@@ -170,7 +170,7 @@
 
   function clearTimers(){ timers.forEach(clearTimeout); timers=[]; }
   function showOnly(n){
-    lines.forEach(function(el,i){ el.classList.toggle('show',i===n); });
+    lines.forEach(function(el,i){ el.classList.toggle('show',i<=n); if(i<n){ el.classList.remove('typing'); el.textContent=el.dataset.text; } });
   }
   function fillLine(n){
     clearTimers(); typing=false;
