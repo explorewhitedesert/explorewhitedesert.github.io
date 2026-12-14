@@ -71,11 +71,16 @@ if(document.readyState!=='loading')go();else document.addEventListener('DOMConte
 <p class="lede">The same desert for different trips: a honeymoon, a photography weekend, a night of stargazing, a family trip, or a date that matters.</p>
 
 <style id="lead-band-css">
-.wrap>.lead-band{margin:20px calc(50% - 50vw) 26px;width:100vw;max-width:100vw}
+.wrap>.lead-band{margin:20px 0 26px;width:100%}
 .wrap>.lead-band img{display:block;width:100%!important;height:clamp(230px,40svh,430px)!important;max-height:430px!important;object-fit:cover;object-position:50% 55%}
-@media(max-width:699px){.wrap>.lead-band{margin:16px calc(50% - 50vw) 20px}.wrap>.lead-band img{height:clamp(200px,32svh,300px)!important;max-height:300px!important}}
+@media(max-width:699px){.wrap>.lead-band{margin:16px 0 20px}.wrap>.lead-band img{height:clamp(200px,32svh,300px)!important;max-height:300px!important}}
 </style>
 <figure class="lead-band"><img src="/img/white-formations-field-hero.webp" width="1080" height="810" alt="The chalk formations of the White Desert" loading="eager" fetchpriority="high" decoding="async"></figure>
+<script id="leadband-fix">(function(){var el=document.querySelector('.lead-band');if(!el)return;
+function set(){el.style.marginLeft='0px';el.style.marginRight='0px';el.style.width=document.documentElement.clientWidth+'px';
+var l=el.getBoundingClientRect().left;el.style.marginLeft=(-l)+'px';}
+set();addEventListener('load',set);addEventListener('resize',set);})();</script>
+
 <style id="hub-css">
 .hub-filters{margin:22px 0 8px;display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center}
 .hub-filters .frow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
