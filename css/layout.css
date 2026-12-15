@@ -2184,3 +2184,19 @@ html body header.subhero.photo-band .hero-inner>a[href*="wa.me/"]:has(+a.line-pi
   html:has(.sticky){scroll-padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))!important}
   #waBook, #askForm, form.enq-form{scroll-margin-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
 }
+
+/* hero-align: one alignment per width. Where the hero text is centred the button row is
+   centred with it, and no hero paragraph runs past about 60 characters, which is what
+   made the tablet sub-line and the desktop trip paragraph read as one long ribbon. */
+@media (max-width:900px){
+  html body .hero-in .hero-cta{justify-content:center!important}
+  html body .hero-in .hero-sub,
+  html body .hero-in .hero-kicker,
+  html body .hero-in .hero-thursday,
+  html body header.subhero .hero-inner>p{max-width:60ch!important;margin-inline:auto!important}
+}
+@media (min-width:901px){
+  html body .hero-in .hero-cta{justify-content:flex-start!important}
+  html body .hero-in .hero-sub{max-width:60ch!important;margin-inline:0!important}
+  html body header.subhero .hero-inner>p{max-width:60ch!important;margin-inline:0!important}
+}
