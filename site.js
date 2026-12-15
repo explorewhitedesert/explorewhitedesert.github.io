@@ -461,6 +461,11 @@ new IntersectionObserver(function(e){document.body.classList.toggle("ewd-pastcta
     var p = document.querySelector('p[data-offer="price"]');
     if (!p || p.closest('.price-strip')) return;
     var hero = p.closest('header');
+    /* A page whose price sits in the article body, not in a hero, has nothing to lift out of.
+       The strip was still built and the paragraph moved into it, which took the price off the
+       page entirely: the strip was never inserted because there is no hero to insert it after.
+       Leave those pages alone; their own cream card is the price block. */
+    if (!hero || !hero.parentNode) return;
     p.removeAttribute('style');
     var strip = document.createElement('div');
     strip.className = 'price-strip';
