@@ -655,8 +655,41 @@
       if(!covered()){ok=modes[i];break;}
     }
     pop.setAttribute('data-say',ok||'none');
+    collide();
     busy=false;
   }
+  /* 20261215es: the pair is a nice-to-have, the hero's copy and its booking button are the sale, so
+     the pair is never allowed to sit on either. If the photo or its bubble would touch any piece of
+     hero copy at this viewport, the pair does not show at all - it is not shrunk and not moved
+     somewhere else on the page. Re-measured every time place() runs, so a taller window gets it back. */
+  function heroCopyBoxes(){
+    var out=[],hin=hero.querySelector('.hero-in')||hero;
+    [].forEach.call(hin.querySelectorAll('h1,p,a,button,.price-strip'),function(el){
+      if(el.closest('#kimoPop')) return;
+      var cs=getComputedStyle(el);
+      if(cs.display==='none'||cs.visibility==='hidden'||Number(cs.opacity)===0) return;
+      if(!el.textContent.trim()&&!el.getAttribute('aria-label')) return;
+      var b=el.getBoundingClientRect();
+      if(b.width>1&&b.height>1) out.push(b);
+    });
+    return out;
+  }
+  function collide(){
+    var boxes=heroCopyBoxes();
+    var rects=[pop.getBoundingClientRect()];
+    var s=say.getBoundingClientRect();
+    if(s.width>1&&s.height>1) rects.push(s);
+    var hit=false;
+    for(var i=0;i<rects.length&&!hit;i++){
+      var r=rects[i];
+      for(var j=0;j<boxes.length;j++){
+        var b=boxes[j];
+        if(r.left<b.right-2&&r.right>b.left+2&&r.top<b.bottom-2&&r.bottom>b.top+2){hit=true;break;}
+      }
+    }
+    pop.style.setProperty('visibility',hit?'hidden':'visible','important');
+  }
+  collide();
   setTimeout(place,500);
   window.addEventListener('load',function(){setTimeout(place,400);});
   window.addEventListener('resize',function(){setTimeout(place,200);});
