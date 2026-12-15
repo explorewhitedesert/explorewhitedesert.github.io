@@ -2341,3 +2341,10 @@ footer .waCta>a.waCta-g,footer.foot .waCta>a.waCta-g,
   html body .hero .wrap.hero-in,html body .wrap.hero-in{padding-bottom:26px!important}
   html body .price-strip,html body.home .price-strip{padding-right:24px!important}
 }
+
+/* ===== 20261215cz: the price copy stops before the guide photo. The existing 72px gutter is on
+   .price-strip>.wrap, which this markup does not have, so the text ran to the strip's right edge
+   and under the photo at 296px. The gutter goes on the strip itself. ===== */
+@media (max-width:900px){
+  html body .price-strip,html body.home .price-strip{padding-right:72px!important}
+}
