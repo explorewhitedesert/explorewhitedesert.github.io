@@ -2521,3 +2521,9 @@ html body #kimoPop .kp-say::before{content:"";position:absolute;inset:0;border-r
 @media (prefers-reduced-motion:reduce){
   html body #kimoPop .kp-say::before{display:none!important;animation:none!important}
 }
+
+/* ===== 20261215dm: the wordmark's ink on the circles' centre line, measured from the rendered
+   glyphs rather than the line box. At 360 and 390 the ink centre sat at 19.3 against the circles'
+   30, ten and a half pixels high; at 1024 it sat 3.8px low. Only the text moves, not the logo. ===== */
+@media (max-width:900px){html body nav.nav .brand span{translate:0 10.7px!important}}
+@media (min-width:901px){html body nav.nav .brand span{translate:0 -3.8px!important}}
