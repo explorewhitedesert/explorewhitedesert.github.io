@@ -2657,3 +2657,10 @@ html body #kimoPop[data-say="up"] .kp-say::after{
   html[lang="pt"] body.home .hero.hero-home h1.hero-h1-a.hero-h1-a,
   html[lang="sv"] body.home .hero.hero-home h1.hero-h1-a.hero-h1-a{font-size:30px!important}
 }
+
+/* 20261215eh: at 360 the Portuguese and Swedish promise wraps one word onto a third line. At that
+   width only, the payment half stands alone and the cancellation half returns from 361px up. */
+@media (max-width:360px){
+  html[lang="pt"] body.home .price-strip p .ps-cancel,
+  html[lang="sv"] body.home .price-strip p .ps-cancel{display:none!important}
+}
