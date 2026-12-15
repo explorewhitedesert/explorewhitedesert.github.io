@@ -1789,3 +1789,31 @@ nav.nav .nav-cta .cta-s{display:none!important}
   html body.home:lang(en) nav.nav #ewdNavBtn,html body.home:lang(ar) nav.nav #ewdNavBtn,
   html body.home:lang(en) nav.nav .ewd-nav-btn,html body.home:lang(ar) nav.nav .ewd-nav-btn{padding:0 6px!important}
 }
+
+
+/* ===== 20261215d1 (step 16): on the English home page the four header items are evenly spaced. The
+   row is one flex line with space-between and a 6px floor, so the free space is shared between the
+   items instead of piling up in one place. The language pill and the menu button sit in the row,
+   not pinned to the right edge. Sizes, colours, labels and the vertical centre are unchanged. ===== */
+@media (max-width:430px){
+  html body.home:lang(en) nav.nav{display:flex!important;flex-wrap:nowrap!important;align-items:center!important;
+    justify-content:space-between!important;gap:6px!important}
+  html body.home:lang(en) nav.nav > .wrap{display:contents!important}
+  html body.home:lang(en) nav.nav .wrap > .nav-right{display:contents!important}
+  html body.home:lang(en) nav.nav > .wrap > .brand{order:1!important;margin:0!important;flex:0 0 auto!important;align-items:center!important}
+  html body.home:lang(en) nav.nav .nav-cta{order:2!important;flex:0 0 auto!important}
+  html body.home:lang(en) nav.nav .hw-lang{order:3!important;position:relative!important;
+    inset:auto!important;top:auto!important;right:auto!important;bottom:auto!important;left:auto!important;
+    margin:0!important;flex:0 0 auto!important}
+  html body.home:lang(en) nav.nav #ewdNavBtn{order:4!important;margin:0!important;flex:0 0 auto!important}
+}
+
+/* ===== 20261215d2 (step 16, brand): the name reads at 13px, 700, -0.2px tracking, pure white, on the
+   logo's centre line. 12.5px is the floor where the row cannot hold 13px. ===== */
+@media (max-width:430px){
+  html body.home:lang(en) nav.nav .wrap .brand span{font-size:13px!important;font-weight:700!important;
+    letter-spacing:-.2px!important;color:#fff!important;line-height:1.1!important}
+}
+@media (max-width:340px){
+  html body.home:lang(en) nav.nav .wrap .brand span{font-size:12.5px!important}
+}
