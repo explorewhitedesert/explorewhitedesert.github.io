@@ -411,6 +411,7 @@
 
   /* Keep the closed trigger visible without sitting on the bottom bars or hero links. */
   var popFrame=0, movingBars=new Set();
+  var priceCopy=document.querySelector('.price-strip p');
   function schedulePop(){
     if(popEl&&!popFrame) popFrame=requestAnimationFrame(placePop);
   }
@@ -424,21 +425,37 @@
       return (box.width&&box.height&&cs.visibility==='visible'&&Number(cs.opacity)>0)?box:null;
     }
     function across(b){ return b.right>r.left-6&&b.left<r.right+6; }
+    function textRects(el){
+      if(!el) return [];
+      var range=document.createRange(); range.selectNodeContents(el);
+      return Array.from(range.getClientRects()).filter(function(b){return b.width&&b.height;});
+    }
+    var priceLines=textRects(priceCopy);
     var cookieOpen=document.documentElement.classList.contains('wd-cookie-open');
     document.querySelectorAll('.sticky,.ewd-pb,.wd-cookie').forEach(function(el){
       var b=el.getBoundingClientRect(), cs=getComputedStyle(el);
-      if(!b.width||!b.height||!across(b)||cs.position!=='fixed') return;
       var booking=el.matches('.sticky,.ewd-pb');
-      var on=(!el.classList.contains('bar-hidden')&&cs.visibility==='visible')||(cookieOpen&&el.matches('.sticky,.wd-cookie'));
+      var masked=el.classList.contains('kimo-price-clear');
+      var on=(!el.classList.contains('bar-hidden')&&(cs.visibility==='visible'||masked))||(cookieOpen&&el.matches('.sticky,.wd-cookie'));
+      var valid=b.width&&b.height&&cs.position==='fixed';
+      var dock=valid&&cs.bottom!=='auto'?view-parseFloat(cs.bottom)-b.height:b.top;
+      var cover=valid&&booking&&on&&priceLines.some(function(line){
+        return line.bottom>Math.min(dock,b.top)-6&&line.top<Math.min(view,Math.max(dock,b.top)+b.height)&&line.right>b.left&&line.left<b.right;
+      });
+      if(booking&&masked!==Boolean(cover)){ el.classList.toggle('kimo-price-clear',Boolean(cover)); schedulePop(); }
+      if(!valid||!across(b)||cover) return;
       /* Reserve the final position while a booking bar slides in, not its first
          frame below the viewport. Also follow the painted bar while it slides out. */
-      if(on&&booking&&cs.bottom!=='auto') bottom=Math.min(bottom,view-parseFloat(cs.bottom)-b.height-8);
+      if(on&&booking) bottom=Math.min(bottom,dock-8);
       if(cs.visibility==='visible'&&Number(cs.opacity)>0&&b.top<view&&b.bottom>view/2) bottom=Math.min(bottom,b.top-8);
     });
-    var keepClear=[];
+    var keepClear=priceLines.filter(across);
     hero.querySelectorAll('h1, .hero-in a, .hero-in button, .hc-dots, .hc-arrow').forEach(function(el){
       var b=rect(el);
       if(b&&across(b)&&b.bottom>0&&b.top<view) keepClear.push(b);
+    });
+    hero.querySelectorAll('.hero-in p, .hero-in h1').forEach(function(el){
+      if(rect(el)) textRects(el).forEach(function(b){ if(across(b)) keepClear.push(b); });
     });
     keepClear.sort(function(a,b){return b.top-a.top;});
     keepClear.forEach(function(b){
