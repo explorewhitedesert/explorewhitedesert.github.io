@@ -2348,3 +2348,11 @@ footer .waCta>a.waCta-g,footer.foot .waCta>a.waCta-g,
 @media (max-width:900px){
   html body .price-strip,html body.home .price-strip{padding-right:72px!important}
 }
+
+/* ===== 20261215da: 360 only. The hero's own spacing (88px above the headline, 46px below the last
+   button) gives 66px back, so the price strip lands above the always-on booking bar at scroll 0.
+   Nothing inside the hero changes: the headline, rating, body, Thursday lines and both buttons
+   keep their size, their gaps and their order. 375 and above are untouched. ===== */
+@media (max-width:374px){
+  html body .hero .wrap.hero-in,html body .wrap.hero-in{padding-top:68px!important;padding-bottom:0!important}
+}
