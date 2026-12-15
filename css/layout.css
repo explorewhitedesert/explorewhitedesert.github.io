@@ -2797,3 +2797,14 @@ body .trustbar .wrap > span{border-radius:14px!important;padding:10px 14px!impor
   html body.home .hero.hero-home{padding-bottom:6px!important}
   html body.home .price-strip{margin-top:0!important}
 }
+
+/* ===== 20261215fm: on a first visit the cookie strip and the sticky booking bar between them leave
+   no room for the price line on a 700px screen (bar bottom 626, strip top 638). The cookie strip is
+   temporary and the hero already carries the booking button, so while it is open the sticky bar
+   stands down and the price is readable. It returns the moment the strip is dismissed. ===== */
+html.wd-cookie-open body .sticky,
+html.wd-cookie-open body:has(.ewd-top) .sticky,
+html.wd-cookie-open body:has(.ewd-pb) .sticky,
+html.wd-cookie-open body:has(.ewd-top):has(.ewd-pb) .sticky{
+  display:none!important
+}
