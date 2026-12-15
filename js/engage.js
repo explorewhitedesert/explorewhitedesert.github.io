@@ -252,6 +252,7 @@ var MORE={en:'Add your date and name (optional)',de:'Datum und Namen erg\u00e4nz
       if (window.innerWidth < 700) box.style.padding = "12px";
     }
     var go = box.querySelector("#ewdGo");
+    if (go) go.classList.add("hero-cta"); /* the pinned bar waits while this button is on screen (16 Dec) */
     var pl = box.querySelector("#ewdPriceLine");
     if (pl) pl.textContent = t2[0];
     var unsure = box.querySelector("#ewdUnsure"), dateWrap = box.querySelector("#ewdDateWrap");
