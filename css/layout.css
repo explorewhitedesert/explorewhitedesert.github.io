@@ -2275,3 +2275,14 @@ footer .waCta>a.waCta-g,footer.foot .waCta>a.waCta-g,
   html body nav.nav .brand span{display:block!important;white-space:nowrap!important;
     overflow:hidden!important;text-overflow:ellipsis!important;max-width:100%!important}
 }
+
+/* ===== 20261215cs: nav.nav is the flex container (its .wrap is display:contents) and it was
+   justify-content:space-between, which is what spread the three circles across the header. The
+   brand pins to the start with an auto margin, the circles sit together at the end with 9px gaps. */
+@media (max-width:767px){
+  html body nav.nav.nav.nav.nav.nav.nav.nav.nav.nav{justify-content:flex-start!important;column-gap:9px!important}
+  html body nav.nav.nav.nav.nav.nav.nav .brand{margin-inline-end:auto!important;min-width:0!important;
+    max-width:calc(100% - 160px)!important;overflow:hidden!important}
+  html body nav.nav.nav.nav.nav.nav.nav .brand span{display:block!important;white-space:nowrap!important;
+    overflow:hidden!important;text-overflow:ellipsis!important;max-width:100%!important}
+}
