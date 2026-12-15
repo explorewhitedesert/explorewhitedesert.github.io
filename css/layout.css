@@ -1817,3 +1817,27 @@ nav.nav .nav-cta .cta-s{display:none!important}
 @media (max-width:340px){
   html body.home:lang(en) nav.nav .wrap .brand span{font-size:12.5px!important}
 }
+
+
+/* ===== 20261215e1 (step 17): the Arabic home page gets the same even spacing as the English one.
+   One flex line, space-between, 6px floor; the language pill and the menu button are ordinary row
+   items, laid out right to left: name, Book, AR, menu. Sizes, colours and labels are unchanged. ===== */
+@media (max-width:430px){
+  html body.home:lang(ar) nav.nav{display:flex!important;flex-wrap:nowrap!important;align-items:center!important;
+    justify-content:space-between!important;gap:6px!important}
+  html body.home:lang(ar) nav.nav > .wrap{display:contents!important}
+  html body.home:lang(ar) nav.nav .wrap > .nav-right{display:contents!important}
+  html body.home:lang(ar) nav.nav > .wrap > .brand{order:1!important;margin:0!important;flex:0 0 auto!important;align-items:center!important}
+  html body.home:lang(ar) nav.nav .nav-cta{order:2!important;flex:0 0 auto!important}
+  html body.home:lang(ar) nav.nav .hw-lang,
+  html[dir="rtl"] body.home:lang(ar) nav.nav .hw-lang{order:3!important;position:relative!important;
+    inset:auto!important;top:auto!important;right:auto!important;bottom:auto!important;left:auto!important;
+    margin:0!important;flex:0 0 auto!important}
+  html body.home:lang(ar) nav.nav #ewdNavBtn,
+  html[dir="rtl"] body.home:lang(ar) nav.nav #ewdNavBtn{order:4!important;margin:0!important;flex:0 0 auto!important}
+  html body.home:lang(ar) nav.nav .wrap .brand span{font-size:13px!important;font-weight:700!important;
+    letter-spacing:-.2px!important;color:#fff!important;line-height:1.1!important}
+}
+@media (max-width:340px){
+  html body.home:lang(ar) nav.nav .wrap .brand span{font-size:12.5px!important}
+}
