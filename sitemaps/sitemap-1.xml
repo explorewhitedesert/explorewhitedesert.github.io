@@ -152,9 +152,10 @@
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.com/sv/booking-policy/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/booking-policy/"/>
 </url><url>
-  <url><loc>https://explorewhitedesert.com/guides/first-time-camping-white-desert/</loc>
+  <loc>https://explorewhitedesert.com/guides/first-time-camping-white-desert/</loc>
   <lastmod>2026-12-15</lastmod>
- </url><loc>https://explorewhitedesert.com/tr/rezervasyon-ve-odeme/</loc>
+ </url><url>
+  <loc>https://explorewhitedesert.com/tr/rezervasyon-ve-odeme/</loc>
   <lastmod>2026-12-14</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/booking-policy/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/booking-policy/"/>
