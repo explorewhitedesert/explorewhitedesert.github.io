@@ -662,42 +662,39 @@
      the pair is never allowed to sit on either. If the photo or its bubble would touch any piece of
      hero copy at this viewport, the pair does not show at all - it is not shrunk and not moved
      somewhere else on the page. Re-measured every time place() runs, so a taller window gets it back. */
-  /* 20261215eu: the pair is a nice-to-have. The hero copy, the booking button, the price strip's own
-     sentence, the facts row, the FAQ rows and the footer are the page, so the pair is never allowed
-     to sit on any of them. Sample the photo and the bubble at a grid of points, take the topmost
-     element under each point that is not the pair itself, and if that element carries words or is a
-     link, button or picture, the pair does not show. It is not shrunk and not moved elsewhere, and a
-     viewport where it does fit brings it straight back. */
-  function isContent(el){
-    if(!el||el.nodeType!==1) return false;
-    var tag=el.tagName;
-    if(tag==='IMG'||tag==='BUTTON'||tag==='INPUT'||tag==='A'||tag==='svg'||tag==='SVG') return true;
-    for(var n=el.firstChild;n;n=n.nextSibling){
-      if(n.nodeType===3&&n.nodeValue.trim()) return true;
-    }
-    return false;
-  }
-  function hits(r){
+  /* 20261215ev: the pair is a nice-to-have, the words are the page. The pair may not sit on any word
+     it can land on - the hero's copy and its booking button, the price strip's own sentence, or the
+     booking bar - so it measures itself against the actual glyph boxes of the text around it, not
+     against element boxes (a paragraph's box is the full column and says nothing about where its
+     letters end). If it would cover a single word, the pair does not show at all: it is not shrunk
+     and not moved elsewhere. A viewport where it does fit brings it straight back. */
+  function wordsHit(r){
     if(!r||r.width<1||r.height<1) return false;
-    var xs=[r.left+3,(r.left+r.right)/2,r.right-3], ys=[r.top+3,(r.top+r.bottom)/2,r.bottom-3];
-    for(var i=0;i<xs.length;i++){
-      for(var j=0;j<ys.length;j++){
-        var x=xs[i],y=ys[j];
-        if(x<0||y<0||x>window.innerWidth||y>window.innerHeight) continue;
-        var stack=document.elementsFromPoint?document.elementsFromPoint(x,y):[document.elementFromPoint(x,y)];
-        for(var k=0;k<stack.length;k++){
-          var el=stack[k];
-          if(!el||el===document.body||el===document.documentElement) break;
-          if(el.closest&&el.closest('#kimoPop')) continue;
-          if(isContent(el)) return true;
-          break;
+    var roots=[heroEl(),document.querySelector('.price-strip'),document.querySelector('.sticky.show'),document.querySelector('.ewd-pb.show')];
+    for(var i=0;i<roots.length;i++){
+      var root=roots[i];
+      if(!root) continue;
+      var tw=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null,false),n;
+      while((n=tw.nextNode())){
+        if(!n.nodeValue||!n.nodeValue.trim()) continue;
+        var par=n.parentNode;
+        if(!par||!par.closest||par.closest('#kimoPop')) continue;
+        var cs=getComputedStyle(par);
+        if(cs.display==='none'||cs.visibility==='hidden'||Number(cs.opacity)===0) continue;
+        var rg=document.createRange();
+        rg.selectNodeContents(n);
+        var rs=rg.getClientRects();
+        for(var j=0;j<rs.length;j++){
+          var b=rs[j];
+          if(b.width<1||b.height<1) continue;
+          if(r.left<b.right-2&&r.right>b.left+2&&r.top<b.bottom-2&&r.bottom>b.top+2) return true;
         }
       }
     }
     return false;
   }
   function collide(){
-    var hit=hits(pop.getBoundingClientRect())||hits(say.getBoundingClientRect());
+    var hit=wordsHit(pop.getBoundingClientRect())||wordsHit(say.getBoundingClientRect());
     pop.style.setProperty('visibility',hit?'hidden':'visible','important');
   }
   try{collide();}catch(e){}
