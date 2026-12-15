@@ -474,3 +474,23 @@ new IntersectionObserver(function(e){document.body.classList.toggle("ewd-pastcta
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
   else run();
 })();
+
+/* the cookie strip's height, so the WhatsApp bar can sit directly above it */
+(function(){
+  function setCookieH(){
+    try{
+      var c=document.querySelector('.wd-cookie');
+      var h=c?Math.round(c.getBoundingClientRect().height):0;
+      document.documentElement.style.setProperty('--cookieH',(h>0?h:56)+'px');
+    }catch(e){}
+  }
+  setCookieH();
+  window.addEventListener('resize',setCookieH,{passive:true});
+  window.addEventListener('orientationchange',setCookieH,{passive:true});
+  document.addEventListener('DOMContentLoaded',setCookieH);
+  var n=0,t=setInterval(function(){setCookieH();if(++n>40){clearInterval(t)}},250);
+  if(window.MutationObserver){
+    try{new MutationObserver(setCookieH).observe(document.documentElement,{attributes:true,attributeFilter:['class']})}catch(e){}
+    try{new MutationObserver(setCookieH).observe(document.body,{childList:true,subtree:false})}catch(e){}
+  }
+})();

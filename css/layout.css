@@ -1965,3 +1965,25 @@ article > .wrap > .hero + h1,article > .wrap > .pg-hero + h1{margin-top:24px!imp
 article > .wrap > .lede + *{margin-top:24px!important}
 .pg-cta > * + *{margin-top:24px!important}
 .pg-cta > p.note,.pg-cta > .note{margin-top:24px!important}
+
+/* Cookie strip open: the WhatsApp bar sits directly above the strip, visible and tappable.
+   --cookieH is the strip's measured height, set by site.js. */
+html.wd-cookie-open body .sticky,
+html.wd-cookie-open body:has(.ewd-top) .sticky,
+html.wd-cookie-open body:has(.ewd-pb) .sticky,
+html.wd-cookie-open body:has(.ewd-top):has(.ewd-pb) .sticky{
+  display:flex!important;visibility:visible!important;opacity:1!important;
+  transform:none!important;pointer-events:auto!important;
+  bottom:calc(var(--cookieH,56px) + env(safe-area-inset-bottom))!important;
+  z-index:9985!important
+}
+html.wd-cookie-open body .sticky.bar-hidden,
+html.wd-cookie-open body .sticky[data-hidden]{transform:none!important;opacity:1!important}
+html.wd-cookie-open body{padding-bottom:calc(var(--cookieH,56px) + 96px)!important}
+@media (min-width:901px){
+  html.wd-cookie-open body .sticky,
+  html.wd-cookie-open body:has(.ewd-top) .sticky{
+    left:auto!important;right:18px!important;inset-inline:auto 18px!important;
+    bottom:calc(var(--cookieH,56px) + 18px)!important;width:auto!important
+  }
+}
