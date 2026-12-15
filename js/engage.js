@@ -329,6 +329,8 @@ var MORE={en:'Add your date and name (optional)',de:'Datum und Namen erg\u00e4nz
       if (a.closest && (a.closest(".sticky") || a.closest("#ewdSticky"))) continue;
       /* the guides hub top CTA is a real button, not a secondary text link */
       if (a.closest && a.closest(".guides-top-cta")) continue;
+      /* the header Book pill stays a pill on every page */
+      if (a.closest && (a.closest(".nav") || a.closest("nav"))) continue;
       a.classList.remove("btn", "btn-sm", "btn-primary", "pwa");
       a.classList.add("wa-secondary");
     }

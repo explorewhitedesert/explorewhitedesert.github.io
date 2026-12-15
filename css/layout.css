@@ -2019,3 +2019,23 @@ html body #ewdAvail #ewdGo{
 @media (max-width:760px){
   html body #ewdAvail #ewdGo{min-height:52px!important;padding:14px 20px!important}
 }
+/* The header Book pill is the same pill on every page, whatever variant the page markup carries
+   (nav-cta, btn-sm, or the secondary class some pages hardcode). Desktop only: below this the
+   header hides the pill on purpose to keep the mobile bar from overflowing. */
+@media (min-width:1024px){
+  html body nav.nav .nav-right a.btn,
+  html body nav.nav .wrap .nav-right a.btn,
+  html body nav.nav .nav-right a.btn.wa-secondary,
+  html body nav.nav .wrap .nav-right a.btn.wa-secondary,
+  html body nav.nav .nav-right a.wa-secondary{
+    box-sizing:border-box!important;
+    display:inline-flex!important;align-items:center!important;justify-content:center!important;
+    min-height:43px!important;height:43px!important;
+    padding:9.52px 15.64px!important;border-radius:999px!important;
+    font-size:13.6px!important;font-weight:700!important;line-height:1.6!important;
+    border:1px solid rgba(43,28,16,.32)!important;
+    background:transparent!important;color:#2b1c10!important;
+    text-decoration:none!important;box-shadow:none!important;transform:none!important;
+    white-space:nowrap!important
+  }
+}
