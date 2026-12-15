@@ -662,34 +662,42 @@
      the pair is never allowed to sit on either. If the photo or its bubble would touch any piece of
      hero copy at this viewport, the pair does not show at all - it is not shrunk and not moved
      somewhere else on the page. Re-measured every time place() runs, so a taller window gets it back. */
-  function heroEl(){
-    return document.querySelector('.hero.hero-home')||document.querySelector('header.hero')||document.querySelector('.hero')||document.body;
+  /* 20261215eu: the pair is a nice-to-have. The hero copy, the booking button, the price strip's own
+     sentence, the facts row, the FAQ rows and the footer are the page, so the pair is never allowed
+     to sit on any of them. Sample the photo and the bubble at a grid of points, take the topmost
+     element under each point that is not the pair itself, and if that element carries words or is a
+     link, button or picture, the pair does not show. It is not shrunk and not moved elsewhere, and a
+     viewport where it does fit brings it straight back. */
+  function isContent(el){
+    if(!el||el.nodeType!==1) return false;
+    var tag=el.tagName;
+    if(tag==='IMG'||tag==='BUTTON'||tag==='INPUT'||tag==='A'||tag==='svg'||tag==='SVG') return true;
+    for(var n=el.firstChild;n;n=n.nextSibling){
+      if(n.nodeType===3&&n.nodeValue.trim()) return true;
+    }
+    return false;
   }
-  function heroCopyBoxes(){
-    var h=heroEl(),out=[],hin=h.querySelector('.hero-in')||h;
-    [].forEach.call(hin.querySelectorAll('h1,p,a,button,.price-strip'),function(el){
-      if(el.closest('#kimoPop')) return;
-      var cs=getComputedStyle(el);
-      if(cs.display==='none'||cs.visibility==='hidden'||Number(cs.opacity)===0) return;
-      if(!el.textContent.trim()&&!el.getAttribute('aria-label')) return;
-      var b=el.getBoundingClientRect();
-      if(b.width>1&&b.height>1) out.push(b);
-    });
-    return out;
-  }
-  function collide(){
-    var boxes=heroCopyBoxes();
-    var rects=[pop.getBoundingClientRect()];
-    var s=say.getBoundingClientRect();
-    if(s.width>1&&s.height>1) rects.push(s);
-    var hit=false;
-    for(var i=0;i<rects.length&&!hit;i++){
-      var r=rects[i];
-      for(var j=0;j<boxes.length;j++){
-        var b=boxes[j];
-        if(r.left<b.right-2&&r.right>b.left+2&&r.top<b.bottom-2&&r.bottom>b.top+2){hit=true;break;}
+  function hits(r){
+    if(!r||r.width<1||r.height<1) return false;
+    var xs=[r.left+3,(r.left+r.right)/2,r.right-3], ys=[r.top+3,(r.top+r.bottom)/2,r.bottom-3];
+    for(var i=0;i<xs.length;i++){
+      for(var j=0;j<ys.length;j++){
+        var x=xs[i],y=ys[j];
+        if(x<0||y<0||x>window.innerWidth||y>window.innerHeight) continue;
+        var stack=document.elementsFromPoint?document.elementsFromPoint(x,y):[document.elementFromPoint(x,y)];
+        for(var k=0;k<stack.length;k++){
+          var el=stack[k];
+          if(!el||el===document.body||el===document.documentElement) break;
+          if(el.closest&&el.closest('#kimoPop')) continue;
+          if(isContent(el)) return true;
+          break;
+        }
       }
     }
+    return false;
+  }
+  function collide(){
+    var hit=hits(pop.getBoundingClientRect())||hits(say.getBoundingClientRect());
     pop.style.setProperty('visibility',hit?'hidden':'visible','important');
   }
   try{collide();}catch(e){}
