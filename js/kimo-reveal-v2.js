@@ -379,19 +379,7 @@
   if(document.fonts&&document.fonts.ready) document.fonts.ready.then(function(){
     if(revealed) placeChat();
   });
-  /* the bubble does not wait for a click: open it a second after load with the whole text already in place,
-     hold it five seconds, then close. Closing it keeps it away for the rest of the session. */
-  try{
-    stage.querySelector('.kimo-x').addEventListener('click',function(){ window.__ewdKimoDone=true; });
-    if(!window.__ewdKimoDone){
-      setTimeout(function(){
-        if(revealed) return;
-        autoOpen=true;
-        reveal();
-        window.__ewdKimoDone=true;
-      },1000);
-    }
-  }catch(e){}
+  /* the bubble never opens by itself: it waits for a tap on Kimo's photo or a pull on the rope. */
   stage.querySelector('.kimo-x').addEventListener('click',hide);
   document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&revealed) hide(); });
 
