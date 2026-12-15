@@ -568,6 +568,7 @@
   function covered(){
     var r=say.getBoundingClientRect();
     if(r.width<8||r.height<8) return true;
+    if(CEIL<Infinity&&r.bottom>CEIL) return true;
     var pts=[[r.left+4,r.top+4],[r.right-4,r.top+4],[r.left+4,r.bottom-4],[r.right-4,r.bottom-4],
              [(r.left+r.right)/2,(r.top+r.bottom)/2]];
     for(var i=0;i<pts.length;i++){
@@ -592,15 +593,35 @@
     }
     return false;
   }
+  /* 20261215ek: the bubble's floor is the top of the price strip or the top of the booking bar,
+     whichever is higher, less 8px. The strip is one painted band, so the bubble never dips into it
+     at all - dodging individual text fragments let it land on the price line in some cells. */
+  var CEIL=Infinity;
+  function ceiling(){
+    var lim=Infinity;
+    var strip=document.querySelector('.price-strip');
+    if(strip){
+      var sr=strip.getBoundingClientRect();
+      if(sr.height>1&&sr.bottom>0) lim=Math.min(lim,sr.top-8);
+    }
+    var bar=document.querySelector('.sticky.show')||document.querySelector('.ewd-pb.show')||document.querySelector('.sticky');
+    if(bar){
+      var bs=getComputedStyle(bar);
+      var br=bar.getBoundingClientRect();
+      if(bs.display!=='none'&&bs.visibility!=='hidden'&&bs.opacity!=='0'&&br.height>1&&br.top<window.innerHeight) lim=Math.min(lim,br.top-8);
+    }
+    return lim;
+  }
   var busy=false;
   function place(){
     if(busy) return; busy=true;
+    CEIL=ceiling();
     var modes=['above','above2','left'],ok=null;
     /* 20261215ed: scan the band above Kimo first, from his head upwards, because that is where the
        bubble reads as his; the fixed set of modes stays as the fallback. */
     var pr=pop.getBoundingClientRect();
     pop.setAttribute('data-say','up');
-    for(var off=-18;off<=96;off+=6){
+    for(var off=-18;off<=340;off+=6){
       pop.style.setProperty('--kp-up',off+'px');
       void say.offsetHeight;
       if(!covered()){ok='up';break;}

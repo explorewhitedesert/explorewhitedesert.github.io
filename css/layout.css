@@ -2635,7 +2635,7 @@ html body .price-strip p .ps-short{display:none!important}
    The script sets --kp-up from its scan; the bubble keeps its width and its tail points down at
    Kimo. ===== */
 html body #kimoPop[data-say="up"] .kp-say{
-  right:52px!important;left:auto!important;top:auto!important;
+  right:100%!important;left:auto!important;top:auto!important;
   bottom:calc(100% + var(--kp-up,8px))!important;transform:none!important;max-width:160px!important}
 html body #kimoPop[data-say="up"] .kp-say::after{
   left:auto!important;right:8px!important;top:100%!important;transform:none!important;
