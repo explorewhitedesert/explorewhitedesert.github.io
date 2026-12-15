@@ -3,7 +3,7 @@
 :root{
   --paper:#fbf7f0; --night:#0c0a08; --ink:#17130f; --soft:#5b5245;
   --sand:#efe6d6; --sand2:#f6efe3; --line:rgba(23,19,15,.13);
-  --accent:#b8501c; --accent2:#8f3d13; --wa:#198844;
+  --accent:#b8501c; --accent2:#8f3d13; --wa:#158443;
   --serif:"Fraunces",Georgia,"Times New Roman",serif;
   --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
   --pad:clamp(18px,4vw,44px);

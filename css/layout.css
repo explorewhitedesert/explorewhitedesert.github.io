@@ -498,7 +498,7 @@ html.wd-cookie-open .ewd-pb{display:none!important}
 /* LINE sits beside WhatsApp as a second, clearly secondary way to reach us. It is never the green
    primary action and never replaces the WhatsApp button. */
 .line-pill{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin:10px 0 0 10px;
-  padding:.8em 1.25em;border-radius:999px;border:2px solid #06c755;background:#fff;color:#06a244;
+  padding:.8em 1.25em;border-radius:999px;border:2px solid #06c755;background:#fff;color:#158443;
   font:800 .95rem/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;text-decoration:none;
   vertical-align:middle}
 .line-pill:hover{background:#eafaf0}
@@ -1106,7 +1106,7 @@ html[dir="rtl"] body .ewd-top>span,html[dir="rtl"] body .trustbar>span,html[lang
     box-shadow:0 14px 34px rgba(0,0,0,.10)
   }
   html body .ewd-rail .promise{
-    display:block!important;margin:0 0 10px!important;color:#5a5044!important;
+    display:block!important;margin:0 0 10px!important;color:#5b5245!important;
     font-size:12.5px!important;line-height:1.35!important;text-align:left!important
   }
   html body .ewd-rail .btn{
@@ -1279,7 +1279,7 @@ footer,footer.foot{background:#f7f1e4!important;color:#2b1c10!important;
 footer a,footer.foot a{color:#2b1c10!important}
 footer a:hover,footer.foot a:hover{color:#8a6524!important}
 footer .foot-find,footer small,footer .nap,footer address,footer .confirm,footer p,footer li,
-footer .waCta-p,footer .foot-brand span{color:#4a3a28!important}
+footer .waCta-p,footer .foot-brand span{color:#5b5245!important}
 footer .foot-brand span{color:#2b1c10!important}
 footer .foot-nav a,footer .foot-meta a,footer .footnav a,footer .footguides a,footer .social a,
 footer.foot .foot-nav a,footer.foot .foot-meta a{border-color:rgba(43,28,16,.22)!important}
@@ -1300,7 +1300,7 @@ footer .waCta a.waCta-g,footer.foot .waCta a.waCta-g{
   display:inline-block!important;padding:11px 18px!important;border-radius:999px!important;
   font-weight:600!important;text-decoration:none!important;line-height:1.1!important}
 footer .waCta a.waCta-b:hover,footer .waCta a.waCta-g:hover{text-decoration:none!important}
-footer .waCta-p{color:#4a3a28!important;text-shadow:none!important}
+footer .waCta-p{color:#5b5245!important;text-shadow:none!important}
 
 /* ===== 20261214bj: palette, surface 3 of 3, the rest of the homepage. The top strip, the camp
    section and the trips section were black bands; they are cream now with dark ink, and every
@@ -1312,9 +1312,9 @@ footer .waCta-p{color:#4a3a28!important;text-shadow:none!important}
 .camp,.trips{background:#f7f1e4!important;color:#2b1c10!important}
 .camp h2,.trips h2{color:#2b1c10!important}
 .camp .eyebrow,.trips .eyebrow{color:#8a6524!important}
-.camp-text p{color:#4a3a28!important}
+.camp-text p{color:#5b5245!important}
 .camp-cap{color:#6b5a45!important}
-.trips .lede{color:#4a3a28!important}
+.trips .lede{color:#5b5245!important}
 .camp .btn-line,.trips .btn-line{color:#2b1c10!important;border-color:rgba(43,28,16,.3)!important}
 
 /* 20261214bk: phone footer tidy-up. The page already carries the clearance for the fixed bar, so the
@@ -1350,7 +1350,7 @@ footer .waCta-p{color:#4a3a28!important;text-shadow:none!important}
   border-top:1px solid rgba(43,28,16,.12)!important;border-bottom:1px solid rgba(43,28,16,.12)!important}
 .nudge .eyebrow{color:#8a6524!important}
 .nudge h2,.nudge h3,.nudge p,.nudge .lede,.nudge label,.nudge small{color:#2b1c10!important}
-.nudge .lede{color:#4a3a28!important}
+.nudge .lede{color:#5b5245!important}
 .nudge input,.nudge select,.nudge textarea{background:#fffdf8!important;color:#2b1c10!important;
   border:1px solid rgba(43,28,16,.25)!important}
 .nudge .btn,.nudge button[type=submit]{color:#fff!important}
@@ -1364,7 +1364,7 @@ footer .waCta-p{color:#4a3a28!important;text-shadow:none!important}
    near-white rules (bare <b>, <span>, ul.trust), which the first pass missed and which left them
    invisible on the cream. Restated here, with the buttons inside the band kept white on green. */
 .nudge b,.nudge strong{color:#2b1c10!important}
-.nudge span,.nudge li,.nudge ul,.nudge ul.trust,.nudge ul.trust-book,.nudge .trust li{color:#4a3a28!important}
+.nudge span,.nudge li,.nudge ul,.nudge ul.trust,.nudge ul.trust-book,.nudge .trust li{color:#5b5245!important}
 .nudge ul.trust b,.nudge ul.trust-book b,.nudge li b{color:#2b1c10!important}
 .nudge .btn,.nudge .btn span,.nudge .btn b,.nudge button span,.nudge a.btn{color:#fff!important}
 
@@ -1504,7 +1504,7 @@ body .head-fix.scrolled .nav .brand svg,body .head-fix.scrolled .nav a:not(.btn)
 .ig-carousel .ig-q{color:#2b1c10!important;text-shadow:none!important;text-transform:none!important;
   font-family:"PlayfairHero",Georgia,serif!important;font-weight:900!important;
   font-size:clamp(22px,6.2vw,30px)!important;line-height:1.1!important;letter-spacing:-.01em!important;margin:10px 0 8px!important}
-.ig-carousel .ig-sub{color:#4a3a29!important;font-size:.94rem!important;line-height:1.45!important}
+.ig-carousel .ig-sub{color:#5b5245!important;font-size:.94rem!important;line-height:1.45!important}
 .ig-carousel .ig-book a{color:#8a6524!important;border-bottom-color:rgba(201,162,39,.55)!important}
 .ig-carousel .ig-num{position:static!important;color:#2b1c10!important;padding:6px 0 14px 18px!important;
   font:700 12px/1 var(--sans)!important;letter-spacing:.08em!important;z-index:3}
@@ -1571,7 +1571,7 @@ details.menu.lang[open]>.panel.langs{display:grid!important;position:absolute!im
 body .sticky,body .sticky.show,body .sticky.bkbar{background:#f7f1e7!important;
   box-shadow:0 -1px 0 rgba(43,28,16,.16),0 -10px 24px rgba(43,28,16,.10)!important}
 body .sticky .sticky-price{color:#2b1c10!important}
-body .sticky .pay,body .sticky .promise,body .sticky .promise-line,body .sticky .sticky-in small{color:#5a5044!important}
+body .sticky .pay,body .sticky .promise,body .sticky .promise-line,body .sticky .sticky-in small{color:#5b5245!important}
 body .sticky .btn:not(.btn-wa){color:#2b1c10!important}
 
 /* 20261214: the business name next to the logo, readable on a phone, in every language.

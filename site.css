@@ -5,13 +5,13 @@
 .ewd-panel{position:fixed;right:18px;bottom:78px;z-index:9999;background:#fff;border-radius:16px;box-shadow:0 8px 32px rgba(0,0,0,.28);padding:20px;width:min(320px,calc(100vw - 36px));display:none;font-family:inherit;color:#211c16}
 .ewd-panel.ewd-open{display:block}
 .ewd-panel h3{margin:0 0 4px;font-size:1.05rem}
-.ewd-panel p{margin:0 0 12px;font-size:.9rem;color:#5a5044}
+.ewd-panel p{margin:0 0 12px;font-size:.9rem;color:#5b5245}
 .ewd-panel label{display:block;font-size:.85rem;font-weight:700;margin:10px 0 4px}
 .ewd-panel input,.ewd-panel select{width:100%;padding:9px 10px;border:1px solid #d8cfc4;border-radius:10px;font-size:.95rem;font-family:inherit;box-sizing:border-box}
 .ewd-panel .ewd-send{display:block;width:100%;margin-top:14px;background:#1faa55;color:#fff;text-align:center;padding:12px;border-radius:999px;font-weight:800;text-decoration:none;box-sizing:border-box}
-.ewd-panel .ewd-close{position:absolute;top:10px;right:12px;background:none;border:none;font-size:1.2rem;cursor:pointer;color:#5a5044}
+.ewd-panel .ewd-close{position:absolute;top:10px;right:12px;background:none;border:none;font-size:1.2rem;cursor:pointer;color:#5b5245}
 .ewd-lang{position:fixed;left:14px;bottom:14px;z-index:9998;background:#140e08;border:1px solid #3a2f24;color:#f7f1e7;border-radius:999px;padding:8px 12px;font-size:.85rem;font-family:inherit}
-.ewd-share{margin:26px 0 0;font-size:.95rem;color:#5a5044}
+.ewd-share{margin:26px 0 0;font-size:.95rem;color:#5b5245}
 .ewd-share a{display:inline-block;margin-right:10px;color:#a8441a;text-decoration:none;font-weight:700}
 @media(max-width:720px){.ewd-wa-fab{right:14px;bottom:14px}}
 
@@ -214,7 +214,7 @@ body header.hero .hero-inner{padding-top:110px}
 .ewd-lb u.p{left:6px}.ewd-lb u.n{right:6px}
 @media(max-width:700px){.ewd-mosg{grid-template-columns:1fr 1fr;grid-template-rows:230px 140px 140px}.ewd-mosg .m0{grid-column:span 2;grid-row:auto}}
 .ewd-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.ewd-chips .chip{border:1px solid #d9c9b0;background:#fff;color:#4a3a28;border-radius:999px;padding:8px 16px;font:600 14px/1 system-ui,sans-serif;cursor:pointer}
+.ewd-chips .chip{border:1px solid #d9c9b0;background:#fff;color:#5b5245;border-radius:999px;padding:8px 16px;font:600 14px/1 system-ui,sans-serif;cursor:pointer}
 .ewd-chips .chip.on{background:#2a1e12;color:#fff;border-color:#2a1e12}
 .ewd-mosg.n1,.ewd-mosg.n2,.ewd-mosg.n3{grid-template-columns:repeat(auto-fit,minmax(200px,1fr));grid-template-rows:260px}
 .ewd-mosg.n1 .m0,.ewd-mosg.n2 .m0,.ewd-mosg.n3 .m0{grid-row:auto}
@@ -397,7 +397,7 @@ a:not(.btn):not([class*="ewd-"]):not(.wa-inline):hover{text-decoration-color:cur
   --line:rgba(23,19,15,.13) !important;
   --accent:#b8501c !important;
   --accent2:#8f3d13 !important;
-  --wa:#198844 !important;
+  --wa:#158443 !important;
   --serif:"Fraunces",Georgia,"Times New Roman",serif !important;
   --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif !important;
   --pad:clamp(18px,4vw,44px) !important;
@@ -585,7 +585,7 @@ body .sticky .btn{pointer-events:auto!important}
 .wdSheet-in{position:relative;background:#fff;color:#211c16;width:100%;max-width:460px;border-radius:16px 16px 0 0;padding:20px 18px calc(20px + env(safe-area-inset-bottom));box-shadow:0 -8px 30px rgba(0,0,0,.3)}
 .wdSheet-t{margin:0 0 12px;font-size:.95rem;line-height:1.4;padding-right:26px}
 .wdSheet-b{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:999px;background:#1faa55;color:#fff!important;font-weight:800;text-decoration:none}
-.wdSheet-x{position:absolute;top:8px;right:10px;border:0;background:none;font-size:24px;line-height:1;color:#5a5044;cursor:pointer;padding:4px 8px}
+.wdSheet-x{position:absolute;top:8px;right:10px;border:0;background:none;font-size:24px;line-height:1;color:#5b5245;cursor:pointer;padding:4px 8px}
 @media(min-width:781px){.wdSheet{align-items:center}.wdSheet-in{border-radius:16px;padding:22px 20px;max-width:400px}}
 
 /* The first-screen WhatsApp button stays a button even where the site demotes extras */
