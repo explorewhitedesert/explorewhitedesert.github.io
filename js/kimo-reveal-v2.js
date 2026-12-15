@@ -668,6 +668,12 @@
      against element boxes (a paragraph's box is the full column and says nothing about where its
      letters end). If it would cover a single word, the pair does not show at all: it is not shrunk
      and not moved elsewhere. A viewport where it does fit brings it straight back. */
+  /* 20261215ex: wordsHit measures the bubble against the hero's own words, and the hero lookup it
+     called was never defined, so every call threw before it measured anything and the placement
+     aborted mid-way. Same lookup the rest of this file already uses for the hero. */
+  function heroEl(){
+    return document.querySelector('.hero.hero-home')||document.querySelector('header.hero')||document.querySelector('.hero');
+  }
   function wordsHit(r){
     if(!r||r.width<1||r.height<1) return false;
     var roots=[heroEl(),document.querySelector('.price-strip'),document.querySelector('.sticky.show'),document.querySelector('.ewd-pb.show')];
