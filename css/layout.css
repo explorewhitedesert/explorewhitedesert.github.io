@@ -2527,3 +2527,9 @@ html body #kimoPop .kp-say::before{content:"";position:absolute;inset:0;border-r
    30, ten and a half pixels high; at 1024 it sat 3.8px low. Only the text moves, not the logo. ===== */
 @media (max-width:900px){html body nav.nav .brand span{translate:0 10.7px!important}}
 @media (min-width:901px){html body nav.nav .brand span{translate:0 -3.8px!important}}
+
+/* 20261215dn: the 10.7px nudge overshot - the ink landed 10.7px below the circles' centre instead
+   of on it, so the shift is backed out until it is calibrated properly. The wordmark is back where
+   it was, not left wrong in the other direction. */
+@media (max-width:900px){html body nav.nav .brand span{translate:0 0!important}}
+@media (min-width:901px){html body nav.nav .brand span{translate:0 0!important}}
