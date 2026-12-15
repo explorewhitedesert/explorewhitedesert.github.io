@@ -865,8 +865,8 @@ footer.foot>.wrap>address.nap,footer .wrap>address.nap,address.nap{grid-column:1
   }
   html body .wd-cookie p{
     flex:1 1 auto!important;min-width:0!important;margin:0!important;font-size:.76rem!important;
-    line-height:1.25!important;display:-webkit-box!important;-webkit-line-clamp:3!important;
-    -webkit-box-orient:vertical!important;overflow:hidden!important
+    line-height:1.25!important;display:block!important;-webkit-line-clamp:unset!important;
+    overflow:visible!important
   }
   html body .wd-cookie .wd-btns{flex:0 0 auto!important;flex-wrap:nowrap!important;margin:0!important;gap:6px!important}
   html body .wd-cookie button{min-height:40px!important;padding:8px 12px!important;font-size:.78rem!important;white-space:nowrap!important}
