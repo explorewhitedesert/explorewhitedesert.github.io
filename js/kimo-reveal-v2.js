@@ -412,6 +412,7 @@
   /* Keep the closed trigger visible without sitting on the bottom bars or hero links. */
   var popFrame=0, movingBars=new Set();
   var priceCopy=document.querySelector('.price-strip p');
+  var factCells=document.querySelectorAll('.glance li');
   function schedulePop(){
     if(popEl&&!popFrame) popFrame=requestAnimationFrame(placePop);
   }
@@ -461,6 +462,20 @@
     keepClear.forEach(function(b){
       if(b.top-8<bottom&&b.bottom+8>bottom-r.height) bottom=b.top-8;
     });
+    /* The fact row under the hero (THE TRIP / PICKUP / ...): the closed photo must never
+       sit on a cell. It lifts above the row while the row is low enough to clear it, and
+       fades out for the rest of the row's pass instead of covering the text. */
+    var away=false;
+    var facts=[];
+    Array.prototype.forEach.call(factCells,function(el){
+      var b=rect(el);
+      if(b&&across(b)&&b.bottom>0&&b.top<view) facts.push(b);
+    });
+    if(facts.length){
+      var rowTop=Math.min.apply(null,facts.map(function(b){return b.top;}));
+      if(rowTop-8>view*0.45){ bottom=Math.min(bottom,rowTop-8); } else { away=true; }
+    }
+    if(popEl.classList.contains('kp-away')!==away) popEl.classList.toggle('kp-away',away);
     popEl.style.setProperty('--kimo-pop-bottom',Math.round(view-bottom)+'px');
     if(movingBars.size) schedulePop();
   }
