@@ -1684,3 +1684,10 @@ html[dir="rtl"] .tl-stop::before{inset-inline-start:-24px}
   .nav .brand img{flex:0 0 auto}
 }
 html[dir="rtl"] .hw-lang{right:auto!important;left:76px}
+
+/* Phone header: the WhatsApp circle keeps its size, the logo inside it is smaller. */
+@media (max-width:768px){
+  .nav .nav-right .btn-wa{width:38px!important;height:38px!important;min-width:38px!important;padding:0!important;
+    display:inline-flex!important;align-items:center!important;justify-content:center!important;border-radius:50%!important}
+  .nav .nav-right .btn-wa svg,.nav .nav-right .btn-wa img{width:19px!important;height:19px!important}
+}
