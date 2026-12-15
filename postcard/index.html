@@ -197,7 +197,7 @@ function isArabic(s){return /[\u0600-\u06FF]/.test(s)}
 function gc(path){try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:path,event:true});}catch(e){}}
 
 /* language switcher */
-(function(){var l=$("langs"),html="";["en","ar","de","fr","es","it"].forEach(function(c){html+='<a href="/postcard/?lang='+c+'"'+(c===lang?' class="on"':"")+">"+c.toUpperCase()+"</a>";});l.innerHTML=html;})();
+(function(){var l=$("langs"),html="";["en","ar","de","fr","es","it"].forEach(function(c){html+='<a href="/postcard/"'+(c===lang?' class="on"':"")+">"+c.toUpperCase()+"</a>";});l.innerHTML=html;})();
 
 /* static UI labels */
 setText("ui-eyebrow",T.eyebrow);setText("ui-h1",T.h1);setText("ui-lede",T.lede);
