@@ -2731,3 +2731,10 @@ html.wd-cookie-open body:has(.ewd-top):has(.ewd-pb) .sticky{
 @media (min-width:901px){
   html body #kimoPop .kp-say{width:auto!important;max-width:220px!important}
 }
+
+/* ===== 20261215fa: correction to 20261215ez - with both left and right set, width:auto shrank the
+   bubble to the gap instead of its text (59px holding 71px). It now sizes to its content and is
+   capped at 220px, so the words stay inside the bubble and clear of the photo. ===== */
+@media (min-width:901px){
+  html body #kimoPop .kp-say{left:auto!important;width:max-content!important;max-width:220px!important}
+}
