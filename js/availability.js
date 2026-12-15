@@ -14,7 +14,7 @@
   "es": "Hola, quiero el viaje de dos días al Desierto Blanco desde El Cairo el %s.",
   "fr": "Bonjour, je voudrais la sortie de deux jours dans le Désert Blanc au départ du Caire le %s.",
   "it": "Ciao, vorrei il viaggio di due giorni nel Deserto Bianco da Il Cairo il %s.",
-  "ja": "こんにちは。%s にカイロ発の2日間ホワイトデザートツアーを希望します。",
+  "ja": "こんにちは。%sにカイロ発の2日間ホワイトデザートツアーを希望します。",
   "ko": "안녕하세요, %s에 카이로 출발 2일 화이트 데저트 투어를 예약하고 싶습니다.",
   "nl": "Hallo, ik wil graag de tweedaagse Witte Woestijn-tour vanuit Caïro op %s.",
   "pl": "Dzień dobry, chcę wycieczkę na dwa dni na Białą Pustynię z Kairu w dniu %s.",
@@ -22,9 +22,10 @@
   "ru": "Здравствуйте, хочу двухдневную поездку в Белую пустыню из Каира %s.",
   "sv": "Hej, jag vill boka tvådagarsresan till Vita öknen från Kairo den %s.",
   "tr": "Merhaba, Kahire'den 2 günlük Beyaz Çöl turunu %s tarihinde istiyorum.",
-  "zh": "你好，我想预订 %s 从开罗出发的两天白沙漠行程。"
+  "zh": "你好，我想预订%s从开罗出发的两天白沙漠行程。"
 };
     var L = (document.documentElement.lang || 'en').slice(0, 2);
+  var sep = (L === 'ja' || L === 'zh' || L === 'ko') ? '' : ' ';
   var T = {
     en:{pick:'Pick your date',hint:'Pick any date: we check it with the guide and the 4x4 and reply on WhatsApp.',free:'free to request',taken:'closed',choose:'Choose a date first',send:'Send this date on WhatsApp',prev:'Previous month',next:'Next month',err:'Could not load the calendar. Message us your date on WhatsApp instead.'},
     ar:{pick:'اختر تاريخك',hint:'اختر أي تاريخ: نراجعه مع المرشد والسيارة ونرد عليك على واتساب.',free:'متاح للطلب',taken:'مغلق',choose:'اختر تاريخًا أولًا',send:'أرسل هذا التاريخ على واتساب',prev:'الشهر السابق',next:'الشهر التالي',err:'تعذّر تحميل التقويم. أرسل لنا تاريخك على واتساب.'},
@@ -86,8 +87,8 @@
         b.type = 'button'; b.className = 'cal-day'; b.textContent = day;
         b.setAttribute('data-date', key);
         if (date < today) { b.disabled = true; b.className += ' cal-past'; }
-        else if (blocked[key]) { b.disabled = true; b.className += ' cal-taken'; b.setAttribute('aria-label', day + ' ' + t.taken); }
-        else { b.className += ' cal-free'; b.setAttribute('aria-label', day + ' ' + t.free); }
+        else if (blocked[key]) { b.disabled = true; b.className += ' cal-taken'; b.setAttribute('aria-label', day + sep + t.taken); }
+        else { b.className += ' cal-free'; b.setAttribute('aria-label', day + sep + t.free); }
         if (selected && key === iso(selected)) b.className += ' cal-sel';
         b.addEventListener('click', function () {
           selected = date;
