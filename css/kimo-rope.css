@@ -209,3 +209,13 @@ html body.home:has(#kimoPop) .ewd-pb.kimo-price-clear{
   html body.home:lang(ar) nav.nav .nav-right>.menu-m{display:none!important}
   html body.home:lang(ar) nav.nav .nav-right>.hw-lang{left:auto!important;right:auto!important}
 }
+
+/* kimoPop-safe: the closed photo sits above every bottom bar, keeps a fixed size that does not
+   wait on the script, and clears the iOS home indicator. */
+#kimoPop{
+  z-index:960!important;
+  width:62px!important;height:84px!important;
+  right:calc(12px + env(safe-area-inset-right,0px))!important;
+  bottom:calc(var(--kimo-pop-bottom,12px) + env(safe-area-inset-bottom,0px))!important;
+}
+@media (max-width:900px){#kimoPop{width:52px!important;height:68px!important}}
