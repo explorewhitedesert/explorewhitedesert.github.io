@@ -1683,4 +1683,8 @@ html[dir="rtl"] .tl-stop::before{inset-inline-start:-24px}
   .nav .brand span{display:block!important;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap!important;max-width:100%}
   .nav .brand img{flex:0 0 auto}
 }
-html[dir="rtl"] .hw-lang{right:auto!important;left:76px}
+html[dir="rtl"] .hw-lang{margin:0 0 0 6px}
+
+/* The logo and the site name sit on one axis. */
+.nav .brand{display:flex;align-items:center;gap:9px}
+.nav .brand span{line-height:1;margin-top:0}
