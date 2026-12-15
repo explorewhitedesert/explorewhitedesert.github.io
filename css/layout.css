@@ -2660,13 +2660,14 @@ html body #kimoPop[data-say="up"] .kp-say::after{
 
 /* 20261215eh: at 360 the Portuguese and Swedish promise wraps one word onto a third line. At that
    width only, the payment half stands alone and the cancellation half returns from 361px up. */
-@media (max-width:360px){
+@media (max-width:430px){
   html[lang="pt"] body.home .price-strip p .ps-cancel,
   html[lang="sv"] body.home .price-strip p .ps-cancel{display:none!important}
 }
 
 /* 20261215ei: Portuguese at 360 - "por pessoa" comes off the price so the number and currency sit
    on one line; it returns at 361px with the rest of the sentence. */
-@media (max-width:360px){
-  html[lang="pt"] body.home .price-strip p .ps-per{display:none!important}
+@media (max-width:430px){
+  html[lang="pt"] body.home .price-strip p .ps-per,
+  html[lang="sv"] body.home .price-strip p .ps-per{display:none!important}
 }
