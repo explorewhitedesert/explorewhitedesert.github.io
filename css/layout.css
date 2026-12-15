@@ -2039,3 +2039,19 @@ html body #ewdAvail #ewdGo{
     white-space:nowrap!important
   }
 }
+/* F1/F2: one footer scale. The home footer and the inner-page footer share one padding scale, one
+   link size and one line rhythm. The guides hubs' own one-line footer is left for its own step. */
+html body .foot:has(.foot-brand){padding:44px 0 56px!important}
+html body footer:has(.footcols){padding:44px 0 56px!important}
+@media (min-width:768px){
+  html body .foot:has(.foot-brand){padding:72px 0 96px!important}
+  html body footer:has(.footcols){padding:72px 0 96px!important}
+}
+html body .foot:has(.foot-brand) a,
+html body footer:has(.footcols) a{font-size:13.12px!important}
+html body .foot:has(.foot-brand) .foot-nav a,
+html body .foot:has(.foot-brand) .foot-find a,
+html body .foot:has(.foot-brand) .foot-trust a,
+html body footer:has(.footcols) .footnav a,
+html body footer:has(.footcols) .footguides a,
+html body footer:has(.footcols) .social a{line-height:32px!important;display:inline-block!important;font-size:13.12px!important}
