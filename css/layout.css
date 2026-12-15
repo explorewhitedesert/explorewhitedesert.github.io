@@ -2332,3 +2332,12 @@ footer .waCta>a.waCta-g,footer.foot .waCta>a.waCta-g,
 @media (max-width:900px){
   html body .price-strip,html body.home .price-strip{padding-bottom:34px!important}
 }
+
+/* ===== 20261215cy: 360 only. The hero gives 20px of its own bottom spacing back so the price line
+   ends above the always-on booking bar (bar top 765, price line was ending at 781), and the price
+   strip keeps its text clear of the guide avatar on the right. Nothing inside the hero shrinks and
+   390 and above are untouched. ===== */
+@media (max-width:374px){
+  html body .hero .wrap.hero-in,html body .wrap.hero-in{padding-bottom:26px!important}
+  html body .price-strip,html body.home .price-strip{padding-right:24px!important}
+}
