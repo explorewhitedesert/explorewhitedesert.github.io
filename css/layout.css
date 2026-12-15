@@ -2231,9 +2231,11 @@ html body header.subhero.photo-band .hero-inner>a[href*="wa.me/"]:has(+a.line-pi
 html body .cta ul, html body .cta ol, html body .cta li{text-align:start!important}
 html body .cta .wrap.foot, html body .cta .foot{text-align:start!important}
 
-/* script-fallback: the stacks end in generic sans-serif/serif, which every browser maps to a
-   font covering the page's script. These rules name the CJK families explicitly so a system
-   whose generic mapping is thin still finds a glyph for Hangul, Kana and Han. */
-html[lang="ko"] body{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR",system-ui,sans-serif}
-html[lang="ja"] body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP","Noto Sans CJK JP",system-ui,sans-serif}
-html[lang="zh"] body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",system-ui,sans-serif}
+/* footer-gutter: on phones the localised footers end with a CTA button and a legal line that
+   sit flush against the viewport edge while everything above them starts at the 18px gutter.
+   Both now share the page's gutter, and the legal line is left-aligned with it. */
+@media (max-width:900px){
+  html body .waCta{padding-inline:18px!important;box-sizing:border-box!important;text-align:start!important}
+  html body .waCta>a, html body .waCta>span{display:block!important;margin-inline:0!important;text-align:start!important}
+  html body .waCta+div{padding-inline:18px!important;box-sizing:border-box!important;text-align:start!important}
+}
