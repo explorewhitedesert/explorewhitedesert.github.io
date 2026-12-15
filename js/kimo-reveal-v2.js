@@ -546,6 +546,9 @@
   }
   var last=null;
   function hdr(){
+    var docH=document.documentElement.scrollHeight;
+    var nearEnd=(window.scrollY+window.innerHeight)>=(docH-420);
+    document.body.classList.toggle('foot-in',nearEnd);
     var on=window.scrollY>120;
     if(on!==last){ document.body.classList.toggle('hdr-solid',on); last=on; }
   }
