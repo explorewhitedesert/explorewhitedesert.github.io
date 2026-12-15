@@ -2127,3 +2127,13 @@ html body .guides-footer .wrap{max-width:none!important;width:100%!important;mar
   }
   html body footer .fsep,html body .foot .fsep{display:none!important}
 }
+
+/* A breadcrumb on a phone may take a second line instead of being cut at the right edge:
+   the German guides ran 479px of crumbs into a 354px box with no visible cut. */
+@media (max-width:779px){
+  html body .crumbs,html body .breadcrumb,html body .breadcrumbs{
+    flex-wrap:wrap!important;white-space:normal!important;overflow-x:visible!important;
+    row-gap:2px!important;max-width:100%!important
+  }
+  html body .crumbs>*,html body .breadcrumb>*,html body .breadcrumbs>*{white-space:nowrap!important;flex:0 0 auto!important}
+}
