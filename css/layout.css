@@ -2599,3 +2599,12 @@ html body .head-fix.scrolled nav.nav .brand span,
 html body .head-fix.scrolled nav.nav .brand span *,
 html body .head-fix.scrolled nav.nav .brand a{
   color:#17130f!important;-webkit-text-fill-color:#17130f!important;text-shadow:none!important}
+
+/* 20261215dy: the scrolled cream header's wordmark. The white came from a fill on the span, so the
+   rule sets the ink, the fill and clears any text-clip background in one go. */
+html body .head-fix.scrolled.scrolled nav.nav .brand span,
+html body .head-fix.scrolled.scrolled nav.nav .brand span *,
+html body .head-fix.scrolled.scrolled nav.nav .brand a{
+  color:#17130f!important;-webkit-text-fill-color:#17130f!important;
+  background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;
+  text-shadow:none!important}
