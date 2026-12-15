@@ -2208,6 +2208,7 @@ html body header.subhero.photo-band .hero-inner>a[href*="wa.me/"]:has(+a.line-pi
   html body .hero-in h1,
   html body .hero-in h1 .hero-h1-a,
   html body.home .hero.hero-home h1.hero-h1-a.hero-h1-a,
+  html body.home .hero.hero-home h1.hero-h1-a.hero-h1-a .h1-l1,
   html body.home .hero.hero-home h1.hero-h1-a.hero-h1-a .h1-l2{text-align:start!important}
 }
 /* nav-order: one control order at desktop, language then the book button, on every page. */
