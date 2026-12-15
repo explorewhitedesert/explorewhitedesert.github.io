@@ -662,8 +662,11 @@
      the pair is never allowed to sit on either. If the photo or its bubble would touch any piece of
      hero copy at this viewport, the pair does not show at all - it is not shrunk and not moved
      somewhere else on the page. Re-measured every time place() runs, so a taller window gets it back. */
+  function heroEl(){
+    return document.querySelector('.hero.hero-home')||document.querySelector('header.hero')||document.querySelector('.hero')||document.body;
+  }
   function heroCopyBoxes(){
-    var out=[],hin=hero.querySelector('.hero-in')||hero;
+    var h=heroEl(),out=[],hin=h.querySelector('.hero-in')||h;
     [].forEach.call(hin.querySelectorAll('h1,p,a,button,.price-strip'),function(el){
       if(el.closest('#kimoPop')) return;
       var cs=getComputedStyle(el);
@@ -689,7 +692,7 @@
     }
     pop.style.setProperty('visibility',hit?'hidden':'visible','important');
   }
-  collide();
+  try{collide();}catch(e){}
   setTimeout(place,500);
   window.addEventListener('load',function(){setTimeout(place,400);});
   window.addEventListener('resize',function(){setTimeout(place,200);});
