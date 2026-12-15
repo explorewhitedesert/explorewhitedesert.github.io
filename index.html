@@ -935,7 +935,7 @@ function show(n){
   if(num){ num.textContent=pad(i+1)+'/'+pad(slides.length); }
 }
 var timer=null, resumeT=null;
-function start(){ stop(); timer=setInterval(function(){ show(i+1); },9000); }
+function start(){ stop(); }
 function stop(){ if(timer){ clearInterval(timer); timer=null; } if(resumeT){ clearTimeout(resumeT); resumeT=null; } }
 document.getElementById('igPrev').addEventListener('click',function(){ show(i-1); });
 document.getElementById('igNext').addEventListener('click',function(){ show(i+1); });
