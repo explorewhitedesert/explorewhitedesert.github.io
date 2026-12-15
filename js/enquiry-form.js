@@ -56,17 +56,34 @@
   function bind(form, btn, names) {
     if (!form) return;
     var m = form.querySelector('.enq-msg, .hf-msg');
-    function sayMsg(text, cls) {
+    function sayMsg(text, cls, focusIt) {
       if (!m) return;
       m.className = (m.classList.contains('hf-msg') ? 'hf-msg' : 'enq-msg') + (cls ? ' ' + cls : '');
       m.textContent = text;
+      /* A screen reader has to land on the answer, not stay on a button that no longer exists. */
+      if (focusIt) {
+        m.setAttribute('tabindex', '-1');
+        try { m.focus(); } catch (err) {}
+      }
+    }
+    /* The browser's own validation is off, so mark the field that stopped the send. */
+    function flag(field, bad) {
+      var el = form.elements[field];
+      if (!el) return;
+      if (bad) { el.setAttribute('aria-invalid', 'true'); } else { el.removeAttribute('aria-invalid'); }
     }
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var name = val(form, names.name), phone = val(form, names.phone);
       var date = val(form, names.date), people = val(form, names.people);
       var honey = form.elements['_honey'] ? form.elements['_honey'].value : '';
-      if (!name || !phone) { sayMsg(T.fill, 'bad'); return; }
+      flag('name', !name); flag('phone', !phone);
+      if (!name || !phone) {
+        sayMsg(T.fill, 'bad');
+        var first = form.elements[!name ? names.name : names.phone];
+        if (first) { try { first.focus(); } catch (err) {} }
+        return;
+      }
       /* A filled honeypot or an instant submit is a bot: show the thank-you and post nothing. */
       if (honey || (Date.now() - T0) < MIN_MS) { done(); return; }
       if (btn) { btn.disabled = true; btn.textContent = T.sending; }
@@ -91,11 +108,11 @@
         body: JSON.stringify(body)
       }).then(function () { done(); }).catch(function () {
         if (btn) { btn.disabled = false; btn.textContent = T.send; }
-        sayMsg(T.err, 'bad');
+        sayMsg(T.err, 'bad', true);
       });
       function done() {
         form.classList.add('enq-sent');
-        sayMsg(T.ok, 'ok');
+        sayMsg(T.ok, 'ok', true);
         try {
           var g = window.gtag || function () { (window.dataLayer = window.dataLayer || []).push(arguments); };
           g('event', 'generate_lead', { method: 'enquiry_form_email', page: location.pathname });
