@@ -2592,3 +2592,10 @@ html body #kimoPop[data-say="none"] .kp-say{display:none!important}
 html body #kimoPop[data-say="above2"] .kp-say{right:0!important;left:auto!important;top:auto!important;
   bottom:calc(100% + 62px)!important;transform:none!important;max-width:170px!important}
 html body #kimoPop[data-say="above2"] .kp-say::after{display:none!important}
+
+/* 20261215dx: on the cream scrolled header the wordmark was still white (the colour came from a
+   fill, not just color), so it vanished against the footer. Dark ink, both properties. */
+html body .head-fix.scrolled nav.nav .brand span,
+html body .head-fix.scrolled nav.nav .brand span *,
+html body .head-fix.scrolled nav.nav .brand a{
+  color:#17130f!important;-webkit-text-fill-color:#17130f!important;text-shadow:none!important}
