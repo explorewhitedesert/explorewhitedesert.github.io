@@ -2316,3 +2316,13 @@ footer .waCta>a.waCta-g,footer.foot .waCta>a.waCta-g,
   html body nav.nav.nav.nav.nav.nav.nav .brand{flex-wrap:nowrap!important;align-items:center!important;
     white-space:nowrap!important;text-overflow:ellipsis!important}
 }
+
+/* ===== 20261215cw: a price line on screen is not a reason to hide the WhatsApp action. The
+   kimo-price-clear mask was hiding the home sticky at scroll 0; it stays for whatever else it
+   was built for, but the booking bars stay visible. The page's reserved bottom padding keeps the
+   price line clear of the bar. ===== */
+@media (max-width:900px){
+  html body.home:has(#kimoPop) .sticky.sticky.kimo-price-clear,
+  html body.home:has(#kimoPop) .ewd-pb.ewd-pb.kimo-price-clear{
+    visibility:visible!important;opacity:1!important;pointer-events:auto!important}
+}
