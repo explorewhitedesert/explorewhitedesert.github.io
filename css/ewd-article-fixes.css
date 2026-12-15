@@ -100,3 +100,35 @@
 body:has(.ewd-top) .wrap p a {
   text-decoration-color: currentColor !important;
 }
+
+/* --------------------------------------------------------------------------
+   5. SHORT VIEWPORTS: RECLAIM THE SPACE ABOVE THE HEADLINE
+   On a 640 or 700px-tall phone the sticky bar sits at vh-89 (top 551 at 640,
+   611 at 700), and after section 2 the h1 still ran under it: at 640 every
+   page was 46-77px behind the bar, at 700 six of seven were 10px behind and
+   /cheapest-way-to-see-the-white-desert was 61px behind.
+   Rather than shrink the hero further or hide the booking bar, this block
+   takes the slack that only exists on a short screen: the 56px article
+   padding-top, the 26px breadcrumb margin, the 24px margins around the hero
+   and above the h1, and the hero cap from 240 to 190.
+   Measured with it applied, hero cap already in place:
+     360x640  bar top 551  cheapest-way h1 391-528 (clear 23px), the other
+              pages h1 374-477 (clear 74px)
+     360x700  bar top 611  cheapest-way clear 83px, the others 134px
+   No horizontal overflow. Nothing above 740px changes, so the pages as seen
+   on a 800px phone or on desktop are untouched.
+   -------------------------------------------------------------------------- */
+@media (max-height: 740px) {
+  html:root body:has(.ewd-top) > article { padding-top: 12px !important; }
+  html:root body:has(.ewd-top) > article .crumbs { margin-top: 8px !important; }
+  html:root body:has(.ewd-top) > article .wrap > .hero {
+    margin-top: 8px !important;
+    margin-bottom: 8px !important;
+    max-height: 190px !important;
+  }
+  html:root body:has(.ewd-top) > article .wrap > .hero > img {
+    height: 190px !important;
+    max-height: 190px !important;
+  }
+  html:root body:has(.ewd-top) > article .wrap > h1 { margin-top: 8px !important; }
+}
