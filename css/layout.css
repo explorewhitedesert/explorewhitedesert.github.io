@@ -2788,3 +2788,12 @@ html.wd-cookie-open body{padding-bottom:calc(var(--cookieH,56px) + 96px)!importa
 /* ===== 20261215fj: the chips' radius lost to site.css's `body .trustbar span` - same specificity war
    as the bubble. Matched at the same weight, at the end of the cascade. ===== */
 body .trustbar .wrap > span{border-radius:14px!important;padding:10px 14px!important}
+
+/* ===== 20261215fl: on a short phone screen the price strip landed under the cookie strip at first
+   paint - hero ended at 605, strip began at 626, the strip's own text at 626-657 and the cookie
+   strip covered from 638. The hero carries 72px of empty space under its last line (content ends
+   at 533), so on short screens that space and the gap under it are trimmed and the price moves up. */
+@media (max-width:600px) and (max-height:760px){
+  html body.home .hero.hero-home{padding-bottom:6px!important}
+  html body.home .price-strip{margin-top:0!important}
+}
