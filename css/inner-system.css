@@ -182,3 +182,24 @@ header.subhero:not(.photo-band)>div.gal-grid img{
   position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;
 }
 header.subhero:not(.photo-band)>.hero-inner{position:relative!important;z-index:2!important;width:100%!important}
+
+/* enq-field-geometry: every booking field the same box, and a date field that says what it is.
+   Native date inputs ignore placeholder, so the hint sits above the control and hides once set. */
+#waBook input, #waBook select, .enq-form input, .enq-form select, .askForm input, form.enq-form input{
+  width:100%!important;height:52px!important;box-sizing:border-box!important;
+  padding:12px 14px!important;border-radius:10px!important;border:1px solid rgba(43,28,16,.25)!important;
+  background:#fffdf9!important;font:inherit!important;min-width:0!important;appearance:textfield!important;
+  -webkit-appearance:none!important;margin-top:6px!important;display:block!important;
+}
+#waBook input[type=date], .enq-form input[type=date]{color:#2b1c10!important}
+#waBook input[type=date]:invalid, .enq-form input[type=date]:invalid{color:transparent!important}
+#waBook label:has(input[type=date]), .enq-form label:has(input[type=date]){position:relative!important}
+#waBook label:has(input[type=date])::after, .enq-form label:has(input[type=date])::after{
+  content:"Choose your date";position:absolute;left:15px;bottom:16px;font-size:1rem;color:#8a7c6b;
+  pointer-events:none;
+}
+#waBook label:has(input[type=date]:valid)::after, .enq-form label:has(input[type=date]:valid)::after{content:""}
+#waBook button[type=submit]{
+  background:#158443!important;border:0!important;color:#fff!important;border-radius:999px!important;
+  min-height:52px!important;font-weight:700!important;
+}
