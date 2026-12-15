@@ -2551,3 +2551,6 @@ html body #kimoPop .kp-say::before{content:"";position:absolute;inset:0;border-r
 @media (max-width:900px){
   html[dir="rtl"] body nav.nav .brand span{translate:0 13.35px!important}
 }
+
+/* 20261215dr: final half-pixel so the English ink sits exactly on the badge centre, matching Arabic. */
+@media (max-width:900px){html body nav.nav .brand span{translate:0 8.85px!important}}
