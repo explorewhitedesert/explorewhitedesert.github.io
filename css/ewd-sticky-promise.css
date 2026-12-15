@@ -1,0 +1,72 @@
+/* Phone widths (<=900px): three fixes. Load after layout.css and kimo-rope.css.
+
+   1. Sticky bar promise. layout.css hides it
+      ("html body .sticky .promise, html body .sticky .promise-line{display:none!important}").
+      This file loads after layout.css, so the promise shows again; the bar wraps and the
+      promise takes its own full-width line above the booking button.
+      Measured at 360: German tour page 2 lines, bar 67px -> 107px; Arabic tour page 1 line, 90px.
+
+   2. Sticky bar label. layout.css clamps it to two lines with overflow:hidden and
+      text-overflow:clip at 480px and below, so a slightly wider phone font slices the last
+      word instead of wrapping ("...CAMPING" cut through the middle). Three lines gives it room.
+
+   3. LINE pill. layout.css pins it to a 48x44 circle with "padding:0 8px" at specificity
+      (0,6,5), so the word has no room and spills out of the ring under some phone fonts.
+      Same selector plus one class, and the word sets the width. */
+@media (max-width:900px){
+  html body .sticky:has(> p.promise){
+    flex-wrap:wrap!important;
+    row-gap:6px!important;
+  }
+  html body .sticky p.promise.promise{
+    display:block!important;
+    flex:1 1 100%!important;
+    font-size:12.5px!important;
+    line-height:1.35!important;
+    margin:0!important;
+    color:#2b1c10!important;
+  }
+  html body:has(.sticky .price-zone){
+    padding-bottom:calc(112px + env(safe-area-inset-bottom))!important;
+  }
+  html body .sticky .price-zone b,
+  html body .sticky .price-zone .sticky-price{
+    -webkit-line-clamp:3!important;
+  }
+}
+html body header.subhero.photo-band .hero-inner:has(> a.line-pill) > :is(a.line-pill, a.kakao-pill, a[href*="wa.me/"]:has(+ a.line-pill)).line-pill{
+  width:auto!important;
+  min-width:44px!important;
+  padding:0 12px!important;
+  box-sizing:border-box!important;
+  white-space:nowrap!important;
+}
+
+/* 4. Tour page hero: cut the paragraph that repeats the payment promise
+      ("Die Tour wird pro Person berechnet ... Sie zahlen nach der Reise.").
+      It is the paragraph that sits directly after the KakaoTalk button inside
+      .hero-inner, which is the same slot in every language. The payment promise
+      stays in the cream block above the h1 and in the price line. */
+html body header.subhero.photo-band .hero-inner > a.kakao-pill + p{
+  display:none!important;
+}
+
+/* 5. Solo link inside the hero (the guide link that reads like an orange
+      heading above the booking buttons). Keep it where it is, make it look
+      like a link: underline, one size down, a little tap room. */
+html body header.subhero.photo-band .hero-inner > p:has(> a:only-child):has(+ a.wa-secondary) > a{
+  font-size:0.92em!important;
+  font-weight:600!important;
+  text-decoration:underline!important;
+  text-decoration-thickness:1px!important;
+  text-underline-offset:3px!important;
+  display:inline-block!important;
+  padding:2px 0!important;
+}
+
+/* 6. Video poster: the element already carries
+      poster="/vid/mushroom-rock-reveal-poster.webp"; this paints the same still
+      behind it so there is no black rectangle in the moment before it decodes. */
+html body video[preload="none"]{
+  background:#1b120a url("/vid/mushroom-rock-reveal-poster.webp") center center/cover no-repeat!important;
+}
