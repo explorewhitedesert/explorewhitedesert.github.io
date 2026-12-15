@@ -196,6 +196,11 @@
     if (document.getElementById("ewdAvail")) return;
     var t2 = T2[L] || T2.en;
     var ph = PH[L] || PH.en;
+    /* A market page can name its own country code, so a Mexican reader is not shown the
+       Spanish default +34 and a Brazilian one the Portuguese default +351. Pages that set
+       nothing behave exactly as before. */
+    var phOv = document.body.getAttribute("data-wa-prefix");
+    if (phOv) ph = {l: ph.l, v: phOv + " ", e: ph.e, r: ph.r};
     var anchor = document.querySelector('[data-offer="price"]');
     if (!anchor || !anchor.parentNode) return;
     var box = document.createElement("div");
