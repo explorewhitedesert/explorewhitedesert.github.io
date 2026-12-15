@@ -21,3 +21,22 @@
     else if (h.indexOf("tel:") === 0) send("call");
   }, true);
 })();
+
+/* hero button gate, for the pages that do not load engage.js (the homepages).
+   While the hero's own button is on screen the sticky bar stays out of the way, so the
+   same call to action is never offered twice at once (Kareem, 16 Dec). The rule is
+   injected here so the gate works without depending on a stylesheet the page may not load. */
+(function(){try{
+  if(document.getElementById('ewd-gate-css'))return;
+  var st=document.createElement('style'); st.id='ewd-gate-css';
+  st.textContent='html.hero-cta-onscreen body .sticky:not(.sticky-cover){visibility:hidden!important;opacity:0!important;pointer-events:none!important}';
+  document.head.appendChild(st);
+  var cta=document.querySelector('header.hero a.hero-cta,header.subhero a.hero-cta,div.hero a.hero-cta,header.hero a.bkbtn,header.subhero a.bkbtn,div.hero a.bkbtn,header.hero a.btn-wa,header.subhero a.btn-wa,div.hero a.btn-wa');
+  if(!cta) return;
+  var root=document.documentElement;
+  function set(on){ if(on) root.classList.add('hero-cta-onscreen'); else root.classList.remove('hero-cta-onscreen'); }
+  set(true);
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){ for(var i=0;i<es.length;i++) set(es[i].isIntersecting); },{rootMargin:'0px 0px -10% 0px'}).observe(cta);
+  }
+}catch(e){}})();
