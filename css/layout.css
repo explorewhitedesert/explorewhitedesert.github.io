@@ -2356,3 +2356,26 @@ footer .waCta>a.waCta-g,footer.foot .waCta>a.waCta-g,
 @media (max-width:374px){
   html body .hero .wrap.hero-in,html body .wrap.hero-in{padding-top:68px!important;padding-bottom:0!important}
 }
+
+/* ===== 20261215db: the guide photo gets its speech bubble back. The bubble was clipped to 1px
+   and aria-hidden; it is a visible invitation again, part of the same button (pointer-events:none,
+   so still one focus stop), in the site's own language on each home page. At 360 it sits above the
+   photo because beside it there is no room without covering the price copy; from 375 it sits to
+   the left of the photo. Above the booking bar in stacking order, and it does not animate when
+   the visitor asks for reduced motion. ===== */
+#kimoPop .kp-say{
+  position:absolute;right:calc(100% + 8px);top:50%;transform:translateY(-50%);
+  width:max-content;max-width:140px;padding:7px 10px;border-radius:12px;
+  background:#f7f1e4;color:#2b1c10;font:600 12px/1.25 system-ui,-apple-system,"Segoe UI",sans-serif;
+  text-align:start;box-shadow:0 4px 14px rgba(0,0,0,.22);pointer-events:none;
+  white-space:normal;overflow:visible;clip-path:none;width:auto;height:auto;
+  border:1px solid rgba(43,28,16,.14)}
+#kimoPop .kp-say::after{content:"";position:absolute;left:100%;top:50%;transform:translateY(-50%);
+  border:6px solid transparent;border-left-color:#f7f1e4}
+@media (max-width:374px){
+  #kimoPop .kp-say{right:0;top:auto;bottom:calc(100% + 8px);transform:none;max-width:150px}
+  #kimoPop .kp-say::after{left:auto;right:14px;top:100%;transform:none;
+    border:6px solid transparent;border-top-color:#f7f1e4;border-left-color:transparent}
+}
+@media (max-width:900px){#kimoPop{z-index:9995!important}}
+@media (prefers-reduced-motion:reduce){#kimoPop,#kimoPop .kp-say{transition:none!important;animation:none!important}}
