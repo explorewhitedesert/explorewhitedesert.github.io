@@ -2391,3 +2391,14 @@ html body nav.nav .brand span,html body nav.nav .wrap .brand span{line-height:1!
   html body #kimoPop .kp-say::after{left:100%!important;right:auto!important;top:50%!important;
     transform:translateY(-50%)!important;border-top-color:transparent!important;border-left-color:#f7f1e4!important}
 }
+
+/* ===== 20261215de: the closing CTA band was dark ink on a near-black panel, 1.09:1, thirty-one
+   elements unreadable on the money pages. Light ink on the band, and the WhatsApp button keeps its
+   green with white type (5.0:1). ===== */
+html body .cta-band{color:#f6efe6!important}
+html body .cta-band h1,html body .cta-band h2,html body .cta-band h3,html body .cta-band p,
+html body .cta-band li,html body .cta-band strong,html body .cta-band small{color:#f6efe6!important}
+html body .cta-band a:not(.wa-secondary){color:#ffd9a0!important}
+html body .cta-band a.wa-secondary,html body .cta-band .wa-secondary{
+  background:#158443!important;border-color:#158443!important;color:#fff!important}
+html body .cta-band a.wa-secondary:hover{background:#12703a!important;border-color:#12703a!important}
