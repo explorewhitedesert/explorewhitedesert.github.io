@@ -400,3 +400,17 @@ document.addEventListener('toggle',function(){setTimeout(chk,120);},true);})();
 
 /* EWD real-visit counter loader: the counter itself is served from the worker so it can change without a site commit. */
 (function(){try{if(document.getElementById('ewd-vc'))return;var s=document.createElement('script');s.id='ewd-vc';s.defer=true;s.src='https://ewd-visits.touroperator256.workers.dev/c.js';document.head.appendChild(s);}catch(e){}})();
+
+/* hero button gate: while the hero's own button is on screen the sticky bar stays out of the way,
+   so the same call to action is never offered twice at once (Kareem, 16 Dec) */
+(function(){try{
+  var sticky=document.querySelector('.sticky'); if(!sticky) return;
+  var cta=document.querySelector('header.hero a.hero-cta,header.subhero a.hero-cta,div.hero a.hero-cta,header.hero a.bkbtn,header.subhero a.bkbtn,div.hero a.bkbtn');
+  if(!cta) return;
+  var root=document.documentElement;
+  function set(on){ if(on) root.classList.add('hero-cta-onscreen'); else root.classList.remove('hero-cta-onscreen'); }
+  set(true);
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){ for(var i=0;i<es.length;i++) set(es[i].isIntersecting); },{rootMargin:'0px 0px -10% 0px'}).observe(cta);
+  } else { set(false); }
+}catch(e){}})();

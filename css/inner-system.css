@@ -214,3 +214,32 @@ header.subhero:not(.photo-band)>.hero-inner{position:relative!important;z-index:
 @media (max-width:640px){
   #askForm.enq-form, form#askForm{grid-template-columns:1fr!important}
 }
+
+/* A .photo-band subhero already sizes itself from its own photo grid plus the copy beneath.
+   The page-level .subhero{min-height:64svh} rule then keeps the header taller than its
+   content, which leaves a dead block under the copy (worst on phones where the grid is
+   capped). Let the band size to its content instead. */
+header.subhero.photo-band{min-height:0}
+
+/* Hero CTA: the booking link on a dark photo must read as a button, not as underlined text.
+   One rule for every money page; pages opt in with class="hero-cta" on the anchor. */
+header.hero .hero-inner a.hero-cta,
+header.subhero .hero-inner a.hero-cta,
+div.hero a.hero-cta,
+div.hero .hero-inner a.hero-cta,
+article a.hero-cta{
+  display:inline-block!important;background:#158443!important;color:#fff!important;
+  text-decoration:none!important;font-weight:800!important;padding:13px 26px!important;
+  border-radius:999px!important;line-height:1.2!important;box-shadow:0 8px 22px rgba(0,0,0,.26)}
+header.hero .hero-inner a.hero-cta svg,
+header.subhero .hero-inner a.hero-cta svg,
+div.hero a.hero-cta svg,
+article a.hero-cta svg{width:18px!important;height:18px!important;vertical-align:-3px;margin-right:8px}
+
+/* the from-price sits on the photograph on ten pages; a scrim keeps the figure readable over pale sand */
+header.hero:has(img) .price-from,header.subhero:has(img) .price-from{display:inline-block;background:rgba(18,12,6,.62);padding:12px 16px;border-radius:14px;color:#fff!important;-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+header.hero:has(img) .price-from span,header.subhero:has(img) .price-from span{color:#f2e9db!important}
+
+/* where the hero carries its own button, the sticky bar waits until that button has scrolled away */
+html.hero-cta-onscreen body .sticky:not(.sticky-cover){visibility:hidden!important;opacity:0!important;pointer-events:none!important}
+body .sticky{transition:opacity .18s ease}
