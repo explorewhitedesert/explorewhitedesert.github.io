@@ -619,9 +619,21 @@
     var modes=['above','above2','left'],ok=null;
     /* 20261215ed: scan the band above Kimo first, from his head upwards, because that is where the
        bubble reads as his; the fixed set of modes stays as the fallback. */
+    /* 20261215en: the photo and its bubble are one unit. The photo is lifted until its own bottom
+       edge sits on the floor, so the pair stays clear of the price strip and the facts row beneath
+       it, and the bubble rides beside the photo rather than floating up the hero on its own. */
+    var pr0=pop.getBoundingClientRect();
+    if(CEIL<Infinity&&pr0.bottom>CEIL){
+      /* set bottom itself, inline and important, because another script owns the variable this
+         used to ride on and would put the photo back over the strip */
+      pop.style.setProperty('bottom',Math.round(window.innerHeight-CEIL)+'px','important');
+    }
     var pr=pop.getBoundingClientRect();
-    pop.setAttribute('data-say','up');
-    for(var off=-18;off<=340;off+=6){
+    pop.setAttribute('data-say','left');
+    void say.offsetHeight;
+    if(!covered()){ok='left';}
+    if(!ok) pop.setAttribute('data-say','up');
+    for(var off=-18;off<=340&&!ok;off+=6){
       pop.style.setProperty('--kp-up',off+'px');
       void say.offsetHeight;
       if(!covered()){ok='up';break;}
