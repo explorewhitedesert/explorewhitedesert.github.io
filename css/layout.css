@@ -2554,3 +2554,13 @@ html body #kimoPop .kp-say::before{content:"";position:absolute;inset:0;border-r
 
 /* 20261215dr: final half-pixel so the English ink sits exactly on the badge centre, matching Arabic. */
 @media (max-width:900px){html body nav.nav .brand span{translate:0 8.85px!important}}
+
+/* ===== 20261215ds: the bubble steps aside when the footer is in view - it is fixed to the viewport
+   and would otherwise cover a link - and the sticky header takes a solid background once the page
+   is scrolled, so the wordmark and the circles stay readable over the light footer. ===== */
+body.foot-in #kimoPop .kp-say{opacity:0!important;pointer-events:none!important}
+body.hdr-solid nav.nav{background:#17130f!important;box-shadow:0 2px 12px rgba(0,0,0,.28)!important}
+body.hdr-solid nav.nav .brand span,body.hdr-solid nav.nav .brand a{color:#f6efe6!important}
+@media (prefers-reduced-motion:no-preference){
+  nav.nav{transition:background-color .18s ease,box-shadow .18s ease}
+}

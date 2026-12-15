@@ -532,3 +532,24 @@
   window.addEventListener('pageshow',sync);
   sync();
 })();
+
+/* 20261215ds: the fixed bubble and the sticky header both have to cope with the light footer. When
+   the footer comes into view the bubble steps aside (it would otherwise sit over a link a visitor
+   might tap), and the header takes a solid background once the page is scrolled past the hero, so
+   the wordmark and the circles stay readable over cream sections. */
+(function(){
+  var foot=document.querySelector('footer')||document.querySelector('.foot');
+  if(foot&&'IntersectionObserver' in window){
+    new IntersectionObserver(function(es){
+      es.forEach(function(e){ document.body.classList.toggle('foot-in', e.isIntersecting); });
+    },{rootMargin:'0px 0px -40px 0px',threshold:0}).observe(foot);
+  }
+  var last=null;
+  function hdr(){
+    var on=window.scrollY>120;
+    if(on!==last){ document.body.classList.toggle('hdr-solid',on); last=on; }
+  }
+  window.addEventListener('scroll',hdr,{passive:true});
+  window.addEventListener('resize',hdr);
+  hdr();
+})();
