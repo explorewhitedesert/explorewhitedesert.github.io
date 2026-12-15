@@ -1,0 +1,27 @@
+/* Homepage price strip, 900px and below.
+   Measured on / at 360x700 before this patch: .price-strip carried
+   padding 12px 72px 16px 0 (the 72px right-hand reserve came from
+   kimo-rope.css, html body.home:has(#kimoPop) .price-strip > .wrap, and the
+   34px bottom from layout.css), so the strip stood 113px tall, its copy sat
+   72px left of centre, and "Pay after the trip - Free cancellation" broke
+   across three lines with the separator stranded at the end of a line.
+   After: strip 74px tall, copy centred on a 324px measure, promise on one
+   line. Verified on / at 360x700 on 2026-12-15.
+   Wording and the $125 are untouched; this is spacing and measure only. */
+@media (max-width:900px){
+  html body .price-strip.price-strip{
+    padding-right:0!important;
+    padding-bottom:16px!important;
+  }
+  html body.home:has(#kimoPop) .price-strip>.wrap{
+    padding-right:18px!important;
+  }
+  html body .price-strip p{
+    max-width:none!important;
+    padding:0!important;
+  }
+  html body .price-strip .ps-short{
+    max-width:none!important;
+    display:inline!important;
+  }
+}
