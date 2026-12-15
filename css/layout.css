@@ -2664,3 +2664,9 @@ html body #kimoPop[data-say="up"] .kp-say::after{
   html[lang="pt"] body.home .price-strip p .ps-cancel,
   html[lang="sv"] body.home .price-strip p .ps-cancel{display:none!important}
 }
+
+/* 20261215ei: Portuguese at 360 - "por pessoa" comes off the price so the number and currency sit
+   on one line; it returns at 361px with the rest of the sentence. */
+@media (max-width:360px){
+  html[lang="pt"] body.home .price-strip p .ps-per{display:none!important}
+}
