@@ -1,0 +1,21 @@
+/* /de/nacht-ist-kaelter/ is the one article page whose hero is
+   header.subhero.photo-band with no .wrap inside it, so at 360 the eyebrow,
+   the h1 and the standfirst run flush to both screen edges (measured l=0 r=360)
+   while every other article page sits at l=18 r=342. Inset the band's copy and
+   let the photo stay full-bleed.
+   Guarded with :not(:has(.wrap)) so bands that already have their own wrap are
+   untouched; if :has() is unsupported the rule drops out and nothing changes.
+   Verified live 2026-12-15 at 360x700: h1 l=18 r=342, photo l=0 r=360. */
+@media (max-width:599px){
+  .subhero.photo-band:not(:has(.wrap)){
+    padding-left:18px!important;
+    padding-right:18px!important;
+  }
+  .subhero.photo-band:not(:has(.wrap))>img,
+  .subhero.photo-band:not(:has(.wrap))>picture{
+    width:calc(100% + 36px)!important;
+    max-width:none!important;
+    margin-left:-18px!important;
+    margin-right:-18px!important;
+  }
+}

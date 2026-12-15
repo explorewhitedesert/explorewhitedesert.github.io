@@ -1,0 +1,22 @@
+/* Kimo floating prompt (#kimoPop) - two fixes.
+   Load after layout.css / inner-system.css / kimo-rope.css.
+
+   Note for whoever edits this: #kimoPop carries inline !important on
+   visibility, bottom and (via the widget's own rules) transform/opacity, so a
+   CSS fade cannot win against it. display is uncontested, which is why the
+   hide hook uses display:none. Verified on the live site 2026-12-15. */
+
+/* 1. RTL: the widget is pinned to the right edge, which mirrors wrong on Arabic.
+   Move the button to the reading-side edge and put its speech pill back on the
+   inner side of it (the pill is anchored right:62px inside the 52px button, so
+   without the translate it lands off-screen at x=-124).
+   Verified /ar/ 360x700: button x12-64, pill x76-202. */
+[dir=rtl] #kimoPop{right:auto!important;left:calc(12px + env(safe-area-inset-left,0px))!important}
+[dir=rtl] #kimoPop .kp-say{translate:calc(100% + 74px) 0!important}
+
+/* 2. Hide hook for the scroll behaviour. The build lane toggles
+   .kimo-pop-hidden on <html> while the hero CTA is still on screen, so the
+   floating entry point appears only after the hero's own WhatsApp button has
+   scrolled away. No .hero-cta on the page = never add the class.
+   Verified: display grid -> none, box collapses to 0x0. */
+html.kimo-pop-hidden #kimoPop{display:none!important}
