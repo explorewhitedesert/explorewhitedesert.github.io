@@ -2137,3 +2137,40 @@ html body .guides-footer .wrap{max-width:none!important;width:100%!important;mar
   }
   html body .crumbs>*,html body .breadcrumb>*,html body .breadcrumbs>*{white-space:nowrap!important;flex:0 0 auto!important}
 }
+
+/* The trip hero uses a dark backing. Keep its muted copy readable, including
+   older pages that put paper-coloured ink directly on the paragraph or span. */
+html body header.subhero.photo-band .hero-inner :is(p,span)[style*="#5b5245"],
+html body header.subhero.photo-band .hero-inner :is(p,span)[style*="#5a5044"],
+html body header.subhero.photo-band .hero-inner :is(.muted,.text-muted),
+html body header.hero .hero-inner :is(p,span)[style*="#5b5245"]{
+  color:#d5c9bb!important;-webkit-text-fill-color:#d5c9bb!important;
+}
+/* LINE's white pill keeps the brand border and uses the same readable green
+   label even inside a hero whose generic link rule makes every link white. */
+html body a.line-pill:not(footer *),
+html body header.subhero.photo-band .hero-inner a.line-pill{
+  color:#158443!important;-webkit-text-fill-color:#158443!important;text-decoration:none!important;
+}
+/* Keep the yellow contact pill’s intended ink even inside the dark hero. */
+html body header.subhero.photo-band .hero-inner a.kakao-pill{
+  color:#17130f!important;-webkit-text-fill-color:#17130f!important;text-decoration:none!important;
+}
+/* The WhatsApp link immediately before LINE is an action, not prose. This
+   matches the link even when the page conversion code changes its class. */
+html body header.subhero.photo-band .hero-inner>a[href*="wa.me/"]:has(+a.line-pill){
+  display:inline-flex!important;justify-content:center!important;align-items:center!important;gap:6px!important;
+  box-sizing:border-box!important;min-height:44px!important;max-width:100%!important;padding:0 12px!important;
+  background:#158443!important;border:1px solid #158443!important;border-radius:999px!important;
+  color:#fff!important;-webkit-text-fill-color:#fff!important;text-decoration:none!important;
+  font-weight:800!important;font-size:.92rem!important;line-height:1.15!important;vertical-align:middle!important;
+}
+html body header.subhero.photo-band .hero-inner>a[href*="wa.me/"]:has(+a.line-pill)>svg{width:16px!important;height:16px!important;flex:0 0 16px!important}
+@media (max-width:900px){
+  html body header.subhero.photo-band .hero-inner:has(>a.line-pill)>:is(a.line-pill,a.kakao-pill,a[href*="wa.me/"]:has(+a.line-pill)){
+    margin:6px 2px 0!important;min-height:44px!important;box-sizing:border-box!important;padding:0 8px!important;
+    font-size:.84rem!important;vertical-align:middle!important;
+  }
+  html body section.ewd-wide:has(>img:only-child){padding-block:16px!important}
+  html body section.ewd-wide:has(>img:only-child)+section{padding-top:16px!important}
+}
