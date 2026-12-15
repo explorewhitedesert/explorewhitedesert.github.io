@@ -2724,3 +2724,10 @@ html.wd-cookie-open body:has(.ewd-pb) .sticky,
 html.wd-cookie-open body:has(.ewd-top):has(.ewd-pb) .sticky{
   bottom:calc(var(--cookieH,56px) + 12px + env(safe-area-inset-bottom))!important
 }
+
+/* ===== 20261215ez: at desktop widths the guide bubble was pinned to 150px while its own text needed
+   162px, so the last words spilled out of the bubble and under the photo - "Ask me about t" with the
+   rest hidden. The bubble now sizes to its text up to 220px, so the words stay inside it. ===== */
+@media (min-width:901px){
+  html body #kimoPop .kp-say{width:auto!important;max-width:220px!important}
+}
