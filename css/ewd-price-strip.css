@@ -1,17 +1,20 @@
-/* Homepage price strip, 900px and below.
-   Measured on / at 360x700 before this patch: .price-strip carried
-   padding 12px 72px 16px 0 (the 72px right-hand reserve came from
-   kimo-rope.css, html body.home:has(#kimoPop) .price-strip > .wrap, and the
-   34px bottom from layout.css), so the strip stood 113px tall, its copy sat
-   72px left of centre, and "Pay after the trip - Free cancellation" broke
-   across three lines with the separator stranded at the end of a line.
-   After: strip 74px tall, copy centred on a 324px measure, promise on one
-   line. Verified on / at 360x700 on 2026-12-15.
-   Wording and the $125 are untouched; this is spacing and measure only. */
+/* Price strip on every page that carries one, 900px and below.
+   Same container everywhere: .price-strip > .wrap > p, with the 72px right
+   reserve and the 34px bottom padding both coming from layout.css
+   (html body .price-strip). On the homepage kimo-rope.css adds a second 72px
+   reserve on .price-strip > .wrap, so that selector is repeated below at the
+   same specificity to win on source order.
+   Measured at 360x700, before -> after:
+     /                     113px -> 74px, copy centred on 324px, promise on one line
+     /de/weisse-wueste-safari-2-tage/  first strip 230px -> 156px, second 174px -> 128px
+   Wording and prices are untouched; spacing and measure only. */
 @media (max-width:900px){
   html body .price-strip.price-strip{
     padding-right:0!important;
     padding-bottom:16px!important;
+  }
+  html body .price-strip>.wrap{
+    padding-right:18px!important;
   }
   html body.home:has(#kimoPop) .price-strip>.wrap{
     padding-right:18px!important;
