@@ -1725,3 +1725,15 @@ html[dir="rtl"] .hw-lang{right:auto!important;left:76px}
   html body nav.nav .wrap .brand{max-width:calc(100vw - 300px)!important;overflow:hidden!important}
   html body nav.nav .wrap .brand span{overflow:hidden!important;text-overflow:ellipsis!important;white-space:nowrap!important;display:block!important}
 }
+
+/* Phone header, two rows: logo + full name + language + menu on top, WhatsApp underneath. */
+@media (max-width:430px){
+  html body nav.nav .wrap{flex-wrap:wrap!important;align-items:center!important;row-gap:8px!important}
+  html body nav.nav .nav-right{display:contents!important}
+  html body nav.nav .wrap .brand{flex:0 0 auto!important;max-width:none!important;overflow:visible!important;white-space:nowrap!important}
+  html body nav.nav .wrap .brand span{white-space:nowrap!important;overflow:visible!important;text-overflow:clip!important;font-size:15px!important}
+  html body nav.nav .wrap .hw-lang{order:2!important;margin-inline-start:auto!important;margin-inline-end:56px!important}
+  html body nav.nav .wrap .nav-cta.nav-cta{order:9!important;flex:0 0 100%!important;width:100%!important;
+    height:40px!important;justify-content:center!important;font-size:13px!important}
+  html body nav.nav .wrap .nav-cta.nav-cta svg,html body nav.nav .wrap .nav-cta.nav-cta img{width:14px!important;height:14px!important}
+}
