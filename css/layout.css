@@ -2440,3 +2440,19 @@ html body #kimoPop .kp-say{animation:kimoBubbleNudge 7s ease-in-out infinite}
 /* 20261215dh: in Arabic at 360 the bubble sits a clear band above the photo, so a tail would point
    at nothing. No tail there; the bubble reads as a floating invitation, not a mis-aimed pointer. */
 @media (max-width:374px){html[dir="rtl"] #kimoPop .kp-say::after{display:none!important}}
+
+/* ===== 20261215di: the bubble's sentence types itself out once. The full text is in the DOM from
+   the first frame, so the box keeps its final size and nothing reflows while it types; the reveal
+   is a clip-path stepped at one step per character, so the width never changes and the clearances
+   measured earlier hold throughout. Each page carries its own --kp-dur and --kp-steps, computed
+   from its own sentence length, which keeps the speed at about 60ms a character in all 17
+   languages. One pass, no loop, no caret. The button's aria-label is the complete sentence from
+   the first frame, and reduced motion shows the whole sentence at once. ===== */
+html body #kimoPop .kp-say .kp-type{display:inline-block;clip-path:inset(0 100% 0 0);
+  animation:kimoType var(--kp-dur,1.2s) steps(var(--kp-steps,20),end) .35s both}
+html[dir="rtl"] body #kimoPop .kp-say .kp-type{animation-name:kimoTypeRtl}
+@keyframes kimoType{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes kimoTypeRtl{from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(0 0 0 0)}}
+@media (prefers-reduced-motion:reduce){
+  html body #kimoPop .kp-say .kp-type{animation:none!important;clip-path:none!important}
+}
