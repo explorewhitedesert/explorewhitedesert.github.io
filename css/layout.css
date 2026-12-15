@@ -2649,3 +2649,11 @@ html body #kimoPop[data-say="up"] .kp-say::after{
   html body.home .hero.hero-home h1.hero-h1-a.hero-h1-a{
     font-size:min(2rem,calc((100vw - 32px)/var(--h1em,14)*1.85))!important}
 }
+
+/* 20261215eg: Spanish, Portuguese and Swedish need a little less than the phone cap to hold two
+   lines at 360; measured per language, never below 30px. */
+@media (max-width:430px){
+  html[lang="es"] body.home .hero.hero-home h1.hero-h1-a.hero-h1-a,
+  html[lang="pt"] body.home .hero.hero-home h1.hero-h1-a.hero-h1-a,
+  html[lang="sv"] body.home .hero.hero-home h1.hero-h1-a.hero-h1-a{font-size:30px!important}
+}
