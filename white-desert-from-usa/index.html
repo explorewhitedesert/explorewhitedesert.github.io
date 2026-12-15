@@ -74,22 +74,28 @@ window.addEventListener('load',go);setTimeout(go,700);
 <p>This is unusual enough that American guests ask about it directly, so here it is plainly: no deposit, no card details, no prepayment. You are collected in Cairo, you do the trip, and you settle with the team at the end. If you cancel, you owe nothing. That is the whole arrangement, and it is why we would rather talk to you than take a card online.</p>
 <section id="ask" style="margin:34px 0 10px">
 <h2>Ask us for a date</h2>
-<p style="color:#5b5245;max-width:640px">Tell us the day and how many you are. We answer on WhatsApp within 10 minutes, 24 hours a day. By email, within one working day.</p>
-<form id="askForm" novalidate style="max-width:640px;display:grid;gap:10px;background:#fff;border:1px solid rgba(43,28,16,.14);border-radius:14px;padding:16px">
-<label style="font-weight:600;font-size:.92rem">Your name<input name="name" type="text" autocomplete="name" style="display:block;width:100%;margin-top:6px;padding:11px 12px;border:1px solid rgba(43,28,16,.25);border-radius:10px;font:inherit"></label>
-<label style="font-weight:600;font-size:.92rem">Your email<input name="email" type="email" autocomplete="email" style="display:block;width:100%;margin-top:6px;padding:11px 12px;border:1px solid rgba(43,28,16,.25);border-radius:10px;font:inherit"></label>
-<div style="display:flex;gap:10px;flex-wrap:wrap">
-<label style="font-weight:600;font-size:.92rem;flex:1 1 150px">Date<input name="date" type="date" style="display:block;width:100%;margin-top:6px;padding:11px 12px;border:1px solid rgba(43,28,16,.25);border-radius:10px;font:inherit"></label>
-<label style="font-weight:600;font-size:.92rem;flex:0 1 110px">People<input name="people" type="number" min="1" max="10" value="2" style="display:block;width:100%;margin-top:6px;padding:11px 12px;border:1px solid rgba(43,28,16,.25);border-radius:10px;font:inherit"></label>
-</div>
-<label style="font-weight:600;font-size:.92rem">Anything else<input name="note" type="text" placeholder="optional" style="display:block;width:100%;margin-top:6px;padding:11px 12px;border:1px solid rgba(43,28,16,.25);border-radius:10px;font:inherit"></label>
-<div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:4px">
-<a id="askWa" class="btn" rel="noopener" style="background:#158443;border-color:#158443;color:#fff!important;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;border-radius:999px;font-weight:700">Send this on WhatsApp</a>
-
-</div>
-<p id="askMsg" style="margin:6px 0 0;font-size:.86rem;color:#5b5245"></p>
+<p style="color:#5b5245;max-width:640px">Tell us the day and how many you are, with a phone number. The enquiry comes straight to our inbox and we answer within one working day.</p>
+<style>.enq-form{display:flex;flex-wrap:wrap;gap:12px;max-width:640px;background:#fffdf9;border:1px solid rgba(23,19,15,.14);border-radius:14px;padding:16px}
+.enq-form label{display:flex;flex-direction:column;gap:5px;flex:1 1 200px;font-size:.82rem;font-weight:700;letter-spacing:.02em;color:#5b5245}
+.enq-form input,.enq-form select{font:inherit;font-size:.98rem;color:#17130f;background:#fbf7f0;border:1px solid rgba(23,19,15,.2);border-radius:10px;padding:11px 12px;min-height:46px;width:100%}
+.enq-actions{flex:1 1 100%;display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:4px}
+.enq-actions button{font:inherit;font-weight:800;font-size:1rem;background:#158443;color:#fff;border:0;border-radius:999px;padding:14px 30px;cursor:pointer;min-height:48px}
+.enq-actions button[disabled]{opacity:.6;cursor:default}
+.enq-msg{margin:0;font-size:.9rem;color:#5b5245;flex:1 1 100%}
+.enq-msg.ok{color:#158443;font-size:1.02rem;font-weight:700}.enq-msg.bad{color:#b3261e}
+.enq-hp{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+.enq-form.enq-sent label,.enq-form.enq-sent .enq-actions{display:none}
+@media(max-width:560px){.enq-form label{flex:1 1 100%}.enq-actions button{width:100%}}</style>
+<form id="askForm" class="enq-form" novalidate>
+<label><span data-enq="name">Your name</span><input name="name" type="text" autocomplete="name" required></label>
+<label><span data-enq="date">Your date</span><input name="date" type="date"></label>
+<label><span data-enq="people">People</span><select name="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
+<label><span data-enq="phone">Phone</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+<input type="text" name="_honey" class="enq-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="enq-actions"><button type="submit" data-enq="send">Send enquiry</button></div>
+<p class="enq-msg" id="askMsg" aria-live="polite"></p>
 </form>
-<script>(function(){var f=document.getElementById("askForm");if(!f)return;var wa=document.getElementById("askWa"),msg=document.getElementById("askMsg");function val(n){var e=f.elements[n];return e&&e.value?e.value.trim():""}function waUrl(){var p=["Hello, I would like to book the White Desert trip."];if(val("name"))p.push("Name: "+val("name"));if(val("email"))p.push("Contact: "+val("email"));if(val("date"))p.push("Date: "+val("date"));if(val("people"))p.push("People: "+val("people"));if(val("hotel"))p.push("Pickup: "+val("hotel"));if(val("note"))p.push("Note: "+val("note"));p.push("Page: "+location.pathname);return "https://wa.me/201278220004?text="+encodeURIComponent(p.join("\n"))+"&utm_source=website&utm_medium=whatsapp&utm_campaign=white-desert-from-usa";}if(wa){wa.href=waUrl();wa.textContent="Open WhatsApp with these details";["input","change"].forEach(function(ev){f.addEventListener(ev,function(){wa.href=waUrl()},{passive:true})});}f.addEventListener("submit",function(e){e.preventDefault();if(!val("name")||!val("email")){if(msg)msg.textContent="Please add your name and an email or WhatsApp number.";return;}window.location.href=waUrl();});})();</script>
+<script src="/js/enquiry-form.js?v=20261215e" defer></script>
 </section>
 <h2>Price and booking</h2>
 <p>Message us your dates on WhatsApp and we reply with availability.</p><p>You arrange yourself: your hotel in Cairo, personal extras, tips and travel insurance.</p>
@@ -138,8 +144,8 @@ window.addEventListener('load',go);setTimeout(go,700);
 <p>Two days and one night covers the Black Desert, Crystal Mountain, the Agabat Valley and the main chalk formations, with sunset and sunrise at camp. If you have a third day, the 2-night trip adds the quieter corners of the desert.</p>
 </section><div class="wrap foot"><b>Explore White Desert</b> &middot; Bedouin-run White Desert safaris from Cairo &middot; Office: open 24 hours, every day &middot; WhatsApp <a data-placement="in-text" href="https://wa.me/201278220004?text=Hello%21%20I%20was%20reading%20%22White%20Desert%20tour%20from%20the%20USA%3A%202%20Days%20%2F%20One%20Night%20C...%22%20on%20explorewhitedesert.com%20and%20I%20would%20like%20to%20ask%20about%20dates%20and%20the%20price.&utm_source=website&utm_medium=whatsapp&utm_campaign=white-desert-from-usa" rel="noopener">+20 127 822 0004</a> &middot; <a href="/">Home</a> &middot; <a href="/white-desert-safari-2-days/">The trip</a> &middot; <a href="/guides/">All guides</a> &middot; <a href="/blog/">Blog</a> &middot; <a href="/all-pages/">All pages</a></div>
 <script src="/site.js?v=20261215d" defer></script>
-<script src="/js/lead-track.js?v=20261215c" defer></script><script src="/js/engage.js?v=20261215h" defer></script><div class="sticky"><p class="promise">We answer on WhatsApp within 10 minutes, 24 hours a day.</p>
-  <a data-placement="sticky-bar" class="btn" href="https://wa.me/201278220004?text=Hello%21%20I%20was%20reading%20%22White%20Desert%20tour%20from%20the%20USA%3A%202%20Days%20%2F%20One%20Night%20C...%22%20on%20explorewhitedesert.com%20and%20I%20would%20like%20to%20ask%20about%20dates%20and%20the%20price.&utm_source=website&utm_medium=whatsapp&utm_campaign=white-desert-from-usa" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.3-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4 0-.5.1-.7l.4-.5c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.5 4 5.3 5.3 0 0 0 3.2.7 2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3z"/></svg>Book on WhatsApp</a>
+<script src="/js/lead-track.js?v=20261215c" defer></script><script src="/js/engage.js?v=20261215h" defer></script><div class="sticky"><p class="promise">We answer within one working day.</p>
+  <a data-placement="sticky-bar" class="btn" href="#askForm" data-enq-scroll>Send enquiry</a>
 </div>
 <script src="/js/wa-track.js?v=20261215d" defer></script><!-- Cloudflare Web Analytics --><!-- End Cloudflare Web Analytics -->
 <div class="waCta"><span class="waCta-p">&#9733; 5.0 on TripAdvisor &middot; We answer on WhatsApp within 10 minutes, 24 hours a day.</span><a class="waCta-g" href="https://wa.me/201278220004?text=Hello%21%20I%20was%20reading%20%22White%20Desert%20tour%20from%20the%20USA%3A%202%20Days%20%2F%20One%20Night%20C...%22%20on%20explorewhitedesert.com%20and%20I%20would%20like%20to%20ask%20about%20dates%20and%20the%20price.&utm_source=website&utm_medium=whatsapp&utm_campaign=white-desert-from-usa" rel="noopener">Free guide (PDF)</a></div>
