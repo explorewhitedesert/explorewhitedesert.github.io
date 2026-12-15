@@ -1900,3 +1900,42 @@ nav.nav .nav-cta .cta-xs{display:none!important}
   html body.home:lang(ru) nav.nav .wrap .nav-cta .cta-s{display:none!important}
   html body.home:lang(ru) nav.nav .wrap .nav-cta .cta-xs{display:inline!important}
 }
+
+
+
+
+/* ===== 20261215h2 (batch 2): the inner pages carry the same header as the home pages at every
+   width: the same name size, the same cream language pill, the same cream menu pill with its word.
+   The inner shell keeps its own extra element, the round WhatsApp button, and the row is not made
+   taller to hold it. The name keeps each shell's own colour so it stays readable on its background. */
+html body:not(.home) nav.nav .brand span,
+html body:not(.home) nav.nav .nav-in .brand span{font-size:15.68px!important;font-weight:700!important}
+html body:not(.home) nav.nav .nav-right .langdd>summary,
+html body:not(.home) nav.nav .nav-in .langdd>summary,
+html body:not(.home) nav.nav>.wrap>.langdd>summary{
+  background:#faf5ec!important;color:#17130f!important;border:1px solid rgba(23,19,15,.25)!important;
+  border-radius:999px!important;height:34px!important;min-height:34px!important;
+  font-size:12.5px!important;font-weight:800!important;padding:0 8px!important;
+  display:inline-flex!important;align-items:center!important;gap:0!important}
+@media (min-width:901px){
+  html body:not(.home) nav.nav.nav{height:67px!important;min-height:67px!important;max-height:67px!important}
+  html body:not(.home) nav.nav .nav-in{padding-block:11px!important}
+}
+@media (max-width:430px){
+  html body:not(.home) nav.nav .brand span,
+  html body:not(.home) nav.nav .nav-in .brand span{font-size:13px!important;letter-spacing:-.2px!important}
+  html body:not(.home) nav.nav .nav-right .langdd>summary,
+  html body:not(.home) nav.nav .nav-in .langdd>summary,
+  html body:not(.home) nav.nav>.wrap>.langdd>summary{
+    height:40px!important;min-height:40px!important;padding:0 6px!important;font-size:11.5px!important}
+  html body:not(.home) nav.nav #ewdNavBtn,html body:not(.home) nav.nav .ewd-nav-btn{
+    height:34px!important;min-height:34px!important;min-width:0!important;width:auto!important;padding:0 8px!important;
+    border-radius:999px!important;background:#faf5ec!important;color:#17130f!important;
+    border:1px solid rgba(23,19,15,.25)!important;font-size:11.5px!important;font-weight:600!important;
+    letter-spacing:0!important;box-shadow:none!important;text-shadow:none!important;
+    display:inline-flex!important;align-items:center!important;justify-content:center!important}
+}
+@media (max-width:340px){
+  html body:not(.home) nav.nav .brand span,
+  html body:not(.home) nav.nav .nav-in .brand span{font-size:11px!important}
+}
