@@ -1726,14 +1726,22 @@ html[dir="rtl"] .hw-lang{right:auto!important;left:76px}
   html body nav.nav .wrap .brand span{overflow:hidden!important;text-overflow:ellipsis!important;white-space:nowrap!important;display:block!important}
 }
 
-/* Phone header, two rows: logo + full name + language + menu on top, WhatsApp underneath. */
+
+
+/* Phone header, one row: everything fits by tightening type, never by cutting the name. */
 @media (max-width:430px){
-  html body nav.nav .wrap{flex-wrap:wrap!important;align-items:center!important;row-gap:8px!important}
-  html body nav.nav .nav-right{display:contents!important}
-  html body nav.nav .wrap .brand{flex:0 0 auto!important;max-width:none!important;overflow:visible!important;white-space:nowrap!important}
-  html body nav.nav .wrap .brand span{white-space:nowrap!important;overflow:visible!important;text-overflow:clip!important;font-size:15px!important}
-  html body nav.nav .wrap .hw-lang{order:2!important;margin-inline-start:auto!important;margin-inline-end:56px!important}
-  html body nav.nav .wrap .nav-cta.nav-cta{order:9!important;flex:0 0 100%!important;width:100%!important;
-    height:40px!important;justify-content:center!important;font-size:13px!important}
-  html body nav.nav .wrap .nav-cta.nav-cta svg,html body nav.nav .wrap .nav-cta.nav-cta img{width:14px!important;height:14px!important}
+  html body nav.nav .wrap{gap:6px!important}
+  html body nav.nav .wrap .brand{flex:0 0 auto!important;max-width:none!important;overflow:visible!important;white-space:nowrap!important;gap:9px!important}
+  html body nav.nav .wrap .brand span{white-space:nowrap!important;overflow:visible!important;text-overflow:clip!important;font-size:12px!important}
+  html body nav.nav .wrap .hw-lang{margin:0!important}
+  html body nav.nav .hw-lang>summary{height:34px!important;padding:0 8px!important;font-size:11.5px!important;gap:0!important}
+  html body nav.nav .hw-lang>summary svg{display:none!important}
+  html body nav.nav #ewdNavBtn{height:34px!important;min-height:34px!important;padding:0 10px!important;font-size:12px!important}
+  html body nav.nav .wrap .nav-cta.nav-cta{height:34px!important;min-height:34px!important;padding:0 10px!important;
+    font-size:11px!important;gap:6px!important;flex:0 0 auto!important;width:auto!important}
+  html body nav.nav .wrap .nav-cta.nav-cta svg,html body nav.nav .wrap .nav-cta.nav-cta img{width:12px!important;height:12px!important;flex:0 0 12px!important}
+}
+@media (max-width:340px){
+  html body nav.nav .wrap .brand span{font-size:11px!important}
+  html body nav.nav .wrap .nav-cta.nav-cta{padding:0 8px!important}
 }
