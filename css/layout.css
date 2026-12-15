@@ -1849,3 +1849,54 @@ nav.nav .nav-cta .cta-s{display:none!important}
   html body.home:lang(ar) nav.nav .wrap .brand span{display:flex!important;align-items:center!important;
     height:43px!important;min-height:43px!important;max-height:43px!important;line-height:1.1!important}
 }
+
+
+
+
+/* ===== 20261215g3 (batch 1): every home page gets the same phone header, in every language, at the
+   same sizes. One flex line with space-between and a 6px floor, the four items evenly spaced, the
+   language pill and the menu button in the row, the menu button a cream sibling of the language pill,
+   the name on the logo line, and the WhatsApp button carrying the short verb on a phone. Long words
+   (Rezervovat, Zarezerwuj, Забронировать) are what set the size, so the type steps down rather than
+   anything being cut. ===== */
+nav.nav .nav-cta .cta-xs{display:none!important}
+@media (max-width:430px){
+  html body.home nav.nav{display:flex!important;flex-wrap:nowrap!important;align-items:center!important;
+    justify-content:space-between!important;gap:6px!important}
+  html body.home nav.nav > .wrap{display:contents!important}
+  html body.home nav.nav .wrap > .nav-right{display:contents!important}
+  html body.home nav.nav > .wrap > .brand{order:1!important;margin:0!important;flex:0 0 auto!important;align-items:center!important}
+  html body.home nav.nav .wrap .nav-right a.btn.nav-cta.nav-cta.nav-cta{order:2!important;flex:0 0 auto!important;
+    padding:0 6px!important;gap:4px!important;font-size:10.5px!important}
+  html body.home nav.nav .wrap .nav-right a.btn.nav-cta.nav-cta.nav-cta svg,
+  html body.home nav.nav .wrap .nav-right a.btn.nav-cta.nav-cta.nav-cta img{width:12px!important;height:12px!important;flex:0 0 12px!important}
+  html body.home nav.nav.nav .hw-lang,
+  html[dir="rtl"] body.home nav.nav.nav .hw-lang{order:3!important;position:relative!important;
+    inset:auto!important;top:auto!important;right:auto!important;bottom:auto!important;left:auto!important;
+    margin:0!important;flex:0 0 auto!important}
+  html body.home nav.nav.nav .hw-lang>summary{height:34px!important;padding:0 6px!important;font-size:11.5px!important}
+  html body.home nav.nav.nav #ewdNavBtn,
+  html[dir="rtl"] body.home nav.nav.nav #ewdNavBtn{order:4!important;margin:0!important;flex:0 0 auto!important;
+    height:34px!important;min-height:34px!important;min-width:0!important;width:auto!important;padding:0 8px!important;
+    border-radius:999px!important;background:#faf5ec!important;color:#17130f!important;
+    border:1px solid rgba(23,19,15,.25)!important;font-size:11.5px!important;font-weight:600!important;
+    letter-spacing:0!important;box-shadow:none!important;text-shadow:none!important;
+    display:inline-flex!important;align-items:center!important;justify-content:center!important}
+  html body.home nav.nav.nav .wrap .brand span{display:flex!important;align-items:center!important;
+    height:43px!important;min-height:43px!important;max-height:43px!important;line-height:1.1!important;
+    font-size:13px!important;font-weight:700!important;letter-spacing:-.2px!important;color:#fff!important}
+  html body.home nav.nav .wrap .nav-cta .cta-l{display:none!important}
+  html body.home nav.nav .wrap .nav-cta .cta-s{display:inline!important}
+}
+@media (max-width:340px){
+  html body.home nav.nav.nav .wrap .brand span{font-size:11px!important}
+  html body.home nav.nav.nav .hw-lang>summary{padding:0 4px!important}
+  html body.home nav.nav.nav #ewdNavBtn{padding:0 5px!important;font-size:11px!important}
+  html body.home nav.nav .wrap .nav-right a.btn.nav-cta.nav-cta.nav-cta{padding:0 4px!important;font-size:10px!important}
+  html body.home nav.nav .wrap .nav-right a.btn.nav-cta.nav-cta.nav-cta svg,
+  html body.home nav.nav .wrap .nav-right a.btn.nav-cta.nav-cta.nav-cta img{width:11px!important;height:11px!important;flex:0 0 11px!important}
+}
+@media (max-width:360px){
+  html body.home:lang(ru) nav.nav .wrap .nav-cta .cta-s{display:none!important}
+  html body.home:lang(ru) nav.nav .wrap .nav-cta .cta-xs{display:inline!important}
+}
