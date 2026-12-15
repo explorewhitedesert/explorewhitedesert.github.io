@@ -145,6 +145,8 @@
   function initSticky() {
     var a = document.querySelector('.sticky a[href*="wa.me/' + NUM + '"]');
     if (!a) {
+      /* The enquiry-form pages carry their own bar ("Send enquiry"): do not stack a second one. */
+      if (document.querySelector('.sticky.bkbar') || document.querySelector('.sticky [data-enq-scroll]')) return;
       var wrap = document.createElement("div");
       wrap.className = "sticky";
       a = document.createElement("a");
