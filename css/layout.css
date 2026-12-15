@@ -2539,3 +2539,8 @@ html body #kimoPop .kp-say::before{content:"";position:absolute;inset:0;border-r
    and -1.9px at desktop to bring 72.8 down to 69. */
 @media (max-width:900px){html body nav.nav .brand span{translate:0 5.35px!important}}
 @media (min-width:901px){html body nav.nav .brand span{translate:0 -1.9px!important}}
+
+/* 20261215dp: Kareem reads the wordmark against the logo badge, and the badge's visible ring sits
+   lower than its image box, so the ink gets the 3px he measured off the picture: 8.35px total at
+   phone widths. */
+@media (max-width:900px){html body nav.nav .brand span{translate:0 8.35px!important}}
