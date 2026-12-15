@@ -2224,3 +2224,9 @@ html body header.subhero.photo-band .hero-inner>a[href*="wa.me/"]:has(+a.line-pi
   html body nav.nav .nav-in>a.btn-sm{order:2!important}
   html body nav.nav .nav-links{margin-right:auto!important;margin-left:0!important;justify-content:flex-start!important}
 }
+
+/* list-align: a centred card centred its bulleted list too, so the bullets sat in a column
+   of their own and every item's text floated away from its marker. Lists keep the block's
+   left edge inside a card, and a footer that lands in a card is left-aligned as well. */
+html body .cta ul, html body .cta ol, html body .cta li{text-align:start!important}
+html body .cta .wrap.foot, html body .cta .foot{text-align:start!important}
