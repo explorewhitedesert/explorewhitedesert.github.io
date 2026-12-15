@@ -225,7 +225,21 @@ var MORE={en:'Add your date and name (optional)',de:'Datum und Namen erg\u00e4nz
     var host = (h1 && h1.parentNode) ? h1 : anchor;
     var rp = document.querySelector(".rev-proof");
     if (rp && host && rp.parentNode === host.parentNode) host = rp;
-    if (host && host.parentNode) {
+    /* 20261215f: the box used to land straight after the proof line, which split the answer from
+       the bullets it introduces. It now has a slot the page can own, and failing that it sits
+       after the list that follows the proof, before the trip link and the CTA. */
+    var slot = document.querySelector('[data-ewd-widget]');
+    if (slot && slot.parentNode) {
+      slot.parentNode.insertBefore(box, slot);
+      box.style.margin = "12px 0 16px";
+      if (window.innerWidth < 700) box.style.padding = "12px";
+    } else {
+      if (host === rp) {
+        var nx = rp.nextElementSibling;
+        while (nx && /^(UL|OL)$/.test(nx.tagName)) { host = nx; nx = nx.nextElementSibling; }
+      }
+    }
+    if (!slot && host && host.parentNode) {
       host.parentNode.insertBefore(box, host.nextSibling);
       box.style.margin = "12px 0 16px";
       if (window.innerWidth < 700) box.style.padding = "12px";
