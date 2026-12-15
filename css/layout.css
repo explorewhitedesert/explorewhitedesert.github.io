@@ -2770,6 +2770,12 @@ html body:has(.ewd-top) section.embed-us > .wrap{padding-right:var(--pad,18px)!i
    covered the ends of TripAdvisor and the WhatsApp number. The page already marks the footer with
    body.foot-in for the guide photo, so the card retires on the same signal - the footer carries its
    own WhatsApp links, so nothing is lost. ===== */
+/* the body signal differs per page (this one carries ewd-pastcta, not foot-in), so the footer keeps
+   the same right-hand reserve the prose sections use, and its columns end before the card begins. */
 @media (min-width:901px){
-  body.foot-in .sticky.show,body.foot-in .sticky.on{opacity:0!important;pointer-events:none!important;transition:opacity .25s ease}
+  html body:has(.ewd-top) footer.foot,
+  html body:has(.ewd-top) footer{
+    padding-right:min(calc(min(420px,100vw - 36px) + 24px),max(0px,100vw - 741px))!important;
+    box-sizing:border-box!important
+  }
 }
