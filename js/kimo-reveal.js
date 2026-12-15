@@ -382,14 +382,14 @@
   /* the bubble does not wait for a click: open it a second after load with the whole text already in place,
      hold it five seconds, then close. Closing it keeps it away for the rest of the session. */
   try{
-    stage.querySelector('.kimo-x').addEventListener('click',function(){ try{ sessionStorage.setItem('ewdKimoSeen','1'); }catch(e){} });
-    if(!sessionStorage.getItem('ewdKimoSeen')){
+    stage.querySelector('.kimo-x').addEventListener('click',function(){ window.__ewdKimoDone=true; });
+    if(!window.__ewdKimoDone){
       setTimeout(function(){
         if(revealed) return;
         autoOpen=true;
         reveal();
         setTimeout(function(){
-          try{ sessionStorage.setItem('ewdKimoSeen','1'); }catch(e){}
+          window.__ewdKimoDone=true;
           if(revealed) hide();
         },5200);
       },1000);
