@@ -1758,14 +1758,32 @@ nav.nav .nav-cta .cta-s{display:none!important}
   body.home nav.nav .wrap .nav-cta .cta-s{display:inline!important}
   html body.home nav.nav.nav{padding-inline:10px!important}
   html body.home nav.nav.nav .wrap .brand span{font-size:12px!important}
-  html body.home nav.nav .hw-lang{right:66px!important}
-  html[dir="rtl"] body.home nav.nav .hw-lang{right:auto!important;left:66px!important}
+  html body.home nav.nav .hw-lang{right:82px!important}
+  html[dir="rtl"] body.home nav.nav .hw-lang{right:auto!important;left:82px!important}
   html[dir="rtl"] body.home nav.nav #ewdNavBtn{margin-left:0!important}
 }
 @media (max-width:340px){
   html body.home nav.nav.nav .wrap .brand span{font-size:11px!important}
   html body.home nav.nav.nav .wrap .brand{gap:8px!important}
+  html body.home nav.nav .hw-lang{right:68px!important}
+  html[dir="rtl"] body.home nav.nav .hw-lang{right:auto!important;left:68px!important}
   html body.home nav.nav .wrap .nav-right a.btn.nav-cta.nav-cta.nav-cta{padding:0 6px!important;gap:4px!important}
   html body.home nav.nav .wrap .nav-right a.btn.nav-cta.nav-cta.nav-cta svg,
   html body.home nav.nav .wrap .nav-right a.btn.nav-cta.nav-cta.nav-cta img{width:12px!important;height:12px!important;flex:0 0 12px!important}
+}
+
+
+/* ===== 20261215c1 (step 11): the menu button becomes a sibling of the language pill: same height,
+   same cream, same dark text, same 999px radius, 12px of side padding, 12px of clear air between
+   the two. It keeps the word, so it is read out as a menu and never as a drawn hamburger. ===== */
+@media (max-width:430px){
+  html body.home nav.nav #ewdNavBtn,html body.home nav.nav .ewd-nav-btn{
+    height:40px!important;min-height:40px!important;min-width:0!important;width:auto!important;padding:0 12px!important;
+    border-radius:999px!important;background:#faf5ec!important;color:#17130f!important;
+    border:1px solid rgba(23,19,15,.25)!important;font-size:12px!important;font-weight:600!important;
+    letter-spacing:0!important;box-shadow:none!important;text-shadow:none!important;
+    display:inline-flex!important;align-items:center!important;justify-content:center!important}
+}
+@media (max-width:340px){
+  html body.home nav.nav #ewdNavBtn,html body.home nav.nav .ewd-nav-btn{padding:0 6px!important}
 }
