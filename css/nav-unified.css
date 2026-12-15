@@ -205,3 +205,28 @@ body:not(.home) .ewd-top{height:44px!important;min-height:44px!important;max-hei
   html body nav.nav .nav-in:has(.nav-cta) a.nav-wa,
   html body nav.nav:has(.nav-cta) a.nav-wa.nav-wa.nav-wa.nav-wa{display:none!important}
 }
+
+/* 20261215b: some page headers never joined the class the circle rule targets: their only
+   booking link is a plain "btn btn-sm" or "btn wa-secondary", which the older phone rules hide
+   outright, so those pages had no booking control at all on a phone. The circle is now drawn
+   for any WhatsApp link in the header, whatever class it carries, and where a page also keeps
+   its round link the button copy stays hidden so the row never shows two. Desktop untouched. */
+@media (max-width:899px){
+  html body nav.nav a[href*="wa.me/"][href*="wa.me/"][href*="wa.me/"][href*="wa.me/"][href*="wa.me/"][href*="wa.me/"][href*="wa.me/"][href*="wa.me/"]{
+    display:inline-flex!important;align-items:center!important;justify-content:center!important;
+    width:40px!important;height:40px!important;min-width:40px!important;min-height:40px!important;max-width:40px!important;max-height:40px!important;
+    padding:0!important;margin:0!important;gap:0!important;border:0!important;border-radius:50%!important;
+    background:#158443!important;color:#fff!important;box-shadow:0 4px 12px rgba(16,110,60,.30)!important;
+    font-size:0!important;line-height:0!important;letter-spacing:0!important;text-indent:0!important;
+    overflow:hidden!important;white-space:nowrap!important;flex:0 0 auto!important;box-sizing:border-box!important;
+  }
+  html body nav.nav a[href*="wa.me/"][href*="wa.me/"][href*="wa.me/"][href*="wa.me/"][href*="wa.me/"][href*="wa.me/"][href*="wa.me/"][href*="wa.me/"] svg,
+  html body nav.nav a[href*="wa.me/"][href*="wa.me/"][href*="wa.me/"][href*="wa.me/"][href*="wa.me/"][href*="wa.me/"][href*="wa.me/"][href*="wa.me/"] img{
+    width:20px!important;height:20px!important;min-width:20px!important;min-height:20px!important;
+    flex:0 0 20px!important;margin:0!important;display:block!important;fill:currentColor!important;color:#fff!important;
+  }
+  /* never two in the row: where the page already carries the round link, the button copy goes */
+  html body nav.nav:has(a.nav-wa) a[href*="wa.me/"]:not(.nav-wa):not(.nav-wa):not(.nav-wa):not(.nav-wa):not(.nav-wa):not(.nav-wa):not(.nav-wa):not(.nav-wa){
+    display:none!important;
+  }
+}
