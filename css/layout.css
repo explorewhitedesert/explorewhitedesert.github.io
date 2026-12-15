@@ -2326,3 +2326,9 @@ footer .waCta>a.waCta-g,footer.foot .waCta>a.waCta-g,
   html body.home:has(#kimoPop) .ewd-pb.ewd-pb.kimo-price-clear{
     visibility:visible!important;opacity:1!important;pointer-events:auto!important}
 }
+
+/* ===== 20261215cx: the hero price strip gives the always-on booking bar its room on a phone, so
+   the "From $125 per person" line ends above the bar at scroll 0 instead of under it. ===== */
+@media (max-width:900px){
+  html body .price-strip,html body.home .price-strip{padding-bottom:34px!important}
+}
