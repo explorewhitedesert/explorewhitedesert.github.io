@@ -236,6 +236,10 @@ body:not(.home) .ewd-top{height:44px!important;min-height:44px!important;max-hei
    decoration in that row, so below 341px it goes and the mark, the pill, the circle and the menu
    keep their size and their place. The circle never shrinks and is never dropped. */
 @media (max-width:340px){
-  html body nav.nav .brand span{display:none!important}
-  html body nav.nav .brand{min-width:0!important;flex:0 0 auto!important}
+  html body nav.nav .wrap .brand.brand.brand.brand span,
+  html body nav.nav .nav-in .brand.brand.brand.brand span,
+  html body nav.nav .brand.brand.brand.brand span{display:none!important}
+  html body nav.nav .wrap .brand.brand.brand.brand,
+  html body nav.nav .nav-in .brand.brand.brand.brand,
+  html body nav.nav .brand.brand.brand.brand{min-width:0!important;flex:0 0 auto!important;gap:0!important}
 }
