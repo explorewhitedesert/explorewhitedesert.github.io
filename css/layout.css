@@ -1957,3 +1957,11 @@ body > .wrap > h2,body > .wrap > h3{margin-top:44px!important;margin-bottom:0!im
 /* S4b: blocks that touched or sat off the gap: a fact row after a paragraph, and the card grid after a heading */
 .pg-body.wrap > .fact-row{margin-top:24px!important}
 body > .wrap > .cards{margin-top:24px!important}
+
+/* S4c: page head and CTA note take the same gap system: 24 inside a block */
+body > .wrap > .crumbs + h1{margin-top:24px!important}
+article > .wrap > .crumbs + .hero,article > .wrap > .crumbs + .pg-hero{margin-top:24px!important}
+article > .wrap > .hero + h1,article > .wrap > .pg-hero + h1{margin-top:24px!important}
+article > .wrap > .lede + *{margin-top:24px!important}
+.pg-cta > * + *{margin-top:24px!important}
+.pg-cta > p.note,.pg-cta > .note{margin-top:24px!important}
