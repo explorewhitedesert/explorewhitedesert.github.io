@@ -1,0 +1,23 @@
+/* /book/ sticky bar. The bar background is cream (247,241,231) but its three
+   text lines are white and near-white, so on phones they read as blank space:
+   the price, the reply-time promise and the "ask about your date" line are all
+   invisible. Measured at 360: bkbar-price rgb(255,255,255), bkbar-line and
+   bkbar-date rgb(232,222,208), on rgb(247,241,231). At 1440 the bar is hidden
+   entirely, so the price appears nowhere on the page at desktop width.
+
+   Second rule: form fields at 14.72px make iOS Safari zoom the page when one is
+   focused. 16px is the threshold that keeps the page still. */
+html body .sticky .bkbar-price{
+  color:#2b1c10!important;
+}
+html body .sticky .bkbar-line,
+html body .sticky .bkbar-date{
+  color:rgba(43,28,16,.75)!important;
+}
+@media (max-width:900px){
+  html body #askForm input,
+  html body #askForm select,
+  html body #askForm textarea{
+    font-size:16px!important;
+  }
+}
