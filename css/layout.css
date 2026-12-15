@@ -2759,7 +2759,9 @@ html.wd-cookie-open body:has(.ewd-top):has(.ewd-pb) .sticky{
 html body:has(.ewd-top) section.embed-us > .wrap{padding-right:var(--pad,18px)!important}
 .embed-us .wrap > div:last-child{gap:10px!important}
 .embed-us .wrap > div:last-child > div{min-width:0}
-.embed-us .wrap > div:last-child > div img{width:100%;height:auto}
+.embed-us .wrap > div:last-child > div img{width:100%!important;height:auto!important;aspect-ratio:4/3!important;object-fit:cover!important;border-radius:8px}
+/* the grid carried its template in a style attribute; it has a class now */
+.embed-us .embed-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;margin-top:24px}
 @media (max-width:560px){
   .embed-us .wrap > div:last-child{grid-template-columns:repeat(2,1fr)!important}
 }
