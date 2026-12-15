@@ -2402,3 +2402,26 @@ html body .cta-band a:not(.wa-secondary){color:#ffd9a0!important}
 html body .cta-band a.wa-secondary,html body .cta-band .wa-secondary{
   background:#158443!important;border-color:#158443!important;color:#fff!important}
 html body .cta-band a.wa-secondary:hover{background:#12703a!important;border-color:#12703a!important}
+
+/* ===== 20261215df: the bubble breathes. A slow, small lift every seven seconds, using the
+   translate property so the bubble's own positioning transform is untouched. It only ever moves
+   away from the photo and the price copy, never into them, and it stops dead for anyone who asks
+   for reduced motion. Arabic at 360 gets the bubble beside the photo with a wider price gutter,
+   because above the photo the Arabic price copy starts higher than the bubble. ===== */
+@keyframes kimoBubbleNudge{
+  0%,68%,100%{translate:0 0}
+  76%{translate:0 -4px}
+  84%{translate:0 -1.5px}
+}
+html body #kimoPop .kp-say{animation:kimoBubbleNudge 7s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){
+  html body #kimoPop .kp-say{animation:none!important;translate:none!important}
+}
+@media (max-width:374px){
+  html[dir="rtl"] #kimoPop .kp-say{right:calc(100% + 10px)!important;top:50%!important;
+    bottom:auto!important;transform:translateY(-50%)!important;max-width:150px!important}
+  html[dir="rtl"] #kimoPop .kp-say::after{left:100%!important;right:auto!important;top:50%!important;
+    transform:translateY(-50%)!important;border-top-color:transparent!important;
+    border-left-color:#f7f1e4!important}
+  html[dir="rtl"] body .price-strip{padding-right:84px!important}
+}
