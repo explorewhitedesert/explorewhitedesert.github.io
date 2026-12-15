@@ -2751,3 +2751,15 @@ html.wd-cookie-open body:has(.ewd-top):has(.ewd-pb) .sticky{
 .pg-t.pg-more{background:#f4ebda!important;color:#2b1c10!important}
 /* 5. the price block widow */
 .ps-short{width:auto!important;max-width:216px!important;text-wrap:balance}
+
+/* ===== 20261215fc: the 444px on the gallery's embed section was not a mystery - it is the gutter
+   rule above for the floating WhatsApp card, which matches every `section > .wrap`, and .embed-us
+   is one. That section holds no body copy for the card to cover, so it keeps its own padding. The
+   rest of the block is the formatting lane's grid work, as measured. ===== */
+html body:has(.ewd-top) section.embed-us > .wrap{padding-right:var(--pad,18px)!important}
+.embed-us .wrap > div:last-child{gap:10px!important}
+.embed-us .wrap > div:last-child > div{min-width:0}
+.embed-us .wrap > div:last-child > div img{width:100%;height:auto}
+@media (max-width:560px){
+  .embed-us .wrap > div:last-child{grid-template-columns:repeat(2,1fr)!important}
+}
