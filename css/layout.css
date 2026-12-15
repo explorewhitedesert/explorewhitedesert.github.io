@@ -1841,3 +1841,11 @@ nav.nav .nav-cta .cta-s{display:none!important}
 @media (max-width:340px){
   html body.home:lang(ar) nav.nav .wrap .brand span{font-size:12.5px!important}
 }
+
+/* ===== 20261215f1 (step 17b): the name was drawn at the top of its 43px box, so it sat about 15px
+   above the logo even though the box looked centred. The box now centres its own line. ===== */
+@media (max-width:430px){
+  html body.home:lang(en) nav.nav .wrap .brand span,
+  html body.home:lang(ar) nav.nav .wrap .brand span{display:flex!important;align-items:center!important;
+    height:43px!important;min-height:43px!important;max-height:43px!important;line-height:1.1!important}
+}
