@@ -2005,3 +2005,17 @@ html body .btn:not(.nav-cta):not(.btn-sm):not(nav *):not(.sticky *):not(.ewd-pb 
 /* one primary green for the WhatsApp primary, outside the bars */
 html body a.btn-wa:not(.sticky *):not(.ewd-pb *):not(.nav-cta),
 html body button.btn-wa:not(.sticky *):not(.ewd-pb *):not(.nav-cta){background:#158443!important;border-color:#158443!important;color:#fff!important}
+/* The availability widget's own button joins the same box, and keeps its orange.
+   Its styles are injected by js/engage.js with !important, so this rule outranks them by specificity. */
+html body #ewdAvail #ewdGo{
+  box-sizing:border-box!important;
+  min-height:56px!important;height:auto!important;
+  padding:15px 24px!important;border-radius:999px!important;
+  border:1px solid #e9943a!important;
+  background:#e9943a!important;color:#2a1604!important;
+  font-size:15.68px!important;font-weight:700!important;line-height:1.15!important;
+  text-align:center!important;text-decoration:none!important
+}
+@media (max-width:760px){
+  html body #ewdAvail #ewdGo{min-height:52px!important;padding:14px 20px!important}
+}
