@@ -2308,3 +2308,11 @@ footer .waCta>a.waCta-g,footer.foot .waCta>a.waCta-g,
     bottom:calc(env(safe-area-inset-bottom,0px) + 12px)!important}
   html body{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 104px)!important}
 }
+
+/* ===== 20261215cv: the header row must never wrap. Kareem saw the brand above the circles on his
+   phone; the row is nowrap, vertically centred, and the brand is the only thing that gives way. */
+@media (max-width:900px){
+  html body nav.nav.nav.nav.nav.nav.nav.nav.nav.nav{flex-wrap:nowrap!important;align-items:center!important}
+  html body nav.nav.nav.nav.nav.nav.nav .brand{flex-wrap:nowrap!important;align-items:center!important;
+    white-space:nowrap!important;text-overflow:ellipsis!important}
+}
