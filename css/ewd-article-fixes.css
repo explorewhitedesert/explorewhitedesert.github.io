@@ -53,12 +53,14 @@
    /weekend-from-cairo and /desert-near-hurghada. On those two the h1 runs
    672-775px and the sticky booking bar covers 711-788px at rest, so the last
    line of the headline sits behind the bar on first paint.
-   Capping the hero at 240px on phones puts the h1 at 544-647 (weekend) and
-   553-656 (hurghada), clear of the bar by 64px and 55px, and gives all four
-   pages the same first-screen rhythm. It crops the photo (object-fit: cover);
-   that crop is the only visible change in this file.
+   Capping the hero at 240px on phones puts the h1 at 518-621, clear of the bar
+   by 90px, and gives every page the same first-screen rhythm. It crops the
+   photo (object-fit: cover); that crop is the only visible change in this
+   file. Limited to 599px and below: at 768 the h1 already clears the bar
+   (bottom 849 against bar top 935), and capping there would letterbox a
+   landscape tablet hero for no gain.
    -------------------------------------------------------------------------- */
-@media (max-width: 899px) {
+@media (max-width: 599px) {
   html:root body:has(.ewd-top) > article .wrap > .hero {
     max-height: 240px !important;
     min-height: 0 !important;
