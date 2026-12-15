@@ -2640,3 +2640,12 @@ html body #kimoPop[data-say="up"] .kp-say{
 html body #kimoPop[data-say="up"] .kp-say::after{
   left:auto!important;right:8px!important;top:100%!important;transform:none!important;
   border:6px solid transparent!important;border-top-color:#f7f1e4!important}
+
+/* ===== 20261215ef: at 360 the headline was breaking into four lines - each of its two lines
+   wrapping once - which reads as a broken layout rather than a designed stack. Below 431px the
+   type comes down until each of the two lines sets on one line, still worked out from the page's
+   own measured headline width, so the longer translations shrink further on their own. ===== */
+@media (max-width:430px){
+  html body.home .hero.hero-home h1.hero-h1-a.hero-h1-a{
+    font-size:min(2rem,calc((100vw - 32px)/var(--h1em,14)*1.85))!important}
+}
