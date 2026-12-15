@@ -1939,3 +1939,9 @@ html body:not(.home) nav.nav>.wrap>.langdd>summary{
   html body:not(.home) nav.nav .brand span,
   html body:not(.home) nav.nav .nav-in .brand span{font-size:11px!important}
 }
+
+/* S2: hub, article, about and contact bodies take the site section rhythm (56px phone / 104px desktop) */
+.pg-body.wrap{padding-top:clamp(56px,8vw,104px)!important;padding-bottom:clamp(56px,8vw,104px)!important}
+.pg-cta.wrap{padding-top:clamp(24px,3vw,44px)!important;padding-bottom:clamp(56px,8vw,104px)!important}
+body > .wrap:has(> .crumbs){padding-top:clamp(56px,8vw,104px)!important}
+article:has(> .wrap > .crumbs){padding-top:clamp(56px,8vw,104px)!important;padding-bottom:clamp(56px,8vw,104px)!important}
