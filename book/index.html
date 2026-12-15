@@ -51,7 +51,10 @@ window.addEventListener('load',go);setTimeout(go,700);
 .bfrom{margin:12px 0 0;font-size:1.06rem;font-weight:600;color:#f3ece1;text-shadow:0 1px 12px rgba(0,0,0,.6)}
 .bcta{display:inline-flex;align-items:center;gap:.5em;background:#158443;color:#fff!important;text-decoration:none;font-weight:800;font-size:1.02rem;padding:14px 26px;border-radius:999px;margin:18px 0 0;box-shadow:0 10px 28px rgba(0,0,0,.35)}
 .bcta:hover{background:#0f6d37}
-@media (min-width:901px){.bhero{min-height:600px!important}.bhero .bwrap{padding-bottom:84px}.bline{max-width:34em}.enq{max-width:760px;margin-left:auto;margin-right:auto}}
+/* hero hugs its content on both widths: the page's job is to collect a date */
+.bhero{min-height:0!important}
+.bhero .bwrap{padding-bottom:26px!important;padding-top:26px!important}
+@media (min-width:901px){.bline{max-width:34em}.enq{max-width:760px;margin-left:auto;margin-right:auto}}
 .bfrom b{color:#fff;font-weight:800}
 @media (max-width:900px){.bfrom{display:none}}
 .bk .bprice span{display:block;font-weight:500;font-size:.92rem;color:#e8dfd2;margin-top:2px}
