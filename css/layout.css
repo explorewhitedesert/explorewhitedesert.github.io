@@ -1987,3 +1987,21 @@ html.wd-cookie-open body{padding-bottom:calc(var(--cookieH,56px) + 96px)!importa
     bottom:calc(var(--cookieH,56px) + 18px)!important;width:auto!important
   }
 }
+/* B1: one button box across the site: same height, padding, radius, border, label size and weight.
+   The top strip, the bottom bars, the cookie strip, the small .btn-sm variant and the photo-band
+   subhero button keep their own geometry. */
+html body .btn:not(.nav-cta):not(.btn-sm):not(nav *):not(.sticky *):not(.ewd-pb *):not(.wd-cookie *):not(.ewd-top *):not(.subhero *){
+  box-sizing:border-box!important;
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  min-height:56px!important;height:auto!important;
+  padding:15px 24px!important;border-radius:999px!important;
+  font-size:15.68px!important;font-weight:700!important;line-height:1.15!important;
+  text-align:center!important;text-decoration:none!important;
+  border-style:solid!important;border-width:1px!important
+}
+@media (max-width:760px){
+  html body .btn:not(.nav-cta):not(.btn-sm):not(nav *):not(.sticky *):not(.ewd-pb *):not(.wd-cookie *):not(.ewd-top *):not(.subhero *){min-height:52px!important;padding:14px 20px!important}
+}
+/* one primary green for the WhatsApp primary, outside the bars */
+html body a.btn-wa:not(.sticky *):not(.ewd-pb *):not(.nav-cta),
+html body button.btn-wa:not(.sticky *):not(.ewd-pb *):not(.nav-cta){background:#158443!important;border-color:#158443!important;color:#fff!important}
