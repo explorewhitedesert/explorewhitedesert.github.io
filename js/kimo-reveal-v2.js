@@ -575,8 +575,11 @@
         var e=els[j];
         if(e===pop||pop.contains(e)) continue;
         if(e===document.body||e===document.documentElement) continue;
-        var t=(e.textContent||'').trim();
-        if(t&&e.getBoundingClientRect().height>0) return true;
+        if(e.getBoundingClientRect().height<1) continue;
+        if(e.tagName==='IMG'||e.tagName==='svg'||e.tagName==='VIDEO') return true;
+        for(var n=e.firstChild;n;n=n.nextSibling){
+          if(n.nodeType===3&&n.nodeValue.trim()) return true;
+        }
       }
     }
     return false;
