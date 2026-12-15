@@ -192,7 +192,7 @@ body.kimo-open #kimoPop{visibility:hidden;pointer-events:none}
 html body.home:has(#kimoPop) .glance ul{padding-right:74px!important}
 /* Above 1433px the centred English row already ends before the photo; the Arabic row runs
    flush to the right edge at every width, so it keeps the gutter. */
-@media (min-width:1434px){html[dir=ltr] body.home:has(#kimoPop) .glance ul{padding-right:0!important}}
+
 @media (max-width:900px){#kimoPop{width:52px;height:68px}}
 
 /* Reserve room for the closed photo beside the price copy on phones. */
