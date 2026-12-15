@@ -5,6 +5,7 @@
   var hero=document.querySelector('.hero.hero-home');
   var rope=document.getElementById('kimoRopeBtn');
   var stage=document.getElementById('kimoStage');
+  var popEl=document.getElementById('kimoPop');
   if(!hero||!stage) return;
 
   var stop=function(){}, start=function(){};
@@ -353,6 +354,7 @@
     document.body.classList.add('kimo-open');
     stage.removeAttribute('aria-hidden');
     if(rope) rope.setAttribute('aria-expanded','true');
+    if(popEl){ popEl.setAttribute('aria-expanded','true'); stage.querySelector('.kimo-x').focus({preventScroll:true}); }
     placeChat();
     setTimeout(placeChat,60);
     setTimeout(placeChat,1000);
@@ -367,6 +369,7 @@
     var pin=hero.querySelector('.hc-slide.kimo-pin'); if(pin) pin.classList.remove('kimo-pin');
     stage.setAttribute('aria-hidden','true');
     if(rope) rope.setAttribute('aria-expanded','false');
+    if(popEl){ popEl.setAttribute('aria-expanded','false'); schedulePop(); popEl.focus({preventScroll:true}); }
     if(wa) wa.classList.remove('on');
     lines.forEach(function(el){ el.classList.remove('show','typing'); el.textContent=''; });
     start();
@@ -406,27 +409,84 @@
 
   if(rope){ for(var k=0;k<90;k++) simulate(); draw(); start(); }
 
-  /* the hero pop photo is the trigger now: the same reveal the rope used to open */
-  var popEl=document.getElementById('kimoPop');
+  /* Keep the closed trigger visible without sitting on the bottom bars or hero links. */
+  var popFrame=0, movingBars=new Set();
+  function schedulePop(){
+    if(popEl&&!popFrame) popFrame=requestAnimationFrame(placePop);
+  }
+  function placePop(){
+    popFrame=0;
+    var view=document.documentElement.clientHeight;
+    var r=popEl.getBoundingClientRect(), bottom=view-12;
+    function rect(el){
+      if(!el.getClientRects().length) return null;
+      var box=el.getBoundingClientRect(), cs=getComputedStyle(el);
+      return (box.width&&box.height&&cs.visibility==='visible'&&Number(cs.opacity)>0)?box:null;
+    }
+    function across(b){ return b.right>r.left-6&&b.left<r.right+6; }
+    var cookieOpen=document.documentElement.classList.contains('wd-cookie-open');
+    document.querySelectorAll('.sticky,.ewd-pb,.wd-cookie').forEach(function(el){
+      var b=el.getBoundingClientRect(), cs=getComputedStyle(el);
+      if(!b.width||!b.height||!across(b)||cs.position!=='fixed') return;
+      var booking=el.matches('.sticky,.ewd-pb');
+      var on=(!el.classList.contains('bar-hidden')&&cs.visibility==='visible')||(cookieOpen&&el.matches('.sticky,.wd-cookie'));
+      /* Reserve the final position while a booking bar slides in, not its first
+         frame below the viewport. Also follow the painted bar while it slides out. */
+      if(on&&booking&&cs.bottom!=='auto') bottom=Math.min(bottom,view-parseFloat(cs.bottom)-b.height-8);
+      if(cs.visibility==='visible'&&Number(cs.opacity)>0&&b.top<view&&b.bottom>view/2) bottom=Math.min(bottom,b.top-8);
+    });
+    var keepClear=[];
+    hero.querySelectorAll('h1, .hero-in a, .hero-in button, .hc-dots, .hc-arrow').forEach(function(el){
+      var b=rect(el);
+      if(b&&across(b)&&b.bottom>0&&b.top<view) keepClear.push(b);
+    });
+    keepClear.sort(function(a,b){return b.top-a.top;});
+    keepClear.forEach(function(b){
+      if(b.top-8<bottom&&b.bottom+8>bottom-r.height) bottom=b.top-8;
+    });
+    popEl.style.setProperty('--kimo-pop-bottom',Math.round(view-bottom)+'px');
+    if(movingBars.size) schedulePop();
+  }
   if(popEl){
-    var popPhoto=popEl.querySelector('.kp-photo');
-    if(popPhoto){ popPhoto.addEventListener('click',function(e){
-      e.preventDefault();
-      /* the reveal plays in front of the hero: lift the page there first if the visitor is down at the band */
-      var y=window.pageYOffset||document.documentElement.scrollTop||0;
-      if(y>12){
-        try{ window.scrollTo({top:0,behavior:'smooth'}); }catch(err){ window.scrollTo(0,0); }
+    placePop();
+    window.addEventListener('scroll',schedulePop,{passive:true});
+    window.addEventListener('resize',schedulePop);
+    if(window.visualViewport) window.visualViewport.addEventListener('resize',schedulePop);
+    if(document.fonts&&document.fonts.ready) document.fonts.ready.then(schedulePop);
+    window.addEventListener('load',schedulePop,{once:true});
+    var popObserver=new MutationObserver(schedulePop);
+    var popResize=window.ResizeObserver&&new ResizeObserver(schedulePop);
+    [document.body,document.documentElement,hero].forEach(function(el){
+      popObserver.observe(el,{attributes:true,attributeFilter:['class','style']});
+      if(popResize) popResize.observe(el);
+    });
+    document.querySelectorAll('.sticky,.ewd-pb,.wd-cookie').forEach(function(el){
+      popObserver.observe(el,{attributes:true,attributeFilter:['class','hidden','style']});
+      if(popResize) popResize.observe(el);
+      el.addEventListener('transitionrun',function(e){
+        if(e.target===el&&e.propertyName==='transform'){ movingBars.add(el); schedulePop(); }
+      });
+      function stopTracking(e){
+        if(e.target===el&&e.propertyName==='transform'){ movingBars.delete(el); schedulePop(); }
+      }
+      el.addEventListener('transitionend',stopTracking);
+      el.addEventListener('transitioncancel',stopTracking);
+    });
+    popEl.addEventListener('click',function(){
+      /* Open in the hero, even when the guest has scrolled down the page. */
+      if(window.pageYOffset>12){
+        window.scrollTo({top:0,behavior:'smooth'});
         var opened=false, open=function(){
           if(opened) return; opened=true;
           window.removeEventListener('scrollend',open);
           window.removeEventListener('scroll',onScroll);
           reveal();
         };
-        var onScroll=function(){ if((window.pageYOffset||0)<=12) open(); };
+        var onScroll=function(){ if(window.pageYOffset<=12) open(); };
         if('onscrollend' in window) window.addEventListener('scrollend',open);
         window.addEventListener('scroll',onScroll,{passive:true});
         setTimeout(open,450);
       } else { reveal(); }
-    }); }
+    });
   }
 })();

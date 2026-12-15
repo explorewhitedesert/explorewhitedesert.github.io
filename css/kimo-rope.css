@@ -173,3 +173,17 @@ body .sticky .pay{font-size:10px!important;line-height:1.3!important;letter-spac
 }
 
 
+
+/* The closed homepage invitation is fixed to the viewport, outside the hero's clipping.
+   The script lifts it above any visible booking bar or cookie notice. */
+#kimoPop{
+  position:fixed;right:calc(12px + env(safe-area-inset-right));
+  bottom:var(--kimo-pop-bottom,calc(12px + env(safe-area-inset-bottom)));
+  z-index:935;width:62px;height:84px;box-sizing:border-box;
+  display:grid;place-items:center;border:0;padding:0;background:transparent;cursor:pointer;
+}
+#kimoPop .kp-photo{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(-1px 0 0 rgba(255,216,158,.55))}
+#kimoPop .kp-say{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#kimoPop:focus-visible{outline:2px solid #c9a227;outline-offset:3px;border-radius:10px}
+body.kimo-open #kimoPop{visibility:hidden;pointer-events:none}
+@media (max-width:900px){#kimoPop{width:52px;height:68px}}
