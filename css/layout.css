@@ -2119,11 +2119,13 @@ html body .guides-footer .wrap{max-width:none!important;width:100%!important;mar
   html body footer:not(.foot):has(.footcols) div:not(.waCta){justify-content:flex-start!important}
   html body footer p.wd-legal,html body footer .wd-legal{font-size:0!important}
   html body footer p.wd-legal a,html body footer .wd-legal a{font-size:13.12px!important;display:block!important;margin:0!important}
+  /* 20261215cn: the phone footer went back to plain text links. The chip rule from 99b7f13c2
+     (07:27 today) drew every footer link as a rounded outlined button, which turned the phone
+     footer into a panel of nineteen pills, taller than the content above it. Links are links. */
   html body footer:not(.foot):has(.footcols) .footnav>a,
   html body footer:not(.foot):has(.footcols) .footguides>a,
   html body footer:not(.foot):has(.footcols) .social>a{
-    border:1px solid rgba(43,28,16,.22)!important;border-radius:999px!important;
-    padding:6px 10px!important;background:transparent!important
+    border:0!important;border-radius:0!important;padding:0!important;background:none!important
   }
   html body footer .fsep,html body .foot .fsep{display:none!important}
 }
