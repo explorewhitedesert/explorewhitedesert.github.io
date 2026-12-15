@@ -1676,3 +1676,6 @@ html[dir="rtl"] footer .nap{direction:ltr;unicode-bidi:isolate;text-align:right!
 /* Arabic timeline: the dot sits inside the card instead of being clipped at its edge. */
 html[dir="rtl"] .tl{padding-inline-start:36px!important}
 html[dir="rtl"] .tl-stop::before{inset-inline-start:-24px}
+
+/* Korean and CJK language names: give the glyphs a font that has them. */
+.ewd-langs,.hw-panel,.xlangs,.langs{font-family:inherit,"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Hiragino Sans","Yu Gothic",sans-serif}
