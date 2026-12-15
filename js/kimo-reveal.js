@@ -388,10 +388,7 @@
         if(revealed) return;
         autoOpen=true;
         reveal();
-        setTimeout(function(){
-          window.__ewdKimoDone=true;
-          if(revealed) hide();
-        },5200);
+        window.__ewdKimoDone=true;
       },1000);
     }
   }catch(e){}
