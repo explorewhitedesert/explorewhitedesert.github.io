@@ -4,9 +4,6 @@
   <loc>https://explorewhitedesert.com/about/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/about/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/about/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/about/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/about/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/men-nahnu/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/o-nas/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/om-os/"/>
@@ -43,22 +40,21 @@
 <url>
   <loc>https://explorewhitedesert.com/ar/al-jabal-al-kristali/</loc>
   <lastmod>2026-12-15</lastmod>
-  <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/al-jabal-al-kristali/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/crystal-mountain/"/>
-  <xhtml:link rel="alternate" hreflang="zh" href="https://explorewhitedesert.com/zh/shuijing-shan/"/>
-  <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://explorewhitedesert.com/zh/shuijing-shan/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/crystal-mountain/"/>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/al-jabal-al-kristali/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/montana-de-cristal/"/>
+  <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/montana-de-cristal/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.com/ja/kurisutaru-maunten/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.com/ko/keuriseutal-maunteun/"/>
-  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/crystal-mountain/"/>
+  <xhtml:link rel="alternate" hreflang="zh" href="https://explorewhitedesert.com/zh/shuijing-shan/"/>
+  <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://explorewhitedesert.com/zh/shuijing-shan/"/>
  </url>
 <url>
   <loc>https://explorewhitedesert.com/ar/al-sahra-al-bayda-laylah-min-al-qahira/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/al-sahra-al-bayda-laylah-min-al-qahira/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-overnight-from-cairo/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/white-desert-overnight-from-cairo/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/white-desert-overnight-from-cairo/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/white-desert-overnight-from-cairo/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/bila-poust-noc-z-kahiry/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weisse-wueste-uebernachtung-ab-kairo/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/desierto-blanco-noche-desde-el-cairo/"/>
@@ -79,9 +75,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/al-sahra-al-bayda-wa-al-sawda/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/black-and-white-desert-tour/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/black-and-white-desert-tour/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/black-and-white-desert-tour/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/black-and-white-desert-tour/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/schwarz-weisse-wueste-tour/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/desierto-blanco-y-negro/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/desierto-blanco-y-negro/"/>
@@ -101,9 +94,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/al-suwar/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/gallery/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/gallery/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/gallery/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/gallery/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/galerie/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/galleri/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/galerie/"/>
@@ -126,10 +116,6 @@
   <loc>https://explorewhitedesert.com/ar/al-wahat-al-bahariya/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/al-wahat-al-bahariya/"/>
-  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/bahariya-oasis-guide/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/bahariya-oasis-guide/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/bahariya-oasis-guide/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/bahariya-oasis-guide/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/bahariya-oase-guide/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/guia-oasis-bahariya/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/guia-oasis-bahariya/"/>
@@ -144,16 +130,12 @@
   <xhtml:link rel="alternate" hreflang="zh" href="https://explorewhitedesert.com/zh/bahaliya-lvzhou/"/>
   <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://explorewhitedesert.com/zh/bahaliya-lvzhou/"/>
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.com/pl/oaza-bahariya-przewodnik/"/>
-  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/guides/bahariya-oasis-guide/"/>
  </url>
 <url>
   <loc>https://explorewhitedesert.com/ar/ayna-al-sahra-al-bayda/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="ar-EG" href="https://explorewhitedesert.com/ar/ayna-al-sahra-al-bayda/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/where-is-the-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/where-is-the-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/where-is-the-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/where-is-the-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/ayna-al-sahra-al-bayda/"/>
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.com/pl/gdzie-jest-biala-pustynia/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.com/nl/waar-ligt-de-witte-woestijn/"/>
@@ -165,9 +147,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/booking-policy/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/booking-policy/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/booking-policy/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/booking-policy/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/booking-policy/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/booking-policy/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/booking-policy/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/booking-policy/"/>
@@ -215,9 +194,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/faq/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/faq/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/faq/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/faq/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/faq/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/faq/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/faq/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/faq/"/>
@@ -236,9 +212,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/hajz-safari-al-sahra-al-bayda/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/how-to-book-white-desert-tour/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/how-to-book-white-desert-tour/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/how-to-book-white-desert-tour/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/how-to-book-white-desert-tour/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/jak-zarezervovat-vylet-bila-poust/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/guides/book-hvide-oerknen-tur/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/weisse-wueste-tour-buchen/"/>
@@ -261,9 +234,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/hal-al-sahra-al-bayda-amina/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/je-bila-poust-bezpecna/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/guides/er-den-hvide-oerknen-sikker/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/ist-die-weisse-wueste-sicher/"/>
@@ -286,9 +256,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/guides/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/"/>
@@ -311,9 +278,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/ma-tahmluh-al-sahra-al-bayda-disamber/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/white-desert-december-packing-list/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/white-desert-december-packing-list/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/white-desert-december-packing-list/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/white-desert-december-packing-list/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/co-sbalit-bila-poust-prosinec/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/guides/pakkeliste-hvide-oerknen-december/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/weisse-wueste-packliste-dezember/"/>
@@ -336,9 +300,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/rihlat-yawm-aw-mabit-al-sahra-al-bayda/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/white-desert-day-trip-vs-overnight/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/white-desert-day-trip-vs-overnight/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/white-desert-day-trip-vs-overnight/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/white-desert-day-trip-vs-overnight/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/jednodenni-vylet-nebo-s-noclehem-bila-poust/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/guides/dagstur-eller-overnatning-den-hvide-oerknen/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/tagesausflug-oder-uebernachtung-weisse-wueste/"/>
@@ -361,9 +322,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/takalif-safari-al-sahra-al-bayda/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/white-desert-tour-price/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/white-desert-tour-price/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/white-desert-tour-price/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/white-desert-tour-price/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/cena-vyletu-bila-poust/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/weisse-wueste-tour-kosten/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/precio-tour-desierto-blanco/"/>
@@ -386,9 +344,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/"/>
@@ -414,9 +369,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/ittasil-bina/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/contact/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/contact/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/contact/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/contact/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/kontakt/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/kontakt/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/kontakt/"/>
@@ -442,9 +394,6 @@
   <loc>https://explorewhitedesert.com/ar/krismas-wa-ras-al-sana-fi-al-sahra-al-bayda/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/ar/krismas-wa-ras-al-sana-fi-al-sahra-al-bayda/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/ar/krismas-wa-ras-al-sana-fi-al-sahra-al-bayda/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/ar/krismas-wa-ras-al-sana-fi-al-sahra-al-bayda/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/ar/krismas-wa-ras-al-sana-fi-al-sahra-al-bayda/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/krismas-wa-ras-al-sana-fi-al-sahra-al-bayda/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/ar/krismas-wa-ras-al-sana-fi-al-sahra-al-bayda/"/>
  </url>
@@ -453,9 +402,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/men-nahnu/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/about/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/about/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/about/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/about/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/o-nas/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/om-os/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/ueber-uns/"/>
@@ -485,9 +431,6 @@
   <loc>https://explorewhitedesert.com/ar/muqarana-al-farafra-wa-al-bahariya/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/ar/muqarana-al-farafra-wa-al-bahariya/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/ar/muqarana-al-farafra-wa-al-bahariya/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/ar/muqarana-al-farafra-wa-al-bahariya/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/ar/muqarana-al-farafra-wa-al-bahariya/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/muqarana-al-farafra-wa-al-bahariya/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/ar/muqarana-al-farafra-wa-al-bahariya/"/>
  </url>
@@ -496,9 +439,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/safari-al-sahra-al-bayda-thalatha-ayyam-kahf-gara/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-safari-3-days-gara-cave/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/white-desert-safari-3-days-gara-cave/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/white-desert-safari-3-days-gara-cave/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/white-desert-safari-3-days-gara-cave/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weisse-wueste-safari-3-tage-gara-hoehle/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/safari-desierto-blanco-3-dias-cueva-gara/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/safari-desierto-blanco-3-dias-cueva-gara/"/>
@@ -515,9 +455,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/safari-al-sahra-al-bayda-yawman/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-safari-2-days/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/white-desert-safari-2-days/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/white-desert-safari-2-days/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/white-desert-safari-2-days/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/bila-poust-safari-2-dny/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/hvide-orken-safari-2-dage/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weisse-wueste-safari-2-tage/"/>
@@ -543,9 +480,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/takhyeem-al-sahra-al-bayda-bahariya/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-camping-bahariya/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/white-desert-camping-bahariya/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/white-desert-camping-bahariya/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/white-desert-camping-bahariya/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/bila-poust-kemping-bahariya/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weisse-wueste-camping-bahariya/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/camping-desierto-blanco-bahariya/"/>
@@ -566,9 +500,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/taqyimat/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/reviews/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/reviews/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/reviews/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/reviews/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/recenze/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/anmeldelser/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/bewertungen/"/>
@@ -664,9 +595,6 @@
   <loc>https://explorewhitedesert.com/bahariya-oasis/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/bahariya-oasis/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/bahariya-oasis/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/bahariya-oasis/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/bahariya-oasis/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/bahariya-oase/"/>
   <xhtml:link rel="alternate" hreflang="de-AT" href="https://explorewhitedesert.com/de/bahariya-oase/"/>
   <xhtml:link rel="alternate" hreflang="de-CH" href="https://explorewhitedesert.com/de/bahariya-oase/"/>
@@ -682,9 +610,6 @@
   <loc>https://explorewhitedesert.com/black-and-white-desert-tour/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/black-and-white-desert-tour/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/black-and-white-desert-tour/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/black-and-white-desert-tour/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/black-and-white-desert-tour/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/schwarz-weisse-wueste-tour/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/desierto-blanco-y-negro/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/desierto-blanco-y-negro/"/>
@@ -700,9 +625,6 @@
   <loc>https://explorewhitedesert.com/blog/bahariya-oasis-first-stop/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/blog/bahariya-oasis-first-stop/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/blog/bahariya-oasis-first-stop/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/blog/bahariya-oasis-first-stop/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/blog/bahariya-oasis-first-stop/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/blog/bahariya-oasis-first-stop/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/blog/bahariya-oase-erste-station/"/>
  </url>
@@ -710,9 +632,6 @@
   <loc>https://explorewhitedesert.com/blog/bedouin-camp-dinner/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/blog/bedouin-camp-dinner/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/blog/bedouin-camp-dinner/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/blog/bedouin-camp-dinner/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/blog/bedouin-camp-dinner/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/blog/bedouin-camp-dinner/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/blog/abendessen-beduinencamp/"/>
  </url>
@@ -720,36 +639,24 @@
   <loc>https://explorewhitedesert.com/blog/black-desert-bahariya-road/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/blog/black-desert-bahariya-road/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/blog/black-desert-bahariya-road/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/blog/black-desert-bahariya-road/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/blog/black-desert-bahariya-road/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/blog/black-desert-bahariya-road/"/>
  </url>
 <url>
   <loc>https://explorewhitedesert.com/blog/black-desert-crystal-mountain-agabat/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/blog/black-desert-crystal-mountain-agabat/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/blog/black-desert-crystal-mountain-agabat/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/blog/black-desert-crystal-mountain-agabat/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/blog/black-desert-crystal-mountain-agabat/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/blog/black-desert-crystal-mountain-agabat/"/>
  </url>
 <url>
   <loc>https://explorewhitedesert.com/blog/christmas-in-the-white-desert/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/blog/christmas-in-the-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/blog/christmas-in-the-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/blog/christmas-in-the-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/blog/christmas-in-the-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/blog/christmas-in-the-white-desert/"/>
  </url>
 <url>
   <loc>https://explorewhitedesert.com/blog/first-white-desert-trip/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/blog/first-white-desert-trip/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/blog/first-white-desert-trip/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/blog/first-white-desert-trip/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/blog/first-white-desert-trip/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/blog/erste-reise-weisse-wueste/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/blog/primer-viaje-desierto-blanco/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/blog/primer-viaje-desierto-blanco/"/>
@@ -761,54 +668,36 @@
   <loc>https://explorewhitedesert.com/blog/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/blog/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/blog/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/blog/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/blog/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/blog/"/>
  </url>
 <url>
   <loc>https://explorewhitedesert.com/blog/new-years-eve-white-desert/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/blog/new-years-eve-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/blog/new-years-eve-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/blog/new-years-eve-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/blog/new-years-eve-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/blog/new-years-eve-white-desert/"/>
  </url>
 <url>
   <loc>https://explorewhitedesert.com/blog/sandboarding-white-desert/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/blog/sandboarding-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/blog/sandboarding-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/blog/sandboarding-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/blog/sandboarding-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/blog/sandboarding-white-desert/"/>
  </url>
 <url>
   <loc>https://explorewhitedesert.com/blog/sunrise-sunset-white-desert/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/blog/sunrise-sunset-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/blog/sunrise-sunset-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/blog/sunrise-sunset-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/blog/sunrise-sunset-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/blog/sunrise-sunset-white-desert/"/>
  </url>
 <url>
   <loc>https://explorewhitedesert.com/blog/white-desert-overnight-cost/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/blog/white-desert-overnight-cost/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/blog/white-desert-overnight-cost/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/blog/white-desert-overnight-cost/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/blog/white-desert-overnight-cost/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/blog/white-desert-overnight-cost/"/>
  </url>
 <url>
   <loc>https://explorewhitedesert.com/blog/white-desert-rock-formations/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/blog/white-desert-rock-formations/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/blog/white-desert-rock-formations/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/blog/white-desert-rock-formations/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/blog/white-desert-rock-formations/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/blog/white-desert-rock-formations/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/blog/white-desert-rock-formations/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/blog/white-desert-rock-formations/"/>
@@ -822,9 +711,6 @@
   <loc>https://explorewhitedesert.com/blog/white-desert-solo-traveler/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/blog/white-desert-solo-traveler/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/blog/white-desert-solo-traveler/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/blog/white-desert-solo-traveler/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/blog/white-desert-solo-traveler/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/blog/white-desert-solo-traveler/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/blog/allein-reisen-weisse-wueste/"/>
  </url>
@@ -832,9 +718,6 @@
   <loc>https://explorewhitedesert.com/blog/white-desert-with-kids/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/blog/white-desert-with-kids/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/blog/white-desert-with-kids/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/blog/white-desert-with-kids/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/blog/white-desert-with-kids/"/>
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.com/pl/biala-pustynia-z-dziecmi/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/blog/white-desert-with-kids/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/blog/weisse-wueste-mit-kindern/"/>
@@ -843,9 +726,6 @@
   <loc>https://explorewhitedesert.com/book/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/book/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/book/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/book/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/book/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/book/"/>
  </url>
 <url>
@@ -853,9 +733,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/booking-policy/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/booking-policy/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/booking-policy/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/booking-policy/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/booking-policy/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/booking-policy/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/booking-policy/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/booking-policy/"/>
@@ -886,9 +763,6 @@
   <loc>https://explorewhitedesert.com/christmas-new-year-white-desert/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/christmas-new-year-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/christmas-new-year-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/christmas-new-year-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/christmas-new-year-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/vanoce-novy-rok-bila-poust/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/jul-nytaar-hvide-orken/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weihnachten-silvester-weisse-wueste/"/>
@@ -906,9 +780,6 @@
   <loc>https://explorewhitedesert.com/contact/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/contact/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/contact/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/contact/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/contact/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/ittasil-bina/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/kontakt/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/kontakt/"/>
@@ -931,23 +802,20 @@
   <loc>https://explorewhitedesert.com/crystal-mountain/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/crystal-mountain/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/crystal-mountain/"/>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/al-jabal-al-kristali/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/montana-de-cristal/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/montana-de-cristal/"/>
-  <xhtml:link rel="alternate" hreflang="zh" href="https://explorewhitedesert.com/zh/shuijing-shan/"/>
-  <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://explorewhitedesert.com/zh/shuijing-shan/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.com/ja/kurisutaru-maunten/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.com/ko/keuriseutal-maunteun/"/>
-  <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/al-jabal-al-kristali/"/>
-  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/crystal-mountain/"/>
+  <xhtml:link rel="alternate" hreflang="zh" href="https://explorewhitedesert.com/zh/shuijing-shan/"/>
+  <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://explorewhitedesert.com/zh/shuijing-shan/"/>
  </url>
 <url>
   <loc>https://explorewhitedesert.com/cs/bila-poust-kemping-bahariya/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/bila-poust-kemping-bahariya/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-camping-bahariya/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/white-desert-camping-bahariya/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/white-desert-camping-bahariya/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/white-desert-camping-bahariya/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/takhyeem-al-sahra-al-bayda-bahariya/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weisse-wueste-camping-bahariya/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/camping-desierto-blanco-bahariya/"/>
@@ -968,9 +836,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/bila-poust-noc-z-kahiry/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-overnight-from-cairo/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/white-desert-overnight-from-cairo/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/white-desert-overnight-from-cairo/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/white-desert-overnight-from-cairo/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/al-sahra-al-bayda-laylah-min-al-qahira/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weisse-wueste-uebernachtung-ab-kairo/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/desierto-blanco-noche-desde-el-cairo/"/>
@@ -991,9 +856,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/bila-poust-safari-2-dny/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-safari-2-days/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/white-desert-safari-2-days/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/white-desert-safari-2-days/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/white-desert-safari-2-days/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/safari-al-sahra-al-bayda-yawman/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/hvide-orken-safari-2-dage/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weisse-wueste-safari-2-tage/"/>
@@ -1025,9 +887,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/booking-policy/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/booking-policy/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/booking-policy/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/booking-policy/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/booking-policy/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/booking-policy/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/booking-policy/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/booking-policy/"/>
@@ -1075,9 +934,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/galerie/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/gallery/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/gallery/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/gallery/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/gallery/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/al-suwar/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/galleri/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/galerie/"/>
@@ -1101,9 +957,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/cena-vyletu-bila-poust/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/white-desert-tour-price/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/white-desert-tour-price/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/white-desert-tour-price/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/white-desert-tour-price/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/takalif-safari-al-sahra-al-bayda/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/weisse-wueste-tour-kosten/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/precio-tour-desierto-blanco/"/>
@@ -1126,9 +979,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/co-sbalit-bila-poust-prosinec/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/white-desert-december-packing-list/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/white-desert-december-packing-list/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/white-desert-december-packing-list/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/white-desert-december-packing-list/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/ma-tahmluh-al-sahra-al-bayda-disamber/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/guides/pakkeliste-hvide-oerknen-december/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/weisse-wueste-packliste-dezember/"/>
@@ -1151,9 +1001,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/guides/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/"/>
@@ -1176,9 +1023,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/jak-zarezervovat-vylet-bila-poust/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/how-to-book-white-desert-tour/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/how-to-book-white-desert-tour/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/how-to-book-white-desert-tour/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/how-to-book-white-desert-tour/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/hajz-safari-al-sahra-al-bayda/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/guides/book-hvide-oerknen-tur/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/weisse-wueste-tour-buchen/"/>
@@ -1201,9 +1045,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/je-bila-poust-bezpecna/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/hal-al-sahra-al-bayda-amina/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/guides/er-den-hvide-oerknen-sikker/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/ist-die-weisse-wueste-sicher/"/>
@@ -1226,9 +1067,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/jednodenni-vylet-nebo-s-noclehem-bila-poust/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/white-desert-day-trip-vs-overnight/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/white-desert-day-trip-vs-overnight/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/white-desert-day-trip-vs-overnight/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/white-desert-day-trip-vs-overnight/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/rihlat-yawm-aw-mabit-al-sahra-al-bayda/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/guides/dagstur-eller-overnatning-den-hvide-oerknen/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/tagesausflug-oder-uebernachtung-weisse-wueste/"/>
@@ -1251,9 +1089,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/"/>
@@ -1278,21 +1113,12 @@
   <loc>https://explorewhitedesert.com/cs/jeden-den-nebo-noc/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/jeden-den-nebo-noc/"/>
-  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/blog/white-desert-night-sky/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/blog/white-desert-night-sky/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/blog/white-desert-night-sky/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/blog/white-desert-night-sky/"/>
-  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/blog/white-desert-night-sky/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/blog/sternenhimmel-weisse-wueste/"/>
  </url>
 <url>
   <loc>https://explorewhitedesert.com/cs/kde-je-bila-poust/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/kde-je-bila-poust/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/where-is-the-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/where-is-the-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/where-is-the-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/where-is-the-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/ayna-al-sahra-al-bayda/"/>
   <xhtml:link rel="alternate" hreflang="ar-EG" href="https://explorewhitedesert.com/ar/ayna-al-sahra-al-bayda/"/>
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.com/pl/gdzie-jest-biala-pustynia/"/>
@@ -1304,9 +1130,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/kontakt/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/contact/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/contact/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/contact/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/contact/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/ittasil-bina/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/kontakt/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/kontakt/"/>
@@ -1329,9 +1152,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/o-nas/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/about/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/about/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/about/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/about/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/men-nahnu/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/om-os/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/ueber-uns/"/>
@@ -1354,9 +1174,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/recenze/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/reviews/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/reviews/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/reviews/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/reviews/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/anmeldelser/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/bewertungen/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/opiniones/"/>
@@ -1424,9 +1241,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/vanoce-novy-rok-bila-poust/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/christmas-new-year-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/christmas-new-year-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/christmas-new-year-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/christmas-new-year-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/jul-nytaar-hvide-orken/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weihnachten-silvester-weisse-wueste/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/navidad-ano-nuevo-desierto-blanco/"/>
@@ -1444,9 +1258,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/anmeldelser/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/reviews/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/reviews/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/reviews/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/reviews/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/recenze/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/bewertungen/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/opiniones/"/>
@@ -1470,9 +1281,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/blog/white-desert-rock-formations/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/blog/white-desert-rock-formations/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/blog/white-desert-rock-formations/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/blog/white-desert-rock-formations/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/blog/white-desert-rock-formations/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/blog/white-desert-rock-formations/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/blog/white-desert-rock-formations/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/blog/white-desert-rock-formations/"/>
@@ -1486,9 +1294,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/booking-policy/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/booking-policy/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/booking-policy/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/booking-policy/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/booking-policy/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/booking-policy/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/booking-policy/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/booking-policy/"/>
@@ -1536,9 +1341,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/galleri/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/gallery/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/gallery/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/gallery/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/gallery/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/al-suwar/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/galerie/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/galerie/"/>
@@ -1562,9 +1364,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/guides/book-hvide-oerknen-tur/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/how-to-book-white-desert-tour/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/how-to-book-white-desert-tour/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/how-to-book-white-desert-tour/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/how-to-book-white-desert-tour/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/hajz-safari-al-sahra-al-bayda/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/jak-zarezervovat-vylet-bila-poust/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/weisse-wueste-tour-buchen/"/>
@@ -1587,9 +1386,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/guides/dagstur-eller-overnatning-den-hvide-oerknen/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/white-desert-day-trip-vs-overnight/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/white-desert-day-trip-vs-overnight/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/white-desert-day-trip-vs-overnight/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/white-desert-day-trip-vs-overnight/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/rihlat-yawm-aw-mabit-al-sahra-al-bayda/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/jednodenni-vylet-nebo-s-noclehem-bila-poust/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/tagesausflug-oder-uebernachtung-weisse-wueste/"/>
@@ -1612,9 +1408,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/guides/er-den-hvide-oerknen-sikker/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/hal-al-sahra-al-bayda-amina/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/je-bila-poust-bezpecna/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/ist-die-weisse-wueste-sicher/"/>
@@ -1637,9 +1430,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/guides/hvide-orknen-tur-pris/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/white-desert-tour-price/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/white-desert-tour-price/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/white-desert-tour-price/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/white-desert-tour-price/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/takalif-safari-al-sahra-al-bayda/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/cena-vyletu-bila-poust/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/weisse-wueste-tour-kosten/"/>
@@ -1662,9 +1452,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/guides/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/"/>
@@ -1687,9 +1474,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/guides/pakkeliste-hvide-oerknen-december/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/white-desert-december-packing-list/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/white-desert-december-packing-list/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/white-desert-december-packing-list/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/white-desert-december-packing-list/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/ma-tahmluh-al-sahra-al-bayda-disamber/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/co-sbalit-bila-poust-prosinec/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/weisse-wueste-packliste-dezember/"/>
@@ -1718,9 +1502,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/hvide-orken-safari-2-dage/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-safari-2-days/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/white-desert-safari-2-days/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/white-desert-safari-2-days/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/white-desert-safari-2-days/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/safari-al-sahra-al-bayda-yawman/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/bila-poust-safari-2-dny/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weisse-wueste-safari-2-tage/"/>
@@ -1746,9 +1527,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/"/>
@@ -1774,9 +1552,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/jul-nytaar-hvide-orken/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/christmas-new-year-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/christmas-new-year-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/christmas-new-year-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/christmas-new-year-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/vanoce-novy-rok-bila-poust/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weihnachten-silvester-weisse-wueste/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/navidad-ano-nuevo-desierto-blanco/"/>
@@ -1794,9 +1569,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/kontakt/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/contact/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/contact/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/contact/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/contact/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/ittasil-bina/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/kontakt/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/kontakt/"/>
@@ -1819,9 +1591,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/om-os/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/about/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/about/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/about/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/about/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/men-nahnu/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/o-nas/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/ueber-uns/"/>
@@ -1888,9 +1657,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/white-desert-from-cairo-hotels/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-from-cairo-hotels/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/white-desert-from-cairo-hotels/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/white-desert-from-cairo-hotels/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/white-desert-from-cairo-hotels/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/white-desert-from-cairo-hotels/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/white-desert-from-cairo-hotels/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/white-desert-from-cairo-hotels/"/>
@@ -1906,9 +1672,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/white-desert-from-hurghada/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-from-hurghada/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/white-desert-from-hurghada/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/white-desert-from-hurghada/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/white-desert-from-hurghada/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/white-desert-from-hurghada/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/white-desert-from-hurghada/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/white-desert-from-hurghada/"/>
@@ -1925,9 +1688,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/white-desert-from-luxor/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-from-luxor/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/white-desert-from-luxor/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/white-desert-from-luxor/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/white-desert-from-luxor/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/white-desert-from-luxor/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/white-desert-from-luxor/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/white-desert-from-luxor/"/>
@@ -1943,9 +1703,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/white-desert-from-sharm-el-sheikh/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-from-sharm-el-sheikh/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/white-desert-from-sharm-el-sheikh/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/white-desert-from-sharm-el-sheikh/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/white-desert-from-sharm-el-sheikh/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/white-desert-from-sharm-el-sheikh/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/white-desert-from-sharm-el-sheikh/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/white-desert-from-sharm-el-sheikh/"/>
@@ -1961,9 +1718,6 @@
   <loc>https://explorewhitedesert.com/de/bahariya-oase/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/bahariya-oasis/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/bahariya-oasis/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/bahariya-oasis/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/bahariya-oasis/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/bahariya-oase/"/>
   <xhtml:link rel="alternate" hreflang="de-AT" href="https://explorewhitedesert.com/de/bahariya-oase/"/>
   <xhtml:link rel="alternate" hreflang="de-CH" href="https://explorewhitedesert.com/de/bahariya-oase/"/>
@@ -1980,9 +1734,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/bewertungen/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/reviews/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/reviews/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/reviews/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/reviews/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/recenze/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/anmeldelser/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/opiniones/"/>
@@ -2006,9 +1757,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/blog/abendessen-beduinencamp/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/blog/bedouin-camp-dinner/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/blog/bedouin-camp-dinner/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/blog/bedouin-camp-dinner/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/blog/bedouin-camp-dinner/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/blog/bedouin-camp-dinner/"/>
  </url>
 <url>
@@ -2016,9 +1764,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/blog/allein-reisen-weisse-wueste/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/blog/white-desert-solo-traveler/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/blog/white-desert-solo-traveler/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/blog/white-desert-solo-traveler/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/blog/white-desert-solo-traveler/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/blog/white-desert-solo-traveler/"/>
  </url>
 <url>
@@ -2026,9 +1771,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/blog/bahariya-oase-erste-station/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/blog/bahariya-oasis-first-stop/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/blog/bahariya-oasis-first-stop/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/blog/bahariya-oasis-first-stop/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/blog/bahariya-oasis-first-stop/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/blog/bahariya-oasis-first-stop/"/>
  </url>
 <url>
@@ -2036,9 +1778,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/blog/erste-reise-weisse-wueste/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/blog/first-white-desert-trip/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/blog/first-white-desert-trip/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/blog/first-white-desert-trip/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/blog/first-white-desert-trip/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/blog/primer-viaje-desierto-blanco/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/blog/primer-viaje-desierto-blanco/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/blog/premier-voyage-desert-blanc/"/>
@@ -2049,21 +1788,12 @@
   <loc>https://explorewhitedesert.com/de/blog/sternenhimmel-weisse-wueste/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/blog/sternenhimmel-weisse-wueste/"/>
-  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/blog/white-desert-night-sky/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/blog/white-desert-night-sky/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/blog/white-desert-night-sky/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/blog/white-desert-night-sky/"/>
-  <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/jeden-den-nebo-noc/"/>
-  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/blog/white-desert-night-sky/"/>
  </url>
 <url>
   <loc>https://explorewhitedesert.com/de/blog/weisse-wueste-mit-kindern/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/blog/weisse-wueste-mit-kindern/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/blog/white-desert-with-kids/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/blog/white-desert-with-kids/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/blog/white-desert-with-kids/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/blog/white-desert-with-kids/"/>
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.com/pl/biala-pustynia-z-dziecmi/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/blog/white-desert-with-kids/"/>
  </url>
@@ -2072,9 +1802,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/blog/white-desert-rock-formations/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/blog/white-desert-rock-formations/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/blog/white-desert-rock-formations/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/blog/white-desert-rock-formations/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/blog/white-desert-rock-formations/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/blog/white-desert-rock-formations/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/blog/white-desert-rock-formations/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/blog/white-desert-rock-formations/"/>
@@ -2088,9 +1815,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/booking-policy/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/booking-policy/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/booking-policy/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/booking-policy/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/booking-policy/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/booking-policy/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/booking-policy/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/booking-policy/"/>
@@ -2138,9 +1862,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/faq/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/faq/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/faq/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/faq/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/faq/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/faq/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/faq/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/faq/"/>
@@ -2159,9 +1880,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/flitterwochen-weisse-wueste/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-honeymoon/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/white-desert-honeymoon/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/white-desert-honeymoon/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/white-desert-honeymoon/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/luna-de-miel-desierto-blanco/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/luna-de-miel-desierto-blanco/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/lune-de-miel-desert-blanc/"/>
@@ -2173,9 +1891,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/galerie/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/gallery/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/gallery/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/gallery/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/gallery/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/al-suwar/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/galerie/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/galleri/"/>
@@ -2198,10 +1913,6 @@
   <loc>https://explorewhitedesert.com/de/guides/bahariya-oase-guide/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/bahariya-oase-guide/"/>
-  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/bahariya-oasis-guide/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/bahariya-oasis-guide/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/bahariya-oasis-guide/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/bahariya-oasis-guide/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/al-wahat-al-bahariya/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/guia-oasis-bahariya/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/guia-oasis-bahariya/"/>
@@ -2216,16 +1927,12 @@
   <xhtml:link rel="alternate" hreflang="zh" href="https://explorewhitedesert.com/zh/bahaliya-lvzhou/"/>
   <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://explorewhitedesert.com/zh/bahaliya-lvzhou/"/>
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.com/pl/oaza-bahariya-przewodnik/"/>
-  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/guides/bahariya-oasis-guide/"/>
  </url>
 <url>
   <loc>https://explorewhitedesert.com/de/guides/beste-reisezeit-weisse-wueste/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/beste-reisezeit-weisse-wueste/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/best-time-to-visit-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/best-time-to-visit-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/best-time-to-visit-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/best-time-to-visit-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/mejor-epoca-desierto-blanco/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/mejor-epoca-desierto-blanco/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/meilleure-periode-desert-blanc/"/>
@@ -2243,9 +1950,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/beste-wuestentouren-ab-kairo/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/best-desert-trips-from-cairo/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/best-desert-trips-from-cairo/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/best-desert-trips-from-cairo/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/best-desert-trips-from-cairo/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.com/ko/guides/kairo-hayan-sagmak-tueo-bigyo/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/guides/best-desert-trips-from-cairo/"/>
  </url>
@@ -2254,9 +1958,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/cairo-travel-guide-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/cairo-travel-guide-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/cairo-travel-guide-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/cairo-travel-guide-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/cairo-travel-guide-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/cairo-travel-guide-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/cairo-travel-guide-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/cairo-travel-guide-white-desert/"/>
@@ -2272,9 +1973,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/egyptian-museum-grand-egyptian-museum-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/egyptian-museum-grand-egyptian-museum-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/egyptian-museum-grand-egyptian-museum-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/egyptian-museum-grand-egyptian-museum-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/egyptian-museum-grand-egyptian-museum-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/egyptian-museum-grand-egyptian-museum-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/egyptian-museum-grand-egyptian-museum-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/egyptian-museum-grand-egyptian-museum-white-desert/"/>
@@ -2291,9 +1989,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/farafra-vs-bahariya-oase/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/farafra-vs-bahariya-oasis/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/farafra-vs-bahariya-oasis/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/farafra-vs-bahariya-oasis/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/farafra-vs-bahariya-oasis/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/farafra-vs-bahariya-oasis/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/farafra-vs-bahariya-oasis/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/farafra-vs-bahariya-oasis/"/>
@@ -2309,9 +2004,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/giza-pyramids-visit-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/giza-pyramids-visit-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/giza-pyramids-visit-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/giza-pyramids-visit-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/giza-pyramids-visit-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/giza-pyramids-visit-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/giza-pyramids-visit-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/giza-pyramids-visit-white-desert/"/>
@@ -2328,9 +2020,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/hurghada-travel-guide-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/hurghada-travel-guide-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/hurghada-travel-guide-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/hurghada-travel-guide-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/hurghada-travel-guide-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/hurghada-travel-guide-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/hurghada-travel-guide-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/hurghada-travel-guide-white-desert/"/>
@@ -2346,9 +2035,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/guides/"/>
@@ -2371,9 +2057,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/ist-die-weisse-wueste-sicher/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/hal-al-sahra-al-bayda-amina/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/je-bila-poust-bezpecna/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/guides/er-den-hvide-oerknen-sikker/"/>
@@ -2396,9 +2079,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/kairo-weisse-wueste-anreise/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/cairo-to-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/cairo-to-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/cairo-to-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/cairo-to-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/de-el-cairo-al-desierto-blanco-como-llegar/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/de-el-cairo-al-desierto-blanco-como-llegar/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/le-caire-desert-blanc-comment-y-aller/"/>
@@ -2415,9 +2095,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/lohnt-sich-die-weisse-wueste/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/is-white-desert-worth-it/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/is-white-desert-worth-it/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/is-white-desert-worth-it/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/is-white-desert-worth-it/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/desert-blanc-egypte-ca-vaut-le-coup/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/guides/deserto-bianco-egitto-vale-la-pena/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/vale-la-pena-desierto-blanco-egipto/"/>
@@ -2432,9 +2109,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/luxor-travel-guide-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/luxor-travel-guide-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/luxor-travel-guide-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/luxor-travel-guide-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/luxor-travel-guide-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/luxor-travel-guide-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/luxor-travel-guide-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/luxor-travel-guide-white-desert/"/>
@@ -2450,9 +2124,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/packliste-weisse-wueste-camping/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/what-to-pack-white-desert-camping/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/what-to-pack-white-desert-camping/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/what-to-pack-white-desert-camping/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/what-to-pack-white-desert-camping/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/que-llevar-camping-desierto-blanco/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/que-llevar-camping-desierto-blanco/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/liste-bagage-camping-desert-blanc/"/>
@@ -2469,9 +2140,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/pyramids-and-white-desert-egypt-itinerary/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/pyramids-and-white-desert-egypt-itinerary/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/pyramids-and-white-desert-egypt-itinerary/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/pyramids-and-white-desert-egypt-itinerary/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/pyramids-and-white-desert-egypt-itinerary/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/pyramids-and-white-desert-egypt-itinerary/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/pyramids-and-white-desert-egypt-itinerary/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/pyramids-and-white-desert-egypt-itinerary/"/>
@@ -2488,9 +2156,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/schwarze-wueste-aegypten/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/black-desert-egypt/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/black-desert-egypt/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/black-desert-egypt/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/black-desert-egypt/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/desierto-negro-egipto/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/desierto-negro-egipto/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/desert-noir-egypte/"/>
@@ -2502,9 +2167,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/tagesausflug-oder-uebernachtung-weisse-wueste/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/white-desert-day-trip-vs-overnight/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/white-desert-day-trip-vs-overnight/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/white-desert-day-trip-vs-overnight/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/white-desert-day-trip-vs-overnight/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/rihlat-yawm-aw-mabit-al-sahra-al-bayda/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/jednodenni-vylet-nebo-s-noclehem-bila-poust/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/guides/dagstur-eller-overnatning-den-hvide-oerknen/"/>
@@ -2527,9 +2189,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/was-anziehen-weisse-wueste-winter/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/what-to-wear-white-desert-winter/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/what-to-wear-white-desert-winter/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/what-to-wear-white-desert-winter/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/what-to-wear-white-desert-winter/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/que-llevar-puesto-desierto-blanco-invierno/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/que-llevar-puesto-desierto-blanco-invierno/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/quoi-porter-desert-blanc-hiver/"/>
@@ -2546,9 +2205,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/weisse-wueste-fotografie-guide/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/white-desert-photography-guide/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/white-desert-photography-guide/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/white-desert-photography-guide/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/white-desert-photography-guide/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/guia-fotografia-desierto-blanco/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/guia-fotografia-desierto-blanco/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/guide-photo-desert-blanc/"/>
@@ -2565,9 +2221,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/weisse-wueste-im-dezember/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/white-desert-in-december/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/white-desert-in-december/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/white-desert-in-december/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/white-desert-in-december/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/desierto-blanco-en-diciembre/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/desierto-blanco-en-diciembre/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/desert-blanc-en-decembre/"/>
@@ -2579,9 +2232,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/weisse-wueste-im-winter/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/white-desert-in-winter/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/white-desert-in-winter/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/white-desert-in-winter/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/white-desert-in-winter/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.com/ko/guides/hayan-sagmak-gyeoul-yeohaeng/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/guides/white-desert-in-winter/"/>
  </url>
@@ -2590,9 +2240,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/weisse-wueste-oder-fayoum/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/white-desert-or-fayoum/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/white-desert-or-fayoum/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/white-desert-or-fayoum/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/white-desert-or-fayoum/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.com/ko/guides/hayan-sagmak-okineun-payum/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/guides/white-desert-or-fayoum/"/>
  </url>
@@ -2601,9 +2248,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/weisse-wueste-oder-siwa/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/white-desert-or-siwa/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/white-desert-or-siwa/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/white-desert-or-siwa/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/white-desert-or-siwa/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.com/ko/guides/hayan-sagmak-okineun-siwa/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/guides/white-desert-or-siwa/"/>
  </url>
@@ -2612,9 +2256,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/weisse-wueste-packliste-dezember/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/white-desert-december-packing-list/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/white-desert-december-packing-list/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/white-desert-december-packing-list/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/white-desert-december-packing-list/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/ma-tahmluh-al-sahra-al-bayda-disamber/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/co-sbalit-bila-poust-prosinec/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/guides/pakkeliste-hvide-oerknen-december/"/>
@@ -2637,9 +2278,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/weisse-wueste-tiere-wildlife/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/white-desert-wildlife-animals/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/white-desert-wildlife-animals/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/white-desert-wildlife-animals/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/white-desert-wildlife-animals/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/fauna-desierto-blanco/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/fauna-desierto-blanco/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/faune-desert-blanc/"/>
@@ -2656,9 +2294,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/weisse-wueste-tour-buchen/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/how-to-book-white-desert-tour/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/how-to-book-white-desert-tour/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/how-to-book-white-desert-tour/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/how-to-book-white-desert-tour/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/hajz-safari-al-sahra-al-bayda/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/jak-zarezervovat-vylet-bila-poust/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/guides/book-hvide-oerknen-tur/"/>
@@ -2681,9 +2316,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/weisse-wueste-tour-kosten/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/white-desert-tour-price/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/white-desert-tour-price/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/white-desert-tour-price/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/white-desert-tour-price/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/takalif-safari-al-sahra-al-bayda/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/cena-vyletu-bila-poust/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/precio-tour-desierto-blanco/"/>
@@ -2706,9 +2338,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/weisse-wueste-veranstalter-waehlen/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/how-to-choose-white-desert-operator/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/how-to-choose-white-desert-operator/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/how-to-choose-white-desert-operator/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/how-to-choose-white-desert-operator/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.com/ko/guides/hayan-sagmak-tueo-eopche-seontaek/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/guides/how-to-choose-white-desert-operator/"/>
  </url>
@@ -2717,9 +2346,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/weisse-wueste-wetter-nach-monat/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/white-desert-weather-by-month/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/white-desert-weather-by-month/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/white-desert-weather-by-month/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/white-desert-weather-by-month/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/clima-desierto-blanco-por-mes/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/clima-desierto-blanco-por-mes/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/meteo-desert-blanc-par-mois/"/>
@@ -2736,9 +2362,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/"/>
@@ -2764,9 +2387,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/kontakt/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/contact/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/contact/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/contact/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/contact/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/ittasil-bina/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/kontakt/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/kontakt/"/>
@@ -2793,24 +2413,21 @@
 <url>
   <loc>https://explorewhitedesert.com/de/nationalpark-weisse-wueste/</loc>
   <lastmod>2026-12-15</lastmod>
-  <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/nationalpark-weisse-wueste/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-national-park/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/white-desert-national-park/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/white-desert-national-park/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/white-desert-national-park/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/white-desert-national-park/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/nationalpark-weisse-wueste/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.com/ja/hakusabaku-kokuritsu-koen/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.com/nl/nationaal-park-witte-woestijn/"/>
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.com/pl/park-narodowy-biala-pustynia/"/>
-  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/white-desert-national-park/"/>
+  <xhtml:link rel="alternate" hreflang="zh" href="https://explorewhitedesert.com/zh/baishamo-yanshi/"/>
+  <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://explorewhitedesert.com/zh/baishamo-yanshi/"/>
+  <xhtml:link rel="alternate" hreflang="zh-CN" href="https://explorewhitedesert.com/zh/baishamo-guojia-gongyuan/"/>
  </url>
 <url>
   <loc>https://explorewhitedesert.com/de/nye/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/nye/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/nye/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/nye/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/nye/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/nye/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/nye/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/nye/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/nye/"/>
@@ -2839,9 +2456,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/press/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/press/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/press/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/press/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/press/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/press/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/press/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/press/"/>
@@ -2858,9 +2472,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/schwarz-weisse-wueste-tour/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/black-and-white-desert-tour/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/black-and-white-desert-tour/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/black-and-white-desert-tour/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/black-and-white-desert-tour/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/desierto-blanco-y-negro/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/desierto-blanco-y-negro/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/desert-noir-et-blanc/"/>
@@ -2920,9 +2531,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/ueber-uns/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/about/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/about/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/about/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/about/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/men-nahnu/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/o-nas/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/om-os/"/>
@@ -2945,9 +2553,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/valentines/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/valentines/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/valentines/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/valentines/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/valentines/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/valentines/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/valentines/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/valentines/"/>
@@ -2964,9 +2569,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weihnachten-silvester-weisse-wueste/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/christmas-new-year-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/christmas-new-year-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/christmas-new-year-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/christmas-new-year-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/vanoce-novy-rok-bila-poust/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/jul-nytaar-hvide-orken/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/navidad-ano-nuevo-desierto-blanco/"/>
@@ -2984,9 +2586,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weisse-wueste-camping-bahariya/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-camping-bahariya/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/white-desert-camping-bahariya/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/white-desert-camping-bahariya/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/white-desert-camping-bahariya/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/takhyeem-al-sahra-al-bayda-bahariya/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/bila-poust-kemping-bahariya/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/camping-desierto-blanco-bahariya/"/>
@@ -3007,9 +2606,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weisse-wueste-fototour/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-photography-tour/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/white-desert-photography-tour/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/white-desert-photography-tour/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/white-desert-photography-tour/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/tour-fotografico-desierto-blanco/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/tour-fotografico-desierto-blanco/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/desert-blanc-tour-photo/"/>
@@ -3041,9 +2637,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weisse-wueste-safari-2-tage/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-safari-2-days/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/white-desert-safari-2-days/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/white-desert-safari-2-days/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/white-desert-safari-2-days/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/safari-al-sahra-al-bayda-yawman/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/bila-poust-safari-2-dny/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/hvide-orken-safari-2-dage/"/>
@@ -3069,9 +2662,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weisse-wueste-safari-3-tage-gara-hoehle/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-safari-3-days-gara-cave/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/white-desert-safari-3-days-gara-cave/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/white-desert-safari-3-days-gara-cave/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/white-desert-safari-3-days-gara-cave/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/safari-al-sahra-al-bayda-thalatha-ayyam-kahf-gara/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/safari-desierto-blanco-3-dias-cueva-gara/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/safari-desierto-blanco-3-dias-cueva-gara/"/>
@@ -3088,9 +2678,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weisse-wueste-sternenhimmel/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-stargazing/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/white-desert-stargazing/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/white-desert-stargazing/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/white-desert-stargazing/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/desierto-blanco-cielo-estrellado/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/desierto-blanco-cielo-estrellado/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/desert-blanc-nuit-etoiles/"/>
@@ -3102,9 +2689,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weisse-wueste-uebernachtung-ab-kairo/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-overnight-from-cairo/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/white-desert-overnight-from-cairo/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/white-desert-overnight-from-cairo/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/white-desert-overnight-from-cairo/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/al-sahra-al-bayda-laylah-min-al-qahira/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/bila-poust-noc-z-kahiry/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/desierto-blanco-noche-desde-el-cairo/"/>
@@ -3125,9 +2709,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weisse-wueste-von-der-schweiz/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-from-switzerland/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/white-desert-from-switzerland/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/white-desert-from-switzerland/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/white-desert-from-switzerland/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/white-desert-from-switzerland/"/>
  </url>
 <url>
@@ -3148,9 +2729,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/white-desert-from-cairo-hotels/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-from-cairo-hotels/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/white-desert-from-cairo-hotels/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/white-desert-from-cairo-hotels/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/white-desert-from-cairo-hotels/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/white-desert-from-cairo-hotels/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/white-desert-from-cairo-hotels/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/white-desert-from-cairo-hotels/"/>
@@ -3166,9 +2744,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/white-desert-from-hurghada/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-from-hurghada/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/white-desert-from-hurghada/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/white-desert-from-hurghada/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/white-desert-from-hurghada/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/white-desert-from-hurghada/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/white-desert-from-hurghada/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/white-desert-from-hurghada/"/>
@@ -3185,9 +2760,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/white-desert-from-luxor/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-from-luxor/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/white-desert-from-luxor/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/white-desert-from-luxor/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/white-desert-from-luxor/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/white-desert-from-luxor/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/white-desert-from-luxor/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/white-desert-from-luxor/"/>
@@ -3203,9 +2775,6 @@
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/white-desert-from-sharm-el-sheikh/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-from-sharm-el-sheikh/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/white-desert-from-sharm-el-sheikh/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/white-desert-from-sharm-el-sheikh/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/white-desert-from-sharm-el-sheikh/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/white-desert-from-sharm-el-sheikh/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/white-desert-from-sharm-el-sheikh/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/white-desert-from-sharm-el-sheikh/"/>
@@ -3238,9 +2807,6 @@
 <url>
   <loc>https://explorewhitedesert.com/destination/</loc>
   <lastmod>2026-12-15</lastmod>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/destination/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/destination/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/destination/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/destination/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/destination/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/destination/"/>
@@ -3266,9 +2832,6 @@
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/blog/primer-viaje-desierto-blanco/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/blog/primer-viaje-desierto-blanco/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/blog/first-white-desert-trip/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/blog/first-white-desert-trip/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/blog/first-white-desert-trip/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/blog/first-white-desert-trip/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/blog/erste-reise-weisse-wueste/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/blog/premier-voyage-desert-blanc/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/blog/primo-viaggio-deserto-bianco/"/>
@@ -3280,9 +2843,6 @@
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/blog/white-desert-rock-formations/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/blog/white-desert-rock-formations/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/blog/white-desert-rock-formations/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/blog/white-desert-rock-formations/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/blog/white-desert-rock-formations/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/blog/white-desert-rock-formations/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/blog/white-desert-rock-formations/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/blog/white-desert-rock-formations/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.com/ko/blog/white-desert-rock-formations/"/>
@@ -3296,9 +2856,6 @@
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/booking-policy/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/booking-policy/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/booking-policy/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/booking-policy/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/booking-policy/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/booking-policy/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/booking-policy/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/booking-policy/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/booking-policy/"/>
@@ -3324,9 +2881,6 @@
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/camping-desierto-blanco-bahariya/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/camping-desierto-blanco-bahariya/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-camping-bahariya/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/white-desert-camping-bahariya/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/white-desert-camping-bahariya/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/white-desert-camping-bahariya/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/takhyeem-al-sahra-al-bayda-bahariya/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/bila-poust-kemping-bahariya/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weisse-wueste-camping-bahariya/"/>
@@ -3347,9 +2901,6 @@
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/contacto/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/contacto/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/contact/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/contact/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/contact/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/contact/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/ittasil-bina/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/kontakt/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/kontakt/"/>
@@ -3372,9 +2923,6 @@
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/desierto-blanco-cielo-estrellado/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/desierto-blanco-cielo-estrellado/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-stargazing/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/white-desert-stargazing/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/white-desert-stargazing/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/white-desert-stargazing/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weisse-wueste-sternenhimmel/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/desert-blanc-nuit-etoiles/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/deserto-bianco-cielo-stellato/"/>
@@ -3386,9 +2934,6 @@
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/desierto-blanco-noche-desde-el-cairo/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/desierto-blanco-noche-desde-el-cairo/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-overnight-from-cairo/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/white-desert-overnight-from-cairo/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/white-desert-overnight-from-cairo/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/white-desert-overnight-from-cairo/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/al-sahra-al-bayda-laylah-min-al-qahira/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/bila-poust-noc-z-kahiry/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weisse-wueste-uebernachtung-ab-kairo/"/>
@@ -3409,9 +2954,6 @@
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/desierto-blanco-y-negro/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/desierto-blanco-y-negro/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/black-and-white-desert-tour/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/black-and-white-desert-tour/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/black-and-white-desert-tour/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/black-and-white-desert-tour/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/schwarz-weisse-wueste-tour/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/desert-noir-et-blanc/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/deserto-bianco-e-nero/"/>
@@ -3455,9 +2997,6 @@
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/faq/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/faq/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/faq/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/faq/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/faq/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/faq/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/faq/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/faq/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/faq/"/>
@@ -3476,9 +3015,6 @@
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/galeria/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/galeria/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/gallery/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/gallery/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/gallery/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/gallery/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/al-suwar/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/galerie/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/galleri/"/>
@@ -3502,9 +3038,6 @@
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/cairo-travel-guide-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/cairo-travel-guide-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/cairo-travel-guide-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/cairo-travel-guide-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/cairo-travel-guide-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/cairo-travel-guide-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/cairo-travel-guide-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/cairo-travel-guide-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/guides/cairo-travel-guide-white-desert/"/>
@@ -3520,9 +3053,6 @@
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/clima-desierto-blanco-por-mes/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/clima-desierto-blanco-por-mes/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/white-desert-weather-by-month/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/white-desert-weather-by-month/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/white-desert-weather-by-month/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/white-desert-weather-by-month/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/weisse-wueste-wetter-nach-monat/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/meteo-desert-blanc-par-mois/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/guides/meteo-deserto-bianco-per-mese/"/>
@@ -3539,9 +3069,6 @@
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/de-el-cairo-al-desierto-blanco-como-llegar/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/de-el-cairo-al-desierto-blanco-como-llegar/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/cairo-to-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/cairo-to-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/cairo-to-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/cairo-to-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/kairo-weisse-wueste-anreise/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/le-caire-desert-blanc-comment-y-aller/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/guides/dal-cairo-al-deserto-bianco-come-arrivare/"/>
@@ -3558,9 +3085,6 @@
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/desierto-blanco-en-diciembre/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/desierto-blanco-en-diciembre/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/white-desert-in-december/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/white-desert-in-december/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/white-desert-in-december/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/white-desert-in-december/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/weisse-wueste-im-dezember/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/desert-blanc-en-decembre/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/guides/deserto-bianco-a-dicembre/"/>
@@ -3572,9 +3096,6 @@
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/desierto-negro-egipto/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/desierto-negro-egipto/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/black-desert-egypt/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/black-desert-egypt/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/black-desert-egypt/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/black-desert-egypt/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/schwarze-wueste-aegypten/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/desert-noir-egypte/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/guides/deserto-nero-egitto/"/>
@@ -3586,9 +3107,6 @@
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/egyptian-museum-grand-egyptian-museum-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/egyptian-museum-grand-egyptian-museum-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/egyptian-museum-grand-egyptian-museum-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/egyptian-museum-grand-egyptian-museum-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/egyptian-museum-grand-egyptian-museum-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/egyptian-museum-grand-egyptian-museum-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/egyptian-museum-grand-egyptian-museum-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/egyptian-museum-grand-egyptian-museum-white-desert/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/guides/egyptian-museum-grand-egyptian-museum-white-desert/"/>
@@ -3605,9 +3123,6 @@
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/es-seguro-el-desierto-blanco/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/es-seguro-el-desierto-blanco/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/hal-al-sahra-al-bayda-amina/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/je-bila-poust-bezpecna/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/guides/er-den-hvide-oerknen-sikker/"/>
@@ -3630,9 +3145,6 @@
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/excursion-de-un-dia-o-noche-desierto-blanco/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/excursion-de-un-dia-o-noche-desierto-blanco/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/white-desert-day-trip-vs-overnight/"/>
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://explorewhitedesert.com/guides/white-desert-day-trip-vs-overnight/"/>
-  <xhtml:link rel="alternate" hreflang="en-GB" href="https://explorewhitedesert.com/guides/white-desert-day-trip-vs-overnight/"/>
-  <xhtml:link rel="alternate" hreflang="en-AU" href="https://explorewhitedesert.com/guides/white-desert-day-trip-vs-overnight/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/rihlat-yawm-aw-mabit-al-sahra-al-bayda/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/jednodenni-vylet-nebo-s-noclehem-bila-poust/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/guides/dagstur-eller-overnatning-den-hvide-oerknen/"/>
