@@ -1,0 +1,49 @@
+The price, and every local-currency figure that goes with it
+
+THE PRICE
+One figure is the price: 125 USD per person. Nothing else is a price.
+
+THE CONVERTED FIGURES
+Seventeen pages print a local figure beside the dollar, always as an approximation, always with
+the rate and the date named in the same sentence:
+
+  /white-desert-from-bulgaria/      €116       €0.932 per dollar
+  /white-desert-from-croatia/       €116       €0.932 per dollar
+  /white-desert-from-finland/       €116       €0.932 per dollar
+  /white-desert-from-france/        €116       €0.932 per dollar
+  /white-desert-from-greece/        €116       €0.932 per dollar
+  /white-desert-from-ireland/       €116       €0.932 per dollar
+  /white-desert-from-italy/         €116       €0.932 per dollar
+  /white-desert-from-netherlands/   €116       €0.932 per dollar
+  /white-desert-from-slovakia/      €116       €0.932 per dollar
+  /white-desert-from-spain/         €116       €0.932 per dollar
+  /white-desert-from-uk/            £97        £0.780 per dollar
+  /white-desert-from-switzerland/   109 CHF    0.868 CHF per dollar
+  /white-desert-from-poland/        520 zł     4.16 zł per dollar
+  /white-desert-from-hungary/       42,912 Ft  343.3 Ft per dollar
+  /white-desert-from-romania/       623 lei    4.98 lei per dollar
+  /white-desert-from-iceland/       15,909 kr  127.3 kr per dollar
+  /white-desert-from-norway/        1,263 kr   10.10 kr per dollar
+
+Plus the market pages built later, which carry their own sentence in their own language:
+  /white-desert-from-india/         about ₹11,500   1 USD = 92.0 INR
+  /es/white-desert-from-mexico/     unos 2.470 MXN  1 USD = 19,78 MXN
+
+All of them are computed from the ECB reference rates of 15 December 2026, pivoted on USD 1.0733
+per euro: local per dollar = (local per euro) / 1.0733.
+
+HOW TO REGENERATE
+Do not hand-edit the figures. Take the ECB reference rates for the day, divide each currency by the
+dollar rate to get "per dollar", multiply 125, round to something a reader can read, and write the
+figure, the per-dollar rate and the date in the same sentence. The script used for the 15 December
+pass is /tmp/rate_refresh.py on the box that ran it; rewrite it from these instructions if it is gone,
+it is twenty lines.
+
+THE RULE
+Whenever a figure is regenerated, the date in its sentence changes with it. A page quoting 11 December
+next to a page quoting 15 December is worse than a page with no local figure at all: it makes the
+reader wonder what else is out of date.
+
+WHEN THE RATE MOVES ENOUGH TO MATTER
+Refresh monthly, or when the local figure would change by more than about 2%. A wrong local figure
+that a guest can hold Kareem to is the failure mode; the dollar is the price and stays the price.
