@@ -2076,3 +2076,54 @@ html body footer:has(.footcols) strong,html body footer:has(.footcols) b{font-si
 html body .guides-footer{display:block!important;width:100%!important}
 html body .guides-footer .wrap{max-width:none!important;width:100%!important;margin:0!important;padding-inline:44px!important}
 @media (max-width:767px){html body .guides-footer .wrap{padding-inline:18px!important}}
+
+/* F1: keep the phone chips, remove the raggedness. Every chip row starts on one left edge, each
+   group heading takes its own row, gaps are uniform, and the stray separator dot is gone. */
+@media (max-width:767px){
+  html body footer:not(.foot):has(.footcols) .footcols{display:block!important;width:100%!important}
+  html body footer:not(.foot):has(.footcols) .footnav,
+  html body footer:not(.foot):has(.footcols) .footguides,
+  html body footer:not(.foot):has(.footcols) .social,
+  html body footer.foot:has(.foot-brand) .foot-nav,
+  html body footer.foot:has(.foot-brand) .foot-meta,
+  html body footer.foot:has(.foot-brand) .foot-find,
+  html body footer.foot:has(.foot-brand) .foot-trust{
+    display:flex!important;flex-wrap:wrap!important;
+    justify-content:flex-start!important;align-items:center!important;
+    gap:6px 8px!important;width:100%!important;max-width:none!important;
+    margin:0 0 12px!important;padding:0!important;text-align:start!important
+  }
+  html body footer:not(.foot):has(.footcols) .footnav>strong,
+  html body footer:not(.foot):has(.footcols) .footguides>strong,
+  html body footer:not(.foot):has(.footcols) .social>strong,
+  html body footer:not(.foot):has(.footcols) .footnav>b,
+  html body footer:not(.foot):has(.footcols) .footguides>b,
+  html body footer:not(.foot):has(.footcols) .social>b,
+  html body footer.foot:has(.foot-brand) .foot-nav>strong,
+  html body footer.foot:has(.foot-brand) .foot-nav>b,
+  html body footer.foot:has(.foot-brand) .foot-meta>strong,
+  html body footer.foot:has(.foot-brand) .foot-meta>b{
+    display:block!important;flex:0 0 100%!important;width:100%!important;
+    margin:14px 0 0!important;text-align:start!important;line-height:1.6!important
+  }
+  html body footer:not(.foot):has(.footcols) .footnav::before,
+  html body footer:not(.foot):has(.footcols) .footguides::before,
+  html body footer:not(.foot):has(.footcols) .social::before,
+  html body footer.foot:has(.foot-brand) .foot-nav::before,
+  html body footer.foot:has(.foot-brand) .foot-meta::before,
+  html body footer.foot:has(.foot-brand) .foot-find::before,
+  html body footer.foot:has(.foot-brand) .foot-trust::before{
+    display:block!important;flex:0 0 100%!important;width:100%!important;margin:0 0 4px!important;
+    text-align:start!important
+  }
+  html body footer:not(.foot):has(.footcols) div:not(.waCta){justify-content:flex-start!important}
+  html body footer p.wd-legal,html body footer .wd-legal{font-size:0!important}
+  html body footer p.wd-legal a,html body footer .wd-legal a{font-size:13.12px!important;display:block!important;margin:0!important}
+  html body footer:not(.foot):has(.footcols) .footnav>a,
+  html body footer:not(.foot):has(.footcols) .footguides>a,
+  html body footer:not(.foot):has(.footcols) .social>a{
+    border:1px solid rgba(43,28,16,.22)!important;border-radius:999px!important;
+    padding:6px 10px!important;background:transparent!important
+  }
+  html body footer .fsep,html body .foot .fsep{display:none!important}
+}
