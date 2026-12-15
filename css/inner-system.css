@@ -160,3 +160,25 @@ body:not(.home):not([data-trip-kind="program"]) nav.nav a.nav-cta{box-sizing:bor
   body:not(.home):not([data-trip-kind="program"]) .sticky{display:none!important}
 }
 html body{padding-top:0!important}
+
+/* A subhero that holds the photo grid must stack the grid as a full-width band above the copy.
+   Without this the shared .subhero{display:flex} lays the grid and the copy side by side, which
+   at 360 pushed the copy into a narrow right column over the page background (Kareem, 13:23,
+   /christmas-new-year-white-desert/). Pages that already carry .photo-band keep their own rules;
+   this covers every copy of the markup that forgets the class. */
+header.subhero:has(> .pgrid):not(.photo-band),
+header.subhero:has(> .gal-grid):not(.photo-band){display:block!important;position:relative!important}
+header.subhero:not(.photo-band)>div.pgrid,
+header.subhero:not(.photo-band)>div.gal-grid{
+  position:relative!important;inset:auto!important;width:100%!important;margin:0!important;padding:0!important;
+  display:grid!important;grid-template-columns:1fr 1fr!important;gap:0!important;z-index:0!important;
+}
+header.subhero:not(.photo-band)>div.pgrid>a,
+header.subhero:not(.photo-band)>div.gal-grid>a{
+  position:relative!important;display:block!important;overflow:hidden!important;min-height:40vw!important;
+}
+header.subhero:not(.photo-band)>div.pgrid img,
+header.subhero:not(.photo-band)>div.gal-grid img{
+  position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;
+}
+header.subhero:not(.photo-band)>.hero-inner{position:relative!important;z-index:2!important;width:100%!important}
