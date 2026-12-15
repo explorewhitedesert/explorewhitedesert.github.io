@@ -701,8 +701,20 @@
     if(window.innerWidth>=901){ say.style.setProperty('max-width','220px','important'); say.style.setProperty('width','max-content','important'); }
     else { say.style.removeProperty('max-width'); say.style.removeProperty('width'); }
   }
+  /* 20261215fn: at 360 the cutout hung 13px past the hero's lower edge and disappeared into the
+     boundary (button 550-618, hero ends 605). The photo is lifted only as far as it needs to sit
+     inside the frame, measured against the hero's own bottom, never against a fixed offset. */
+  function keepInsideHero(){
+    var h=heroEl(); if(!h) return;
+    var hb=h.getBoundingClientRect().bottom, pr=pop.getBoundingClientRect();
+    if(hb>0&&pr.bottom>hb-6){
+      var cur=parseFloat(getComputedStyle(pop).bottom)||0;
+      pop.style.setProperty('bottom',Math.round(cur+(pr.bottom-(hb-6)))+'px','important');
+    }
+  }
   function collide(){
     bubbleWidth();
+    keepInsideHero();
     var hit=wordsHit(pop.getBoundingClientRect())||wordsHit(say.getBoundingClientRect());
     pop.style.setProperty('visibility',hit?'hidden':'visible','important');
   }
