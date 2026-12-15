@@ -2808,3 +2808,19 @@ html.wd-cookie-open body:has(.ewd-pb) .sticky,
 html.wd-cookie-open body:has(.ewd-top):has(.ewd-pb) .sticky{
   display:none!important
 }
+
+/* The home hero loses its gutter from 900px up: the desktop rule below sets the
+   padding shorthand, so the headline starts at x=0 until the max-width takes over
+   at 1280. Close the band, ramp out by 1280 so nothing above it changes. */
+@media (min-width:900px) and (max-width:1199px){
+  html body.home .hero.hero-home .wrap.hero-in{
+    padding-left:clamp(20px,4vw,41px)!important;
+    padding-right:clamp(20px,4vw,41px)!important;
+  }
+}
+@media (min-width:1200px) and (max-width:1280px){
+  html body.home .hero.hero-home .wrap.hero-in{
+    padding-left:calc((1280px - 100vw)/3)!important;
+    padding-right:calc((1280px - 100vw)/3)!important;
+  }
+}
