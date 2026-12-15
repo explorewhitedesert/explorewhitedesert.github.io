@@ -2608,3 +2608,35 @@ html body .head-fix.scrolled.scrolled nav.nav .brand a{
   color:#17130f!important;-webkit-text-fill-color:#17130f!important;
   background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;
   text-shadow:none!important}
+
+/* ===== 20261215ea: the price strip is two lines on a phone - the price, then the promise - so the
+   fixed guide bubble has a clear band beside Kimo instead of hiding behind four lines of price copy.
+   The full sentence is untouched above 779px. The translated promise line is each page's own
+   hero-kicker wording, so nothing new is written in any language. ===== */
+html body .price-strip p .ps-short{display:none!important}
+@media (max-width:779px){
+  html body .price-strip p .ps-mid,html body .price-strip p .ps-pay{display:none!important}
+  html body .price-strip p .ps-short{display:block!important;margin-top:2px!important}
+}
+
+/* ===== 20261215eb: the footer chip rule only ever covered the trip pages (footer:not(.foot)), so
+   every home page in every language still drew its footer links as rounded capsules. Links are
+   links there too. The two real buttons keep their pill. ===== */
+@media (max-width:779px){
+  html body footer.foot .foot-nav a:not(.waCta-b):not(.waCta-g),
+  html body footer.foot .foot-meta a:not(.waCta-b):not(.waCta-g){
+    display:inline-block!important;padding:5px 0!important;min-height:0!important;
+    border:0!important;border-radius:0!important;background:none!important;
+    font-size:.9rem!important;line-height:1.45!important;white-space:normal!important}
+}
+
+/* ===== 20261215ed: the bubble sits above Kimo in the first clear band, and the band's height is
+   measured at runtime rather than guessed, because the space above the photo differs by language.
+   The script sets --kp-up from its scan; the bubble keeps its width and its tail points down at
+   Kimo. ===== */
+html body #kimoPop[data-say="up"] .kp-say{
+  right:52px!important;left:auto!important;top:auto!important;
+  bottom:calc(100% + var(--kp-up,8px))!important;transform:none!important;max-width:160px!important}
+html body #kimoPop[data-say="up"] .kp-say::after{
+  left:auto!important;right:8px!important;top:100%!important;transform:none!important;
+  border:6px solid transparent!important;border-top-color:#f7f1e4!important}

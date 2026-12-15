@@ -538,7 +538,12 @@
    might tap), and the header takes a solid background once the page is scrolled past the hero, so
    the wordmark and the circles stay readable over cream sections. */
 (function(){
-  var foot=document.querySelector('footer')||document.querySelector('.foot');
+  /* 20261215ec: document.querySelector('footer') matched the first <footer> on the page, which on
+     the home pages is the attribution inside a review blockquote, so the bubble never learned that
+     the real footer had arrived and stayed over its links. Watch the page footer itself, and let the
+     observer alone own the class - the scroll handler used to overwrite it. */
+  var foots=document.querySelectorAll('footer');
+  var foot=document.querySelector('footer.foot')||foots[foots.length-1]||document.querySelector('.foot');
   if(foot&&'IntersectionObserver' in window){
     new IntersectionObserver(function(es){
       es.forEach(function(e){ document.body.classList.toggle('foot-in', e.isIntersecting); });
@@ -546,9 +551,6 @@
   }
   var last=null;
   function hdr(){
-    var docH=document.documentElement.scrollHeight;
-    var nearEnd=(window.scrollY+window.innerHeight)>=(docH-420);
-    document.body.classList.toggle('foot-in',nearEnd);
     var on=window.scrollY>120;
     if(on!==last){ document.body.classList.toggle('hdr-solid',on); last=on; }
   }
@@ -576,7 +578,13 @@
         if(e===pop||pop.contains(e)) continue;
         if(e===document.body||e===document.documentElement) continue;
         if(e.getBoundingClientRect().height<1) continue;
-        if(e.tagName==='IMG'||e.tagName==='svg'||e.tagName==='VIDEO') return true;
+        if(e.tagName==='IMG'){
+          /* 20261215ed: the hero carousel photo is a backdrop, not content - the bubble sitting on
+             it is the whole point - so only a real picture blocks a band. */
+          if(!e.alt||e.getAttribute('aria-hidden')==='true'||e.closest('.hero-carousel')) continue;
+          return true;
+        }
+        if(e.tagName==='svg'||e.tagName==='VIDEO') return true;
         for(var n=e.firstChild;n;n=n.nextSibling){
           if(n.nodeType===3&&n.nodeValue.trim()) return true;
         }
@@ -588,7 +596,17 @@
   function place(){
     if(busy) return; busy=true;
     var modes=['above','above2','left'],ok=null;
-    for(var i=0;i<modes.length;i++){
+    /* 20261215ed: scan the band above Kimo first, from his head upwards, because that is where the
+       bubble reads as his; the fixed set of modes stays as the fallback. */
+    var pr=pop.getBoundingClientRect();
+    pop.setAttribute('data-say','up');
+    for(var off=-18;off<=96;off+=6){
+      pop.style.setProperty('--kp-up',off+'px');
+      void say.offsetHeight;
+      if(!covered()){ok='up';break;}
+    }
+    if(!ok) pop.style.removeProperty('--kp-up');
+    for(var i=0;i<modes.length&&!ok;i++){
       pop.setAttribute('data-say',modes[i]);
       void say.offsetHeight;
       if(!covered()){ok=modes[i];break;}
