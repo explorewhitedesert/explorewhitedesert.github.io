@@ -172,3 +172,27 @@ body:not(.home) .ewd-top{height:44px!important;min-height:44px!important;max-hei
 @media (min-width:901px){
   html body:not(.home) nav.nav>.wrap>a.btn{order:4!important;margin-inline-start:8px!important}
 }
+
+/* 20261215: on a phone the header booking control is the round WhatsApp icon in every language,
+   the same 40px green circle the inner pages already use, and the localised label is kept for
+   desktop only. A long label ("Rezeptovat přes WhatsApp", "WhatsApp'tan rezervasyon") used to
+   run past the screen edge and under the menu button, so the shape no longer depends on how
+   long the words are. The text stays in the markup for screen readers; it is only not drawn. */
+@media (max-width:899px){
+  html body nav.nav a.nav-cta.nav-cta.nav-cta.nav-cta.nav-cta.nav-cta.nav-cta.nav-cta,
+  html body nav.nav a.btn.nav-cta.nav-cta.nav-cta.nav-cta.nav-cta.nav-cta.nav-cta{
+    align-items:center!important;justify-content:center!important;
+    width:40px!important;height:40px!important;min-width:40px!important;min-height:40px!important;max-width:40px!important;max-height:40px!important;
+    padding:0!important;margin:0!important;gap:0!important;border:0!important;border-radius:50%!important;
+    background:#158443!important;color:#fff!important;box-shadow:0 4px 12px rgba(16,110,60,.30)!important;
+    font-size:0!important;line-height:0!important;letter-spacing:0!important;text-indent:0!important;
+    overflow:hidden!important;white-space:nowrap!important;flex:0 0 auto!important;box-sizing:border-box!important;
+  }
+  html body nav.nav a.nav-cta.nav-cta.nav-cta.nav-cta.nav-cta.nav-cta.nav-cta.nav-cta svg,
+  html body nav.nav a.btn.nav-cta.nav-cta.nav-cta.nav-cta.nav-cta.nav-cta.nav-cta svg,
+  html body nav.nav a.nav-cta.nav-cta.nav-cta.nav-cta.nav-cta.nav-cta.nav-cta.nav-cta img,
+  html body nav.nav a.btn.nav-cta.nav-cta.nav-cta.nav-cta.nav-cta.nav-cta.nav-cta img{
+    width:20px!important;height:20px!important;min-width:20px!important;min-height:20px!important;
+    flex:0 0 20px!important;margin:0!important;display:block!important;fill:currentColor!important;color:#fff!important;
+  }
+}
