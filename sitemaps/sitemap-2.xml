@@ -19,13 +19,14 @@
 <url>
   <loc>https://explorewhitedesert.com/es/guides/es-seguro-el-desierto-blanco/</loc>
   <lastmod>2026-12-15</lastmod>
-  <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/es-seguro-el-desierto-blanco/"/>
-  <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/es-seguro-el-desierto-blanco/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/hal-al-sahra-al-bayda-amina/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/je-bila-poust-bezpecna/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/guides/er-den-hvide-oerknen-sikker/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/ist-die-weisse-wueste-sicher/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/es-seguro-el-desierto-blanco/"/>
+  <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/es-seguro-el-desierto-blanco/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/le-desert-blanc-est-il-sur/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/guides/il-deserto-bianco-e-sicuro/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.com/ja/guides/hakusabaku-anzen/"/>
@@ -36,7 +37,8 @@
   <xhtml:link rel="alternate" hreflang="pt-BR" href="https://explorewhitedesert.com/pt/guides/o-deserto-branco-e-seguro/"/>
   <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.com/ru/guides/bezopasna-li-belaya-pustynya/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.com/sv/guides/ar-vita-oknen-saker/"/>
-  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
+  <xhtml:link rel="alternate" hreflang="tr" href="https://explorewhitedesert.com/tr/beyaz-col-guvenli-mi/"/>
+  <xhtml:link rel="alternate" hreflang="zh" href="https://explorewhitedesert.com/zh/baishamo-anquan/"/>
  </url>
 <url>
   <loc>https://explorewhitedesert.com/es/guides/excursion-de-un-dia-o-noche-desierto-blanco/</loc>
@@ -669,6 +671,13 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/white-desert-from-luxor/"/>
  </url>
 <url>
+  <loc>https://explorewhitedesert.com/es/white-desert-from-mexico/</loc>
+  <lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/white-desert-from-mexico/"/>
+  <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/white-desert-from-mexico/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/es/white-desert-from-mexico/"/>
+ </url>
+<url>
   <loc>https://explorewhitedesert.com/es/white-desert-from-sharm-el-sheikh/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/white-desert-from-sharm-el-sheikh/"/>
@@ -882,6 +891,10 @@
 <url>
   <loc>https://explorewhitedesert.com/fr/desert-blanc/</loc>
   <lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/white-desert/"/>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/al-sahra-al-bayda/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/desert-blanc/"/>
  </url>
 <url>
   <loc>https://explorewhitedesert.com/fr/desert-noir-et-blanc/</loc>
@@ -1194,14 +1207,15 @@
 <url>
   <loc>https://explorewhitedesert.com/fr/guides/le-desert-blanc-est-il-sur/</loc>
   <lastmod>2026-12-15</lastmod>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/le-desert-blanc-est-il-sur/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/hal-al-sahra-al-bayda-amina/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/je-bila-poust-bezpecna/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/guides/er-den-hvide-oerknen-sikker/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/ist-die-weisse-wueste-sicher/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/es-seguro-el-desierto-blanco/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/es-seguro-el-desierto-blanco/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/le-desert-blanc-est-il-sur/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/guides/il-deserto-bianco-e-sicuro/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.com/ja/guides/hakusabaku-anzen/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.com/ko/guides/hayan-sagmak-anjeon/"/>
@@ -1211,7 +1225,8 @@
   <xhtml:link rel="alternate" hreflang="pt-BR" href="https://explorewhitedesert.com/pt/guides/o-deserto-branco-e-seguro/"/>
   <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.com/ru/guides/bezopasna-li-belaya-pustynya/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.com/sv/guides/ar-vita-oknen-saker/"/>
-  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
+  <xhtml:link rel="alternate" hreflang="tr" href="https://explorewhitedesert.com/tr/beyaz-col-guvenli-mi/"/>
+  <xhtml:link rel="alternate" hreflang="zh" href="https://explorewhitedesert.com/zh/baishamo-anquan/"/>
  </url>
 <url>
   <loc>https://explorewhitedesert.com/fr/guides/liste-bagage-camping-desert-blanc/</loc>
@@ -1890,6 +1905,7 @@
   <loc>https://explorewhitedesert.com/guides/is-white-desert-safe/</loc>
   <lastmod>2026-12-15</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/hal-al-sahra-al-bayda-amina/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/je-bila-poust-bezpecna/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/guides/er-den-hvide-oerknen-sikker/"/>
@@ -1906,7 +1922,8 @@
   <xhtml:link rel="alternate" hreflang="pt-BR" href="https://explorewhitedesert.com/pt/guides/o-deserto-branco-e-seguro/"/>
   <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.com/ru/guides/bezopasna-li-belaya-pustynya/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.com/sv/guides/ar-vita-oknen-saker/"/>
-  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
+  <xhtml:link rel="alternate" hreflang="tr" href="https://explorewhitedesert.com/tr/beyaz-col-guvenli-mi/"/>
+  <xhtml:link rel="alternate" hreflang="zh" href="https://explorewhitedesert.com/zh/baishamo-anquan/"/>
  </url>
 <url>
   <loc>https://explorewhitedesert.com/guides/is-white-desert-worth-it/</loc>
@@ -2758,8 +2775,8 @@
 <url>
   <loc>https://explorewhitedesert.com/it/guides/il-deserto-bianco-e-sicuro/</loc>
   <lastmod>2026-12-15</lastmod>
-  <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/guides/il-deserto-bianco-e-sicuro/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/hal-al-sahra-al-bayda-amina/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/je-bila-poust-bezpecna/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/guides/er-den-hvide-oerknen-sikker/"/>
@@ -2767,6 +2784,7 @@
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/es-seguro-el-desierto-blanco/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/es-seguro-el-desierto-blanco/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/le-desert-blanc-est-il-sur/"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/guides/il-deserto-bianco-e-sicuro/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.com/ja/guides/hakusabaku-anzen/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.com/ko/guides/hayan-sagmak-anjeon/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.com/nl/guides/is-de-witte-woestijn-veilig/"/>
@@ -2775,7 +2793,8 @@
   <xhtml:link rel="alternate" hreflang="pt-BR" href="https://explorewhitedesert.com/pt/guides/o-deserto-branco-e-seguro/"/>
   <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.com/ru/guides/bezopasna-li-belaya-pustynya/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.com/sv/guides/ar-vita-oknen-saker/"/>
-  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/guides/is-white-desert-safe/"/>
+  <xhtml:link rel="alternate" hreflang="tr" href="https://explorewhitedesert.com/tr/beyaz-col-guvenli-mi/"/>
+  <xhtml:link rel="alternate" hreflang="zh" href="https://explorewhitedesert.com/zh/baishamo-anquan/"/>
  </url>
 <url>
   <loc>https://explorewhitedesert.com/it/guides/</loc>
@@ -3041,30 +3060,5 @@
   <xhtml:link rel="alternate" hreflang="tr" href="https://explorewhitedesert.com/tr/yorumlar/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/reviews/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/taqyimat/"/>
- </url>
-<url>
-  <loc>https://explorewhitedesert.com/it/safari-deserto-bianco-2-giorni/</loc>
-  <lastmod>2026-12-15</lastmod>
-  <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/safari-deserto-bianco-2-giorni/"/>
-  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-safari-2-days/"/>
-  <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/safari-al-sahra-al-bayda-yawman/"/>
-  <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/bila-poust-safari-2-dny/"/>
-  <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/hvide-orken-safari-2-dage/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weisse-wueste-safari-2-tage/"/>
-  <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/safari-desierto-blanco-2-dias/"/>
-  <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/safari-desierto-blanco-2-dias/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/safari-desert-blanc-2-jours/"/>
-  <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.com/ja/hakusabaku-safari-2nichi/"/>
-  <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.com/ko/hayan-sagmak-safari-2il/"/>
-  <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.com/nl/witte-woestijn-safari-2-dagen/"/>
-  <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.com/pl/biala-pustynia-safari-2-dni/"/>
-  <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.com/pt/safari-deserto-branco-2-dias/"/>
-  <xhtml:link rel="alternate" hreflang="pt-BR" href="https://explorewhitedesert.com/pt/safari-deserto-branco-2-dias/"/>
-  <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.com/ru/safari-belaya-pustynya-2-dnya/"/>
-  <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.com/sv/vita-oknen-safari-2-dagar/"/>
-  <xhtml:link rel="alternate" hreflang="tr" href="https://explorewhitedesert.com/tr/2-gunluk-beyaz-col-safari/"/>
-  <xhtml:link rel="alternate" hreflang="zh" href="https://explorewhitedesert.com/zh/baishamo-2tian-safari/"/>
-  <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://explorewhitedesert.com/zh/baishamo-2tian-safari/"/>
-  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/white-desert-safari-2-days/"/>
  </url>
 </urlset>
