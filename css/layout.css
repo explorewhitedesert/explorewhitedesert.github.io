@@ -2773,9 +2773,14 @@ html body:has(.ewd-top) section.embed-us > .wrap{padding-right:var(--pad,18px)!i
 /* the body signal differs per page (this one carries ewd-pastcta, not foot-in), so the footer keeps
    the same right-hand reserve the prose sections use, and its columns end before the card begins. */
 @media (min-width:901px){
-  html body:has(.ewd-top) footer.foot,
-  html body:has(.ewd-top) footer{
+  html body:has(.embed-us) footer.foot,
+  html body:has(.embed-us) footer{
     padding-inline-end:min(calc(min(420px,100vw - 36px) + 24px),max(0px,100vw - 741px))!important;
     box-sizing:border-box!important
   }
 }
+
+
+/* ===== 20261215fi: the consent strip covered the footer's last line at desktop widths. The page
+   keeps room for it whenever the strip is open, whichever template set the class. ===== */
+html.wd-cookie-open body{padding-bottom:calc(var(--cookieH,56px) + 96px)!important}
