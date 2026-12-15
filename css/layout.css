@@ -2190,6 +2190,7 @@ html body header.subhero.photo-band .hero-inner>a[href*="wa.me/"]:has(+a.line-pi
    made the tablet sub-line and the desktop trip paragraph read as one long ribbon. */
 @media (max-width:900px){
   html body .hero-in .hero-cta{justify-content:center!important}
+  html body .hero-in .promise-line{text-align:center!important}
   html body .hero-in .hero-sub,
   html body .hero-in .hero-kicker,
   html body .hero-in .hero-thursday,
