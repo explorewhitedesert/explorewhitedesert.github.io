@@ -873,8 +873,8 @@ html.wd-cookie-open body{padding-bottom:var(--cookieH,96px)}
     if(o) o.removeAttribute('data-autoplay');
     if(!v) return;
     if(v.dataset.poster&&!v.getAttribute('poster')) v.setAttribute('poster',v.dataset.poster);
-    v.setAttribute('data-autoplay','');
-    if(v.dataset.deferred){var p=v.play(); if(p&&p.catch) p.catch(function(){});}
+    /* the guest starts the video; it never plays by itself */
+    v.removeAttribute('data-autoplay');
   }
   window.ewdPickHero=pick;
   pick();
