@@ -242,6 +242,28 @@
 "wa": "或在 WhatsApp 上联系我们"
 }
 };
+
+  /* The message body is localised too: the visitor writes in their language, so the fixed
+     lines Kareem receives are in that language as well, not an English template. */
+  var BODY = {
+    en:{g:"Hello, I would like to book the White Desert trip.",n:"Name",c:"Contact",d:"Date",p:"People",h:"Pickup",no:"Note",pg:"Page"},
+    de:{g:"Hallo, ich möchte die White-Desert-Tour buchen.",n:"Name",c:"Kontakt",d:"Datum",p:"Personen",h:"Abholung",no:"Notiz",pg:"Seite"},
+    fr:{g:"Bonjour, je souhaite réserver le circuit du Désert Blanc.",n:"Nom",c:"Contact",d:"Date",p:"Personnes",h:"Prise en charge",no:"Note",pg:"Page"},
+    es:{g:"Hola, quiero reservar el viaje al Desierto Blanco.",n:"Nombre",c:"Contacto",d:"Fecha",p:"Personas",h:"Recogida",no:"Nota",pg:"Página"},
+    it:{g:"Ciao, vorrei prenotare il tour del Deserto Bianco.",n:"Nome",c:"Contatto",d:"Data",p:"Persone",h:"Prelievo",no:"Nota",pg:"Pagina"},
+    pt:{g:"Olá, gostaria de reservar o passeio ao Deserto Branco.",n:"Nome",c:"Contacto",d:"Data",p:"Pessoas",h:"Recolha",no:"Nota",pg:"Página"},
+    nl:{g:"Hallo, ik wil graag de Witte Woestijn-tour boeken.",n:"Naam",c:"Contact",d:"Datum",p:"Personen",h:"Ophalen",no:"Opmerking",pg:"Pagina"},
+    ar:{g:"مرحبًا، أرغب في حجز رحلة الصحراء البيضاء.",n:"الاسم",c:"وسيلة التواصل",d:"التاريخ",p:"عدد الأشخاص",h:"مكان الاستقبال",no:"ملاحظة",pg:"الصفحة"},
+    ru:{g:"Здравствуйте, я хочу забронировать тур в Белую пустыню.",n:"Имя",c:"Контакт",d:"Дата",p:"Человек",h:"Забрать от",no:"Примечание",pg:"Страница"},
+    pl:{g:"Dzień dobry, chcę zarezerwować wycieczkę na Białą Pustynię.",n:"Imię",c:"Kontakt",d:"Data",p:"Osoby",h:"Odbiór",no:"Uwagi",pg:"Strona"},
+    tr:{g:"Merhaba, Beyaz Çöl turunu ayırtmak istiyorum.",n:"Ad",c:"İletişim",d:"Tarih",p:"Kişi",h:"Alım yeri",no:"Not",pg:"Sayfa"},
+    ja:{g:"こんにちは、白砂漠ツアーを予約したいです。",n:"お名前",c:"ご連絡先",d:"ご希望日",p:"人数",h:"お迎え場所",no:"ご要望",pg:"ページ"},
+    ko:{g:"안녕하세요, 화이트 사막 투어를 예약하고 싶습니다.",n:"이름",c:"연락처",d:"날짜",p:"인원",h:"픽업 장소",no:"요청 사항",pg:"페이지"},
+    zh:{g:"你好，我想预订白沙漠之旅。",n:"姓名",c:"联系方式",d:"日期",p:"人数",h:"接送地点",no:"备注",pg:"页面"},
+    cs:{g:"Dobrý den, mám zájem o zájezd do Bílé pouště.",n:"Jméno",c:"Kontakt",d:"Datum",p:"Osoby",h:"Vyzvednutí",no:"Poznámka",pg:"Stránka"},
+    da:{g:"Hej, jeg vil gerne booke turen til Den Hvide Ørken.",n:"Navn",c:"Kontakt",d:"Dato",p:"Personer",h:"Afhentning",no:"Bemærkning",pg:"Side"},
+    sv:{g:"Hej, jag vill boka turen till Vita öknen.",n:"Namn",c:"Kontakt",d:"Datum",p:"Personer",h:"Upphämtning",no:"Anteckning",pg:"Sida"}
+  };
   var L = (document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
   var T = MSGS[L] || MSGS.en;
   var f = document.getElementById('askForm');
@@ -262,15 +284,16 @@
   if (btn) btn.textContent = OPEN[L] || OPEN.en;
   function val(n) { var e = f.elements[n]; return e && e.value ? e.value.trim() : ''; }
   function say(text, cls) { if (!msg) return; msg.className = 'enq-msg' + (cls ? ' ' + cls : ''); msg.textContent = text; }
+  var B = BODY[L] || BODY.en;
   function waUrl() {
-    var parts = ['Hello, I would like to book the White Desert trip.'];
-    if (val('name')) parts.push('Name: ' + val('name'));
-    if (val('contact')) parts.push('Contact: ' + val('contact'));
-    if (val('date')) parts.push('Date: ' + val('date'));
-    if (val('people')) parts.push('People: ' + val('people'));
-    if (val('hotel')) parts.push('Pickup: ' + val('hotel'));
-    if (val('note')) parts.push('Note: ' + val('note'));
-    parts.push('Page: ' + location.pathname);
+    var parts = [B.g];
+    if (val('name')) parts.push(B.n + ': ' + val('name'));
+    if (val('contact')) parts.push(B.c + ': ' + val('contact'));
+    if (val('date')) parts.push(B.d + ': ' + val('date'));
+    if (val('people')) parts.push(B.p + ': ' + val('people'));
+    if (val('hotel')) parts.push(B.h + ': ' + val('hotel'));
+    if (val('note')) parts.push(B.no + ': ' + val('note'));
+    parts.push(B.pg + ': ' + location.pathname);
     var slug = location.pathname.replace(/^\/|\/$/g, '').replace(/\//g, '-') || 'home';
     return 'https://wa.me/201278220004?text=' + encodeURIComponent(parts.join('\n'))
       + '&utm_source=website&utm_medium=whatsapp&utm_campaign=' + encodeURIComponent(slug);
