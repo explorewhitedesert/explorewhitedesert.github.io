@@ -2701,3 +2701,16 @@ body.hero-out #kimoPop{opacity:0!important;pointer-events:none!important}
 @media (prefers-reduced-motion:no-preference){
   #kimoPop{transition:opacity .3s ease,transform .22s ease}
 }
+
+/* ===== 20261215ex: the sticky bar's WhatsApp button was narrower than its own label in the longest
+   languages - Russian needed 217px of letters inside a 194px button, so 25px were cut, and German
+   was 2px over. The button now sizes to its label up to the width of the bar, and the promise text
+   beside it gives way instead of the label being clipped. ===== */
+@media (max-width:900px){
+  body .sticky .sticky-in{flex-wrap:nowrap!important;align-items:center!important}
+  body .sticky .sticky-in>small,body .sticky .sticky-in>.promise{min-width:0!important;flex:1 1 auto!important}
+  body .sticky .sticky-in>.btn,body .sticky .sticky-in>a.btn,body .sticky .sticky-in>button{
+    flex:0 0 auto!important;width:auto!important;max-width:calc(100vw - 24px)!important;min-width:0!important;
+    overflow:visible!important;text-overflow:clip!important
+  }
+}
