@@ -2299,3 +2299,12 @@ footer .waCta>a.waCta-g,footer.foot .waCta>a.waCta-g,
   body:has(.sticky.show) #kimoPop,body:has(.ewd-pb.show) #kimoPop{
     bottom:calc(env(safe-area-inset-bottom,0px) + 88px)!important}
 }
+
+/* ===== 20261215cu: the bar now has to be seen, so it has to sit above the browser chrome and the
+   page has to reserve room for it. Doubled class beats the bottom:0 rules; the body reserves the
+   bar height plus the safe-area inset so the last footer line can be scrolled clear. ===== */
+@media (max-width:900px){
+  html body .sticky.sticky,html body .ewd-pb.ewd-pb{
+    bottom:calc(env(safe-area-inset-bottom,0px) + 12px)!important}
+  html body{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 104px)!important}
+}
