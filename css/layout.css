@@ -2246,6 +2246,8 @@ html body .cta .wrap.foot, html body .cta .foot{text-align:start!important}
    "book on WhatsApp" text link was removed from that row on every page: the composer button in
    the enquiry card is the booking action and the sticky bar is the page-level one, so the row
    had become a fourth WhatsApp button. A single link must not stretch to full width. ===== */
-footer .waCta>a.waCta-g:only-child,footer.foot .waCta>a.waCta-g:only-child,
-.waCta>a.waCta-g:only-child{align-self:flex-start!important;flex:0 0 auto!important;
+/* 20261215cp: the guide link sits at its own width in every footer, whether or not the trust
+   line shares the row. Without this the phone rule above stretches it to the full column. */
+footer .waCta>a.waCta-g,footer.foot .waCta>a.waCta-g,
+.waCta>a.waCta-g{align-self:flex-start!important;flex:0 0 auto!important;
   width:auto!important;margin-inline:0!important;text-align:center!important}
