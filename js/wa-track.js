@@ -13,8 +13,15 @@
     } catch (e) {}
     return false;
   }
+  /* 20261215d: this file was the second loader, so GoatCounter still fired before consent even
+     after the inline snippet was gated. Same gate here: nothing third-party until wd_consent is 1.
+     The first-party visit counter is a separate script and is not touched. */
+  function consented() {
+    try { return localStorage.getItem('wd_consent') === '1'; } catch (e) { return false; }
+  }
   function ensure() {
     if (optedOut()) return;
+    if (!consented()) return;
     if (window.goatcounter && window.goatcounter.count) return;
     if (document.querySelector('script[data-goatcounter]') || document.getElementById('ewd-gc')) return;
     var s = document.createElement('script');
