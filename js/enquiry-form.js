@@ -283,13 +283,16 @@
     da:"Åbn WhatsApp med disse oplysninger",sv:"Öppna WhatsApp med dessa uppgifter"};
   if (btn) btn.textContent = OPEN[L] || OPEN.en;
   function val(n) { var e = f.elements[n]; return e && e.value ? e.value.trim() : ''; }
+  /* A date written 2027-01-14 reads like a form talking to itself; say it in words. */
+  function dateText(v) { if (!v) return ''; try { var d = new Date(v + 'T12:00:00'); if (isNaN(d.getTime())) return v;
+    return d.toLocaleDateString(L, { day: 'numeric', month: 'long', year: 'numeric' }); } catch (e) { return v; } }
   function say(text, cls) { if (!msg) return; msg.className = 'enq-msg' + (cls ? ' ' + cls : ''); msg.textContent = text; }
   var B = BODY[L] || BODY.en;
   function waUrl() {
     var parts = [B.g];
     if (val('name')) parts.push(B.n + ': ' + val('name'));
     if (val('contact')) parts.push(B.c + ': ' + val('contact'));
-    if (val('date')) parts.push(B.d + ': ' + val('date'));
+    if (val('date')) parts.push(B.d + ': ' + dateText(val('date')));
     if (val('people')) parts.push(B.p + ': ' + val('people'));
     if (val('hotel')) parts.push(B.h + ': ' + val('hotel'));
     if (val('note')) parts.push(B.no + ': ' + val('note'));

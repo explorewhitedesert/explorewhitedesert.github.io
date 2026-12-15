@@ -58,6 +58,13 @@ window.addEventListener('load',go);setTimeout(go,700);
 .bhero{min-height:0!important}
 .bhero .bwrap{padding-bottom:26px!important;padding-top:26px!important}
 @media (min-width:901px){.bline{max-width:34em}.enq{max-width:760px;margin-left:auto;margin-right:auto}}
+/* desktop: the form sits opposite the headline so the band reads as one thing to do */
+@media (min-width:901px){
+.bhero .bwrap{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:56px;align-items:end}
+.bhero .bwrap>h1,.bhero .bwrap>.bline,.bhero .bwrap>.bfrom,.bhero .bwrap>.bprice{grid-column:1}
+.bhero .hero-form{grid-column:2;grid-row:1/span 4;align-self:end;justify-self:end;margin:0;max-width:100%}
+.bhero .hf-msg{grid-column:2;grid-row:5;justify-self:end;text-align:right}
+}
 .bfrom b{color:#fff;font-weight:800}
 @media (max-width:900px){.bfrom{display:none}}
 .bk .bprice span{display:block;font-weight:500;font-size:.92rem;color:#e8dfd2;margin-top:2px}
@@ -186,7 +193,7 @@ body.book-page .waCta{box-sizing:border-box;max-width:1120px;margin:0 auto;paddi
 <p class="enq-msg" id="askMsg" aria-live="polite"></p>
 </form>
 </div>
-<script src="/js/enquiry-form.js?v=20261215b" defer></script>
+<script src="/js/enquiry-form.js?v=20261215c" defer></script>
 </div>
 <section><div class="bwrap"><div class="eyebrow">How booking works</div><h2>Three steps, and nothing to pay first</h2><div class="steps">
 <div class="step"><div class="n">1</div><h3>You pick the date</h3><p>Any date from October to May. A private trip runs on your date: no other guests in your car or your camp. Shared departures run every Thursday, and another date can be arranged on WhatsApp.</p></div>
