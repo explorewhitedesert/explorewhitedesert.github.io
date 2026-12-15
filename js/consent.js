@@ -16,8 +16,23 @@
     try{localStorage.setItem(K,v)}catch(e){}
     hide();
   }
+  /* 20261215b: GoatCounter is gated on the same choice as everything else. These 58 pages have
+     no inline copy of the consent object, so the gate lives here: nothing third-party loads until
+     wd_consent is 1, and a visitor who already accepted gets it on the next page. The first-party
+     visit counter is untouched and keeps counting everyone. */
+  function loadGC(){
+    if(location.search.indexOf('noga=1')>-1) return;
+    if(document.getElementById('ewd-gc')) return;
+    var g=document.createElement('script');
+    g.id='ewd-gc'; g.async=1;
+    g.setAttribute('data-goatcounter','https://explorewhitedesert-github.goatcounter.com/count');
+    g.src='//gc.zgo.at/count.js';
+    document.head.appendChild(g);
+  }
+  var c=null; try{c=localStorage.getItem(K)}catch(e){}
+  if(c==='1') loadGC();
   window.wdConsent={
-    accept:function(){store('1')},
+    accept:function(){store('1');loadGC()},
     decline:function(){store('0')}
   };
 })();
