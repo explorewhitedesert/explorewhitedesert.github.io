@@ -2765,3 +2765,11 @@ html body:has(.ewd-top) section.embed-us > .wrap{padding-right:var(--pad,18px)!i
 @media (max-width:560px){
   .embed-us .wrap > div:last-child{grid-template-columns:repeat(2,1fr)!important}
 }
+
+/* ===== 20261215ff: the fixed booking card sat on the footer's right column at desktop widths and
+   covered the ends of TripAdvisor and the WhatsApp number. The page already marks the footer with
+   body.foot-in for the guide photo, so the card retires on the same signal - the footer carries its
+   own WhatsApp links, so nothing is lost. ===== */
+@media (min-width:901px){
+  body.foot-in .sticky.show,body.foot-in .sticky.on{opacity:0!important;pointer-events:none!important;transition:opacity .25s ease}
+}
