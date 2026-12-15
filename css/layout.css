@@ -865,7 +865,7 @@ footer.foot>.wrap>address.nap,footer .wrap>address.nap,address.nap{grid-column:1
   }
   html body .wd-cookie p{
     flex:1 1 auto!important;min-width:0!important;margin:0!important;font-size:.76rem!important;
-    line-height:1.25!important;display:-webkit-box!important;-webkit-line-clamp:2!important;
+    line-height:1.25!important;display:-webkit-box!important;-webkit-line-clamp:3!important;
     -webkit-box-orient:vertical!important;overflow:hidden!important
   }
   html body .wd-cookie .wd-btns{flex:0 0 auto!important;flex-wrap:nowrap!important;margin:0!important;gap:6px!important}
@@ -2784,3 +2784,7 @@ html body:has(.ewd-top) section.embed-us > .wrap{padding-right:var(--pad,18px)!i
 /* ===== 20261215fi: the consent strip covered the footer's last line at desktop widths. The page
    keeps room for it whenever the strip is open, whichever template set the class. ===== */
 html.wd-cookie-open body{padding-bottom:calc(var(--cookieH,56px) + 96px)!important}
+
+/* ===== 20261215fj: the chips' radius lost to site.css's `body .trustbar span` - same specificity war
+   as the bubble. Matched at the same weight, at the end of the cascade. ===== */
+body .trustbar .wrap > span{border-radius:14px!important;padding:10px 14px!important}
