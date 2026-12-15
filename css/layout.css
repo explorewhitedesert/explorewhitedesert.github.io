@@ -1953,3 +1953,7 @@ article > .wrap > p,article > .wrap > ul,article > .wrap > ol,article > .wrap > 
 article > .wrap > h2,article > .wrap > h3{margin-top:44px!important;margin-bottom:0!important}
 body > .wrap > p,body > .wrap > ul,body > .wrap > ol{margin-top:24px!important;margin-bottom:0!important}
 body > .wrap > h2,body > .wrap > h3{margin-top:44px!important;margin-bottom:0!important}
+
+/* S4b: blocks that touched or sat off the gap: a fact row after a paragraph, and the card grid after a heading */
+.pg-body.wrap > .fact-row{margin-top:24px!important}
+body > .wrap > .cards{margin-top:24px!important}
