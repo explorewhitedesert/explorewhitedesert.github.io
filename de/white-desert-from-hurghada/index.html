@@ -32,21 +32,16 @@ var bars=[],shown=false,timer=null,lastY=0;
 function collect(){bars=[].slice.call(document.querySelectorAll('.sticky,.ewd-pb'));}
 function hide(){for(var i=0;i<bars.length;i++){bars[i].classList.add('bar-hidden');bars[i].classList.remove('show');}}
 function show(){for(var i=0;i<bars.length;i++){bars[i].classList.remove('bar-hidden');bars[i].classList.add('show');}}
-function arm(){clearTimeout(timer);timer=setTimeout(function(){hide();shown=false;},5000);}
+function cardInView(){var c=document.querySelector('#askForm');if(!c)return false;var r=c.getBoundingClientRect();return r.top<innerHeight&&r.bottom>0;}
 function go(){
  if(!bars.length)collect();
- var y=window.scrollY,dy=y-lastY;lastY=y;
- if(y<=8){clearTimeout(timer);shown=false;hide();return;}
- var gl=document.querySelector('.glance');
- if(gl){var gb=gl.getBoundingClientRect();
-  if(gb.top<innerHeight&&gb.bottom>innerHeight-96){clearTimeout(timer);shown=false;hide();return;}}
- if(Math.abs(dy)<4)return;
- if(!shown){shown=true;show();arm();}
+ if(cardInView()){hide();return;}
+ show();
 }
 window.addEventListener('scroll',go,{passive:true});
 window.addEventListener('resize',go);
 if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go);
-})();</script><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><link rel="stylesheet" href="/css/shell.css"><link rel="stylesheet" href="/css/layout.css?v=20261215cs"><link rel="stylesheet" href="/css/inner-system.css?v=20261215g"><meta name="twitter:card" content="summary_large_image">
+})();</script><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><link rel="stylesheet" href="/css/shell.css"><link rel="stylesheet" href="/css/layout.css?v=20261215ct"><link rel="stylesheet" href="/css/inner-system.css?v=20261215g"><meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="White Desert Tour ab Hurghada | 2 Tage via Kairo">
 <meta name="twitter:description" content="Sie sind in Hurghada? 2-tägige White-Desert-Safari: Anreise nach Kairo, Abholung an einem Ort Ihrer Wahl, 4x4 zu den Kreideformationen.">
 <meta name="twitter:image" content="https://explorewhitedesert.com/img/og-image.jpg">

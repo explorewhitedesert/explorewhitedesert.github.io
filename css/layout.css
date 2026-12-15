@@ -2286,3 +2286,16 @@ footer .waCta>a.waCta-g,footer.foot .waCta>a.waCta-g,
   html body nav.nav.nav.nav.nav.nav.nav .brand span{display:block!important;white-space:nowrap!important;
     overflow:hidden!important;text-overflow:ellipsis!important;max-width:100%!important}
 }
+
+/* ===== 20261215ct: the phone WhatsApp CTA is visible from first paint and stays visible. The
+   scroll gate, the 5s auto-hide and the .glance suppression are gone from the inline script; the
+   only thing that hides it now is the enquiry card being on screen, because the composer button
+   there is the same action. Both the home .sticky and the trip page .ewd-pb sit above the
+   browser chrome and the home indicator, and the guide avatar moves up rather than being hidden. */
+@media (max-width:900px){
+  body .sticky,body .ewd-pb{bottom:calc(env(safe-area-inset-bottom,0px) + 10px)!important}
+  body .sticky.bar-hidden,body .ewd-pb.bar-hidden{transform:none!important;opacity:1!important;
+    visibility:visible!important;pointer-events:auto!important}
+  body:has(.sticky.show) #kimoPop,body:has(.ewd-pb.show) #kimoPop{
+    bottom:calc(env(safe-area-inset-bottom,0px) + 88px)!important}
+}

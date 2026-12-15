@@ -208,21 +208,16 @@ var bars=[],shown=false,timer=null,lastY=0;
 function collect(){bars=[].slice.call(document.querySelectorAll('.sticky,.ewd-pb'));}
 function hide(){for(var i=0;i<bars.length;i++){bars[i].classList.add('bar-hidden');bars[i].classList.remove('show');}}
 function show(){for(var i=0;i<bars.length;i++){bars[i].classList.remove('bar-hidden');bars[i].classList.add('show');}}
-function arm(){clearTimeout(timer);timer=setTimeout(function(){hide();shown=false;},5000);}
+function cardInView(){var c=document.querySelector('#askForm');if(!c)return false;var r=c.getBoundingClientRect();return r.top<innerHeight&&r.bottom>0;}
 function go(){
  if(!bars.length)collect();
- var y=window.scrollY,dy=y-lastY;lastY=y;
- if(y<=8){clearTimeout(timer);shown=false;hide();return;}
- var gl=document.querySelector('.glance');
- if(gl){var gb=gl.getBoundingClientRect();
-  if(gb.top<innerHeight&&gb.bottom>innerHeight-96){clearTimeout(timer);shown=false;hide();return;}}
- if(Math.abs(dy)<4)return;
- if(!shown){shown=true;show();arm();}
+ if(cardInView()){hide();return;}
+ show();
 }
 window.addEventListener('scroll',go,{passive:true});
 window.addEventListener('resize',go);
 if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go);
-})();</script><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="/css/shell.css"><link rel="stylesheet" href="/css/layout.css?v=20261215cs"><link rel="stylesheet" href="/css/nav-unified.css?v=20261215y"><link rel="stylesheet" href="/css/inner-system.css?v=20261215g"></head>
+})();</script><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="/css/shell.css"><link rel="stylesheet" href="/css/layout.css?v=20261215ct"><link rel="stylesheet" href="/css/nav-unified.css?v=20261215y"><link rel="stylesheet" href="/css/inner-system.css?v=20261215g"></head>
 <body data-trip-name="Jul & Nytår i Hvide Ørken"><div class="ewd-top"><span>&#9733; 5.0 on TripAdvisor</span><span><a data-placement="in-text" href="https://wa.me/201278220004?text=Hej%21%20Jeg%20l%C3%A6ste%20siden%20%E2%80%9EJul%20under%20en%20milliard%20stjerner.%E2%80%9C%20p%C3%A5%20explorewhitedesert.com%20og%20vil%20gerne%20sp%C3%B8rge%20om%20datoer%20og%20pris.&utm_source=website&utm_medium=whatsapp&utm_campaign=da-jul-nytaar-hvide-orken" rel="noopener">WhatsApp</a></span></div>
 <nav class="nav" aria-label="Hovedmenu"><button class="ewd-nav-btn" id="ewdNavBtn" aria-expanded="false" aria-controls="ewdNavPanel" type="button">Menu</button><div class="wrap">
     <a class="brand" href="/da/"><img src="/img/logo-96.webp" width="34" height="34" alt="" loading="eager"><span>Explore White Desert</span></a>
