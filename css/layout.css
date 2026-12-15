@@ -2251,3 +2251,17 @@ html body .cta .wrap.foot, html body .cta .foot{text-align:start!important}
 footer .waCta>a.waCta-g,footer.foot .waCta>a.waCta-g,
 .waCta>a.waCta-g{align-self:flex-start!important;flex:0 0 auto!important;
   width:auto!important;margin-inline:0!important;text-align:center!important}
+
+/* ===== 20261215cq: the three header circles are one cluster, and the brand stops before them.
+   On a phone they sat 20px apart across the whole right side and the brand text could run under
+   the WhatsApp circle on a device with larger text. Gaps are 9px between edges now, and the brand
+   is capped so it truncates with an ellipsis instead of reaching the group. ===== */
+@media (max-width:767px){
+  html body nav.nav>.wrap,html body nav.nav .wrap{gap:10px!important}
+  html body nav.nav .wrap .nav-right,html body nav.nav>.wrap>.nav-right{gap:9px!important;
+    flex:0 0 auto!important;flex-wrap:nowrap!important}
+  html body nav.nav .wrap .brand{flex:0 1 auto!important;min-width:0!important;
+    max-width:calc(100% - 156px)!important;overflow:hidden!important}
+  html body nav.nav .wrap .brand span{display:block!important;white-space:nowrap!important;
+    overflow:hidden!important;text-overflow:ellipsis!important;max-width:100%!important}
+}
