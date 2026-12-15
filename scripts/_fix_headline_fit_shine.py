@@ -17,11 +17,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # page -> (measured em width of its headline, width it has to fit into on desktop)
 M = {
- 'index.html':    (11.772, 668),
+ 'index.html':    (11.023, 668),
  'ar/index.html': (10.182, 668),
  'cs/index.html': (11.026, 900),
  'da/index.html': (11.867, 900),
- 'de/index.html': (14.433, 900),
+ 'de/index.html': (16.273, 900),
  'es/index.html': (13.596, 900),
  'fr/index.html': (13.066, 900),
  'it/index.html': (12.897, 900),
