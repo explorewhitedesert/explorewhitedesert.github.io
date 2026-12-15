@@ -252,28 +252,38 @@
     var k = el.getAttribute('data-enq');
     if (T[k]) el.textContent = T[k];
   });
+  /* The button says what it does: it opens WhatsApp with the details, it does not send anything. */
+  var OPEN = {en:"Open WhatsApp with these details",de:"In WhatsApp mit diesen Angaben öffnen",fr:"Ouvrir WhatsApp avec ces informations",
+    es:"Abrir WhatsApp con estos datos",it:"Apri WhatsApp con questi dati",pt:"Abrir o WhatsApp com estes dados",
+    nl:"WhatsApp openen met deze gegevens",ar:"افتح واتساب مع هذه البيانات",ru:"Открыть WhatsApp с этими данными",
+    pl:"Otwórz WhatsApp z tymi danymi",tr:"Bu bilgilerle WhatsApp'ı aç",ja:"この内容でWhatsAppを開く",
+    ko:"이 내용으로 WhatsApp 열기",zh:"用这些信息打开 WhatsApp",cs:"Otevřít WhatsApp s těmito údaji",
+    da:"Åbn WhatsApp med disse oplysninger",sv:"Öppna WhatsApp med dessa uppgifter"};
+  if (btn) btn.textContent = OPEN[L] || OPEN.en;
   function val(n) { var e = f.elements[n]; return e && e.value ? e.value.trim() : ''; }
   function say(text, cls) { if (!msg) return; msg.className = 'enq-msg' + (cls ? ' ' + cls : ''); msg.textContent = text; }
+  function waUrl() {
+    var parts = ['Hello, I would like to book the White Desert trip.'];
+    if (val('name')) parts.push('Name: ' + val('name'));
+    if (val('contact')) parts.push('Contact: ' + val('contact'));
+    if (val('date')) parts.push('Date: ' + val('date'));
+    if (val('people')) parts.push('People: ' + val('people'));
+    if (val('hotel')) parts.push('Pickup: ' + val('hotel'));
+    if (val('note')) parts.push('Note: ' + val('note'));
+    parts.push('Page: ' + location.pathname);
+    var slug = location.pathname.replace(/^\/|\/$/g, '').replace(/\//g, '-') || 'home';
+    return 'https://wa.me/201278220004?text=' + encodeURIComponent(parts.join('\n'))
+      + '&utm_source=website&utm_medium=whatsapp&utm_campaign=' + encodeURIComponent(slug);
+  }
   f.addEventListener('submit', function (e) {
     e.preventDefault();
     if (!val('name') || !val('contact')) { say(T.fill, 'bad'); return; }
-    var contact = val('contact');
-    var body = {
-      name: val('name'), contact: contact,
-      contact_type: contact.indexOf('@') > -1 ? 'email' : 'whatsapp',
-      date: val('date'), people: val('people'), note: val('note'),
-      page: location.pathname,
-      tour: (document.body && document.body.getAttribute('data-trip-name')) || document.title
-    };
-    btn.disabled = true;
-    say(T.sending, '');
-    fetch('https://formspree.io/f/xpprwpvl', {
-      method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify(body)
-    }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function () {
-      try { var g = window.gtag || function () { (window.dataLayer = window.dataLayer || []).push(arguments); };
-        g('event', 'generate_lead', { method: 'enquiry_form', page: location.pathname }); } catch (e) {}
-      f.reset(); say(T.ok, 'ok');
-    }).catch(function () { say(T.err, 'bad'); }).then(function () { btn.disabled = false; });
+    var url = waUrl();
+    if (btn) btn.setAttribute('data-wa', url);
+    try {
+      var g = window.gtag || function () { (window.dataLayer = window.dataLayer || []).push(arguments); };
+      g('event', 'generate_lead', { method: 'enquiry_form_whatsapp', page: location.pathname });
+    } catch (err) {}
+    window.location.href = url;
   });
 })();

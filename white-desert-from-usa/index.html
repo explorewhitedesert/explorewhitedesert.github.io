@@ -92,34 +92,11 @@ if(document.readyState!=='loading')go();else document.addEventListener('DOMConte
 <label style="font-weight:600;font-size:.92rem">Anything else<input name="note" type="text" placeholder="optional" style="display:block;width:100%;margin-top:6px;padding:11px 12px;border:1px solid rgba(43,28,16,.25);border-radius:10px;font:inherit"></label>
 <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:4px">
 <a id="askWa" class="btn" rel="noopener" style="background:#158443;border-color:#158443;color:#fff!important;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;border-radius:999px;font-weight:700">Send this on WhatsApp</a>
-<button id="askSend" class="btn" type="submit" hidden style="display:none;align-items:center;justify-content:center;background:#fff;color:#2b1c10!important;border:1px solid rgba(43,28,16,.35);border-radius:999px;cursor:pointer">Send by email</button>
+
 </div>
 <p id="askMsg" style="margin:6px 0 0;font-size:.86rem;color:#5b5245"></p>
 </form>
-<script>(function(){
- var EP="https://formspree.io/f/xpprwpvl"; /* the site's own Formspree form, delivers to whitedesert813@gmail.com */
- var f=document.getElementById("askForm"); if(!f) return;
- var wa=document.getElementById("askWa"), send=document.getElementById("askSend"), msg=document.getElementById("askMsg");
- if(EP){ send.hidden=false; send.style.display="inline-flex"; }
- function val(n){ var e=f.elements[n]; return e&&e.value?e.value.trim():""; }
- function waLink(){
-   var parts=["Hello, I would like to book the White Desert trip."];
-   if(val("date")) parts.push("Date: "+val("date"));
-   if(val("people")) parts.push("People: "+val("people"));
-   if(val("name")) parts.push("Name: "+val("name"));
-   if(val("note")) parts.push(val("note"));
-   if(val("email")) parts.push("Email: "+val("email"));
-   return "https://wa.me/201278220004?text=&utm_source=website&utm_medium=whatsapp&utm_campaign=white-desert-from-usa"+encodeURIComponent(parts.join(" "));
- }
- wa.addEventListener("click", function(){ wa.href=waLink(); });
- f.addEventListener("submit", function(e){
-   e.preventDefault();
-   if(!EP){ msg.textContent="Email is not switched on yet. Use the WhatsApp button and we will answer in minutes."; return; }
-   fetch(EP,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:val("name"),email:val("email"),date:val("date"),people:val("people"),note:val("note"),page:location.pathname})})
-     .then(function(){ msg.textContent="Thank you. We have it and we will reply within one working day."; f.reset(); })
-     .catch(function(){ msg.textContent="That did not go through. Please use WhatsApp."; });
- });
-})();</script>
+<script>(function(){var f=document.getElementById("askForm");if(!f)return;var wa=document.getElementById("askWa"),msg=document.getElementById("askMsg");function val(n){var e=f.elements[n];return e&&e.value?e.value.trim():""}function waUrl(){var p=["Hello, I would like to book the White Desert trip."];if(val("name"))p.push("Name: "+val("name"));if(val("email"))p.push("Contact: "+val("email"));if(val("date"))p.push("Date: "+val("date"));if(val("people"))p.push("People: "+val("people"));if(val("hotel"))p.push("Pickup: "+val("hotel"));if(val("note"))p.push("Note: "+val("note"));p.push("Page: "+location.pathname);return "https://wa.me/201278220004?text="+encodeURIComponent(p.join("\n"))+"&utm_source=website&utm_medium=whatsapp&utm_campaign=white-desert-from-usa";}if(wa){wa.href=waUrl();wa.textContent="Open WhatsApp with these details";["input","change"].forEach(function(ev){f.addEventListener(ev,function(){wa.href=waUrl()},{passive:true})});}f.addEventListener("submit",function(e){e.preventDefault();if(!val("name")||!val("email")){if(msg)msg.textContent="Please add your name and an email or WhatsApp number.";return;}window.location.href=waUrl();});})();</script>
 </section>
 <h2>Price and booking</h2>
 <p>From $125 per person. Message us your dates on WhatsApp and we reply with availability.</p><p>You arrange yourself: your hotel in Cairo, personal extras, tips and travel insurance.</p>
