@@ -2436,3 +2436,7 @@ html body #kimoPop .kp-say{animation:kimoBubbleNudge 7s ease-in-out infinite}
   html[dir="rtl"] #kimoPop .kp-say::after{left:auto!important;right:14px!important;top:100%!important;
     transform:none!important;border-top-color:#f7f1e4!important;border-left-color:transparent!important}
 }
+
+/* 20261215dh: in Arabic at 360 the bubble sits a clear band above the photo, so a tail would point
+   at nothing. No tail there; the bubble reads as a floating invitation, not a mis-aimed pointer. */
+@media (max-width:374px){html[dir="rtl"] #kimoPop .kp-say::after{display:none!important}}
