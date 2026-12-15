@@ -2425,3 +2425,14 @@ html body #kimoPop .kp-say{animation:kimoBubbleNudge 7s ease-in-out infinite}
     border-left-color:#f7f1e4!important}
   html[dir="rtl"] body .price-strip{padding-right:84px!important}
 }
+
+/* ===== 20261215dg: Arabic at 360. The Arabic price copy runs from y 635 to 761 across the full
+   width, so beside the photo and just above it are both inside the copy. The only clear band is
+   between the hero's last button (ends 558) and the strip (starts 622), so the bubble sits there,
+   anchored 70px above the photo's top edge. English keeps its position above the photo. ===== */
+@media (max-width:374px){
+  html[dir="rtl"] #kimoPop .kp-say{right:0!important;top:auto!important;
+    bottom:calc(100% + 70px)!important;transform:none!important;max-width:170px!important}
+  html[dir="rtl"] #kimoPop .kp-say::after{left:auto!important;right:14px!important;top:100%!important;
+    transform:none!important;border-top-color:#f7f1e4!important;border-left-color:transparent!important}
+}
