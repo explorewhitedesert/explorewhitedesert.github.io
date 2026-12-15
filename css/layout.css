@@ -2775,7 +2775,7 @@ html body:has(.ewd-top) section.embed-us > .wrap{padding-right:var(--pad,18px)!i
 @media (min-width:901px){
   html body:has(.ewd-top) footer.foot,
   html body:has(.ewd-top) footer{
-    padding-right:min(calc(min(420px,100vw - 36px) + 24px),max(0px,100vw - 741px))!important;
+    padding-inline-end:min(calc(min(420px,100vw - 36px) + 24px),max(0px,100vw - 741px))!important;
     box-sizing:border-box!important
   }
 }
