@@ -718,3 +718,26 @@
   window.addEventListener('resize',function(){setTimeout(place,200);});
   if(document.fonts&&document.fonts.ready) document.fonts.ready.then(function(){setTimeout(place,120);});
 })();
+
+/* 20261215ey: the bubble sat on top of the hero's own WhatsApp button on short viewports, which is
+   the worst place it could be - the hero already offers the same action, full width, and the bubble
+   covered it. The bubble is a second entry point for people who have scrolled past the hero, so it
+   stays hidden while .hero-cta is on screen and appears once it leaves. Pages with no .hero-cta are
+   left alone: nothing is hidden that was not hidden before. The display:none is inline here because
+   #kimoPop carries !important on visibility, bottom and transform, so display is the only lever that
+   wins without fighting the stylesheet that owns those. */
+(function(){
+  var cta=document.querySelector('.hero-cta');
+  if(!cta||!('IntersectionObserver' in window)) return;
+  var pop=document.getElementById('kimoPop');
+  if(!pop) return;
+  var st=document.createElement('style');
+  st.textContent='html.kimo-pop-hidden #kimoPop{display:none!important}';
+  document.head.appendChild(st);
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      document.documentElement.classList.toggle('kimo-pop-hidden',e.isIntersecting);
+    });
+  },{threshold:0});
+  io.observe(cta);
+})();
