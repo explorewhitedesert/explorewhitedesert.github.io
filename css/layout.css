@@ -2586,3 +2586,9 @@ html body #kimoPop[data-say="left"] .kp-say{right:calc(100% + 10px)!important;le
 html body #kimoPop[data-say="left"] .kp-say::after{left:100%!important;right:auto!important;top:50%!important;
   transform:translateY(-50%)!important;border:6px solid transparent!important;border-left-color:#f7f1e4!important}
 html body #kimoPop[data-say="none"] .kp-say{display:none!important}
+
+/* 20261215dw: a third band - higher above the photo - for the pages where the carousel counter sits
+   directly above the photo and the lower band is taken. */
+html body #kimoPop[data-say="above2"] .kp-say{right:0!important;left:auto!important;top:auto!important;
+  bottom:calc(100% + 62px)!important;transform:none!important;max-width:170px!important}
+html body #kimoPop[data-say="above2"] .kp-say::after{display:none!important}

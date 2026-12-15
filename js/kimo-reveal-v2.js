@@ -587,7 +587,7 @@
   var busy=false;
   function place(){
     if(busy) return; busy=true;
-    var modes=['above','left'],ok=null;
+    var modes=['above','above2','left'],ok=null;
     for(var i=0;i<modes.length;i++){
       pop.setAttribute('data-say',modes[i]);
       void say.offsetHeight;
