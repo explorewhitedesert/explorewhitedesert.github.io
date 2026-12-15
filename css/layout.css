@@ -2265,3 +2265,13 @@ footer .waCta>a.waCta-g,footer.foot .waCta>a.waCta-g,
   html body nav.nav .wrap .brand span{display:block!important;white-space:nowrap!important;
     overflow:hidden!important;text-overflow:ellipsis!important;max-width:100%!important}
 }
+
+/* ===== 20261215cr: the header's .wrap and .nav-right are display:contents, so a gap set on them
+   does nothing; the flex container is nav.nav itself. The cluster gap and the brand cap go there. */
+@media (max-width:767px){
+  html body nav.nav,html body nav.nav>.wrap{column-gap:9px!important}
+  html body nav.nav .brand{max-width:calc(100% - 156px)!important;min-width:0!important;
+    overflow:hidden!important;margin-inline-end:6px!important}
+  html body nav.nav .brand span{display:block!important;white-space:nowrap!important;
+    overflow:hidden!important;text-overflow:ellipsis!important;max-width:100%!important}
+}
