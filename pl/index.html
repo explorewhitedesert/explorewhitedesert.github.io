@@ -870,9 +870,19 @@ function start(){
   set(true); type();
   setTimeout(function(){ set(false); },5000);
 }
-/* one second after the page has loaded, no earlier */
-if(document.readyState==='complete'){ setTimeout(start,1000); }
-else { window.addEventListener('load',function(){ setTimeout(start,1000); }); }
+/* it shows once, and only after the visitor has scrolled past the hero: 40% of the viewport height.
+   Nothing on load, nothing on a timer. */
+function armed(){
+  if(shown) return;
+  var y=window.pageYOffset||document.documentElement.scrollTop||0;
+  if(y>Math.round((window.innerHeight||0)*0.4)){
+    window.removeEventListener('scroll',armed);
+    start();
+  }
+}
+window.addEventListener('scroll',armed,{passive:true});
+/* a page that opens already scrolled past the hero counts as past it */
+armed();
 
 })();</script>
 <script>(function(){function set(){var c=document.getElementById('wdCookie');var open=c&&!c.hasAttribute('hidden')&&c.offsetHeight>0;var h=open?Math.round(c.getBoundingClientRect().height):0;var hd=document.querySelector('.head-fix');if(hd){document.documentElement.style.setProperty('--headH',Math.round(hd.getBoundingClientRect().height)+'px');}if(h>0){document.documentElement.style.setProperty('--cookieH',h+'px');}else{document.documentElement.style.removeProperty('--cookieH');}}
