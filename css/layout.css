@@ -2544,3 +2544,10 @@ html body #kimoPop .kp-say::before{content:"";position:absolute;inset:0;border-r
    lower than its image box, so the ink gets the 3px he measured off the picture: 8.35px total at
    phone widths. */
 @media (max-width:900px){html body nav.nav .brand span{translate:0 8.35px!important}}
+
+/* 20261215dq: measured off the pixels, the Arabic header's wordmark sat 5px higher than the English
+   one against the logo badge; the RTL header has its own alignment. This brings the Arabic ink onto
+   the badge's centre too. */
+@media (max-width:900px){
+  html[dir="rtl"] body nav.nav .brand span{translate:0 13.35px!important}
+}
