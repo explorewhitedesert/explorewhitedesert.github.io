@@ -4,7 +4,27 @@
 (function () {
   var host = document.querySelector('[data-cal]');
   if (!host) return;
-  var L = (document.documentElement.lang || 'en').slice(0, 2);
+  /* The date the guest picked, in the page's own language. %s is the formatted date. */
+  var WA = {
+  "en": "Hi, I would like the 2-day White Desert trip from Cairo on %s.",
+  "ar": "مرحبًا، أريد رحلة يومين وليلة واحدة من القاهرة في %s.",
+  "cs": "Dobrý den, mám zájem o dvoudenní zájezd do Bílé pouště z Káhiry dne %s.",
+  "da": "Hej, jeg vil gerne booke den todages tur til Den Hvide Ørken fra Cairo den %s.",
+  "de": "Hallo, ich möchte die 2-tägige Weiße-Wüste-Tour ab Kairo am %s buchen.",
+  "es": "Hola, quiero el viaje de dos días al Desierto Blanco desde El Cairo el %s.",
+  "fr": "Bonjour, je voudrais la sortie de deux jours dans le Désert Blanc au départ du Caire le %s.",
+  "it": "Ciao, vorrei il viaggio di due giorni nel Deserto Bianco da Il Cairo il %s.",
+  "ja": "こんにちは。%s にカイロ発の2日間ホワイトデザートツアーを希望します。",
+  "ko": "안녕하세요, %s에 카이로 출발 2일 화이트 데저트 투어를 예약하고 싶습니다.",
+  "nl": "Hallo, ik wil graag de tweedaagse Witte Woestijn-tour vanuit Caïro op %s.",
+  "pl": "Dzień dobry, chcę wycieczkę na dwa dni na Białą Pustynię z Kairu w dniu %s.",
+  "pt": "Olá, quero o passeio de dois dias ao Deserto Branco a partir do Cairo em %s.",
+  "ru": "Здравствуйте, хочу двухдневную поездку в Белую пустыню из Каира %s.",
+  "sv": "Hej, jag vill boka tvådagarsresan till Vita öknen från Kairo den %s.",
+  "tr": "Merhaba, Kahire'den 2 günlük Beyaz Çöl turunu %s tarihinde istiyorum.",
+  "zh": "你好，我想预订 %s 从开罗出发的两天白沙漠行程。"
+};
+    var L = (document.documentElement.lang || 'en').slice(0, 2);
   var T = {
     en:{pick:'Pick your date',hint:'Pick any date: you get a reference, and we confirm on WhatsApp.',free:'free to request',taken:'closed',choose:'Choose a date first',send:'Send this date on WhatsApp',prev:'Previous month',next:'Next month',err:'Could not load the calendar. Message us your date on WhatsApp instead.'},
     ar:{pick:'اختر تاريخك',hint:'اختر أي تاريخ: تحصل على رقم مرجعي، ونؤكد على واتساب.',free:'متاح للطلب',taken:'مغلق',choose:'اختر تاريخًا أولًا',send:'أرسل هذا التاريخ على واتساب',prev:'الشهر السابق',next:'الشهر التالي',err:'تعذّر تحميل التقويم. أرسل لنا تاريخك على واتساب.'},
@@ -74,8 +94,7 @@
           [].slice.call(grid.querySelectorAll('.cal-day')).forEach(function (x) { x.classList.remove('cal-sel'); });
           b.classList.add('cal-sel');
           statusEl.textContent = label(date) + ' - ' + t.free;
-          var msg = 'Hi, I would like the 2-day White Desert trip from Cairo on ' + label(date) + '.';
-          if (L === 'ar') msg = 'مرحبًا، أريد رحلة يومين وليلة واحدة من القاهرة في ' + label(date) + '.';
+          var msg = (WA[L] || WA.en).replace('%s', label(date));
           sendEl.href = 'https://wa.me/201278220004?text=' + encodeURIComponent(msg);
         });
         grid.appendChild(b);
