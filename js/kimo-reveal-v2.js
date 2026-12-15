@@ -693,7 +693,16 @@
     }
     return false;
   }
+  /* 20261215ew: at desktop widths the bubble was pinned to 150px while its own text needed 162, so
+     the last words spilled out and the photo covered them. The width lives in a stylesheet that
+     loads after this file and wins on equal specificity, so it is set here, inline, where nothing
+     can outrank it. Phones keep their own layout. */
+  function bubbleWidth(){
+    if(window.innerWidth>=901){ say.style.setProperty('max-width','220px','important'); say.style.setProperty('width','max-content','important'); }
+    else { say.style.removeProperty('max-width'); say.style.removeProperty('width'); }
+  }
   function collide(){
+    bubbleWidth();
     var hit=wordsHit(pop.getBoundingClientRect())||wordsHit(say.getBoundingClientRect());
     pop.style.setProperty('visibility',hit?'hidden':'visible','important');
   }
