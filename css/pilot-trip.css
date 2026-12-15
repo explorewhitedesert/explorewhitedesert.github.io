@@ -1,0 +1,121 @@
+/* One-page pilot: the home page's band rhythm, spacing, cards and text contrast, on the
+   2-day program page only. Every rule is scoped to body.pilot-home, so no other route
+   inherits anything here. Content, section order, prices and CTA targets are untouched. */
+
+body.pilot-home{
+  --paper:#fbf7f0; --sand:#efe6d6; --sand2:#f6efe3;
+  --ink:#17130f; --soft:#5b5245; --line:rgba(23,19,15,.13);
+  --accent:#b8501c; --accent2:#8f3d13; --wa:#158443;
+  background:var(--paper)!important;
+  color:var(--ink)!important;
+}
+
+/* ---- band rhythm: paper / sand2 / sand, the same cycle the home page runs ---- */
+body.pilot-home>section,
+body.pilot-home>div.price-strip,
+body.pilot-home>div.trustbar,
+body.pilot-home>div.enq{
+  padding:clamp(44px,7.5vw,112px) 0!important;
+  background:var(--paper)!important;
+  color:var(--ink)!important;
+}
+body.pilot-home>section:nth-of-type(3n+2){background:var(--sand2)!important}
+body.pilot-home>section:nth-of-type(3n){background:var(--sand)!important}
+
+/* the photograph bands stay dark, the way the home page keeps its night band */
+body.pilot-home>section.vband,
+body.pilot-home>section.cta-band{padding:0!important;background:#080706!important}
+body.pilot-home>section.cta-band{padding:clamp(56px,7vw,88px) 0!important}
+
+/* the "Real trips" strip is cream on the home page, not a dark block */
+body.pilot-home>section.ewd-trips{background:var(--sand2)!important;color:var(--ink)!important}
+body.pilot-home>section.ewd-trips h2,
+body.pilot-home>section.ewd-trips p,
+body.pilot-home>section.ewd-trips .eyebrow,
+body.pilot-home>section.ewd-trips .ewd-trips-sub{color:var(--ink)!important}
+body.pilot-home>section.ewd-trips .eyebrow{color:var(--accent)!important}
+
+/* the trust line under the photo band reads as part of the paper, not a white slab */
+body.pilot-home>div.ewd-proof{background:var(--paper)!important;border-top:1px solid var(--line)!important}
+
+/* ---- section rhythm inside the article column ---- */
+body.pilot-home .trip-main>section{padding:clamp(32px,4vw,64px) 0!important;background:transparent!important}
+body.pilot-home .trip-main>section:first-child{padding-top:0!important}
+body.pilot-home .eyebrow{
+  font-size:11px!important;letter-spacing:.2em!important;font-weight:800!important;
+  color:var(--accent)!important;background:none!important;padding:0!important;
+  border-radius:0!important;display:block!important;margin:0 0 10px!important;
+}
+body.pilot-home h2{color:var(--ink);letter-spacing:-.015em}
+body.pilot-home .lede,
+body.pilot-home .trip-main p,
+body.pilot-home #camp-detail p{color:var(--soft)}
+
+/* ---- cards: white sheet, one hairline, 16px corner, no drop shadow ---- */
+body.pilot-home .bookcard,
+body.pilot-home #ewdAvail,
+body.pilot-home .ewd-ask,
+body.pilot-home #enq,
+body.pilot-home details,
+body.pilot-home .quote,
+body.pilot-home .ewd-rev,
+body.pilot-home .card,
+body.pilot-home .ewd-trip-grid figure,
+body.pilot-home .ewd-mosg a{
+  background:#fff!important;
+  border:1px solid var(--line)!important;
+  border-radius:16px!important;
+  box-shadow:none!important;
+}
+body.pilot-home .note-price{
+  background:#fff!important;
+  border:1px solid var(--line)!important;
+  border-left:4px solid var(--accent)!important;
+  border-radius:0 16px 16px 0!important;
+  box-shadow:none!important;
+}
+body.pilot-home .quote{padding:24px 22px!important}
+body.pilot-home details{padding:18px 20px!important}
+
+/* ---- buttons: the home page's pill ---- */
+body.pilot-home .btn,
+body.pilot-home .bookcard a.btn,
+body.pilot-home #enq button,
+body.pilot-home #ewdAvail button,
+body.pilot-home .sticky .btn,
+body.pilot-home .ewd-pb .btn{
+  border-radius:999px!important;
+  font-weight:700!important;
+  font-size:.98rem!important;
+  padding:.95em 1.5em!important;
+}
+body.pilot-home .btn:not(.btn-ghost):not(.line-pill):not(.kakao-pill){
+  background:var(--wa)!important;color:#fff!important;border-color:transparent!important;
+}
+
+/* ---- trust chips: white pills on the paper, the home page's checkmark green ---- */
+body.pilot-home .trustbar span{
+  background:#fff!important;
+  border:1px solid var(--line)!important;
+  border-radius:999px!important;
+  color:var(--ink)!important;
+  box-shadow:none!important;
+}
+body.pilot-home .trustbar span b{color:var(--wa)!important}
+body.pilot-home .trustbar span:nth-child(2) b{color:#b07d16!important}
+
+/* ---- gallery filter chips ---- */
+body.pilot-home .ewd-chips .chip{border-color:var(--line)!important;color:var(--soft)!important}
+body.pilot-home .ewd-chips .chip.on{background:var(--ink)!important;border-color:var(--ink)!important;color:#fff!important}
+
+/* ---- the bar at the bottom of the screen is cream on the home page, not a dark slab ---- */
+body.pilot-home .ewd-pb{
+  background:rgba(251,247,240,.97)!important;
+  color:var(--ink)!important;
+  border-top:1px solid var(--line)!important;
+  backdrop-filter:blur(8px);
+}
+body.pilot-home .ewd-pb *{color:var(--ink)!important}
+body.pilot-home .ewd-pb .btn,
+body.pilot-home .ewd-pb .btn *{color:#fff!important}
+body.pilot-home .ewd-pb .btn{background:var(--wa)!important}
