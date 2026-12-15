@@ -2714,3 +2714,13 @@ body.hero-out #kimoPop{opacity:0!important;pointer-events:none!important}
     overflow:visible!important;text-overflow:clip!important
   }
 }
+
+/* ===== 20261215ey: at phone widths the sticky booking bar still sat at bottom:12px while the cookie
+   strip was open, so the strip covered the booking button on a first visit. Measured at 390: strip
+   top 788, bar bottom 832. The bar now clears the strip by 12px at every width. ===== */
+html.wd-cookie-open body .sticky,
+html.wd-cookie-open body:has(.ewd-top) .sticky,
+html.wd-cookie-open body:has(.ewd-pb) .sticky,
+html.wd-cookie-open body:has(.ewd-top):has(.ewd-pb) .sticky{
+  bottom:calc(var(--cookieH,56px) + 12px + env(safe-area-inset-bottom))!important
+}
