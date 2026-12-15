@@ -127,6 +127,14 @@ def shell(lang):
         wrap = tail_at
     home = re.search(r'<div class="crumbs"><a href="([^"]+)">(.*?)</a>', src, re.S)
     top = src[head_end:wrap]
+    # A shell page whose body starts inside an unclassed <nav> (the older markup opens <nav>
+    # before <div class="wrap"> and never closes it) would carry that opening tag into the hub
+    # and swallow the whole page: the header rule that hides the duplicate link row then hides
+    # everything. Any nav tag left unclosed in the shell's top slice is dropped here.
+    while top.count('<nav') > top.count('</nav>'):
+        i = top.rfind('<nav')
+        j = top.find('>', i) + 1
+        top = top[:i] + top[j:]
     # some languages only have a tour page to borrow the shell from: its programme hero
     # (photo band, offer line, tour headline) does not belong on a hub page
     top = re.sub(r'<header class="subhero">.*?</header>', '', top, flags=re.S)
