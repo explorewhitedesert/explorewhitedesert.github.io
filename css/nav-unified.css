@@ -1,7 +1,7 @@
 /* One header shape for every page and every language.
    Mobile: logo at the left, the language pill, one green WhatsApp circle, the menu button.
    The circle is always the same size, the same green, in the same place; only the language changes. */
-@media (max-width:899px){
+@media (max-width:900px){
   nav.nav .nav-right a[href*="wa.me/"],
   nav.nav .nav-cta,
   nav.nav a.nav-wa{
@@ -23,7 +23,7 @@
   nav.nav .nav-in>.nav-right{order:8!important;margin-inline-start:auto!important;gap:6px!important;flex:0 0 auto!important}
   nav.nav .nav-in>.ewd-nav-btn{order:9!important}
 }
-@media (max-width:899px){
+@media (max-width:900px){
   /* one circle only: the older text button goes when the circle is there */
   nav.nav:has(.nav-wa) .nav-cta{display:none!important}
   /* the language pill sits between the name and the circle, same height as the circle */
@@ -32,13 +32,13 @@
   nav.nav .nav-right .nav-wa{order:2!important}
   nav.nav .nav-right .menu.lang{order:1!important}
 }
-@media (max-width:899px){
+@media (max-width:900px){
   /* every page except the home keeps exactly one WhatsApp control: the circle */
   body:not(.home) nav.nav .nav-cta{display:none!important}
 }
 /* above the phone breakpoint the header keeps its own button, not the circle */
-@media (min-width:900px){ nav.nav a.nav-wa{display:none!important} }
-@media (max-width:899px){
+@media (min-width:901px){ nav.nav a.nav-wa{display:none!important} }
+@media (max-width:900px){
   /* the name must never be cut, and the circle must never sit under the menu button */
   nav.nav .brand span{overflow:visible!important;text-overflow:clip!important;white-space:nowrap!important;height:43px!important;min-height:0!important;max-height:43px!important}
   nav.nav .brand{min-width:0!important;flex:0 1 auto!important}
@@ -52,7 +52,7 @@ nav.nav .langdd:not([open])>span{display:none!important}
 nav.nav .langdd:not([open]){background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
 nav.nav .langdd:not([open])>summary{background:rgba(255,255,255,.86)!important;color:#2b1c10!important;border:0!important;box-shadow:none!important;border-radius:999px!important}nav.nav details.menu.lang:not([open]){background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
 nav.nav details.menu.lang:not([open])>summary{background:rgba(255,255,255,.86)!important;color:#2b1c10!important;border:0!important;box-shadow:none!important;border-radius:999px!important;height:40px!important;display:inline-flex!important;align-items:center!important;padding:0 11px!important}
-@media (max-width:899px){
+@media (max-width:900px){
   /* where the page has its own header button, that button is the circle: no second one */
   nav.nav .nav-right:has(.nav-cta) a.nav-wa{display:none!important}
 }
@@ -178,7 +178,7 @@ body:not(.home) .ewd-top{height:44px!important;min-height:44px!important;max-hei
    desktop only. A long label ("Rezeptovat přes WhatsApp", "WhatsApp'tan rezervasyon") used to
    run past the screen edge and under the menu button, so the shape no longer depends on how
    long the words are. The text stays in the markup for screen readers; it is only not drawn. */
-@media (max-width:899px){
+@media (max-width:900px){
   html body nav.nav a.nav-cta.nav-cta.nav-cta.nav-cta.nav-cta.nav-cta.nav-cta.nav-cta,
   html body nav.nav a.btn.nav-cta.nav-cta.nav-cta.nav-cta.nav-cta.nav-cta.nav-cta{
     display:inline-flex!important;
@@ -200,7 +200,7 @@ body:not(.home) .ewd-top{height:44px!important;min-height:44px!important;max-hei
 
 /* and the circle is never drawn twice: where the page keeps its own round link as well as the
    button, the round link goes, so the header always shows exactly one booking control */
-@media (max-width:899px){
+@media (max-width:900px){
   html body nav.nav .nav-right:has(.nav-cta) a.nav-wa,
   html body nav.nav .nav-in:has(.nav-cta) a.nav-wa,
   html body nav.nav:has(.nav-cta) a.nav-wa.nav-wa.nav-wa.nav-wa{display:none!important}
@@ -211,7 +211,7 @@ body:not(.home) .ewd-top{height:44px!important;min-height:44px!important;max-hei
    outright, so those pages had no booking control at all on a phone. The circle is now drawn
    for any WhatsApp link in the header, whatever class it carries, and where a page also keeps
    its round link the button copy stays hidden so the row never shows two. Desktop untouched. */
-@media (max-width:899px){
+@media (max-width:900px){
   html body nav.nav a[href*="wa.me/"][href*="wa.me/"][href*="wa.me/"][href*="wa.me/"][href*="wa.me/"][href*="wa.me/"][href*="wa.me/"][href*="wa.me/"]{
     display:inline-flex!important;align-items:center!important;justify-content:center!important;
     width:40px!important;height:40px!important;min-width:40px!important;min-height:40px!important;max-width:40px!important;max-height:40px!important;
@@ -242,4 +242,111 @@ body:not(.home) .ewd-top{height:44px!important;min-height:44px!important;max-hei
   html body nav.nav .wrap .brand.brand.brand.brand,
   html body nav.nav .nav-in .brand.brand.brand.brand,
   html body nav.nav .brand.brand.brand.brand{min-width:0!important;flex:0 0 auto!important;gap:0!important}
+}
+
+/* The inner wordmark is centred on the actual logo/button axis, not at the top
+   of its old fixed-height text box. The <=340px wordmark rule still applies. */
+@media (max-width:900px){
+  html body:not(.home) nav.nav .brand{align-items:center!important}
+  html body:not(.home) nav.nav .brand>span{align-self:center!important;height:auto!important;min-height:0!important;max-height:none!important;line-height:1.15!important}
+  html body:not(.home)>.wrap:has(>#hub-css),
+  html body:not(.home)>article:has(>.wrap>#hub-css){padding-top:20px!important}
+}
+/* At tablet widths the old .wrap headers put the locale in a separate column.
+   Put it in the same row as the circle and Menu, on either reading direction. */
+@media (min-width:431px) and (max-width:900px){
+  html body nav.nav:has(>.ewd-nav-btn) {display:flex!important;align-items:center!important;justify-content:flex-start!important;flex-wrap:nowrap!important;gap:8px!important;padding-inline:12px!important}
+  html body nav.nav:has(>.ewd-nav-btn)>.wrap,
+  html body nav.nav:has(>.ewd-nav-btn)>.wrap>.nav-right{display:contents!important}
+  html body nav.nav:has(>.ewd-nav-btn)>.wrap>.brand{order:1!important;flex:0 0 auto!important;align-items:center!important;margin:0!important;margin-inline-end:auto!important}
+  html body nav.nav:has(>.ewd-nav-btn)>.wrap>.brand span{align-self:center!important;height:auto!important;min-height:0!important;max-height:none!important;line-height:1.15!important}
+  html body nav.nav:has(>.ewd-nav-btn)>.wrap>.navlinks,
+  html body nav.nav:has(>.ewd-nav-btn)>.wrap>.nav-right>.menu-m{display:none!important}
+  html body nav.nav.nav:has(>.ewd-nav-btn)>.wrap :is(.hw-lang,.langdd,details.menu.lang){
+    order:2!important;position:relative!important;inset:auto!important;margin:0!important;align-self:center!important;flex:0 0 auto!important}
+  html body nav.nav.nav:has(>.ewd-nav-btn)>.wrap a[href*="wa.me/"]{order:3!important}
+  html body nav.nav.nav:has(>.ewd-nav-btn)>.ewd-nav-btn{order:4!important;align-self:center!important;position:static!important;margin:0!important;flex:0 0 auto!important}
+}
+/* One desktop row for both shells. The navigation keeps its intrinsic width,
+   so the shared fit check can fold it into More before any label breaks. */
+@media (min-width:901px){
+  html body nav.nav>.wrap,html body nav.nav>.nav-in{
+    box-sizing:border-box!important;display:flex!important;align-items:center!important;flex-wrap:nowrap!important;
+    gap:clamp(8px,1vw,14px)!important;padding-inline:clamp(16px,2.4vw,44px)!important;
+  }
+  html body nav.nav .brand{white-space:nowrap!important;flex:0 0 auto!important}
+  html body nav.nav .brand>span{white-space:nowrap!important;height:auto!important;min-height:0!important;max-height:none!important;line-height:1.15!important}
+  html body nav.nav :is(.navlinks,.nav-links){
+    flex:0 0 auto!important;width:auto!important;gap:clamp(8px,.9vw,14px)!important;flex-wrap:nowrap!important;white-space:nowrap!important}
+  html body nav.nav :is(.navlinks,.nav-links)>:is(a,details),
+  html body nav.nav :is(.navlinks,.nav-links)>details>summary{flex:none!important;white-space:nowrap!important;font-size:12px!important;letter-spacing:.01em!important}
+  html body nav.nav .nav-right{display:flex!important;align-items:center!important;flex:0 0 auto!important;
+    gap:8px!important;width:auto!important;white-space:nowrap!important;flex-wrap:nowrap!important}
+  html body nav.nav.nav :is(.hw-lang,.langdd,details.menu.lang){position:relative!important;inset:auto!important;flex:0 0 auto!important}
+  html body nav.nav.nav :is(.wrap,.nav-in) a[href*="wa.me/"]:not(.nav-wa){white-space:nowrap!important;flex:0 0 auto!important}
+  html body nav.nav.nav[data-nav-compact] :is(.navlinks,.nav-links),
+  html body nav.nav.nav[data-nav-compact] .menu-m{display:none!important}
+  html body nav.nav .ewd-more-fit{display:none;position:relative;flex:0 0 auto;order:2;white-space:nowrap}
+  html body nav.nav[data-nav-compact] .ewd-more-fit{display:block}
+  .ewd-more-fit>summary{display:flex;align-items:center;gap:6px;width:max-content;min-height:36px;padding:0 11px;
+    border:1px solid rgba(43,28,16,.25);border-radius:999px;color:#2b1c10;background:#faf5ec;cursor:pointer;font:700 12px/1.2 system-ui,sans-serif}
+  .ewd-more-fit>summary::after{content:'+';font-size:1.1em}.ewd-more-fit[open]>summary::after{content:'−'}
+  .ewd-more-fit>summary::-webkit-details-marker{display:none}
+  .ewd-more-fit-links{position:absolute;inset-block-start:calc(100% + 8px);inset-inline-start:0;z-index:998;
+    min-width:200px;max-width:320px;max-height:min(62vh,420px);overflow:auto;padding:8px;
+    background:#fffaf2;border:1px solid #dfd1be;border-radius:12px;box-shadow:0 8px 20px #2b1c1026}
+  .ewd-more-fit-links a{display:block;padding:8px 9px;border-radius:6px;font:600 13px/1.3 system-ui,sans-serif;white-space:normal}
+  .ewd-more-fit-links a:hover,.ewd-more-fit-links a:focus-visible{background:#f1e7d9}
+}
+@media (max-width:900px){
+  html body:not(.home) .wrap:has(>#hub-css)>.crumbs{margin-top:0!important;padding-top:0!important}
+}
+@media (min-width:901px){
+  html body:not(.home) nav.nav.nav:has(>.wrap,>.nav-in){display:flex!important;align-items:center!important;padding-block:0!important}
+  html body nav.nav.nav>.wrap.wrap,html body nav.nav.nav>.nav-in.nav-in{
+    width:100%!important;padding-inline:clamp(16px,2.4vw,44px)!important;min-width:0!important;
+    gap:clamp(8px,1vw,14px)!important;align-items:center!important;flex-wrap:nowrap!important;
+  }
+  html body nav.nav.nav.nav :is(.wrap,.nav-in)>:is(.brand,.nav-right,.navlinks,.nav-links,.menu.lang,a.btn,.ewd-more-fit),
+  html body nav.nav.nav.nav :is(.wrap,.nav-in) :is(.nav-right,.menu.lang) :is(a[href*="wa.me/"],summary){
+    align-self:center!important;inset:auto!important;transform:none!important;margin-block:0!important;
+  }
+  html body nav.nav.nav.nav :is(.wrap,.nav-in)>.nav-right{
+    padding-block:0!important;min-height:0!important;height:auto!important;gap:8px!important;
+  }
+  html body nav.nav.nav:has(>.wrap>.menu.lang)>.wrap>.nav-right{margin-inline-start:0!important}
+  html body nav.nav.nav.nav>.wrap>.menu.lang,html body nav.nav.nav.nav>.wrap>a.btn{
+    position:relative!important;inset:auto!important;transform:none!important;align-self:center!important;
+  }
+}
+@media (min-width:901px){
+  html body nav.nav.nav.nav>:is(.wrap,.nav-in)>.brand{order:1!important}
+  html body nav.nav.nav.nav>:is(.wrap,.nav-in)>:is(.navlinks,.nav-links,.ewd-more-fit){order:2!important}
+  html body nav.nav.nav.nav>.wrap>.menu.lang{order:3!important;margin-inline:auto 0!important}
+  html body nav.nav.nav.nav>:is(.wrap,.nav-in)>.nav-right{order:4!important;margin-inline:auto 0!important}
+  html body nav.nav.nav.nav>.wrap:has(>.menu.lang)>.nav-right{margin-inline:0!important}
+  html body nav.nav.nav.nav>.wrap>a.btn{order:5!important}
+}
+@media (max-width:900px){
+  html body:not(.home) nav.nav.nav.nav>.wrap>details.menu.lang{
+    position:relative!important;inset:auto!important;transform:none!important;align-self:center!important;margin-block:0!important;
+  }
+}
+@media (min-width:901px) and (max-width:1060px){
+  html body nav.nav.nav>.wrap.wrap,html body nav.nav.nav>.nav-in.nav-in{padding-inline:16px!important;gap:8px!important}
+  html body nav.nav.nav :is(.navlinks,.nav-links){gap:7px!important}
+  html body nav.nav.nav.nav :is(.wrap,.nav-in) a.btn[href*="wa.me/"]:not(.nav-wa){padding-inline:12px!important;margin-inline:0!important}
+}
+/* Accordion markers belong in page content, not on the header's language pills. */
+html body nav.nav :is(.langdd,.hw-lang,.menu.lang)>summary::after{content:none!important}
+@media (min-width:901px){
+  html body nav.nav .ewd-more-fit>summary::after{
+    position:static!important;inset:auto!important;transform:none!important;width:auto!important;height:auto!important;
+    background:none!important;line-height:1!important;color:inherit!important;
+  }
+}
+@media (min-width:901px){
+  html body nav.nav[data-nav-compact] details.ewd-more-fit{
+    overflow:visible!important;border:0!important;padding:0!important;background:none!important;box-shadow:none!important;
+  }
 }
