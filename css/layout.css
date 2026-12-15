@@ -942,7 +942,7 @@ body,body *{-webkit-text-size-adjust:100%!important;text-size-adjust:100%!import
   html body:has(.ewd-top) section:has(.cols)>.wrap,
   html body:has(.ewd-top) div.wrap:has(.cols){padding-right:0!important}
   html body:has(.ewd-top) article,
-  html body:has(.ewd-top) section>.wrap,
+  html body:has(.ewd-top) section:not(.embed-us):not(.cta-band)>.wrap,
   html body:has(.ewd-top)>div.wrap{
     padding-right:min(calc(min(420px,100vw - 36px) + 24px),max(0px,100vw - 741px))!important
   }
