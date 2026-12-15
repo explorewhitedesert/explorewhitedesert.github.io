@@ -903,7 +903,7 @@ function show(n){
   if(count){ count.textContent=(i+1)+' / '+slides.length; }
 }
 var timer=null, resumeT=null;
-function start(){ stop(); timer=setInterval(function(){ show(i+1); },9000); }
+function start(){ stop(); }
 function stop(){ if(timer){ clearInterval(timer); timer=null; } if(resumeT){ clearTimeout(resumeT); resumeT=null; } }
 document.getElementById('hcPrev').addEventListener('click',function(){ show(i-1); });
 document.getElementById('hcNext').addEventListener('click',function(){ show(i+1); });
