@@ -2488,3 +2488,36 @@ html[dir="rtl"] body #kimoPop .kp-say .kp-type{animation-name:kimoTypeLoopRtl}
   html body #kimoPop .kp-say .kp-type{animation:none!important;clip-path:none!important}
   html body #kimoPop .kp-say{opacity:1!important}
 }
+
+/* ===== 20261215dl: before the sentence types, the bubble shows a messaging-app typing indicator,
+   three small dots, for about a second - as if Kareem were writing it live. The dots are drawn in
+   the bubble's own ink at 6px, well inside its line height, absolutely positioned so the box never
+   grows, and they hand over to the typing. Same 14s loop, same pause rules, and under reduced
+   motion there are no dots and no typing. ===== */
+html body #kimoPop .kp-say::before{content:"";position:absolute;inset:0;border-radius:inherit;
+  pointer-events:none;opacity:0;
+  background:
+    radial-gradient(circle,currentColor 0 2.6px,transparent 3px) 22% 50%/7px 7px no-repeat,
+    radial-gradient(circle,currentColor 0 2.6px,transparent 3px) 50% 50%/7px 7px no-repeat,
+    radial-gradient(circle,currentColor 0 2.6px,transparent 3px) 78% 50%/7px 7px no-repeat;
+  animation:kimoDots 14s linear infinite}
+@keyframes kimoDots{
+  0%{opacity:0}
+  1.4%{opacity:1}
+  6.5%{opacity:1}
+  8%{opacity:0}
+  100%{opacity:0}
+}
+@keyframes kimoTypeLoop{
+  0%,8%{clip-path:inset(0 100% 0 0)}
+  var(--kp-tend,12%){clip-path:inset(0 0 0 0)}
+  100%{clip-path:inset(0 0 0 0)}
+}
+@keyframes kimoTypeLoopRtl{
+  0%,8%{clip-path:inset(0 0 0 100%)}
+  var(--kp-tend,12%){clip-path:inset(0 0 0 0)}
+  100%{clip-path:inset(0 0 0 0)}
+}
+@media (prefers-reduced-motion:reduce){
+  html body #kimoPop .kp-say::before{display:none!important;animation:none!important}
+}
