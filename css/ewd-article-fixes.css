@@ -85,3 +85,18 @@
     padding-bottom: 124px !important;
   }
 }
+
+/* --------------------------------------------------------------------------
+   4. LINK UNDERLINES ON ARTICLE BODY COPY
+   Body links inherit a white underline (rgba(255,255,255,.55), 3px offset)
+   that was written for a dark background. On the cream article pages the
+   underline is invisible on the background and shows only where it crosses
+   glyphs - on /booking-policy/ the lede link "the booking page" wraps, so its
+   underline lands across the next line and reads as a strikethrough. The link
+   also stops looking like a link, on the page a buyer reads before paying.
+   Solid currentColor: the underline takes the text colour, so it reads as an
+   underline on any background. Scoped to article body copy only.
+   -------------------------------------------------------------------------- */
+body:has(.ewd-top) .wrap p a {
+  text-decoration-color: currentColor !important;
+}
