@@ -2533,3 +2533,9 @@ html body #kimoPop .kp-say::before{content:"";position:absolute;inset:0;border-r
    it was, not left wrong in the other direction. */
 @media (max-width:900px){html body nav.nav .brand span{translate:0 0!important}}
 @media (min-width:901px){html body nav.nav .brand span{translate:0 0!important}}
+
+/* 20261215do: calibrated. The translate property moved the ink twice its own value in this
+   layout, so the shift is halved: +5.35px at phone widths to lift the ink centre from 19.3 to 30,
+   and -1.9px at desktop to bring 72.8 down to 69. */
+@media (max-width:900px){html body nav.nav .brand span{translate:0 5.35px!important}}
+@media (min-width:901px){html body nav.nav .brand span{translate:0 -1.9px!important}}
