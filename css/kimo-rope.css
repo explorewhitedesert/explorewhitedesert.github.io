@@ -219,3 +219,10 @@ html body.home:has(#kimoPop) .ewd-pb.kimo-price-clear{
   bottom:calc(var(--kimo-pop-bottom,12px) + env(safe-area-inset-bottom,0px))!important;
 }
 @media (max-width:900px){#kimoPop{width:52px!important;height:68px!important}}
+
+/* ===== 20261215j: this file loads after layout.css and wins on equal specificity, which is why the
+   bubble stayed at 150px while its text needed 162 and spilled under the photo. Sized to its content
+   up to 220px here, where it actually applies. ===== */
+@media (min-width:901px){
+  html body #kimoPop .kp-say{left:auto!important;width:max-content!important;max-width:220px!important}
+}
