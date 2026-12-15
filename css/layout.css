@@ -1691,3 +1691,11 @@ html[dir="rtl"] .hw-lang{right:auto!important;left:76px}
     display:inline-flex!important;align-items:center!important;justify-content:center!important;border-radius:50%!important}
   .nav .nav-cta svg,.nav .nav-cta img{width:16px!important;height:16px!important}
 }
+
+/* Phone header: the WhatsApp button is a 34px circle with a 16px logo (beats the 40px rule above). */
+@media (max-width:768px){
+  html body nav.nav .wrap .nav-right a.btn.nav-cta{width:34px!important;height:34px!important;min-width:34px!important;
+    padding:0!important;border-radius:50%!important;display:inline-flex!important;align-items:center!important;justify-content:center!important}
+  html body nav.nav .wrap .nav-right a.btn.nav-cta svg,
+  html body nav.nav .wrap .nav-right a.btn.nav-cta img{width:16px!important;height:16px!important}
+}
