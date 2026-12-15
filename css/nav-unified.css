@@ -350,3 +350,55 @@ html body nav.nav :is(.langdd,.hw-lang,.menu.lang)>summary::after{content:none!i
     overflow:visible!important;border:0!important;padding:0!important;background:none!important;box-shadow:none!important;
   }
 }
+
+/* ---------- phone header: one flex row, one gap, three fixed 40px squares ---------- */
+@media (max-width:999px){
+  html body nav.nav{
+    display:flex!important;align-items:center!important;gap:12px!important;padding:10px!important;
+    box-sizing:border-box!important;min-height:60px!important;flex-wrap:nowrap!important;
+  }
+  html body nav.nav>.wrap,
+  html body nav.nav>.nav-in{
+    flex:1 1 auto!important;min-width:0!important;display:flex!important;align-items:center!important;
+    justify-content:flex-end!important;gap:12px!important;padding:0!important;margin:0!important;flex-wrap:nowrap!important;
+  }
+  html body nav.nav .brand{order:1!important;min-width:0!important;overflow:hidden!important;white-space:nowrap!important;text-overflow:ellipsis!important;height:40px!important;min-height:40px!important;margin-inline-end:auto!important}
+  html body nav.nav .brand img{width:32px!important;height:32px!important}
+  html body nav.nav .nav-right{
+    order:2!important;display:flex!important;align-items:center!important;justify-content:flex-end!important;
+    gap:12px!important;flex:0 0 auto!important;margin:0!important;margin-inline-start:0!important;
+  }
+  html body nav.nav>.wrap>a.nav-wa,
+  html body nav.nav>.wrap>a.nav-cta{order:3!important;margin:0!important}
+  html body nav.nav .nav-right>*{margin:0!important}
+  html body nav.nav .hw-lang{display:inline-flex!important;flex:0 0 40px!important;margin:0!important}
+  html body nav.nav .hw-lang>summary svg,
+  html body nav.nav .langdd>summary svg{display:none!important}
+  html body nav.nav .nav-wa,
+  html body nav.nav a.nav-cta,
+  html body nav.nav .hw-lang>summary,
+  html body nav.nav .langdd>summary,
+  html body nav.nav #ewdNavBtn,
+  html body nav.nav .ewd-nav-btn{
+    flex:0 0 40px!important;width:40px!important;min-width:40px!important;max-width:40px!important;
+    height:40px!important;min-height:40px!important;max-height:40px!important;box-sizing:border-box!important;
+    border-radius:50%!important;padding:0!important;margin:0!important;display:inline-flex!important;
+    align-items:center!important;justify-content:center!important;line-height:1!important;
+    position:static!important;inset:auto!important;
+  }
+  html body nav.nav .hw-lang>summary,
+  html body nav.nav .langdd>summary{font-size:12.5px!important;letter-spacing:.01em!important;font-weight:800!important;gap:0!important}
+  html body #ewdNavBtn#ewdNavBtn,
+  html body nav.nav.nav.nav.nav .ewd-nav-btn{
+    flex:0 0 40px!important;width:40px!important;min-width:40px!important;max-width:40px!important;
+    height:40px!important;min-height:40px!important;max-height:40px!important;box-sizing:border-box!important;
+    border-radius:50%!important;padding:0!important;margin:0!important;display:inline-flex!important;
+    align-items:center!important;justify-content:center!important;position:static!important;inset:auto!important;
+    font-size:0!important;color:transparent!important;overflow:hidden!important;
+    border:1px solid rgba(23,19,15,.28)!important;background-color:#faf5ec!important;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2317130f' stroke-width='2.4' stroke-linecap='round'><path d='M4 7h16M4 12h16M4 17h16'/></svg>")!important;
+    background-repeat:no-repeat!important;background-position:center!important;background-size:18px 18px!important;
+  }
+  html body #ewdNavBtn#ewdNavBtn::before,
+  html body #ewdNavBtn#ewdNavBtn::after{content:none!important;display:none!important}
+}
