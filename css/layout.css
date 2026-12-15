@@ -2201,3 +2201,25 @@ html body header.subhero.photo-band .hero-inner>a[href*="wa.me/"]:has(+a.line-pi
   html body .hero-in .hero-sub{max-width:60ch!important;margin-inline:0!important}
   html body header.subhero .hero-inner>p{max-width:60ch!important;margin-inline:0!important}
 }
+
+/* hero-axis: at desktop the headline sat on its own centred axis while every line under it
+   started at the block's left edge. One axis for the whole block. */
+@media (min-width:901px){
+  html body .hero-in h1,
+  html body .hero-in h1 .hero-h1-a,
+  html body.home .hero.hero-home h1.hero-h1-a.hero-h1-a,
+  html body.home .hero.hero-home h1.hero-h1-a.hero-h1-a .h1-l2{text-align:start!important}
+}
+/* nav-order: one control order at desktop, language then the book button, on every page. */
+@media (min-width:901px){
+  html body nav.nav .nav-right,
+  html body nav.nav .nav-in{display:flex!important;align-items:center!important;gap:12px!important}
+  html body nav.nav .nav-right>.hw-lang,
+  html body nav.nav .nav-right>.langdd,
+  html body nav.nav .nav-in>.hw-lang,
+  html body nav.nav .nav-in>.langdd{order:1!important;margin-left:auto!important}
+  html body nav.nav .nav-right>.nav-cta,
+  html body nav.nav .nav-right>a.btn-sm,
+  html body nav.nav .nav-in>a.btn-sm{order:2!important}
+  html body nav.nav .nav-links{margin-right:auto!important;margin-left:0!important;justify-content:flex-start!important}
+}

@@ -204,3 +204,13 @@ header.subhero:not(.photo-band)>.hero-inner{position:relative!important;z-index:
   background:#158443!important;border:0!important;color:#fff!important;border-radius:999px!important;
   min-height:52px!important;font-weight:700!important;
 }
+
+/* enq-grid: the inline enquiry form laid its fields in one flex row, so name/contact/date/people
+   came out 341px, the note 1398px and the submit 99px. Every control now shares one track. */
+#askForm.enq-form, form#askForm{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px!important}
+#askForm.enq-form>input, form#askForm>input{width:100%!important;min-width:0!important;box-sizing:border-box!important}
+#askForm input[name=note], #askForm textarea{grid-column:1/-1!important;width:100%!important}
+#askForm button[type=submit]{grid-column:1/-1!important;width:100%!important;min-height:52px!important}
+@media (max-width:640px){
+  #askForm.enq-form, form#askForm{grid-template-columns:1fr!important}
+}
