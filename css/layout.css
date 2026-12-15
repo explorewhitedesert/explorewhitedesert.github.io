@@ -2239,3 +2239,11 @@ html body .cta .wrap.foot, html body .cta .foot{text-align:start!important}
   html body .waCta>a, html body .waCta>span{display:block!important;margin-inline:0!important;text-align:start!important}
   html body .waCta+div{padding-inline:18px!important;box-sizing:border-box!important;text-align:start!important}
 }
+
+/* ===== 20261215cm: the footer WhatsApp row carries the guide link on its own now. The green
+   "book on WhatsApp" text link was removed from that row on every page: the composer button in
+   the enquiry card is the booking action and the sticky bar is the page-level one, so the row
+   had become a fourth WhatsApp button. A single link must not stretch to full width. ===== */
+footer .waCta>a.waCta-g:only-child,footer.foot .waCta>a.waCta-g:only-child,
+.waCta>a.waCta-g:only-child{align-self:flex-start!important;flex:0 0 auto!important;
+  width:auto!important;margin-inline:0!important;text-align:center!important}
