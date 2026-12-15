@@ -556,3 +556,45 @@
   window.addEventListener('resize',hdr);
   hdr();
 })();
+
+/* 20261215du: the bubble is placed against what is actually painted under it. It tries above the
+   photo, then left of the photo, and hides if neither band is clear - a bubble that covers content
+   is worse than no bubble. */
+(function(){
+  var pop=document.getElementById('kimoPop'); if(!pop) return;
+  var say=pop.querySelector('.kp-say'); if(!say) return;
+  function covered(){
+    var r=say.getBoundingClientRect();
+    if(r.width<8||r.height<8) return true;
+    var pts=[[r.left+4,r.top+4],[r.right-4,r.top+4],[r.left+4,r.bottom-4],[r.right-4,r.bottom-4],
+             [(r.left+r.right)/2,(r.top+r.bottom)/2]];
+    for(var i=0;i<pts.length;i++){
+      if(pts[i][0]<0||pts[i][1]<0||pts[i][0]>window.innerWidth||pts[i][1]>window.innerHeight) return true;
+      var els=document.elementsFromPoint(pts[i][0],pts[i][1]);
+      for(var j=0;j<els.length;j++){
+        var e=els[j];
+        if(e===pop||pop.contains(e)) continue;
+        if(e===document.body||e===document.documentElement) continue;
+        var t=(e.textContent||'').trim();
+        if(t&&e.getBoundingClientRect().height>0) return true;
+      }
+    }
+    return false;
+  }
+  var busy=false;
+  function place(){
+    if(busy) return; busy=true;
+    var modes=['above','left'],ok=null;
+    for(var i=0;i<modes.length;i++){
+      pop.setAttribute('data-say',modes[i]);
+      void say.offsetHeight;
+      if(!covered()){ok=modes[i];break;}
+    }
+    pop.setAttribute('data-say',ok||'none');
+    busy=false;
+  }
+  setTimeout(place,500);
+  window.addEventListener('load',function(){setTimeout(place,400);});
+  window.addEventListener('resize',function(){setTimeout(place,200);});
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(function(){setTimeout(place,120);});
+})();

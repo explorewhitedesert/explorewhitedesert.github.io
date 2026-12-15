@@ -2573,3 +2573,16 @@ html body .head-fix.scrolled{background:#fbf7f0!important;box-shadow:0 1px 0 rgb
 html body .head-fix.scrolled nav.nav .brand span,html body .head-fix.scrolled nav.nav .brand a{color:#17130f!important}
 html body .head-fix.scrolled nav.nav .brand img{filter:none!important}
 body.foot-in #kimoPop{opacity:0!important;pointer-events:none!important;transition:opacity .2s ease}
+
+/* ===== 20261215du: the bubble's position is decided against what is actually painted under it.
+   The script tries "above the photo", then "left of the photo", and hides the bubble when neither
+   band is clear, because a bubble that covers content is worse than no bubble. ===== */
+html body #kimoPop[data-say="above"] .kp-say{right:0!important;left:auto!important;top:auto!important;
+  bottom:calc(100% + 8px)!important;transform:none!important;max-width:160px!important}
+html body #kimoPop[data-say="above"] .kp-say::after{left:auto!important;right:14px!important;top:100%!important;
+  transform:none!important;border:6px solid transparent!important;border-top-color:#f7f1e4!important}
+html body #kimoPop[data-say="left"] .kp-say{right:calc(100% + 10px)!important;left:auto!important;
+  top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;max-width:150px!important}
+html body #kimoPop[data-say="left"] .kp-say::after{left:100%!important;right:auto!important;top:50%!important;
+  transform:translateY(-50%)!important;border:6px solid transparent!important;border-left-color:#f7f1e4!important}
+html body #kimoPop[data-say="none"] .kp-say{display:none!important}
