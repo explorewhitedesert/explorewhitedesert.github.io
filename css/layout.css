@@ -1706,3 +1706,10 @@ html[dir="rtl"] .hw-lang{right:auto!important;left:76px}
     min-width:34px!important;min-height:34px!important;flex:0 0 34px!important;padding:0!important;
     border-radius:50%!important;display:inline-flex!important;align-items:center!important;justify-content:center!important}
 }
+
+/* Phone header: the menu button shows its word, not a drawn hamburger. */
+@media (max-width:768px){
+  html body nav.nav .ewd-nav-btn,html body #ewdNavBtn{font-size:13px!important;line-height:1!important;
+    color:#f6efe3!important;padding:0 12px!important;min-width:44px!important;height:44px!important}
+  html body #ewdNavBtn::before,html body #ewdNavBtn::after{content:none!important;display:none!important;background:none!important}
+}
