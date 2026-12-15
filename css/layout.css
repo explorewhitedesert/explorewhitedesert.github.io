@@ -2686,3 +2686,10 @@ html body #kimoPop[data-say="up"] .kp-say::after{
 @media (max-width:900px){
   html body.home .hero.hero-home{padding-bottom:26px!important}
 }
+
+/* ===== 20261215eq: on phones the hero's slide indicator sits where Kareem's photo stands and its
+   counter runs behind him. The photos still advance on their own, and a swipe cue on a hero nobody
+   swipes is worth less than a clean floor. Desktop keeps the indicator exactly as it was. ===== */
+@media (max-width:900px){
+  html body #hcDots,html body #hcCount,html body .hc-dots,html body .hc-count{display:none!important}
+}
