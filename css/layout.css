@@ -2693,3 +2693,11 @@ html body #kimoPop[data-say="up"] .kp-say::after{
 @media (max-width:900px){
   html body #hcDots,html body #hcCount,html body .hc-dots,html body .hc-count{display:none!important}
 }
+
+/* ===== 20261215er: the guide photo and its bubble are anchored to the hero, so they leave with it.
+   While any of the hero is on screen nothing about them changes; once it has scrolled away they fade
+   out and stop taking clicks, instead of floating over the page content below. ===== */
+body.hero-out #kimoPop{opacity:0!important;pointer-events:none!important}
+@media (prefers-reduced-motion:no-preference){
+  #kimoPop{transition:opacity .3s ease,transform .22s ease}
+}

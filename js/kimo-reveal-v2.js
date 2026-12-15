@@ -542,6 +542,16 @@
      the home pages is the attribution inside a review blockquote, so the bubble never learned that
      the real footer had arrived and stayed over its links. Watch the page footer itself, and let the
      observer alone own the class - the scroll handler used to overwrite it. */
+  /* 20261215er: the photo and its bubble belong to the hero. They are fixed to the viewport, so
+     past the hero they float over whatever is there - an FAQ row, in the 360 sweep. They now live
+     and die with the hero: visible while any of it is on screen, faded out once it has gone. */
+  (function(){
+    var hero=document.querySelector('.hero.hero-home')||document.querySelector('header.hero');
+    if(!hero||!('IntersectionObserver' in window)) return;
+    new IntersectionObserver(function(es){
+      es.forEach(function(e){ document.body.classList.toggle('hero-out', !e.isIntersecting); });
+    },{threshold:0}).observe(hero);
+  })();
   var foots=document.querySelectorAll('footer');
   var foot=document.querySelector('footer.foot')||foots[foots.length-1]||document.querySelector('.foot');
   if(foot&&'IntersectionObserver' in window){
