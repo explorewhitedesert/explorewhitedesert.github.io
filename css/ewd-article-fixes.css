@@ -1,0 +1,85 @@
+/* ==========================================================================
+   explorewhitedesert.com - article template fixes
+   Load AFTER layout.css and inner-system.css: every rule it overrides is
+   !important in those files, so this file has to come later in the cascade.
+
+   Scope: every page whose body carries .ewd-top (the new article template),
+   which includes /desert-safari-egypt, /weekend-from-cairo,
+   /desert-near-hurghada, /where-to-spend-christmas and anything else built on
+   the same template. Nothing here touches .home or [data-trip-kind="program"].
+
+   Measured at 360x800, 768x1024, 1024x900, 1200x900, 1280x900, 1440x900.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. DEAD RAIL COLUMN (900px and up)
+   The template reserves a right-hand column for .ewd-rail, but that element
+   is hidden by the existing rule
+     body:not(.home):not([data-trip-kind="program"]) .ewd-rail{display:none}
+   and is removed from the DOM below 1200px. Nothing fills the reservation, so
+   the article ends in a band of empty background and the text sits hard left:
+     viewport   text column      empty space right
+     1024       741px at x0      283px   (article padding-right:283px)
+     1200       820px at x30     430px   (grid 820 + 40 gap + 360)
+     1440       820px at x110    510px
+   Every other page type uses the full wrap (1009px at 1024, 1265px at 1280).
+   Fix: drop the empty column, keep the 820px reading measure, centre it.
+   After: 95/110 at 1024, 183/198 at 1200, 223/238 at 1280, 303/318 at 1440
+   (the 15px difference is the scrollbar). No horizontal overflow.
+   -------------------------------------------------------------------------- */
+@media (min-width: 901px) and (max-width: 1199px) {
+  html:root body:has(.ewd-top) > article {
+    padding-right: 0 !important;
+  }
+  html:root body:has(.ewd-top) > article > .wrap,
+  html:root body:has(.ewd-top) > article > .ewd-share {
+    max-width: 820px !important;
+    margin-inline: auto !important;
+  }
+}
+
+@media (min-width: 1200px) {
+  html:root body:has(.ewd-top) > article {
+    grid-template-columns: minmax(0, 820px) !important;
+    justify-content: center !important;
+    column-gap: 0 !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   2. PHONE HERO HEIGHT, SO THE H1 CLEARS THE STICKY BAR AT REST
+   The hero takes the photo's own ratio, so it is 243px tall on
+   /desert-safari-egypt and /where-to-spend-christmas but 359-368px on
+   /weekend-from-cairo and /desert-near-hurghada. On those two the h1 runs
+   672-775px and the sticky booking bar covers 711-788px at rest, so the last
+   line of the headline sits behind the bar on first paint.
+   Capping the hero at 240px on phones puts the h1 at 544-647 (weekend) and
+   553-656 (hurghada), clear of the bar by 64px and 55px, and gives all four
+   pages the same first-screen rhythm. It crops the photo (object-fit: cover);
+   that crop is the only visible change in this file.
+   -------------------------------------------------------------------------- */
+@media (max-width: 899px) {
+  html:root body:has(.ewd-top) > article .wrap > .hero {
+    max-height: 240px !important;
+    min-height: 0 !important;
+    overflow: hidden !important;
+  }
+  html:root body:has(.ewd-top) > article .wrap > .hero > img {
+    width: 100% !important;
+    height: 100% !important;
+    max-height: 240px !important;
+    object-fit: cover !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   3. BOTTOM CLEARANCE UNDER THE STICKY BAR
+   body padding-bottom is 96px against a 77px bar, so the last footer line
+   clears it by 7px at maximum scroll: correct but tight enough that any extra
+   footer line puts content under the bar. 124px leaves 47px.
+   -------------------------------------------------------------------------- */
+@media (max-width: 899px) {
+  html:root body:has(.ewd-top) {
+    padding-bottom: 124px !important;
+  }
+}
