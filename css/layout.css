@@ -2070,3 +2070,9 @@ html body .foot:has(.foot-brand) h2,html body .foot:has(.foot-brand) h3,
 html body .foot:has(.foot-brand) strong,html body .foot:has(.foot-brand) b,
 html body footer:has(.footcols) h2,html body footer:has(.footcols) h3,
 html body footer:has(.footcols) strong,html body footer:has(.footcols) b{font-size:14.4px!important}
+
+/* the guides hub now carries the site footer, so its wrap takes the site footer's width, not the
+   narrow article column that page uses for its own text */
+html body .guides-footer{display:block!important;width:100%!important}
+html body .guides-footer .wrap{max-width:none!important;width:100%!important;margin:0!important;padding-inline:44px!important}
+@media (max-width:767px){html body .guides-footer .wrap{padding-inline:18px!important}}
