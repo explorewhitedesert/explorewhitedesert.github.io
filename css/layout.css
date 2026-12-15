@@ -2456,3 +2456,35 @@ html[dir="rtl"] body #kimoPop .kp-say .kp-type{animation-name:kimoTypeRtl}
 @media (prefers-reduced-motion:reduce){
   html body #kimoPop .kp-say .kp-type{animation:none!important;clip-path:none!important}
 }
+
+/* ===== 20261215dj: the bubble cycle. It types its sentence, holds it about 7 seconds, fades out,
+   leaves a beat of empty space, comes back and types again, on a 14 second loop. The box keeps its
+   final size the whole time, so nothing on the page moves and the clearances hold. The nudge keeps
+   running underneath. Paused from script while the chat is open, the page is hidden, or a form
+   field has focus; under prefers-reduced-motion the bubble is simply there, static. ===== */
+@keyframes kimoTypeLoop{
+  0%{clip-path:inset(0 100% 0 0)}
+  var(--kp-tend,12%){clip-path:inset(0 0 0 0)}
+  100%{clip-path:inset(0 0 0 0)}
+}
+@keyframes kimoTypeLoopRtl{
+  0%{clip-path:inset(0 0 0 100%)}
+  var(--kp-tend,12%){clip-path:inset(0 0 0 0)}
+  100%{clip-path:inset(0 0 0 0)}
+}
+@keyframes kimoBubbleCycle{
+  0%,1.5%{opacity:0}
+  4%{opacity:1}
+  80%{opacity:1}
+  86%{opacity:0}
+  100%{opacity:0}
+}
+html body #kimoPop .kp-say{animation:kimoBubbleNudge 7s ease-in-out infinite,
+  kimoBubbleCycle 14s linear infinite!important}
+html body #kimoPop .kp-say .kp-type{animation:kimoTypeLoop 14s steps(var(--kp-steps,20),end) infinite}
+html[dir="rtl"] body #kimoPop .kp-say .kp-type{animation-name:kimoTypeLoopRtl}
+@media (prefers-reduced-motion:reduce){
+  html body #kimoPop .kp-say{animation:none!important}
+  html body #kimoPop .kp-say .kp-type{animation:none!important;clip-path:none!important}
+  html body #kimoPop .kp-say{opacity:1!important}
+}

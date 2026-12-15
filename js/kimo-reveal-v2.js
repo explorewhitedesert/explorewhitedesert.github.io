@@ -507,3 +507,28 @@
     });
   }
 })();
+
+/* 20261215dk: the bubble cycle pauses while the visitor is using the page - chat open, page
+   hidden, or a form field focused - and resumes after. */
+(function(){
+  var pop=document.getElementById('kimoPop'); if(!pop) return;
+  var say=pop.querySelector('.kp-say'); if(!say) return;
+  var type=say.querySelector('.kp-type');
+  function busy(){
+    if(document.hidden) return true;
+    if(document.body&&document.body.classList.contains('kimo-open')) return true;
+    var a=document.activeElement;
+    if(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)) return true;
+    return false;
+  }
+  function sync(){
+    var st=busy()?'paused':'running';
+    say.style.animationPlayState=st;
+    if(type) type.style.animationPlayState=st;
+  }
+  document.addEventListener('visibilitychange',sync);
+  document.addEventListener('focusin',sync);
+  document.addEventListener('focusout',sync);
+  window.addEventListener('pageshow',sync);
+  sync();
+})();
