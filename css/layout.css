@@ -1945,3 +1945,11 @@ html body:not(.home) nav.nav>.wrap>.langdd>summary{
 .pg-cta.wrap{padding-top:clamp(24px,3vw,44px)!important;padding-bottom:clamp(56px,8vw,104px)!important}
 body > .wrap:has(> .crumbs){padding-top:clamp(56px,8vw,104px)!important}
 article:has(> .wrap > .crumbs){padding-top:clamp(56px,8vw,104px)!important;padding-bottom:clamp(56px,8vw,104px)!important}
+
+/* S4: one block gap inside page bodies: 24 between text blocks, 44 before a heading */
+.pg-body.wrap > p,.pg-body.wrap > ul,.pg-body.wrap > ol,.pg-body.wrap > blockquote{margin-top:24px!important;margin-bottom:0!important}
+.pg-body.wrap > h2,.pg-body.wrap > h3{margin-top:44px!important;margin-bottom:0!important}
+article > .wrap > p,article > .wrap > ul,article > .wrap > ol,article > .wrap > blockquote{margin-top:24px!important;margin-bottom:0!important}
+article > .wrap > h2,article > .wrap > h3{margin-top:44px!important;margin-bottom:0!important}
+body > .wrap > p,body > .wrap > ul,body > .wrap > ol{margin-top:24px!important;margin-bottom:0!important}
+body > .wrap > h2,body > .wrap > h3{margin-top:44px!important;margin-bottom:0!important}
