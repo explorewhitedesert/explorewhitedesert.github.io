@@ -192,13 +192,14 @@ header.subhero:not(.photo-band)>.hero-inner{position:relative!important;z-index:
   -webkit-appearance:none!important;margin-top:6px!important;display:block!important;
 }
 #waBook input[type=date], .enq-form input[type=date]{color:#2b1c10!important}
-#waBook input[type=date]:invalid, .enq-form input[type=date]:invalid{color:transparent!important}
+#waBook input[type=date]:invalid, .enq-form input[type=date]:invalid{color:transparent!important;-webkit-text-fill-color:transparent!important}
 #waBook label:has(input[type=date]), .enq-form label:has(input[type=date]){position:relative!important}
-#waBook label:has(input[type=date])::after, .enq-form label:has(input[type=date])::after{
-  content:"Choose your date";position:absolute;left:15px;bottom:16px;font-size:1rem;color:#8a7c6b;
-  pointer-events:none;
+#waBook .enq-date-hint, .enq-form .enq-date-hint{
+  position:absolute!important;inset-inline-start:15px!important;bottom:17px!important;
+  font-size:1rem!important;line-height:1!important;color:#8a7c6b!important;pointer-events:none!important;
 }
-#waBook label:has(input[type=date]:valid)::after, .enq-form label:has(input[type=date]:valid)::after{content:""}
+#waBook label:has(input[type=date]:valid) .enq-date-hint,
+.enq-form label:has(input[type=date]:valid) .enq-date-hint{display:none!important}
 #waBook button[type=submit]{
   background:#158443!important;border:0!important;color:#fff!important;border-radius:999px!important;
   min-height:52px!important;font-weight:700!important;
