@@ -31,7 +31,7 @@ M = {
  'pt/index.html': (15.072, 900),
  'ru/index.html': (14.397, 900),
  'sv/index.html': (12.371, 900),
- 'tr/index.html': (10.844, 900),
+ 'tr/index.html': (10.964, 900),
  'zh/index.html': ( 7.880, 900),
  'ko/index.html': (12.975, 900),
 }
