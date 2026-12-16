@@ -92,17 +92,12 @@ def render(en_path, keyfile, out_path, chrome_from=None, locale=None):
         src, _, _ = render_locale.rewrite_urls(src, page_slug, locale)
     # the price bar's button is static markup with an English label; use the page's own
     # WhatsApp label so the same action is worded the same way everywhere on the page
-    label = None
-    if chrome_from:
-        loc_src = open(chrome_from, encoding='utf-8').read()
-        m = re.search(r'<a[^>]*btn-wa[^>]*>([\s\S]*?)</a>', loc_src)
-        if m:
-            label = re.sub(r'<[^>]+>', '', m.group(1)).strip()
-    if not label:
-        cta = next((k for k in keys if k['en'].strip() == 'Book on WhatsApp' and vals.get(k['key'])), None)
-        label = vals[cta['key']] if cta else None
+    label = next((vals[k['key']] for k in keys if k['tag'] == 'cta' and vals.get(k['key'])), None)
     if label:
-        src = src.replace('Book on WhatsApp', label)
+        # only outside <script>: the bar's own JS must keep its literals intact
+        parts = re.split(r'(<script\b[^>]*>[\s\S]*?</script>)', src)
+        src = ''.join(part if part.lstrip().startswith('<script') else part.replace('Book on WhatsApp', label)
+                      for part in parts)
     open(out_path, 'w', encoding='utf-8').write(src)
     return {'used': used, 'same_as_english': same, 'missing': missing, 'keys': len(keys)}
 
