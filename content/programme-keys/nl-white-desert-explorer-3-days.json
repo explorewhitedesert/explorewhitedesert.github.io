@@ -1,0 +1,3217 @@
+{
+ "page": "white-desert-explorer-3-days",
+ "reference": "en",
+ "locale": "nl",
+ "source": "english template",
+ "count": 401,
+ "keys": [
+  {
+   "key": "head.title[0]",
+   "tag": "title",
+   "section": "head",
+   "kind": "text",
+   "en": "White Desert Explorer: 3 Days, 2 Nights from Cairo",
+   "t": "Witte Woestijn Explorer: 3 dagen, 2 nachten vanuit Caïro"
+  },
+  {
+   "key": "head.meta-description[0]",
+   "tag": "meta-description",
+   "section": "head",
+   "kind": "text",
+   "en": "Three days and two nights in the White Desert from Cairo: Black Desert, Crystal Mountain, Agabat Valley and a full day among the chalk formations.",
+   "t": "Drie dagen en twee nachten in de Witte Woestijn vanuit Caïro: Zwarte Woestijn, Kristalberg, Agabat-vallei en een hele dag tussen de krijtformaties."
+  },
+  {
+   "key": "head.meta-og-title[0]",
+   "tag": "meta-og-title",
+   "section": "head",
+   "kind": "text",
+   "en": "White Desert Explorer: 3 Days, 2 Nights from Cairo",
+   "t": "Witte Woestijn Explorer: 3 dagen, 2 nachten vanuit Caïro"
+  },
+  {
+   "key": "head.meta-og-description[0]",
+   "tag": "meta-og-description",
+   "section": "head",
+   "kind": "text",
+   "en": "Three days and two nights in the White Desert from Cairo: Black Desert, Crystal Mountain, Agabat Valley and a full day among the chalk formations.",
+   "t": "Drie dagen en twee nachten in de Witte Woestijn vanuit Caïro: Zwarte Woestijn, Kristalberg, Agabat-vallei en een hele dag tussen de krijtformaties."
+  },
+  {
+   "key": "head.meta-twitter-title[0]",
+   "tag": "meta-twitter-title",
+   "section": "head",
+   "kind": "text",
+   "en": "White Desert Explorer: 3 Days, 2 Nights from Cairo",
+   "t": "Witte Woestijn Explorer: 3 dagen, 2 nachten vanuit Caïro"
+  },
+  {
+   "key": "head.meta-twitter-description[0]",
+   "tag": "meta-twitter-description",
+   "section": "head",
+   "kind": "text",
+   "en": "Three days and two nights in the White Desert from Cairo: Black Desert, Crystal Mountain, Agabat Valley, a full day among the chalk formations, two nights camping and the drive back through Bahariya Oasis.",
+   "t": "Drie dagen en twee nachten in de Witte Woestijn vanuit Caïro: Zwarte Woestijn, Kristalberg, Agabat-vallei, een hele dag tussen de krijtformaties, twee nachten kamperen en de rit terug via de Bahariya oase."
+  },
+  {
+   "key": "head.meta-og-image-alt[0]",
+   "tag": "meta-og-image-alt",
+   "section": "head",
+   "kind": "text",
+   "en": "The white dome rock on the chalk plain in the White Desert",
+   "t": "De witte koepelrots op de krijtvlakte in de Witte Woestijn"
+  },
+  {
+   "key": "pgrid.img[0].alt",
+   "tag": "img",
+   "section": "pgrid",
+   "kind": "alt",
+   "en": "A tent lit from inside at night at the desert camp",
+   "t": "Een tent die 's nachts van binnen verlicht is in het woestijnkamp"
+  },
+  {
+   "key": "pgrid.img[1].alt",
+   "tag": "img",
+   "section": "pgrid",
+   "kind": "alt",
+   "en": "Campfire burning beside the tents at night camp",
+   "t": "Kampvuur naast de tenten in het nachtkamp"
+  },
+  {
+   "key": "pgrid.img[2].alt",
+   "tag": "img",
+   "section": "pgrid",
+   "kind": "alt",
+   "en": "Black volcanic hills of the Black Desert",
+   "t": "Zwarte vulkaanheuvels van de Zwarte Woestijn"
+  },
+  {
+   "key": "pgrid.img[3].alt",
+   "tag": "img",
+   "section": "pgrid",
+   "kind": "alt",
+   "en": "Camp at dusk: tents, 4x4 and campfire under a deep blue sky",
+   "t": "Kamp in de schemering: tenten, 4x4 en kampvuur onder een diepblauwe lucht"
+  },
+  {
+   "key": "pgrid.img[4].alt",
+   "tag": "img",
+   "section": "pgrid",
+   "kind": "alt",
+   "en": "The Mushroom and Chicken Rock under a clear blue sky",
+   "t": "De Paddenstoel- en Kip-rots onder een heldere blauwe lucht"
+  },
+  {
+   "key": "pgrid.img[5].alt",
+   "tag": "img",
+   "section": "pgrid",
+   "kind": "alt",
+   "en": "Morning at the Bedouin camp in the White Desert",
+   "t": "Ochtend in het Bedoeïenenkamp in de Witte Woestijn"
+  },
+  {
+   "key": "pgrid.img[6].alt",
+   "tag": "img",
+   "section": "pgrid",
+   "kind": "alt",
+   "en": "Kettle heating over a real campfire at night",
+   "t": "Een ketel die boven een echt kampvuur warm wordt in de nacht"
+  },
+  {
+   "key": "pgrid.img[7].alt",
+   "tag": "img",
+   "section": "pgrid",
+   "kind": "alt",
+   "en": "Black Desert volcanic hills",
+   "t": "Vulkaanheuvels van de Zwarte Woestijn"
+  },
+  {
+   "key": "pgrid.img[8].alt",
+   "tag": "img",
+   "section": "pgrid",
+   "kind": "alt",
+   "en": "Our 4x4 on the chalk plateau in the White Desert",
+   "t": "Onze 4x4 op het krijtplateau in de Witte Woestijn"
+  },
+  {
+   "key": "tgal.img[0].alt",
+   "tag": "img",
+   "section": "tgal",
+   "kind": "alt",
+   "en": "Black volcanic hills of the Black Desert",
+   "t": "Zwarte vulkaanheuvels van de Zwarte Woestijn"
+  },
+  {
+   "key": "tgal.img[1].alt",
+   "tag": "img",
+   "section": "tgal",
+   "kind": "alt",
+   "en": "Golden cliffs of Agabat Valley seen from the ridge",
+   "t": "Gouden kliffen van de Agabat-vallei vanaf de kam gezien"
+  },
+  {
+   "key": "tgal.img[2].alt",
+   "tag": "img",
+   "section": "tgal",
+   "kind": "alt",
+   "en": "Camp at dusk: tents, 4x4 and campfire under a deep blue sky",
+   "t": "Kamp in de schemering: tenten, 4x4 en kampvuur onder een diepblauwe lucht"
+  },
+  {
+   "key": "tgal.img[3].alt",
+   "tag": "img",
+   "section": "tgal",
+   "kind": "alt",
+   "en": "The Mushroom and Chicken Rock under a clear blue sky",
+   "t": "De Paddenstoel- en Kip-rots onder een heldere blauwe lucht"
+  },
+  {
+   "key": "tgal.img[4].alt",
+   "tag": "img",
+   "section": "tgal",
+   "kind": "alt",
+   "en": "Morning at the Bedouin camp in the White Desert",
+   "t": "Ochtend in het Bedoeïenenkamp in de Witte Woestijn"
+  },
+  {
+   "key": "tgal.img[5].alt",
+   "tag": "img",
+   "section": "tgal",
+   "kind": "alt",
+   "en": "Kettle heating over a real campfire at night",
+   "t": "Een ketel die boven een echt kampvuur warm wordt in de nacht"
+  },
+  {
+   "key": "photos.img[0].alt",
+   "tag": "img",
+   "section": "photos",
+   "kind": "alt",
+   "en": "Black Desert volcanic hills",
+   "t": "Vulkaanheuvels van de Zwarte Woestijn"
+  },
+  {
+   "key": "photos.img[1].alt",
+   "tag": "img",
+   "section": "photos",
+   "kind": "alt",
+   "en": "Our 4x4 on the chalk plateau in the White Desert",
+   "t": "Onze 4x4 op het krijtplateau in de Witte Woestijn"
+  },
+  {
+   "key": "photos.img[2].alt",
+   "tag": "img",
+   "section": "photos",
+   "kind": "alt",
+   "en": "Two guests watching the sunset from a white chalk ledge",
+   "t": "Twee gasten kijken vanaf een witte krijtrichel naar de zonsondergang"
+  },
+  {
+   "key": "photos.img[3].alt",
+   "tag": "img",
+   "section": "photos",
+   "kind": "alt",
+   "en": "Golden mushroom chalk formation in the White Desert",
+   "t": "Gouden paddenstoelformatie van krijt in de Witte Woestijn"
+  },
+  {
+   "key": "photos.img[4].alt",
+   "tag": "img",
+   "section": "photos",
+   "kind": "alt",
+   "en": "Two guests standing inside a natural chalk arch",
+   "t": "Twee gasten staan in een natuurlijke krijtboog"
+  },
+  {
+   "key": "photos.img[5].alt",
+   "tag": "img",
+   "section": "photos",
+   "kind": "alt",
+   "en": "Campfire burning beside the tents at night camp",
+   "t": "Kampvuur naast de tenten in het nachtkamp"
+  },
+  {
+   "key": "photos.img[6].alt",
+   "tag": "img",
+   "section": "photos",
+   "kind": "alt",
+   "en": "Sunrise at the desert camp",
+   "t": "Zonsopgang in het woestijnkamp"
+  },
+  {
+   "key": "photos.img[7].alt",
+   "tag": "img",
+   "section": "photos",
+   "kind": "alt",
+   "en": "Mushroom and Chicken Rock",
+   "t": "Paddenstoel- en Kip-rots"
+  },
+  {
+   "key": "photos.img[8].alt",
+   "tag": "img",
+   "section": "photos",
+   "kind": "alt",
+   "en": "Sunset silhouette in the White Desert",
+   "t": "Silhouet bij zonsondergang in de Witte Woestijn"
+  },
+  {
+   "key": "wrap.img[0].alt",
+   "tag": "img",
+   "section": "wrap",
+   "kind": "alt",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "social.img[0].alt",
+   "tag": "img",
+   "section": "social",
+   "kind": "alt",
+   "en": "Tourist.com partner since 2026",
+   "t": "Partner van Tourist.com sinds 2026"
+  },
+  {
+   "key": "wrap.aside[0].aria-label",
+   "tag": "aside",
+   "section": "wrap",
+   "kind": "aria-label",
+   "en": "Book this trip",
+   "t": "Boek deze reis"
+  },
+  {
+   "key": "eyebrow.a[0].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Instagram",
+   "t": "Instagram"
+  },
+  {
+   "key": "eyebrow.a[1].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Facebook",
+   "t": "Facebook"
+  },
+  {
+   "key": "eyebrow.a[2].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Google Business Profile",
+   "t": "Google Bedrijfsprofiel"
+  },
+  {
+   "key": "eyebrow.a[3].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Pinterest",
+   "t": "Pinterest"
+  },
+  {
+   "key": "eyebrow.a[4].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "TripAdvisor",
+   "t": "TripAdvisor"
+  },
+  {
+   "key": "eyebrow.a[5].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "YouTube",
+   "t": "YouTube"
+  },
+  {
+   "key": "waCta.div[0].aria-label",
+   "tag": "div",
+   "section": "waCta",
+   "kind": "aria-label",
+   "en": "Cookies",
+   "t": "Cookies"
+  },
+  {
+   "key": "ewd-nav.div[0].aria-label",
+   "tag": "div",
+   "section": "ewd-nav",
+   "kind": "aria-label",
+   "en": "Menu",
+   "t": "Menu"
+  },
+  {
+   "key": "ewd-top.span[0]",
+   "tag": "span",
+   "section": "ewd-top",
+   "kind": "text",
+   "en": "★ 5.0 on TripAdvisor (15)",
+   "t": "★ 5,0 op TripAdvisor (15)"
+  },
+  {
+   "key": "ewd-top.a[0]",
+   "tag": "a",
+   "section": "ewd-top",
+   "kind": "text",
+   "en": "WhatsApp",
+   "t": "WhatsApp"
+  },
+  {
+   "key": "nav-in.button[0]",
+   "tag": "button",
+   "section": "nav-in",
+   "kind": "text",
+   "en": "Menu",
+   "t": "Menu"
+  },
+  {
+   "key": "nav-in.span[0]",
+   "tag": "span",
+   "section": "nav-in",
+   "kind": "text",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "nav-links.a[0]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "Tours",
+   "t": "Reizen"
+  },
+  {
+   "key": "nav-links.a[1]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "The journey",
+   "t": "De reis"
+  },
+  {
+   "key": "nav-links.a[2]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "The night",
+   "t": "De nacht"
+  },
+  {
+   "key": "nav-links.a[3]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "Program",
+   "t": "Programma"
+  },
+  {
+   "key": "nav-links.a[4]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "Photos",
+   "t": "Foto's"
+  },
+  {
+   "key": "nav-links.a[5]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "Blog",
+   "t": "Blog"
+  },
+  {
+   "key": "nav-links.a[6]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "FAQ",
+   "t": "FAQ"
+  },
+  {
+   "key": "nav-right.a[0]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "EN",
+   "t": "EN"
+  },
+  {
+   "key": "nav-right.a[1]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "DE",
+   "t": "DE"
+  },
+  {
+   "key": "nav-right.a[2]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "FR",
+   "t": "FR"
+  },
+  {
+   "key": "nav-right.a[3]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "ES",
+   "t": "ES"
+  },
+  {
+   "key": "nav-right.a[4]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "IT",
+   "t": "IT"
+  },
+  {
+   "key": "nav-right.a[5]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "PT",
+   "t": "PT"
+  },
+  {
+   "key": "nav-right.a[6]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "NL",
+   "t": "NL"
+  },
+  {
+   "key": "nav-right.a[7]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "AR",
+   "t": "AR"
+  },
+  {
+   "key": "nav-right.a[8]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "RU",
+   "t": "RU"
+  },
+  {
+   "key": "nav-right.a[9]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "PL",
+   "t": "PL"
+  },
+  {
+   "key": "nav-right.a[10]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "SV",
+   "t": "SV"
+  },
+  {
+   "key": "nav-right.a[11]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "DA",
+   "t": "DA"
+  },
+  {
+   "key": "nav-right.a[12]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "CS",
+   "t": "CS"
+  },
+  {
+   "key": "nav-right.a[13]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "JA",
+   "t": "JA"
+  },
+  {
+   "key": "nav-right.a[14]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "KO",
+   "t": "KO"
+  },
+  {
+   "key": "nav-right.a[15]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "ZH",
+   "t": "ZH"
+  },
+  {
+   "key": "nav-right.a[16]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "TR",
+   "t": "TR"
+  },
+  {
+   "key": "crumb.a[0]",
+   "tag": "a",
+   "section": "crumb",
+   "kind": "text",
+   "en": "Home",
+   "t": "Home"
+  },
+  {
+   "key": "crumb.a[1]",
+   "tag": "a",
+   "section": "crumb",
+   "kind": "text",
+   "en": "Programs",
+   "t": "Programma's"
+  },
+  {
+   "key": "crumb.h1[0]",
+   "tag": "h1",
+   "section": "crumb",
+   "kind": "text",
+   "en": "Three days in the White Desert, two nights camping in it.",
+   "t": "Drie dagen in de Witte Woestijn, twee nachten er middenin."
+  },
+  {
+   "key": "crumb.p[0]",
+   "tag": "p",
+   "section": "crumb",
+   "kind": "text",
+   "en": "Two nights in the desert with a whole day in the middle among the chalk formations. You wake up in the White Desert on day 2 and stay there: no long drive, no packing up early.",
+   "t": "Twee nachten in de woestijn met een hele dag ertussen, midden tussen de krijtformaties. Je wordt op dag 2 wakker in de Witte Woestijn en blijft er: geen lange rit, niet vroeg inpakken."
+  },
+  {
+   "key": "crumb.span[0]",
+   "tag": "span",
+   "section": "crumb",
+   "kind": "text",
+   "en": "★★★★★",
+   "t": "★★★★★"
+  },
+  {
+   "key": "crumb.a[2]",
+   "tag": "a",
+   "section": "crumb",
+   "kind": "text",
+   "en": "5.0 · 15 reviews on TripAdvisor",
+   "t": "5,0 · 15 beoordelingen op TripAdvisor"
+  },
+  {
+   "key": "crumb.a[3]",
+   "tag": "a",
+   "section": "crumb",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "Vraag het ons op WhatsApp →"
+  },
+  {
+   "key": "crumb.a[4]",
+   "tag": "a",
+   "section": "crumb",
+   "kind": "text",
+   "en": "All four trip prices, what each one includes and what changes it →",
+   "t": "Alle vier reisprijzen, wat elk programma bevat en wat het verandert →"
+  },
+  {
+   "key": "crumb.a[5]",
+   "tag": "a",
+   "section": "crumb",
+   "kind": "text",
+   "en": "LINE",
+   "t": "LINE"
+  },
+  {
+   "key": "crumb.a[6]",
+   "tag": "a",
+   "section": "crumb",
+   "kind": "text",
+   "en": "KakaoTalk",
+   "t": "KakaoTalk"
+  },
+  {
+   "key": "wrap.b[0]",
+   "tag": "b",
+   "section": "wrap",
+   "kind": "text",
+   "en": "You pay after the trip.",
+   "t": "Je betaalt na de reis."
+  },
+  {
+   "key": "wrap.a[0]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "booking and cancellation policy",
+   "t": "boekings- en annuleringsvoorwaarden"
+  },
+  {
+   "key": "wrap.a[1]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "5.0 on TripAdvisor (15 reviews)",
+   "t": "5,0 op TripAdvisor (15 beoordelingen)"
+  },
+  {
+   "key": "tgal.figcaption[0]",
+   "tag": "figcaption",
+   "section": "tgal",
+   "kind": "text",
+   "en": "Black Desert",
+   "t": "Zwarte Woestijn"
+  },
+  {
+   "key": "tgal.figcaption[1]",
+   "tag": "figcaption",
+   "section": "tgal",
+   "kind": "text",
+   "en": "Agabat Valley",
+   "t": "Agabat-vallei"
+  },
+  {
+   "key": "tgal.figcaption[2]",
+   "tag": "figcaption",
+   "section": "tgal",
+   "kind": "text",
+   "en": "Camp at dusk",
+   "t": "Kamp in de schemering"
+  },
+  {
+   "key": "tgal.figcaption[3]",
+   "tag": "figcaption",
+   "section": "tgal",
+   "kind": "text",
+   "en": "Mushroom Rock",
+   "t": "Paddenstoelrots"
+  },
+  {
+   "key": "tgal.figcaption[4]",
+   "tag": "figcaption",
+   "section": "tgal",
+   "kind": "text",
+   "en": "Morning at camp",
+   "t": "Ochtend in het kamp"
+  },
+  {
+   "key": "tgal.figcaption[5]",
+   "tag": "figcaption",
+   "section": "tgal",
+   "kind": "text",
+   "en": "Campfire at night",
+   "t": "Kampvuur bij nacht"
+  },
+  {
+   "key": "wrap.div[0]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Overview",
+   "t": "Overzicht"
+  },
+  {
+   "key": "eyebrow.h2[0]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The trip at a glance.",
+   "t": "De reis in één oogopslag."
+  },
+  {
+   "key": "fact.b[0]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Duration",
+   "t": "Duur"
+  },
+  {
+   "key": "fact.span[0]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "3 days / 2 nights",
+   "t": "3 dagen / 2 nachten"
+  },
+  {
+   "key": "fact.b[1]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Start & end",
+   "t": "Start en einde"
+  },
+  {
+   "key": "fact.span[1]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "anywhere in Cairo you choose",
+   "t": "elke plek in Caïro die je kiest"
+  },
+  {
+   "key": "fact.b[2]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Distance",
+   "t": "Afstand"
+  },
+  {
+   "key": "fact.span[2]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "About 500 km to the White Desert, 370 km of it to Bahariya Oasis",
+   "t": "Ongeveer 500 km naar de Witte Woestijn, waarvan 370 km naar de Bahariya oase"
+  },
+  {
+   "key": "fact.b[3]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Group size",
+   "t": "Groepsgrootte"
+  },
+  {
+   "key": "fact.span[3]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "Private, 1 to 10",
+   "t": "Privé, 1 tot 10"
+  },
+  {
+   "key": "fact.b[4]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Season",
+   "t": "Seizoen"
+  },
+  {
+   "key": "fact.span[4]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "October to May (summer on request)",
+   "t": "Oktober tot mei (zomer op aanvraag)"
+  },
+  {
+   "key": "fact.b[5]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Languages",
+   "t": "Talen"
+  },
+  {
+   "key": "fact.span[5]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "Arabic & English",
+   "t": "Arabisch & Engels"
+  },
+  {
+   "key": "fact.b[6]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Booking",
+   "t": "Boeking"
+  },
+  {
+   "key": "fact.span[6]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "WhatsApp +20 127 822 0004",
+   "t": "WhatsApp +20 127 822 0004"
+  },
+  {
+   "key": "ewd-ask.span[0]",
+   "tag": "span",
+   "section": "ewd-ask",
+   "kind": "text",
+   "en": "Questions? Ask us anything on WhatsApp",
+   "t": "Vragen? Vraag ons alles op WhatsApp"
+  },
+  {
+   "key": "ewd-ask.a[0]",
+   "tag": "a",
+   "section": "ewd-ask",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "Vraag het ons op WhatsApp →"
+  },
+  {
+   "key": "ewd-ask.span[1]",
+   "tag": "span",
+   "section": "ewd-ask",
+   "kind": "text",
+   "en": "+20 127 822 0004",
+   "t": "+20 127 822 0004"
+  },
+  {
+   "key": "wrap.div[1]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Highlights",
+   "t": "Hoogtepunten"
+  },
+  {
+   "key": "eyebrow.h2[1]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The moments you will talk about.",
+   "t": "De momenten waarover je zult praten."
+  },
+  {
+   "key": "eyebrow.li[0]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Two nights camping in the White Desert instead of one",
+   "t": "Twee nachten kamperen in de Witte Woestijn in plaats van één"
+  },
+  {
+   "key": "eyebrow.li[1]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The Black Desert's volcanic hills",
+   "t": "De vulkaanheuvels van de Zwarte Woestijn"
+  },
+  {
+   "key": "eyebrow.li[2]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Crystal Mountain, a ridge of natural quartz in the sand",
+   "t": "De Kristalberg, een kam van natuurlijk kwarts in het zand"
+  },
+  {
+   "key": "eyebrow.li[3]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The golden cliffs of Agabat Valley",
+   "t": "De gouden kliffen van de Agabat-vallei"
+  },
+  {
+   "key": "eyebrow.li[4]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "A full day inside the White Desert on day 2, with photography stops and lunch in the desert",
+   "t": "Een hele dag in de Witte Woestijn op dag 2, met fotostops en lunch in de woestijn"
+  },
+  {
+   "key": "eyebrow.li[5]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Sunset, Bedouin dinner and the campfire on both nights",
+   "t": "Zonsondergang, Bedoeïenendiner en kampvuur in beide nachten"
+  },
+  {
+   "key": "eyebrow.li[6]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "A sky full of stars over your tent, no town lights",
+   "t": "Een hemel vol sterren boven je tent, geen stadslichten"
+  },
+  {
+   "key": "eyebrow.li[7]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Sunrise between the white rocks on day 3",
+   "t": "Zonsopgang tussen de witte rotsen op dag 3"
+  },
+  {
+   "key": "daynum.h3[0]",
+   "tag": "h3",
+   "section": "daynum",
+   "kind": "text",
+   "en": "Day 1: Cairo → Bahariya Oasis → the White Desert",
+   "t": "Dag 1: Caïro → Bahariya oase → de Witte Woestijn"
+  },
+  {
+   "key": "tl-stop.div[0]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Morning",
+   "t": "Ochtend"
+  },
+  {
+   "key": "when.p[0]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Early departure from Cairo and the drive south to Bahariya Oasis. At the oasis we transfer to the 4x4 desert vehicles and head into the desert.",
+   "t": "Vroeg vertrek uit Caïro en de rit zuidwaarts naar de Bahariya oase. Bij de oase stappen we over in de 4x4-woestijnwagens en gaan de woestijn in."
+  },
+  {
+   "key": "tl-stop.div[1]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Midday",
+   "t": "Middag"
+  },
+  {
+   "key": "when.p[1]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "The Black Desert and its volcanic hills, then Crystal Mountain and its natural crystal formations.",
+   "t": "De Zwarte Woestijn en haar vulkaanheuvels, daarna de Kristalberg en zijn natuurlijke kristalformaties."
+  },
+  {
+   "key": "tl-stop.div[2]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Afternoon",
+   "t": "Namiddag"
+  },
+  {
+   "key": "when.p[2]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Agabat Valley, then on into the White Desert National Park and its white chalk formations.",
+   "t": "Agabat-vallei, dan verder het Nationaal Park Witte Woestijn in en zijn witte krijtformaties."
+  },
+  {
+   "key": "tl-stop.div[3]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Evening",
+   "t": "Avond"
+  },
+  {
+   "key": "when.p[3]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Sunset in the White Desert, a traditional Bedouin dinner, and the first night camping under the stars.",
+   "t": "Zonsondergang in de Witte Woestijn, een traditioneel Bedoeïenendiner en de eerste nacht kamperen onder de sterren."
+  },
+  {
+   "key": "daynum.h3[1]",
+   "tag": "h3",
+   "section": "daynum",
+   "kind": "text",
+   "en": "Day 2: A full day in the White Desert",
+   "t": "Dag 2: Een hele dag in de Witte Woestijn"
+  },
+  {
+   "key": "tl-stop.div[4]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Morning",
+   "t": "Ochtend"
+  },
+  {
+   "key": "when.p[4]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Breakfast at the campsite, then more of the White Desert's landscapes and natural rock formations.",
+   "t": "Ontbijt op de kampplaats, daarna meer van de landschappen en natuurlijke rotsformaties van de Witte Woestijn."
+  },
+  {
+   "key": "tl-stop.div[5]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Midday",
+   "t": "Middag"
+  },
+  {
+   "key": "when.p[5]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Photography stops and time to walk among the formations, with lunch in the desert.",
+   "t": "Fotostops en tijd om tussen de formaties te lopen, met lunch in de woestijn."
+  },
+  {
+   "key": "tl-stop.div[6]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Evening",
+   "t": "Avond"
+  },
+  {
+   "key": "when.p[6]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "A second sunset, a traditional Bedouin dinner and a second night camping under the stars.",
+   "t": "Een tweede zonsondergang, een traditioneel Bedoeïenendiner en een tweede nacht kamperen onder de sterren."
+  },
+  {
+   "key": "daynum.h3[2]",
+   "tag": "h3",
+   "section": "daynum",
+   "kind": "text",
+   "en": "Day 3: White Desert → Bahariya Oasis → Cairo",
+   "t": "Dag 3: Witte Woestijn → Bahariya oase → Caïro"
+  },
+  {
+   "key": "tl-stop.div[7]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Early morning",
+   "t": "Vroege ochtend"
+  },
+  {
+   "key": "when.p[7]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Sunrise between the white rocks, then breakfast at camp.",
+   "t": "Zonsopgang tussen de witte rotsen, daarna ontbijt in het kamp."
+  },
+  {
+   "key": "tl-stop.div[8]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Morning",
+   "t": "Ochtend"
+  },
+  {
+   "key": "when.p[8]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "The last desert views, then the return to Bahariya Oasis.",
+   "t": "De laatste blikken op de woestijn, daarna terug naar de Bahariya oase."
+  },
+  {
+   "key": "tl-stop.div[9]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Afternoon",
+   "t": "Namiddag"
+  },
+  {
+   "key": "when.p[9]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Transfer back to Cairo and drop-off at the same place in Cairo.",
+   "t": "Terug naar Caïro en afzetten op dezelfde plek in Caïro."
+  },
+  {
+   "key": "photos.a[0]",
+   "tag": "a",
+   "section": "photos",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "Vraag het ons op WhatsApp →"
+  },
+  {
+   "key": "wrap.p[0]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The white marker is the White Desert, about 500 km southwest of Cairo - we drive you there and back.",
+   "t": "De witte markering is de Witte Woestijn, ongeveer 500 km ten zuidwesten van Caïro - we rijden je erheen en terug."
+  },
+  {
+   "key": "bookcard.h3[0]",
+   "tag": "h3",
+   "section": "bookcard",
+   "kind": "text",
+   "en": "3-Day / 2-Night White Desert Explorer",
+   "t": "3 dagen / 2 nachten Witte Woestijn Explorer"
+  },
+  {
+   "key": "bookcard.div[0]",
+   "tag": "div",
+   "section": "bookcard",
+   "kind": "text",
+   "en": "from anywhere in Cairo - your hotel, the airport, or any address you choose and back",
+   "t": "vanaf elke plek in Caïro - je hotel, de luchthaven of een adres naar keuze - en terug"
+  },
+  {
+   "key": "sub.li[0]",
+   "tag": "li",
+   "section": "sub",
+   "kind": "text",
+   "en": "Two nights camping in the White Desert",
+   "t": "Twee nachten kamperen in de Witte Woestijn"
+  },
+  {
+   "key": "sub.li[1]",
+   "tag": "li",
+   "section": "sub",
+   "kind": "text",
+   "en": "A full day among the formations on day 2",
+   "t": "Een hele dag tussen de formaties op dag 2"
+  },
+  {
+   "key": "sub.li[2]",
+   "tag": "li",
+   "section": "sub",
+   "kind": "text",
+   "en": "Private trip, 1 to 10 people",
+   "t": "Privéreis, 1 tot 10 personen"
+  },
+  {
+   "key": "flash.b[0]",
+   "tag": "b",
+   "section": "flash",
+   "kind": "text",
+   "en": "Paid after the trip.",
+   "t": "Betaald na de reis."
+  },
+  {
+   "key": "flash.a[0]",
+   "tag": "a",
+   "section": "flash",
+   "kind": "text",
+   "en": "whitedesert813@gmail.com",
+   "t": "whitedesert813@gmail.com"
+  },
+  {
+   "key": "flash.div[0]",
+   "tag": "div",
+   "section": "flash",
+   "kind": "text",
+   "en": "Bedouin-run",
+   "t": "Gerund door Bedoeïenen"
+  },
+  {
+   "key": "wrap.div[2]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "What’s included",
+   "t": "Wat erbij zit"
+  },
+  {
+   "key": "eyebrow.h2[2]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Everything on this trip, in the price.",
+   "t": "Alles op deze reis, in de prijs."
+  },
+  {
+   "key": "eyebrow.li[8]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Round-trip transportation from Cairo to Bahariya Oasis",
+   "t": "Vervoer heen en terug van Caïro naar de Bahariya oase"
+  },
+  {
+   "key": "eyebrow.li[9]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "4x4 jeep safari throughout the desert",
+   "t": "4x4 jeep-safari door de woestijn"
+  },
+  {
+   "key": "eyebrow.li[10]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Professional English-speaking desert guide",
+   "t": "Professionele, Engelssprekende woestijngids"
+  },
+  {
+   "key": "eyebrow.li[11]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Two nights camping in the White Desert",
+   "t": "Twee nachten kamperen in de Witte Woestijn"
+  },
+  {
+   "key": "eyebrow.li[12]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Camping equipment: tents, plus a mattress, a sleeping bag and a blanket for each guest",
+   "t": "Kampeeruitrusting: tenten, plus een matras, een slaapzak en een deken voor elke gast"
+  },
+  {
+   "key": "eyebrow.li[13]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Meals during the tour: 2 breakfasts, 3 lunches and 2 dinners",
+   "t": "Maaltijden tijdens de reis: 2 ontbijtjes, 3 lunches en 2 diners"
+  },
+  {
+   "key": "eyebrow.li[14]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Bottled drinking water during the safari",
+   "t": "Drinkwater in flessen tijdens de safari"
+  },
+  {
+   "key": "eyebrow.li[15]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Bedouin tea and traditional hospitality",
+   "t": "Bedoeïenenthee en traditionele gastvrijheid"
+  },
+  {
+   "key": "eyebrow.li[16]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Applicable national park and camping permits",
+   "t": "De geldende vergunningen voor het nationale park en het kamperen"
+  },
+  {
+   "key": "eyebrow.h3[0]",
+   "tag": "h3",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Not in the price",
+   "t": "Niet in de prijs"
+  },
+  {
+   "key": "eyebrow.li[17]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Your hotel in Cairo before or after the trip",
+   "t": "Je hotel in Caïro voor of na de reis"
+  },
+  {
+   "key": "eyebrow.li[18]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Personal extras and souvenirs",
+   "t": "Persoonlijke extra's en souvenirs"
+  },
+  {
+   "key": "eyebrow.li[19]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Tips for the team",
+   "t": "Fooi voor het team"
+  },
+  {
+   "key": "eyebrow.li[20]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Travel insurance",
+   "t": "Reisverzekering"
+  },
+  {
+   "key": "note-price.a[0]",
+   "tag": "a",
+   "section": "note-price",
+   "kind": "text",
+   "en": "booking and cancellation policy",
+   "t": "boekings- en annuleringsvoorwaarden"
+  },
+  {
+   "key": "note-price.a[1]",
+   "tag": "a",
+   "section": "note-price",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "Vraag het ons op WhatsApp →"
+  },
+  {
+   "key": "wrap.div[3]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Booking request",
+   "t": "Boekingsaanvraag"
+  },
+  {
+   "key": "eyebrow.h2[3]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Ask for your date.",
+   "t": "Vraag je datum aan."
+  },
+  {
+   "key": "eyebrow.p[0]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Tell us your date, group size and where to collect you in Cairo. This opens WhatsApp with your details already filled in, and we reply with the exact price and availability.",
+   "t": "Laat ons je datum, je groepsgrootte en waar we je in Caïro ophalen weten. WhatsApp opent dan met je gegevens al ingevuld, en we antwoorden met de exacte prijs en beschikbaarheid."
+  },
+  {
+   "key": "eyebrow.span[0]",
+   "tag": "span",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Choose your date",
+   "t": "Kies je datum"
+  },
+  {
+   "key": "eyebrow.button[0]",
+   "tag": "button",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Get my date on WhatsApp",
+   "t": "Vraag mijn datum aan op WhatsApp"
+  },
+  {
+   "key": "wrap.p[1]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Video",
+   "t": "Video"
+  },
+  {
+   "key": "wrap.h2[0]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "See the trip before you book.",
+   "t": "Bekijk de reis voordat je boekt."
+  },
+  {
+   "key": "wrap.p[2]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Ten seconds from a real 3-day Explorer trip, filmed from the 4x4.",
+   "t": "Tien seconden uit een echte driedaagse Explorer-reis, gefilmd vanuit de 4x4."
+  },
+  {
+   "key": "wrap.a[2]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Download it here",
+   "t": "Download hem hier"
+  },
+  {
+   "key": "wrap.p[3]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Ten seconds, filmed on one of our trips from the 4x4. Tap to play; the sound is the engine.",
+   "t": "Tien seconden, gefilmd tijdens een van onze reizen vanuit de 4x4. Tik om af te spelen; het geluid is de motor."
+  },
+  {
+   "key": "wrap.div[4]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Reading the program",
+   "t": "De reis lezen"
+  },
+  {
+   "key": "eyebrow.h2[4]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "What the middle day changes",
+   "t": "Wat de middelste dag verandert"
+  },
+  {
+   "key": "eyebrow.p[1]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The 3-day trip is not the 2-day trip with an extra night bolted on. The extra day is spent inside the desert, and it changes the shape of the whole thing.",
+   "t": "De driedaagse reis is niet de tweedaagse reis met een extra nacht eraan vast. De extra dag wordt in de woestijn doorgebracht, en hij verandert de vorm van het geheel."
+  },
+  {
+   "key": "eyebrow.p[2]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "On the 2-day program, day 2 is a sunrise, a walk among the formations and then the road home. You see the White Desert twice, at the end of one day and the start of the next, with a drive in between. On this program there is a whole day in the middle that has no drive in it at all.",
+   "t": "In het tweedaagse programma is dag 2 een zonsopgang, een wandeling tussen de formaties en dan de weg naar huis. Je ziet de Witte Woestijn twee keer, aan het eind van de ene dag en aan het begin van de volgende, met een rit ertussen. In dit programma zit er een hele dag tussen waarin je helemaal niet rijdt."
+  },
+  {
+   "key": "eyebrow.p[3]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "That day is the difference. Breakfast at the camp, then more of the formations, photography stops wherever the light is doing something worth stopping for, lunch out in the desert rather than back at the car, and the afternoon still ahead of you. By the time the second sunset comes you have seen the same landscape in morning light, in midday light and in evening light, which is three different places as far as the eye is concerned.",
+   "t": "Die dag is het verschil. Ontbijt in het kamp, dan meer van de formaties, fotostops waar het licht iets doet waarvoor je stopt, lunch buiten in de woestijn in plaats van terug bij de auto, en de namiddag ligt nog voor je. Tegen de tijd dat de tweede zonsondergang komt, heb je hetzelfde landschap in ochtendlicht, middaglicht en avondlicht gezien, en dat zijn voor het oog drie verschillende plekken."
+  },
+  {
+   "key": "eyebrow.p[4]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "It also means the second night is not a repeat of the first. The first night you arrive tired from the road and the camp is new. The second night you know where everything is, you have already found the spot you want to sit in, and the fire is a familiar thing rather than a novelty. Most people say the second night is the better one.",
+   "t": "Het betekent ook dat de tweede nacht geen herhaling van de eerste is. De eerste nacht kom je moe van de weg aan en is het kamp nieuw. De tweede nacht weet je waar alles is, heb je de plek al gevonden waar je wilt zitten, en is het vuur iets vertrouwds in plaats van iets nieuws. De meeste mensen zeggen dat de tweede nacht de betere is."
+  },
+  {
+   "key": "eyebrow.h2[5]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "How the two nights differ",
+   "t": "Hoe de twee nachten verschillen"
+  },
+  {
+   "key": "eyebrow.b[0]",
+   "tag": "b",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Night one",
+   "t": "Eerste nacht"
+  },
+  {
+   "key": "eyebrow.b[1]",
+   "tag": "b",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Night two",
+   "t": "Tweede nacht"
+  },
+  {
+   "key": "eyebrow.p[5]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Both nights are at the same camp in the White Desert, in tents with a mattress, a sleeping bag and a blanket for each guest, with dinner cooked on the fire and the same team looking after you. What changes is how much of the day belongs to you.",
+   "t": "Beide nachten zijn in hetzelfde kamp in de Witte Woestijn, in tenten met een matras, een slaapzak en een deken voor elke gast, met diner van het vuur en hetzelfde team dat voor je zorgt. Wat verandert, is hoeveel van de dag van jou is."
+  },
+  {
+   "key": "eyebrow.h2[6]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Who the three days suit",
+   "t": "Voor wie de drie dagen geschikt zijn"
+  },
+  {
+   "key": "eyebrow.p[6]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "It suits photographers, because the middle day is the one that gives you the light you came for at both ends of it. It suits families, because a day with no long drive is a day nobody has to sit still in a car. It suits anyone who has come a long way to be here and would rather not spend the second morning packing up.",
+   "t": "Ze zijn geschikt voor fotografen, omdat de middelste dag je het licht geeft waarvoor je kwam, aan beide uiteinden ervan. Ze zijn geschikt voor gezinnen, omdat een dag zonder lange rit een dag is waarop niemand stil in de auto hoeft te zitten. Ze zijn geschikt voor iedereen die ver is gekomen om hier te zijn en de tweede ochtend liever niet met inpakken doorbrengt."
+  },
+  {
+   "key": "eyebrow.p[7]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "It does not suit a tight itinerary. Three days and two nights is three days of your trip, and if you are in Egypt for a week with Cairo, Luxor and Aswan already in it, the 2-day version is the honest choice. The 3-day trip is for people who have the time and want the desert to be the part they remember, not the part they squeezed in.",
+   "t": "Ze zijn niet geschikt voor een strak schema. Drie dagen en twee nachten zijn drie dagen van je reis, en als je een week in Egypte bent met Caïro, Luxor en Aswan er al in, is de tweedaagse versie de eerlijke keuze. De driedaagse reis is voor mensen die de tijd hebben en willen dat de woestijn het deel is dat ze zich herinneren, niet het deel dat er nog bij moest."
+  },
+  {
+   "key": "eyebrow.h2[7]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "What to bring for three days",
+   "t": "Wat je voor drie dagen meeneemt"
+  },
+  {
+   "key": "eyebrow.p[8]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Two nights at camp, one bag. There are no shops inside the reserve and nothing to buy at the camp, so what you bring is what you have. Water, tea and all meals come with the trip; the rest is yours.",
+   "t": "Twee nachten in het kamp, één tas. In het reservaat zijn geen winkels en in het kamp is niets te koop, dus je hebt wat je meeneemt. Water, thee en alle maaltijden zitten bij de reis; de rest is van jou."
+  },
+  {
+   "key": "eyebrow.p[9]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "A warm layer is the item people leave behind and regret, and on this trip it earns its place twice. Shoes that cope with sand matter more than shoes that look right in a photograph. A torch for the walk back to the tents, a power bank because there is nothing to plug into, and whatever you sleep in. Leave the suitcase in Cairo: the 4x4 carries what you bring, and a small bag is the right amount for two nights.",
+   "t": "Een warme laag is het ding dat mensen laten liggen en later betreuren, en op deze reis verdient hij zijn plek dubbel. Schoenen die zand aankunnen zijn belangrijker dan schoenen die goed staan op een foto. Een zaklamp voor de terugweg naar de tenten, een powerbank omdat er niets is om op aan te sluiten, en waarin je ook slaapt. Laat de koffer in Caïro: de 4x4 neemt mee wat je meebrengt, en een kleine tas is de juiste hoeveelheid voor twee nachten."
+  },
+  {
+   "key": "eyebrow.h2[8]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Dates, group size and paying",
+   "t": "Data, groepsgrootte en betalen"
+  },
+  {
+   "key": "eyebrow.p[10]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The trip runs from October to May. Group size is one to ten people, and the trip runs privately on the dates you choose.",
+   "t": "De reis loopt van oktober tot mei. De groepsgrootte is één tot tien personen, en de reis loopt privé op de data die je kiest."
+  },
+  {
+   "key": "eyebrow.p[11]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The 3-day program is quoted on WhatsApp rather than printed here, because the date and the size of the group are what change it. Nothing is paid in advance, you pay after the trip, and if you cancel you owe nothing: the booking and cancellation policy sets that out in full.",
+   "t": "Het driedaagse programma noemen we op WhatsApp en drukken we niet hier, omdat de datum en de grootte van de groep het veranderen. Vooraf wordt niets betaald, je betaalt na de reis, en als je annuleert ben je ons niets verschuldigd: de boekings- en annuleringsvoorwaarden zetten dat volledig uiteen."
+  },
+  {
+   "key": "eyebrow.p[12]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Send us the date you have in mind and we will tell you whether it is free. Pickup is at any address in Cairo you choose, around 07:00.",
+   "t": "Stuur ons de datum die je in gedachten hebt en we zeggen je of die vrij is. Ophalen is op elk adres in Caïro dat je kiest, rond 07:00."
+  },
+  {
+   "key": "wrap.h2[1]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Three days, hour by hour",
+   "t": "Drie dagen, uur na uur"
+  },
+  {
+   "key": "wrap.p[4]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The itinerary tells you what happens. This is the same trip laid out as a timeline, so you can see where the driving sits and where the free time does.",
+   "t": "Het reisverloop vertelt je wat er gebeurt. Hier is dezelfde reis als tijdlijn, zodat je ziet waar de ritten zitten en waar de vrije tijd."
+  },
+  {
+   "key": "middle-day-table.th[0]",
+   "tag": "th",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "When",
+   "t": "Wanneer"
+  },
+  {
+   "key": "middle-day-table.th[1]",
+   "tag": "th",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "What happens",
+   "t": "Wat er gebeurt"
+  },
+  {
+   "key": "middle-day-table.th[2]",
+   "tag": "th",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Where you are",
+   "t": "Waar je bent"
+  },
+  {
+   "key": "middle-day-table.td[0]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Day 1, around 07:00",
+   "t": "Dag 1, rond 07:00"
+  },
+  {
+   "key": "middle-day-table.td[1]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Collection at your address in Cairo",
+   "t": "Ophalen op je adres in Caïro"
+  },
+  {
+   "key": "middle-day-table.td[2]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Cairo",
+   "t": "Caïro"
+  },
+  {
+   "key": "middle-day-table.td[3]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Day 1, midday",
+   "t": "Dag 1, middag"
+  },
+  {
+   "key": "middle-day-table.td[4]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Bahariya Oasis, lunch, change to the 4x4",
+   "t": "Bahariya oase, lunch, overstappen in de 4x4"
+  },
+  {
+   "key": "middle-day-table.td[5]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Bahariya",
+   "t": "Bahariya"
+  },
+  {
+   "key": "middle-day-table.td[6]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Day 1, afternoon",
+   "t": "Dag 1, namiddag"
+  },
+  {
+   "key": "middle-day-table.td[7]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Black Desert, Crystal Mountain, Agabat Valley",
+   "t": "Zwarte Woestijn, Kristalberg, Agabat-vallei"
+  },
+  {
+   "key": "middle-day-table.td[8]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "The reserve",
+   "t": "Het reservaat"
+  },
+  {
+   "key": "middle-day-table.td[9]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Day 1, sunset",
+   "t": "Dag 1, zonsondergang"
+  },
+  {
+   "key": "middle-day-table.td[10]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Camp set up, dinner on the fire, first night",
+   "t": "Kamp wordt opgezet, diner van het vuur, eerste nacht"
+  },
+  {
+   "key": "middle-day-table.td[11]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "The camp",
+   "t": "Het kamp"
+  },
+  {
+   "key": "middle-day-table.td[12]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Day 2, morning",
+   "t": "Dag 2, ochtend"
+  },
+  {
+   "key": "middle-day-table.td[13]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Breakfast, then the formations in morning light",
+   "t": "Ontbijt, dan de formaties in het ochtendlicht"
+  },
+  {
+   "key": "middle-day-table.td[14]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "The reserve",
+   "t": "Het reservaat"
+  },
+  {
+   "key": "middle-day-table.td[15]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Day 2, midday",
+   "t": "Dag 2, middag"
+  },
+  {
+   "key": "middle-day-table.td[16]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Lunch out in the desert, photography stops",
+   "t": "Lunch buiten in de woestijn, fotostops"
+  },
+  {
+   "key": "middle-day-table.td[17]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "The reserve",
+   "t": "Het reservaat"
+  },
+  {
+   "key": "middle-day-table.td[18]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Day 2, afternoon",
+   "t": "Dag 2, namiddag"
+  },
+  {
+   "key": "middle-day-table.td[19]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "More of the park at your own pace, no driving",
+   "t": "Meer van het park in je eigen tempo, zonder rijden"
+  },
+  {
+   "key": "middle-day-table.td[20]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "The reserve",
+   "t": "Het reservaat"
+  },
+  {
+   "key": "middle-day-table.td[21]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Day 2, sunset",
+   "t": "Dag 2, zonsondergang"
+  },
+  {
+   "key": "middle-day-table.td[22]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Second sunset, dinner, the fire, the sky",
+   "t": "Tweede zonsondergang, diner, het vuur, de hemel"
+  },
+  {
+   "key": "middle-day-table.td[23]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "The camp",
+   "t": "Het kamp"
+  },
+  {
+   "key": "middle-day-table.td[24]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Day 3, sunrise",
+   "t": "Dag 3, zonsopgang"
+  },
+  {
+   "key": "middle-day-table.td[25]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Sunrise between the white rocks, breakfast",
+   "t": "Zonsopgang tussen de witte rotsen, ontbijt"
+  },
+  {
+   "key": "middle-day-table.td[26]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "The camp",
+   "t": "Het kamp"
+  },
+  {
+   "key": "middle-day-table.td[27]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Day 3, 17:00-18:00",
+   "t": "Dag 3, 17:00-18:00"
+  },
+  {
+   "key": "middle-day-table.td[28]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Back at the same address in Cairo",
+   "t": "Terug op hetzelfde adres in Caïro"
+  },
+  {
+   "key": "middle-day-table.td[29]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Cairo",
+   "t": "Caïro"
+  },
+  {
+   "key": "middle-day-table.h2[0]",
+   "tag": "h2",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "The camp, and what the night is like",
+   "t": "Het kamp, en hoe de nacht is"
+  },
+  {
+   "key": "middle-day-table.p[0]",
+   "tag": "p",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "The camp is set up by the team before you arrive, inside the reserve among the formations. Tents with a mattress, a sleeping bag and a blanket for each guest, a fire, dinner cooked on it, water and tea through the evening. There is a private toilet tent a short walk from the tents.",
+   "t": "Het kamp wordt door het team opgezet voordat je aankomt, in het reservaat tussen de formaties. Tenten met een matras, een slaapzak en een deken voor elke gast, een vuur, diner dat erop gekookt wordt, water en thee de hele avond. Op een paar stappen van de tenten staat een eigen toilettent."
+  },
+  {
+   "key": "middle-day-table.p[1]",
+   "tag": "p",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "What there is not: electricity, a shower, or a town anywhere near. That is the trade, and most people stop noticing it about an hour after sunset. The sky is the reason the night works. With no town lights, the stars come out in a way that people who live in cities have usually never seen, and the temperature drops enough that the fire is welcome rather than decorative.",
+   "t": "Wat er niet is: elektriciteit, een douche of een stad in de buurt. Dat is de ruil, en de meeste mensen merken het ongeveer een uur na zonsondergang niet meer. De hemel is de reden dat de nacht werkt. Zonder stadslichten komen de sterren zo tevoorschijn als mensen uit de stad ze meestal nooit hebben gezien, en de temperatuur zakt genoeg dat het vuur welkom is en niet decoratief."
+  },
+  {
+   "key": "middle-day-table.p[2]",
+   "tag": "p",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Mornings at camp are quick and cold. Sunrise between the white rocks is a short walk from the tents, breakfast is at the camp, and then the day starts.",
+   "t": "De ochtenden in het kamp zijn kort en koud. De zonsopgang tussen de witte rotsen is een kort stukje lopen van de tenten, het ontbijt is in het kamp, en dan begint de dag."
+  },
+  {
+   "key": "middle-day-table.h2[1]",
+   "tag": "h2",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "What the trip includes, and what it does not",
+   "t": "Wat de reis bevat en wat niet"
+  },
+  {
+   "key": "middle-day-table.p[3]",
+   "tag": "p",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Included: the round trip from Cairo to Bahariya and back to your address, the 4x4 through the reserve, a guide from Bahariya, the camp with tents, and each guest gets a mattress, a sleeping bag and a blanket, all meals on the trip, drinking water and tea, and the national park and camping permits.",
+   "t": "Inbegrepen: de rit heen en terug van Caïro naar Bahariya en terug naar je adres, de 4x4 door het reservaat, een gids uit Bahariya, het kamp met tenten, en elke gast krijgt een matras, een slaapzak en een deken, alle maaltijden tijdens de reis, drinkwater en thee, en de vergunningen voor het nationale park en het kamperen."
+  },
+  {
+   "key": "middle-day-table.p[4]",
+   "tag": "p",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Not included: your hotel in Cairo before or after the trip, personal extras and souvenirs, and tips for the team. Nothing is paid in advance and you settle the trip after it ends.",
+   "t": "Niet inbegrepen: je hotel in Caïro voor of na de reis, persoonlijke extra's en souvenirs en fooi voor het team. Vooraf wordt niets betaald en je rekent de reis af nadat hij voorbij is."
+  },
+  {
+   "key": "middle-day-table.h2[2]",
+   "tag": "h2",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Small practical questions",
+   "t": "Kleine praktische vragen"
+  },
+  {
+   "key": "middle-day-table.b[0]",
+   "tag": "b",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Can we charge a phone?",
+   "t": "Kunnen we een telefoon opladen?"
+  },
+  {
+   "key": "middle-day-table.b[1]",
+   "tag": "b",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Is there a phone signal?",
+   "t": "Is er telefoonbereik?"
+  },
+  {
+   "key": "middle-day-table.b[2]",
+   "tag": "b",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Where do we wash?",
+   "t": "Waar kunnen we ons wassen?"
+  },
+  {
+   "key": "middle-day-table.b[3]",
+   "tag": "b",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "What about luggage?",
+   "t": "En de bagage?"
+  },
+  {
+   "key": "middle-day-table.b[4]",
+   "tag": "b",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Can the dates be changed?",
+   "t": "Kunnen de data veranderd worden?"
+  },
+  {
+   "key": "wrap.h2[2]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Two days or three, for this trip",
+   "t": "Twee dagen of drie, voor deze reis"
+  },
+  {
+   "key": "wrap.p[5]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Almost everyone choosing this program is really choosing between two days and three. Here is the comparison, without the sales language.",
+   "t": "Bijna iedereen die dit programma kiest, kiest eigenlijk tussen twee dagen en drie. Hier is de vergelijking, zonder verkooppraat."
+  },
+  {
+   "key": "explorer-compare.th[0]",
+   "tag": "th",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "2-day trip",
+   "t": "Tweedaagse reis"
+  },
+  {
+   "key": "explorer-compare.th[1]",
+   "tag": "th",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "This trip",
+   "t": "Deze reis"
+  },
+  {
+   "key": "explorer-compare.td[0]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "Length",
+   "t": "Lengte"
+  },
+  {
+   "key": "explorer-compare.td[1]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "2 Days / One Night Camping",
+   "t": "2 dagen / 1 nacht kamperen"
+  },
+  {
+   "key": "explorer-compare.td[2]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "3 days, 2 nights",
+   "t": "3 dagen, 2 nachten"
+  },
+  {
+   "key": "explorer-compare.td[3]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "Time in the desert",
+   "t": "Tijd in de woestijn"
+  },
+  {
+   "key": "explorer-compare.td[4]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "One afternoon and one morning",
+   "t": "Eén namiddag en één ochtend"
+  },
+  {
+   "key": "explorer-compare.td[5]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "Two afternoons, two mornings and a full day between them",
+   "t": "Twee namiddagen, twee ochtenden en een hele dag ertussen"
+  },
+  {
+   "key": "explorer-compare.td[6]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "Nights at camp",
+   "t": "Nachten in het kamp"
+  },
+  {
+   "key": "explorer-compare.td[7]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "One",
+   "t": "Eén"
+  },
+  {
+   "key": "explorer-compare.td[8]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "Two",
+   "t": "Twee"
+  },
+  {
+   "key": "explorer-compare.td[9]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "Driving",
+   "t": "Rijden"
+  },
+  {
+   "key": "explorer-compare.td[10]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "Cairo, the reserve, back the next day",
+   "t": "Caïro, het reservaat, de volgende dag terug"
+  },
+  {
+   "key": "explorer-compare.td[11]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "Cairo, the reserve, and a day with no driving in the middle",
+   "t": "Caïro, het reservaat en een dag zonder rijden ertussen"
+  },
+  {
+   "key": "explorer-compare.td[12]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "Best if",
+   "t": "Het best als"
+  },
+  {
+   "key": "explorer-compare.td[13]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "You have two clear days in Cairo",
+   "t": "Je twee vrije dagen in Caïro hebt"
+  },
+  {
+   "key": "explorer-compare.td[14]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "You have three days and want the desert to be the trip",
+   "t": "Je drie dagen hebt en de woestijn de reis moet zijn"
+  },
+  {
+   "key": "explorer-compare.td[15]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "Price",
+   "t": "Prijs"
+  },
+  {
+   "key": "explorer-compare.td[16]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "Confirmed on WhatsApp",
+   "t": "Bevestigd op WhatsApp"
+  },
+  {
+   "key": "explorer-compare.td[17]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "Quoted for your group on WhatsApp",
+   "t": "Voor jouw groep op WhatsApp genoemd"
+  },
+  {
+   "key": "explorer-compare.h2[0]",
+   "tag": "h2",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "The week before you travel",
+   "t": "De week voor je reis"
+  },
+  {
+   "key": "explorer-compare.p[0]",
+   "tag": "p",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "There is not much to do, which is the point. Confirm the pickup address in the chat if anything has changed, tell your hotel you will be out for two nights, and pack a small bag rather than a suitcase.",
+   "t": "Er is niet veel te doen, en dat is het punt. Bevestig het ophaaladres in de chat als er iets veranderd is, zeg je hotel dat je twee nachten weg bent, en pak een kleine tas in plaats van een koffer."
+  },
+  {
+   "key": "explorer-compare.p[1]",
+   "tag": "p",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "If you are coming from outside Egypt, check your entry requirements at the source rather than with us, since those rules are not ours to interpret. Bring your passport on the trip. Travel insurance is yours to arrange and is not part of the price.",
+   "t": "Kom je van buiten Egypte, controleer je toegangseisen dan bij de bron en niet bij ons, want die regels zijn niet aan ons om uit te leggen. Neem je paspoort mee op reis. De reisverzekering regel je zelf en zit niet in de prijs."
+  },
+  {
+   "key": "explorer-compare.p[2]",
+   "tag": "p",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "If the weather turns unusually cold or unusually hot, we will tell you what to bring; desert nights in the middle of the season are cold enough that a warm layer is not optional.",
+   "t": "Als het weer ongewoon koud of ongewoon heet wordt, zeggen we je wat je moet meenemen; woestijnnachten midden in het seizoen zijn koud genoeg dat een warme laag geen optie is."
+  },
+  {
+   "key": "explorer-compare.h2[1]",
+   "tag": "h2",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "What people say afterwards",
+   "t": "Wat mensen achteraf zeggen"
+  },
+  {
+   "key": "explorer-compare.p[3]",
+   "tag": "p",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "The thing guests mention most is not a formation. It is the second night: sitting by the fire with nothing to do and nowhere to be, after a day that had no driving in it. That is what the third day buys, and it is the reason this program exists.",
+   "t": "Wat gasten het vaakst noemen, is geen formatie. Het is de tweede nacht: bij het vuur zitten met niets te doen en nergens te zijn, na een dag zonder rijden. Dat koopt de derde dag, en daarom bestaat dit programma."
+  },
+  {
+   "key": "explorer-compare.p[4]",
+   "tag": "p",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "If you are weighing it up and cannot decide, tell us what your trip looks like and how many days you have. We would rather point you at the two-day trip than sell you three days you do not have room for.",
+   "t": "Als je zit te wikken en niet kunt kiezen, vertel ons hoe je reis eruitziet en hoeveel dagen je hebt. We wijzen je liever op de tweedaagse reis dan dat we je drie dagen verkopen waar je geen ruimte voor hebt."
+  },
+  {
+   "key": "wrap.div[5]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Questions",
+   "t": "Vragen"
+  },
+  {
+   "key": "eyebrow.h2[9]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Before you book.",
+   "t": "Voordat je boekt."
+  },
+  {
+   "key": "eyebrow.summary[0]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "How much does the White Desert Explorer cost?",
+   "t": "Wat kost de Witte Woestijn Explorer?"
+  },
+  {
+   "key": "eyebrow.p[13]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "For the 3-day trips we send the exact price on WhatsApp once we have your date and group size. The 2-day trip starts from $135 per person, and you pay after the trip. The date is yours to choose: send us the date and group size on WhatsApp and we confirm availability. The trip runs privately on the dates you choose. Nothing is paid in advance, and if you cancel you owe nothing.",
+   "t": "Voor de driedaagse reizen sturen we de exacte prijs op WhatsApp zodra we je datum en groepsgrootte hebben. De tweedaagse reis begint bij $135 per persoon, en je betaalt na de reis. De datum kies jij: stuur ons de datum en de groepsgrootte op WhatsApp en we bevestigen de beschikbaarheid. De reis loopt privé op de data die je kiest. Vooraf wordt niets betaald, en als je annuleert ben je ons niets verschuldigd."
+  },
+  {
+   "key": "eyebrow.summary[1]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "What is the difference between this and the 2-day trip?",
+   "t": "Wat is het verschil met de tweedaagse reis?"
+  },
+  {
+   "key": "eyebrow.p[14]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "This is the same route with a second night in the desert and a full day in the middle of it. On the 2-day trip you drive back to Cairo the morning after the first night.",
+   "t": "Het is dezelfde route met een tweede nacht in de woestijn en een hele dag ertussen. Op de tweedaagse reis rijd je de ochtend na de eerste nacht terug naar Caïro."
+  },
+  {
+   "key": "eyebrow.summary[2]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "When does the trip run?",
+   "t": "Wanneer loopt de reis?"
+  },
+  {
+   "key": "eyebrow.p[15]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "October to May, with mild sunny days and cold, clear nights. Summer trips run on request.",
+   "t": "Oktober tot mei, met milde zonnige dagen en koude, heldere nachten. Zomerreizen lopen op aanvraag."
+  },
+  {
+   "key": "eyebrow.summary[3]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Do I need camping or safari experience?",
+   "t": "Heb ik kampeer- of safari-ervaring nodig?"
+  },
+  {
+   "key": "eyebrow.p[16]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "None. Our Bedouin guides handle the driving, the camp and the cooking. Bring warm layers for the night, sunscreen, sunglasses and a camera.",
+   "t": "Geen. Onze Bedoeïenengidsen doen het rijden, het kamp en het koken. Neem warme laagjes mee voor de nacht, zonnebrand, een zonnebril en een camera."
+  },
+  {
+   "key": "eyebrow.summary[4]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "How do I book?",
+   "t": "Hoe boek ik?"
+  },
+  {
+   "key": "eyebrow.p[17]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Message us on WhatsApp at +20 127 822 0004 with your date and group size. You talk directly with the team that runs the trips.",
+   "t": "Stuur ons een bericht op WhatsApp via +20 127 822 0004 met je datum en groepsgrootte. Je spreekt rechtstreeks met het team dat de reizen rijdt."
+  },
+  {
+   "key": "eyebrow.a[6]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "Vraag het ons op WhatsApp →"
+  },
+  {
+   "key": "wrap.div[6]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "All four programs",
+   "t": "Alle vier programma's"
+  },
+  {
+   "key": "eyebrow.h2[10]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Other ways to do this trip.",
+   "t": "Andere manieren om deze reis te doen."
+  },
+  {
+   "key": "eyebrow.p[18]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Every program starts and ends at any address in Cairo you choose, with the same Bedouin team and the same 4x4.",
+   "t": "Elk programma begint en eindigt op elke plek in Caïro die je kiest, met hetzelfde Bedoeïenenteam en dezelfde 4x4."
+  },
+  {
+   "key": "eyebrow.a[7]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "01 · White Desert Safari",
+   "t": "01 · Witte Woestijn safari"
+  },
+  {
+   "key": "eyebrow.b[2]",
+   "tag": "b",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "02 · White Desert Explorer",
+   "t": "02 · Witte Woestijn Explorer"
+  },
+  {
+   "key": "eyebrow.span[1]",
+   "tag": "span",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "you are here",
+   "t": "je bent hier"
+  },
+  {
+   "key": "eyebrow.a[8]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "03 · White Desert & Bahariya Adventure",
+   "t": "03 · Witte Woestijn en Bahariya avontuur"
+  },
+  {
+   "key": "eyebrow.a[9]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "04 · White Desert, Bahariya & Gara Cave",
+   "t": "04 · Witte Woestijn, Bahariya en Gara-grot"
+  },
+  {
+   "key": "wrap.h2[3]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Ready to sleep under the stars?",
+   "t": "Klaar om onder de sterren te slapen?"
+  },
+  {
+   "key": "wrap.p[6]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Send us your date on WhatsApp. We answer with the price, the open dates and everything you need to know.",
+   "t": "Stuur ons je datum op WhatsApp. We antwoorden met de prijs, de vrije data en alles wat je moet weten."
+  },
+  {
+   "key": "wrap.a[3]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Leave a review on Google",
+   "t": "Laat een beoordeling achter op Google"
+  },
+  {
+   "key": "wrap.div[7]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Find us",
+   "t": "Vind ons"
+  },
+  {
+   "key": "eyebrow.h2[11]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Where else to find us",
+   "t": "Waar je ons nog meer vindt"
+  },
+  {
+   "key": "eyebrow.p[19]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Our accounts on the platforms you already use, and the listings you can check before you book.",
+   "t": "Onze accounts op de platforms die je al gebruikt, en de vermeldingen die je kunt controleren voordat je boekt."
+  },
+  {
+   "key": "wrap.div[8]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Departure dates",
+   "t": "Vertrekdata"
+  },
+  {
+   "key": "eyebrow.h2[12]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Dates you can join",
+   "t": "Data waarop je kunt aansluiten"
+  },
+  {
+   "key": "eyebrow.p[20]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Confirmed departures for this programme. Message us to hold a place.",
+   "t": "Bevestigde vertrekken voor dit programma. Stuur ons een bericht om een plek vast te houden."
+  },
+  {
+   "key": "wrap.h2[4]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "What guests say",
+   "t": "Wat gasten zeggen"
+  },
+  {
+   "key": "wrap.p[7]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "5.0 ★ · 15 reviews",
+   "t": "5,0 ★ · 15 beoordelingen"
+  },
+  {
+   "key": "trate.p[0]",
+   "tag": "p",
+   "section": "trate",
+   "kind": "text",
+   "en": "★★★★★",
+   "t": "★★★★★"
+  },
+  {
+   "key": "trate.span[0]",
+   "tag": "span",
+   "section": "trate",
+   "kind": "text",
+   "en": "Tripadvisor",
+   "t": "Tripadvisor"
+  },
+  {
+   "key": "trate.a[0]",
+   "tag": "a",
+   "section": "trate",
+   "kind": "text",
+   "en": "All 15 reviews on TripAdvisor →",
+   "t": "Alle 15 beoordelingen op TripAdvisor →"
+  },
+  {
+   "key": "enq.h2[0]",
+   "tag": "h2",
+   "section": "enq",
+   "kind": "text",
+   "en": "Tell us your date",
+   "t": "Laat ons je datum weten"
+  },
+  {
+   "key": "enq.span[0]",
+   "tag": "span",
+   "section": "enq",
+   "kind": "text",
+   "en": "Your name",
+   "t": "Je naam"
+  },
+  {
+   "key": "enq.span[1]",
+   "tag": "span",
+   "section": "enq",
+   "kind": "text",
+   "en": "Your date",
+   "t": "Je datum"
+  },
+  {
+   "key": "enq.span[2]",
+   "tag": "span",
+   "section": "enq",
+   "kind": "text",
+   "en": "People",
+   "t": "Personen"
+  },
+  {
+   "key": "enq.span[3]",
+   "tag": "span",
+   "section": "enq",
+   "kind": "text",
+   "en": "Phone",
+   "t": "Telefoon"
+  },
+  {
+   "key": "enq-actions.button[0]",
+   "tag": "button",
+   "section": "enq-actions",
+   "kind": "text",
+   "en": "Send enquiry",
+   "t": "Aanvraag versturen"
+  },
+  {
+   "key": "sticky.p[0]",
+   "tag": "p",
+   "section": "sticky",
+   "kind": "text",
+   "en": "We answer within one working day.",
+   "t": "We antwoorden binnen één werkdag."
+  },
+  {
+   "key": "sticky.a[0]",
+   "tag": "a",
+   "section": "sticky",
+   "kind": "text",
+   "en": "Send enquiry",
+   "t": "Aanvraag versturen"
+  },
+  {
+   "key": "waCta.span[0]",
+   "tag": "span",
+   "section": "waCta",
+   "kind": "text",
+   "en": "★ 5.0 on TripAdvisor · We answer on WhatsApp within 10 minutes, 24 hours a day.",
+   "t": "★ 5,0 op TripAdvisor · We antwoorden op WhatsApp binnen 10 minuten, 24 uur per dag."
+  },
+  {
+   "key": "waCta.a[0]",
+   "tag": "a",
+   "section": "waCta",
+   "kind": "text",
+   "en": "Free guide (PDF)",
+   "t": "Gratis gids (pdf)"
+  },
+  {
+   "key": "wdCookie.p[0]",
+   "tag": "p",
+   "section": "wdCookie",
+   "kind": "text",
+   "en": "We use cookies to see how the site is used. Nothing is shared for advertising.",
+   "t": "We gebruiken cookies om te zien hoe de site wordt gebruikt. Niets wordt gedeeld voor advertenties."
+  },
+  {
+   "key": "wd-btns.button[0]",
+   "tag": "button",
+   "section": "wd-btns",
+   "kind": "text",
+   "en": "Accept",
+   "t": "Accepteren"
+  },
+  {
+   "key": "wd-btns.button[1]",
+   "tag": "button",
+   "section": "wd-btns",
+   "kind": "text",
+   "en": "Decline",
+   "t": "Weigeren"
+  },
+  {
+   "key": "wd-btns.a[0]",
+   "tag": "a",
+   "section": "wd-btns",
+   "kind": "text",
+   "en": "how to choose",
+   "t": "hoe je kiest"
+  },
+  {
+   "key": "wrap.h2[5]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Where this trip goes next",
+   "t": "Waar deze reis naartoe gaat"
+  },
+  {
+   "key": "wrap.a[4]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The White Desert, the place",
+   "t": "De Witte Woestijn, de plek"
+  },
+  {
+   "key": "wrap.a[5]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Is the White Desert worth it?",
+   "t": "Is de Witte Woestijn de moeite waard?"
+  },
+  {
+   "key": "wrap.a[6]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Overnight camping in the White Desert from Cairo",
+   "t": "Een nacht kamperen in de Witte Woestijn vanuit Caïro"
+  },
+  {
+   "key": "wrap.a[7]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The best time to visit the White Desert",
+   "t": "De beste tijd om de Witte Woestijn te bezoeken"
+  },
+  {
+   "key": "wrap.a[8]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "What to pack for a night in the White Desert",
+   "t": "Wat je meeneemt voor een nacht in de Witte Woestijn"
+  },
+  {
+   "key": "wrap.a[9]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The Black Desert, Egypt",
+   "t": "De Zwarte Woestijn, Egypte"
+  },
+  {
+   "key": "wrap.a[10]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "White Desert tour price",
+   "t": "Prijs van de reis naar de Witte Woestijn"
+  },
+  {
+   "key": "wrap.a[11]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Bahariya White Desert tour",
+   "t": "Reis naar Bahariya en de Witte Woestijn"
+  },
+  {
+   "key": "wrap.a[12]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Three-day White Desert safari with Gara Cave",
+   "t": "Driedaagse safari in de Witte Woestijn met de Gara-grot"
+  },
+  {
+   "key": "wrap.a[13]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Pickup in Cairo",
+   "t": "Ophalen in Caïro"
+  },
+  {
+   "key": "wrap.a[14]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Stargazing in the White Desert",
+   "t": "Sterren kijken in de Witte Woestijn"
+  },
+  {
+   "key": "wrap.a[15]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "White Desert photography tour",
+   "t": "Fotoreis in de Witte Woestijn"
+  },
+  {
+   "key": "wrap.a[16]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "White Desert travel guides",
+   "t": "Reisgidsen voor de Witte Woestijn"
+  },
+  {
+   "key": "wrap.a[17]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Reviews from real trips",
+   "t": "Beoordelingen van echte reizen"
+  },
+  {
+   "key": "wrap.a[18]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "All White Desert questions",
+   "t": "Alle vragen over de Witte Woestijn"
+  },
+  {
+   "key": "wrap.a[19]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "New Year in the White Desert",
+   "t": "Oud en nieuw in de Witte Woestijn"
+  },
+  {
+   "key": "wrap.a[20]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Valentine's in the White Desert",
+   "t": "Valentijn in de Witte Woestijn"
+  },
+  {
+   "key": "wrap.a[21]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Orthodox Christmas in the White Desert",
+   "t": "Orthodox Kerstmis in de Witte Woestijn"
+  },
+  {
+   "key": "wrap.b[1]",
+   "tag": "b",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "footnav.a[0]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "Home",
+   "t": "Home"
+  },
+  {
+   "key": "footnav.a[1]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "Itinerary",
+   "t": "Reisverloop"
+  },
+  {
+   "key": "footnav.a[2]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "Full program",
+   "t": "Volledig programma"
+  },
+  {
+   "key": "footnav.a[3]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "FAQ",
+   "t": "FAQ"
+  },
+  {
+   "key": "footguides.a[0]",
+   "tag": "a",
+   "section": "footguides",
+   "kind": "text",
+   "en": "All guides",
+   "t": "Alle gidsen"
+  },
+  {
+   "key": "social.a[0]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Instagram",
+   "t": "Instagram"
+  },
+  {
+   "key": "social.a[1]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Facebook",
+   "t": "Facebook"
+  },
+  {
+   "key": "social.a[2]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "TripAdvisor",
+   "t": "TripAdvisor"
+  },
+  {
+   "key": "social.a[3]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "WhatsApp +20 127 822 0004",
+   "t": "WhatsApp +20 127 822 0004"
+  },
+  {
+   "key": "social.a[4]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "LINE",
+   "t": "LINE"
+  },
+  {
+   "key": "social.a[5]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "KakaoTalk",
+   "t": "KakaoTalk"
+  },
+  {
+   "key": "social.a[6]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Web Story",
+   "t": "Web Story"
+  },
+  {
+   "key": "social.a[7]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Brownbook",
+   "t": "Brownbook"
+  },
+  {
+   "key": "social.a[8]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Tradel",
+   "t": "Tradel"
+  },
+  {
+   "key": "social.a[9]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Linktree",
+   "t": "Linktree"
+  },
+  {
+   "key": "social.a[10]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Flickr",
+   "t": "Flickr"
+  },
+  {
+   "key": "social.a[11]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Reddit",
+   "t": "Reddit"
+  },
+  {
+   "key": "social.a[12]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Atlas Obscura",
+   "t": "Atlas Obscura"
+  },
+  {
+   "key": "social.a[13]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "WorldTourOperators",
+   "t": "WorldTourOperators"
+  },
+  {
+   "key": "social.a[14]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Storeboard",
+   "t": "Storeboard"
+  },
+  {
+   "key": "social.a[15]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "LinkCentre",
+   "t": "LinkCentre"
+  },
+  {
+   "key": "social.a[16]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Booking & payment",
+   "t": "Boeking & betaling"
+  },
+  {
+   "key": "social.small[0]",
+   "tag": "small",
+   "section": "social",
+   "kind": "text",
+   "en": "© 2026 Explore White Desert · Cairo, Egypt · Office: open 24 hours, every day · All photos from our own trips",
+   "t": "© 2026 Explore White Desert · Caïro, Egypte · Kantoor: 24 uur per dag open, elke dag · Alle foto's van onze eigen reizen"
+  },
+  {
+   "key": "foot-meta.a[0]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "foot-meta.a[1]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "+20 127 822 0004",
+   "t": "+20 127 822 0004"
+  },
+  {
+   "key": "foot-meta.span[0]",
+   "tag": "span",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "We reply on WhatsApp within 10 minutes, 24 hours a day.",
+   "t": "We antwoorden op WhatsApp binnen 10 minuten, 24 uur per dag."
+  },
+  {
+   "key": "foot-meta.a[2]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "Privacy",
+   "t": "Privacy"
+  },
+  {
+   "key": "foot-meta.a[3]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "Terms",
+   "t": "Voorwaarden"
+  },
+  {
+   "key": "foot-meta.a[4]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "All pages",
+   "t": "Alle pagina's"
+  },
+  {
+   "key": "ewdNavPanel.button[0]",
+   "tag": "button",
+   "section": "ewdNavPanel",
+   "kind": "text",
+   "en": "Close",
+   "t": "Sluiten"
+  },
+  {
+   "key": "ewd-nav-in.a[0]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "2 Days / One Night Camping",
+   "t": "2 dagen / 1 nacht kamperen"
+  },
+  {
+   "key": "ewd-nav-in.a[1]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Tours",
+   "t": "Reizen"
+  },
+  {
+   "key": "ewd-nav-in.a[2]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Destinations",
+   "t": "Bestemmingen"
+  },
+  {
+   "key": "ewd-nav-in.a[3]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "How to book",
+   "t": "Hoe je boekt"
+  },
+  {
+   "key": "ewd-nav-in.a[4]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Hotels and pickup",
+   "t": "Hotels en ophalen"
+  },
+  {
+   "key": "ewd-nav-in.a[5]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Guides",
+   "t": "Gidsen"
+  },
+  {
+   "key": "ewd-nav-in.a[6]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "The desert",
+   "t": "De woestijn"
+  },
+  {
+   "key": "ewd-nav-in.a[7]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "About",
+   "t": "Over ons"
+  },
+  {
+   "key": "ewd-nav-in.a[8]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Contact",
+   "t": "Contact"
+  },
+  {
+   "key": "ewd-langs.a[0]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "English",
+   "t": "English"
+  },
+  {
+   "key": "ewd-langs.a[1]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "العربية",
+   "t": "العربية"
+  },
+  {
+   "key": "ewd-langs.a[2]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Deutsch",
+   "t": "Deutsch"
+  },
+  {
+   "key": "ewd-langs.a[3]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Français",
+   "t": "Français"
+  },
+  {
+   "key": "ewd-langs.a[4]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Español",
+   "t": "Español"
+  },
+  {
+   "key": "ewd-langs.a[5]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Italiano",
+   "t": "Italiano"
+  },
+  {
+   "key": "ewd-langs.a[6]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Português",
+   "t": "Português"
+  },
+  {
+   "key": "ewd-langs.a[7]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Nederlands",
+   "t": "Nederlands"
+  },
+  {
+   "key": "ewd-langs.a[8]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Dansk",
+   "t": "Dansk"
+  },
+  {
+   "key": "ewd-langs.a[9]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Svenska",
+   "t": "Svenska"
+  },
+  {
+   "key": "ewd-langs.a[10]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Polski",
+   "t": "Polski"
+  },
+  {
+   "key": "ewd-langs.a[11]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Čeština",
+   "t": "Čeština"
+  },
+  {
+   "key": "ewd-langs.a[12]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Русский",
+   "t": "Русский"
+  },
+  {
+   "key": "ewd-langs.a[13]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Türkçe",
+   "t": "Türkçe"
+  },
+  {
+   "key": "ewd-langs.a[14]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "日本語",
+   "t": "日本語"
+  },
+  {
+   "key": "ewd-langs.a[15]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "한국어",
+   "t": "한국어"
+  },
+  {
+   "key": "ewd-langs.a[16]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "中文",
+   "t": "中文"
+  }
+ ]
+}

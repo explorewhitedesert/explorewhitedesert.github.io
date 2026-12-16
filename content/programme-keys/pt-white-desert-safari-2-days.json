@@ -63,7 +63,7 @@
    "section": "head",
    "kind": "text",
    "en": "The chalk walls of Agabat valley with a guest walking across the sand",
-   "t": null
+   "t": "As paredes de giz do vale de Agabat com um hóspede a caminhar sobre a areia"
   },
   {
    "key": "nav-in.img[0].alt",
@@ -79,7 +79,7 @@
    "section": "es",
    "kind": "alt",
    "en": "Two guests sitting on a chalk ledge facing the sunset in the White Desert",
-   "t": null
+   "t": "Dois hóspedes sentados numa saliência de giz a olhar para o pôr do sol no Deserto Branco"
   },
   {
    "key": "es.img[1].alt",
@@ -87,7 +87,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The black volcanic cone under a deep blue sky",
-   "t": null
+   "t": "O cone vulcânico negro sob um céu azul profundo"
   },
   {
    "key": "es.img[2].alt",
@@ -95,7 +95,7 @@
    "section": "es",
    "kind": "alt",
    "en": "A sand dune under a deep blue sky with a single feather cloud above it",
-   "t": null
+   "t": "Uma duna de areia sob um céu azul profundo com uma única nuvem de pluma por cima"
   },
   {
    "key": "es.img[3].alt",
@@ -103,7 +103,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The dripped rock face at Crystal Mountain",
-   "t": null
+   "t": "A parede de rocha derretida no Monte de Cristal"
   },
   {
    "key": "es.img[4].alt",
@@ -111,7 +111,7 @@
    "section": "es",
    "kind": "alt",
    "en": "A white chalk spire standing under dark storm clouds",
-   "t": null
+   "t": "Uma agulha de giz branca sob nuvens de tempestade escuras"
   },
   {
    "key": "es.img[5].alt",
@@ -119,7 +119,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The arch of the Moon Cave framing the blue sky from inside",
-   "t": null
+   "t": "O arco da Caverna da Lua a enquadrar o céu azul por dentro"
   },
   {
    "key": "es.img[6].alt",
@@ -127,7 +127,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The Mushroom and Chicken rock standing in the White Desert",
-   "t": null
+   "t": "A rocha Cogumelo e a Galinha no Deserto Branco"
   },
   {
    "key": "es.img[7].alt",
@@ -135,7 +135,7 @@
    "section": "es",
    "kind": "alt",
    "en": "A white tent and the mushroom rock under an orange sunset",
-   "t": null
+   "t": "Uma tenda branca e a rocha cogumelo sob um pôr do sol laranja"
   },
   {
    "key": "es.img[8].alt",
@@ -143,7 +143,7 @@
    "section": "es",
    "kind": "alt",
    "en": "Tents lit by the campfire under a starry night sky",
-   "t": null
+   "t": "Tendas iluminadas pela fogueira sob um céu estrelado"
   },
   {
    "key": "es.img[9].alt",
@@ -151,7 +151,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The lit tent at camp at night",
-   "t": null
+   "t": "A tenda iluminada no acampamento à noite"
   },
   {
    "key": "wrap.img[0].alt",
@@ -167,7 +167,7 @@
    "section": "nav-right",
    "kind": "aria-label",
    "en": "Book on WhatsApp",
-   "t": null
+   "t": "Reservar no WhatsApp"
   },
   {
    "key": "nav-right.a[1].aria-label",
@@ -175,7 +175,7 @@
    "section": "nav-right",
    "kind": "aria-label",
    "en": "Book on WhatsApp",
-   "t": null
+   "t": "Reservar no WhatsApp"
   },
   {
    "key": "subhero.section[0].aria-label",
@@ -183,7 +183,7 @@
    "section": "subhero",
    "kind": "aria-label",
    "en": "The White Desert in pictures",
-   "t": null
+   "t": "O Deserto Branco em imagens"
   },
   {
    "key": "es.button[0].aria-label",
@@ -191,7 +191,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Previous image",
-   "t": null
+   "t": "Imagem anterior"
   },
   {
    "key": "es.button[1].aria-label",
@@ -199,7 +199,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Next image",
-   "t": null
+   "t": "Imagem seguinte"
   },
   {
    "key": "es.button[2].aria-label",
@@ -207,7 +207,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 1",
-   "t": null
+   "t": "Imagem 1"
   },
   {
    "key": "es.button[3].aria-label",
@@ -215,7 +215,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 2",
-   "t": null
+   "t": "Imagem 2"
   },
   {
    "key": "es.button[4].aria-label",
@@ -223,7 +223,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 3",
-   "t": null
+   "t": "Imagem 3"
   },
   {
    "key": "es.button[5].aria-label",
@@ -231,7 +231,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 4",
-   "t": null
+   "t": "Imagem 4"
   },
   {
    "key": "es.button[6].aria-label",
@@ -239,7 +239,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 5",
-   "t": null
+   "t": "Imagem 5"
   },
   {
    "key": "es.button[7].aria-label",
@@ -247,7 +247,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 6",
-   "t": null
+   "t": "Imagem 6"
   },
   {
    "key": "es.button[8].aria-label",
@@ -255,7 +255,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 7",
-   "t": null
+   "t": "Imagem 7"
   },
   {
    "key": "es.button[9].aria-label",
@@ -263,7 +263,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 8",
-   "t": null
+   "t": "Imagem 8"
   },
   {
    "key": "es.button[10].aria-label",
@@ -271,7 +271,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 9",
-   "t": null
+   "t": "Imagem 9"
   },
   {
    "key": "es.button[11].aria-label",
@@ -279,7 +279,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 10",
-   "t": null
+   "t": "Imagem 10"
   },
   {
    "key": "wrap.aside[0].aria-label",
@@ -287,7 +287,7 @@
    "section": "wrap",
    "kind": "aria-label",
    "en": "Book this trip",
-   "t": null
+   "t": "Reservar esta viagem"
   },
   {
    "key": "eyebrow.a[0].aria-label",
@@ -295,7 +295,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "Instagram",
-   "t": null
+   "t": "Instagram"
   },
   {
    "key": "eyebrow.a[1].aria-label",
@@ -303,7 +303,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "Facebook",
-   "t": null
+   "t": "Facebook"
   },
   {
    "key": "eyebrow.a[2].aria-label",
@@ -311,7 +311,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "Google Business Profile",
-   "t": null
+   "t": "Perfil Google Business"
   },
   {
    "key": "eyebrow.a[3].aria-label",
@@ -319,7 +319,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "Pinterest",
-   "t": null
+   "t": "Pinterest"
   },
   {
    "key": "eyebrow.a[4].aria-label",
@@ -327,7 +327,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "TripAdvisor",
-   "t": null
+   "t": "TripAdvisor"
   },
   {
    "key": "eyebrow.a[5].aria-label",
@@ -335,7 +335,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "YouTube",
-   "t": null
+   "t": "YouTube"
   },
   {
    "key": "ewd-nav.div[0].aria-label",
@@ -351,7 +351,7 @@
    "section": "ewd-langs",
    "kind": "aria-label",
    "en": "Cookies",
-   "t": null
+   "t": "Cookies"
   },
   {
    "key": "ewd-top.span[0]",
@@ -543,7 +543,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "JA",
-   "t": null
+   "t": "JA"
   },
   {
    "key": "nav-right.a[18]",
@@ -551,7 +551,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "KO",
-   "t": null
+   "t": "KO"
   },
   {
    "key": "es.span[0]",
@@ -559,7 +559,7 @@
    "section": "es",
    "kind": "text",
    "en": "The White Desert",
-   "t": null
+   "t": "O Deserto Branco"
   },
   {
    "key": "es.span[1]",
@@ -567,7 +567,7 @@
    "section": "es",
    "kind": "text",
    "en": "Two guests at sunset",
-   "t": null
+   "t": "Dois hóspedes ao pôr do sol"
   },
   {
    "key": "es.span[2]",
@@ -575,7 +575,7 @@
    "section": "es",
    "kind": "text",
    "en": "The Black Desert",
-   "t": null
+   "t": "O Deserto Negro"
   },
   {
    "key": "es.span[3]",
@@ -583,7 +583,7 @@
    "section": "es",
    "kind": "text",
    "en": "The black volcano",
-   "t": null
+   "t": "O vulcão negro"
   },
   {
    "key": "es.span[4]",
@@ -591,7 +591,7 @@
    "section": "es",
    "kind": "text",
    "en": "The White Desert",
-   "t": null
+   "t": "O Deserto Branco"
   },
   {
    "key": "es.span[5]",
@@ -599,7 +599,7 @@
    "section": "es",
    "kind": "text",
    "en": "The dune and the feather cloud",
-   "t": null
+   "t": "A duna e a nuvem de pluma"
   },
   {
    "key": "es.span[6]",
@@ -607,7 +607,7 @@
    "section": "es",
    "kind": "text",
    "en": "Crystal Mountain",
-   "t": null
+   "t": "O Monte de Cristal"
   },
   {
    "key": "es.span[7]",
@@ -615,7 +615,7 @@
    "section": "es",
    "kind": "text",
    "en": "The dripped stone",
-   "t": null
+   "t": "A pedra derretida"
   },
   {
    "key": "es.span[8]",
@@ -623,7 +623,7 @@
    "section": "es",
    "kind": "text",
    "en": "The White Desert",
-   "t": null
+   "t": "O Deserto Branco"
   },
   {
    "key": "es.span[9]",
@@ -631,7 +631,7 @@
    "section": "es",
    "kind": "text",
    "en": "The spire and the storm",
-   "t": null
+   "t": "A agulha e a tempestade"
   },
   {
    "key": "es.span[10]",
@@ -639,7 +639,7 @@
    "section": "es",
    "kind": "text",
    "en": "The Moon Cave",
-   "t": null
+   "t": "A Caverna da Lua"
   },
   {
    "key": "es.span[11]",
@@ -647,7 +647,7 @@
    "section": "es",
    "kind": "text",
    "en": "The arch from inside",
-   "t": null
+   "t": "O arco por dentro"
   },
   {
    "key": "es.span[12]",
@@ -655,7 +655,7 @@
    "section": "es",
    "kind": "text",
    "en": "The White Desert",
-   "t": null
+   "t": "O Deserto Branco"
   },
   {
    "key": "es.span[13]",
@@ -663,7 +663,7 @@
    "section": "es",
    "kind": "text",
    "en": "The mushroom at sunset",
-   "t": null
+   "t": "O cogumelo ao pôr do sol"
   },
   {
    "key": "es.span[14]",
@@ -671,7 +671,7 @@
    "section": "es",
    "kind": "text",
    "en": "The camp",
-   "t": null
+   "t": "O acampamento"
   },
   {
    "key": "es.span[15]",
@@ -679,7 +679,7 @@
    "section": "es",
    "kind": "text",
    "en": "The tent at sunset",
-   "t": null
+   "t": "A tenda ao pôr do sol"
   },
   {
    "key": "es.span[16]",
@@ -687,7 +687,7 @@
    "section": "es",
    "kind": "text",
    "en": "The camp",
-   "t": null
+   "t": "O acampamento"
   },
   {
    "key": "es.span[17]",
@@ -695,7 +695,7 @@
    "section": "es",
    "kind": "text",
    "en": "Under the Milky Way",
-   "t": null
+   "t": "Sob a Via Láctea"
   },
   {
    "key": "es.span[18]",
@@ -703,7 +703,7 @@
    "section": "es",
    "kind": "text",
    "en": "The camp",
-   "t": null
+   "t": "O acampamento"
   },
   {
    "key": "es.span[19]",
@@ -711,7 +711,7 @@
    "section": "es",
    "kind": "text",
    "en": "The lit tent",
-   "t": null
+   "t": "A tenda iluminada"
   },
   {
    "key": "wrap.h1[0]",
@@ -719,7 +719,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The White Desert tour from Cairo: two days, one night under the stars",
-   "t": null
+   "t": "O Deserto Branco a partir do Cairo: dois dias, uma noite sob as estrelas"
   },
   {
    "key": "wrap.p[0]",
@@ -759,7 +759,7 @@
    "section": "when",
    "kind": "text",
    "en": "Pick-up from your hotel in Cairo by private air-conditioned vehicle.",
-   "t": null
+   "t": "Recolha no seu hotel no Cairo em veículo privado com ar condicionado."
   },
   {
    "key": "when.li[1]",
@@ -767,7 +767,7 @@
    "section": "when",
    "kind": "text",
    "en": "Drive towards Bahariya Oasis through the Western Desert.",
-   "t": null
+   "t": "Viagem pelo Deserto Ocidental em direção ao oásis de Bahariya."
   },
   {
    "key": "when.li[2]",
@@ -775,7 +775,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy the scenic desert landscapes along the way.",
-   "t": null
+   "t": "As paisagens do deserto ao longo do caminho."
   },
   {
    "key": "when.li[3]",
@@ -783,7 +783,7 @@
    "section": "when",
    "kind": "text",
    "en": "Arrival in Bahariya Oasis after approximately 4-5 hours.",
-   "t": null
+   "t": "Chegada ao oásis de Bahariya ao fim de cerca de 4 a 5 horas."
   },
   {
    "key": "tl-stop.div[1]",
@@ -799,7 +799,7 @@
    "section": "when",
    "kind": "text",
    "en": "Welcome at our local guesthouse.",
-   "t": null
+   "t": "Receção na nossa casa de hóspedes local."
   },
   {
    "key": "when.li[5]",
@@ -807,7 +807,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy a freshly prepared Egyptian lunch.",
-   "t": null
+   "t": "Almoço egípcio acabado de preparar."
   },
   {
    "key": "when.li[6]",
@@ -815,7 +815,7 @@
    "section": "when",
    "kind": "text",
    "en": "Short break before starting the desert adventure.",
-   "t": null
+   "t": "Uma pausa curta antes de começar a aventura no deserto."
   },
   {
    "key": "when.li[7]",
@@ -823,7 +823,7 @@
    "section": "when",
    "kind": "text",
    "en": "Meet your professional local Bedouin safari guide and transfer to a 4x4 Jeep.",
-   "t": null
+   "t": "Encontro com o seu guia beduíno profissional e passagem para um jipe 4x4."
   },
   {
    "key": "tl-stop.div[2]",
@@ -839,7 +839,7 @@
    "section": "when",
    "kind": "text",
    "en": "1. Black Desert",
-   "t": null
+   "t": "1. Deserto Negro"
   },
   {
    "key": "when.li[8]",
@@ -847,7 +847,7 @@
    "section": "when",
    "kind": "text",
    "en": "Explore the spectacular volcanic mountains covered with black volcanic rocks.",
-   "t": null
+   "t": "As montanhas vulcânicas espetaculares cobertas de rocha vulcânica negra."
   },
   {
    "key": "when.li[9]",
@@ -855,7 +855,7 @@
    "section": "when",
    "kind": "text",
    "en": "Stop at panoramic viewpoints for photos.",
-   "t": null
+   "t": "Paragem em miradouros panorâmicos para fotografar."
   },
   {
    "key": "when.li[10]",
@@ -863,7 +863,7 @@
    "section": "when",
    "kind": "text",
    "en": "Discover the unique geological landscape of the Black Desert.",
-   "t": null
+   "t": "A paisagem geológica única do Deserto Negro."
   },
   {
    "key": "when.strong[1]",
@@ -871,7 +871,7 @@
    "section": "when",
    "kind": "text",
    "en": "2. El Heiz Village",
-   "t": null
+   "t": "2. Aldeia de El Heiz"
   },
   {
    "key": "when.li[11]",
@@ -879,7 +879,7 @@
    "section": "when",
    "kind": "text",
    "en": "Visit the beautiful desert village of El Heiz.",
-   "t": null
+   "t": "Visita à bonita aldeia do deserto de El Heiz."
   },
   {
    "key": "when.li[12]",
@@ -887,7 +887,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy a relaxing stop at a natural hot spring.",
-   "t": null
+   "t": "Uma paragem tranquila numa nascente termal natural."
   },
   {
    "key": "when.li[13]",
@@ -895,7 +895,7 @@
    "section": "when",
    "kind": "text",
    "en": "Experience the peaceful atmosphere of the oasis.",
-   "t": null
+   "t": "A calma do oásis."
   },
   {
    "key": "when.strong[2]",
@@ -903,7 +903,7 @@
    "section": "when",
    "kind": "text",
    "en": "3. Crystal Mountain",
-   "t": null
+   "t": "3. Monte de Cristal"
   },
   {
    "key": "when.li[14]",
@@ -911,7 +911,7 @@
    "section": "when",
    "kind": "text",
    "en": "Visit the famous Crystal Mountain.",
-   "t": null
+   "t": "Visita ao famoso Monte de Cristal."
   },
   {
    "key": "when.li[15]",
@@ -919,7 +919,7 @@
    "section": "when",
    "kind": "text",
    "en": "Discover the natural quartz crystal formations.",
-   "t": null
+   "t": "As formações naturais de cristal de quartzo."
   },
   {
    "key": "when.li[16]",
@@ -927,7 +927,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy time for photography and exploration.",
-   "t": null
+   "t": "Tempo para fotografar e explorar."
   },
   {
    "key": "when.strong[3]",
@@ -935,7 +935,7 @@
    "section": "when",
    "kind": "text",
    "en": "4. Agabat Valley",
-   "t": null
+   "t": "4. Vale de Agabat"
   },
   {
    "key": "when.li[17]",
@@ -943,7 +943,7 @@
    "section": "when",
    "kind": "text",
    "en": "Explore the breathtaking Agabat Valley.",
-   "t": null
+   "t": "O deslumbrante vale de Agabat."
   },
   {
    "key": "when.li[18]",
@@ -951,7 +951,7 @@
    "section": "when",
    "kind": "text",
    "en": "Admire its impressive white limestone formations and golden sand dunes.",
-   "t": null
+   "t": "As formações de calcário branco e as dunas douradas."
   },
   {
    "key": "when.li[19]",
@@ -959,7 +959,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy one of the most beautiful landscapes in the Western Desert.",
-   "t": null
+   "t": "Uma das paisagens mais bonitas do Deserto Ocidental."
   },
   {
    "key": "when.strong[4]",
@@ -967,7 +967,7 @@
    "section": "when",
    "kind": "text",
    "en": "5. Old White Desert",
-   "t": null
+   "t": "5. Deserto Branco Antigo"
   },
   {
    "key": "when.li[20]",
@@ -975,7 +975,7 @@
    "section": "when",
    "kind": "text",
    "en": "Discover the unusual chalk formations shaped by wind and erosion.",
-   "t": null
+   "t": "As invulgares formações de giz moldadas pelo vento e pela erosão."
   },
   {
    "key": "when.li[21]",
@@ -983,7 +983,7 @@
    "section": "when",
    "kind": "text",
    "en": "Explore the famous mushroom-shaped and other naturally sculpted rocks.",
-   "t": null
+   "t": "As famosas rochas em forma de cogumelo e outras esculturas naturais."
   },
   {
    "key": "when.li[22]",
@@ -991,7 +991,7 @@
    "section": "when",
    "kind": "text",
    "en": "Stop at the best photography locations.",
-   "t": null
+   "t": "Paragem nos melhores locais para fotografar."
   },
   {
    "key": "when.strong[5]",
@@ -999,7 +999,7 @@
    "section": "when",
    "kind": "text",
    "en": "6. New White Desert",
-   "t": null
+   "t": "6. Deserto Branco Novo"
   },
   {
    "key": "when.li[23]",
@@ -1007,7 +1007,7 @@
    "section": "when",
    "kind": "text",
    "en": "Continue to the heart of the White Desert National Park.",
-   "t": null
+   "t": "Continuar até ao coração do Parque Nacional do Deserto Branco."
   },
   {
    "key": "when.li[24]",
@@ -1015,7 +1015,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy the incredible white chalk landscape.",
-   "t": null
+   "t": "A incrível paisagem de giz branco."
   },
   {
    "key": "when.li[25]",
@@ -1023,7 +1023,7 @@
    "section": "when",
    "kind": "text",
    "en": "Watch the sunset over the spectacular desert formations.",
-   "t": null
+   "t": "O pôr do sol sobre as formações."
   },
   {
    "key": "tl-stop.div[3]",
@@ -1039,7 +1039,7 @@
    "section": "when",
    "kind": "text",
    "en": "Arrive at the selected camping location.",
-   "t": null
+   "t": "Chegada ao local de acampamento escolhido."
   },
   {
    "key": "when.li[27]",
@@ -1047,7 +1047,7 @@
    "section": "when",
    "kind": "text",
    "en": "Set up your Bedouin-style campsite.",
-   "t": null
+   "t": "Montar o acampamento ao estilo beduíno."
   },
   {
    "key": "when.li[28]",
@@ -1055,7 +1055,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy a freshly prepared traditional Bedouin dinner.",
-   "t": null
+   "t": "Jantar beduíno tradicional acabado de preparar."
   },
   {
    "key": "when.li[29]",
@@ -1063,7 +1063,7 @@
    "section": "when",
    "kind": "text",
    "en": "Relax around the campfire.",
-   "t": null
+   "t": "Descansar junto à fogueira."
   },
   {
    "key": "when.li[30]",
@@ -1071,7 +1071,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy Bedouin tea and the peaceful desert atmosphere.",
-   "t": null
+   "t": "Chá beduíno e a calma do deserto."
   },
   {
    "key": "when.li[31]",
@@ -1079,7 +1079,7 @@
    "section": "when",
    "kind": "text",
    "en": "Stargazing under the clear desert sky.",
-   "t": null
+   "t": "Observação de estrelas sob um céu limpo."
   },
   {
    "key": "when.li[32]",
@@ -1087,7 +1087,7 @@
    "section": "when",
    "kind": "text",
    "en": "Overnight camping in the White Desert.",
-   "t": null
+   "t": "Dormir em tenda no Deserto Branco."
   },
   {
    "key": "daynum.h3[1]",
@@ -1111,7 +1111,7 @@
    "section": "when",
    "kind": "text",
    "en": "Wake up to the beautiful sunrise over the White Desert.",
-   "t": null
+   "t": "Acordar com o nascer do sol sobre o Deserto Branco."
   },
   {
    "key": "when.li[34]",
@@ -1119,7 +1119,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy the magical morning views and take unforgettable photos.",
-   "t": null
+   "t": "As vistas mágicas da manhã e fotografias inesquecíveis."
   },
   {
    "key": "when.li[35]",
@@ -1127,7 +1127,7 @@
    "section": "when",
    "kind": "text",
    "en": "Fresh breakfast at the campsite.",
-   "t": null
+   "t": "Pequeno-almoço fresco no acampamento."
   },
   {
    "key": "tl-stop.div[5]",
@@ -1143,7 +1143,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy another opportunity to explore the White Desert.",
-   "t": null
+   "t": "Mais uma oportunidade de explorar o Deserto Branco."
   },
   {
    "key": "when.li[37]",
@@ -1151,7 +1151,7 @@
    "section": "when",
    "kind": "text",
    "en": "Visit additional chalk formations and unique natural sculptures.",
-   "t": null
+   "t": "Mais formações de giz e esculturas naturais únicas."
   },
   {
    "key": "when.li[38]",
@@ -1159,7 +1159,7 @@
    "section": "when",
    "kind": "text",
    "en": "Take photos and enjoy the peaceful atmosphere of the desert.",
-   "t": null
+   "t": "Fotografar e aproveitar a calma do deserto."
   },
   {
    "key": "tl-stop.div[6]",
@@ -1175,7 +1175,7 @@
    "section": "when",
    "kind": "text",
    "en": "Leave the White Desert by 4x4 Jeep.",
-   "t": null
+   "t": "Saída do Deserto Branco em jipe 4x4."
   },
   {
    "key": "when.li[40]",
@@ -1183,7 +1183,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy the desert scenery on the way back.",
-   "t": null
+   "t": "A paisagem do deserto no caminho de volta."
   },
   {
    "key": "when.li[41]",
@@ -1191,7 +1191,7 @@
    "section": "when",
    "kind": "text",
    "en": "Arrive at Bahariya Oasis.",
-   "t": null
+   "t": "Chegada ao oásis de Bahariya."
   },
   {
    "key": "tl-stop.div[7]",
@@ -1207,7 +1207,7 @@
    "section": "when",
    "kind": "text",
    "en": "Transfer to your private air-conditioned vehicle.",
-   "t": null
+   "t": "Passagem para o seu veículo privado com ar condicionado."
   },
   {
    "key": "when.li[43]",
@@ -1215,7 +1215,7 @@
    "section": "when",
    "kind": "text",
    "en": "Drive back to Cairo.",
-   "t": null
+   "t": "Regresso ao Cairo."
   },
   {
    "key": "when.li[44]",
@@ -1223,7 +1223,7 @@
    "section": "when",
    "kind": "text",
    "en": "Drop-off at your hotel or agreed location.",
-   "t": null
+   "t": "Entrega no seu hotel ou no local combinado."
   },
   {
    "key": "ewd-top-price.span[0]",
@@ -1231,7 +1231,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "from $135",
-   "t": null
+   "t": "desde $135"
   },
   {
    "key": "ewd-top-price.span[1]",
@@ -1239,7 +1239,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "per person, and you pay after the trip",
-   "t": null
+   "t": "por pessoa, e paga depois da viagem"
   },
   {
    "key": "ewd-top-price.p[0]",
@@ -1247,7 +1247,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Or send the form below and we reply within 10 minutes.",
-   "t": null
+   "t": "Ou envie o formulário abaixo e respondemos em 10 minutos."
   },
   {
    "key": "ewd-top-price.h2[0]",
@@ -1255,7 +1255,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Tell us your date",
-   "t": null
+   "t": "Diga-nos a sua data"
   },
   {
    "key": "ewd-top-price.span[2]",
@@ -1263,7 +1263,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Your name",
-   "t": null
+   "t": "O seu nome"
   },
   {
    "key": "ewd-top-price.span[3]",
@@ -1271,7 +1271,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Your date",
-   "t": null
+   "t": "A sua data"
   },
   {
    "key": "ewd-top-price.span[4]",
@@ -1279,7 +1279,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "People",
-   "t": null
+   "t": "Pessoas"
   },
   {
    "key": "ewd-top-price.span[5]",
@@ -1287,7 +1287,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "WhatsApp number",
-   "t": null
+   "t": "Número de WhatsApp"
   },
   {
    "key": "ewd-top-price.span[6]",
@@ -1295,7 +1295,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Email (optional)",
-   "t": null
+   "t": "Email (opcional)"
   },
   {
    "key": "ewd-top-price.span[7]",
@@ -1303,7 +1303,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Pickup area in Cairo",
-   "t": null
+   "t": "Zona de recolha no Cairo"
   },
   {
    "key": "ewd-top-price.span[8]",
@@ -1311,7 +1311,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Anything we should know (optional)",
-   "t": null
+   "t": "Algo que devamos saber (opcional)"
   },
   {
    "key": "enq-actions.button[0]",
@@ -1327,7 +1327,7 @@
    "section": "enq-actions",
    "kind": "text",
    "en": "Hurghada",
-   "t": null
+   "t": "Hurghada"
   },
   {
    "key": "enq-actions.a[1]",
@@ -1335,7 +1335,7 @@
    "section": "enq-actions",
    "kind": "text",
    "en": "Sharm el-Sheikh",
-   "t": null
+   "t": "Sharm el-Sheikh"
   },
   {
    "key": "enq-actions.a[2]",
@@ -1343,7 +1343,7 @@
    "section": "enq-actions",
    "kind": "text",
    "en": "Luxor",
-   "t": null
+   "t": "Luxor"
   },
   {
    "key": "enq-actions.a[3]",
@@ -1351,7 +1351,7 @@
    "section": "enq-actions",
    "kind": "text",
    "en": "Alexandria",
-   "t": null
+   "t": "Alexandria"
   },
   {
    "key": "enq-actions.a[4]",
@@ -1359,7 +1359,7 @@
    "section": "enq-actions",
    "kind": "text",
    "en": "Cairo",
-   "t": null
+   "t": "Cairo"
   },
   {
    "key": "wrap.p[2]",
@@ -1375,7 +1375,7 @@
    "section": "bookcard",
    "kind": "text",
    "en": "2-Day / 1-Night White Desert Safari",
-   "t": null
+   "t": "Safari no Deserto Branco: 2 dias / 1 noite"
   },
   {
    "key": "bookcard.div[0]",
@@ -1383,7 +1383,7 @@
    "section": "bookcard",
    "kind": "text",
    "en": "from anywhere in Cairo - your hotel, the airport, or any address you choose and back",
-   "t": null
+   "t": "de qualquer ponto do Cairo - o seu hotel, o aeroporto ou um endereço à sua escolha - e de volta"
   },
   {
    "key": "sub.li[0]",
@@ -1391,7 +1391,7 @@
    "section": "sub",
    "kind": "text",
    "en": "Private trip or shared departure, 1 to 10 people",
-   "t": null
+   "t": "Viagem privada ou partida partilhada, 1 a 10 pessoas"
   },
   {
    "key": "sub.p[0]",
@@ -1399,7 +1399,7 @@
    "section": "sub",
    "kind": "text",
    "en": "Write to us and we reply with the price and the open dates; you choose the date, and you pay after the trip.",
-   "t": null
+   "t": "Escreva-nos e respondemos com o preço e as datas livres; escolhe a data e paga depois da viagem."
   },
   {
    "key": "sub.a[0]",
@@ -1407,7 +1407,7 @@
    "section": "sub",
    "kind": "text",
    "en": "whitedesert813@gmail.com",
-   "t": null
+   "t": "whitedesert813@gmail.com"
   },
   {
    "key": "wrap.div[0]",
@@ -1423,7 +1423,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What is included, and what is not, in full detail →",
-   "t": null
+   "t": "O que está incluído e o que não está, em detalhe →"
   },
   {
    "key": "eyebrow.a[7]",
@@ -1431,7 +1431,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What the two days actually look like, hour by hour →",
-   "t": null
+   "t": "Como são os dois dias na realidade, hora a hora →"
   },
   {
    "key": "eyebrow.h2[0]",
@@ -1447,7 +1447,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Private air-conditioned transportation from Cairo and back.",
-   "t": null
+   "t": "Transporte privado com ar condicionado desde o Cairo e de volta."
   },
   {
    "key": "eyebrow.li[1]",
@@ -1455,7 +1455,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Professional local English-speaking safari guide.",
-   "t": null
+   "t": "Guia de safari profissional local que fala inglês."
   },
   {
    "key": "eyebrow.li[2]",
@@ -1463,7 +1463,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "4x4 Jeep safari throughout the desert.",
-   "t": null
+   "t": "Safari de jipe 4x4 por todo o deserto."
   },
   {
    "key": "eyebrow.li[3]",
@@ -1471,7 +1471,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "One night camping in the White Desert.",
-   "t": null
+   "t": "Uma noite de acampamento no Deserto Branco."
   },
   {
    "key": "eyebrow.li[4]",
@@ -1479,7 +1479,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Camping equipment, including tents and sleeping arrangements.",
-   "t": null
+   "t": "Equipamento de campismo, incluindo tendas e locais para dormir."
   },
   {
    "key": "eyebrow.li[5]",
@@ -1487,7 +1487,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "All meals during the trip: Day 1 lunch, Day 1 dinner, Day 2 breakfast.",
-   "t": null
+   "t": "Todas as refeições: almoço e jantar do dia 1, pequeno-almoço do dia 2."
   },
   {
    "key": "eyebrow.li[6]",
@@ -1495,7 +1495,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Bottled water and soft drinks.",
-   "t": null
+   "t": "Água engarrafada e refrigerantes."
   },
   {
    "key": "eyebrow.li[7]",
@@ -1503,7 +1503,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Bedouin tea and campfire experience.",
-   "t": null
+   "t": "Chá beduíno e fogueira."
   },
   {
    "key": "eyebrow.li[8]",
@@ -1511,7 +1511,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "National Park entrance fees.",
-   "t": null
+   "t": "Entrada no Parque Nacional."
   },
   {
    "key": "eyebrow.li[9]",
@@ -1519,7 +1519,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "All transfers mentioned in the itinerary.",
-   "t": null
+   "t": "Todos os transfers mencionados no programa."
   },
   {
    "key": "eyebrow.h3[0]",
@@ -1535,7 +1535,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Your hotel in Cairo before or after the trip",
-   "t": null
+   "t": "O seu hotel no Cairo antes ou depois da viagem"
   },
   {
    "key": "eyebrow.li[11]",
@@ -1543,7 +1543,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Personal extras and souvenirs",
-   "t": null
+   "t": "Extras pessoais e lembranças"
   },
   {
    "key": "eyebrow.li[12]",
@@ -1551,7 +1551,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Tips for the team",
-   "t": null
+   "t": "Gorjeta para a equipa"
   },
   {
    "key": "eyebrow.li[13]",
@@ -1559,7 +1559,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Travel insurance",
-   "t": null
+   "t": "Seguro de viagem"
   },
   {
    "key": "note-price.a[0]",
@@ -1567,7 +1567,7 @@
    "section": "note-price",
    "kind": "text",
    "en": "booking and cancellation policy",
-   "t": null
+   "t": "política de reserva e cancelamento"
   },
   {
    "key": "note-price.a[1]",
@@ -1575,7 +1575,7 @@
    "section": "note-price",
    "kind": "text",
    "en": "Ask us on WhatsApp →",
-   "t": null
+   "t": "Pergunte-nos no WhatsApp →"
   },
   {
    "key": "wrap.div[1]",
@@ -1599,7 +1599,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "who the White Desert suits and who it does not",
-   "t": null
+   "t": "para quem o Deserto Branco serve e para quem não serve"
   },
   {
    "key": "eyebrow.p[0]",
@@ -1615,7 +1615,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "It suits you",
-   "t": null
+   "t": "Serve para si"
   },
   {
    "key": "eyebrow.b[1]",
@@ -1623,7 +1623,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "It does not suit you",
-   "t": null
+   "t": "Não serve para si"
   },
   {
    "key": "eyebrow.p[1]",
@@ -1639,7 +1639,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "day trip or overnight",
-   "t": null
+   "t": "viagem de um dia ou com dormida"
   },
   {
    "key": "eyebrow.a[10]",
@@ -1647,7 +1647,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "White Desert or Siwa",
-   "t": null
+   "t": "Deserto Branco ou Siwa"
   },
   {
    "key": "eyebrow.a[11]",
@@ -1655,7 +1655,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Fayoum",
-   "t": null
+   "t": "Faium"
   },
   {
    "key": "eyebrow.a[12]",
@@ -1663,7 +1663,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "one page",
-   "t": null
+   "t": "uma página"
   },
   {
    "key": "eyebrow.a[13]",
@@ -1671,7 +1671,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "how to choose an operator",
-   "t": null
+   "t": "como escolher um operador"
   },
   {
    "key": "eyebrow.a[14]",
@@ -1679,7 +1679,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "what the cold does to the trip",
-   "t": null
+   "t": "o que o frio faz à viagem"
   },
   {
    "key": "wrap.div[2]",
@@ -1687,7 +1687,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Pickup",
-   "t": null
+   "t": "Recolha"
   },
   {
    "key": "eyebrow.h2[2]",
@@ -1695,7 +1695,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Where we collect you in Cairo",
-   "t": null
+   "t": "Onde o vamos buscar no Cairo"
   },
   {
    "key": "eyebrow.p[2]",
@@ -1711,7 +1711,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "We collect you at the address you give us: a hotel, an apartment, the airport or any address you send. Downtown, Zamalek, the pyramids area, Maadi, New Cairo and the airport hotels are the ones we are asked for most, and they are all the same arrangement: the car comes to you.",
-   "t": null
+   "t": "Recolhemos no endereço que nos der: um hotel, um apartamento, o aeroporto ou qualquer endereço que envie. O centro, Zamalek, a zona das pirâmides, Maadi, New Cairo e os hotéis do aeroporto são os mais pedidos, e o combinado é sempre o mesmo: o carro vai até si."
   },
   {
    "key": "eyebrow.p[4]",
@@ -1719,7 +1719,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Pickup is around 07:00 on day 1. Send us the address on WhatsApp the day before, and we confirm the plan with you then. If you are arriving at the airport, send your arrival time and we will confirm whether the pickup fits the departure.",
-   "t": null
+   "t": "A recolha é por volta das 07:00 no dia 1. Envie-nos o endereço no WhatsApp no dia anterior e confirmamos o plano consigo. Se chegar ao aeroporto, envie a hora de chegada e confirmamos se a recolha se ajusta à partida."
   },
   {
    "key": "eyebrow.a[15]",
@@ -1727,7 +1727,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Cairo to the White Desert",
-   "t": null
+   "t": "Do Cairo ao Deserto Branco"
   },
   {
    "key": "eyebrow.a[16]",
@@ -1735,7 +1735,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "how pickup in Cairo works",
-   "t": null
+   "t": "como funciona a recolha no Cairo"
   },
   {
    "key": "wrap.div[3]",
@@ -1743,7 +1743,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The drive",
-   "t": null
+   "t": "A estrada"
   },
   {
    "key": "eyebrow.h2[3]",
@@ -1751,7 +1751,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The road down, stage by stage",
-   "t": null
+   "t": "A descida, etapa por etapa"
   },
   {
    "key": "eyebrow.a[17]",
@@ -1759,7 +1759,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Bahariya Oasis",
-   "t": null
+   "t": "Oásis de Bahariya"
   },
   {
    "key": "eyebrow.a[18]",
@@ -1767,7 +1767,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "how to get to the White Desert",
-   "t": null
+   "t": "como chegar ao Deserto Branco"
   },
   {
    "key": "eyebrow.p[5]",
@@ -1775,7 +1775,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Most drivers leave Cairo through Giza and 6th of October, join the desert road toward Fayoum, and then turn north-west across open desert to the oasis. The other way is the Cairo to Alexandria desert road and the Bahariya turnoff: a little longer, and busier with lorries. Either way it is about 370 km of paved highway, about four hours with one stop, and there is a service area with fuel and bathrooms roughly halfway.",
-   "t": null
+   "t": "A maioria dos motoristas sai do Cairo pela Gizé e por 6 de Outubro, entra na estrada do deserto em direção ao Faium e vira depois para noroeste por deserto aberto até ao oásis. A outra via é a estrada do deserto Cairo - Alexandria com o desvio de Bahariya: um pouco mais longa e mais movimentada de camiões. De uma forma ou de outra são cerca de 370 km de estrada alcatroada, cerca de quatro horas com uma paragem, e a meio caminho há uma área de serviço com combustível e casas de banho."
   },
   {
    "key": "eyebrow.p[6]",
@@ -1783,7 +1783,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What you see on the way is the point of the drive rather than a gap between two places. The green of the Nile valley gives way to open desert long before you arrive, and then the palm trees of Bahariya come up out of it: olive and date orchards, small villages, and water standing between the palms.",
-   "t": null
+   "t": "O que vê pelo caminho é o sentido da viagem e não um intervalo entre dois lugares. O verde do vale do Nilo dá lugar a deserto aberto muito antes de chegar, e depois as palmeiras de Bahariya surgem dele: olivais e palmares, aldeias pequenas e água entre as palmeiras."
   },
   {
    "key": "eyebrow.a[19]",
@@ -1791,7 +1791,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Black Desert guide",
-   "t": null
+   "t": "Guia do Deserto Negro"
   },
   {
    "key": "wrap.div[4]",
@@ -1799,7 +1799,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Packing",
-   "t": null
+   "t": "A mala"
   },
   {
    "key": "eyebrow.h2[4]",
@@ -1807,7 +1807,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What to bring, and what to leave at the hotel",
-   "t": null
+   "t": "O que levar e o que deixar no hotel"
   },
   {
    "key": "eyebrow.p[7]",
@@ -1815,7 +1815,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The camp provides more than most people expect, and the desert asks for less than most people pack.",
-   "t": null
+   "t": "O acampamento oferece mais do que a maioria espera, e o deserto pede menos do que a maioria leva."
   },
   {
    "key": "eyebrow.p[8]",
@@ -1823,7 +1823,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "You do not need your own tent, sleeping bag or cooking gear: it is all there at the camp.",
-   "t": null
+   "t": "Não precisa da sua tenda, do seu saco-cama ou do seu equipamento de cozinha: está tudo no acampamento."
   },
   {
    "key": "eyebrow.p[9]",
@@ -1831,7 +1831,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Bring warm layers for the night, sunscreen, sunglasses and a camera. The afternoon is hot and the night is cold, and winter nights drop to 7°C in December and 5°C in January, colder in a cold snap, which is what the thick blankets on your mattress are for. Bring a small torch and a power bank if you need them: there is no electricity at camp and no light except the fire and the stars.",
-   "t": null
+   "t": "Leve camadas quentes para a noite, protetor solar, óculos de sol e uma máquina fotográfica. A tarde é quente e a noite é fria, e as noites de inverno descem aos 7°C em dezembro e aos 5°C em janeiro, mais frias numa vaga de frio, e é para isso que servem os cobertores grossos no colchão. Leve uma lanterna pequena e uma bateria externa se precisar: não há eletricidade no acampamento nem luz além do fogo e das estrelas."
   },
   {
    "key": "eyebrow.a[20]",
@@ -1839,7 +1839,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "what to pack for White Desert camping",
-   "t": null
+   "t": "o que levar para acampar no Deserto Branco"
   },
   {
    "key": "eyebrow.a[21]",
@@ -1847,7 +1847,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "White Desert tour price",
-   "t": null
+   "t": "preço da viagem ao Deserto Branco"
   },
   {
    "key": "wrap.div[5]",
@@ -1855,7 +1855,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Inside the park",
-   "t": null
+   "t": "Dentro do parque"
   },
   {
    "key": "eyebrow.a[22]",
@@ -1863,7 +1863,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "the checkpoint",
-   "t": null
+   "t": "o posto de controlo"
   },
   {
    "key": "eyebrow.p[10]",
@@ -1871,7 +1871,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The White Desert is a protected area, and the paperwork is part of what you booked.",
-   "t": null
+   "t": "O Deserto Branco é área protegida, e a papelada faz parte do que reservou."
   },
   {
    "key": "eyebrow.p[11]",
@@ -1879,7 +1879,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Egypt declared the White Desert a protected area in January 2002, and it is managed as a national park: about 3,010 square kilometres at the northern end of the Farafra depression, with rangers, permits and rules. From the Agabat valley onward on day 1 you are inside it.",
-   "t": null
+   "t": "O Egito declarou o Deserto Branco área protegida em janeiro de 2002, e é gerido como parque nacional: cerca de 3.010 quilómetros quadrados no extremo norte da depressão de Farafra, com guardas, licenças e regras. A partir do vale de Agabat, no dia 1, já está dentro."
   },
   {
    "key": "eyebrow.p[12]",
@@ -1887,7 +1887,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "There is a ranger checkpoint on the way in. The national park and camping permits are part of the trip, and you do not apply for anything yourself: nothing is paid at a gate, and you are not asked to produce a permit. The guide who knows the tracks, the permitted camping places and the rangers' instructions is the same guide you spend the two days with.",
-   "t": null
+   "t": "Há um posto de controlo dos guardas à entrada. As licenças do parque e do acampamento fazem parte da viagem, e não tem de requerer nada: não se paga nada no portão e não lhe pedem licença. O guia que conhece os trilhos, os locais de acampamento permitidos e as instruções dos guardas é o mesmo guia com quem passa os dois dias."
   },
   {
    "key": "eyebrow.p[13]",
@@ -1895,7 +1895,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "One rule is worth knowing before you arrive, because it is the one visitors break without realising it exists: nothing leaves the park. No chalk, no crystal, no fossils, no plants. What you take out is a photograph.",
-   "t": null
+   "t": "Há uma regra que vale a pena saber antes de chegar, porque é a que os visitantes quebram sem saber que existe: nada sai do parque. Nem giz, nem cristal, nem fósseis, nem plantas. O que leva é uma fotografia."
   },
   {
    "key": "eyebrow.a[23]",
@@ -1903,7 +1903,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "White Desert National Park guide",
-   "t": null
+   "t": "guia do Parque Nacional do Deserto Branco"
   },
   {
    "key": "wrap.div[6]",
@@ -1911,7 +1911,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Reading the trip",
-   "t": null
+   "t": "Ler a viagem"
   },
   {
    "key": "eyebrow.h2[5]",
@@ -1919,7 +1919,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What the two days feel like",
-   "t": null
+   "t": "Como são os dois dias"
   },
   {
    "key": "eyebrow.p[14]",
@@ -1927,7 +1927,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The itinerary tells you where you are. This is about what it is like to be there.",
-   "t": null
+   "t": "O programa diz-lhe onde está. Isto é sobre como é estar lá."
   },
   {
    "key": "eyebrow.b[2]",
@@ -1935,7 +1935,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The first day is movement.",
-   "t": null
+   "t": "O primeiro dia é movimento."
   },
   {
    "key": "eyebrow.b[3]",
@@ -1943,7 +1943,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The evening is the point.",
-   "t": null
+   "t": "A noite é o essencial."
   },
   {
    "key": "eyebrow.a[24]",
@@ -1951,7 +1951,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "an evening in the desert",
-   "t": null
+   "t": "uma noite no deserto"
   },
   {
    "key": "eyebrow.b[4]",
@@ -1959,7 +1959,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The second day is short and bright.",
-   "t": null
+   "t": "O segundo dia é curto e luminoso."
   },
   {
    "key": "eyebrow.h2[6]",
@@ -1967,7 +1967,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "How to make the most of it",
-   "t": null
+   "t": "Como aproveitar ao máximo"
   },
   {
    "key": "eyebrow.p[15]",
@@ -1975,7 +1975,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Get up for the sunrise even if the night was cold; it is the best forty minutes of the trip and it does not repeat. Bring a warm layer, shoes that cope with sand, a torch and a power bank. Keep the second day free: you are back in the evening, but not at a time that suits a dinner booking you have to hurry for.",
-   "t": null
+   "t": "Levante-se para o nascer do sol mesmo que a noite tenha sido fria; são os melhores quarenta minutos da viagem e não se repetem. Leve uma camada quente, sapatos que aguentem areia, uma lanterna e uma bateria externa. Deixe o segundo dia livre: volta à noite, mas não a uma hora que sirva para uma reserva de jantar com pressa."
   },
   {
    "key": "eyebrow.p[16]",
@@ -1983,7 +1983,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Tell us at the booking stage if anyone in your group has a health need, travels with children, or wants something particular from the trip, such as a night with no other groups or a stop for photographs. We would rather plan it with you than find out at the camp. The price is one number per person, it covers the round trip, the 4x4, the guide, the camp, the meals, water and tea and the park permits, and you pay after the trip.",
-   "t": null
+   "t": "Diga-nos na reserva se alguém no grupo tem uma necessidade de saúde, viaja com crianças ou quer algo em particular da viagem, como uma noite sem outros grupos ou uma paragem para fotografar. Preferimos planear isso consigo a descobri-lo no acampamento. O preço é um só valor por pessoa, cobre a ida e volta, o 4x4, o guia, o acampamento, as refeições, a água e o chá e as licenças do parque, e paga depois da viagem."
   },
   {
    "key": "eyebrow.p[17]",
@@ -1991,7 +1991,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "If you are comparing this with other operators, put the same questions to each: where do you sleep, who drives, who guides, what is in the price, and when do I pay. Those five answers tell you more than any photograph.",
-   "t": null
+   "t": "Se está a comparar com outros operadores, faça a cada um as mesmas perguntas: onde durmo, quem conduz, quem guia, o que está no preço e quando pago. Essas cinco respostas dizem-lhe mais do que qualquer fotografia."
   },
   {
    "key": "eyebrow.p[18]",
@@ -1999,7 +1999,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "A last practical point: the trip runs from October to May, so if your dates fall in that window, message us on WhatsApp with the day you have in mind and we will tell you whether it is free. There is no deposit, and you pay after the trip, so asking about a date commits you to nothing.",
-   "t": null
+   "t": "Um último ponto prático: a viagem decorre de outubro a maio, por isso se as suas datas caem nessa janela, escreva-nos no WhatsApp com o dia que tem em mente e dizemos se está livre. Não há sinal, e paga depois da viagem, por isso perguntar por uma data não o compromete a nada."
   },
   {
    "key": "wrap.div[7]",
@@ -2007,7 +2007,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Practical",
-   "t": null
+   "t": "Prático"
   },
   {
    "key": "eyebrow.h2[7]",
@@ -2015,7 +2015,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What the White Desert is made of",
-   "t": null
+   "t": "Do que é feito o Deserto Branco"
   },
   {
    "key": "eyebrow.p[19]",
@@ -2023,7 +2023,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The white shapes are chalk, and the chalk is the floor of a sea that is no longer there. Wind and sand have been carving it for around a million years, and the formations stand on a flat limestone platform covered with fine sand: pinnacles, mounds, ridges, and the shapes everybody names, the mushroom, the chicken, the ice-cream cone.",
-   "t": null
+   "t": "As formas brancas são giz, e o giz é o fundo de um mar que já não existe. O vento e a areia esculpem-no há cerca de um milhão de anos, e as formações assentam numa plataforma plana de calcário coberta de areia fina: pináculos, montes, cristas e as formas que todos nomeiam, o cogumelo, a galinha, o cone de gelado."
   },
   {
    "key": "eyebrow.p[20]",
@@ -2031,7 +2031,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Egypt declared the area a protected area in January 2002, and it is managed as a national park. It covers about 3,010 square kilometres in the Western Desert, at the northern end of the Farafra depression, and it holds more than the white chalk: the cliffs along the northern edge of the depression, dunes reaching in from the Great Sand Sea, the vegetated Wadi Hennis, and two small uninhabited oases.",
-   "t": null
+   "t": "O Egito declarou a área protegida em janeiro de 2002, e é gerida como parque nacional. Cobre cerca de 3.010 quilómetros quadrados no Deserto Ocidental, no extremo norte da depressão de Farafra, e contém mais do que o giz branco: as falésias ao longo da borda norte da depressão, dunas que entram vindas do Grande Mar de Areia, o Wadi Hennis com vegetação e dois pequenos oásis desabitados."
   },
   {
    "key": "eyebrow.p[21]",
@@ -2039,7 +2039,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "In the southern part of the park the limestone layers carry fossils of invertebrates and prehistoric shark teeth. Chalk is soft. It looks permanent in a photograph and it is not, which is why we ask you not to climb the formations and not to carve anything into them.",
-   "t": null
+   "t": "Na parte sul do parque as camadas de calcário contêm fósseis de invertebrados e dentes de tubarões pré-históricos. O giz é mole. Parece permanente numa fotografia e não é, e por isso lhe pedimos que não suba às formações nem grave nada nelas."
   },
   {
    "key": "wmo-groups.span[0]",
@@ -2047,7 +2047,7 @@
    "section": "wmo-groups",
    "kind": "text",
    "en": "The rock, and why it looks like this",
-   "t": null
+   "t": "A rocha, e porque é que ela é assim"
   },
   {
    "key": "wmo-groups.span[1]",
@@ -2055,7 +2055,7 @@
    "section": "wmo-groups",
    "kind": "text",
    "en": "4 sections",
-   "t": null
+   "t": "4 secções"
   },
   {
    "key": "wmo-body.h2[0]",
@@ -2063,7 +2063,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Why the desert looks like this",
-   "t": null
+   "t": "Porque é que o deserto é assim"
   },
   {
    "key": "wmo-body.p[0]",
@@ -2071,7 +2071,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Most people arrive expecting sand and find something closer to a sculpture park, and the reason is geology rather than decoration.",
-   "t": null
+   "t": "A maioria das pessoas chega à espera de areia e encontra algo mais próximo de um parque de esculturas, e a razão é geologia e não decoração."
   },
   {
    "key": "wmo-body.p[1]",
@@ -2079,7 +2079,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The white rock is chalk, laid down as the floor of a shallow sea. When the sea went, the chalk stayed, in layers, some harder than others. Wind carries sand at ankle height, and sand grinds. It eats the soft layers faster than the hard ones, so what is left standing is what happened to be tougher: caps of harder rock on stalks of softer chalk. That is why the shapes read as mushrooms and chickens rather than as random stones. It is the same process that makes a hoodoo anywhere in the world, running on a different rock.",
-   "t": null
+   "t": "A rocha branca é giz, depositado como o fundo de um mar pouco profundo. Quando o mar recuou, o giz ficou, em camadas, umas mais duras do que outras. O vento carrega areia à altura do tornozelo, e a areia raspa. Come as camadas moles mais depressa do que as duras, por isso fica de pé o que por acaso era mais resistente: chapéus de rocha dura sobre colunas de giz mole. É por isso que as formas se leem como cogumelos e galinhas e não como pedras ao acaso. É o mesmo processo que faz um hoodoo em qualquer parte do mundo, mas noutra rocha."
   },
   {
    "key": "wmo-body.p[2]",
@@ -2087,7 +2087,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The black hills north of the reserve are the opposite story. They are volcanic, capped with dark rock and iron-rich stone over orange sand. Between the two, in one afternoon, you drive through two different geological arguments.",
-   "t": null
+   "t": "As colinas negras a norte da reserva contam a história oposta. São vulcânicas, com rocha escura e pedra rica em ferro sobre areia laranja. Entre as duas, numa só tarde, atravessa dois argumentos geológicos diferentes."
   },
   {
    "key": "wmo-body.p[3]",
@@ -2095,7 +2095,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Crystal Mountain is quartz, a ridge of it standing out of the sand. Agabat is limestone, golden rather than white. The whole route is a sequence of different rocks in a few hours, which is why people who do not care about geology still notice it.",
-   "t": null
+   "t": "O Monte de Cristal é quartzo, uma crista dele a sobressair da areia. Agabat é calcário, dourado em vez de branco. A rota inteira é uma sequência de rochas diferentes em poucas horas, e é por isso que até quem não liga a geologia nota."
   },
   {
    "key": "wmo-body.p[4]",
@@ -2103,7 +2103,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "And the chalk is soft. A footprint in it lasts. That is the reason for the rule about not climbing: you are not walking on stone, you are walking on something closer to hardened clay.",
-   "t": null
+   "t": "E o giz é mole. Uma pegada fica lá. É essa a razão da regra de não subir: não está a andar sobre pedra, está a andar sobre algo mais próximo de barro endurecido."
   },
   {
    "key": "wmo-body.h2[1]",
@@ -2111,7 +2111,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The four stops before the white",
-   "t": null
+   "t": "As quatro paragens antes do branco"
   },
   {
    "key": "wmo-body.p[5]",
@@ -2119,7 +2119,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The White Desert is the end of an afternoon, not the whole of it. Between Bahariya and the camp the same route passes four places, in this order.",
-   "t": null
+   "t": "O Deserto Branco é o fim de uma tarde, não a tarde toda. Entre Bahariya e o acampamento a mesma rota passa por quatro lugares, por esta ordem."
   },
   {
    "key": "wmo-body.b[0]",
@@ -2127,7 +2127,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The Black Desert.",
-   "t": null
+   "t": "O Deserto Negro."
   },
   {
    "key": "wmo-body.b[1]",
@@ -2135,7 +2135,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "El Heiz cold spring.",
-   "t": null
+   "t": "A nascente fria de El Heiz."
   },
   {
    "key": "wmo-body.b[2]",
@@ -2143,7 +2143,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Crystal Mountain.",
-   "t": null
+   "t": "O Monte de Cristal."
   },
   {
    "key": "wmo-body.b[3]",
@@ -2151,7 +2151,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Agabat Valley.",
-   "t": null
+   "t": "O vale de Agabat."
   },
   {
    "key": "wmo-body.p[6]",
@@ -2159,7 +2159,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "What the photographs do not carry is the walking between them. You step off the track onto black gravel that shifts underfoot, what you hear is the wind and your own boots, and the hills are close enough to touch and small enough to climb.",
-   "t": null
+   "t": "O que as fotografias não trazem é o caminhar entre eles. Sai do trilho para cascalho negro que se move sob os pés, o que ouve é o vento e as suas botas, e as colinas estão perto o suficiente para tocar e são pequenas o suficiente para subir."
   },
   {
    "key": "wmo-body.h2[2]",
@@ -2167,7 +2167,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The reserve in numbers",
-   "t": null
+   "t": "A reserva em números"
   },
   {
    "key": "wmo-body.p[7]",
@@ -2175,7 +2175,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The protected area was declared in January 2002 and covers about 3,010 square kilometres at the northern end of the Farafra depression. The chalk has been shaped by wind and sand for around a million years. The drive from Cairo is roughly 370 kilometres each way, about four hours with one stop. The camp sits inside the reserve, and the whole trip is about 36 hours door to door, of which eight or nine are on the road.",
-   "t": null
+   "t": "A área protegida foi declarada em janeiro de 2002 e cobre cerca de 3.010 quilómetros quadrados no extremo norte da depressão de Farafra. O vento e a areia moldam o giz há cerca de um milhão de anos. A viagem desde o Cairo é de cerca de 370 quilómetros em cada sentido, cerca de quatro horas com uma paragem. O acampamento fica dentro da reserva, e a viagem inteira dura cerca de 36 horas de porta a porta, das quais oito ou nove são na estrada."
   },
   {
    "key": "wmo-body.h2[3]",
@@ -2183,7 +2183,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The rules inside the reserve",
-   "t": null
+   "t": "As regras dentro da reserva"
   },
   {
    "key": "wmo-body.p[8]",
@@ -2191,7 +2191,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The White Desert is a protected area, not open desert. The rules are few and they are not optional.",
-   "t": null
+   "t": "O Deserto Branco é área protegida, não deserto aberto. As regras são poucas e não são opcionais."
   },
   {
    "key": "wmo-body.p[9]",
@@ -2199,7 +2199,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Do not climb the formations. Chalk is soft, it looks permanent and it is not, and a foot does damage that will still be there in twenty years. Do not carve or write anything into the rock. Do not take pieces of chalk or fossils home. Take your rubbish back out with you; the camp is packed out the same way it is packed in.",
-   "t": null
+   "t": "Não suba às formações. O giz é mole, parece permanente e não é, e um pé faz um dano que ainda lá estará daqui a vinte anos. Não grave nem escreva nada na rocha. Não leve pedaços de giz ou fósseis para casa. Leve o seu lixo consigo; o acampamento é desmontado como foi montado."
   },
   {
    "key": "wmo-body.p[10]",
@@ -2207,7 +2207,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The permits for the park and for camping are arranged for you as part of the trip, and there is a checkpoint on the way in. That is what the paperwork in the car is.",
-   "t": null
+   "t": "As licenças do parque e do acampamento são tratadas por nós como parte da viagem, e há um posto de controlo à entrada. É isso que é a papelada no carro."
   },
   {
    "key": "wmo-body.span[0]",
@@ -2215,7 +2215,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The two days, hour by hour",
-   "t": null
+   "t": "Os dois dias, hora a hora"
   },
   {
    "key": "wmo-body.span[1]",
@@ -2223,7 +2223,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "1 sections",
-   "t": null
+   "t": "1 secção"
   },
   {
    "key": "wmo-body.h2[4]",
@@ -2231,7 +2231,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "A night at the camp, hour by hour",
-   "t": null
+   "t": "Uma noite no acampamento, hora a hora"
   },
   {
    "key": "wmo-body.p[11]",
@@ -2239,7 +2239,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Nobody plans the evening at camp, and that is why it works. This is the shape it usually takes.",
-   "t": null
+   "t": "Ninguém planeia a noite no acampamento, e é por isso que funciona. Esta é a forma que costuma ter."
   },
   {
    "key": "wmo-body.p[12]",
@@ -2247,7 +2247,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "You arrive before sunset, while the light is still doing the thing it does on the chalk. The tents are already up and the mattresses are in them. People walk out among the formations with a phone in one hand and then, after ten minutes, put the phone away, because there is nothing to send it to.",
-   "t": null
+   "t": "Chega antes do pôr do sol, enquanto a luz ainda faz o que faz no giz. As tendas já estão montadas e os colchões lá dentro. As pessoas saem entre as formações com o telefone na mão e, dez minutos depois, guardam-no, porque não há para onde o enviar."
   },
   {
    "key": "wmo-body.p[13]",
@@ -2255,7 +2255,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The sun goes down quickly in the desert, without the long dusk of a city. The fire is lit, dinner is cooked on it, and the group sits around it because that is where the warmth and the tea are. This is the hour when people who arrived as strangers start talking.",
-   "t": null
+   "t": "O sol põe-se depressa no deserto, sem o crepúsculo longo de uma cidade. Acende-se o fogo, o jantar cozinha-se nele, e o grupo senta-se à volta porque é ali que estão o calor e o chá. É a hora em que pessoas que chegaram estranhas começam a falar."
   },
   {
    "key": "wmo-body.p[14]",
@@ -2263,7 +2263,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Then the fire dies down and the sky takes over. With no town lights, the Milky Way is not a photograph, it is a band across the sky. Guests who have never seen it usually go quiet for a while.",
-   "t": null
+   "t": "Depois o fogo baixa e o céu toma conta. Sem luzes de cidade, a Via Láctea não é uma fotografia, é uma faixa no céu. Quem nunca a viu costuma ficar calado uns minutos."
   },
   {
    "key": "wmo-body.p[15]",
@@ -2271,7 +2271,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Sleep comes earlier than people expect. The tent is dark, the blankets are thick, and the desert is silent in a way that takes getting used to. The people who sleep in the open instead of the tent usually say it was the best part.",
-   "t": null
+   "t": "O sono chega mais cedo do que as pessoas esperam. A tenda é escura, os cobertores são grossos, e o deserto é silencioso de uma forma que é preciso habituar. Quem dorme ao relento em vez da tenda costuma dizer que foi a melhor parte."
   },
   {
    "key": "wmo-body.span[2]",
@@ -2279,7 +2279,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The night sky, and the photographs",
-   "t": null
+   "t": "O céu noturno, e as fotografias"
   },
   {
    "key": "wmo-body.span[3]",
@@ -2287,7 +2287,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "3 sections",
-   "t": null
+   "t": "3 secções"
   },
   {
    "key": "wmo-body.h2[5]",
@@ -2295,7 +2295,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Photography, and the sky",
-   "t": null
+   "t": "Fotografia, e o céu"
   },
   {
    "key": "wmo-body.p[16]",
@@ -2303,7 +2303,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The best hour of the whole trip is the last one before sunset, when the chalk goes from white to pink to grey in under an hour and the light does the work for you. The second best is the first hour after sunrise, for the same reason in reverse.",
-   "t": null
+   "t": "A melhor hora de toda a viagem é a última antes do pôr do sol, quando o giz passa de branco a rosa a cinzento em menos de uma hora e a luz faz o trabalho por si. A segunda melhor é a primeira hora depois do nascer do sol, pela mesma razão ao contrário."
   },
   {
    "key": "wmo-body.p[17]",
@@ -2311,7 +2311,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "At night there are no town lights over the camp. If you have never seen the Milky Way with your own eyes, this is the place where most guests do, and it costs nothing but being awake.",
-   "t": null
+   "t": "À noite não há luzes de cidade sobre o acampamento. Se nunca viu a Via Láctea com os seus olhos, é aqui que a maioria dos hóspedes vê, e não custa mais do que estar acordado."
   },
   {
    "key": "wmo-body.h2[6]",
@@ -2319,7 +2319,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Photographing the two days",
-   "t": null
+   "t": "Fotografar os dois dias"
   },
   {
    "key": "wmo-body.p[18]",
@@ -2327,7 +2327,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The light does most of the work, so the job is being in the right place when it changes.",
-   "t": null
+   "t": "A luz faz a maior parte do trabalho, por isso a tarefa é estar no lugar certo quando ela muda."
   },
   {
    "key": "wmo-body.p[19]",
@@ -2335,7 +2335,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The last hour before sunset is the best of the trip: the chalk goes from white to pink to grey in under an hour, and the formations turn from flat white shapes into things with sides and shadows. The first hour after sunrise does the same thing in reverse, with fewer people awake to see it.",
-   "t": null
+   "t": "A última hora antes do pôr do sol é a melhor da viagem: o giz passa de branco a rosa a cinzento em menos de uma hora, e as formações passam de formas brancas planas a coisas com lados e sombras. A primeira hora depois do nascer do sol faz o mesmo ao contrário, com menos gente acordada para ver."
   },
   {
    "key": "wmo-body.p[20]",
@@ -2343,7 +2343,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Midday is the hard light, and it is also when you are driving between stops, which is convenient. The Black Desert in the early afternoon is contrast rather than subtlety: dark hills on orange sand, which photographs well in almost any light.",
-   "t": null
+   "t": "O meio-dia é a luz dura, e é também quando se conduz entre paragens, o que dá jeito. O Deserto Negro no início da tarde é contraste e não subtileza: colinas escuras sobre areia laranja, que fotografa bem com quase qualquer luz."
   },
   {
    "key": "wmo-body.p[21]",
@@ -2351,7 +2351,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "At night, a phone will not do the sky justice without a tripod and a long exposure, but the memory does not need one. If you carry a camera, a wide lens and something to rest it on is enough.",
-   "t": null
+   "t": "À noite, um telefone não faz justiça ao céu sem tripé e longa exposição, mas a memória não precisa disso. Se levar máquina, uma grande angular e algo onde a apoiar chegam."
   },
   {
    "key": "gallery.h2[0]",
@@ -2359,7 +2359,7 @@
    "section": "gallery",
    "kind": "text",
    "en": "The trip, in forty-nine photographs.",
-   "t": null
+   "t": "A viagem, em quarenta e nove fotografias."
   },
   {
    "key": "gallery.p[0]",
@@ -2367,7 +2367,7 @@
    "section": "gallery",
    "kind": "text",
    "en": "Every picture below is from our own trips: the valleys, the formations, the camp at blue hour, the fire, the food and the stars. No stock, no other operators.",
-   "t": null
+   "t": "Todas as imagens abaixo são das nossas próprias viagens: os vales, as formações, o acampamento na hora azul, o fogo, a comida e as estrelas. Sem banco de imagens, sem outros operadores."
   },
   {
    "key": "gal.figcaption[0]",
@@ -2375,7 +2375,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Agabat valley seen from the ridge above, chalk formations and sand as far as the eye reaches.",
-   "t": null
+   "t": "O vale de Agabat visto da crista acima, formações de giz e areia até onde a vista alcança."
   },
   {
    "key": "gal.figcaption[1]",
@@ -2383,7 +2383,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The wide Agabat valley, with the shapes of the white desert scattered across the sand.",
-   "t": null
+   "t": "O vale de Agabat largo, com as formas do deserto branco espalhadas pela areia."
   },
   {
    "key": "gal.figcaption[2]",
@@ -2391,7 +2391,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Camp set in the black desert, tents and vehicles sheltered in a hollow between dark hills.",
-   "t": null
+   "t": "Acampamento no deserto negro, tendas e veículos abrigados numa cova entre colinas escuras."
   },
   {
    "key": "gal.figcaption[3]",
@@ -2399,7 +2399,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Moonrise over the black volcano, with the desert cooling into evening.",
-   "t": null
+   "t": "Nascer da lua sobre o vulcão negro, com o deserto a arrefecer para a noite."
   },
   {
    "key": "gal.figcaption[4]",
@@ -2407,7 +2407,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Dark volcanic slopes running down into open sand and dunes.",
-   "t": null
+   "t": "Encostas vulcânicas escuras a descer para areia aberta e dunas."
   },
   {
    "key": "gal.figcaption[5]",
@@ -2415,7 +2415,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The track running between canyon walls on the way south.",
-   "t": null
+   "t": "O trilho entre paredes de canhão no caminho para sul."
   },
   {
    "key": "gal.figcaption[6]",
@@ -2423,7 +2423,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Looking out through the window of a chalk arch at the desert beyond.",
-   "t": null
+   "t": "A olhar através da janela de um arco de giz para o deserto além."
   },
   {
    "key": "gal.figcaption[7]",
@@ -2431,7 +2431,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Close on a chalk cliff, wind-carved and pale against the sky.",
-   "t": null
+   "t": "De perto, uma falésia de giz, esculpida pelo vento e pálida contra o céu."
   },
   {
    "key": "gal.figcaption[8]",
@@ -2439,7 +2439,7 @@
    "section": "gal",
    "kind": "text",
    "en": "A chalk spire standing alone as storm clouds build behind it.",
-   "t": null
+   "t": "Uma agulha de giz sozinha enquanto nuvens de tempestade se acumulam atrás."
   },
   {
    "key": "gal.figcaption[9]",
@@ -2447,7 +2447,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The mushroom rock in daylight, its stem worn thin by wind.",
-   "t": null
+   "t": "A rocha cogumelo à luz do dia, o pé gasto pelo vento."
   },
   {
    "key": "gal.figcaption[10]",
@@ -2455,7 +2455,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Ripples of chalk and sand spreading out across the open field.",
-   "t": null
+   "t": "Ondulações de giz e areia a espalhar-se pelo campo aberto."
   },
   {
    "key": "gal.figcaption[11]",
@@ -2463,7 +2463,7 @@
    "section": "gal",
    "kind": "text",
    "en": "A single dune under a thin feather of cloud.",
-   "t": null
+   "t": "Uma única duna sob uma fina pluma de nuvem."
   },
   {
    "key": "gal.figcaption[12]",
@@ -2471,7 +2471,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The mushroom rock under a busy sky, chalk glowing warm.",
-   "t": null
+   "t": "A rocha cogumelo sob um céu carregado, o giz a brilhar quente."
   },
   {
    "key": "gal.figcaption[13]",
@@ -2479,7 +2479,7 @@
    "section": "gal",
    "kind": "text",
    "en": "A formation shaped like a head, carved out of the chalk by wind.",
-   "t": null
+   "t": "Uma formação em forma de cabeça, esculpida no giz pelo vento."
   },
   {
    "key": "gal.figcaption[14]",
@@ -2487,7 +2487,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Chalk mounds and the tracks our vehicles leave across the field.",
-   "t": null
+   "t": "Montes de giz e os rastos que os nossos veículos deixam no campo."
   },
   {
    "key": "gal.figcaption[15]",
@@ -2495,7 +2495,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The mushroom rock against a clean blue sky.",
-   "t": null
+   "t": "A rocha cogumelo contra um céu azul limpo."
   },
   {
    "key": "gal.figcaption[16]",
@@ -2503,7 +2503,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The mushroom rock and its neighbour in low golden light.",
-   "t": null
+   "t": "A rocha cogumelo e a sua vizinha em luz dourada baixa."
   },
   {
    "key": "gal.figcaption[17]",
@@ -2511,7 +2511,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Tyre tracks leading to the mushroom rock at the end of the day.",
-   "t": null
+   "t": "Rastos de pneus a levar à rocha cogumelo ao fim do dia."
   },
   {
    "key": "gal.figcaption[18]",
@@ -2519,7 +2519,7 @@
    "section": "gal",
    "kind": "text",
    "en": "A rock tower with two of our guests walking beneath it.",
-   "t": null
+   "t": "Uma torre de rocha com dois dos nossos hóspedes a passar por baixo."
   },
   {
    "key": "gal.figcaption[19]",
@@ -2527,7 +2527,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Close on the grain and layering of a weathered formation.",
-   "t": null
+   "t": "De perto, o grão e as camadas de uma formação desgastada."
   },
   {
    "key": "gal.figcaption[20]",
@@ -2535,7 +2535,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The stone circle laid out on the volcanic hill.",
-   "t": null
+   "t": "O círculo de pedras na colina vulcânica."
   },
   {
    "key": "gal.figcaption[21]",
@@ -2543,7 +2543,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Chalk mounds scattered across the white field.",
-   "t": null
+   "t": "Montes de giz espalhados pelo campo branco."
   },
   {
    "key": "gal.figcaption[22]",
@@ -2551,7 +2551,7 @@
    "section": "gal",
    "kind": "text",
    "en": "A white dome formation in the morning light.",
-   "t": null
+   "t": "Uma formação em cúpula branca na luz da manhã."
   },
   {
    "key": "gal.figcaption[23]",
@@ -2559,7 +2559,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The white formations field, the heart of the desert.",
-   "t": null
+   "t": "O campo das formações brancas, o coração do deserto."
   },
   {
    "key": "gal.figcaption[24]",
@@ -2567,7 +2567,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Camp at blue hour, the last light going out of the sky behind the tents.",
-   "t": null
+   "t": "Acampamento na hora azul, a última luz a sair do céu atrás das tendas."
   },
   {
    "key": "gal.figcaption[25]",
@@ -2575,7 +2575,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Camp at sunrise, tents and tables set out for breakfast.",
-   "t": null
+   "t": "Acampamento ao nascer do sol, tendas e mesas postas para o pequeno-almoço."
   },
   {
    "key": "gal.figcaption[26]",
@@ -2583,7 +2583,7 @@
    "section": "gal",
    "kind": "text",
    "en": "A tent under an orange sky, with the fire already lit.",
-   "t": null
+   "t": "Uma tenda sob um céu laranja, com o fogo já aceso."
   },
   {
    "key": "gal.figcaption[27]",
@@ -2591,7 +2591,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The campfire burning in front of the tents.",
-   "t": null
+   "t": "A fogueira a arder em frente às tendas."
   },
   {
    "key": "gal.figcaption[28]",
@@ -2599,7 +2599,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The kettle on the fire at night, coals glowing in the stone ring.",
-   "t": null
+   "t": "O bule ao fogo à noite, brasas a brilhar no círculo de pedras."
   },
   {
    "key": "gal.figcaption[29]",
@@ -2607,7 +2607,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The campfire at full burn, the heart of the evening.",
-   "t": null
+   "t": "A fogueira no auge, o coração da noite."
   },
   {
    "key": "gal.figcaption[30]",
@@ -2615,7 +2615,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The spread at camp, dishes laid out for everyone at the table.",
-   "t": null
+   "t": "A mesa no acampamento, pratos postos para todos."
   },
   {
    "key": "gal.figcaption[31]",
@@ -2623,7 +2623,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Camp under the stars, tents lit from inside.",
-   "t": null
+   "t": "Acampamento sob as estrelas, tendas iluminadas por dentro."
   },
   {
    "key": "gal.figcaption[32]",
@@ -2631,7 +2631,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The Milky Way over the dune line.",
-   "t": null
+   "t": "A Via Láctea sobre a linha das dunas."
   },
   {
    "key": "gal.figcaption[33]",
@@ -2639,7 +2639,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The telescope set up under the Milky Way.",
-   "t": null
+   "t": "O telescópio montado sob a Via Láctea."
   },
   {
    "key": "gal.figcaption[34]",
@@ -2647,7 +2647,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The Land Cruiser parked on the overlook above the valley.",
-   "t": null
+   "t": "O Land Cruiser estacionado no miradouro acima do vale."
   },
   {
    "key": "gal.figcaption[35]",
@@ -2655,7 +2655,7 @@
    "section": "gal",
    "kind": "text",
    "en": "A figure walking the dune ridge, small against the sand.",
-   "t": null
+   "t": "Uma figura a caminhar na crista da duna, pequena contra a areia."
   },
   {
    "key": "gal.figcaption[36]",
@@ -2663,7 +2663,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Our guide walking out ahead across the dunes.",
-   "t": null
+   "t": "O nosso guia a caminhar à frente pelas dunas."
   },
   {
    "key": "gal.figcaption[37]",
@@ -2671,7 +2671,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Standing on the ridge with the buttes in the distance.",
-   "t": null
+   "t": "De pé na crista com os buttes ao longe."
   },
   {
    "key": "gal.figcaption[38]",
@@ -2679,7 +2679,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The corridor through the rock, with a figure at the far end.",
-   "t": null
+   "t": "O corredor na rocha, com uma figura ao fundo."
   },
   {
    "key": "gal.figcaption[39]",
@@ -2687,7 +2687,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The sky going gold over the oasis view.",
-   "t": null
+   "t": "O céu a ficar dourado sobre a vista do oásis."
   },
   {
    "key": "gal.figcaption[40]",
@@ -2695,7 +2695,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The mushroom rock turning to silhouette at dusk.",
-   "t": null
+   "t": "A rocha cogumelo a tornar-se silhueta ao crepúsculo."
   },
   {
    "key": "gal.figcaption[41]",
@@ -2703,7 +2703,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Sunset behind the mushroom rock.",
-   "t": null
+   "t": "Pôr do sol atrás da rocha cogumelo."
   },
   {
    "key": "gal.figcaption[42]",
@@ -2711,7 +2711,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The rabbit rock against a fiery sunset.",
-   "t": null
+   "t": "A rocha coelho contra um pôr do sol ardente."
   },
   {
    "key": "gal.figcaption[43]",
@@ -2719,7 +2719,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The sun dropping behind the mushroom rock.",
-   "t": null
+   "t": "O sol a descer atrás da rocha cogumelo."
   },
   {
    "key": "gal.figcaption[44]",
@@ -2727,7 +2727,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Sunset across the formations, the whole field going warm.",
-   "t": null
+   "t": "Pôr do sol sobre as formações, o campo inteiro a ficar quente."
   },
   {
    "key": "gal.figcaption[45]",
@@ -2735,7 +2735,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Formations in silhouette as the light goes.",
-   "t": null
+   "t": "Formações em silhueta enquanto a luz se vai."
   },
   {
    "key": "gal.figcaption[46]",
@@ -2743,7 +2743,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The last of the sun over the chalk field.",
-   "t": null
+   "t": "O último do sol sobre o campo de giz."
   },
   {
    "key": "gal.span[0]",
@@ -2751,7 +2751,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Cold, wind, and the month you pick",
-   "t": null
+   "t": "Frio, vento e o mês que escolher"
   },
   {
    "key": "gal.span[1]",
@@ -2759,7 +2759,7 @@
    "section": "gal",
    "kind": "text",
    "en": "4 sections",
-   "t": null
+   "t": "4 secções"
   },
   {
    "key": "wmo-body.h2[7]",
@@ -2767,7 +2767,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "How cold the night gets, month by month",
-   "t": null
+   "t": "Quão fria fica a noite, mês a mês"
   },
   {
    "key": "wmo-body.p[22]",
@@ -2775,7 +2775,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "This is the question that decides whether people enjoy the night, so here is the honest table. Days are the easy part; the night is what you pack for.",
-   "t": null
+   "t": "É esta a pergunta que decide se as pessoas gostam da noite, por isso aqui está a tabela honesta. Os dias são a parte fácil; a noite é aquilo para que se faz a mala."
   },
   {
    "key": "wmo-body.th[0]",
@@ -2783,7 +2783,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Month",
-   "t": null
+   "t": "Mês"
   },
   {
    "key": "wmo-body.th[1]",
@@ -2791,7 +2791,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Day",
-   "t": null
+   "t": "Dia"
   },
   {
    "key": "wmo-body.th[2]",
@@ -2799,7 +2799,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Night",
-   "t": null
+   "t": "Noite"
   },
   {
    "key": "wmo-body.th[3]",
@@ -2807,7 +2807,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "What it means",
-   "t": null
+   "t": "O que significa"
   },
   {
    "key": "wmo-body.td[0]",
@@ -2815,7 +2815,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "October",
-   "t": null
+   "t": "Outubro"
   },
   {
    "key": "wmo-body.td[1]",
@@ -2823,7 +2823,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "29°C",
-   "t": null
+   "t": "29°C"
   },
   {
    "key": "wmo-body.td[2]",
@@ -2831,7 +2831,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "around 16°C",
-   "t": null
+   "t": "cerca de 16°C"
   },
   {
    "key": "wmo-body.td[3]",
@@ -2839,7 +2839,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Warm and easy, one of the most popular months",
-   "t": null
+   "t": "Quente e fácil, um dos meses mais procurados"
   },
   {
    "key": "wmo-body.td[4]",
@@ -2847,7 +2847,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "November",
-   "t": null
+   "t": "Novembro"
   },
   {
    "key": "wmo-body.td[5]",
@@ -2855,7 +2855,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "25°C",
-   "t": null
+   "t": "25°C"
   },
   {
    "key": "wmo-body.td[6]",
@@ -2863,7 +2863,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "11-13°C",
-   "t": null
+   "t": "11-13°C"
   },
   {
    "key": "wmo-body.td[7]",
@@ -2871,7 +2871,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Perfect hiking weather, many people's favourite",
-   "t": null
+   "t": "Tempo perfeito para caminhar, o favorito de muitos"
   },
   {
    "key": "wmo-body.td[8]",
@@ -2879,7 +2879,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "December",
-   "t": null
+   "t": "Dezembro"
   },
   {
    "key": "wmo-body.td[9]",
@@ -2887,7 +2887,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "21°C",
-   "t": null
+   "t": "21°C"
   },
   {
    "key": "wmo-body.td[10]",
@@ -2895,7 +2895,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "7°C",
-   "t": null
+   "t": "7°C"
   },
   {
    "key": "wmo-body.td[11]",
@@ -2903,7 +2903,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Bring a warm jacket for the evening",
-   "t": null
+   "t": "Leve um casaco quente para a noite"
   },
   {
    "key": "wmo-body.td[12]",
@@ -2911,7 +2911,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "January",
-   "t": null
+   "t": "Janeiro"
   },
   {
    "key": "wmo-body.td[13]",
@@ -2919,7 +2919,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "19°C",
-   "t": null
+   "t": "19°C"
   },
   {
    "key": "wmo-body.td[14]",
@@ -2927,7 +2927,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "5-7°C, colder in a cold snap",
-   "t": null
+   "t": "5-7°C, mais frio numa vaga de frio"
   },
   {
    "key": "wmo-body.td[15]",
@@ -2935,7 +2935,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The coldest month; thick blankets and the fire do the rest",
-   "t": null
+   "t": "O mês mais frio; cobertores grossos e o fogo fazem o resto"
   },
   {
    "key": "wmo-body.td[16]",
@@ -2943,7 +2943,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "February",
-   "t": null
+   "t": "Fevereiro"
   },
   {
    "key": "wmo-body.td[17]",
@@ -2951,7 +2951,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "20°C",
-   "t": null
+   "t": "20°C"
   },
   {
    "key": "wmo-body.td[18]",
@@ -2959,7 +2959,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "5-7°C",
-   "t": null
+   "t": "5-7°C"
   },
   {
    "key": "wmo-body.td[19]",
@@ -2967,7 +2967,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Still properly cold after dark",
-   "t": null
+   "t": "Ainda bem frio depois de escurecer"
   },
   {
    "key": "wmo-body.td[20]",
@@ -2975,7 +2975,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "March",
-   "t": null
+   "t": "Março"
   },
   {
    "key": "wmo-body.td[21]",
@@ -2983,7 +2983,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "24°C",
-   "t": null
+   "t": "24°C"
   },
   {
    "key": "wmo-body.td[22]",
@@ -2991,7 +2991,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "10°C",
-   "t": null
+   "t": "10°C"
   },
   {
    "key": "wmo-body.td[23]",
@@ -2999,7 +2999,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Watch for the khamsin, a hot dusty wind in spring",
-   "t": null
+   "t": "Atenção ao khamsin, um vento quente e poeirento na primavera"
   },
   {
    "key": "wmo-body.td[24]",
@@ -3007,7 +3007,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "April",
-   "t": null
+   "t": "Abril"
   },
   {
    "key": "wmo-body.td[25]",
@@ -3015,7 +3015,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "31°C",
-   "t": null
+   "t": "31°C"
   },
   {
    "key": "wmo-body.td[26]",
@@ -3023,7 +3023,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "14°C",
-   "t": null
+   "t": "14°C"
   },
   {
    "key": "wmo-body.td[27]",
@@ -3031,7 +3031,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The last easy month before summer",
-   "t": null
+   "t": "O último mês fácil antes do verão"
   },
   {
    "key": "wmo-body.td[28]",
@@ -3039,7 +3039,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "May to September",
-   "t": null
+   "t": "Maio a setembro"
   },
   {
    "key": "wmo-body.td[29]",
@@ -3047,7 +3047,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "35-38°C",
-   "t": null
+   "t": "35-38°C"
   },
   {
    "key": "wmo-body.td[30]",
@@ -3055,7 +3055,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "warm",
-   "t": null
+   "t": "quente"
   },
   {
    "key": "wmo-body.td[31]",
@@ -3063,7 +3063,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Trips are possible on request, but the heat makes camping hard work",
-   "t": null
+   "t": "As viagens são possíveis a pedido, mas o calor torna o campismo trabalho duro"
   },
   {
    "key": "wmo-body.p[23]",
@@ -3071,7 +3071,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "A January night around 5°C in a sleeping bag feels very different from a European 5°C in a house, because the desert loses its heat fast after sunset. It is not dangerous, it is simply cold, and the warm layer you bring is the difference between a good night and a long one.",
-   "t": null
+   "t": "Uma noite de janeiro a cerca de 5°C num saco-cama sente-se muito diferente de 5°C europeus dentro de casa, porque o deserto perde o calor depressa depois do pôr do sol. Não é perigoso, é simplesmente frio, e a camada quente que leva é a diferença entre uma boa noite e uma noite longa."
   },
   {
    "key": "wmo-body.p[24]",
@@ -3079,7 +3079,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "These are the WMO normals for Bahariya station 62420. The camp sits in the open desert, a degree or two below the oasis station, so plan for the lower end.",
-   "t": null
+   "t": "Estes são os normais da OMM para a estação de Bahariya 62420. O acampamento fica em deserto aberto, um grau ou dois abaixo da estação do oásis, por isso conte com o valor mais baixo."
   },
   {
    "key": "wmo-body.h2[8]",
@@ -3087,7 +3087,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Weather, wind and the khamsin",
-   "t": null
+   "t": "Tempo, vento e o khamsin"
   },
   {
    "key": "wmo-body.p[25]",
@@ -3095,7 +3095,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Rain in this part of the Western Desert is rare, a few days a year at most. Wind matters more than rain. A breezy evening can make a mild night feel much colder, which is why camps are pitched in sheltered spots among the formations rather than in the open.",
-   "t": null
+   "t": "A chuva nesta parte do Deserto Ocidental é rara, no máximo alguns dias por ano. O vento importa mais do que a chuva. Uma noite com brisa pode fazer uma noite amena parecer muito mais fria, e é por isso que os acampamentos são montados em locais abrigados entre as formações e não ao relento."
   },
   {
    "key": "wmo-body.p[26]",
@@ -3103,7 +3103,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "In spring the khamsin can bring a day or two of hot, dusty wind. If the forecast looks bad for your date we tell you honestly and suggest moving it. That is the whole policy: no trip is worth a night of sand in your eyes.",
-   "t": null
+   "t": "Na primavera o khamsin pode trazer um ou dois dias de vento quente e poeirento. Se a previsão parecer má para a sua data, dizemo-lo com honestidade e sugerimos mudar. É essa a política toda: nenhuma viagem vale uma noite de areia nos olhos."
   },
   {
    "key": "wmo-body.p[27]",
@@ -3111,7 +3111,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "If you can choose freely, come between October and May. If you want the desert nearly to yourself and do not mind cold nights, come in December or January.",
-   "t": null
+   "t": "Se pode escolher livremente, venha entre outubro e maio. Se quer o deserto quase só para si e não se importa com noites frias, venha em dezembro ou janeiro."
   },
   {
    "key": "wmo-body.h2[9]",
@@ -3119,7 +3119,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "What each month is really like",
-   "t": null
+   "t": "Como é cada mês na realidade"
   },
   {
    "key": "wmo-body.p[28]",
@@ -3127,7 +3127,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "October is the month people book first, and for good reason: warm days around 30°C and nights around 16°C, which means one layer at night and no argument about it.",
-   "t": null
+   "t": "Outubro é o mês que as pessoas reservam primeiro, e por boa razão: dias quentes à volta de 30°C e noites à volta de 16°C, ou seja uma camada à noite e sem discussão."
   },
   {
    "key": "wmo-body.p[29]",
@@ -3135,7 +3135,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "November is the one guides pick for themselves. Days around 26°C, nights 11°C, and walking weather that makes the afternoon stops feel longer than they are.",
-   "t": null
+   "t": "Novembro é o que os guias escolhem para si. Dias à volta de 26°C, noites de 11°C, e um tempo de caminhar que faz as paragens da tarde parecerem mais longas do que são."
   },
   {
    "key": "wmo-body.p[30]",
@@ -3143,7 +3143,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "December brings days around 21°C and nights around 7°C, and the clearest skies of the year. This is the month for the stars and for a proper jacket.",
-   "t": null
+   "t": "Dezembro traz dias à volta de 21°C e noites à volta de 7°C, e o céu mais limpo do ano. É o mês das estrelas e de um casaco a sério."
   },
   {
    "key": "wmo-body.p[31]",
@@ -3151,7 +3151,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "January is the coldest: days 20°C, nights around 5°C and occasionally colder in a cold snap. The blankets are thick and the fire does the rest, but this is not the month to leave the warm layer at the hotel.",
-   "t": null
+   "t": "Janeiro é o mais frio: dias de 20°C, noites à volta de 5°C e por vezes mais frias numa vaga de frio. Os cobertores são grossos e o fogo faz o resto, mas não é o mês para deixar a camada quente no hotel."
   },
   {
    "key": "wmo-body.p[32]",
@@ -3159,7 +3159,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "February is still properly cold after dark, days 22°C, nights around 7°C, and it is quieter than December.",
-   "t": null
+   "t": "Fevereiro continua bem frio depois de escurecer, dias de 22°C, noites à volta de 7°C, e é mais calmo do que dezembro."
   },
   {
    "key": "wmo-body.p[33]",
@@ -3167,7 +3167,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "March warms up to 25°C by day and around 10°C at night, with the khamsin as the one thing to watch: a hot, dusty wind that can blow for a day or two in spring.",
-   "t": null
+   "t": "Março aquece até aos 25°C de dia e cerca de 10°C à noite, com o khamsin como a única coisa a vigiar: um vento quente e poeirento que pode soprar um ou dois dias na primavera."
   },
   {
    "key": "wmo-body.p[34]",
@@ -3175,7 +3175,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "April is the last easy month before summer, 31°C by day and around 14°C at night.",
-   "t": null
+   "t": "Abril é o último mês fácil antes do verão, 31°C de dia e cerca de 14°C à noite."
   },
   {
    "key": "wmo-body.a[0]",
@@ -3183,7 +3183,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "June to September",
-   "t": null
+   "t": "Junho a setembro"
   },
   {
    "key": "wmo-body.h2[10]",
@@ -3191,7 +3191,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "When to go",
-   "t": null
+   "t": "Quando ir"
   },
   {
    "key": "wmo-body.a[1]",
@@ -3199,7 +3199,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "the best time to visit the White Desert",
-   "t": null
+   "t": "a melhor altura para visitar o Deserto Branco"
   },
   {
    "key": "wmo-body.span[4]",
@@ -3207,7 +3207,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Safety, and what is arranged for you",
-   "t": null
+   "t": "Segurança, e o que está tratado por nós"
   },
   {
    "key": "wmo-body.span[5]",
@@ -3215,7 +3215,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "3 sections",
-   "t": null
+   "t": "3 secções"
   },
   {
    "key": "wmo-body.h2[11]",
@@ -3223,7 +3223,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Safety, and what is arranged for you",
-   "t": null
+   "t": "Segurança, e o que está tratado por nós"
   },
   {
    "key": "wmo-body.p[35]",
@@ -3231,7 +3231,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "You are driven by a guide who grew up in the oasis and knows the route, in a 4x4, on tracks that are not on a public map. The national park and camping permits are arranged for you as part of the trip, and the reserve has a checkpoint on the way in.",
-   "t": null
+   "t": "É conduzido por um guia que cresceu no oásis e conhece a rota, num 4x4, por trilhos que não estão num mapa público. As licenças do parque nacional e do acampamento são tratadas por nós como parte da viagem, e a reserva tem um posto de controlo à entrada."
   },
   {
    "key": "wmo-body.p[36]",
@@ -3239,7 +3239,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The honest version of the risk is this: the desert is remote, there is no phone signal at camp, and the main things that go wrong on trips like this are the small ones, a cold night, a sunburn, a twisted ankle on gravel. Bring the warm layer, the hat and closed shoes, tell us about any medical condition before you book, and the rest is the ordinary care of travelling with a guide who does this every week.",
-   "t": null
+   "t": "A versão honesta do risco é esta: o deserto é remoto, não há rede no acampamento, e o que costuma correr mal em viagens assim é pequeno: uma noite fria, queimadura de sol, um tornozelo torcido no cascalho. Leve a camada quente, o chapéu e sapatos fechados, diga-nos de qualquer condição médica antes de reservar, e o resto é o cuidado normal de viajar com um guia que faz isto todas as semanas."
   },
   {
    "key": "wmo-body.h2[12]",
@@ -3247,7 +3247,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "When things go wrong",
-   "t": null
+   "t": "Quando algo corre mal"
   },
   {
    "key": "wmo-body.p[37]",
@@ -3255,7 +3255,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Most trips run exactly as described. Occasionally something does not, and it is worth saying what happens then.",
-   "t": null
+   "t": "A maioria das viagens corre exatamente como descrito. Às vezes não, e vale a pena dizer o que acontece então."
   },
   {
    "key": "wmo-body.p[38]",
@@ -3263,7 +3263,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "If the weather turns, we tell you before you leave rather than after, and we move the date if the forecast makes the night unpleasant. If a vehicle breaks down, the guide fixes it or calls the second car from the oasis; this is a family business with more than one 4x4, not a single rented vehicle. If you are unwell at camp, the car is there and Bahariya is the nearest town with a doctor; that is the honest limit of how remote this is, and it is why we ask about medical conditions before you book.",
-   "t": null
+   "t": "Se o tempo virar, dizemo-lo antes de sair e não depois, e mudamos a data se a previsão tornar a noite desagradável. Se um veículo avariar, o guia arranja-o ou chama o segundo carro ao oásis; isto é um negócio de família com mais do que um 4x4, não um único carro alugado. Se não se sentir bem no acampamento, o carro está lá e Bahariya é a povoação mais próxima com médico; esse é o limite honesto de quão remoto isto é, e é por isso que perguntamos por condições médicas antes de reservar."
   },
   {
    "key": "wmo-body.p[39]",
@@ -3271,7 +3271,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "And if you are simply too cold, tell your guide. There are more blankets at the camp than there are guests.",
-   "t": null
+   "t": "E se estiver simplesmente com frio, diga ao seu guia. Há mais cobertores no acampamento do que hóspedes."
   },
   {
    "key": "wmo-body.h2[13]",
@@ -3279,7 +3279,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "What this page cannot tell you",
-   "t": null
+   "t": "O que esta página não lhe pode dizer"
   },
   {
    "key": "wmo-body.p[40]",
@@ -3287,7 +3287,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "A page can give you the times, the temperatures and the rules. It cannot tell you what your particular night will feel like, because that depends on the moon, the wind and the people in the camp with you.",
-   "t": null
+   "t": "Uma página pode dar-lhe os horários, as temperaturas e as regras. Não lhe pode dizer como será a sua noite, porque isso depende da lua, do vento e das pessoas que estiverem consigo no acampamento."
   },
   {
    "key": "wmo-body.p[41]",
@@ -3295,7 +3295,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "So the last thing worth saying is the plain one: if something in this description makes you hesitate, say it in the chat before you book. The team answers within ten minutes, twenty-four hours a day, and the honest answer to a bad fit is worth more to everyone than a booking.",
-   "t": null
+   "t": "Por isso a última coisa que vale a pena dizer é a mais simples: se algo nesta descrição o faz hesitar, diga-o no chat antes de reservar. A equipa responde em dez minutos, vinte e quatro horas por dia, e uma resposta honesta de que não serve vale mais para todos do que uma reserva."
   },
   {
    "key": "wmo-body.span[6]",
@@ -3303,7 +3303,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Money, booking and dates",
-   "t": null
+   "t": "Dinheiro, reserva e datas"
   },
   {
    "key": "wmo-body.span[7]",
@@ -3311,7 +3311,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "1 sections",
-   "t": null
+   "t": "1 secção"
   },
   {
    "key": "wmo-body.h2[14]",
@@ -3319,7 +3319,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Booking, payment and cancellation, in full",
-   "t": null
+   "t": "Reserva, pagamento e cancelamento, por inteiro"
   },
   {
    "key": "wmo-body.p[42]",
@@ -3327,7 +3327,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "You message us on WhatsApp with your date and group size, and we reply with the exact price and everything you need. You talk directly to the team that runs the trip: no middlemen, no account, no card.",
-   "t": null
+   "t": "Escreve-nos no WhatsApp com a data e o tamanho do grupo, e respondemos com o preço exato e tudo o que precisa. Fala diretamente com a equipa que faz a viagem: sem intermediários, sem conta, sem cartão."
   },
   {
    "key": "wmo-body.p[43]",
@@ -3335,7 +3335,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Everything is agreed in writing on WhatsApp before the trip, so the date, the pickup address and the price are all in one place before you travel. There are shared departures every Thursday; private trips on any date you choose.",
-   "t": null
+   "t": "Tudo é combinado por escrito no WhatsApp antes da viagem, para que a data, o endereço de recolha e o preço estejam num só lugar antes de viajar. Há partidas partilhadas todas as quintas-feiras; viagens privadas em qualquer data que escolher."
   },
   {
    "key": "wmo-body.p[44]",
@@ -3343,7 +3343,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Nothing is paid in advance. No deposit, no card, no payment link: nothing is paid before the trip, you pay after. You pay after the trip ends. You can cancel any time before your date, for any reason, and owe nothing. You can change your date any time, free, subject to availability. If we cancel for any reason, you owe nothing.",
-   "t": null
+   "t": "Nada é pago adiantado. Sem sinal, sem cartão, sem link de pagamento: nada é pago antes da viagem, paga depois. Paga depois de a viagem terminar. Pode cancelar a qualquer momento antes da sua data, por qualquer razão, e não deve nada. Pode mudar a data a qualquer momento, grátis, sujeito a disponibilidade. Se cancelarmos por qualquer razão, não deve nada."
   },
   {
    "key": "wmo-body.p[45]",
@@ -3351,7 +3351,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "If you cannot come, tell us as early as you can, so the guide is not waiting at your hotel.",
-   "t": null
+   "t": "Se não puder vir, diga-nos o mais cedo possível, para o guia não estar à espera no seu hotel."
   },
   {
    "key": "wmo-body.span[8]",
@@ -3359,7 +3359,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The people, and the questions people ask",
-   "t": null
+   "t": "As pessoas, e as perguntas que as pessoas fazem"
   },
   {
    "key": "wmo-body.span[9]",
@@ -3367,7 +3367,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "1 sections",
-   "t": null
+   "t": "1 secção"
   },
   {
    "key": "wmo-body.h2[15]",
@@ -3375,7 +3375,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The people who run this trip",
-   "t": null
+   "t": "As pessoas que fazem esta viagem"
   },
   {
    "key": "wmo-body.p[46]",
@@ -3383,7 +3383,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "This is a Bedouin family business from Bahariya Oasis, not a booking platform with a call centre. The guides grew up in the oasis, they drive the same tracks every week, and the person who answers your WhatsApp message is part of the team that runs the trip.",
-   "t": null
+   "t": "É um negócio de família beduíno do oásis de Bahariya, não uma plataforma de reservas com call center. Os guias cresceram no oásis, conduzem os mesmos trilhos todas as semanas, e quem responde à sua mensagem de WhatsApp faz parte da equipa que faz a viagem."
   },
   {
    "key": "wmo-body.p[47]",
@@ -3391,7 +3391,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "That has two consequences worth knowing. The first is that you talk to the people who will actually be in the car with you, which is why the price and the date are agreed in writing in a chat rather than through a form. The second is that the trip is small: one car, one guide, one camp, groups of one to ten people.",
-   "t": null
+   "t": "Isso tem duas consequências que vale a pena saber. A primeira é que fala com as pessoas que vão estar realmente no carro consigo, e é por isso que o preço e a data são combinados por escrito num chat e não através de um formulário. A segunda é que a viagem é pequena: um carro, um guia, um acampamento, grupos de uma a dez pessoas."
   },
   {
    "key": "wmo-body.p[48]",
@@ -3399,7 +3399,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "It also means the answer to \"what is it like at the moment\" is a real answer, because they were there last week.",
-   "t": null
+   "t": "Também significa que a resposta a como está agora é uma resposta real, porque eles lá estiveram na semana passada."
   },
   {
    "key": "wmo-body.h2[16]",
@@ -3407,7 +3407,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Where this trip fits in a longer Egypt trip",
-   "t": null
+   "t": "Onde esta viagem encaixa numa viagem mais longa pelo Egito"
   },
   {
    "key": "wmo-body.p[49]",
@@ -3415,7 +3415,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The White Desert is not on the way to anywhere else in Egypt, which is exactly why it feels different from the rest of the trip.",
-   "t": null
+   "t": "O Deserto Branco não fica a caminho de mais nada no Egito, e é exatamente por isso que se sente diferente do resto da viagem."
   },
   {
    "key": "wmo-body.a[2]",
@@ -3423,7 +3423,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "the natural two-day break",
-   "t": null
+   "t": "a pausa natural de dois dias"
   },
   {
    "key": "wmo-body.p[50]",
@@ -3431,7 +3431,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The pattern most guests settle on is Cairo first, the desert second, then the Nile. The desert resets you in the middle, and the temples afterwards do not feel like more of the same.",
-   "t": null
+   "t": "O padrão com que a maioria dos hóspedes fica é primeiro o Cairo, depois o deserto, depois o Nilo. O deserto repõe-no a meio, e os templos depois não sabem a mais do mesmo."
   },
   {
    "key": "wmo-body.h3[0]",
@@ -3439,7 +3439,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Can children come on the trip?",
-   "t": null
+   "t": "As crianças podem vir?"
   },
   {
    "key": "wmo-body.p[51]",
@@ -3447,7 +3447,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Yes. The camp is a good place for children: there is space to run, a fire to sit around and nothing to break. The drive is long, about four hours with a stop, so bring something to do in the car, and the winter nights drop to 7°C in December and 5°C in January, colder in a cold snap, so warm layers for them matter more than for you.",
-   "t": null
+   "t": "Sim. O acampamento é um bom lugar para crianças: há espaço para correr, um fogo à volta do qual se sentar e nada que se possa partir. A viagem é longa, cerca de quatro horas com uma paragem, por isso leve algo para fazer no carro, e as noites de inverno descem aos 7°C em dezembro e aos 5°C em janeiro, mais frias numa vaga de frio, por isso camadas quentes para eles contam mais do que para si."
   },
   {
    "key": "wmo-body.h3[1]",
@@ -3455,7 +3455,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Can I catch an evening flight after the trip?",
-   "t": null
+   "t": "Consigo apanhar um voo à noite depois da viagem?"
   },
   {
    "key": "wmo-body.p[52]",
@@ -3463,7 +3463,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "We are back at your Cairo address around 17:00-18:00 on day 2, which is in time for an evening flight home or a night train south. Send us the flight time before you book and we will confirm it fits.",
-   "t": null
+   "t": "Estamos de volta ao seu endereço no Cairo por volta das 17:00-18:00 no dia 2, o que dá tempo para um voo à noite para casa ou um comboio noturno para sul. Envie-nos a hora do voo antes de reservar e confirmamos se encaixa."
   },
   {
    "key": "wrap.div[8]",
@@ -3471,7 +3471,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "All four programs",
-   "t": null
+   "t": "Os quatro programas"
   },
   {
    "key": "eyebrow.h2[8]",
@@ -3479,7 +3479,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Two days or three: what the extra night changes",
-   "t": null
+   "t": "Dois dias ou três: o que a noite extra muda"
   },
   {
    "key": "eyebrow.p[22]",
@@ -3487,7 +3487,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The two-day trip is the one most guests take, and the honest reason is that it already contains the whole desert: the Black Desert, the cold spring, Crystal Mountain, Agabat Valley, the chalk at sunset, the camp, the stars and the sunrise. What a third day adds is not more desert. It adds a second night and a slower way back.",
-   "t": null
+   "t": "A viagem de dois dias é a que a maioria dos hóspedes faz, e a razão honesta é que já contém o deserto todo: o Deserto Negro, a nascente fria, o Monte de Cristal, o vale de Agabat, o giz ao pôr do sol, o acampamento, as estrelas e o nascer do sol. Um terceiro dia não acrescenta mais deserto. Acrescenta uma segunda noite e um regresso mais lento."
   },
   {
    "key": "two-or-three.th[0]",
@@ -3495,7 +3495,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "2 Days / One Night Camping",
-   "t": null
+   "t": "2 dias / 1 noite de acampamento"
   },
   {
    "key": "two-or-three.th[1]",
@@ -3503,7 +3503,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "3 days / 2 nights",
-   "t": null
+   "t": "3 dias / 2 noites"
   },
   {
    "key": "two-or-three.td[0]",
@@ -3511,7 +3511,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "Nights in the desert",
-   "t": null
+   "t": "Noites no deserto"
   },
   {
    "key": "two-or-three.td[1]",
@@ -3519,7 +3519,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "One, at the camp among the chalk",
-   "t": null
+   "t": "Uma, no acampamento entre o giz"
   },
   {
    "key": "two-or-three.td[2]",
@@ -3527,7 +3527,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "Two, the second one at camp or in Bahariya",
-   "t": null
+   "t": "Duas, a segunda no acampamento ou em Bahariya"
   },
   {
    "key": "two-or-three.td[3]",
@@ -3535,7 +3535,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "What you add",
-   "t": null
+   "t": "O que acrescenta"
   },
   {
    "key": "two-or-three.td[4]",
@@ -3543,7 +3543,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "The whole first day and the sunrise",
-   "t": null
+   "t": "O primeiro dia inteiro e o nascer do sol"
   },
   {
    "key": "two-or-three.td[5]",
@@ -3551,7 +3551,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "A full day in Bahariya Oasis, or the Gara Cave on the way back",
-   "t": null
+   "t": "Um dia inteiro no oásis de Bahariya, ou a Caverna de Gara no regresso"
   },
   {
    "key": "two-or-three.td[6]",
@@ -3559,7 +3559,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "Price",
-   "t": null
+   "t": "Preço"
   },
   {
    "key": "two-or-three.td[7]",
@@ -3567,7 +3567,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "Confirmed on WhatsApp",
-   "t": null
+   "t": "Confirmado no WhatsApp"
   },
   {
    "key": "two-or-three.td[8]",
@@ -3575,7 +3575,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "Depends on your date and the size of your group, quoted on WhatsApp",
-   "t": null
+   "t": "Depende da data e do tamanho do grupo, indicado no WhatsApp"
   },
   {
    "key": "two-or-three.td[9]",
@@ -3583,7 +3583,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "Who it suits",
-   "t": null
+   "t": "Para quem"
   },
   {
    "key": "two-or-three.td[10]",
@@ -3591,7 +3591,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "Anyone with two days, and anyone who wants the desert without a longer trip",
-   "t": null
+   "t": "Para quem tem dois dias, e para quem quer o deserto sem uma viagem mais longa"
   },
   {
    "key": "two-or-three.td[11]",
@@ -3599,7 +3599,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "Guests who want the oasis as well as the desert, or a slower second day",
-   "t": null
+   "t": "Para hóspedes que querem o oásis além do deserto, ou um segundo dia mais calmo"
   },
   {
    "key": "two-or-three.a[0]",
@@ -3607,7 +3607,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "White Desert Explorer",
-   "t": null
+   "t": "Explorador do Deserto Branco"
   },
   {
    "key": "two-or-three.a[1]",
@@ -3615,7 +3615,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "White Desert and Bahariya",
-   "t": null
+   "t": "Deserto Branco e Bahariya"
   },
   {
    "key": "two-or-three.h2[0]",
@@ -3623,7 +3623,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "Private trip or shared departure",
-   "t": null
+   "t": "Viagem privada ou partida partilhada"
   },
   {
    "key": "two-or-three.p[0]",
@@ -3631,7 +3631,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "Both run the same road, stop at the same places and sleep at the same camp. The difference is who else is in the car, and how much of the morning is arranged around you.",
-   "t": null
+   "t": "Ambas fazem a mesma estrada, param nos mesmos lugares e dormem no mesmo acampamento. A diferença é quem mais vai no carro, e quanto da manhã é organizado à sua volta."
   },
   {
    "key": "private-shared.th[0]",
@@ -3639,7 +3639,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "Private trip",
-   "t": null
+   "t": "Viagem privada"
   },
   {
    "key": "private-shared.th[1]",
@@ -3647,7 +3647,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "Shared departure",
-   "t": null
+   "t": "Partida partilhada"
   },
   {
    "key": "private-shared.td[0]",
@@ -3655,7 +3655,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "Who is in the car",
-   "t": null
+   "t": "Quem vai no carro"
   },
   {
    "key": "private-shared.td[1]",
@@ -3663,7 +3663,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "Your group only",
-   "t": null
+   "t": "Só o seu grupo"
   },
   {
    "key": "private-shared.td[2]",
@@ -3671,7 +3671,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "Your group and other guests, up to 10 in total",
-   "t": null
+   "t": "O seu grupo e outros hóspedes, até 10 no total"
   },
   {
    "key": "private-shared.td[3]",
@@ -3679,7 +3679,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "The date",
-   "t": null
+   "t": "A data"
   },
   {
    "key": "private-shared.td[4]",
@@ -3687,7 +3687,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "Yours to choose",
-   "t": null
+   "t": "Escolhe-a você"
   },
   {
    "key": "private-shared.td[5]",
@@ -3695,7 +3695,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "Every Thursday, or another date arranged on WhatsApp",
-   "t": null
+   "t": "Todas as quintas-feiras, ou outra data combinada no WhatsApp"
   },
   {
    "key": "private-shared.td[6]",
@@ -3703,7 +3703,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "The morning",
-   "t": null
+   "t": "A manhã"
   },
   {
    "key": "private-shared.td[7]",
@@ -3711,7 +3711,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "The pickup time is arranged around your address",
-   "t": null
+   "t": "A hora de recolha é organizada à volta do seu endereço"
   },
   {
    "key": "private-shared.td[8]",
@@ -3719,7 +3719,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "The pickup time depends on the other pickups that morning",
-   "t": null
+   "t": "A hora de recolha depende das outras recolhas dessa manhã"
   },
   {
    "key": "private-shared.p[0]",
@@ -3727,7 +3727,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "A private trip is the one to take if you want the pickup time to fit your flight, if you are travelling with children, or if you would rather not share the day with strangers. A shared departure is the cheaper-feeling way to do the same trip, and it is the one to take if your dates are flexible: the date is arranged on WhatsApp once enough guests are going the same way.",
-   "t": null
+   "t": "Uma viagem privada é a certa se quer que a hora de recolha se ajuste ao seu voo, se viaja com crianças, ou se prefere não partilhar o dia com estranhos. Uma partida partilhada é a forma mais económica de fazer a mesma viagem, e a certa se as suas datas são flexíveis: a data é combinada no WhatsApp quando há hóspedes suficientes no mesmo sentido."
   },
   {
    "key": "private-shared.h2[0]",
@@ -3735,7 +3735,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "Other ways to do this trip.",
-   "t": null
+   "t": "Outras formas de fazer esta viagem."
   },
   {
    "key": "private-shared.a[0]",
@@ -3743,7 +3743,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "three-day White Desert and Bahariya programme",
-   "t": null
+   "t": "programa de três dias Deserto Branco e Bahariya"
   },
   {
    "key": "private-shared.b[0]",
@@ -3751,7 +3751,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "01 · White Desert Safari",
-   "t": null
+   "t": "01 · Safari no Deserto Branco"
   },
   {
    "key": "private-shared.span[0]",
@@ -3759,7 +3759,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "you are here",
-   "t": null
+   "t": "está aqui"
   },
   {
    "key": "private-shared.a[1]",
@@ -3767,7 +3767,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "02 · White Desert Explorer",
-   "t": null
+   "t": "02 · Explorador do Deserto Branco"
   },
   {
    "key": "private-shared.a[2]",
@@ -3775,7 +3775,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "03 · White Desert & Bahariya Adventure",
-   "t": null
+   "t": "03 · Aventura Deserto Branco e Bahariya"
   },
   {
    "key": "private-shared.a[3]",
@@ -3783,7 +3783,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "04 · White Desert, Bahariya & Gara Cave",
-   "t": null
+   "t": "04 · Deserto Branco, Bahariya e Caverna de Gara"
   },
   {
    "key": "private-shared.a[4]",
@@ -3791,7 +3791,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "Both deserts in two days",
-   "t": null
+   "t": "Os dois desertos em dois dias"
   },
   {
    "key": "private-shared.a[5]",
@@ -3799,7 +3799,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "Bahariya Oasis tour",
-   "t": null
+   "t": "Visita ao oásis de Bahariya"
   },
   {
    "key": "private-shared.a[6]",
@@ -3807,7 +3807,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "White Desert Egypt tour",
-   "t": null
+   "t": "Viagem ao Deserto Branco no Egito"
   },
   {
    "key": "wrap.p[3]",
@@ -3855,7 +3855,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Reviews",
-   "t": null
+   "t": "Avaliações"
   },
   {
    "key": "eyebrow.h2[9]",
@@ -3863,7 +3863,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What travelers say.",
-   "t": null
+   "t": "O que dizem os viajantes."
   },
   {
    "key": "score.div[0]",
@@ -3871,7 +3871,7 @@
    "section": "score",
    "kind": "text",
    "en": "★★★★★",
-   "t": null
+   "t": "★★★★★"
   },
   {
    "key": "stars.b[0]",
@@ -3879,7 +3879,7 @@
    "section": "stars",
    "kind": "text",
    "en": "5.0 out of 5 from 15 reviews on TripAdvisor.",
-   "t": null
+   "t": "5,0 de 5 em 15 avaliações no TripAdvisor."
   },
   {
    "key": "stars.b[1]",
@@ -3887,7 +3887,7 @@
    "section": "stars",
    "kind": "text",
    "en": "Explore White Desert Bawiti",
-   "t": null
+   "t": "Explore White Desert Bawiti"
   },
   {
    "key": "stars.a[0]",
@@ -3895,7 +3895,7 @@
    "section": "stars",
    "kind": "text",
    "en": "Read the reviews on TripAdvisor →",
-   "t": null
+   "t": "Ler as avaliações no TripAdvisor →"
   },
   {
    "key": "stars.div[0]",
@@ -3903,7 +3903,7 @@
    "section": "stars",
    "kind": "text",
    "en": "★★★★★",
-   "t": null
+   "t": "★★★★★"
   },
   {
    "key": "stars.p[0]",
@@ -3911,7 +3911,7 @@
    "section": "stars",
    "kind": "text",
    "en": "\"Dinner was incredible: wood-fired meat, soup, vegetables and rice. … We were also lucky enough to see shooting stars!\"",
-   "t": null
+   "t": "\"Dinner was incredible: wood-fired meat, soup, vegetables and rice. … We were also lucky enough to see shooting stars!\""
   },
   {
    "key": "stars.b[2]",
@@ -3919,7 +3919,7 @@
    "section": "stars",
    "kind": "text",
    "en": "Anaëlle O",
-   "t": null
+   "t": "Anaëlle O"
   },
   {
    "key": "stars.div[1]",
@@ -3927,7 +3927,7 @@
    "section": "stars",
    "kind": "text",
    "en": "★★★★★",
-   "t": null
+   "t": "★★★★★"
   },
   {
    "key": "stars.p[1]",
@@ -3935,7 +3935,7 @@
    "section": "stars",
    "kind": "text",
    "en": "\"A beautiful, peaceful, moonlit night in the White Desert, with tea by the fire. Karim was a great guide, and I really appreciated the relaxed pace of the experience. Highly recommended!\"",
-   "t": null
+   "t": "\"A beautiful, peaceful, moonlit night in the White Desert, with tea by the fire. Karim was a great guide, and I really appreciated the relaxed pace of the experience. Highly recommended!\""
   },
   {
    "key": "stars.b[3]",
@@ -3943,7 +3943,7 @@
    "section": "stars",
    "kind": "text",
    "en": "Flo K",
-   "t": null
+   "t": "Flo K"
   },
   {
    "key": "stars.div[2]",
@@ -3951,7 +3951,7 @@
    "section": "stars",
    "kind": "text",
    "en": "★★★★★",
-   "t": null
+   "t": "★★★★★"
   },
   {
    "key": "stars.p[2]",
@@ -3959,7 +3959,7 @@
    "section": "stars",
    "kind": "text",
    "en": "\"It was a perfect experience in every way, and the team was very respectful and polite. A hospitable and fun team.\"",
-   "t": null
+   "t": "\"It was a perfect experience in every way, and the team was very respectful and polite. A hospitable and fun team.\""
   },
   {
    "key": "stars.b[4]",
@@ -3967,7 +3967,7 @@
    "section": "stars",
    "kind": "text",
    "en": "Mehmetcan K",
-   "t": null
+   "t": "Mehmetcan K"
   },
   {
    "key": "stars.a[1]",
@@ -3975,7 +3975,7 @@
    "section": "stars",
    "kind": "text",
    "en": "what a White Desert overnight from Cairo really costs",
-   "t": null
+   "t": "quanto custa realmente uma noite no Deserto Branco a partir do Cairo"
   },
   {
    "key": "wrap.div[10]",
@@ -3983,7 +3983,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "FAQ",
-   "t": null
+   "t": "FAQ"
   },
   {
    "key": "eyebrow.h2[10]",
@@ -3991,7 +3991,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Questions, answered.",
-   "t": null
+   "t": "Perguntas, respondidas."
   },
   {
    "key": "eyebrow.summary[0]",
@@ -3999,7 +3999,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "How do I book and pay?",
-   "t": null
+   "t": "Como reservo e como pago?"
   },
   {
    "key": "eyebrow.a[25]",
@@ -4007,7 +4007,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "what is included and what is not",
-   "t": null
+   "t": "o que está incluído e o que não está"
   },
   {
    "key": "eyebrow.a[26]",
@@ -4015,7 +4015,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "booking, payment and cancellation policy",
-   "t": null
+   "t": "política de reserva, pagamento e cancelamento"
   },
   {
    "key": "eyebrow.summary[1]",
@@ -4023,7 +4023,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "When does the trip start and end?",
-   "t": null
+   "t": "Quando começa e termina a viagem?"
   },
   {
    "key": "eyebrow.a[27]",
@@ -4031,7 +4031,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "how pickup in Cairo works",
-   "t": null
+   "t": "como funciona a recolha no Cairo"
   },
   {
    "key": "eyebrow.a[28]",
@@ -4039,7 +4039,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "whether the desert fits your stop",
-   "t": null
+   "t": "se o deserto encaixa na sua paragem"
   },
   {
    "key": "eyebrow.summary[2]",
@@ -4047,7 +4047,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Is the trip suitable for solo travelers and women?",
-   "t": null
+   "t": "A viagem é adequada a quem viaja sozinho e a mulheres?"
   },
   {
    "key": "eyebrow.p[23]",
@@ -4055,7 +4055,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Yes. Trips run in small groups of 1 to 10 people, and many of our guests are women traveling solo from Europe. You are part of a friendly group the whole way.",
-   "t": null
+   "t": "Sim. As viagens fazem-se em grupos pequenos de 1 a 10 pessoas, e muitos dos nossos hóspedes são mulheres que viajam sozinhas da Europa. Faz parte de um grupo simpático todo o caminho."
   },
   {
    "key": "eyebrow.summary[3]",
@@ -4063,7 +4063,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What should I bring?",
-   "t": null
+   "t": "O que devo levar?"
   },
   {
    "key": "eyebrow.p[24]",
@@ -4071,7 +4071,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Warm layers for the desert night, sunscreen, sunglasses and a camera. We handle the driving, the camp and the cooking.",
-   "t": null
+   "t": "Camadas quentes para a noite do deserto, protetor solar, óculos de sol e uma máquina fotográfica. A condução, o acampamento e a cozinha são connosco."
   },
   {
    "key": "eyebrow.summary[4]",
@@ -4079,7 +4079,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Which languages do you speak?",
-   "t": null
+   "t": "Que línguas falam?"
   },
   {
    "key": "eyebrow.p[25]",
@@ -4087,7 +4087,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The guides on the trip speak Arabic and English. Our team also answers messages in French, Italian, German, Korean and Spanish.",
-   "t": null
+   "t": "Os guias da viagem falam árabe e inglês. A nossa equipa também responde em francês, italiano, alemão, coreano e espanhol."
   },
   {
    "key": "eyebrow.summary[5]",
@@ -4095,7 +4095,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Can we bring alcohol?",
-   "t": null
+   "t": "Podemos trazer álcool?"
   },
   {
    "key": "eyebrow.p[26]",
@@ -4103,7 +4103,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Ask us when you book; the answer depends on the group and the camp, and we would rather tell you honestly in the chat than have you guess.",
-   "t": null
+   "t": "Pergunte-nos na reserva; a resposta depende do grupo e do acampamento, e preferimos dizê-lo com honestidade no chat a deixá-lo adivinhar."
   },
   {
    "key": "eyebrow.summary[6]",
@@ -4111,7 +4111,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What if the night is cloudy?",
-   "t": null
+   "t": "E se a noite for nublada?"
   },
   {
    "key": "eyebrow.p[27]",
@@ -4119,7 +4119,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Then it is cloudy. The trip does not depend on the stars, and a cloudy night in the desert is still a night in the desert.",
-   "t": null
+   "t": "Então é nublada. A viagem não depende das estrelas, e uma noite nublada no deserto é ainda uma noite no deserto."
   },
   {
    "key": "eyebrow.summary[7]",
@@ -4127,7 +4127,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Where do I leave my luggage?",
-   "t": null
+   "t": "Onde deixo a bagagem?"
   },
   {
    "key": "eyebrow.p[28]",
@@ -4135,7 +4135,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "At your hotel in Cairo. Bring a small bag for the night; there is no room for a suitcase in the 4x4 with four people in it.",
-   "t": null
+   "t": "No seu hotel no Cairo. Leve um saco pequeno para a noite; não há espaço para uma mala num 4x4 com quatro pessoas."
   },
   {
    "key": "eyebrow.summary[8]",
@@ -4143,7 +4143,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What if someone gets ill at camp?",
-   "t": null
+   "t": "E se alguém ficar doente no acampamento?"
   },
   {
    "key": "eyebrow.p[29]",
@@ -4151,7 +4151,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Tell your guide. Blankets are at the camp and the car is there; the honest limit is that a doctor is in Bahariya or Cairo, not in the desert, which is why we ask about medical conditions before you book.",
-   "t": null
+   "t": "Diga ao seu guia. Os cobertores estão no acampamento e o carro está lá; o limite honesto é que um médico está em Bahariya ou no Cairo, não no deserto, e é por isso que perguntamos por condições médicas antes de reservar."
   },
   {
    "key": "eyebrow.a[29]",
@@ -4159,7 +4159,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Download the 2-day trip as a PDF",
-   "t": null
+   "t": "Descarregar a viagem de 2 dias em PDF"
   },
   {
    "key": "wrap.h2[1]",
@@ -4191,7 +4191,7 @@
    "section": "ewd-proof",
    "kind": "text",
    "en": "Why travelers trust us:",
-   "t": null
+   "t": "Porque é que os viajantes confiam em nós:"
   },
   {
    "key": "ewd-proof.a[0]",
@@ -4199,7 +4199,7 @@
    "section": "ewd-proof",
    "kind": "text",
    "en": "read them",
-   "t": null
+   "t": "leia-as"
   },
   {
    "key": "wrap.a[2]",
@@ -4215,7 +4215,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Find us",
-   "t": null
+   "t": "Encontre-nos"
   },
   {
    "key": "eyebrow.h2[11]",
@@ -4223,7 +4223,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Where else to find us",
-   "t": null
+   "t": "Onde mais nos encontra"
   },
   {
    "key": "eyebrow.p[30]",
@@ -4231,7 +4231,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Our accounts on the platforms you already use, and the listings you can check before you book.",
-   "t": null
+   "t": "As nossas contas nas plataformas que já usa, e as listagens que pode verificar antes de reservar."
   },
   {
    "key": "wrap.h2[2]",
@@ -4263,7 +4263,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The White Desert, the place",
-   "t": null
+   "t": "O Deserto Branco, o lugar"
   },
   {
    "key": "wrap.a[4]",
@@ -4271,7 +4271,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Is the White Desert worth it?",
-   "t": null
+   "t": "Vale a pena o Deserto Branco?"
   },
   {
    "key": "wrap.a[5]",
@@ -4279,7 +4279,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Overnight camping in the White Desert from Cairo",
-   "t": null
+   "t": "Acampar uma noite no Deserto Branco a partir do Cairo"
   },
   {
    "key": "wrap.a[6]",
@@ -4287,7 +4287,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The best time to visit the White Desert",
-   "t": null
+   "t": "A melhor altura para visitar o Deserto Branco"
   },
   {
    "key": "wrap.a[7]",
@@ -4295,7 +4295,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "What to pack for a night in the White Desert",
-   "t": null
+   "t": "O que levar para uma noite no Deserto Branco"
   },
   {
    "key": "wrap.a[8]",
@@ -4303,7 +4303,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The Black Desert, Egypt",
-   "t": null
+   "t": "O Deserto Negro, Egito"
   },
   {
    "key": "wrap.a[9]",
@@ -4311,7 +4311,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "White Desert tour price",
-   "t": null
+   "t": "Preço da viagem ao Deserto Branco"
   },
   {
    "key": "wrap.a[10]",
@@ -4319,7 +4319,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Bahariya White Desert tour",
-   "t": null
+   "t": "Viagem Bahariya e Deserto Branco"
   },
   {
    "key": "wrap.a[11]",
@@ -4327,7 +4327,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Three-day White Desert safari with Gara Cave",
-   "t": null
+   "t": "Safari de três dias no Deserto Branco com a Caverna de Gara"
   },
   {
    "key": "wrap.a[12]",
@@ -4335,7 +4335,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Pickup in Cairo",
-   "t": null
+   "t": "Recolha no Cairo"
   },
   {
    "key": "wrap.a[13]",
@@ -4343,7 +4343,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Stargazing in the White Desert",
-   "t": null
+   "t": "Observação de estrelas no Deserto Branco"
   },
   {
    "key": "wrap.a[14]",
@@ -4351,7 +4351,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "White Desert photography tour",
-   "t": null
+   "t": "Viagem fotográfica no Deserto Branco"
   },
   {
    "key": "wrap.a[15]",
@@ -4359,7 +4359,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "White Desert travel guides",
-   "t": null
+   "t": "Guias de viagem do Deserto Branco"
   },
   {
    "key": "wrap.a[16]",
@@ -4367,7 +4367,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Reviews from real trips",
-   "t": null
+   "t": "Avaliações de viagens reais"
   },
   {
    "key": "wrap.a[17]",
@@ -4375,7 +4375,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "All White Desert questions",
-   "t": null
+   "t": "Todas as perguntas sobre o Deserto Branco"
   },
   {
    "key": "wrap.a[18]",
@@ -4383,7 +4383,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "New Year in the White Desert",
-   "t": null
+   "t": "Passagem de ano no Deserto Branco"
   },
   {
    "key": "wrap.a[19]",
@@ -4391,7 +4391,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Valentine's in the White Desert",
-   "t": null
+   "t": "Dia dos Namorados no Deserto Branco"
   },
   {
    "key": "wrap.a[20]",
@@ -4399,7 +4399,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Orthodox Christmas in the White Desert",
-   "t": null
+   "t": "Natal ortodoxo no Deserto Branco"
   },
   {
    "key": "wrap.b[0]",
@@ -4647,7 +4647,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "All pages",
-   "t": null
+   "t": "Todas as páginas"
   },
   {
    "key": "sticky.a[0]",
