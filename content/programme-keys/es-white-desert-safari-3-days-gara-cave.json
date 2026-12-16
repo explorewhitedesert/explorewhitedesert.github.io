@@ -63,7 +63,7 @@
    "section": "head",
    "kind": "text",
    "en": "Guests below the dark peaks of the Black Desert",
-   "t": null
+   "t": "Huéspedes bajo los picos oscuros del Desierto Negro"
   },
   {
    "key": "es.img[0].alt",
@@ -71,7 +71,7 @@
    "section": "es",
    "kind": "alt",
    "en": "A guest standing with arms out in the middle of the Gara Cave chamber, the lit ceiling above him",
-   "t": null
+   "t": "Un huésped de pie con los brazos abiertos en medio de la sala de la cueva de Gara, con el techo iluminado sobre él"
   },
   {
    "key": "es.img[1].alt",
@@ -79,7 +79,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The lit stalactite ceiling of the Gara Cave chamber",
-   "t": null
+   "t": "El techo iluminado de estalactitas de la sala de la cueva de Gara"
   },
   {
    "key": "es.img[2].alt",
@@ -87,7 +87,7 @@
    "section": "es",
    "kind": "alt",
    "en": "A lit column of flowstone rising from the floor of the Gara Cave",
-   "t": null
+   "t": "Una columna de colada calcárea iluminada que sube desde el suelo de la cueva de Gara"
   },
   {
    "key": "es.img[3].alt",
@@ -95,7 +95,7 @@
    "section": "es",
    "kind": "alt",
    "en": "A curtain of stalactites hanging from the ceiling of the Gara Cave",
-   "t": null
+   "t": "Una cortina de estalactitas colgando del techo de la cueva de Gara"
   },
   {
    "key": "subhero.section[0].aria-label",
@@ -103,7 +103,7 @@
    "section": "subhero",
    "kind": "aria-label",
    "en": "The Gara Cave trip in pictures",
-   "t": null
+   "t": "El viaje a la cueva de Gara en imágenes"
   },
   {
    "key": "es.button[0].aria-label",
@@ -111,7 +111,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 1",
-   "t": null
+   "t": "Diapositiva 1"
   },
   {
    "key": "es.button[1].aria-label",
@@ -119,7 +119,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 2",
-   "t": null
+   "t": "Diapositiva 2"
   },
   {
    "key": "es.button[2].aria-label",
@@ -127,7 +127,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 3",
-   "t": null
+   "t": "Diapositiva 3"
   },
   {
    "key": "es.button[3].aria-label",
@@ -135,7 +135,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 4",
-   "t": null
+   "t": "Diapositiva 4"
   },
   {
    "key": "es.button[4].aria-label",
@@ -143,7 +143,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Previous image",
-   "t": null
+   "t": "Imagen anterior"
   },
   {
    "key": "es.button[5].aria-label",
@@ -151,7 +151,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Next image",
-   "t": null
+   "t": "Imagen siguiente"
   },
   {
    "key": "es.button[6].aria-label",
@@ -159,7 +159,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 1",
-   "t": null
+   "t": "Diapositiva 1"
   },
   {
    "key": "es.button[7].aria-label",
@@ -167,7 +167,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 2",
-   "t": null
+   "t": "Diapositiva 2"
   },
   {
    "key": "es.button[8].aria-label",
@@ -175,7 +175,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 3",
-   "t": null
+   "t": "Diapositiva 3"
   },
   {
    "key": "es.button[9].aria-label",
@@ -183,7 +183,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 4",
-   "t": null
+   "t": "Diapositiva 4"
   },
   {
    "key": "es.section[0].aria-label",
@@ -191,7 +191,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Trip photos",
-   "t": null
+   "t": "Fotos del viaje"
   },
   {
    "key": "wrap.aside[0].aria-label",
@@ -199,7 +199,7 @@
    "section": "wrap",
    "kind": "aria-label",
    "en": "Book this trip",
-   "t": null
+   "t": "Reservar este viaje"
   },
   {
    "key": "eyebrow.a[0].aria-label",
@@ -207,7 +207,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "Instagram",
-   "t": null
+   "t": "Instagram"
   },
   {
    "key": "eyebrow.a[1].aria-label",
@@ -215,7 +215,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "Facebook",
-   "t": null
+   "t": "Facebook"
   },
   {
    "key": "eyebrow.a[2].aria-label",
@@ -223,7 +223,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "Google Business Profile",
-   "t": null
+   "t": "Perfil de empresa de Google"
   },
   {
    "key": "eyebrow.a[3].aria-label",
@@ -231,7 +231,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "Pinterest",
-   "t": null
+   "t": "Pinterest"
   },
   {
    "key": "eyebrow.a[4].aria-label",
@@ -239,7 +239,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "TripAdvisor",
-   "t": null
+   "t": "TripAdvisor"
   },
   {
    "key": "eyebrow.a[5].aria-label",
@@ -247,7 +247,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "YouTube",
-   "t": null
+   "t": "YouTube"
   },
   {
    "key": "waCta.div[0].aria-label",
@@ -359,7 +359,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "EN",
-   "t": null
+   "t": "EN"
   },
   {
    "key": "nav-right.a[1]",
@@ -495,7 +495,7 @@
    "section": "es",
    "kind": "text",
    "en": "The Gara Cave",
-   "t": null
+   "t": "La cueva de Gara"
   },
   {
    "key": "es.span[1]",
@@ -503,7 +503,7 @@
    "section": "es",
    "kind": "text",
    "en": "Inside the chamber",
-   "t": null
+   "t": "Dentro de la sala"
   },
   {
    "key": "es.span[2]",
@@ -511,7 +511,7 @@
    "section": "es",
    "kind": "text",
    "en": "The Gara Cave",
-   "t": null
+   "t": "La cueva de Gara"
   },
   {
    "key": "es.span[3]",
@@ -519,7 +519,7 @@
    "section": "es",
    "kind": "text",
    "en": "The lit ceiling",
-   "t": null
+   "t": "El techo iluminado"
   },
   {
    "key": "es.span[4]",
@@ -527,7 +527,7 @@
    "section": "es",
    "kind": "text",
    "en": "The Gara Cave",
-   "t": null
+   "t": "La cueva de Gara"
   },
   {
    "key": "es.span[5]",
@@ -535,7 +535,7 @@
    "section": "es",
    "kind": "text",
    "en": "The lit column",
-   "t": null
+   "t": "La columna iluminada"
   },
   {
    "key": "es.span[6]",
@@ -543,7 +543,7 @@
    "section": "es",
    "kind": "text",
    "en": "The Gara Cave",
-   "t": null
+   "t": "La cueva de Gara"
   },
   {
    "key": "es.span[7]",
@@ -551,7 +551,7 @@
    "section": "es",
    "kind": "text",
    "en": "The stalactite curtain",
-   "t": null
+   "t": "La cortina de estalactitas"
   },
   {
    "key": "wrap.div[0]",
@@ -727,7 +727,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Crystal Mountain, a ridge of natural quartz in the sand",
-   "t": null
+   "t": "La Montaña de Cristal, una cresta de cuarzo natural en la arena"
   },
   {
    "key": "eyebrow.li[1]",
@@ -735,7 +735,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The golden cliffs of Agabat Valley",
-   "t": null
+   "t": "Los acantilados dorados del valle de Agabat"
   },
   {
    "key": "eyebrow.li[2]",
@@ -743,7 +743,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The Black Desert's volcanic hills, then a swim in a cold natural spring",
-   "t": null
+   "t": "Las colinas volcánicas del Desierto Negro y un baño en un manantial frío natural"
   },
   {
    "key": "eyebrow.li[3]",
@@ -751,7 +751,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Gara Cave on day 2",
-   "t": null
+   "t": "La cueva de Gara el día 2"
   },
   {
    "key": "eyebrow.li[4]",
@@ -759,7 +759,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Sunset between the white chalk formations",
-   "t": null
+   "t": "Atardecer entre las formaciones de yeso blanco"
   },
   {
    "key": "eyebrow.li[5]",
@@ -767,7 +767,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Campfire evening at the Bedouin camp",
-   "t": null
+   "t": "Noche de fuego en el campamento beduino"
   },
   {
    "key": "eyebrow.li[6]",
@@ -775,7 +775,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "A sky full of stars over your tent, no town lights",
-   "t": null
+   "t": "Un cielo lleno de estrellas sobre tu tienda, sin luces de ciudad"
   },
   {
    "key": "eyebrow.li[7]",
@@ -783,7 +783,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Sunrise between the white rocks",
-   "t": null
+   "t": "Amanecer entre las rocas blancas"
   },
   {
    "key": "eyebrow.li[8]",
@@ -791,7 +791,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The Mushroom and Chicken Rock, plus sandboarding on the dunes",
-   "t": null
+   "t": "Las rocas del Hongo y la Gallina, y sandboard en las dunas"
   },
   {
    "key": "daynum.h3[0]",
@@ -943,7 +943,7 @@
    "section": "when",
    "kind": "text",
    "en": "Gara Cave access",
-   "t": null
+   "t": "Acceso a la cueva de Gara"
   },
   {
    "key": "daynum.h3[2]",
@@ -975,7 +975,7 @@
    "section": "tl-stop",
    "kind": "text",
    "en": "Morning",
-   "t": null
+   "t": "Mañana"
   },
   {
    "key": "when.p[9]",
@@ -983,7 +983,7 @@
    "section": "when",
    "kind": "text",
    "en": "Return to Bahariya Oasis.",
-   "t": null
+   "t": "Regreso al oasis de Bahariya."
   },
   {
    "key": "tl-stop.div[10]",
@@ -991,7 +991,7 @@
    "section": "tl-stop",
    "kind": "text",
    "en": "Afternoon",
-   "t": null
+   "t": "Tarde"
   },
   {
    "key": "when.p[10]",
@@ -999,7 +999,7 @@
    "section": "when",
    "kind": "text",
    "en": "Transfer back to Cairo and drop-off at the same place in Cairo.",
-   "t": null
+   "t": "Traslado de vuelta a El Cairo y llegada al mismo lugar de El Cairo."
   },
   {
    "key": "photos.a[0]",
@@ -1015,7 +1015,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "from $245",
-   "t": null
+   "t": "desde $245"
   },
   {
    "key": "ewd-top-price.span[1]",
@@ -1023,7 +1023,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "per person, and you pay after the trip",
-   "t": null
+   "t": "por persona, y pagas después del viaje"
   },
   {
    "key": "ewd-top-price.p[0]",
@@ -1031,7 +1031,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Or send the form below and we reply within 10 minutes.",
-   "t": null
+   "t": "O envía el formulario de abajo y te respondemos en 10 minutos."
   },
   {
    "key": "ewd-top-price.h2[0]",
@@ -1039,7 +1039,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Tell us your date",
-   "t": null
+   "t": "Dinos tu fecha"
   },
   {
    "key": "ewd-top-price.span[2]",
@@ -1047,7 +1047,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Your name",
-   "t": null
+   "t": "Tu nombre"
   },
   {
    "key": "ewd-top-price.span[3]",
@@ -1055,7 +1055,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Your date",
-   "t": null
+   "t": "Tu fecha"
   },
   {
    "key": "ewd-top-price.span[4]",
@@ -1063,7 +1063,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "People",
-   "t": null
+   "t": "Personas"
   },
   {
    "key": "ewd-top-price.span[5]",
@@ -1071,7 +1071,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "WhatsApp number",
-   "t": null
+   "t": "Número de WhatsApp"
   },
   {
    "key": "ewd-top-price.span[6]",
@@ -1079,7 +1079,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Email (optional)",
-   "t": null
+   "t": "Email (opcional)"
   },
   {
    "key": "ewd-top-price.span[7]",
@@ -1087,7 +1087,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Pickup area in Cairo",
-   "t": null
+   "t": "Zona de recogida en El Cairo"
   },
   {
    "key": "ewd-top-price.span[8]",
@@ -1095,7 +1095,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Anything we should know (optional)",
-   "t": null
+   "t": "Algo que debamos saber (opcional)"
   },
   {
    "key": "enq-actions.button[0]",
@@ -1135,7 +1135,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Luxor",
-   "t": null
+   "t": "Luxor"
   },
   {
    "key": "wrap.a[3]",
@@ -1143,7 +1143,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Alexandria",
-   "t": null
+   "t": "Alejandría"
   },
   {
    "key": "wrap.a[4]",
@@ -1151,7 +1151,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Cairo",
-   "t": null
+   "t": "El Cairo"
   },
   {
    "key": "wrap.p[1]",
@@ -1167,7 +1167,7 @@
    "section": "bookcard",
    "kind": "text",
    "en": "3-Day / 2-Night White Desert Safari with Gara Cave",
-   "t": null
+   "t": "Safari de 3 días / 2 noches por el Desierto Blanco con la cueva de Gara"
   },
   {
    "key": "bookcard.div[0]",
@@ -1175,7 +1175,7 @@
    "section": "bookcard",
    "kind": "text",
    "en": "from anywhere in Cairo - your hotel, the airport, or any address you choose and back",
-   "t": null
+   "t": "desde cualquier punto de El Cairo - tu hotel, el aeropuerto o cualquier dirección que elijas, y vuelta"
   },
   {
    "key": "sub.li[0]",
@@ -1183,7 +1183,7 @@
    "section": "sub",
    "kind": "text",
    "en": "Private trip, 1 to 10 people",
-   "t": null
+   "t": "Viaje privado, de 1 a 10 personas"
   },
   {
    "key": "sub.a[0]",
@@ -1191,7 +1191,7 @@
    "section": "sub",
    "kind": "text",
    "en": "whitedesert813@gmail.com",
-   "t": null
+   "t": "whitedesert813@gmail.com"
   },
   {
    "key": "sub.div[0]",
@@ -1199,7 +1199,7 @@
    "section": "sub",
    "kind": "text",
    "en": "Bedouin-run",
-   "t": null
+   "t": "Gestionado por beduinos"
   },
   {
    "key": "wrap.div[2]",
@@ -1223,7 +1223,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Round-trip transportation from Cairo to Bahariya Oasis",
-   "t": null
+   "t": "Transporte de ida y vuelta de El Cairo al oasis de Bahariya"
   },
   {
    "key": "eyebrow.li[10]",
@@ -1231,7 +1231,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "4x4 jeep safari throughout the desert",
-   "t": null
+   "t": "Safari en 4x4 por todo el desierto"
   },
   {
    "key": "eyebrow.li[11]",
@@ -1239,7 +1239,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Professional English-speaking desert guide",
-   "t": null
+   "t": "Guía del desierto profesional que habla inglés"
   },
   {
    "key": "eyebrow.li[12]",
@@ -1247,7 +1247,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Two nights camping during the expedition",
-   "t": null
+   "t": "Dos noches de acampada durante la expedición"
   },
   {
    "key": "eyebrow.li[13]",
@@ -1255,7 +1255,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Camping equipment: tents, plus a mattress, a sleeping bag and a blanket for each guest",
-   "t": null
+   "t": "Equipo de acampada: tiendas, más un colchón, un saco de dormir y una manta para cada huésped"
   },
   {
    "key": "eyebrow.li[14]",
@@ -1263,7 +1263,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Meals during the tour: 2 breakfasts, 3 lunches and 2 dinners",
-   "t": null
+   "t": "Comidas del viaje: 2 desayunos, 3 almuerzos y 2 cenas"
   },
   {
    "key": "eyebrow.li[15]",
@@ -1271,7 +1271,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Bottled drinking water during the safari",
-   "t": null
+   "t": "Agua potable embotellada durante el safari"
   },
   {
    "key": "eyebrow.li[16]",
@@ -1279,7 +1279,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Bedouin tea and traditional hospitality",
-   "t": null
+   "t": "Té beduino y hospitalidad tradicional"
   },
   {
    "key": "eyebrow.li[17]",
@@ -1287,7 +1287,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Visits to the Black Desert, Crystal Mountain and Agabat Valley",
-   "t": null
+   "t": "Visitas al Desierto Negro, la Montaña de Cristal y el valle de Agabat"
   },
   {
    "key": "eyebrow.li[18]",
@@ -1295,7 +1295,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Gara Cave expedition, subject to permits and access arrangements",
-   "t": null
+   "t": "Expedición a la cueva de Gara, sujeta a permisos y a las condiciones de acceso"
   },
   {
    "key": "eyebrow.li[19]",
@@ -1303,7 +1303,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Applicable national park and camping permits",
-   "t": null
+   "t": "Los permisos aplicables del parque nacional y de acampada"
   },
   {
    "key": "eyebrow.h3[0]",
@@ -1319,7 +1319,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Your hotel in Cairo before or after the trip",
-   "t": null
+   "t": "Tu hotel en El Cairo antes o después del viaje"
   },
   {
    "key": "eyebrow.li[21]",
@@ -1327,7 +1327,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Personal extras and souvenirs",
-   "t": null
+   "t": "Extras personales y recuerdos"
   },
   {
    "key": "eyebrow.li[22]",
@@ -1335,7 +1335,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Tips for the team",
-   "t": null
+   "t": "Propinas para el equipo"
   },
   {
    "key": "eyebrow.li[23]",
@@ -1343,7 +1343,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Travel insurance",
-   "t": null
+   "t": "Seguro de viaje"
   },
   {
    "key": "note-price.a[0]",
@@ -1351,7 +1351,7 @@
    "section": "note-price",
    "kind": "text",
    "en": "booking and cancellation policy",
-   "t": null
+   "t": "política de reserva y cancelación"
   },
   {
    "key": "note-price.a[1]",
@@ -1359,7 +1359,7 @@
    "section": "note-price",
    "kind": "text",
    "en": "Ask us on WhatsApp →",
-   "t": null
+   "t": "Pregúntanos por WhatsApp →"
   },
   {
    "key": "wrap.div[3]",
@@ -1391,7 +1391,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "01 · White Desert Safari",
-   "t": null
+   "t": "01 · Safari del Desierto Blanco"
   },
   {
    "key": "eyebrow.a[7]",
@@ -1399,7 +1399,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "02 · White Desert Explorer",
-   "t": null
+   "t": "02 · Explorador del Desierto Blanco"
   },
   {
    "key": "eyebrow.a[8]",
@@ -1407,7 +1407,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "03 · White Desert & Bahariya Adventure",
-   "t": null
+   "t": "03 · Desierto Blanco y aventura en Bahariya"
   },
   {
    "key": "eyebrow.b[0]",
@@ -1415,7 +1415,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "04 · White Desert, Bahariya & Gara Cave",
-   "t": null
+   "t": "04 · Desierto Blanco, Bahariya y cueva de Gara"
   },
   {
    "key": "eyebrow.span[0]",
@@ -1423,7 +1423,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "you are here",
-   "t": null
+   "t": "estás aquí"
   },
   {
    "key": "wrap.p[2]",
@@ -1447,7 +1447,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Ten seconds from a real Gara Cave trip, filmed from the 4x4.",
-   "t": null
+   "t": "Diez segundos de un viaje real a la cueva de Gara, grabados desde el 4x4."
   },
   {
    "key": "wrap.a[5]",
@@ -1455,7 +1455,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Download it here",
-   "t": null
+   "t": "Descárgalo aquí"
   },
   {
    "key": "wrap.p[4]",
@@ -1463,7 +1463,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Ten seconds, filmed on one of our trips from the 4x4. Tap to play; the sound is the engine.",
-   "t": null
+   "t": "Diez segundos, grabados en uno de nuestros viajes desde el 4x4. Toca para reproducir; el sonido es el motor."
   },
   {
    "key": "wrap.div[4]",
@@ -1471,7 +1471,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Reviews",
-   "t": null
+   "t": "Opiniones"
   },
   {
    "key": "eyebrow.h2[4]",
@@ -1479,7 +1479,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What travelers say.",
-   "t": null
+   "t": "Lo que dicen los viajeros."
   },
   {
    "key": "score.div[0]",
@@ -1487,7 +1487,7 @@
    "section": "score",
    "kind": "text",
    "en": "★★★★★",
-   "t": null
+   "t": "★★★★★"
   },
   {
    "key": "stars.b[0]",
@@ -1495,7 +1495,7 @@
    "section": "stars",
    "kind": "text",
    "en": "5.0 out of 5 from 15 reviews on TripAdvisor.",
-   "t": null
+   "t": "5,0 de 5 según 15 opiniones en TripAdvisor."
   },
   {
    "key": "stars.b[1]",
@@ -1503,7 +1503,7 @@
    "section": "stars",
    "kind": "text",
    "en": "Explore White Desert Bawiti",
-   "t": null
+   "t": "Explore White Desert Bawiti"
   },
   {
    "key": "stars.a[0]",
@@ -1511,7 +1511,7 @@
    "section": "stars",
    "kind": "text",
    "en": "Read the reviews on TripAdvisor →",
-   "t": null
+   "t": "Leer las opiniones en TripAdvisor →"
   },
   {
    "key": "wrap.div[5]",
@@ -1519,7 +1519,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Reading the program",
-   "t": null
+   "t": "Cómo leer el programa"
   },
   {
    "key": "eyebrow.h2[5]",
@@ -1527,7 +1527,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The three days, at a glance",
-   "t": null
+   "t": "Los tres días, de un vistazo"
   },
   {
    "key": "eyebrow.p[1]",
@@ -1543,7 +1543,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "Day",
-   "t": null
+   "t": "Día"
   },
   {
    "key": "gara-depth.th[1]",
@@ -1551,7 +1551,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "What happens",
-   "t": null
+   "t": "Qué pasa"
   },
   {
    "key": "gara-depth.th[2]",
@@ -1559,7 +1559,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "Where you sleep or end",
-   "t": null
+   "t": "Dónde duermes o dónde terminas"
   },
   {
    "key": "gara-depth.td[0]",
@@ -1567,7 +1567,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "Day 1",
-   "t": null
+   "t": "Día 1"
   },
   {
    "key": "gara-depth.td[1]",
@@ -1575,7 +1575,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "Cairo to Bahariya, then the Black Desert, the cold spring, Crystal Mountain and Agabat Valley",
-   "t": null
+   "t": "De El Cairo a Bahariya, luego el Desierto Negro, el manantial frío, la Montaña de Cristal y el valle de Agabat"
   },
   {
    "key": "gara-depth.td[2]",
@@ -1583,7 +1583,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "The camp",
-   "t": null
+   "t": "El campamento"
   },
   {
    "key": "gara-depth.td[3]",
@@ -1591,7 +1591,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "Day 2",
-   "t": null
+   "t": "Día 2"
   },
   {
    "key": "gara-depth.td[4]",
@@ -1599,7 +1599,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "Breakfast, then the drive to the Gara Cave area, the cave and the surrounding desert",
-   "t": null
+   "t": "Desayuno, luego el trayecto a la zona de la cueva de Gara, la cueva y el desierto de alrededor"
   },
   {
    "key": "gara-depth.td[5]",
@@ -1607,7 +1607,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "The camp",
-   "t": null
+   "t": "El campamento"
   },
   {
    "key": "gara-depth.td[6]",
@@ -1615,7 +1615,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "Day 3",
-   "t": null
+   "t": "Día 3"
   },
   {
    "key": "gara-depth.td[7]",
@@ -1623,7 +1623,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "Sunrise, breakfast, Bahariya, the road back to Cairo",
-   "t": null
+   "t": "Amanecer, desayuno, Bahariya y la carretera de vuelta a El Cairo"
   },
   {
    "key": "gara-depth.td[8]",
@@ -1631,7 +1631,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "Cairo, 17:00-18:00",
-   "t": null
+   "t": "El Cairo, 17:00-18:00"
   },
   {
    "key": "gara-depth.h2[0]",
@@ -1639,7 +1639,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "What the Gara Cave day actually is",
-   "t": null
+   "t": "Qué es de verdad el día de la cueva de Gara"
   },
   {
    "key": "gara-depth.a[0]",
@@ -1647,7 +1647,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "the Gara Cave",
-   "t": null
+   "t": "la cueva de Gara"
   },
   {
    "key": "gara-depth.p[0]",
@@ -1655,7 +1655,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "It is worth being straight about one thing: the cave is the part of the trip that depends on conditions outside our control. Access is subject to road conditions, permits and local regulations, and we confirm the route and the timing with you before you book rather than on the morning. If the cave cannot be reached on your dates we will tell you, not drive you at it and hope.",
-   "t": null
+   "t": "Conviene ser claro en una cosa: la cueva es la parte del viaje que depende de condiciones que no controlamos. El acceso está sujeto al estado de las pistas, a los permisos y a la normativa local, y confirmamos la ruta y los horarios contigo antes de que reserves, no la misma mañana. Si no se puede llegar a la cueva en tus fechas, te lo decimos, no te llevamos hacia ella con la esperanza de que salga bien."
   },
   {
    "key": "gara-depth.p[1]",
@@ -1663,7 +1663,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "The rest of the day is not filler. The desert around the cave is the same landscape you came for, seen from a different road, and the light in the late afternoon on the way back to camp is the light photographers wait for.",
-   "t": null
+   "t": "El resto del día no es relleno. El desierto alrededor de la cueva es el mismo paisaje por el que viniste, visto desde otra pista, y la luz de última hora de la tarde en el camino de vuelta al campamento es la luz que esperan los fotógrafos."
   },
   {
    "key": "gara-depth.h2[1]",
@@ -1671,7 +1671,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "Who this trip suits",
-   "t": null
+   "t": "A quién le va bien este viaje"
   },
   {
    "key": "gara-depth.p[2]",
@@ -1679,7 +1679,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "It suits anyone who has already decided on three days and wants the extra day to be something specific rather than more of the same. Two nights in the desert, one of them after a day underground, is a different trip from two nights spent entirely among the chalk.",
-   "t": null
+   "t": "Le va bien a quien ya ha decidido tres días y quiere que el día extra sea algo concreto y no más de lo mismo. Dos noches en el desierto, una de ellas después de un día bajo tierra, es un viaje distinto de dos noches pasadas enteramente entre el yeso."
   },
   {
    "key": "gara-depth.p[3]",
@@ -1687,7 +1687,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "It suits photographers, walkers and people who like the idea of a cave more than they like the idea of a fourth viewpoint. It suits families with older children who can handle a longer day out.",
-   "t": null
+   "t": "Le va bien a fotógrafos, a quien camina y a quien prefiere la idea de una cueva a la idea de un cuarto mirador. Le va bien a familias con niños mayores que aguantan un día más largo fuera."
   },
   {
    "key": "gara-depth.p[4]",
@@ -1695,7 +1695,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "It does not suit anyone on a tight schedule, and it is not the right first choice if this is your only desert trip and you want the classic route: for that, the 2-day program is shorter, cheaper to arrange and does the thing people actually come for.",
-   "t": null
+   "t": "No le va bien a quien va con el tiempo justo, y no es la primera opción si este es tu único viaje al desierto y quieres la ruta clásica: para eso, el programa de 2 días es más corto, más sencillo de organizar y hace lo que la gente viene a buscar."
   },
   {
    "key": "gara-depth.h2[2]",
@@ -1703,7 +1703,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "What is in the price, and what is not",
-   "t": null
+   "t": "Qué está en el precio y qué no"
   },
   {
    "key": "gara-depth.p[5]",
@@ -1711,7 +1711,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "Included: the round trip from Cairo to Bahariya and back to your address, the 4x4 through the desert, an English-speaking guide, two nights camping, tents, and each guest gets a mattress, a sleeping bag and a blanket, two breakfasts, three lunches and two dinners, bottled water, Bedouin tea, the Black Desert, Crystal Mountain and Agabat Valley, the Gara Cave expedition subject to permits and access, and the national park and camping permits.",
-   "t": null
+   "t": "Incluido: el viaje de ida y vuelta de El Cairo a Bahariya y de vuelta a tu dirección, el 4x4 por el desierto, un guía que habla inglés, dos noches de acampada, tiendas, y cada huésped recibe un colchón, un saco de dormir y una manta, dos desayunos, tres almuerzos y dos cenas, agua embotellada, té beduino, el Desierto Negro, la Montaña de Cristal y el valle de Agabat, la expedición a la cueva de Gara sujeta a permisos y acceso, y los permisos del parque nacional y de acampada."
   },
   {
    "key": "gara-depth.p[6]",
@@ -1719,7 +1719,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "Not included: your hotel in Cairo before or after, personal extras and souvenirs, tips for the team, and travel insurance. You pay after the trip, nothing is paid in advance, and if you cancel you owe nothing.",
-   "t": null
+   "t": "No incluido: tu hotel en El Cairo antes o después, extras personales y recuerdos, propinas para el equipo y seguro de viaje. Pagas después del viaje, no se paga nada por adelantado, y si cancelas no debes nada."
   },
   {
    "key": "gara-depth.h2[3]",
@@ -1727,7 +1727,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "What to bring for two nights and a cave",
-   "t": null
+   "t": "Qué llevar para dos noches y una cueva"
   },
   {
    "key": "gara-depth.p[7]",
@@ -1735,7 +1735,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "A warm layer, because desert nights are cold even in the warm months and the middle of the season is properly cold after midnight. Shoes that can take sand and a little walking, since the cave day involves more time on your feet than the camp does. A torch, which is useful at camp and more useful underground. A power bank, because there is nothing to plug into.",
-   "t": null
+   "t": "Una capa de abrigo, porque las noches del desierto son frías incluso en los meses cálidos y en plena temporada hace frío de verdad después de medianoche. Calzado que aguante la arena y algo de caminata, ya que el día de la cueva implica más tiempo de pie que el campamento. Una linterna, útil en el campamento y más útil bajo tierra. Una batería externa, porque no hay dónde enchufar nada."
   },
   {
    "key": "gara-depth.p[8]",
@@ -1743,7 +1743,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "Leave the suitcase in Cairo. The 4x4 carries what you bring, and one small bag is the right amount for three days.",
-   "t": null
+   "t": "Deja la maleta en El Cairo. El 4x4 lleva lo que traigas, y una bolsa pequeña es la cantidad justa para tres días."
   },
   {
    "key": "gara-depth.h2[4]",
@@ -1751,7 +1751,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "Dates, group size and paying",
-   "t": null
+   "t": "Fechas, tamaño del grupo y pago"
   },
   {
    "key": "gara-depth.p[9]",
@@ -1759,7 +1759,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "The trip runs from October to May, for one to ten people, as a private trip on the dates you choose. The 3-day program is quoted on WhatsApp rather than printed here, because the date and the group size are what change it. Send us the date you have in mind and we will tell you whether it is free. Pickup is at any address in Cairo you choose, around 07:00.",
-   "t": null
+   "t": "El viaje se hace de octubre a mayo, para una a diez personas, como viaje privado en las fechas que elijas. El programa de 3 días se cotiza por WhatsApp y no se imprime aquí, porque lo que lo cambia son la fecha y el tamaño del grupo. Envíanos la fecha que tienes en mente y te decimos si está libre. La recogida es en cualquier dirección de El Cairo que elijas, sobre las 07:00."
   },
   {
    "key": "wrap.h2[1]",
@@ -1775,7 +1775,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "We run two trips of three days and two nights, and people often ask which one to take. The difference is what the middle day is for.",
-   "t": null
+   "t": "Hacemos dos viajes de tres días y dos noches, y la gente suele preguntar cuál coger. La diferencia es para qué es el día de en medio."
   },
   {
    "key": "gara-compare.th[0]",
@@ -1871,7 +1871,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "Depends on",
-   "t": null
+   "t": "Depende de"
   },
   {
    "key": "gara-compare.td[10]",
@@ -1879,7 +1879,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "Road conditions, permits and local regulations for the cave",
-   "t": null
+   "t": "El estado de las pistas, los permisos y la normativa local para la cueva"
   },
   {
    "key": "gara-compare.td[11]",
@@ -1887,7 +1887,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "Nothing beyond the normal park permits",
-   "t": null
+   "t": "Nada más allá de los permisos normales del parque"
   },
   {
    "key": "gara-compare.p[0]",
@@ -1895,7 +1895,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "If the cave is the reason you are looking at this page, take this one. If you are choosing between them for no particular reason, the Explorer is the simpler trip: one less thing that depends on permits, and a last morning in the oasis instead of a straight drive.",
-   "t": null
+   "t": "Si la cueva es la razón por la que estás mirando esta página, coge este. Si estás eligiendo entre los dos sin un motivo concreto, el Explorador es el viaje más simple: una cosa menos que depende de permisos, y una última mañana en el oasis en lugar de una carretera directa."
   },
   {
    "key": "gara-compare.h2[0]",
@@ -1903,7 +1903,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "The desert around the cave",
-   "t": null
+   "t": "El desierto alrededor de la cueva"
   },
   {
    "key": "gara-compare.p[1]",
@@ -1911,7 +1911,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "The cave is one part of the day, not the whole of it. The road to it crosses the same country you came through on day one, seen from a different line: more open ground, fewer formations, and long stretches where the only thing to look at is the colour of the sand and the shape of the horizon.",
-   "t": null
+   "t": "La cueva es una parte del día, no todo el día. La pista que lleva a ella cruza el mismo país por el que pasaste el primer día, visto desde otra línea: más campo abierto, menos formaciones y tramos largos en los que lo único que hay que mirar es el color de la arena y la forma del horizonte."
   },
   {
    "key": "gara-compare.p[2]",
@@ -1919,7 +1919,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "The stops on the way are for photographs, and they are worth taking because the light in the middle of the day flattens the desert in a way that is hard to describe and easy to see. On the way back to camp in the late afternoon the same ground looks like a different place.",
-   "t": null
+   "t": "Las paradas del camino son para hacer fotos, y merecen la pena porque la luz del mediodía aplana el desierto de una manera difícil de describir y fácil de ver. A la vuelta al campamento, a última hora de la tarde, ese mismo terreno parece otro sitio."
   },
   {
    "key": "gara-compare.h2[1]",
@@ -1927,7 +1927,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "What the cave day asks of you",
-   "t": null
+   "t": "Qué te pide el día de la cueva"
   },
   {
    "key": "gara-compare.p[3]",
@@ -1935,7 +1935,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "It is a longer day on your feet than the camp days. You will be in and out of the 4x4, walking to the cave, and walking again at the stops, and lunch happens out on the expedition rather than back at the car.",
-   "t": null
+   "t": "Es un día más largo de pie que los días de campamento. Entrarás y saldrás del 4x4, caminarás hasta la cueva y volverás a caminar en las paradas, y la comida se hace en la expedición y no de vuelta en el coche."
   },
   {
    "key": "gara-compare.p[4]",
@@ -1943,7 +1943,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "That is not difficult walking, but it is more than sitting by a fire. If anyone in your group has a knee, a back or a heart condition that limits a day out, tell us when you book and we will plan the day honestly with you rather than discover the problem at the cave.",
-   "t": null
+   "t": "No es un caminar difícil, pero es más que estar sentado junto al fuego. Si alguien de tu grupo tiene un problema de rodilla, de espalda o de corazón que limite un día fuera, dínoslo al reservar y planificaremos el día contigo con sinceridad, en lugar de descubrir el problema en la cueva."
   },
   {
    "key": "gara-compare.h2[2]",
@@ -1951,7 +1951,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "What we confirm before you book",
-   "t": null
+   "t": "Qué confirmamos antes de que reserves"
   },
   {
    "key": "gara-compare.p[5]",
@@ -1959,7 +1959,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "Because the cave depends on conditions we do not control, we confirm the route and the timing with you before you book rather than on the morning of the trip. That means: whether the cave is reachable on your dates, how the day will be ordered, and what happens if it is not.",
-   "t": null
+   "t": "Como la cueva depende de condiciones que no controlamos, confirmamos la ruta y los horarios contigo antes de que reserves, no la mañana del viaje. Es decir: si se puede llegar a la cueva en tus fechas, en qué orden irá el día y qué pasa si no se puede."
   },
   {
    "key": "gara-compare.p[6]",
@@ -1967,7 +1967,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "If the cave cannot be reached, we tell you before you commit, not after you have paid for a flight. The rest of the trip still runs, and the desert around the cave is not a consolation prize.",
-   "t": null
+   "t": "Si no se puede llegar a la cueva, te lo decimos antes de que te comprometas, no después de que hayas pagado un vuelo. El resto del viaje sigue adelante, y el desierto alrededor de la cueva no es un premio de consolación."
   },
   {
    "key": "wrap.div[6]",
@@ -1975,7 +1975,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Good to know",
-   "t": null
+   "t": "Conviene saber"
   },
   {
    "key": "eyebrow.h2[6]",
@@ -1983,7 +1983,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Before you come.",
-   "t": null
+   "t": "Antes de venir."
   },
   {
    "key": "eyebrow.h3[1]",
@@ -2023,7 +2023,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "How to book",
-   "t": null
+   "t": "Cómo reservar"
   },
   {
    "key": "eyebrow.p[4]",
@@ -2039,7 +2039,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Ask us on WhatsApp →",
-   "t": null
+   "t": "Pregúntanos por WhatsApp →"
   },
   {
    "key": "wrap.div[7]",
@@ -2047,7 +2047,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "FAQ",
-   "t": null
+   "t": "Preguntas frecuentes"
   },
   {
    "key": "eyebrow.h2[7]",
@@ -2055,7 +2055,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Questions, answered.",
-   "t": null
+   "t": "Preguntas, respondidas."
   },
   {
    "key": "eyebrow.summary[0]",
@@ -2071,7 +2071,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "booking, payment and cancellation policy",
-   "t": null
+   "t": "política de reserva, pago y cancelación"
   },
   {
    "key": "eyebrow.summary[1]",
@@ -2143,7 +2143,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Download the 2-day trip as a PDF",
-   "t": null
+   "t": "Descargar el viaje de 2 días en PDF"
   },
   {
    "key": "wrap.h2[2]",
@@ -2159,7 +2159,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Message us on WhatsApp and we'll send you the price and the next available dates. Winter dates fill up fast.",
-   "t": null
+   "t": "Escríbenos por WhatsApp y te enviaremos el precio y las próximas fechas disponibles. Las fechas de invierno se llenan rápido."
   },
   {
    "key": "wrap.a[6]",
@@ -2167,7 +2167,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Ask us on WhatsApp →",
-   "t": null
+   "t": "Pregúntanos por WhatsApp →"
   },
   {
    "key": "ewd-proof.b[0]",
@@ -2175,7 +2175,7 @@
    "section": "ewd-proof",
    "kind": "text",
    "en": "Why travelers trust us:",
-   "t": null
+   "t": "Por qué los viajeros confían en nosotros:"
   },
   {
    "key": "ewd-proof.a[0]",
@@ -2183,7 +2183,7 @@
    "section": "ewd-proof",
    "kind": "text",
    "en": "read them",
-   "t": null
+   "t": "léelas"
   },
   {
    "key": "wrap.a[7]",
@@ -2191,7 +2191,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Leave a review on Google",
-   "t": null
+   "t": "Deja una opinión en Google"
   },
   {
    "key": "wrap.div[8]",
@@ -2199,7 +2199,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Find us",
-   "t": null
+   "t": "Dónde encontrarnos"
   },
   {
    "key": "eyebrow.h2[8]",
@@ -2207,7 +2207,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Where else to find us",
-   "t": null
+   "t": "Dónde más encontrarnos"
   },
   {
    "key": "eyebrow.p[9]",
@@ -2223,7 +2223,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Departure dates",
-   "t": null
+   "t": "Fechas de salida"
   },
   {
    "key": "eyebrow.h2[9]",
@@ -2231,7 +2231,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Dates you can join",
-   "t": null
+   "t": "Fechas a las que puedes unirte"
   },
   {
    "key": "eyebrow.p[10]",
@@ -2239,7 +2239,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Confirmed departures for this programme. Message us to hold a place.",
-   "t": null
+   "t": "Salidas confirmadas de este programa. Escríbenos para guardar una plaza."
   },
   {
    "key": "sticky.p[0]",
@@ -2303,7 +2303,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Where this trip goes next",
-   "t": null
+   "t": "Adónde lleva este viaje después"
   },
   {
    "key": "wrap.a[8]",
@@ -2311,7 +2311,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The White Desert, the place",
-   "t": null
+   "t": "El Desierto Blanco, el lugar"
   },
   {
    "key": "wrap.a[9]",
@@ -2319,7 +2319,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Is the White Desert worth it?",
-   "t": null
+   "t": "¿Merece la pena el Desierto Blanco?"
   },
   {
    "key": "wrap.a[10]",
@@ -2327,7 +2327,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Overnight camping in the White Desert from Cairo",
-   "t": null
+   "t": "Acampada de una noche en el Desierto Blanco desde El Cairo"
   },
   {
    "key": "wrap.a[11]",
@@ -2335,7 +2335,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The best time to visit the White Desert",
-   "t": null
+   "t": "La mejor época para visitar el Desierto Blanco"
   },
   {
    "key": "wrap.a[12]",
@@ -2343,7 +2343,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "What to pack for a night in the White Desert",
-   "t": null
+   "t": "Qué llevar para una noche en el Desierto Blanco"
   },
   {
    "key": "wrap.a[13]",
@@ -2351,7 +2351,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The Black Desert, Egypt",
-   "t": null
+   "t": "El Desierto Negro, Egipto"
   },
   {
    "key": "wrap.a[14]",
@@ -2359,7 +2359,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "White Desert tour price",
-   "t": null
+   "t": "Precio del tour al Desierto Blanco"
   },
   {
    "key": "wrap.a[15]",
@@ -2367,7 +2367,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Bahariya White Desert tour",
-   "t": null
+   "t": "Tour al Desierto Blanco y Bahariya"
   },
   {
    "key": "wrap.a[16]",
@@ -2375,7 +2375,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Pickup in Cairo",
-   "t": null
+   "t": "Recogida en El Cairo"
   },
   {
    "key": "wrap.a[17]",
@@ -2383,7 +2383,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Stargazing in the White Desert",
-   "t": null
+   "t": "Observación de estrellas en el Desierto Blanco"
   },
   {
    "key": "wrap.a[18]",
@@ -2391,7 +2391,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "White Desert photography tour",
-   "t": null
+   "t": "Tour fotográfico por el Desierto Blanco"
   },
   {
    "key": "wrap.a[19]",
@@ -2399,7 +2399,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "White Desert travel guides",
-   "t": null
+   "t": "Guías de viaje del Desierto Blanco"
   },
   {
    "key": "wrap.a[20]",
@@ -2407,7 +2407,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Reviews from real trips",
-   "t": null
+   "t": "Opiniones de viajes reales"
   },
   {
    "key": "wrap.a[21]",
@@ -2415,7 +2415,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "All White Desert questions",
-   "t": null
+   "t": "Todas las preguntas sobre el Desierto Blanco"
   },
   {
    "key": "wrap.a[22]",
@@ -2423,7 +2423,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "New Year in the White Desert",
-   "t": null
+   "t": "Fin de año en el Desierto Blanco"
   },
   {
    "key": "wrap.a[23]",
@@ -2431,7 +2431,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Valentine's in the White Desert",
-   "t": null
+   "t": "San Valentín en el Desierto Blanco"
   },
   {
    "key": "wrap.a[24]",
@@ -2439,7 +2439,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Orthodox Christmas in the White Desert",
-   "t": null
+   "t": "Navidad ortodoxa en el Desierto Blanco"
   },
   {
    "key": "wrap.b[0]",
