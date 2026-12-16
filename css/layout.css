@@ -2836,3 +2836,29 @@ html.wd-cookie-open body:has(.ewd-top):has(.ewd-pb) .sticky{
     padding-right:calc((1280px - 100vw)/3)!important;
   }
 }
+
+/* 20261217b: the header language dropdown had no rule of its own. `.langs` was a bare flex row of
+   white links, so on the light header the list was invisible and the <details> never became a
+   panel. Give it a real panel: absolutely positioned under the summary, dark, wrapping into
+   columns so all seventeen languages fit, above the hero and the sticky bar. */
+.langdd{position:relative;display:inline-block}
+.langdd>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;
+  font-weight:600;font-size:.82rem;letter-spacing:.04em;padding:6px 8px;border-radius:9px}
+.langdd>summary::-webkit-details-marker{display:none}
+.langdd[open]>summary{background:rgba(23,19,15,.08)}
+.langdd .langs{position:absolute;top:calc(100% + 8px);inset-inline-end:0;z-index:300;
+  display:grid;grid-template-columns:repeat(4,minmax(52px,1fr));gap:2px 10px;
+  background:#140e08;border:1px solid rgba(255,255,255,.16);border-radius:12px;
+  padding:10px 12px;box-shadow:0 14px 34px rgba(0,0,0,.34);min-width:min(78vw,300px)}
+.langdd .langs a{color:rgba(255,255,255,.86)!important;text-decoration:none;font-size:.82rem;
+  font-weight:600;letter-spacing:.03em;padding:5px 4px;border-radius:6px;white-space:nowrap}
+.langdd .langs a:hover,.langdd .langs a:focus-visible{background:rgba(255,255,255,.14)!important;color:#fff!important}
+.langdd .langs a.on{color:#f0c473!important;background:rgba(255,255,255,.10)!important}
+.langdd .langs a.on::after{content:" ·";color:inherit}
+@media (max-width:420px){.langdd .langs{grid-template-columns:repeat(3,minmax(48px,1fr));min-width:min(88vw,270px)}}
+
+/* the panel sits inside the cream mobile menu, whose own `.ewd-nav-in a{color:#17130f!important}`
+   beat the rule above; this is the same colour at a specificity nothing on the page outranks */
+html body .langdd .langs a{color:rgba(255,255,255,.9)!important}
+html body .langdd .langs a.on{color:#f0c473!important}
+html body .langdd .langs a:hover,html body .langdd .langs a:focus-visible{color:#fff!important}
