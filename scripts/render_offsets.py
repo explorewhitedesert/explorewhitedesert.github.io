@@ -1,0 +1,66 @@
+#!/usr/bin/env python3
+"""Render a locale page by splicing the English markup at recorded string offsets.
+
+  python3 scripts/render_offsets.py <en-page>/index.html <locale-key-file.json> <out.html> [chrome-from-page/index.html] [locale]
+
+Strings are replaced where they sit, by byte offset, so repeated strings cannot
+drift. With a chrome source page, the locale's own header/top strip/nav/switcher
+and footer replace the English ones and html gets the locale's lang and dir.
+"""
+import sys, json, os, re, subprocess
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+def keys_with_spans(path, tag):
+    tmp = '/tmp/_k_%s.json' % tag
+    subprocess.check_call([sys.executable, os.path.join(HERE, 'extract_keys.py'), path, tmp, tag],
+                          stdout=subprocess.DEVNULL)
+    return json.load(open(tmp, encoding='utf-8'))['keys']
+
+def chrome_regions(s):
+    b = s.find('<body')
+    m = re.search(r'<header class="subhero|<section class="es"|<section class="hero', s)
+    f = s.rfind('<footer')
+    return (b, m.start(), f), s[:b], s[b:m.start()], s[m.start():f], s[f:]
+
+def render(en_path, keyfile, out_path, chrome_from=None, locale=None):
+    src = open(en_path, encoding='utf-8').read()
+    kf = json.load(open(keyfile, encoding='utf-8'))
+    vals = {k['key']: k.get('t') for k in kf['keys'] if k.get('t')}
+
+    if chrome_from:
+        _, pre, e_head, e_body, e_foot = chrome_regions(src)
+        _, _, a_head, _, a_foot = chrome_regions(open(chrome_from, encoding="utf-8").read())
+        a_src = open(chrome_from, encoding='utf-8').read()
+        src = pre + a_head + e_body + a_foot
+        src = re.sub(r'<html[^>]*>', re.search(r'<html[^>]*>', a_src).group(0), src, count=1)
+
+    # keys must be measured on the composed document, because chrome replacement moves every offset
+    tmpdoc = '/tmp/_composed.html'
+    open(tmpdoc, 'w', encoding='utf-8').write(src)
+    keys = keys_with_spans(tmpdoc, 'composed')
+    edits, used, same, missing = [], 0, [], []
+    for k in keys:
+        t = vals.get(k['key'])
+        if not t:
+            missing.append(k['key']); continue
+        if t == k['en']:
+            same.append(k['key']); continue
+        if not k.get('span'):
+            missing.append(k['key'] + ' (no span)'); continue
+        a, b = k['span']
+        edits.append((a, b, t))
+    for a, b, t in sorted(edits, reverse=True):
+        src = src[:a] + t + src[b:]
+        used += 1
+    open(out_path, 'w', encoding='utf-8').write(src)
+    return {'used': used, 'same_as_english': same, 'missing': missing, 'keys': len(keys)}
+
+if __name__ == '__main__':
+    args = sys.argv[1:]
+    r = render(*args)
+    print('strings spliced: %d of %d' % (r['used'], r['keys']))
+    print('still English: %d' % len(r['same_as_english']))
+    print('no locale value: %d' % len(r['missing']))
+    for m in r['missing'][:10]:
+        print('   missing', m)

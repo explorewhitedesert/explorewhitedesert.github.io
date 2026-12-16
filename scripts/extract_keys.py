@@ -45,37 +45,38 @@ def main(path, out, slug):
     entries = []
     counters = {}
 
-    def add(sec, tag, text, attr=None):
+    def add(sec, tag, text, attr=None, span=None):
         key = '%s.%s' % (sec, tag)
         n = counters.get(key, 0)
         counters[key] = n + 1
         full = '%s[%d]' % (key, n) + ('.' + attr if attr else '')
         entries.append({'key': full, 'tag': tag, 'section': sec,
-                        'kind': attr or 'text', 'en': text})
+                        'kind': attr or 'text', 'en': text,
+                        'span': list(span) if span else None})
 
     # title + meta
     m = re.search(r'<title>(.*?)</title>', src, re.S)
-    if m: add('head', 'title', clean(m.group(1)))
+    if m: add('head', 'title', clean(m.group(1)), None, m.span(1))
     for name in ('description', 'og:title', 'og:description', 'twitter:title', 'twitter:description', 'og:image:alt'):
         m = re.search(r'<meta\s+(?:name|property)="%s"\s+content="([^"]*)"' % re.escape(name), src, re.I)
         if not m:
             m = re.search(r'<meta\s+content="([^"]*)"\s+(?:name|property)="%s"' % re.escape(name), src, re.I)
-        if m: add('head', 'meta-' + name.replace(':','-'), clean(m.group(1)))
+        if m: add('head', 'meta-' + name.replace(':','-'), clean(m.group(1)), None, m.span(1))
 
     # alt and aria-label attributes
     for m in re.finditer(r'<img\b[^>]*\balt="([^"]*)"[^>]*>', src):
         t = clean(m.group(1))
-        if t: add(section_at(m.start()), 'img', t, 'alt')
+        if t: add(section_at(m.start()), 'img', t, 'alt', m.span(1))
     for m in re.finditer(r'<(\w+)\b[^>]*\baria-label="([^"]*)"[^>]*>', src):
         t = clean(m.group(2))
-        if t: add(section_at(m.start()), m.group(1), t, 'aria-label')
+        if t: add(section_at(m.start()), m.group(1), t, 'aria-label', m.span(2))
 
     # text-bearing elements with no nested tags
     for m in re.finditer(r'<(%s)\b([^>]*)>([^<]+)</\1>' % '|'.join(TEXT_TAGS), src):
         tag, text = m.group(1), clean(m.group(3))
         if not text or len(text) < 2: continue
         if re.fullmatch(r'[\s\d\.,/·|&–—-]+', text): continue
-        add(section_at(m.start()), tag, text)
+        add(section_at(m.start()), tag, text, None, m.span(3))
 
     seen, uniq = set(), []
     for e in entries:
