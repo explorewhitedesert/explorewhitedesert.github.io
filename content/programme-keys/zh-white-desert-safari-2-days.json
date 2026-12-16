@@ -10,7 +10,7 @@
    "section": "head",
    "kind": "text",
    "en": "White Desert Tour from Cairo: the Full 2-Day Programme",
-   "t": "白色沙漠2天1夜行程 | 开罗出发 - Explore White Desert"
+   "t": "从开罗出发的白沙漠之旅：完整两日行程"
   },
   {
    "key": "head.meta-description[0]",
@@ -18,7 +18,7 @@
    "section": "head",
    "kind": "text",
    "en": "Two days from Cairo: the Black Desert, Crystal Mountain, the chalk of the White Desert and a night in a Bedouin camp. Pickup anywhere in Cairo, pay after the trip.",
-   "t": "开罗出发的白色沙漠2天1夜行程：逐小时安排、包含项目、沙漠营地、黑沙漠、水晶山和阿加巴特山谷。日期由您决定，行程结束后再付款。"
+   "t": "从开罗出发的两天：黑沙漠、水晶山、白沙漠的白垩地貌，还有在贝都因营地的一夜。开罗市区任意地点接送，行程结束后再付款。"
   },
   {
    "key": "head.meta-og-title[0]",
@@ -26,7 +26,7 @@
    "section": "head",
    "kind": "text",
    "en": "White Desert Tour from Cairo: the Full 2-Day Programme",
-   "t": "白色沙漠2天1夜行程 | 开罗出发 - Explore White Desert"
+   "t": "从开罗出发的白沙漠之旅：完整两日行程"
   },
   {
    "key": "head.meta-og-description[0]",
@@ -34,7 +34,7 @@
    "section": "head",
    "kind": "text",
    "en": "Two days from Cairo: the Black Desert, Crystal Mountain, the chalk of the White Desert and a night in a Bedouin camp. Pickup anywhere in Cairo, pay after the trip.",
-   "t": "开罗出发的白色沙漠2天1夜行程：逐小时安排、包含项目、沙漠营地、黑沙漠、水晶山和阿加巴特山谷。日期由您决定，行程结束后再付款。"
+   "t": "从开罗出发的两天：黑沙漠、水晶山、白沙漠的白垩地貌，还有在贝都因营地的一夜。开罗市区任意地点接送，行程结束后再付款。"
   },
   {
    "key": "head.meta-twitter-title[0]",
@@ -42,7 +42,7 @@
    "section": "head",
    "kind": "text",
    "en": "White Desert Tour from Cairo: the Full 2-Day Programme",
-   "t": "白色沙漠2天1夜行程 | 开罗出发 - Explore White Desert"
+   "t": "从开罗出发的白沙漠之旅：完整两日行程"
   },
   {
    "key": "head.meta-twitter-description[0]",
@@ -50,7 +50,7 @@
    "section": "head",
    "kind": "text",
    "en": "Two days from Cairo: the Black Desert, Crystal Mountain, the chalk of the White Desert and a night in a Bedouin camp. Pickup anywhere in Cairo, pay after the trip.",
-   "t": "开罗出发的白色沙漠2天1夜行程：逐小时安排、包含项目、沙漠营地、黑沙漠、水晶山和阿加巴特山谷。日期由您决定，行程结束后再付款。"
+   "t": "从开罗出发的两天：黑沙漠、水晶山、白沙漠的白垩地貌，还有在贝都因营地的一夜。开罗市区任意地点接送，行程结束后再付款。"
   },
   {
    "key": "head.meta-og-image-alt[0]",
@@ -58,7 +58,7 @@
    "section": "head",
    "kind": "text",
    "en": "The chalk walls of Agabat valley with a guest walking across the sand",
-   "t": ""
+   "t": "阿加巴特谷的白垩岩壁，一位客人在沙地上走过"
   },
   {
    "key": "nav-in.img[0].alt",
@@ -66,7 +66,7 @@
    "section": "nav-in",
    "kind": "alt",
    "en": "Explore White Desert",
-   "t": ""
+   "t": "Explore White Desert"
   },
   {
    "key": "es.img[0].alt",
@@ -74,7 +74,7 @@
    "section": "es",
    "kind": "alt",
    "en": "Two guests sitting on a chalk ledge facing the sunset in the White Desert",
-   "t": ""
+   "t": "两名客人在白沙漠的白垩岩台上看日落"
   },
   {
    "key": "es.img[1].alt",
@@ -82,7 +82,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The black volcanic cone under a deep blue sky",
-   "t": ""
+   "t": "深蓝天空下的黑色火山锥"
   },
   {
    "key": "es.img[2].alt",
@@ -90,7 +90,7 @@
    "section": "es",
    "kind": "alt",
    "en": "A sand dune under a deep blue sky with a single feather cloud above it",
-   "t": ""
+   "t": "深蓝天空下的一道沙丘，上方一片羽毛云"
   },
   {
    "key": "es.img[3].alt",
@@ -98,7 +98,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The dripped rock face at Crystal Mountain",
-   "t": ""
+   "t": "水晶山滴落状的岩壁"
   },
   {
    "key": "es.img[4].alt",
@@ -106,7 +106,7 @@
    "section": "es",
    "kind": "alt",
    "en": "A white chalk spire standing under dark storm clouds",
-   "t": ""
+   "t": "乌云下矗立的一座白色白垩尖峰"
   },
   {
    "key": "es.img[5].alt",
@@ -114,7 +114,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The arch of the Moon Cave framing the blue sky from inside",
-   "t": ""
+   "t": "从月亮洞内部框住蓝天的拱门"
   },
   {
    "key": "es.img[6].alt",
@@ -122,7 +122,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The Mushroom and Chicken rock standing in the White Desert",
-   "t": ""
+   "t": "白沙漠中的蘑菇石和鸡石"
   },
   {
    "key": "es.img[7].alt",
@@ -130,7 +130,7 @@
    "section": "es",
    "kind": "alt",
    "en": "A white tent and the mushroom rock under an orange sunset",
-   "t": ""
+   "t": "橙色夕阳下的白帐篷和蘑菇石"
   },
   {
    "key": "es.img[8].alt",
@@ -138,7 +138,7 @@
    "section": "es",
    "kind": "alt",
    "en": "Tents lit by the campfire under a starry night sky",
-   "t": ""
+   "t": "星空下被篝火照亮的帐篷"
   },
   {
    "key": "es.img[9].alt",
@@ -146,7 +146,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The lit tent at camp at night",
-   "t": ""
+   "t": "夜里营地点亮的帐篷"
   },
   {
    "key": "wrap.img[0].alt",
@@ -162,7 +162,7 @@
    "section": "nav-right",
    "kind": "aria-label",
    "en": "Book on WhatsApp",
-   "t": ""
+   "t": "在 WhatsApp 上预订"
   },
   {
    "key": "nav-right.a[1].aria-label",
@@ -170,7 +170,7 @@
    "section": "nav-right",
    "kind": "aria-label",
    "en": "Book on WhatsApp",
-   "t": ""
+   "t": "在 WhatsApp 上预订"
   },
   {
    "key": "subhero.section[0].aria-label",
@@ -178,7 +178,7 @@
    "section": "subhero",
    "kind": "aria-label",
    "en": "The White Desert in pictures",
-   "t": ""
+   "t": "看图游白沙漠"
   },
   {
    "key": "es.button[0].aria-label",
@@ -186,7 +186,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Previous image",
-   "t": ""
+   "t": "上一张"
   },
   {
    "key": "es.button[1].aria-label",
@@ -194,7 +194,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Next image",
-   "t": ""
+   "t": "下一张"
   },
   {
    "key": "es.button[2].aria-label",
@@ -202,7 +202,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 1",
-   "t": ""
+   "t": "第1张"
   },
   {
    "key": "es.button[3].aria-label",
@@ -210,7 +210,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 2",
-   "t": ""
+   "t": "第2张"
   },
   {
    "key": "es.button[4].aria-label",
@@ -218,7 +218,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 3",
-   "t": ""
+   "t": "第3张"
   },
   {
    "key": "es.button[5].aria-label",
@@ -226,7 +226,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 4",
-   "t": ""
+   "t": "第4张"
   },
   {
    "key": "es.button[6].aria-label",
@@ -234,7 +234,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 5",
-   "t": ""
+   "t": "第5张"
   },
   {
    "key": "es.button[7].aria-label",
@@ -242,7 +242,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 6",
-   "t": ""
+   "t": "第6张"
   },
   {
    "key": "es.button[8].aria-label",
@@ -250,7 +250,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 7",
-   "t": ""
+   "t": "第7张"
   },
   {
    "key": "es.button[9].aria-label",
@@ -258,7 +258,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 8",
-   "t": ""
+   "t": "第8张"
   },
   {
    "key": "es.button[10].aria-label",
@@ -266,7 +266,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 9",
-   "t": ""
+   "t": "第9张"
   },
   {
    "key": "es.button[11].aria-label",
@@ -274,7 +274,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 10",
-   "t": ""
+   "t": "第10张"
   },
   {
    "key": "wrap.aside[0].aria-label",
@@ -282,7 +282,7 @@
    "section": "wrap",
    "kind": "aria-label",
    "en": "Book this trip",
-   "t": ""
+   "t": "预订这个行程"
   },
   {
    "key": "eyebrow.a[0].aria-label",
@@ -290,7 +290,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "Instagram",
-   "t": ""
+   "t": "Instagram"
   },
   {
    "key": "eyebrow.a[1].aria-label",
@@ -298,7 +298,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "Facebook",
-   "t": ""
+   "t": "Facebook"
   },
   {
    "key": "eyebrow.a[2].aria-label",
@@ -306,7 +306,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "Google Business Profile",
-   "t": ""
+   "t": "Google Business Profile"
   },
   {
    "key": "eyebrow.a[3].aria-label",
@@ -314,7 +314,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "Pinterest",
-   "t": ""
+   "t": "Pinterest"
   },
   {
    "key": "eyebrow.a[4].aria-label",
@@ -322,7 +322,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "TripAdvisor",
-   "t": ""
+   "t": "TripAdvisor"
   },
   {
    "key": "eyebrow.a[5].aria-label",
@@ -330,7 +330,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "YouTube",
-   "t": ""
+   "t": "YouTube"
   },
   {
    "key": "ewd-nav.div[0].aria-label",
@@ -346,7 +346,7 @@
    "section": "ewd-langs",
    "kind": "aria-label",
    "en": "Cookies",
-   "t": ""
+   "t": "Cookie"
   },
   {
    "key": "ewd-top.span[0]",
@@ -354,7 +354,7 @@
    "section": "ewd-top",
    "kind": "text",
    "en": "★ 5.0 on TripAdvisor (15)",
-   "t": "★ TripAdvisor 5.0 分（15 条评价）"
+   "t": "★ TripAdvisor 5.0（15条）"
   },
   {
    "key": "ewd-top.a[0]",
@@ -370,7 +370,7 @@
    "section": "nav-in",
    "kind": "text",
    "en": "Menu",
-   "t": ""
+   "t": "菜单"
   },
   {
    "key": "nav-in.span[0]",
@@ -378,7 +378,7 @@
    "section": "nav-in",
    "kind": "text",
    "en": "Explore White Desert",
-   "t": ""
+   "t": "Explore White Desert"
   },
   {
    "key": "nav-links.a[0]",
@@ -386,7 +386,7 @@
    "section": "nav-links",
    "kind": "text",
    "en": "Tours",
-   "t": ""
+   "t": "行程"
   },
   {
    "key": "nav-links.a[1]",
@@ -394,7 +394,7 @@
    "section": "nav-links",
    "kind": "text",
    "en": "The journey",
-   "t": ""
+   "t": "旅途"
   },
   {
    "key": "nav-links.a[2]",
@@ -402,7 +402,7 @@
    "section": "nav-links",
    "kind": "text",
    "en": "The night",
-   "t": ""
+   "t": "夜晚"
   },
   {
    "key": "nav-links.a[3]",
@@ -410,7 +410,7 @@
    "section": "nav-links",
    "kind": "text",
    "en": "FAQ",
-   "t": ""
+   "t": "常见问题"
   },
   {
    "key": "nav-right.a[2]",
@@ -418,7 +418,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "EN",
-   "t": ""
+   "t": "EN"
   },
   {
    "key": "nav-right.a[3]",
@@ -426,7 +426,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "DE",
-   "t": ""
+   "t": "DE"
   },
   {
    "key": "nav-right.a[4]",
@@ -434,7 +434,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "FR",
-   "t": ""
+   "t": "FR"
   },
   {
    "key": "nav-right.a[5]",
@@ -442,7 +442,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "ES",
-   "t": ""
+   "t": "ES"
   },
   {
    "key": "nav-right.a[6]",
@@ -450,7 +450,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "IT",
-   "t": ""
+   "t": "IT"
   },
   {
    "key": "nav-right.a[7]",
@@ -458,7 +458,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "PT",
-   "t": ""
+   "t": "PT"
   },
   {
    "key": "nav-right.a[8]",
@@ -466,7 +466,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "NL",
-   "t": ""
+   "t": "NL"
   },
   {
    "key": "nav-right.a[9]",
@@ -474,7 +474,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "AR",
-   "t": ""
+   "t": "AR"
   },
   {
    "key": "nav-right.a[10]",
@@ -482,7 +482,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "RU",
-   "t": ""
+   "t": "RU"
   },
   {
    "key": "nav-right.a[11]",
@@ -490,7 +490,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "PL",
-   "t": ""
+   "t": "PL"
   },
   {
    "key": "nav-right.a[12]",
@@ -498,7 +498,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "SV",
-   "t": ""
+   "t": "SV"
   },
   {
    "key": "nav-right.a[13]",
@@ -506,7 +506,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "DA",
-   "t": ""
+   "t": "DA"
   },
   {
    "key": "nav-right.a[14]",
@@ -514,7 +514,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "CS",
-   "t": ""
+   "t": "CS"
   },
   {
    "key": "nav-right.a[15]",
@@ -522,7 +522,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "TR",
-   "t": ""
+   "t": "TR"
   },
   {
    "key": "nav-right.a[16]",
@@ -530,7 +530,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "ZH",
-   "t": ""
+   "t": "ZH"
   },
   {
    "key": "nav-right.a[17]",
@@ -538,7 +538,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "JA",
-   "t": ""
+   "t": "JA"
   },
   {
    "key": "nav-right.a[18]",
@@ -546,7 +546,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "KO",
-   "t": ""
+   "t": "KO"
   },
   {
    "key": "es.span[0]",
@@ -554,7 +554,7 @@
    "section": "es",
    "kind": "text",
    "en": "The White Desert",
-   "t": ""
+   "t": "白沙漠"
   },
   {
    "key": "es.span[1]",
@@ -562,7 +562,7 @@
    "section": "es",
    "kind": "text",
    "en": "Two guests at sunset",
-   "t": ""
+   "t": "日落时的两位客人"
   },
   {
    "key": "es.span[2]",
@@ -570,7 +570,7 @@
    "section": "es",
    "kind": "text",
    "en": "The Black Desert",
-   "t": ""
+   "t": "黑沙漠"
   },
   {
    "key": "es.span[3]",
@@ -578,7 +578,7 @@
    "section": "es",
    "kind": "text",
    "en": "The black volcano",
-   "t": ""
+   "t": "黑色火山"
   },
   {
    "key": "es.span[4]",
@@ -586,7 +586,7 @@
    "section": "es",
    "kind": "text",
    "en": "The White Desert",
-   "t": ""
+   "t": "白沙漠"
   },
   {
    "key": "es.span[5]",
@@ -594,7 +594,7 @@
    "section": "es",
    "kind": "text",
    "en": "The dune and the feather cloud",
-   "t": ""
+   "t": "沙丘与羽毛云"
   },
   {
    "key": "es.span[6]",
@@ -602,7 +602,7 @@
    "section": "es",
    "kind": "text",
    "en": "Crystal Mountain",
-   "t": ""
+   "t": "水晶山"
   },
   {
    "key": "es.span[7]",
@@ -610,7 +610,7 @@
    "section": "es",
    "kind": "text",
    "en": "The dripped stone",
-   "t": ""
+   "t": "滴落石"
   },
   {
    "key": "es.span[8]",
@@ -618,7 +618,7 @@
    "section": "es",
    "kind": "text",
    "en": "The White Desert",
-   "t": ""
+   "t": "白沙漠"
   },
   {
    "key": "es.span[9]",
@@ -626,7 +626,7 @@
    "section": "es",
    "kind": "text",
    "en": "The spire and the storm",
-   "t": ""
+   "t": "尖峰与风暴"
   },
   {
    "key": "es.span[10]",
@@ -634,7 +634,7 @@
    "section": "es",
    "kind": "text",
    "en": "The Moon Cave",
-   "t": ""
+   "t": "月亮洞"
   },
   {
    "key": "es.span[11]",
@@ -642,7 +642,7 @@
    "section": "es",
    "kind": "text",
    "en": "The arch from inside",
-   "t": ""
+   "t": "从里面看拱门"
   },
   {
    "key": "es.span[12]",
@@ -650,7 +650,7 @@
    "section": "es",
    "kind": "text",
    "en": "The White Desert",
-   "t": ""
+   "t": "白沙漠"
   },
   {
    "key": "es.span[13]",
@@ -658,7 +658,7 @@
    "section": "es",
    "kind": "text",
    "en": "The mushroom at sunset",
-   "t": ""
+   "t": "夕阳下的蘑菇石"
   },
   {
    "key": "es.span[14]",
@@ -666,7 +666,7 @@
    "section": "es",
    "kind": "text",
    "en": "The camp",
-   "t": ""
+   "t": "营地"
   },
   {
    "key": "es.span[15]",
@@ -674,7 +674,7 @@
    "section": "es",
    "kind": "text",
    "en": "The tent at sunset",
-   "t": ""
+   "t": "夕阳下的帐篷"
   },
   {
    "key": "es.span[16]",
@@ -682,7 +682,7 @@
    "section": "es",
    "kind": "text",
    "en": "The camp",
-   "t": ""
+   "t": "营地"
   },
   {
    "key": "es.span[17]",
@@ -690,7 +690,7 @@
    "section": "es",
    "kind": "text",
    "en": "Under the Milky Way",
-   "t": ""
+   "t": "银河下"
   },
   {
    "key": "es.span[18]",
@@ -698,7 +698,7 @@
    "section": "es",
    "kind": "text",
    "en": "The camp",
-   "t": ""
+   "t": "营地"
   },
   {
    "key": "es.span[19]",
@@ -706,7 +706,7 @@
    "section": "es",
    "kind": "text",
    "en": "The lit tent",
-   "t": ""
+   "t": "亮着灯的帐篷"
   },
   {
    "key": "wrap.h1[0]",
@@ -714,7 +714,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The White Desert tour from Cairo: two days, one night under the stars",
-   "t": ""
+   "t": "从开罗出发的白沙漠之旅：两天，在星空下住一夜"
   },
   {
    "key": "wrap.p[0]",
@@ -722,7 +722,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Itinerary",
-   "t": "TripAdvisor 上15条评价中的三条，按原文语言照录。"
+   "t": "行程"
   },
   {
    "key": "wrap.p[1]",
@@ -730,7 +730,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Starting and ending in Cairo",
-   "t": "“A beautiful, peaceful, moonlit night in the White Desert, with tea by the fire. Karim was a great guide, and I really appreciated the relaxed pace of the experience. Highly recommended!”"
+   "t": "从开罗出发，回到开罗"
   },
   {
    "key": "daynum.h3[0]",
@@ -738,7 +738,7 @@
    "section": "daynum",
    "kind": "text",
    "en": "Day 1: Cairo - Bahariya Oasis - Black Desert - White Desert",
-   "t": ""
+   "t": "第1天：开罗 - 巴哈里亚绿洲 - 黑沙漠 - 白沙漠"
   },
   {
    "key": "tl-stop.div[0]",
@@ -746,7 +746,7 @@
    "section": "tl-stop",
    "kind": "text",
    "en": "Early morning · Departure from Cairo",
-   "t": ""
+   "t": "清晨 · 从开罗出发"
   },
   {
    "key": "when.li[0]",
@@ -754,7 +754,7 @@
    "section": "when",
    "kind": "text",
    "en": "Pick-up from your hotel in Cairo by private air-conditioned vehicle.",
-   "t": ""
+   "t": "在开罗的酒店用私人空调车接你。"
   },
   {
    "key": "when.li[1]",
@@ -762,7 +762,7 @@
    "section": "when",
    "kind": "text",
    "en": "Drive towards Bahariya Oasis through the Western Desert.",
-   "t": ""
+   "t": "穿过西部沙漠前往巴哈里亚绿洲。"
   },
   {
    "key": "when.li[2]",
@@ -770,7 +770,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy the scenic desert landscapes along the way.",
-   "t": ""
+   "t": "沿途欣赏沙漠风景。"
   },
   {
    "key": "when.li[3]",
@@ -778,7 +778,7 @@
    "section": "when",
    "kind": "text",
    "en": "Arrival in Bahariya Oasis after approximately 4-5 hours.",
-   "t": ""
+   "t": "约4-5小时后抵达巴哈里亚绿洲。"
   },
   {
    "key": "tl-stop.div[1]",
@@ -786,7 +786,7 @@
    "section": "tl-stop",
    "kind": "text",
    "en": "Arrival in Bahariya Oasis",
-   "t": ""
+   "t": "抵达巴哈里亚绿洲"
   },
   {
    "key": "when.li[4]",
@@ -794,7 +794,7 @@
    "section": "when",
    "kind": "text",
    "en": "Welcome at our local guesthouse.",
-   "t": ""
+   "t": "在我们的当地客栈受到接待。"
   },
   {
    "key": "when.li[5]",
@@ -802,7 +802,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy a freshly prepared Egyptian lunch.",
-   "t": ""
+   "t": "享用现做的埃及午餐。"
   },
   {
    "key": "when.li[6]",
@@ -810,7 +810,7 @@
    "section": "when",
    "kind": "text",
    "en": "Short break before starting the desert adventure.",
-   "t": ""
+   "t": "稍作休息，然后开始沙漠探险。"
   },
   {
    "key": "when.li[7]",
@@ -818,7 +818,7 @@
    "section": "when",
    "kind": "text",
    "en": "Meet your professional local Bedouin safari guide and transfer to a 4x4 Jeep.",
-   "t": ""
+   "t": "与当地专业贝都因向导会合，换乘4x4越野车。"
   },
   {
    "key": "tl-stop.div[2]",
@@ -826,7 +826,7 @@
    "section": "tl-stop",
    "kind": "text",
    "en": "Start the 4x4 desert safari",
-   "t": ""
+   "t": "开始4x4沙漠越野"
   },
   {
    "key": "when.strong[0]",
@@ -834,7 +834,7 @@
    "section": "when",
    "kind": "text",
    "en": "1. Black Desert",
-   "t": ""
+   "t": "1. 黑沙漠"
   },
   {
    "key": "when.li[8]",
@@ -842,7 +842,7 @@
    "section": "when",
    "kind": "text",
    "en": "Explore the spectacular volcanic mountains covered with black volcanic rocks.",
-   "t": ""
+   "t": "探索覆盖黑色火山岩的壮观火山山地。"
   },
   {
    "key": "when.li[9]",
@@ -850,7 +850,7 @@
    "section": "when",
    "kind": "text",
    "en": "Stop at panoramic viewpoints for photos.",
-   "t": ""
+   "t": "在观景点停下拍照。"
   },
   {
    "key": "when.li[10]",
@@ -858,7 +858,7 @@
    "section": "when",
    "kind": "text",
    "en": "Discover the unique geological landscape of the Black Desert.",
-   "t": ""
+   "t": "认识黑沙漠独特的地质景观。"
   },
   {
    "key": "when.strong[1]",
@@ -866,7 +866,7 @@
    "section": "when",
    "kind": "text",
    "en": "2. El Heiz Village",
-   "t": ""
+   "t": "2. 埃尔海兹村"
   },
   {
    "key": "when.li[11]",
@@ -874,7 +874,7 @@
    "section": "when",
    "kind": "text",
    "en": "Visit the beautiful desert village of El Heiz.",
-   "t": ""
+   "t": "走访沙漠中美丽的埃尔海兹村。"
   },
   {
    "key": "when.li[12]",
@@ -882,7 +882,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy a relaxing stop at a natural cold spring.",
-   "t": ""
+   "t": "在天然冷泉边轻松休息。"
   },
   {
    "key": "when.li[13]",
@@ -890,7 +890,7 @@
    "section": "when",
    "kind": "text",
    "en": "Experience the peaceful atmosphere of the oasis.",
-   "t": ""
+   "t": "感受绿洲安静的气息。"
   },
   {
    "key": "when.strong[2]",
@@ -898,7 +898,7 @@
    "section": "when",
    "kind": "text",
    "en": "3. Crystal Mountain",
-   "t": ""
+   "t": "3. 水晶山"
   },
   {
    "key": "when.li[14]",
@@ -906,7 +906,7 @@
    "section": "when",
    "kind": "text",
    "en": "Visit the famous Crystal Mountain.",
-   "t": ""
+   "t": "参观著名的水晶山。"
   },
   {
    "key": "when.li[15]",
@@ -914,7 +914,7 @@
    "section": "when",
    "kind": "text",
    "en": "Discover the natural quartz crystal formations.",
-   "t": ""
+   "t": "看看天然的石英结晶。"
   },
   {
    "key": "when.li[16]",
@@ -922,7 +922,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy time for photography and exploration.",
-   "t": ""
+   "t": "留出拍照和四处走走的时间。"
   },
   {
    "key": "when.strong[3]",
@@ -930,7 +930,7 @@
    "section": "when",
    "kind": "text",
    "en": "4. Agabat Valley",
-   "t": ""
+   "t": "4. 阿加巴特谷"
   },
   {
    "key": "when.li[17]",
@@ -938,7 +938,7 @@
    "section": "when",
    "kind": "text",
    "en": "Explore the breathtaking Agabat Valley.",
-   "t": ""
+   "t": "探索令人屏息的阿加巴特谷。"
   },
   {
    "key": "when.li[18]",
@@ -946,7 +946,7 @@
    "section": "when",
    "kind": "text",
    "en": "Admire its impressive white limestone formations and golden sand dunes.",
-   "t": ""
+   "t": "欣赏壮观的白石灰岩地貌和金色沙丘。"
   },
   {
    "key": "when.li[19]",
@@ -954,7 +954,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy one of the most beautiful landscapes in the Western Desert.",
-   "t": ""
+   "t": "享受西部沙漠最美的风景之一。"
   },
   {
    "key": "when.strong[4]",
@@ -962,7 +962,7 @@
    "section": "when",
    "kind": "text",
    "en": "5. Old White Desert",
-   "t": ""
+   "t": "5. 老白沙漠"
   },
   {
    "key": "when.li[20]",
@@ -970,7 +970,7 @@
    "section": "when",
    "kind": "text",
    "en": "Discover the unusual chalk formations shaped by wind and erosion.",
-   "t": ""
+   "t": "看看风蚀雕出的奇特白垩造型。"
   },
   {
    "key": "when.li[21]",
@@ -978,7 +978,7 @@
    "section": "when",
    "kind": "text",
    "en": "Explore the famous mushroom-shaped and other naturally sculpted rocks.",
-   "t": ""
+   "t": "走访著名的蘑菇石和其他天然雕出的岩石。"
   },
   {
    "key": "when.li[22]",
@@ -986,7 +986,7 @@
    "section": "when",
    "kind": "text",
    "en": "Stop at the best photography locations.",
-   "t": ""
+   "t": "在最好的拍照点停下。"
   },
   {
    "key": "when.strong[5]",
@@ -994,7 +994,7 @@
    "section": "when",
    "kind": "text",
    "en": "6. New White Desert",
-   "t": ""
+   "t": "6. 新白沙漠"
   },
   {
    "key": "when.li[23]",
@@ -1002,7 +1002,7 @@
    "section": "when",
    "kind": "text",
    "en": "Continue to the heart of the White Desert National Park.",
-   "t": ""
+   "t": "继续前往白沙漠国家公园的腹地。"
   },
   {
    "key": "when.li[24]",
@@ -1010,7 +1010,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy the incredible white chalk landscape.",
-   "t": ""
+   "t": "享受不可思议的白色白垩景观。"
   },
   {
    "key": "when.li[25]",
@@ -1018,7 +1018,7 @@
    "section": "when",
    "kind": "text",
    "en": "Watch the sunset over the spectacular desert formations.",
-   "t": ""
+   "t": "看夕阳落在壮观的沙漠造型上。"
   },
   {
    "key": "tl-stop.div[3]",
@@ -1026,7 +1026,7 @@
    "section": "tl-stop",
    "kind": "text",
    "en": "Evening · Bedouin camping experience",
-   "t": ""
+   "t": "傍晚 · 贝都因露营"
   },
   {
    "key": "when.li[26]",
@@ -1034,7 +1034,7 @@
    "section": "when",
    "kind": "text",
    "en": "Arrive at the selected camping location.",
-   "t": ""
+   "t": "抵达选定的营地位置。"
   },
   {
    "key": "when.li[27]",
@@ -1042,7 +1042,7 @@
    "section": "when",
    "kind": "text",
    "en": "Set up your Bedouin-style campsite.",
-   "t": ""
+   "t": "搭起贝都因风格的营地。"
   },
   {
    "key": "when.li[28]",
@@ -1050,7 +1050,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy a freshly prepared traditional Bedouin dinner.",
-   "t": ""
+   "t": "享用现做的传统贝都因晚餐。"
   },
   {
    "key": "when.li[29]",
@@ -1058,7 +1058,7 @@
    "section": "when",
    "kind": "text",
    "en": "Relax around the campfire.",
-   "t": ""
+   "t": "在篝火旁放松。"
   },
   {
    "key": "when.li[30]",
@@ -1066,7 +1066,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy Bedouin tea and the peaceful desert atmosphere.",
-   "t": ""
+   "t": "喝贝都因茶，享受安静的沙漠气氛。"
   },
   {
    "key": "when.li[31]",
@@ -1074,7 +1074,7 @@
    "section": "when",
    "kind": "text",
    "en": "Stargazing under the clear desert sky.",
-   "t": ""
+   "t": "在清澈的沙漠夜空下观星。"
   },
   {
    "key": "when.li[32]",
@@ -1082,7 +1082,7 @@
    "section": "when",
    "kind": "text",
    "en": "Overnight camping in the White Desert.",
-   "t": ""
+   "t": "在白沙漠露营过夜。"
   },
   {
    "key": "daynum.h3[1]",
@@ -1090,7 +1090,7 @@
    "section": "daynum",
    "kind": "text",
    "en": "Day 2: White Desert - Bahariya Oasis - Cairo",
-   "t": ""
+   "t": "第2天：白沙漠 - 巴哈里亚绿洲 - 开罗"
   },
   {
    "key": "tl-stop.div[4]",
@@ -1098,7 +1098,7 @@
    "section": "tl-stop",
    "kind": "text",
    "en": "Early morning",
-   "t": ""
+   "t": "清晨"
   },
   {
    "key": "when.li[33]",
@@ -1106,7 +1106,7 @@
    "section": "when",
    "kind": "text",
    "en": "Wake up to the beautiful sunrise over the White Desert.",
-   "t": ""
+   "t": "在白沙漠上的日出中醒来。"
   },
   {
    "key": "when.li[34]",
@@ -1114,7 +1114,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy the magical morning views and take unforgettable photos.",
-   "t": ""
+   "t": "享受清晨的迷人景色，拍下难忘的照片。"
   },
   {
    "key": "when.li[35]",
@@ -1122,7 +1122,7 @@
    "section": "when",
    "kind": "text",
    "en": "Fresh breakfast at the campsite.",
-   "t": ""
+   "t": "在营地吃新鲜早餐。"
   },
   {
    "key": "tl-stop.div[5]",
@@ -1130,7 +1130,7 @@
    "section": "tl-stop",
    "kind": "text",
    "en": "Morning desert exploration",
-   "t": ""
+   "t": "上午探索沙漠"
   },
   {
    "key": "when.li[36]",
@@ -1138,7 +1138,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy another opportunity to explore the White Desert.",
-   "t": ""
+   "t": "还有一次探索白沙漠的机会。"
   },
   {
    "key": "when.li[37]",
@@ -1146,7 +1146,7 @@
    "section": "when",
    "kind": "text",
    "en": "Visit additional chalk formations and unique natural sculptures.",
-   "t": ""
+   "t": "再看看别的白垩造型和独特的天然雕塑。"
   },
   {
    "key": "when.li[38]",
@@ -1154,7 +1154,7 @@
    "section": "when",
    "kind": "text",
    "en": "Take photos and enjoy the peaceful atmosphere of the desert.",
-   "t": ""
+   "t": "拍照，享受沙漠的安静。"
   },
   {
    "key": "tl-stop.div[6]",
@@ -1162,7 +1162,7 @@
    "section": "tl-stop",
    "kind": "text",
    "en": "Return to Bahariya Oasis",
-   "t": ""
+   "t": "返回巴哈里亚绿洲"
   },
   {
    "key": "when.li[39]",
@@ -1170,7 +1170,7 @@
    "section": "when",
    "kind": "text",
    "en": "Leave the White Desert by 4x4 Jeep.",
-   "t": ""
+   "t": "乘4x4越野车离开白沙漠。"
   },
   {
    "key": "when.li[40]",
@@ -1178,7 +1178,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy the desert scenery on the way back.",
-   "t": ""
+   "t": "回程路上欣赏沙漠风景。"
   },
   {
    "key": "when.li[41]",
@@ -1186,7 +1186,7 @@
    "section": "when",
    "kind": "text",
    "en": "Arrive at Bahariya Oasis.",
-   "t": ""
+   "t": "抵达巴哈里亚绿洲。"
   },
   {
    "key": "tl-stop.div[7]",
@@ -1194,7 +1194,7 @@
    "section": "tl-stop",
    "kind": "text",
    "en": "Return to Cairo",
-   "t": ""
+   "t": "返回开罗"
   },
   {
    "key": "when.li[42]",
@@ -1202,7 +1202,7 @@
    "section": "when",
    "kind": "text",
    "en": "Transfer to your private air-conditioned vehicle.",
-   "t": ""
+   "t": "换乘你的私人空调车。"
   },
   {
    "key": "when.li[43]",
@@ -1210,7 +1210,7 @@
    "section": "when",
    "kind": "text",
    "en": "Drive back to Cairo.",
-   "t": ""
+   "t": "返回开罗。"
   },
   {
    "key": "when.li[44]",
@@ -1218,7 +1218,7 @@
    "section": "when",
    "kind": "text",
    "en": "Drop-off at your hotel or agreed location.",
-   "t": ""
+   "t": "送到酒店或约定的地点。"
   },
   {
    "key": "ewd-top-price.span[0]",
@@ -1226,7 +1226,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "from $135",
-   "t": ""
+   "t": "135 美元起"
   },
   {
    "key": "ewd-top-price.span[1]",
@@ -1234,7 +1234,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "per person, and you pay after the trip",
-   "t": ""
+   "t": "每人，行程结束后付款"
   },
   {
    "key": "ewd-top-price.p[0]",
@@ -1242,7 +1242,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Or send the form below and we reply within 10 minutes.",
-   "t": ""
+   "t": "也可以填下面的表，我们10分钟内回复。"
   },
   {
    "key": "ewd-top-price.h2[0]",
@@ -1250,7 +1250,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Tell us your date",
-   "t": ""
+   "t": "告诉我们你的日期"
   },
   {
    "key": "ewd-top-price.span[2]",
@@ -1258,7 +1258,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Your name",
-   "t": ""
+   "t": "你的名字"
   },
   {
    "key": "ewd-top-price.span[3]",
@@ -1266,7 +1266,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Your date",
-   "t": ""
+   "t": "你的日期"
   },
   {
    "key": "ewd-top-price.span[4]",
@@ -1274,7 +1274,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "People",
-   "t": ""
+   "t": "人数"
   },
   {
    "key": "ewd-top-price.span[5]",
@@ -1282,7 +1282,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "WhatsApp number",
-   "t": ""
+   "t": "WhatsApp 号码"
   },
   {
    "key": "ewd-top-price.span[6]",
@@ -1290,7 +1290,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Email (optional)",
-   "t": ""
+   "t": "邮箱（可选）"
   },
   {
    "key": "ewd-top-price.span[7]",
@@ -1298,7 +1298,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Pickup area in Cairo",
-   "t": ""
+   "t": "开罗接送区域"
   },
   {
    "key": "ewd-top-price.span[8]",
@@ -1306,7 +1306,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Anything we should know (optional)",
-   "t": ""
+   "t": "还有什么要告诉我们的（可选）"
   },
   {
    "key": "enq-actions.button[0]",
@@ -1314,7 +1314,7 @@
    "section": "enq-actions",
    "kind": "text",
    "en": "Send enquiry",
-   "t": "发送咨询"
+   "t": "发送询问"
   },
   {
    "key": "enq-actions.a[0]",
@@ -1322,7 +1322,7 @@
    "section": "enq-actions",
    "kind": "text",
    "en": "Hurghada",
-   "t": ""
+   "t": "赫尔格达"
   },
   {
    "key": "enq-actions.a[1]",
@@ -1330,7 +1330,7 @@
    "section": "enq-actions",
    "kind": "text",
    "en": "Sharm el-Sheikh",
-   "t": ""
+   "t": "沙姆沙伊赫"
   },
   {
    "key": "enq-actions.a[2]",
@@ -1338,7 +1338,7 @@
    "section": "enq-actions",
    "kind": "text",
    "en": "Luxor",
-   "t": ""
+   "t": "卢克索"
   },
   {
    "key": "enq-actions.a[3]",
@@ -1346,7 +1346,7 @@
    "section": "enq-actions",
    "kind": "text",
    "en": "Alexandria",
-   "t": ""
+   "t": "亚历山大"
   },
   {
    "key": "enq-actions.a[4]",
@@ -1354,7 +1354,7 @@
    "section": "enq-actions",
    "kind": "text",
    "en": "Cairo",
-   "t": ""
+   "t": "开罗"
   },
   {
    "key": "wrap.p[2]",
@@ -1362,7 +1362,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The white marker is the White Desert, about 500 km southwest of Cairo - we drive you there and back.",
-   "t": "白沙沙漠里一个安静的月夜，在火堆边喝茶：向导很好，节奏轻松，值得推荐。"
+   "t": "白色的标记是白沙漠，在开罗西南约500公里处 - 我们送你过去，再接你回来。"
   },
   {
    "key": "bookcard.h3[0]",
@@ -1370,7 +1370,7 @@
    "section": "bookcard",
    "kind": "text",
    "en": "2-Day / 1-Night White Desert Safari",
-   "t": ""
+   "t": "白沙漠两日一夜越野行程"
   },
   {
    "key": "bookcard.div[0]",
@@ -1378,7 +1378,7 @@
    "section": "bookcard",
    "kind": "text",
    "en": "from anywhere in Cairo - your hotel, the airport, or any address you choose and back",
-   "t": ""
+   "t": "开罗任何地点接送 - 你的酒店、机场，或你指定的任何地址，往返都送"
   },
   {
    "key": "sub.li[0]",
@@ -1386,7 +1386,7 @@
    "section": "sub",
    "kind": "text",
    "en": "Private trip or shared departure, 1 to 10 people",
-   "t": ""
+   "t": "私人行程或拼团出发，1到10人"
   },
   {
    "key": "sub.p[0]",
@@ -1394,7 +1394,7 @@
    "section": "sub",
    "kind": "text",
    "en": "Write to us and we reply with the price and the open dates; you choose the date, and you pay after the trip.",
-   "t": ""
+   "t": "写信给我们，我们会回复价格和可出发的日期；日期由你定，行程结束后再付款。"
   },
   {
    "key": "sub.a[0]",
@@ -1402,7 +1402,7 @@
    "section": "sub",
    "kind": "text",
    "en": "whitedesert813@gmail.com",
-   "t": ""
+   "t": "whitedesert813@gmail.com"
   },
   {
    "key": "wrap.h2[0]",
@@ -1418,7 +1418,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "What’s included",
-   "t": "第一天"
+   "t": "包含内容"
   },
   {
    "key": "eyebrow.a[6]",
@@ -1426,7 +1426,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What is included, and what is not, in full detail →",
-   "t": ""
+   "t": "包含什么、不包含什么，详细说明 →"
   },
   {
    "key": "eyebrow.a[7]",
@@ -1434,7 +1434,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What the two days actually look like, hour by hour →",
-   "t": ""
+   "t": "这两天实际是怎么过的，按小时 →"
   },
   {
    "key": "eyebrow.h2[0]",
@@ -1442,7 +1442,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Everything on this trip, in the price.",
-   "t": "日出，蘑菇岩，回开罗。"
+   "t": "这趟行程的所有东西，都在价格里。"
   },
   {
    "key": "eyebrow.li[0]",
@@ -1450,7 +1450,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Private air-conditioned transportation from Cairo and back.",
-   "t": "开罗与巴哈里亚之间的往返交通"
+   "t": "开罗往返的私人空调车"
   },
   {
    "key": "eyebrow.li[1]",
@@ -1458,7 +1458,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Professional local English-speaking safari guide.",
-   "t": "沙漠里的4x4越野车行程"
+   "t": "会讲英语的当地专业沙漠向导"
   },
   {
    "key": "eyebrow.li[2]",
@@ -1466,7 +1466,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "4x4 Jeep safari throughout the desert.",
-   "t": "会讲阿拉伯语和英语的沙漠向导"
+   "t": "全程穿越沙漠的4x4越野车"
   },
   {
    "key": "eyebrow.li[3]",
@@ -1474,7 +1474,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "One night camping in the White Desert.",
-   "t": "营地里的帐篷、床垫、睡袋和毛毯"
+   "t": "在白沙漠露营一晚"
   },
   {
    "key": "eyebrow.li[4]",
@@ -1482,7 +1482,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Camping equipment, including tents and sleeping arrangements.",
-   "t": "行程中的餐食：午饭、晚饭和早饭"
+   "t": "露营装备，包括帐篷和睡具"
   },
   {
    "key": "eyebrow.li[5]",
@@ -1490,7 +1490,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "All meals during the trip: Day 1 lunch, Day 1 dinner, Day 2 breakfast.",
-   "t": "瓶装水、贝都因茶和晚上的篝火"
+   "t": "行程中的全部餐食：第1天午餐、第1天晚餐、第2天早餐"
   },
   {
    "key": "eyebrow.li[6]",
@@ -1498,7 +1498,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Bottled water and soft drinks.",
-   "t": "国家公园和露营许可"
+   "t": "瓶装水和软饮"
   },
   {
    "key": "eyebrow.li[7]",
@@ -1506,7 +1506,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Bedouin tea and campfire experience.",
-   "t": ""
+   "t": "贝都因茶和篝火体验"
   },
   {
    "key": "eyebrow.li[8]",
@@ -1514,7 +1514,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "National Park entrance fees.",
-   "t": ""
+   "t": "国家公园门票"
   },
   {
    "key": "eyebrow.li[9]",
@@ -1522,7 +1522,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "All transfers mentioned in the itinerary.",
-   "t": ""
+   "t": "行程中提到的所有接送"
   },
   {
    "key": "eyebrow.h3[0]",
@@ -1530,7 +1530,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Not in the price",
-   "t": ""
+   "t": "价格不含"
   },
   {
    "key": "eyebrow.li[10]",
@@ -1538,7 +1538,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Your hotel in Cairo before or after the trip",
-   "t": ""
+   "t": "行程前后的开罗住宿"
   },
   {
    "key": "eyebrow.li[11]",
@@ -1546,7 +1546,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Personal extras and souvenirs",
-   "t": ""
+   "t": "个人消费和纪念品"
   },
   {
    "key": "eyebrow.li[12]",
@@ -1554,7 +1554,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Tips for the team",
-   "t": ""
+   "t": "给团队的小费"
   },
   {
    "key": "eyebrow.li[13]",
@@ -1562,7 +1562,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Travel insurance",
-   "t": ""
+   "t": "旅行保险"
   },
   {
    "key": "note-price.a[0]",
@@ -1570,7 +1570,7 @@
    "section": "note-price",
    "kind": "text",
    "en": "booking and cancellation policy",
-   "t": ""
+   "t": "预订和取消规则"
   },
   {
    "key": "note-price.a[1]",
@@ -1578,7 +1578,7 @@
    "section": "note-price",
    "kind": "text",
    "en": "Ask us on WhatsApp →",
-   "t": ""
+   "t": "在 WhatsApp 上问我们 →"
   },
   {
    "key": "wrap.div[1]",
@@ -1586,7 +1586,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Before you book",
-   "t": "第二天"
+   "t": "出发前须知"
   },
   {
    "key": "eyebrow.h2[1]",
@@ -1594,7 +1594,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Who this trip suits, and who it does not",
-   "t": "价格里包含什么。"
+   "t": "这趟行程适合谁，不适合谁"
   },
   {
    "key": "eyebrow.a[8]",
@@ -1602,7 +1602,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "who the White Desert suits and who it does not",
-   "t": ""
+   "t": "白沙漠适合谁、不适合谁"
   },
   {
    "key": "eyebrow.p[0]",
@@ -1610,7 +1610,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "A couple who wants privacy should take the private trip rather than a shared departure, because the camp and the evening are shared. If you are bringing children, tell us their ages when you book and the stops get planned around them.",
-   "t": "不包含：开罗的酒店、个人消费，以及给团队的小费。"
+   "t": "想要私密的情侣应该选私人行程而不是拼团出发，因为营地和傍晚是共享的。如果带孩子来，预订时告诉我们年龄，停靠点会按他们来安排。"
   },
   {
    "key": "eyebrow.b[0]",
@@ -1618,7 +1618,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "It suits you",
-   "t": "日出"
+   "t": "适合你"
   },
   {
    "key": "eyebrow.b[1]",
@@ -1626,7 +1626,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "It does not suit you",
-   "t": "早上"
+   "t": "不适合你"
   },
   {
    "key": "eyebrow.p[1]",
@@ -1634,7 +1634,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "It also does not suit a tight itinerary. The trip takes two full days: pickup is around 07:00 on day 1 and drop-off around 17:00-18:00 on day 2, so the day you come back is not a day for a museum. And in the middle of summer the heat changes the trip; October to May is the season, and summer dates are on request.",
-   "t": "营地是我们自己的：团队在日落前开过去搭好，第二天早上收走，所以只有你们这一组人，不是和别的车共用的营地。每人一份帐篷、床垫、睡袋和毛毯，晚上在营地生火，另有一个单独的厕所帐篷。没有电，也没有淋浴。冬天夜里会降到5度左右，睡觉的东西我们准备，保暖的衣服请您自己带。"
+   "t": "它也不适合排得很紧的行程。这趟要走满两天：第1天早上7点左右接你，第2天下午5-6点送到，所以回来的那天不是逛博物馆的日子。盛夏时炎热会改变这趟行程；季节是10月到5月，夏天的日期需要单独询问。"
   },
   {
    "key": "eyebrow.a[9]",
@@ -1642,7 +1642,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "day trip or overnight",
-   "t": ""
+   "t": "一日游还是过夜"
   },
   {
    "key": "eyebrow.a[10]",
@@ -1650,7 +1650,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "White Desert or Siwa",
-   "t": ""
+   "t": "白沙漠还是锡瓦"
   },
   {
    "key": "eyebrow.a[11]",
@@ -1658,7 +1658,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Fayoum",
-   "t": ""
+   "t": "法尤姆"
   },
   {
    "key": "eyebrow.a[12]",
@@ -1666,7 +1666,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "one page",
-   "t": ""
+   "t": "一页看完"
   },
   {
    "key": "eyebrow.a[13]",
@@ -1674,7 +1674,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "how to choose an operator",
-   "t": ""
+   "t": "怎么选经营者"
   },
   {
    "key": "eyebrow.a[14]",
@@ -1682,7 +1682,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "what the cold does to the trip",
-   "t": ""
+   "t": "寒冷对行程有什么影响"
   },
   {
    "key": "wrap.div[2]",
@@ -1690,7 +1690,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Pickup",
-   "t": "包含项目"
+   "t": "接送"
   },
   {
    "key": "eyebrow.h2[2]",
@@ -1698,7 +1698,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Where we collect you in Cairo",
-   "t": "营地是什么样"
+   "t": "我们在开罗哪里接你"
   },
   {
    "key": "eyebrow.p[2]",
@@ -1706,7 +1706,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Any address in Cairo or Giza you choose, and you do not have to come to a meeting point to find us.",
-   "t": "季节是10月到5月，夏天也可以按需安排。日期由您选，没有固定的出发日。夜里冷得快，即使春天也请带一件保暖的外套。手电或头灯、充电宝、能走岩石和沙丘的鞋、太阳镜、防晒和挡风的围巾、水壶，还有护照。营地没有地方买东西，水我们会带够。"
+   "t": "开罗或吉萨你指定的任何地址，你不必跑到集合点来找我们。"
   },
   {
    "key": "eyebrow.p[3]",
@@ -1714,7 +1714,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "We collect you at the address you give us: a hotel, an apartment, the airport or any address you send. Downtown, Zamalek, the pyramids area, Maadi, New Cairo and the airport hotels are the ones we are asked for most, and they are all the same arrangement: the car comes to you.",
-   "t": "大约约4小时。路上会短暂停留，到巴哈里亚绿洲后换乘4x4越野车。"
+   "t": "我们到你给的地址去接：酒店、公寓、机场或你发来的任何地址。市中心、扎马雷克、金字塔区、马阿迪、新开罗和机场酒店是问得最多的，安排都一样：车到你那里。"
   },
   {
    "key": "eyebrow.p[4]",
@@ -1722,7 +1722,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Pickup is around 07:00 on day 1. Send us the address on WhatsApp the day before, and we confirm the plan with you then. If you are arriving at the airport, send your arrival time and we will confirm whether the pickup fits the departure.",
-   "t": "没有。营地在沙漠里，扎在白色岩层之间；有帐篷、床垫、睡袋和毛毯，晚上生篝火。建议自带充电宝。 营地里没有淋浴，也没有电；有单独的厕所帐篷。"
+   "t": "第1天早上7点左右接你。前一天在WhatsApp上把地址发给我们，我们会和你确认安排。如果坐飞机抵达，把到达时间发给我们，我们会确认接送是否和出发时间对得上。"
   },
   {
    "key": "eyebrow.a[15]",
@@ -1730,7 +1730,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Cairo to the White Desert",
-   "t": ""
+   "t": "从开罗到白沙漠"
   },
   {
    "key": "eyebrow.a[16]",
@@ -1738,7 +1738,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "how pickup in Cairo works",
-   "t": ""
+   "t": "开罗的接送怎么安排"
   },
   {
    "key": "wrap.div[3]",
@@ -1746,7 +1746,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The drive",
-   "t": "常见问题"
+   "t": "车程"
   },
   {
    "key": "eyebrow.h2[3]",
@@ -1754,7 +1754,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The road down, stage by stage",
-   "t": "什么时候去，带什么"
+   "t": "往南的路，一段一段说"
   },
   {
    "key": "eyebrow.a[17]",
@@ -1762,7 +1762,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Bahariya Oasis",
-   "t": ""
+   "t": "巴哈里亚绿洲"
   },
   {
    "key": "eyebrow.a[18]",
@@ -1770,7 +1770,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "how to get to the White Desert",
-   "t": ""
+   "t": "怎么去白沙漠"
   },
   {
    "key": "eyebrow.p[5]",
@@ -1778,7 +1778,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Most drivers leave Cairo through Giza and 6th of October, join the desert road toward Fayoum, and then turn north-west across open desert to the oasis. The other way is the Cairo to Alexandria desert road and the Bahariya turnoff: a little longer, and busier with lorries. Either way it is about 370 km of paved highway, about four hours with one stop, and there is a service area with fuel and bathrooms roughly halfway.",
-   "t": "时间是大约的。向导会根据当天的光线和团队的节奏调整。"
+   "t": "多数司机从吉萨和十月六日城出开罗，接上往法尤姆的沙漠公路，再向西北穿过开阔沙漠到绿洲。另一条是开罗到亚历山大的沙漠公路转巴哈里亚，稍长一些，货车也多。两条都是约370公里柏油路，中途停一次约四小时，半路有加油和洗手间的服务区。"
   },
   {
    "key": "eyebrow.p[6]",
@@ -1786,7 +1786,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What you see on the way is the point of the drive rather than a gap between two places. The green of the Nile valley gives way to open desert long before you arrive, and then the palm trees of Bahariya come up out of it: olive and date orchards, small villages, and water standing between the palms.",
-   "t": "白沙漠是开罗西南约500公里的保护区，靠近法拉夫拉绿洲。我们在开罗您指定的地点接您，乘四驱车往返。"
+   "t": "路上的风景本身就是这趟车的意义，不是两地之间的空白。尼罗河谷的绿色在到达之前很久就让位给开阔沙漠，然后巴哈里亚的棕榈树从沙里冒出来：橄榄园和椰枣园、小村子，还有棕榈之间积着的水。"
   },
   {
    "key": "eyebrow.a[19]",
@@ -1794,7 +1794,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Black Desert guide",
-   "t": ""
+   "t": "黑沙漠指南"
   },
   {
    "key": "wrap.div[4]",
@@ -1802,7 +1802,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Packing",
-   "t": ""
+   "t": "行李准备"
   },
   {
    "key": "eyebrow.h2[4]",
@@ -1810,7 +1810,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What to bring, and what to leave at the hotel",
-   "t": "常见问题。"
+   "t": "带什么，什么留在酒店"
   },
   {
    "key": "eyebrow.p[7]",
@@ -1818,7 +1818,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The camp provides more than most people expect, and the desert asks for less than most people pack.",
-   "t": "两天一夜，在开罗您指定的地点出发并返回。小团，1到10位客人。"
+   "t": "营地提供的东西比多数人预期的多，沙漠要求你带的比多数人打包的少。"
   },
   {
    "key": "eyebrow.p[8]",
@@ -1826,7 +1826,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "You do not need your own tent, sleeping bag or cooking gear: it is all there at the camp.",
-   "t": "10月到5月：白天温和晴朗，夜晚寒冷清澈。"
+   "t": "你不需要自带帐篷、睡袋或炊具，营地里都有。"
   },
   {
    "key": "eyebrow.p[9]",
@@ -1834,7 +1834,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Bring warm layers for the night, sunscreen, sunglasses and a camera. The afternoon is hot and the night is cold, and winter nights drop to 7°C in December and 5°C in January, colder in a cold snap, which is what the thick blankets on your mattress are for. Bring a small torch and a power bank if you need them: there is no electricity at camp and no light except the fire and the stars.",
-   "t": "不需要。开车、搭营和做饭都由我们的贝都因向导负责。您带上夜里穿的保暖衣物、防晒霜、太阳镜和相机就好。"
+   "t": "带上夜里穿的保暖层、防晒霜、太阳镜和相机。下午热，夜里冷，冬天12月夜里降到7°C、1月5°C，寒潮时更冷，你床垫上那几床厚毯子就是为这个准备的。需要的话带个小手电和充电宝：营地没有电，除了火光和星星没有别的光。"
   },
   {
    "key": "eyebrow.a[20]",
@@ -1842,7 +1842,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "what to pack for White Desert camping",
-   "t": ""
+   "t": "白沙漠露营要带什么"
   },
   {
    "key": "eyebrow.a[21]",
@@ -1850,7 +1850,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "White Desert tour price",
-   "t": ""
+   "t": "白沙漠行程价格"
   },
   {
    "key": "wrap.div[5]",
@@ -1858,7 +1858,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Inside the park",
-   "t": ""
+   "t": "公园之内"
   },
   {
    "key": "eyebrow.a[22]",
@@ -1866,7 +1866,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "the checkpoint",
-   "t": ""
+   "t": "检查站"
   },
   {
    "key": "eyebrow.p[10]",
@@ -1874,7 +1874,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The White Desert is a protected area, and the paperwork is part of what you booked.",
-   "t": "适合。小团里独自出行的客人一路都是这个友善团队的一员。"
+   "t": "白沙漠是保护区，那些手续也是你预订的一部分。"
   },
   {
    "key": "eyebrow.p[11]",
@@ -1882,7 +1882,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Egypt declared the White Desert a protected area in January 2002, and it is managed as a national park: about 3,010 square kilometres at the northern end of the Farafra depression, with rangers, permits and rules. From the Agabat valley onward on day 1 you are inside it.",
-   "t": "网站有17种语言。预订通过WhatsApp进行，用您自己的语言写就可以。"
+   "t": "埃及在2002年1月把白沙漠列为保护区，按国家公园管理：位于法拉夫拉洼地北端，约3,010平方公里，有巡护员、许可和规矩。第1天从阿加巴特谷起，你就在它里面了。"
   },
   {
    "key": "eyebrow.p[12]",
@@ -1890,7 +1890,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "There is a ranger checkpoint on the way in. The national park and camping permits are part of the trip, and you do not apply for anything yourself: nothing is paid at a gate, and you are not asked to produce a permit. The guide who knows the tracks, the permitted camping places and the rangers' instructions is the same guide you spend the two days with.",
-   "t": "在WhatsApp上写给我们：+20 127 822 0004。告诉我们日期和人数，我们会回复确切价格、空余日期和其余细节。您直接和带队的团队沟通。"
+   "t": "进去的路上有巡护检查站。国家公园和露营的许可都包含在行程里，你不用自己去申请：门口不收费，也不会有人要你出示许可。熟悉路线、允许扎营的地点和巡护员要求的向导，就是陪你走完这两天的同一位向导。"
   },
   {
    "key": "eyebrow.p[13]",
@@ -1898,7 +1898,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "One rule is worth knowing before you arrive, because it is the one visitors break without realising it exists: nothing leaves the park. No chalk, no crystal, no fossils, no plants. What you take out is a photograph.",
-   "t": ""
+   "t": "有一条规矩值得在到达前知道，因为这是游客在不知情时最容易犯的一条：公园里的东西一样都不带走。不带白垩，不带水晶，不带化石，不带植物。你带走的是一张照片。"
   },
   {
    "key": "eyebrow.a[23]",
@@ -1906,7 +1906,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "White Desert National Park guide",
-   "t": ""
+   "t": "白沙漠国家公园指南"
   },
   {
    "key": "wrap.div[6]",
@@ -1914,7 +1914,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Reading the trip",
-   "t": ""
+   "t": "读懂这趟行程"
   },
   {
    "key": "eyebrow.h2[5]",
@@ -1922,7 +1922,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What the two days feel like",
-   "t": ""
+   "t": "这两天是什么感觉"
   },
   {
    "key": "eyebrow.p[14]",
@@ -1930,7 +1930,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The itinerary tells you where you are. This is about what it is like to be there.",
-   "t": ""
+   "t": "行程告诉你人在哪里。这一段说的是待在那里是什么感觉。"
   },
   {
    "key": "eyebrow.b[2]",
@@ -1938,7 +1938,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The first day is movement.",
-   "t": "中午"
+   "t": "第一天是移动。"
   },
   {
    "key": "eyebrow.b[3]",
@@ -1946,7 +1946,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The evening is the point.",
-   "t": "返程"
+   "t": "傍晚才是重点。"
   },
   {
    "key": "eyebrow.a[24]",
@@ -1954,7 +1954,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "an evening in the desert",
-   "t": ""
+   "t": "沙漠里的一个傍晚"
   },
   {
    "key": "eyebrow.b[4]",
@@ -1962,7 +1962,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The second day is short and bright.",
-   "t": "17:00-18:00"
+   "t": "第二天短而明亮。"
   },
   {
    "key": "eyebrow.h2[6]",
@@ -1970,7 +1970,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "How to make the most of it",
-   "t": ""
+   "t": "怎样玩得最充分"
   },
   {
    "key": "eyebrow.p[15]",
@@ -1978,7 +1978,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Get up for the sunrise even if the night was cold; it is the best forty minutes of the trip and it does not repeat. Bring a warm layer, shoes that cope with sand, a torch and a power bank. Keep the second day free: you are back in the evening, but not at a time that suits a dinner booking you have to hurry for.",
-   "t": ""
+   "t": "就算夜里冷，也起来看日出；那是整趟行程最好的四十分钟，而且不会重来。带一件保暖层、能对付沙子的鞋、手电和充电宝。第二天留空：你傍晚就回来，但不是那种赶得上饭局的时间。"
   },
   {
    "key": "eyebrow.p[16]",
@@ -1986,7 +1986,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Tell us at the booking stage if anyone in your group has a health need, travels with children, or wants something particular from the trip, such as a night with no other groups or a stop for photographs. We would rather plan it with you than find out at the camp. The price is one number per person, it covers the round trip, the 4x4, the guide, the camp, the meals, water and tea and the park permits, and you pay after the trip.",
-   "t": ""
+   "t": "预订时告诉我们：如果有人有健康方面的需要、带着孩子，或者对这趟行程有特别的要求，比如想要一个没有别的团队的夜晚，或者为拍照停一停。我们宁愿事先和你一起安排，也不想在营地才知道。价格是每人一个数字，包含往返、4x4、向导、营地、餐食、水和茶，以及公园许可，行程结束后再付款。"
   },
   {
    "key": "eyebrow.p[17]",
@@ -1994,7 +1994,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "If you are comparing this with other operators, put the same questions to each: where do you sleep, who drives, who guides, what is in the price, and when do I pay. Those five answers tell you more than any photograph.",
-   "t": ""
+   "t": "如果你在和其他经营者比较，把同样的问题问每一家：睡在哪里、谁开车、谁带路、价格里含什么、什么时候付款。这五个答案比任何照片都说明问题。"
   },
   {
    "key": "eyebrow.p[18]",
@@ -2002,7 +2002,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "A last practical point: the trip runs from October to May, so if your dates fall in that window, message us on WhatsApp with the day you have in mind and we will tell you whether it is free. There is no deposit, and you pay after the trip, so asking about a date commits you to nothing.",
-   "t": ""
+   "t": "最后一点实用信息：行程从10月到5月，如果你的日期在这个区间，在WhatsApp上把想去的日子发给我们，我们会告诉你那天是否空着。没有定金，行程结束后再付款，所以问一个日期不构成任何承诺。"
   },
   {
    "key": "wrap.div[7]",
@@ -2010,7 +2010,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Practical",
-   "t": ""
+   "t": "实用信息"
   },
   {
    "key": "eyebrow.h2[7]",
@@ -2018,7 +2018,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What the White Desert is made of",
-   "t": ""
+   "t": "白沙漠是什么做成的"
   },
   {
    "key": "eyebrow.p[19]",
@@ -2026,7 +2026,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The white shapes are chalk, and the chalk is the floor of a sea that is no longer there. Wind and sand have been carving it for around a million years, and the formations stand on a flat limestone platform covered with fine sand: pinnacles, mounds, ridges, and the shapes everybody names, the mushroom, the chicken, the ice-cream cone.",
-   "t": ""
+   "t": "那些白色的形状是白垩，而白垩是一片已经不在了的海的海底。风和沙雕了大约一百万年，造型立在一片覆着细沙的平坦石灰岩台地上：尖塔、土丘、岩脊，还有大家都爱叫的名字，蘑菇、鸡、冰淇淋筒。"
   },
   {
    "key": "eyebrow.p[20]",
@@ -2034,7 +2034,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Egypt declared the area a protected area in January 2002, and it is managed as a national park. It covers about 3,010 square kilometres in the Western Desert, at the northern end of the Farafra depression, and it holds more than the white chalk: the cliffs along the northern edge of the depression, dunes reaching in from the Great Sand Sea, the vegetated Wadi Hennis, and two small uninhabited oases.",
-   "t": ""
+   "t": "埃及在2002年1月把这片区域列为保护区，按国家公园管理。它在西部沙漠里占地约3,010平方公里，位于法拉夫拉洼地北端，有的不只是白色白垩：洼地北缘的断崖、从大沙海伸进来的沙丘、有植被的瓦迪亨尼斯，还有两处无人居住的小绿洲。"
   },
   {
    "key": "eyebrow.p[21]",
@@ -2042,7 +2042,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "In the southern part of the park the limestone layers carry fossils of invertebrates and prehistoric shark teeth. Chalk is soft. It looks permanent in a photograph and it is not, which is why we ask you not to climb the formations and not to carve anything into them.",
-   "t": ""
+   "t": "在公园南部，石灰岩层里有无脊椎动物化石和史前鲨鱼牙。白垩很软。照片里它像是永久的，其实不是，所以我们请你不要爬那些造型，也不要在上面刻任何东西。"
   },
   {
    "key": "wmo-groups.span[0]",
@@ -2050,7 +2050,7 @@
    "section": "wmo-groups",
    "kind": "text",
    "en": "The rock, and why it looks like this",
-   "t": ""
+   "t": "岩石，以及它为什么长这样"
   },
   {
    "key": "wmo-groups.span[1]",
@@ -2058,7 +2058,7 @@
    "section": "wmo-groups",
    "kind": "text",
    "en": "4 sections",
-   "t": ""
+   "t": "4个部分"
   },
   {
    "key": "wmo-body.h2[0]",
@@ -2066,7 +2066,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Why the desert looks like this",
-   "t": ""
+   "t": "沙漠为什么长这样"
   },
   {
    "key": "wmo-body.p[0]",
@@ -2074,7 +2074,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Most people arrive expecting sand and find something closer to a sculpture park, and the reason is geology rather than decoration.",
-   "t": ""
+   "t": "多数人来了以为会看到沙，结果更像走进一座雕塑公园，原因在地质，不在装饰。"
   },
   {
    "key": "wmo-body.p[1]",
@@ -2082,7 +2082,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The white rock is chalk, laid down as the floor of a shallow sea. When the sea went, the chalk stayed, in layers, some harder than others. Wind carries sand at ankle height, and sand grinds. It eats the soft layers faster than the hard ones, so what is left standing is what happened to be tougher: caps of harder rock on stalks of softer chalk. That is why the shapes read as mushrooms and chickens rather than as random stones. It is the same process that makes a hoodoo anywhere in the world, running on a different rock.",
-   "t": ""
+   "t": "白色的岩石是白垩，是浅海的海底堆积成的。海水退去，白垩留了下来，一层一层，有的比别的硬。风把沙贴着脚踝吹过来，沙会磨。它磨软层比磨硬层快，所以最后站着的是碰巧更结实的部分：硬岩像帽子一样盖在软白垩的柱子上。这就是为什么这些形状看起来像蘑菇和鸡，而不像随意的石头。世界上任何地方造出土柱岩的都是同一个过程，只是换了一种岩石。"
   },
   {
    "key": "wmo-body.p[2]",
@@ -2090,7 +2090,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The black hills north of the reserve are the opposite story. They are volcanic, capped with dark rock and iron-rich stone over orange sand. Between the two, in one afternoon, you drive through two different geological arguments.",
-   "t": ""
+   "t": "保护区北边的黑山是相反的故事。它们是火山，橙色的沙上盖着深色岩石和含铁的石头。一个下午之间，你穿过了两套不同的地质说法。"
   },
   {
    "key": "wmo-body.p[3]",
@@ -2098,7 +2098,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Crystal Mountain is quartz, a ridge of it standing out of the sand. Agabat is limestone, golden rather than white. The whole route is a sequence of different rocks in a few hours, which is why people who do not care about geology still notice it.",
-   "t": ""
+   "t": "水晶山是石英，一道石英岩脊从沙里立起来。阿加巴特是石灰岩，金黄色而不是白色。整条路线在几个小时里经过一连串不同的岩石，这就是不关心地质的人也会注意到它的原因。"
   },
   {
    "key": "wmo-body.p[4]",
@@ -2106,7 +2106,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "And the chalk is soft. A footprint in it lasts. That is the reason for the rule about not climbing: you are not walking on stone, you are walking on something closer to hardened clay.",
-   "t": ""
+   "t": "而且白垩很软。一个脚印会留下来。这就是不能攀爬那条规矩的来由：你踩的不是石头，是更接近硬泥的东西。"
   },
   {
    "key": "wmo-body.h2[1]",
@@ -2114,7 +2114,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The four stops before the white",
-   "t": ""
+   "t": "白色之前的四个停靠点"
   },
   {
    "key": "wmo-body.p[5]",
@@ -2122,7 +2122,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The White Desert is the end of an afternoon, not the whole of it. Between Bahariya and the camp the same route passes four places, in this order.",
-   "t": ""
+   "t": "白沙漠是一个下午的结尾，不是整个下午。从巴哈里亚到营地，同一条路按这个顺序经过四个地方。"
   },
   {
    "key": "wmo-body.b[0]",
@@ -2130,7 +2130,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The Black Desert.",
-   "t": ""
+   "t": "黑沙漠。"
   },
   {
    "key": "wmo-body.b[1]",
@@ -2138,7 +2138,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "El Heiz cold spring.",
-   "t": ""
+   "t": "埃尔海兹冷泉。"
   },
   {
    "key": "wmo-body.b[2]",
@@ -2146,7 +2146,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Crystal Mountain.",
-   "t": ""
+   "t": "水晶山。"
   },
   {
    "key": "wmo-body.b[3]",
@@ -2154,7 +2154,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Agabat Valley.",
-   "t": ""
+   "t": "阿加巴特谷。"
   },
   {
    "key": "wmo-body.p[6]",
@@ -2162,7 +2162,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "What the photographs do not carry is the walking between them. You step off the track onto black gravel that shifts underfoot, what you hear is the wind and your own boots, and the hills are close enough to touch and small enough to climb.",
-   "t": ""
+   "t": "照片带不走的是它们之间的走路。你从车辙上下来，踩上脚底会滑动的黑色砾石，听到的是风和自己的靴子，而那些山近得能摸到，小得能爬上去。"
   },
   {
    "key": "wmo-body.h2[2]",
@@ -2170,7 +2170,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The reserve in numbers",
-   "t": ""
+   "t": "用数字看保护区"
   },
   {
    "key": "wmo-body.p[7]",
@@ -2178,7 +2178,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The protected area was declared in January 2002 and covers about 3,010 square kilometres at the northern end of the Farafra depression. The chalk has been shaped by wind and sand for around a million years. The drive from Cairo is roughly 370 kilometres each way, about four hours with one stop. The camp sits inside the reserve, and the whole trip is about 36 hours door to door, of which eight or nine are on the road.",
-   "t": ""
+   "t": "保护区在2002年1月设立，位于法拉夫拉洼地北端，约3,010平方公里。白垩被风和沙雕了大约一百万年。从开罗单程约370公里，中途停一次约四小时。营地在保护区内，整趟行程从门到门约36小时，其中八九个小时在路上。"
   },
   {
    "key": "wmo-body.h2[3]",
@@ -2186,7 +2186,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The rules inside the reserve",
-   "t": ""
+   "t": "保护区里的规矩"
   },
   {
    "key": "wmo-body.p[8]",
@@ -2194,7 +2194,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The White Desert is a protected area, not open desert. The rules are few and they are not optional.",
-   "t": ""
+   "t": "白沙漠是保护区，不是随便走的荒漠。规矩不多，但不是可选项。"
   },
   {
    "key": "wmo-body.p[9]",
@@ -2202,7 +2202,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Do not climb the formations. Chalk is soft, it looks permanent and it is not, and a foot does damage that will still be there in twenty years. Do not carve or write anything into the rock. Do not take pieces of chalk or fossils home. Take your rubbish back out with you; the camp is packed out the same way it is packed in.",
-   "t": ""
+   "t": "不要爬那些造型。白垩软，看着永久其实不是，一个脚印造成的损伤二十年后还在。不要在岩石上刻字或写字。不要把白垩块或化石带回家。垃圾自己带出去；营地也是怎么装进来就怎么装出去。"
   },
   {
    "key": "wmo-body.p[10]",
@@ -2210,7 +2210,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The permits for the park and for camping are arranged for you as part of the trip, and there is a checkpoint on the way in. That is what the paperwork in the car is.",
-   "t": ""
+   "t": "公园和露营的许可都替你办好了，属于行程的一部分，进去的路上有检查站。车里的那些文件就是它。"
   },
   {
    "key": "wmo-body.span[0]",
@@ -2218,7 +2218,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The two days, hour by hour",
-   "t": ""
+   "t": "这两天，按小时说"
   },
   {
    "key": "wmo-body.span[1]",
@@ -2226,7 +2226,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "1 sections",
-   "t": ""
+   "t": "1个部分"
   },
   {
    "key": "wmo-body.h2[4]",
@@ -2234,7 +2234,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "A night at the camp, hour by hour",
-   "t": ""
+   "t": "营地的夜晚，按小时说"
   },
   {
    "key": "wmo-body.p[11]",
@@ -2242,7 +2242,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Nobody plans the evening at camp, and that is why it works. This is the shape it usually takes.",
-   "t": ""
+   "t": "营地的傍晚没人安排，所以它才成。通常是这个样子。"
   },
   {
    "key": "wmo-body.p[12]",
@@ -2250,7 +2250,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "You arrive before sunset, while the light is still doing the thing it does on the chalk. The tents are already up and the mattresses are in them. People walk out among the formations with a phone in one hand and then, after ten minutes, put the phone away, because there is nothing to send it to.",
-   "t": ""
+   "t": "你在日落前到，光还在白垩上做着它的事。帐篷已经支好，床垫也铺在里面。人们一只手拿着手机走到造型之间，十分钟后把手机收起来，因为没有信号可以发给谁。"
   },
   {
    "key": "wmo-body.p[13]",
@@ -2258,7 +2258,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The sun goes down quickly in the desert, without the long dusk of a city. The fire is lit, dinner is cooked on it, and the group sits around it because that is where the warmth and the tea are. This is the hour when people who arrived as strangers start talking.",
-   "t": ""
+   "t": "沙漠里太阳落得快，没有城市那种长长的黄昏。火升起来，晚饭在火上做，大家围着它坐，因为暖和和茶都在那儿。这是原本陌生的人开始说话的那个小时。"
   },
   {
    "key": "wmo-body.p[14]",
@@ -2266,7 +2266,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Then the fire dies down and the sky takes over. With no town lights, the Milky Way is not a photograph, it is a band across the sky. Guests who have never seen it usually go quiet for a while.",
-   "t": ""
+   "t": "然后火低下去，天空接手。没有城镇的灯光，银河不是一张照片，是横过天空的一条带。从没见过它的客人通常会安静一会儿。"
   },
   {
    "key": "wmo-body.p[15]",
@@ -2274,7 +2274,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Sleep comes earlier than people expect. The tent is dark, the blankets are thick, and the desert is silent in a way that takes getting used to. The people who sleep in the open instead of the tent usually say it was the best part.",
-   "t": ""
+   "t": "睡意比人们预想的来得早。帐篷是黑的，毯子是厚的，沙漠的安静需要一点时间才习惯。睡在帐篷外的人后来说，那是最棒的一段。"
   },
   {
    "key": "wmo-body.span[2]",
@@ -2282,7 +2282,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The night sky, and the photographs",
-   "t": ""
+   "t": "夜空与照片"
   },
   {
    "key": "wmo-body.span[3]",
@@ -2290,7 +2290,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "3 sections",
-   "t": ""
+   "t": "3个部分"
   },
   {
    "key": "wmo-body.h2[5]",
@@ -2298,7 +2298,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Photography, and the sky",
-   "t": ""
+   "t": "摄影与天空"
   },
   {
    "key": "wmo-body.p[16]",
@@ -2306,7 +2306,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The best hour of the whole trip is the last one before sunset, when the chalk goes from white to pink to grey in under an hour and the light does the work for you. The second best is the first hour after sunrise, for the same reason in reverse.",
-   "t": ""
+   "t": "整趟行程最好的一小时是日落前那一个小时，白垩在一小时内从白变粉再变灰，光替你把活干了。第二好的是日出后那一小时，同一个道理反过来。"
   },
   {
    "key": "wmo-body.p[17]",
@@ -2314,7 +2314,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "At night there are no town lights over the camp. If you have never seen the Milky Way with your own eyes, this is the place where most guests do, and it costs nothing but being awake.",
-   "t": ""
+   "t": "夜里营地上面没有城镇的灯。如果你从没用肉眼看过银河，多数客人就是在这里看到的，代价只是醒着。"
   },
   {
    "key": "wmo-body.h2[6]",
@@ -2322,7 +2322,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Photographing the two days",
-   "t": ""
+   "t": "把这两天拍下来"
   },
   {
    "key": "wmo-body.p[18]",
@@ -2330,7 +2330,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The light does most of the work, so the job is being in the right place when it changes.",
-   "t": ""
+   "t": "光干了大半的活，所以要做的是在它变的时候站在对的地方。"
   },
   {
    "key": "wmo-body.p[19]",
@@ -2338,7 +2338,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The last hour before sunset is the best of the trip: the chalk goes from white to pink to grey in under an hour, and the formations turn from flat white shapes into things with sides and shadows. The first hour after sunrise does the same thing in reverse, with fewer people awake to see it.",
-   "t": ""
+   "t": "日落前那一小时是全程最好的：白垩在一小时内从白变粉再变灰，造型从平白的一片变成有侧面、有影子的东西。日出后那一小时反过来做同样的事，醒着看的人更少。"
   },
   {
    "key": "wmo-body.p[20]",
@@ -2346,7 +2346,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Midday is the hard light, and it is also when you are driving between stops, which is convenient. The Black Desert in the early afternoon is contrast rather than subtlety: dark hills on orange sand, which photographs well in almost any light.",
-   "t": ""
+   "t": "正午是硬光，也正好是你在停靠点之间开车的时候，算是方便。午后的黑沙漠讲的是反差不是细腻：橙色沙上的黑山，几乎什么光里都好拍。"
   },
   {
    "key": "wmo-body.p[21]",
@@ -2354,7 +2354,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "At night, a phone will not do the sky justice without a tripod and a long exposure, but the memory does not need one. If you carry a camera, a wide lens and something to rest it on is enough.",
-   "t": ""
+   "t": "夜里没有三脚架和长曝光，手机拍不出天空的样子，但记忆不需要这些。如果你带相机，一个广角加一个能架住它的东西就够了。"
   },
   {
    "key": "gallery.h2[0]",
@@ -2362,7 +2362,7 @@
    "section": "gallery",
    "kind": "text",
    "en": "The trip, in forty-nine photographs.",
-   "t": ""
+   "t": "这趟行程，四十九张照片。"
   },
   {
    "key": "gallery.p[0]",
@@ -2370,7 +2370,7 @@
    "section": "gallery",
    "kind": "text",
    "en": "Every picture below is from our own trips: the valleys, the formations, the camp at blue hour, the fire, the food and the stars. No stock, no other operators.",
-   "t": ""
+   "t": "下面每一张都来自我们自己的行程：山谷、造型、蓝调时刻的营地、火、食物和星星。没有图库照片，没有别家的。"
   },
   {
    "key": "gal.figcaption[0]",
@@ -2378,7 +2378,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Agabat valley seen from the ridge above, chalk formations and sand as far as the eye reaches.",
-   "t": ""
+   "t": "从上方山脊看阿加巴特谷，白垩造型和沙一直铺到眼睛能看到的地方。"
   },
   {
    "key": "gal.figcaption[1]",
@@ -2386,7 +2386,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The wide Agabat valley, with the shapes of the white desert scattered across the sand.",
-   "t": ""
+   "t": "宽阔的阿加巴特谷，白沙漠的造型散落在沙上。"
   },
   {
    "key": "gal.figcaption[2]",
@@ -2394,7 +2394,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Camp set in the black desert, tents and vehicles sheltered in a hollow between dark hills.",
-   "t": ""
+   "t": "扎在黑沙漠里的营地，帐篷和车躲在黑山之间的凹处。"
   },
   {
    "key": "gal.figcaption[3]",
@@ -2402,7 +2402,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Moonrise over the black volcano, with the desert cooling into evening.",
-   "t": ""
+   "t": "月亮升在黑色火山上，沙漠在傍晚里凉下来。"
   },
   {
    "key": "gal.figcaption[4]",
@@ -2410,7 +2410,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Dark volcanic slopes running down into open sand and dunes.",
-   "t": ""
+   "t": "深色的火山坡滑向开阔的沙和沙丘。"
   },
   {
    "key": "gal.figcaption[5]",
@@ -2418,7 +2418,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The track running between canyon walls on the way south.",
-   "t": ""
+   "t": "往南的路上，车辙在峡谷壁之间穿行。"
   },
   {
    "key": "gal.figcaption[6]",
@@ -2426,7 +2426,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Looking out through the window of a chalk arch at the desert beyond.",
-   "t": ""
+   "t": "透过白垩拱门的窗口看外面的沙漠。"
   },
   {
    "key": "gal.figcaption[7]",
@@ -2434,7 +2434,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Close on a chalk cliff, wind-carved and pale against the sky.",
-   "t": ""
+   "t": "贴近一面风雕的白垩崖壁，在天空前显得苍白。"
   },
   {
    "key": "gal.figcaption[8]",
@@ -2442,7 +2442,7 @@
    "section": "gal",
    "kind": "text",
    "en": "A chalk spire standing alone as storm clouds build behind it.",
-   "t": ""
+   "t": "一座白垩尖峰独自立着，背后乌云聚起。"
   },
   {
    "key": "gal.figcaption[9]",
@@ -2450,7 +2450,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The mushroom rock in daylight, its stem worn thin by wind.",
-   "t": ""
+   "t": "白天的蘑菇石，柱身被风磨细了。"
   },
   {
    "key": "gal.figcaption[10]",
@@ -2458,7 +2458,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Ripples of chalk and sand spreading out across the open field.",
-   "t": ""
+   "t": "白垩和沙的波纹在开阔地上铺开。"
   },
   {
    "key": "gal.figcaption[11]",
@@ -2466,7 +2466,7 @@
    "section": "gal",
    "kind": "text",
    "en": "A single dune under a thin feather of cloud.",
-   "t": ""
+   "t": "一片薄羽毛云下的一道沙丘。"
   },
   {
    "key": "gal.figcaption[12]",
@@ -2474,7 +2474,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The mushroom rock under a busy sky, chalk glowing warm.",
-   "t": ""
+   "t": "云多的天空下的蘑菇石，白垩发着暖光。"
   },
   {
    "key": "gal.figcaption[13]",
@@ -2482,7 +2482,7 @@
    "section": "gal",
    "kind": "text",
    "en": "A formation shaped like a head, carved out of the chalk by wind.",
-   "t": ""
+   "t": "一个像头的造型，是风从白垩里雕出来的。"
   },
   {
    "key": "gal.figcaption[14]",
@@ -2490,7 +2490,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Chalk mounds and the tracks our vehicles leave across the field.",
-   "t": ""
+   "t": "白垩土丘和我们的车在开阔地上留下的车辙。"
   },
   {
    "key": "gal.figcaption[15]",
@@ -2498,7 +2498,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The mushroom rock against a clean blue sky.",
-   "t": ""
+   "t": "干净蓝天前的蘑菇石。"
   },
   {
    "key": "gal.figcaption[16]",
@@ -2506,7 +2506,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The mushroom rock and its neighbour in low golden light.",
-   "t": ""
+   "t": "低低的金色光里的蘑菇石和它旁边那块。"
   },
   {
    "key": "gal.figcaption[17]",
@@ -2514,7 +2514,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Tyre tracks leading to the mushroom rock at the end of the day.",
-   "t": ""
+   "t": "一天将尽时通向蘑菇石的车轮印。"
   },
   {
    "key": "gal.figcaption[18]",
@@ -2522,7 +2522,7 @@
    "section": "gal",
    "kind": "text",
    "en": "A rock tower with two of our guests walking beneath it.",
-   "t": ""
+   "t": "一座岩石塔，我们的两位客人在下面走过。"
   },
   {
    "key": "gal.figcaption[19]",
@@ -2530,7 +2530,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Close on the grain and layering of a weathered formation.",
-   "t": ""
+   "t": "贴近一块风化造型的纹理和层理。"
   },
   {
    "key": "gal.figcaption[20]",
@@ -2538,7 +2538,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The stone circle laid out on the volcanic hill.",
-   "t": ""
+   "t": "火山丘上摆出的石头圆圈。"
   },
   {
    "key": "gal.figcaption[21]",
@@ -2546,7 +2546,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Chalk mounds scattered across the white field.",
-   "t": ""
+   "t": "白垩土丘散落在白色的开阔地上。"
   },
   {
    "key": "gal.figcaption[22]",
@@ -2554,7 +2554,7 @@
    "section": "gal",
    "kind": "text",
    "en": "A white dome formation in the morning light.",
-   "t": ""
+   "t": "晨光里的白色圆顶造型。"
   },
   {
    "key": "gal.figcaption[23]",
@@ -2562,7 +2562,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The white formations field, the heart of the desert.",
-   "t": ""
+   "t": "白色造型的原野，沙漠的心脏。"
   },
   {
    "key": "gal.figcaption[24]",
@@ -2570,7 +2570,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Camp at blue hour, the last light going out of the sky behind the tents.",
-   "t": ""
+   "t": "蓝调时刻的营地，最后的光从帐篷背后的天空退走。"
   },
   {
    "key": "gal.figcaption[25]",
@@ -2578,7 +2578,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Camp at sunrise, tents and tables set out for breakfast.",
-   "t": ""
+   "t": "日出时的营地，帐篷和桌子摆好等着早餐。"
   },
   {
    "key": "gal.figcaption[26]",
@@ -2586,7 +2586,7 @@
    "section": "gal",
    "kind": "text",
    "en": "A tent under an orange sky, with the fire already lit.",
-   "t": ""
+   "t": "橙色天空下的帐篷，火已经升起来了。"
   },
   {
    "key": "gal.figcaption[27]",
@@ -2594,7 +2594,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The campfire burning in front of the tents.",
-   "t": ""
+   "t": "帐篷前烧着的篝火。"
   },
   {
    "key": "gal.figcaption[28]",
@@ -2602,7 +2602,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The kettle on the fire at night, coals glowing in the stone ring.",
-   "t": ""
+   "t": "夜里挂在火上的水壶，石头圈里的炭发着光。"
   },
   {
    "key": "gal.figcaption[29]",
@@ -2610,7 +2610,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The campfire at full burn, the heart of the evening.",
-   "t": ""
+   "t": "火烧得最旺的时候，傍晚的中心。"
   },
   {
    "key": "gal.figcaption[30]",
@@ -2618,7 +2618,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The spread at camp, dishes laid out for everyone at the table.",
-   "t": ""
+   "t": "营地的餐桌，菜摆好给每个人。"
   },
   {
    "key": "gal.figcaption[31]",
@@ -2626,7 +2626,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Camp under the stars, tents lit from inside.",
-   "t": ""
+   "t": "星空下的营地，帐篷从里面亮着。"
   },
   {
    "key": "gal.figcaption[32]",
@@ -2634,7 +2634,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The Milky Way over the dune line.",
-   "t": ""
+   "t": "沙丘线上方的银河。"
   },
   {
    "key": "gal.figcaption[33]",
@@ -2642,7 +2642,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The telescope set up under the Milky Way.",
-   "t": ""
+   "t": "银河下架好的望远镜。"
   },
   {
    "key": "gal.figcaption[34]",
@@ -2650,7 +2650,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The Land Cruiser parked on the overlook above the valley.",
-   "t": ""
+   "t": "停在俯瞰山谷的观景台上的陆地巡洋舰。"
   },
   {
    "key": "gal.figcaption[35]",
@@ -2658,7 +2658,7 @@
    "section": "gal",
    "kind": "text",
    "en": "A figure walking the dune ridge, small against the sand.",
-   "t": ""
+   "t": "一个人走在沙丘脊上，在沙里显得很小。"
   },
   {
    "key": "gal.figcaption[36]",
@@ -2666,7 +2666,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Our guide walking out ahead across the dunes.",
-   "t": ""
+   "t": "我们的向导在前面走过沙丘。"
   },
   {
    "key": "gal.figcaption[37]",
@@ -2674,7 +2674,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Standing on the ridge with the buttes in the distance.",
-   "t": ""
+   "t": "站在山脊上，远处是土柱岩。"
   },
   {
    "key": "gal.figcaption[38]",
@@ -2682,7 +2682,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The corridor through the rock, with a figure at the far end.",
-   "t": ""
+   "t": "穿过岩石的通道，尽头有一个人影。"
   },
   {
    "key": "gal.figcaption[39]",
@@ -2690,7 +2690,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The sky going gold over the oasis view.",
-   "t": ""
+   "t": "绿洲风景上方的天空变成金色。"
   },
   {
    "key": "gal.figcaption[40]",
@@ -2698,7 +2698,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The mushroom rock turning to silhouette at dusk.",
-   "t": ""
+   "t": "蘑菇石在暮色里变成剪影。"
   },
   {
    "key": "gal.figcaption[41]",
@@ -2706,7 +2706,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Sunset behind the mushroom rock.",
-   "t": ""
+   "t": "蘑菇石背后的日落。"
   },
   {
    "key": "gal.figcaption[42]",
@@ -2714,7 +2714,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The rabbit rock against a fiery sunset.",
-   "t": ""
+   "t": "兔石在燃烧般的夕阳前。"
   },
   {
    "key": "gal.figcaption[43]",
@@ -2722,7 +2722,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The sun dropping behind the mushroom rock.",
-   "t": ""
+   "t": "太阳落到蘑菇石后面。"
   },
   {
    "key": "gal.figcaption[44]",
@@ -2730,7 +2730,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Sunset across the formations, the whole field going warm.",
-   "t": ""
+   "t": "夕阳铺过造型，整片原野都暖起来。"
   },
   {
    "key": "gal.figcaption[45]",
@@ -2738,7 +2738,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Formations in silhouette as the light goes.",
-   "t": ""
+   "t": "光走掉时成了剪影的造型。"
   },
   {
    "key": "gal.figcaption[46]",
@@ -2746,7 +2746,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The last of the sun over the chalk field.",
-   "t": ""
+   "t": "白垩原野上最后的阳光。"
   },
   {
    "key": "gal.span[0]",
@@ -2754,7 +2754,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Cold, wind, and the month you pick",
-   "t": ""
+   "t": "寒冷、风，和你挑的月份"
   },
   {
    "key": "gal.span[1]",
@@ -2762,7 +2762,7 @@
    "section": "gal",
    "kind": "text",
    "en": "4 sections",
-   "t": ""
+   "t": "4个部分"
   },
   {
    "key": "wmo-body.h2[7]",
@@ -2770,7 +2770,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "How cold the night gets, month by month",
-   "t": ""
+   "t": "夜里有多冷，逐月看"
   },
   {
    "key": "wmo-body.p[22]",
@@ -2778,7 +2778,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "This is the question that decides whether people enjoy the night, so here is the honest table. Days are the easy part; the night is what you pack for.",
-   "t": ""
+   "t": "这个问题决定了夜里过得舒不舒服，所以给一张实话表。白天是容易的部分；行李是为夜里准备的。"
   },
   {
    "key": "wmo-body.th[0]",
@@ -2786,7 +2786,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Month",
-   "t": ""
+   "t": "月份"
   },
   {
    "key": "wmo-body.th[1]",
@@ -2794,7 +2794,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Day",
-   "t": ""
+   "t": "白天"
   },
   {
    "key": "wmo-body.th[2]",
@@ -2802,7 +2802,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Night",
-   "t": ""
+   "t": "夜里"
   },
   {
    "key": "wmo-body.th[3]",
@@ -2810,7 +2810,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "What it means",
-   "t": ""
+   "t": "说明"
   },
   {
    "key": "wmo-body.td[0]",
@@ -2818,7 +2818,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "October",
-   "t": ""
+   "t": "10月"
   },
   {
    "key": "wmo-body.td[1]",
@@ -2826,7 +2826,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "29°C",
-   "t": ""
+   "t": "29°C"
   },
   {
    "key": "wmo-body.td[2]",
@@ -2834,7 +2834,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "around 16°C",
-   "t": ""
+   "t": "约16°C"
   },
   {
    "key": "wmo-body.td[3]",
@@ -2842,7 +2842,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Warm and easy, one of the most popular months",
-   "t": ""
+   "t": "温暖轻松，最受欢迎的月份之一"
   },
   {
    "key": "wmo-body.td[4]",
@@ -2850,7 +2850,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "November",
-   "t": ""
+   "t": "11月"
   },
   {
    "key": "wmo-body.td[5]",
@@ -2858,7 +2858,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "25°C",
-   "t": ""
+   "t": "25°C"
   },
   {
    "key": "wmo-body.td[6]",
@@ -2866,7 +2866,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "11-13°C",
-   "t": ""
+   "t": "11-13°C"
   },
   {
    "key": "wmo-body.td[7]",
@@ -2874,7 +2874,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Perfect hiking weather, many people's favourite",
-   "t": ""
+   "t": "走路最舒服的天气，很多人最喜欢"
   },
   {
    "key": "wmo-body.td[8]",
@@ -2882,7 +2882,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "December",
-   "t": ""
+   "t": "12月"
   },
   {
    "key": "wmo-body.td[9]",
@@ -2890,7 +2890,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "21°C",
-   "t": ""
+   "t": "21°C"
   },
   {
    "key": "wmo-body.td[10]",
@@ -2898,7 +2898,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "7°C",
-   "t": ""
+   "t": "7°C"
   },
   {
    "key": "wmo-body.td[11]",
@@ -2906,7 +2906,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Bring a warm jacket for the evening",
-   "t": ""
+   "t": "晚上带件保暖外套"
   },
   {
    "key": "wmo-body.td[12]",
@@ -2914,7 +2914,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "January",
-   "t": ""
+   "t": "1月"
   },
   {
    "key": "wmo-body.td[13]",
@@ -2922,7 +2922,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "19°C",
-   "t": ""
+   "t": "19°C"
   },
   {
    "key": "wmo-body.td[14]",
@@ -2930,7 +2930,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "5-7°C, colder in a cold snap",
-   "t": ""
+   "t": "5-7°C，寒潮时更冷"
   },
   {
    "key": "wmo-body.td[15]",
@@ -2938,7 +2938,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The coldest month; thick blankets and the fire do the rest",
-   "t": ""
+   "t": "最冷的月份；厚毯子和火把剩下的补上"
   },
   {
    "key": "wmo-body.td[16]",
@@ -2946,7 +2946,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "February",
-   "t": ""
+   "t": "2月"
   },
   {
    "key": "wmo-body.td[17]",
@@ -2954,7 +2954,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "20°C",
-   "t": ""
+   "t": "20°C"
   },
   {
    "key": "wmo-body.td[18]",
@@ -2962,7 +2962,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "5-7°C",
-   "t": ""
+   "t": "5-7°C"
   },
   {
    "key": "wmo-body.td[19]",
@@ -2970,7 +2970,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Still properly cold after dark",
-   "t": ""
+   "t": "天黑后仍然相当冷"
   },
   {
    "key": "wmo-body.td[20]",
@@ -2978,7 +2978,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "March",
-   "t": ""
+   "t": "3月"
   },
   {
    "key": "wmo-body.td[21]",
@@ -2986,7 +2986,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "24°C",
-   "t": ""
+   "t": "24°C"
   },
   {
    "key": "wmo-body.td[22]",
@@ -2994,7 +2994,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "10°C",
-   "t": ""
+   "t": "10°C"
   },
   {
    "key": "wmo-body.td[23]",
@@ -3002,7 +3002,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Watch for the khamsin, a hot dusty wind in spring",
-   "t": ""
+   "t": "留意喀新风，春天又热又带沙的风"
   },
   {
    "key": "wmo-body.td[24]",
@@ -3010,7 +3010,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "April",
-   "t": ""
+   "t": "4月"
   },
   {
    "key": "wmo-body.td[25]",
@@ -3018,7 +3018,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "31°C",
-   "t": ""
+   "t": "31°C"
   },
   {
    "key": "wmo-body.td[26]",
@@ -3026,7 +3026,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "14°C",
-   "t": ""
+   "t": "14°C"
   },
   {
    "key": "wmo-body.td[27]",
@@ -3034,7 +3034,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The last easy month before summer",
-   "t": ""
+   "t": "夏天之前最后一个舒服的月份"
   },
   {
    "key": "wmo-body.td[28]",
@@ -3042,7 +3042,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "May to September",
-   "t": ""
+   "t": "5月到9月"
   },
   {
    "key": "wmo-body.td[29]",
@@ -3050,7 +3050,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "35-38°C",
-   "t": ""
+   "t": "35-38°C"
   },
   {
    "key": "wmo-body.td[30]",
@@ -3058,7 +3058,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "warm",
-   "t": ""
+   "t": "温暖"
   },
   {
    "key": "wmo-body.td[31]",
@@ -3066,7 +3066,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Trips are possible on request, but the heat makes camping hard work",
-   "t": ""
+   "t": "可以按要求安排，但炎热让露营变得辛苦"
   },
   {
    "key": "wmo-body.p[23]",
@@ -3074,7 +3074,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "A January night around 5°C in a sleeping bag feels very different from a European 5°C in a house, because the desert loses its heat fast after sunset. It is not dangerous, it is simply cold, and the warm layer you bring is the difference between a good night and a long one.",
-   "t": ""
+   "t": "1月夜里5°C，在睡袋里和欧洲房子里5°C的感觉完全不同，因为沙漠日落后散热很快。不危险，就是冷，你带的那层保暖决定了这一夜是舒服还是漫长。"
   },
   {
    "key": "wmo-body.p[24]",
@@ -3082,7 +3082,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "These are the WMO normals for Bahariya station 62420. The camp sits in the open desert, a degree or two below the oasis station, so plan for the lower end.",
-   "t": ""
+   "t": "这些是世界气象组织巴哈里亚62420站的常年值。营地在开阔沙漠里，比绿洲站低一两度，按低的那头准备。"
   },
   {
    "key": "wmo-body.h2[8]",
@@ -3090,7 +3090,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Weather, wind and the khamsin",
-   "t": ""
+   "t": "天气、风和喀新风"
   },
   {
    "key": "wmo-body.p[25]",
@@ -3098,7 +3098,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Rain in this part of the Western Desert is rare, a few days a year at most. Wind matters more than rain. A breezy evening can make a mild night feel much colder, which is why camps are pitched in sheltered spots among the formations rather than in the open.",
-   "t": ""
+   "t": "西部沙漠这一带很少下雨，一年最多几天。风比雨重要。有风的傍晚会让温和的夜显得冷得多，所以营地扎在造型之间挡风的地方，不扎在空地上。"
   },
   {
    "key": "wmo-body.p[26]",
@@ -3106,7 +3106,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "In spring the khamsin can bring a day or two of hot, dusty wind. If the forecast looks bad for your date we tell you honestly and suggest moving it. That is the whole policy: no trip is worth a night of sand in your eyes.",
-   "t": ""
+   "t": "春天喀新风可能带来一两天又热又带沙的风。如果预报对你的日期不好，我们会照实说，并建议改期。政策就这一条：没有哪趟行程值得一夜沙子吹进眼睛。"
   },
   {
    "key": "wmo-body.p[27]",
@@ -3114,7 +3114,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "If you can choose freely, come between October and May. If you want the desert nearly to yourself and do not mind cold nights, come in December or January.",
-   "t": ""
+   "t": "如果你能自由选择，10月到5月来。如果你想几乎独占沙漠、也不介意冷夜，12月或1月来。"
   },
   {
    "key": "wmo-body.h2[9]",
@@ -3122,7 +3122,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "What each month is really like",
-   "t": ""
+   "t": "每个月实际是什么样"
   },
   {
    "key": "wmo-body.p[28]",
@@ -3130,7 +3130,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "October is the month people book first, and for good reason: warm days around 30°C and nights around 16°C, which means one layer at night and no argument about it.",
-   "t": ""
+   "t": "10月是最先被订满的月份，理由也清楚：白天30°C左右，夜里16°C左右，夜里一层就够，不用讨论。"
   },
   {
    "key": "wmo-body.p[29]",
@@ -3138,7 +3138,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "November is the one guides pick for themselves. Days around 26°C, nights 11°C, and walking weather that makes the afternoon stops feel longer than they are.",
-   "t": ""
+   "t": "11月是向导给自己挑的月份。白天26°C左右，夜里11°C，走路舒服，下午的停靠显得比实际更长。"
   },
   {
    "key": "wmo-body.p[30]",
@@ -3146,7 +3146,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "December brings days around 21°C and nights around 7°C, and the clearest skies of the year. This is the month for the stars and for a proper jacket.",
-   "t": ""
+   "t": "12月白天21°C左右，夜里7°C左右，是一年里天空最干净的月份。这是看星星、也是需要一件正经外套的月份。"
   },
   {
    "key": "wmo-body.p[31]",
@@ -3154,7 +3154,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "January is the coldest: days 20°C, nights around 5°C and occasionally colder in a cold snap. The blankets are thick and the fire does the rest, but this is not the month to leave the warm layer at the hotel.",
-   "t": ""
+   "t": "1月最冷：白天20°C，夜里5°C左右，寒潮时更低。毯子厚，火把剩下的补上，但这个月别把保暖层留在酒店。"
   },
   {
    "key": "wmo-body.p[32]",
@@ -3162,7 +3162,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "February is still properly cold after dark, days 22°C, nights around 7°C, and it is quieter than December.",
-   "t": ""
+   "t": "2月天黑后仍然很冷，白天22°C，夜里7°C左右，比12月清静。"
   },
   {
    "key": "wmo-body.p[33]",
@@ -3170,7 +3170,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "March warms up to 25°C by day and around 10°C at night, with the khamsin as the one thing to watch: a hot, dusty wind that can blow for a day or two in spring.",
-   "t": ""
+   "t": "3月回暖到白天25°C、夜里10°C左右，唯一要留意的是喀新风：春天会吹一两天的热沙风。"
   },
   {
    "key": "wmo-body.p[34]",
@@ -3178,7 +3178,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "April is the last easy month before summer, 31°C by day and around 14°C at night.",
-   "t": ""
+   "t": "4月是夏天之前最后一个舒服的月份，白天31°C，夜里14°C左右。"
   },
   {
    "key": "wmo-body.a[0]",
@@ -3186,7 +3186,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "June to September",
-   "t": ""
+   "t": "6月到9月"
   },
   {
    "key": "wmo-body.h2[10]",
@@ -3194,7 +3194,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "When to go",
-   "t": ""
+   "t": "什么时候去"
   },
   {
    "key": "wmo-body.a[1]",
@@ -3202,7 +3202,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "the best time to visit the White Desert",
-   "t": ""
+   "t": "游白沙漠最好的时间"
   },
   {
    "key": "wmo-body.span[4]",
@@ -3210,7 +3210,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Safety, and what is arranged for you",
-   "t": ""
+   "t": "安全，以及替你安排好的事"
   },
   {
    "key": "wmo-body.span[5]",
@@ -3218,7 +3218,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "3 sections",
-   "t": ""
+   "t": "3个部分"
   },
   {
    "key": "wmo-body.h2[11]",
@@ -3226,7 +3226,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Safety, and what is arranged for you",
-   "t": ""
+   "t": "安全，以及替你安排好的事"
   },
   {
    "key": "wmo-body.p[35]",
@@ -3234,7 +3234,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "You are driven by a guide who grew up in the oasis and knows the route, in a 4x4, on tracks that are not on a public map. The national park and camping permits are arranged for you as part of the trip, and the reserve has a checkpoint on the way in.",
-   "t": ""
+   "t": "开车带你的是在绿洲长大、认得这条路的向导，坐4x4，走的是公开地图上没有的路线。国家公园和露营的许可都替你办好了，属于行程的一部分，保护区进去的路上有检查站。"
   },
   {
    "key": "wmo-body.p[36]",
@@ -3242,7 +3242,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The honest version of the risk is this: the desert is remote, there is no phone signal at camp, and the main things that go wrong on trips like this are the small ones, a cold night, a sunburn, a twisted ankle on gravel. Bring the warm layer, the hat and closed shoes, tell us about any medical condition before you book, and the rest is the ordinary care of travelling with a guide who does this every week.",
-   "t": ""
+   "t": "风险照实说：沙漠偏远，营地没有手机信号，这类行程上出的事多半是小事，一个冷的夜、晒伤、在砾石上扭了脚。带上保暖层、帽子和包脚的鞋，预订前告诉我们任何健康情况，剩下的就是跟一个每周都跑这条线的向导旅行时该有的普通小心。"
   },
   {
    "key": "wmo-body.h2[12]",
@@ -3250,7 +3250,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "When things go wrong",
-   "t": ""
+   "t": "出问题的时候"
   },
   {
    "key": "wmo-body.p[37]",
@@ -3258,7 +3258,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Most trips run exactly as described. Occasionally something does not, and it is worth saying what happens then.",
-   "t": ""
+   "t": "多数行程就按写的这样走。偶尔会不，那种时候怎么办值得说清楚。"
   },
   {
    "key": "wmo-body.p[38]",
@@ -3266,7 +3266,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "If the weather turns, we tell you before you leave rather than after, and we move the date if the forecast makes the night unpleasant. If a vehicle breaks down, the guide fixes it or calls the second car from the oasis; this is a family business with more than one 4x4, not a single rented vehicle. If you are unwell at camp, the car is there and Bahariya is the nearest town with a doctor; that is the honest limit of how remote this is, and it is why we ask about medical conditions before you book.",
-   "t": ""
+   "t": "天气变了，我们在你出发前说，不是事后说；如果预报会让那一夜不好过，我们改期。车坏了，向导修，或者从绿洲叫第二辆车；这是一个有好几辆4x4的家族生意，不是一辆租来的车。在营地不舒服，车就在那儿，最近的、有医生的镇子是巴哈里亚；这就是这里究竟有多偏的实话，也是我们在预订前问健康情况的原因。"
   },
   {
    "key": "wmo-body.p[39]",
@@ -3274,7 +3274,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "And if you are simply too cold, tell your guide. There are more blankets at the camp than there are guests.",
-   "t": ""
+   "t": "如果你就是太冷，告诉向导。营地里的毯子比客人多。"
   },
   {
    "key": "wmo-body.h2[13]",
@@ -3282,7 +3282,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "What this page cannot tell you",
-   "t": ""
+   "t": "这页说不清的事"
   },
   {
    "key": "wmo-body.p[40]",
@@ -3290,7 +3290,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "A page can give you the times, the temperatures and the rules. It cannot tell you what your particular night will feel like, because that depends on the moon, the wind and the people in the camp with you.",
-   "t": ""
+   "t": "一个页面能给你时间、温度和规矩。它说不清你那一夜会是什么感觉，那取决于月亮、风，和营地里和你在一起的人。"
   },
   {
    "key": "wmo-body.p[41]",
@@ -3298,7 +3298,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "So the last thing worth saying is the plain one: if something in this description makes you hesitate, say it in the chat before you book. The team answers within ten minutes, twenty-four hours a day, and the honest answer to a bad fit is worth more to everyone than a booking.",
-   "t": ""
+   "t": "所以最后一句最简单：如果这段描述里有让你犹豫的地方，预订前在聊天里说出来。团队二十四小时在线，十分钟内回复，而对一趟不合适的行程说实话，对所有人都比一个预订更有价值。"
   },
   {
    "key": "wmo-body.span[6]",
@@ -3306,7 +3306,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Money, booking and dates",
-   "t": ""
+   "t": "钱、预订和日期"
   },
   {
    "key": "wmo-body.span[7]",
@@ -3314,7 +3314,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "1 sections",
-   "t": ""
+   "t": "1个部分"
   },
   {
    "key": "wmo-body.h2[14]",
@@ -3322,7 +3322,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Booking, payment and cancellation, in full",
-   "t": ""
+   "t": "预订、付款和取消，全部说清"
   },
   {
    "key": "wmo-body.p[42]",
@@ -3330,7 +3330,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "You message us on WhatsApp with your date and group size, and we reply with the exact price and everything you need. You talk directly to the team that runs the trip: no middlemen, no account, no card.",
-   "t": ""
+   "t": "你在WhatsApp上发来日期和人数，我们回复准确的价格和所有需要的东西。你直接和跑这趟行程的团队说话：没有中间人，没有账号，不用刷卡。"
   },
   {
    "key": "wmo-body.p[43]",
@@ -3338,7 +3338,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Everything is agreed in writing on WhatsApp before the trip, so the date, the pickup address and the price are all in one place before you travel. There are shared departures every Thursday; private trips on any date you choose.",
-   "t": ""
+   "t": "出发前一切都在WhatsApp上用文字谈定，所以日期、接送地址和价格在出发前就在一个地方。每周四有拼团出发；私人行程按你选的任何日期。"
   },
   {
    "key": "wmo-body.p[44]",
@@ -3346,7 +3346,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Nothing is paid in advance. No deposit, no card, no payment link: nothing is paid before the trip, you pay after. You pay after the trip ends. You can cancel any time before your date, for any reason, and owe nothing. You can change your date any time, free, subject to availability. If we cancel for any reason, you owe nothing.",
-   "t": ""
+   "t": "不预付款。没有定金，没有卡，没有付款链接：出发前一分不付，结束后再付。行程结束之后付款。日期之前任何时候、任何原因都可以取消，不欠任何费用。日期可以随时免费改，看有没有空位。如果我们因任何原因取消，你什么都不用付。"
   },
   {
    "key": "wmo-body.p[45]",
@@ -3354,7 +3354,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "If you cannot come, tell us as early as you can, so the guide is not waiting at your hotel.",
-   "t": ""
+   "t": "来不了就尽早告诉我们，别让向导在你酒店门口等着。"
   },
   {
    "key": "wmo-body.span[8]",
@@ -3362,7 +3362,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The people, and the questions people ask",
-   "t": ""
+   "t": "人，以及大家常问的问题"
   },
   {
    "key": "wmo-body.span[9]",
@@ -3370,7 +3370,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "1 sections",
-   "t": ""
+   "t": "1个部分"
   },
   {
    "key": "wmo-body.h2[15]",
@@ -3378,7 +3378,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The people who run this trip",
-   "t": ""
+   "t": "跑这趟行程的人"
   },
   {
    "key": "wmo-body.p[46]",
@@ -3386,7 +3386,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "This is a Bedouin family business from Bahariya Oasis, not a booking platform with a call centre. The guides grew up in the oasis, they drive the same tracks every week, and the person who answers your WhatsApp message is part of the team that runs the trip.",
-   "t": ""
+   "t": "这是巴哈里亚绿洲的一门贝都因家族生意，不是有客服中心的预订平台。向导在绿洲长大，每周跑同一条线，回你WhatsApp的人就是跑这趟行程的团队里的人。"
   },
   {
    "key": "wmo-body.p[47]",
@@ -3394,7 +3394,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "That has two consequences worth knowing. The first is that you talk to the people who will actually be in the car with you, which is why the price and the date are agreed in writing in a chat rather than through a form. The second is that the trip is small: one car, one guide, one camp, groups of one to ten people.",
-   "t": ""
+   "t": "这有两个值得知道的结果。第一，你说话的人是真正会和你同车的人，这也是价格和日期在聊天里用文字定、而不是填表的原因。第二，行程很小：一辆车、一个向导、一个营地，一到十人的团。"
   },
   {
    "key": "wmo-body.p[48]",
@@ -3402,7 +3402,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "It also means the answer to \"what is it like at the moment\" is a real answer, because they were there last week.",
-   "t": ""
+   "t": "也意味着问现在那边怎么样，得到的是真答案，因为他们上周还在那儿。"
   },
   {
    "key": "wmo-body.h2[16]",
@@ -3410,7 +3410,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Where this trip fits in a longer Egypt trip",
-   "t": ""
+   "t": "这趟行程放在更长的埃及行程里"
   },
   {
    "key": "wmo-body.p[49]",
@@ -3418,7 +3418,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The White Desert is not on the way to anywhere else in Egypt, which is exactly why it feels different from the rest of the trip.",
-   "t": ""
+   "t": "白沙漠不在去埃及任何别的地方的路上，这正是它和整趟旅行其他地方不一样的原因。"
   },
   {
    "key": "wmo-body.a[2]",
@@ -3426,7 +3426,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "the natural two-day break",
-   "t": ""
+   "t": "天然的两天休息"
   },
   {
    "key": "wmo-body.p[50]",
@@ -3434,7 +3434,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The pattern most guests settle on is Cairo first, the desert second, then the Nile. The desert resets you in the middle, and the temples afterwards do not feel like more of the same.",
-   "t": ""
+   "t": "多数客人定下的顺序是先开罗、再沙漠、再尼罗河。沙漠在中间把你清空，之后的庙看起来就不像是同一样东西的重复。"
   },
   {
    "key": "wmo-body.h3[0]",
@@ -3442,7 +3442,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Can children come on the trip?",
-   "t": ""
+   "t": "孩子能参加吗？"
   },
   {
    "key": "wmo-body.p[51]",
@@ -3450,7 +3450,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Yes. The camp is a good place for children: there is space to run, a fire to sit around and nothing to break. The drive is long, about four hours with a stop, so bring something to do in the car, and the winter nights drop to 7°C in December and 5°C in January, colder in a cold snap, so warm layers for them matter more than for you.",
-   "t": ""
+   "t": "可以。营地对孩子是好地方：有地方跑，有火可以围着坐，没什么可弄坏的。车程长，中途停一次约四小时，所以带点车上能玩的东西；冬天12月夜里降到7°C、1月5°C，寒潮时更冷，给他们的保暖层比你自己更要紧。"
   },
   {
    "key": "wmo-body.h3[1]",
@@ -3458,7 +3458,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Can I catch an evening flight after the trip?",
-   "t": ""
+   "t": "行程结束后赶得上晚上的航班吗？"
   },
   {
    "key": "wmo-body.p[52]",
@@ -3466,7 +3466,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "We are back at your Cairo address around 17:00-18:00 on day 2, which is in time for an evening flight home or a night train south. Send us the flight time before you book and we will confirm it fits.",
-   "t": ""
+   "t": "第2天下午5-6点左右回到你在开罗的地址，赶得上晚上的回国航班或往南的夜车。预订前把航班时间发给我们，我们会确认来不来得及。"
   },
   {
    "key": "wrap.div[8]",
@@ -3474,7 +3474,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "All four programs",
-   "t": ""
+   "t": "四个行程"
   },
   {
    "key": "eyebrow.h2[8]",
@@ -3482,7 +3482,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Two days or three: what the extra night changes",
-   "t": ""
+   "t": "两天还是三天：多出来的一夜改变什么"
   },
   {
    "key": "eyebrow.p[22]",
@@ -3490,7 +3490,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The two-day trip is the one most guests take, and the honest reason is that it already contains the whole desert: the Black Desert, the cold spring, Crystal Mountain, Agabat Valley, the chalk at sunset, the camp, the stars and the sunrise. What a third day adds is not more desert. It adds a second night and a slower way back.",
-   "t": ""
+   "t": "两天行程是多数客人选的，实话是因为它已经装下了整个沙漠：黑沙漠、冷泉、水晶山、阿加巴特谷、夕阳下的白垩、营地、星星和日出。第三天加的不是更多沙漠。它多一个晚上，和一条更慢的回程。"
   },
   {
    "key": "two-or-three.th[0]",
@@ -3498,7 +3498,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "2 Days / One Night Camping",
-   "t": ""
+   "t": "两天 / 露营一晚"
   },
   {
    "key": "two-or-three.th[1]",
@@ -3506,7 +3506,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "3 days / 2 nights",
-   "t": ""
+   "t": "三天 / 两晚"
   },
   {
    "key": "two-or-three.td[0]",
@@ -3514,7 +3514,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "Nights in the desert",
-   "t": ""
+   "t": "沙漠里的夜"
   },
   {
    "key": "two-or-three.td[1]",
@@ -3522,7 +3522,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "One, at the camp among the chalk",
-   "t": ""
+   "t": "一晚，在白垩之间的营地"
   },
   {
    "key": "two-or-three.td[2]",
@@ -3530,7 +3530,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "Two, the second one at camp or in Bahariya",
-   "t": ""
+   "t": "两晚，第二晚在营地或在巴哈里亚"
   },
   {
    "key": "two-or-three.td[3]",
@@ -3538,7 +3538,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "What you add",
-   "t": ""
+   "t": "多出来的是什么"
   },
   {
    "key": "two-or-three.td[4]",
@@ -3546,7 +3546,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "The whole first day and the sunrise",
-   "t": ""
+   "t": "整个第一天和日出"
   },
   {
    "key": "two-or-three.td[5]",
@@ -3554,7 +3554,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "A full day in Bahariya Oasis, or the Gara Cave on the way back",
-   "t": ""
+   "t": "在巴哈里亚绿洲的一整天，或回程路上的加拉洞"
   },
   {
    "key": "two-or-three.td[6]",
@@ -3562,7 +3562,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "Price",
-   "t": ""
+   "t": "价格"
   },
   {
    "key": "two-or-three.td[7]",
@@ -3570,7 +3570,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "Confirmed on WhatsApp",
-   "t": ""
+   "t": "在WhatsApp上确认"
   },
   {
    "key": "two-or-three.td[8]",
@@ -3578,7 +3578,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "Depends on your date and the size of your group, quoted on WhatsApp",
-   "t": ""
+   "t": "看你的日期和人数，在WhatsApp上报价"
   },
   {
    "key": "two-or-three.td[9]",
@@ -3586,7 +3586,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "Who it suits",
-   "t": ""
+   "t": "适合谁"
   },
   {
    "key": "two-or-three.td[10]",
@@ -3594,7 +3594,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "Anyone with two days, and anyone who wants the desert without a longer trip",
-   "t": ""
+   "t": "有两天时间的人，以及想要沙漠但不想拉长行程的人"
   },
   {
    "key": "two-or-three.td[11]",
@@ -3602,7 +3602,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "Guests who want the oasis as well as the desert, or a slower second day",
-   "t": ""
+   "t": "既想看沙漠又想看绿洲，或者想把第二天过得慢一点的客人"
   },
   {
    "key": "two-or-three.a[0]",
@@ -3610,7 +3610,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "White Desert Explorer",
-   "t": ""
+   "t": "白沙漠探索者"
   },
   {
    "key": "two-or-three.a[1]",
@@ -3618,7 +3618,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "White Desert and Bahariya",
-   "t": ""
+   "t": "白沙漠与巴哈里亚"
   },
   {
    "key": "two-or-three.h2[0]",
@@ -3626,7 +3626,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "Private trip or shared departure",
-   "t": ""
+   "t": "私人行程还是拼团出发"
   },
   {
    "key": "two-or-three.p[0]",
@@ -3634,7 +3634,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "Both run the same road, stop at the same places and sleep at the same camp. The difference is who else is in the car, and how much of the morning is arranged around you.",
-   "t": ""
+   "t": "两条走同一条路，停同样的地方，睡同一个营地。差别在车里还有谁，以及早上有多少安排是围着你的。"
   },
   {
    "key": "private-shared.th[0]",
@@ -3642,7 +3642,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "Private trip",
-   "t": ""
+   "t": "私人行程"
   },
   {
    "key": "private-shared.th[1]",
@@ -3650,7 +3650,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "Shared departure",
-   "t": ""
+   "t": "拼团出发"
   },
   {
    "key": "private-shared.td[0]",
@@ -3658,7 +3658,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "Who is in the car",
-   "t": ""
+   "t": "车里有谁"
   },
   {
    "key": "private-shared.td[1]",
@@ -3666,7 +3666,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "Your group only",
-   "t": ""
+   "t": "只有你们一行人"
   },
   {
    "key": "private-shared.td[2]",
@@ -3674,7 +3674,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "Your group and other guests, up to 10 in total",
-   "t": ""
+   "t": "你们一行人和其他客人，最多十人"
   },
   {
    "key": "private-shared.td[3]",
@@ -3682,7 +3682,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "The date",
-   "t": ""
+   "t": "日期"
   },
   {
    "key": "private-shared.td[4]",
@@ -3690,7 +3690,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "Yours to choose",
-   "t": ""
+   "t": "你定"
   },
   {
    "key": "private-shared.td[5]",
@@ -3698,7 +3698,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "Every Thursday, or another date arranged on WhatsApp",
-   "t": ""
+   "t": "每周四，或在WhatsApp上另约日期"
   },
   {
    "key": "private-shared.td[6]",
@@ -3706,7 +3706,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "The morning",
-   "t": ""
+   "t": "早上"
   },
   {
    "key": "private-shared.td[7]",
@@ -3714,7 +3714,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "The pickup time is arranged around your address",
-   "t": ""
+   "t": "接送时间按你的地址安排"
   },
   {
    "key": "private-shared.td[8]",
@@ -3722,7 +3722,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "The pickup time depends on the other pickups that morning",
-   "t": ""
+   "t": "接送时间看那天早上其他接人的情况"
   },
   {
    "key": "private-shared.p[0]",
@@ -3730,7 +3730,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "A private trip is the one to take if you want the pickup time to fit your flight, if you are travelling with children, or if you would rather not share the day with strangers. A shared departure is the cheaper-feeling way to do the same trip, and it is the one to take if your dates are flexible: the date is arranged on WhatsApp once enough guests are going the same way.",
-   "t": ""
+   "t": "如果你想让接送时间配合航班、带着孩子旅行，或者不想和陌生人分享这一天，私人行程就是该选的那个。拼团出发是同一趟行程更省钱的方式，日期灵活的话就选它：凑够同方向的客人后在WhatsApp上定日期。"
   },
   {
    "key": "private-shared.h2[0]",
@@ -3738,7 +3738,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "Other ways to do this trip.",
-   "t": ""
+   "t": "走这趟行程的其他方式。"
   },
   {
    "key": "private-shared.a[0]",
@@ -3746,7 +3746,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "three-day White Desert and Bahariya programme",
-   "t": ""
+   "t": "三天白沙漠与巴哈里亚行程"
   },
   {
    "key": "private-shared.b[0]",
@@ -3754,7 +3754,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "01 · White Desert Safari",
-   "t": ""
+   "t": "01 · 白沙漠越野行程"
   },
   {
    "key": "private-shared.span[0]",
@@ -3762,7 +3762,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "you are here",
-   "t": ""
+   "t": "你在这里"
   },
   {
    "key": "private-shared.a[1]",
@@ -3770,7 +3770,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "02 · White Desert Explorer",
-   "t": ""
+   "t": "02 · 白沙漠探索者"
   },
   {
    "key": "private-shared.a[2]",
@@ -3778,7 +3778,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "03 · White Desert & Bahariya Adventure",
-   "t": ""
+   "t": "03 · 白沙漠与巴哈里亚探险"
   },
   {
    "key": "private-shared.a[3]",
@@ -3786,7 +3786,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "04 · White Desert, Bahariya & Gara Cave",
-   "t": ""
+   "t": "04 · 白沙漠、巴哈里亚与加拉洞"
   },
   {
    "key": "private-shared.a[4]",
@@ -3794,7 +3794,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "Both deserts in two days",
-   "t": ""
+   "t": "两天看两个沙漠"
   },
   {
    "key": "private-shared.a[5]",
@@ -3802,7 +3802,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "Bahariya Oasis tour",
-   "t": ""
+   "t": "巴哈里亚绿洲行程"
   },
   {
    "key": "private-shared.a[6]",
@@ -3810,7 +3810,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "White Desert Egypt tour",
-   "t": ""
+   "t": "埃及白沙漠行程"
   },
   {
    "key": "wrap.p[3]",
@@ -3818,7 +3818,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Video",
-   "t": "“Dinner was incredible: wood-fired meat, soup, vegetables and rice. An outstanding meal, worthy of a five-star restaurant! The tent was very comfortable, and we slept really well.”"
+   "t": "视频"
   },
   {
    "key": "wrap.h2[1]",
@@ -3826,7 +3826,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "See the trip before you book.",
-   "t": "行程合适吗？"
+   "t": "预订前先看看这趟行程。"
   },
   {
    "key": "wrap.p[4]",
@@ -3834,7 +3834,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Ten seconds from a real 2-day White Desert trip, filmed from the 4x4.",
-   "t": "晚餐很棒：炭火烤肉、汤、蔬菜和米饭，五星水准。帐篷很舒服，睡得很好。"
+   "t": "来自一次真实的两天白沙漠行程的十秒，在4x4上拍的。"
   },
   {
    "key": "wrap.a[0]",
@@ -3842,7 +3842,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Download it here",
-   "t": "在 TripAdvisor 查看全部 15 条评价 →"
+   "t": "在这里下载"
   },
   {
    "key": "wrap.p[5]",
@@ -3850,7 +3850,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Ten seconds, filmed on one of our trips from the 4x4. Tap to play; the sound is the engine.",
-   "t": "“Karim and his cousin made our trip of 4 women safe and enjoyable. White desert is so beautiful, no words can describe it. Food under stars and in his home was delicious.”"
+   "t": "十秒，在我们的行程中从4x4上拍的。点一下播放；听到的是发动机。"
   },
   {
    "key": "wrap.div[9]",
@@ -3858,7 +3858,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Reviews",
-   "t": ""
+   "t": "评价"
   },
   {
    "key": "eyebrow.h2[9]",
@@ -3866,7 +3866,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What travelers say.",
-   "t": ""
+   "t": "旅行者怎么说。"
   },
   {
    "key": "score.div[0]",
@@ -3874,7 +3874,7 @@
    "section": "score",
    "kind": "text",
    "en": "★★★★★",
-   "t": ""
+   "t": "★★★★★"
   },
   {
    "key": "stars.b[0]",
@@ -3882,7 +3882,7 @@
    "section": "stars",
    "kind": "text",
    "en": "5.0 out of 5 from 15 reviews on TripAdvisor.",
-   "t": ""
+   "t": "TripAdvisor 上15条评价，5分满分给5.0。"
   },
   {
    "key": "stars.b[1]",
@@ -3890,7 +3890,7 @@
    "section": "stars",
    "kind": "text",
    "en": "Explore White Desert Bawiti",
-   "t": ""
+   "t": "Explore White Desert Bawiti"
   },
   {
    "key": "stars.a[0]",
@@ -3898,7 +3898,7 @@
    "section": "stars",
    "kind": "text",
    "en": "Read the reviews on TripAdvisor →",
-   "t": ""
+   "t": "在 TripAdvisor 上看评价 →"
   },
   {
    "key": "stars.div[0]",
@@ -3906,7 +3906,7 @@
    "section": "stars",
    "kind": "text",
    "en": "★★★★★",
-   "t": ""
+   "t": "★★★★★"
   },
   {
    "key": "stars.p[0]",
@@ -3914,7 +3914,7 @@
    "section": "stars",
    "kind": "text",
    "en": "\"Dinner was incredible: wood-fired meat, soup, vegetables and rice. … We were also lucky enough to see shooting stars!\"",
-   "t": ""
+   "t": "\"Dinner was incredible: wood-fired meat, soup, vegetables and rice. … We were also lucky enough to see shooting stars!\""
   },
   {
    "key": "stars.b[2]",
@@ -3922,7 +3922,7 @@
    "section": "stars",
    "kind": "text",
    "en": "Anaëlle O",
-   "t": ""
+   "t": "Anaëlle O"
   },
   {
    "key": "stars.div[1]",
@@ -3930,7 +3930,7 @@
    "section": "stars",
    "kind": "text",
    "en": "★★★★★",
-   "t": ""
+   "t": "★★★★★"
   },
   {
    "key": "stars.p[1]",
@@ -3938,7 +3938,7 @@
    "section": "stars",
    "kind": "text",
    "en": "\"A beautiful, peaceful, moonlit night in the White Desert, with tea by the fire. Karim was a great guide, and I really appreciated the relaxed pace of the experience. Highly recommended!\"",
-   "t": ""
+   "t": "\"A beautiful, peaceful, moonlit night in the White Desert, with tea by the fire. Karim was a great guide, and I really appreciated the relaxed pace of the experience. Highly recommended!\""
   },
   {
    "key": "stars.b[3]",
@@ -3946,7 +3946,7 @@
    "section": "stars",
    "kind": "text",
    "en": "Flo K",
-   "t": ""
+   "t": "Flo K"
   },
   {
    "key": "stars.div[2]",
@@ -3954,7 +3954,7 @@
    "section": "stars",
    "kind": "text",
    "en": "★★★★★",
-   "t": ""
+   "t": "★★★★★"
   },
   {
    "key": "stars.p[2]",
@@ -3962,7 +3962,7 @@
    "section": "stars",
    "kind": "text",
    "en": "\"It was a perfect experience in every way, and the team was very respectful and polite. A hospitable and fun team.\"",
-   "t": ""
+   "t": "\"It was a perfect experience in every way, and the team was very respectful and polite. A hospitable and fun team.\""
   },
   {
    "key": "stars.b[4]",
@@ -3970,7 +3970,7 @@
    "section": "stars",
    "kind": "text",
    "en": "Mehmetcan K",
-   "t": ""
+   "t": "Mehmetcan K"
   },
   {
    "key": "stars.a[1]",
@@ -3978,7 +3978,7 @@
    "section": "stars",
    "kind": "text",
    "en": "what a White Desert overnight from Cairo really costs",
-   "t": ""
+   "t": "从开罗去白沙漠过一夜到底要多少钱"
   },
   {
    "key": "wrap.div[10]",
@@ -3986,7 +3986,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "FAQ",
-   "t": ""
+   "t": "常见问题"
   },
   {
    "key": "eyebrow.h2[10]",
@@ -3994,7 +3994,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Questions, answered.",
-   "t": ""
+   "t": "问题，逐个回答。"
   },
   {
    "key": "eyebrow.summary[0]",
@@ -4002,7 +4002,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "How do I book and pay?",
-   "t": "从开罗到沙漠要多久？"
+   "t": "怎么预订和付款？"
   },
   {
    "key": "eyebrow.a[25]",
@@ -4010,7 +4010,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "what is included and what is not",
-   "t": ""
+   "t": "包含什么、不包含什么"
   },
   {
    "key": "eyebrow.a[26]",
@@ -4018,7 +4018,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "booking, payment and cancellation policy",
-   "t": ""
+   "t": "预订、付款和取消规定"
   },
   {
    "key": "eyebrow.summary[1]",
@@ -4026,7 +4026,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "When does the trip start and end?",
-   "t": "营地有淋浴和电吗？"
+   "t": "行程什么时候开始、什么时候结束？"
   },
   {
    "key": "eyebrow.a[27]",
@@ -4034,7 +4034,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "how pickup in Cairo works",
-   "t": ""
+   "t": "开罗的接送怎么安排"
   },
   {
    "key": "eyebrow.a[28]",
@@ -4042,7 +4042,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "whether the desert fits your stop",
-   "t": ""
+   "t": "沙漠是否适合你的行程"
   },
   {
    "key": "eyebrow.summary[2]",
@@ -4050,7 +4050,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Is the trip suitable for solo travelers and women?",
-   "t": "时间会变吗？"
+   "t": "这个行程适合一个人来的旅行者和女性吗？"
   },
   {
    "key": "eyebrow.p[23]",
@@ -4058,7 +4058,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Yes. Trips run in small groups of 1 to 10 people, and many of our guests are women traveling solo from Europe. You are part of a friendly group the whole way.",
-   "t": ""
+   "t": "可以。行程是小团，一到十人，很多客人是从欧洲独自旅行的女性。全程你都和一个友好的团在一起。"
   },
   {
    "key": "eyebrow.summary[3]",
@@ -4066,7 +4066,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What should I bring?",
-   "t": "白沙漠在哪里，离开罗多远？"
+   "t": "要带什么？"
   },
   {
    "key": "eyebrow.p[24]",
@@ -4074,7 +4074,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Warm layers for the desert night, sunscreen, sunglasses and a camera. We handle the driving, the camp and the cooking.",
-   "t": ""
+   "t": "沙漠夜里要穿的保暖层、防晒霜、太阳镜和相机。开车、营地和做饭都由我们负责。"
   },
   {
    "key": "eyebrow.summary[4]",
@@ -4082,7 +4082,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Which languages do you speak?",
-   "t": "行程几天，团队有多大？"
+   "t": "你们说哪些语言？"
   },
   {
    "key": "eyebrow.p[25]",
@@ -4090,7 +4090,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The guides on the trip speak Arabic and English. Our team also answers messages in French, Italian, German, Korean and Spanish.",
-   "t": ""
+   "t": "行程的向导讲阿拉伯语和英语。我们的团队也用法语、意大利语、德语、韩语和西班牙语回复消息。"
   },
   {
    "key": "eyebrow.summary[5]",
@@ -4098,7 +4098,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Can we bring alcohol?",
-   "t": "什么季节最好？"
+   "t": "可以带酒吗？"
   },
   {
    "key": "eyebrow.p[26]",
@@ -4106,7 +4106,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Ask us when you book; the answer depends on the group and the camp, and we would rather tell you honestly in the chat than have you guess.",
-   "t": ""
+   "t": "预订时问我们；答案看团队和营地，我们宁愿在聊天里照实说，也不想让你猜。"
   },
   {
    "key": "eyebrow.summary[6]",
@@ -4114,7 +4114,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What if the night is cloudy?",
-   "t": "需要露营或沙漠经验吗？"
+   "t": "夜里多云怎么办？"
   },
   {
    "key": "eyebrow.p[27]",
@@ -4122,7 +4122,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Then it is cloudy. The trip does not depend on the stars, and a cloudy night in the desert is still a night in the desert.",
-   "t": ""
+   "t": "那就看不到星星。行程不靠星星，沙漠里多云的夜仍然是沙漠的夜。"
   },
   {
    "key": "eyebrow.summary[7]",
@@ -4130,7 +4130,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Where do I leave my luggage?",
-   "t": "适合一个人参加吗？"
+   "t": "行李放在哪里？"
   },
   {
    "key": "eyebrow.p[28]",
@@ -4138,7 +4138,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "At your hotel in Cairo. Bring a small bag for the night; there is no room for a suitcase in the 4x4 with four people in it.",
-   "t": ""
+   "t": "在开罗的酒店。带一个小包过夜；四个人的4x4里没有放行李箱的地方。"
   },
   {
    "key": "eyebrow.summary[8]",
@@ -4146,7 +4146,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What if someone gets ill at camp?",
-   "t": "可以用哪些语言预订？"
+   "t": "有人在营地生病怎么办？"
   },
   {
    "key": "eyebrow.p[29]",
@@ -4154,7 +4154,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Tell your guide. Blankets are at the camp and the car is there; the honest limit is that a doctor is in Bahariya or Cairo, not in the desert, which is why we ask about medical conditions before you book.",
-   "t": ""
+   "t": "告诉向导。营地的毯子在那儿，车也在；实话是医生在巴哈里亚或开罗，不在沙漠里，这就是我们预订前问健康情况的原因。"
   },
   {
    "key": "eyebrow.a[29]",
@@ -4162,7 +4162,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Download the 2-day trip as a PDF",
-   "t": ""
+   "t": "下载两日行程PDF"
   },
   {
    "key": "wrap.h2[2]",
@@ -4170,7 +4170,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Ready to sleep under the stars?",
-   "t": "选择日期"
+   "t": "准备好在星空下入睡了吗？"
   },
   {
    "key": "wrap.p[6]",
@@ -4178,7 +4178,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Message us on WhatsApp and we'll send you the price and the next available dates. Winter dates fill up fast.",
-   "t": "四位女性觉得安全又开心：沙漠很美，星空下和向导家里吃的都很好。"
+   "t": "在 WhatsApp 上给我们发消息，我们把价格和最近可走的日期发你。冬天的日期满得快。"
   },
   {
    "key": "wrap.a[1]",
@@ -4186,7 +4186,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Ask us on WhatsApp →",
-   "t": "白沙漠的岩石是怎么形成的"
+   "t": "在WhatsApp上问我们 →"
   },
   {
    "key": "ewd-proof.b[0]",
@@ -4194,7 +4194,7 @@
    "section": "ewd-proof",
    "kind": "text",
    "en": "Why travelers trust us:",
-   "t": ""
+   "t": "旅行者为什么信我们："
   },
   {
    "key": "ewd-proof.a[0]",
@@ -4202,7 +4202,7 @@
    "section": "ewd-proof",
    "kind": "text",
    "en": "read them",
-   "t": ""
+   "t": "读一读"
   },
   {
    "key": "wrap.a[2]",
@@ -4210,7 +4210,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Leave a review on Google",
-   "t": "白沙漠国家公园"
+   "t": "在谷歌上留评价"
   },
   {
    "key": "wrap.div[11]",
@@ -4218,7 +4218,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Find us",
-   "t": ""
+   "t": "找到我们"
   },
   {
    "key": "eyebrow.h2[11]",
@@ -4226,7 +4226,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Where else to find us",
-   "t": ""
+   "t": "还能在哪里找到我们"
   },
   {
    "key": "eyebrow.p[30]",
@@ -4234,7 +4234,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Our accounts on the platforms you already use, and the listings you can check before you book.",
-   "t": ""
+   "t": "我们在你已经在用的平台上的账号，以及预订前可以核对的登记信息。"
   },
   {
    "key": "wrap.h2[3]",
@@ -4242,7 +4242,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Real trips",
-   "t": ""
+   "t": "真实的行程"
   },
   {
    "key": "wrap.p[7]",
@@ -4250,7 +4250,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Guests from past trips, in their own photographs.",
-   "t": "把日期发给我们，空位和价格在WhatsApp上回复您。"
+   "t": "过去的客人，用他们自己的照片。"
   },
   {
    "key": "wrap.h2[4]",
@@ -4258,7 +4258,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Where this trip goes next",
-   "t": ""
+   "t": "这趟行程接下来去哪"
   },
   {
    "key": "wrap.a[3]",
@@ -4266,7 +4266,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The White Desert, the place",
-   "t": ""
+   "t": "白沙漠，那个地方"
   },
   {
    "key": "wrap.a[4]",
@@ -4274,7 +4274,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Is the White Desert worth it?",
-   "t": ""
+   "t": "白沙漠值得去吗？"
   },
   {
    "key": "wrap.a[5]",
@@ -4282,7 +4282,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Overnight camping in the White Desert from Cairo",
-   "t": ""
+   "t": "从开罗去白沙漠露营过夜"
   },
   {
    "key": "wrap.a[6]",
@@ -4290,7 +4290,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The best time to visit the White Desert",
-   "t": ""
+   "t": "游白沙漠最好的时间"
   },
   {
    "key": "wrap.a[7]",
@@ -4298,7 +4298,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "What to pack for a night in the White Desert",
-   "t": ""
+   "t": "白沙漠过夜要带什么"
   },
   {
    "key": "wrap.a[8]",
@@ -4306,7 +4306,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The Black Desert, Egypt",
-   "t": ""
+   "t": "埃及黑沙漠"
   },
   {
    "key": "wrap.a[9]",
@@ -4314,7 +4314,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "White Desert tour price",
-   "t": ""
+   "t": "白沙漠行程价格"
   },
   {
    "key": "wrap.a[10]",
@@ -4322,7 +4322,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Bahariya White Desert tour",
-   "t": ""
+   "t": "巴哈里亚白沙漠行程"
   },
   {
    "key": "wrap.a[11]",
@@ -4330,7 +4330,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Three-day White Desert safari with Gara Cave",
-   "t": ""
+   "t": "含加拉洞的三天白沙漠越野"
   },
   {
    "key": "wrap.a[12]",
@@ -4338,7 +4338,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Pickup in Cairo",
-   "t": ""
+   "t": "开罗接送"
   },
   {
    "key": "wrap.a[13]",
@@ -4346,7 +4346,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Stargazing in the White Desert",
-   "t": ""
+   "t": "白沙漠观星"
   },
   {
    "key": "wrap.a[14]",
@@ -4354,7 +4354,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "White Desert photography tour",
-   "t": ""
+   "t": "白沙漠摄影行程"
   },
   {
    "key": "wrap.a[15]",
@@ -4362,7 +4362,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "White Desert travel guides",
-   "t": ""
+   "t": "白沙漠旅行指南"
   },
   {
    "key": "wrap.a[16]",
@@ -4370,7 +4370,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Reviews from real trips",
-   "t": ""
+   "t": "真实行程的评价"
   },
   {
    "key": "wrap.a[17]",
@@ -4378,7 +4378,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "All White Desert questions",
-   "t": ""
+   "t": "白沙漠的所有问题"
   },
   {
    "key": "wrap.a[18]",
@@ -4386,7 +4386,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "New Year in the White Desert",
-   "t": ""
+   "t": "白沙漠过新年"
   },
   {
    "key": "wrap.a[19]",
@@ -4394,7 +4394,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Valentine's in the White Desert",
-   "t": ""
+   "t": "白沙漠过情人节"
   },
   {
    "key": "wrap.a[20]",
@@ -4402,7 +4402,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Orthodox Christmas in the White Desert",
-   "t": ""
+   "t": "白沙漠过东正教圣诞节"
   },
   {
    "key": "wrap.b[0]",
@@ -4410,7 +4410,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Explore White Desert",
-   "t": "每人 135 美元起"
+   "t": "Explore White Desert"
   },
   {
    "key": "footnav.a[0]",
@@ -4426,7 +4426,7 @@
    "section": "footnav",
    "kind": "text",
    "en": "Itinerary",
-   "t": "2天1夜行程"
+   "t": "路线"
   },
   {
    "key": "footnav.a[2]",
@@ -4434,7 +4434,7 @@
    "section": "footnav",
    "kind": "text",
    "en": "FAQ",
-   "t": "价格"
+   "t": "常见问题"
   },
   {
    "key": "footguides.a[0]",
@@ -4442,7 +4442,7 @@
    "section": "footguides",
    "kind": "text",
    "en": "All guides",
-   "t": ""
+   "t": "全部指南"
   },
   {
    "key": "social.a[0]",
@@ -4498,7 +4498,7 @@
    "section": "social",
    "kind": "text",
    "en": "Brownbook",
-   "t": ""
+   "t": "Brownbook"
   },
   {
    "key": "social.a[7]",
@@ -4506,7 +4506,7 @@
    "section": "social",
    "kind": "text",
    "en": "Tradel",
-   "t": ""
+   "t": "Tradel"
   },
   {
    "key": "social.a[8]",
@@ -4514,7 +4514,7 @@
    "section": "social",
    "kind": "text",
    "en": "Linktree",
-   "t": ""
+   "t": "Linktree"
   },
   {
    "key": "social.a[9]",
@@ -4522,7 +4522,7 @@
    "section": "social",
    "kind": "text",
    "en": "Flickr",
-   "t": ""
+   "t": "Flickr"
   },
   {
    "key": "social.a[10]",
@@ -4530,7 +4530,7 @@
    "section": "social",
    "kind": "text",
    "en": "Reddit",
-   "t": ""
+   "t": "Reddit"
   },
   {
    "key": "social.a[11]",
@@ -4538,7 +4538,7 @@
    "section": "social",
    "kind": "text",
    "en": "Atlas Obscura",
-   "t": ""
+   "t": "Atlas Obscura"
   },
   {
    "key": "social.a[12]",
@@ -4546,7 +4546,7 @@
    "section": "social",
    "kind": "text",
    "en": "WorldTourOperators",
-   "t": ""
+   "t": "WorldTourOperators"
   },
   {
    "key": "social.a[13]",
@@ -4554,7 +4554,7 @@
    "section": "social",
    "kind": "text",
    "en": "Storeboard",
-   "t": ""
+   "t": "Storeboard"
   },
   {
    "key": "social.a[14]",
@@ -4562,7 +4562,7 @@
    "section": "social",
    "kind": "text",
    "en": "LinkCentre",
-   "t": ""
+   "t": "LinkCentre"
   },
   {
    "key": "social.a[15]",
@@ -4570,7 +4570,7 @@
    "section": "social",
    "kind": "text",
    "en": "White Desert National Park",
-   "t": ""
+   "t": "白沙漠国家公园"
   },
   {
    "key": "social.a[16]",
@@ -4578,7 +4578,7 @@
    "section": "social",
    "kind": "text",
    "en": "Black and White Desert",
-   "t": ""
+   "t": "黑沙漠与白沙漠"
   },
   {
    "key": "social.small[0]",
@@ -4586,7 +4586,7 @@
    "section": "social",
    "kind": "text",
    "en": "© 2026 Explore White Desert · Cairo, Egypt · Office: open 24 hours, every day · All photos from our own trips",
-   "t": "© 2026 Explore White Desert · 开罗，埃及 · 办公室：24小时开放，每天 · 所有照片均来自我们自己的行程"
+   "t": "© 2026 Explore White Desert · 埃及开罗 · 办公室：每天24小时开放 · 所有照片都来自我们自己的行程"
   },
   {
    "key": "foot-meta.a[0]",
@@ -4610,7 +4610,7 @@
    "section": "foot-meta",
    "kind": "text",
    "en": "We reply on WhatsApp within 10 minutes, 24 hours a day.",
-   "t": "我们在 WhatsApp 上 10 分钟内回复，全天 24 小时。"
+   "t": "我们在 WhatsApp 上全天24小时、10分钟内回复。"
   },
   {
    "key": "foot-meta.a[2]",
@@ -4634,7 +4634,7 @@
    "section": "waCta",
    "kind": "text",
    "en": "★ 5.0 on TripAdvisor · We answer on WhatsApp within 10 minutes, 24 hours a day.",
-   "t": "★ TripAdvisor 5.0 分 · 我们在 WhatsApp 上10分钟内回复，全天24小时。"
+   "t": "★ TripAdvisor 5.0 · 我们在 WhatsApp 上全天24小时、10分钟内回复。"
   },
   {
    "key": "waCta.a[0]",
@@ -4642,7 +4642,7 @@
    "section": "waCta",
    "kind": "text",
    "en": "Free guide (PDF)",
-   "t": "免费指南 (PDF)"
+   "t": "免费指南（PDF）"
   },
   {
    "key": "wrap.a[21]",
@@ -4650,7 +4650,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "All pages",
-   "t": ""
+   "t": "所有页面"
   },
   {
    "key": "sticky.a[0]",
@@ -4658,7 +4658,7 @@
    "section": "sticky",
    "kind": "text",
    "en": "Book on WhatsApp",
-   "t": "发送咨询"
+   "t": "在 WhatsApp 上预订"
   },
   {
    "key": "ewdNavPanel.button[0]",
@@ -4674,7 +4674,7 @@
    "section": "ewd-nav-in",
    "kind": "text",
    "en": "2 Days / One Night Camping",
-   "t": "2天1夜"
+   "t": "2天 / 露营1晚"
   },
   {
    "key": "ewd-nav-in.a[1]",
@@ -4698,7 +4698,7 @@
    "section": "ewd-nav-in",
    "kind": "text",
    "en": "How to book",
-   "t": "如何预订"
+   "t": "怎么预订"
   },
   {
    "key": "ewd-nav-in.a[4]",
@@ -4706,7 +4706,7 @@
    "section": "ewd-nav-in",
    "kind": "text",
    "en": "Hotels and pickup",
-   "t": "开罗接送"
+   "t": "酒店与接送"
   },
   {
    "key": "ewd-nav-in.a[5]",
@@ -4882,7 +4882,7 @@
    "section": "wdCookie",
    "kind": "text",
    "en": "We use cookies to see how the site is used.",
-   "t": "我们使用 Cookie 了解网站的使用情况，不会为广告共享任何数据。"
+   "t": "我们用 Cookie 看网站被怎么使用。"
   },
   {
    "key": "wd-btns.button[0]",
@@ -4906,7 +4906,7 @@
    "section": "nav-right",
    "kind": "label",
    "en": "Book on WhatsApp",
-   "t": "WhatsApp预订"
+   "t": "WhatsApp 预订"
   },
   {
    "key": "ewd-top-price.cta[0].label",
@@ -4914,7 +4914,7 @@
    "section": "ewd-top-price",
    "kind": "label",
    "en": "Book on WhatsApp",
-   "t": "WhatsApp预订"
+   "t": "WhatsApp 预订"
   },
   {
    "key": "sub.cta[0].label",
@@ -4922,7 +4922,7 @@
    "section": "sub",
    "kind": "label",
    "en": "Book on WhatsApp",
-   "t": "WhatsApp预订"
+   "t": "WhatsApp 预订"
   },
   {
    "key": "wrap.cta[0].label",
@@ -4930,7 +4930,7 @@
    "section": "wrap",
    "kind": "label",
    "en": "Book on WhatsApp",
-   "t": "WhatsApp预订"
+   "t": "WhatsApp 预订"
   }
  ]
 }

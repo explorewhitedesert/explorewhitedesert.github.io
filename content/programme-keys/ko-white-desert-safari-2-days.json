@@ -10,7 +10,7 @@
    "section": "head",
    "kind": "text",
    "en": "White Desert Tour from Cairo: the Full 2-Day Programme",
-   "t": "화이트 데저트 백사막 사파리 1박 2일 | 카이로 출발 상세 일정 - Explore White Desert"
+   "t": "카이로 출발 화이트 데저트 투어: 2일 완전 일정"
   },
   {
    "key": "head.meta-description[0]",
@@ -18,7 +18,7 @@
    "section": "head",
    "kind": "text",
    "en": "Two days from Cairo: the Black Desert, Crystal Mountain, the chalk of the White Desert and a night in a Bedouin camp. Pickup anywhere in Cairo, pay after the trip.",
-   "t": "카이로 출발 1박 2일 백사막 사파리의 상세 일정. 흑사막, 차가운 샘, 크리스털 마운틴, 아가바트 계곡, 별 아래 캠핑, 머쉬룸 락, 샌드보딩까지."
+   "t": "카이로에서 떠나는 2일: 흑사막, 크리스털 마운틴, 화이트 데저트의 백악 지형, 그리고 베두인 캠프에서의 하룻밤. 카이로 어디서든 픽업하며, 여행 후에 결제합니다."
   },
   {
    "key": "head.meta-og-title[0]",
@@ -26,7 +26,7 @@
    "section": "head",
    "kind": "text",
    "en": "White Desert Tour from Cairo: the Full 2-Day Programme",
-   "t": "백사막 사파리 1박 2일 | 카이로 출발 상세 일정 - Explore White Desert"
+   "t": "카이로 출발 화이트 데저트 투어: 2일 완전 일정"
   },
   {
    "key": "head.meta-og-description[0]",
@@ -34,7 +34,7 @@
    "section": "head",
    "kind": "text",
    "en": "Two days from Cairo: the Black Desert, Crystal Mountain, the chalk of the White Desert and a night in a Bedouin camp. Pickup anywhere in Cairo, pay after the trip.",
-   "t": "카이로 출발 1박 2일 백사막 사파리의 상세 일정. 흑사막, 차가운 샘, 크리스털 마운틴, 아가바트 계곡, 별 아래 캠핑, 머쉬룸 락, 샌드보딩까지."
+   "t": "카이로에서 떠나는 2일: 흑사막, 크리스털 마운틴, 화이트 데저트의 백악 지형, 그리고 베두인 캠프에서의 하룻밤. 카이로 어디서든 픽업하며, 여행 후에 결제합니다."
   },
   {
    "key": "head.meta-twitter-title[0]",
@@ -42,7 +42,7 @@
    "section": "head",
    "kind": "text",
    "en": "White Desert Tour from Cairo: the Full 2-Day Programme",
-   "t": "백사막 사파리 1박 2일 | 카이로 출발 상세 일정 - Explore White Desert"
+   "t": "카이로 출발 화이트 데저트 투어: 2일 완전 일정"
   },
   {
    "key": "head.meta-twitter-description[0]",
@@ -50,7 +50,7 @@
    "section": "head",
    "kind": "text",
    "en": "Two days from Cairo: the Black Desert, Crystal Mountain, the chalk of the White Desert and a night in a Bedouin camp. Pickup anywhere in Cairo, pay after the trip.",
-   "t": "카이로 출발 1박 2일 백사막 사파리의 상세 일정. 흑사막, 차가운 샘, 크리스털 마운틴, 아가바트 계곡, 별 아래 캠핑, 머쉬룸 락, 샌드보딩까지."
+   "t": "카이로에서 떠나는 2일: 흑사막, 크리스털 마운틴, 화이트 데저트의 백악 지형, 그리고 베두인 캠프에서의 하룻밤. 카이로 어디서든 픽업하며, 여행 후에 결제합니다."
   },
   {
    "key": "head.meta-og-image-alt[0]",
@@ -58,7 +58,7 @@
    "section": "head",
    "kind": "text",
    "en": "The chalk walls of Agabat valley with a guest walking across the sand",
-   "t": ""
+   "t": "아가바트 계곡의 하얀 석회암 절벽과 모래 위를 걷는 게스트"
   },
   {
    "key": "nav-in.img[0].alt",
@@ -66,7 +66,7 @@
    "section": "nav-in",
    "kind": "alt",
    "en": "Explore White Desert",
-   "t": ""
+   "t": "Explore White Desert"
   },
   {
    "key": "es.img[0].alt",
@@ -74,7 +74,7 @@
    "section": "es",
    "kind": "alt",
    "en": "Two guests sitting on a chalk ledge facing the sunset in the White Desert",
-   "t": ""
+   "t": "화이트 데저트에서 석양을 바라보며 백악 절벽에 앉아 있는 두 손님"
   },
   {
    "key": "es.img[1].alt",
@@ -82,7 +82,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The black volcanic cone under a deep blue sky",
-   "t": ""
+   "t": "짙푸른 하늘 아래 검은 화산 원뿔"
   },
   {
    "key": "es.img[2].alt",
@@ -90,7 +90,7 @@
    "section": "es",
    "kind": "alt",
    "en": "A sand dune under a deep blue sky with a single feather cloud above it",
-   "t": ""
+   "t": "짙푸른 하늘 아래 펼쳐진 모래 언덕, 그 위로 깃털 같은 구름 한 점"
   },
   {
    "key": "es.img[3].alt",
@@ -98,7 +98,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The dripped rock face at Crystal Mountain",
-   "t": ""
+   "t": "크리스털 마운틴의 물방울 모양 암벽"
   },
   {
    "key": "es.img[4].alt",
@@ -106,7 +106,7 @@
    "section": "es",
    "kind": "alt",
    "en": "A white chalk spire standing under dark storm clouds",
-   "t": ""
+   "t": "먹구름 아래 서 있는 하얀 백악 봉우리"
   },
   {
    "key": "es.img[5].alt",
@@ -114,7 +114,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The arch of the Moon Cave framing the blue sky from inside",
-   "t": ""
+   "t": "달 동굴 안에서 파란 하늘을 액자처럼 담아낸 아치"
   },
   {
    "key": "es.img[6].alt",
@@ -122,7 +122,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The Mushroom and Chicken rock standing in the White Desert",
-   "t": ""
+   "t": "화이트 데저트에 서 있는 버섯 바위와 닭 바위"
   },
   {
    "key": "es.img[7].alt",
@@ -130,7 +130,7 @@
    "section": "es",
    "kind": "alt",
    "en": "A white tent and the mushroom rock under an orange sunset",
-   "t": ""
+   "t": "주황빛 석양 아래 하얀 텐트와 버섯 바위"
   },
   {
    "key": "es.img[8].alt",
@@ -138,7 +138,7 @@
    "section": "es",
    "kind": "alt",
    "en": "Tents lit by the campfire under a starry night sky",
-   "t": ""
+   "t": "별이 총총한 밤하늘 아래 모닥불에 비친 텐트들"
   },
   {
    "key": "es.img[9].alt",
@@ -146,7 +146,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The lit tent at camp at night",
-   "t": ""
+   "t": "밤에 불이 켜진 캠프의 텐트"
   },
   {
    "key": "wrap.img[0].alt",
@@ -162,7 +162,7 @@
    "section": "nav-right",
    "kind": "aria-label",
    "en": "Book on WhatsApp",
-   "t": ""
+   "t": "WhatsApp으로 예약"
   },
   {
    "key": "nav-right.a[1].aria-label",
@@ -170,7 +170,7 @@
    "section": "nav-right",
    "kind": "aria-label",
    "en": "Book on WhatsApp",
-   "t": ""
+   "t": "WhatsApp으로 예약"
   },
   {
    "key": "subhero.section[0].aria-label",
@@ -178,7 +178,7 @@
    "section": "subhero",
    "kind": "aria-label",
    "en": "The White Desert in pictures",
-   "t": ""
+   "t": "사진으로 보는 화이트 데저트"
   },
   {
    "key": "es.button[0].aria-label",
@@ -186,7 +186,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Previous image",
-   "t": ""
+   "t": "이전 이미지"
   },
   {
    "key": "es.button[1].aria-label",
@@ -194,7 +194,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Next image",
-   "t": ""
+   "t": "다음 이미지"
   },
   {
    "key": "es.button[2].aria-label",
@@ -202,7 +202,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 1",
-   "t": ""
+   "t": "이미지 1"
   },
   {
    "key": "es.button[3].aria-label",
@@ -210,7 +210,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 2",
-   "t": ""
+   "t": "이미지 2"
   },
   {
    "key": "es.button[4].aria-label",
@@ -218,7 +218,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 3",
-   "t": ""
+   "t": "이미지 3"
   },
   {
    "key": "es.button[5].aria-label",
@@ -226,7 +226,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 4",
-   "t": ""
+   "t": "이미지 4"
   },
   {
    "key": "es.button[6].aria-label",
@@ -234,7 +234,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 5",
-   "t": ""
+   "t": "이미지 5"
   },
   {
    "key": "es.button[7].aria-label",
@@ -242,7 +242,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 6",
-   "t": ""
+   "t": "이미지 6"
   },
   {
    "key": "es.button[8].aria-label",
@@ -250,7 +250,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 7",
-   "t": ""
+   "t": "이미지 7"
   },
   {
    "key": "es.button[9].aria-label",
@@ -258,7 +258,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 8",
-   "t": ""
+   "t": "이미지 8"
   },
   {
    "key": "es.button[10].aria-label",
@@ -266,7 +266,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 9",
-   "t": ""
+   "t": "이미지 9"
   },
   {
    "key": "es.button[11].aria-label",
@@ -274,7 +274,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 10",
-   "t": ""
+   "t": "이미지 10"
   },
   {
    "key": "wrap.aside[0].aria-label",
@@ -282,7 +282,7 @@
    "section": "wrap",
    "kind": "aria-label",
    "en": "Book this trip",
-   "t": ""
+   "t": "이 투어 예약하기"
   },
   {
    "key": "eyebrow.a[0].aria-label",
@@ -290,7 +290,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "Instagram",
-   "t": ""
+   "t": "Instagram"
   },
   {
    "key": "eyebrow.a[1].aria-label",
@@ -298,7 +298,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "Facebook",
-   "t": ""
+   "t": "Facebook"
   },
   {
    "key": "eyebrow.a[2].aria-label",
@@ -306,7 +306,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "Google Business Profile",
-   "t": ""
+   "t": "Google 비즈니스 프로필"
   },
   {
    "key": "eyebrow.a[3].aria-label",
@@ -314,7 +314,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "Pinterest",
-   "t": ""
+   "t": "Pinterest"
   },
   {
    "key": "eyebrow.a[4].aria-label",
@@ -322,7 +322,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "TripAdvisor",
-   "t": ""
+   "t": "TripAdvisor"
   },
   {
    "key": "eyebrow.a[5].aria-label",
@@ -330,7 +330,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "YouTube",
-   "t": ""
+   "t": "YouTube"
   },
   {
    "key": "ewd-nav.div[0].aria-label",
@@ -346,7 +346,7 @@
    "section": "ewd-langs",
    "kind": "aria-label",
    "en": "Cookies",
-   "t": ""
+   "t": "쿠키"
   },
   {
    "key": "ewd-top.span[0]",
@@ -354,7 +354,7 @@
    "section": "ewd-top",
    "kind": "text",
    "en": "★ 5.0 on TripAdvisor (15)",
-   "t": "★ 트립어드바이저 5.0 (리뷰 15개)"
+   "t": "★ 5.0 TripAdvisor (15)"
   },
   {
    "key": "ewd-top.a[0]",
@@ -370,7 +370,7 @@
    "section": "nav-in",
    "kind": "text",
    "en": "Menu",
-   "t": ""
+   "t": "메뉴"
   },
   {
    "key": "nav-in.span[0]",
@@ -378,7 +378,7 @@
    "section": "nav-in",
    "kind": "text",
    "en": "Explore White Desert",
-   "t": ""
+   "t": "Explore White Desert"
   },
   {
    "key": "nav-links.a[0]",
@@ -386,7 +386,7 @@
    "section": "nav-links",
    "kind": "text",
    "en": "Tours",
-   "t": ""
+   "t": "투어"
   },
   {
    "key": "nav-links.a[1]",
@@ -394,7 +394,7 @@
    "section": "nav-links",
    "kind": "text",
    "en": "The journey",
-   "t": ""
+   "t": "여정"
   },
   {
    "key": "nav-links.a[2]",
@@ -402,7 +402,7 @@
    "section": "nav-links",
    "kind": "text",
    "en": "The night",
-   "t": ""
+   "t": "밤"
   },
   {
    "key": "nav-links.a[3]",
@@ -410,7 +410,7 @@
    "section": "nav-links",
    "kind": "text",
    "en": "FAQ",
-   "t": ""
+   "t": "자주 묻는 질문"
   },
   {
    "key": "nav-right.a[2]",
@@ -418,7 +418,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "EN",
-   "t": ""
+   "t": "EN"
   },
   {
    "key": "nav-right.a[3]",
@@ -426,7 +426,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "DE",
-   "t": ""
+   "t": "DE"
   },
   {
    "key": "nav-right.a[4]",
@@ -434,7 +434,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "FR",
-   "t": ""
+   "t": "FR"
   },
   {
    "key": "nav-right.a[5]",
@@ -442,7 +442,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "ES",
-   "t": ""
+   "t": "ES"
   },
   {
    "key": "nav-right.a[6]",
@@ -450,7 +450,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "IT",
-   "t": ""
+   "t": "IT"
   },
   {
    "key": "nav-right.a[7]",
@@ -458,7 +458,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "PT",
-   "t": ""
+   "t": "PT"
   },
   {
    "key": "nav-right.a[8]",
@@ -466,7 +466,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "NL",
-   "t": ""
+   "t": "NL"
   },
   {
    "key": "nav-right.a[9]",
@@ -474,7 +474,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "AR",
-   "t": ""
+   "t": "AR"
   },
   {
    "key": "nav-right.a[10]",
@@ -482,7 +482,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "RU",
-   "t": ""
+   "t": "RU"
   },
   {
    "key": "nav-right.a[11]",
@@ -490,7 +490,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "PL",
-   "t": ""
+   "t": "PL"
   },
   {
    "key": "nav-right.a[12]",
@@ -498,7 +498,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "SV",
-   "t": ""
+   "t": "SV"
   },
   {
    "key": "nav-right.a[13]",
@@ -506,7 +506,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "DA",
-   "t": ""
+   "t": "DA"
   },
   {
    "key": "nav-right.a[14]",
@@ -514,7 +514,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "CS",
-   "t": ""
+   "t": "CS"
   },
   {
    "key": "nav-right.a[15]",
@@ -522,7 +522,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "TR",
-   "t": ""
+   "t": "TR"
   },
   {
    "key": "nav-right.a[16]",
@@ -530,7 +530,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "ZH",
-   "t": ""
+   "t": "ZH"
   },
   {
    "key": "nav-right.a[17]",
@@ -538,7 +538,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "JA",
-   "t": ""
+   "t": "JA"
   },
   {
    "key": "nav-right.a[18]",
@@ -546,7 +546,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "KO",
-   "t": ""
+   "t": "KO"
   },
   {
    "key": "es.span[0]",
@@ -554,7 +554,7 @@
    "section": "es",
    "kind": "text",
    "en": "The White Desert",
-   "t": ""
+   "t": "화이트 데저트"
   },
   {
    "key": "es.span[1]",
@@ -562,7 +562,7 @@
    "section": "es",
    "kind": "text",
    "en": "Two guests at sunset",
-   "t": ""
+   "t": "석양의 두 손님"
   },
   {
    "key": "es.span[2]",
@@ -570,7 +570,7 @@
    "section": "es",
    "kind": "text",
    "en": "The Black Desert",
-   "t": ""
+   "t": "흑사막"
   },
   {
    "key": "es.span[3]",
@@ -578,7 +578,7 @@
    "section": "es",
    "kind": "text",
    "en": "The black volcano",
-   "t": ""
+   "t": "검은 화산"
   },
   {
    "key": "es.span[4]",
@@ -586,7 +586,7 @@
    "section": "es",
    "kind": "text",
    "en": "The White Desert",
-   "t": ""
+   "t": "화이트 데저트"
   },
   {
    "key": "es.span[5]",
@@ -594,7 +594,7 @@
    "section": "es",
    "kind": "text",
    "en": "The dune and the feather cloud",
-   "t": ""
+   "t": "모래 언덕과 깃털 구름"
   },
   {
    "key": "es.span[6]",
@@ -602,7 +602,7 @@
    "section": "es",
    "kind": "text",
    "en": "Crystal Mountain",
-   "t": ""
+   "t": "크리스털 마운틴"
   },
   {
    "key": "es.span[7]",
@@ -610,7 +610,7 @@
    "section": "es",
    "kind": "text",
    "en": "The dripped stone",
-   "t": ""
+   "t": "물방울 바위"
   },
   {
    "key": "es.span[8]",
@@ -618,7 +618,7 @@
    "section": "es",
    "kind": "text",
    "en": "The White Desert",
-   "t": ""
+   "t": "화이트 데저트"
   },
   {
    "key": "es.span[9]",
@@ -626,7 +626,7 @@
    "section": "es",
    "kind": "text",
    "en": "The spire and the storm",
-   "t": ""
+   "t": "봉우리와 폭풍"
   },
   {
    "key": "es.span[10]",
@@ -634,7 +634,7 @@
    "section": "es",
    "kind": "text",
    "en": "The Moon Cave",
-   "t": ""
+   "t": "달 동굴"
   },
   {
    "key": "es.span[11]",
@@ -642,7 +642,7 @@
    "section": "es",
    "kind": "text",
    "en": "The arch from inside",
-   "t": ""
+   "t": "안에서 본 아치"
   },
   {
    "key": "es.span[12]",
@@ -650,7 +650,7 @@
    "section": "es",
    "kind": "text",
    "en": "The White Desert",
-   "t": ""
+   "t": "화이트 데저트"
   },
   {
    "key": "es.span[13]",
@@ -658,7 +658,7 @@
    "section": "es",
    "kind": "text",
    "en": "The mushroom at sunset",
-   "t": ""
+   "t": "석양의 버섯 바위"
   },
   {
    "key": "es.span[14]",
@@ -666,7 +666,7 @@
    "section": "es",
    "kind": "text",
    "en": "The camp",
-   "t": ""
+   "t": "캠프"
   },
   {
    "key": "es.span[15]",
@@ -674,7 +674,7 @@
    "section": "es",
    "kind": "text",
    "en": "The tent at sunset",
-   "t": ""
+   "t": "석양의 텐트"
   },
   {
    "key": "es.span[16]",
@@ -682,7 +682,7 @@
    "section": "es",
    "kind": "text",
    "en": "The camp",
-   "t": ""
+   "t": "캠프"
   },
   {
    "key": "es.span[17]",
@@ -690,7 +690,7 @@
    "section": "es",
    "kind": "text",
    "en": "Under the Milky Way",
-   "t": ""
+   "t": "은하수 아래"
   },
   {
    "key": "es.span[18]",
@@ -698,7 +698,7 @@
    "section": "es",
    "kind": "text",
    "en": "The camp",
-   "t": ""
+   "t": "캠프"
   },
   {
    "key": "es.span[19]",
@@ -706,7 +706,7 @@
    "section": "es",
    "kind": "text",
    "en": "The lit tent",
-   "t": ""
+   "t": "불 켜진 텐트"
   },
   {
    "key": "wrap.h1[0]",
@@ -714,7 +714,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The White Desert tour from Cairo: two days, one night under the stars",
-   "t": ""
+   "t": "카이로 출발 화이트 데저트 투어: 이틀, 별 아래에서의 하룻밤"
   },
   {
    "key": "wrap.p[0]",
@@ -722,7 +722,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Itinerary",
-   "t": "2일 백사막 투어에 대해 자주 받는 질문과 답입니다."
+   "t": "일정"
   },
   {
    "key": "wrap.p[1]",
@@ -730,7 +730,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Starting and ending in Cairo",
-   "t": "백사막은 카이로 남서쪽 약 500km, 파라프라 오아시스 근처의 보호구역입니다. 카이로에서 원하시는 주소로 픽업해 4WD로 다녀옵니다."
+   "t": "카이로에서 시작해 카이로에서 끝납니다"
   },
   {
    "key": "daynum.h3[0]",
@@ -738,7 +738,7 @@
    "section": "daynum",
    "kind": "text",
    "en": "Day 1: Cairo - Bahariya Oasis - Black Desert - White Desert",
-   "t": "1일차: 카이로 → 바하리야 → 백사막"
+   "t": "1일차: 카이로 - 바하리야 오아시스 - 흑사막 - 화이트 데저트"
   },
   {
    "key": "tl-stop.div[0]",
@@ -746,7 +746,7 @@
    "section": "tl-stop",
    "kind": "text",
    "en": "Early morning · Departure from Cairo",
-   "t": "오전"
+   "t": "이른 아침 · 카이로 출발"
   },
   {
    "key": "when.li[0]",
@@ -754,7 +754,7 @@
    "section": "when",
    "kind": "text",
    "en": "Pick-up from your hotel in Cairo by private air-conditioned vehicle.",
-   "t": ""
+   "t": "카이로 호텔에서 전용 에어컨 차량으로 픽업합니다."
   },
   {
    "key": "when.li[1]",
@@ -762,7 +762,7 @@
    "section": "when",
    "kind": "text",
    "en": "Drive towards Bahariya Oasis through the Western Desert.",
-   "t": ""
+   "t": "서부 사막을 지나 바하리야 오아시스로 이동합니다."
   },
   {
    "key": "when.li[2]",
@@ -770,7 +770,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy the scenic desert landscapes along the way.",
-   "t": ""
+   "t": "가는 길의 아름다운 사막 풍경을 즐기실 수 있습니다."
   },
   {
    "key": "when.li[3]",
@@ -778,7 +778,7 @@
    "section": "when",
    "kind": "text",
    "en": "Arrival in Bahariya Oasis after approximately 4-5 hours.",
-   "t": ""
+   "t": "약 4-5시간 후 바하리야 오아시스에 도착합니다."
   },
   {
    "key": "tl-stop.div[1]",
@@ -786,7 +786,7 @@
    "section": "tl-stop",
    "kind": "text",
    "en": "Arrival in Bahariya Oasis",
-   "t": "한낮"
+   "t": "바하리야 오아시스 도착"
   },
   {
    "key": "when.li[4]",
@@ -794,7 +794,7 @@
    "section": "when",
    "kind": "text",
    "en": "Welcome at our local guesthouse.",
-   "t": ""
+   "t": "현지 게스트하우스에서 맞이합니다."
   },
   {
    "key": "when.li[5]",
@@ -802,7 +802,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy a freshly prepared Egyptian lunch.",
-   "t": ""
+   "t": "갓 준비한 이집트식 점심을 드십니다."
   },
   {
    "key": "when.li[6]",
@@ -810,7 +810,7 @@
    "section": "when",
    "kind": "text",
    "en": "Short break before starting the desert adventure.",
-   "t": ""
+   "t": "사막 모험을 시작하기 전에 잠시 쉽니다."
   },
   {
    "key": "when.li[7]",
@@ -818,7 +818,7 @@
    "section": "when",
    "kind": "text",
    "en": "Meet your professional local Bedouin safari guide and transfer to a 4x4 Jeep.",
-   "t": ""
+   "t": "현지 베두인 사파리 가이드를 만나 4x4 지프로 갈아탑니다."
   },
   {
    "key": "tl-stop.div[2]",
@@ -826,7 +826,7 @@
    "section": "tl-stop",
    "kind": "text",
    "en": "Start the 4x4 desert safari",
-   "t": "오후"
+   "t": "4x4 사막 사파리 시작"
   },
   {
    "key": "when.strong[0]",
@@ -834,7 +834,7 @@
    "section": "when",
    "kind": "text",
    "en": "1. Black Desert",
-   "t": ""
+   "t": "1. 흑사막"
   },
   {
    "key": "when.li[8]",
@@ -842,7 +842,7 @@
    "section": "when",
    "kind": "text",
    "en": "Explore the spectacular volcanic mountains covered with black volcanic rocks.",
-   "t": ""
+   "t": "검은 화산암으로 덮인 장엄한 화산 지대를 둘러봅니다."
   },
   {
    "key": "when.li[9]",
@@ -850,7 +850,7 @@
    "section": "when",
    "kind": "text",
    "en": "Stop at panoramic viewpoints for photos.",
-   "t": ""
+   "t": "전망 좋은 지점에서 사진을 찍습니다."
   },
   {
    "key": "when.li[10]",
@@ -858,7 +858,7 @@
    "section": "when",
    "kind": "text",
    "en": "Discover the unique geological landscape of the Black Desert.",
-   "t": ""
+   "t": "흑사막만의 독특한 지질 경관을 살펴봅니다."
   },
   {
    "key": "when.strong[1]",
@@ -866,7 +866,7 @@
    "section": "when",
    "kind": "text",
    "en": "2. El Heiz Village",
-   "t": ""
+   "t": "2. 엘 헤이즈 마을"
   },
   {
    "key": "when.li[11]",
@@ -874,7 +874,7 @@
    "section": "when",
    "kind": "text",
    "en": "Visit the beautiful desert village of El Heiz.",
-   "t": ""
+   "t": "사막 속 아름다운 마을 엘 헤이즈를 방문합니다."
   },
   {
    "key": "when.li[12]",
@@ -882,7 +882,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy a relaxing stop at a natural cold spring.",
-   "t": ""
+   "t": "천연 냉천에서 편안히 쉬어 갑니다."
   },
   {
    "key": "when.li[13]",
@@ -890,7 +890,7 @@
    "section": "when",
    "kind": "text",
    "en": "Experience the peaceful atmosphere of the oasis.",
-   "t": ""
+   "t": "오아시스의 고요한 분위기를 느껴 보십시오."
   },
   {
    "key": "when.strong[2]",
@@ -898,7 +898,7 @@
    "section": "when",
    "kind": "text",
    "en": "3. Crystal Mountain",
-   "t": ""
+   "t": "3. 크리스털 마운틴"
   },
   {
    "key": "when.li[14]",
@@ -906,7 +906,7 @@
    "section": "when",
    "kind": "text",
    "en": "Visit the famous Crystal Mountain.",
-   "t": ""
+   "t": "유명한 크리스털 마운틴을 방문합니다."
   },
   {
    "key": "when.li[15]",
@@ -914,7 +914,7 @@
    "section": "when",
    "kind": "text",
    "en": "Discover the natural quartz crystal formations.",
-   "t": ""
+   "t": "천연 석영 결정 지형을 살펴봅니다."
   },
   {
    "key": "when.li[16]",
@@ -922,7 +922,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy time for photography and exploration.",
-   "t": ""
+   "t": "사진을 찍고 주변을 둘러볼 시간을 드립니다."
   },
   {
    "key": "when.strong[3]",
@@ -930,7 +930,7 @@
    "section": "when",
    "kind": "text",
    "en": "4. Agabat Valley",
-   "t": ""
+   "t": "4. 아가바트 계곡"
   },
   {
    "key": "when.li[17]",
@@ -938,7 +938,7 @@
    "section": "when",
    "kind": "text",
    "en": "Explore the breathtaking Agabat Valley.",
-   "t": ""
+   "t": "숨이 멎을 듯한 아가바트 계곡을 둘러봅니다."
   },
   {
    "key": "when.li[18]",
@@ -946,7 +946,7 @@
    "section": "when",
    "kind": "text",
    "en": "Admire its impressive white limestone formations and golden sand dunes.",
-   "t": ""
+   "t": "웅장한 흰 석회암 지형과 황금빛 모래 언덕을 감상합니다."
   },
   {
    "key": "when.li[19]",
@@ -954,7 +954,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy one of the most beautiful landscapes in the Western Desert.",
-   "t": ""
+   "t": "서부 사막에서 가장 아름다운 풍경 가운데 한 곳을 즐기십니다."
   },
   {
    "key": "when.strong[4]",
@@ -962,7 +962,7 @@
    "section": "when",
    "kind": "text",
    "en": "5. Old White Desert",
-   "t": ""
+   "t": "5. 올드 화이트 데저트"
   },
   {
    "key": "when.li[20]",
@@ -970,7 +970,7 @@
    "section": "when",
    "kind": "text",
    "en": "Discover the unusual chalk formations shaped by wind and erosion.",
-   "t": ""
+   "t": "바람과 침식이 빚은 독특한 백악 지형을 살펴봅니다."
   },
   {
    "key": "when.li[21]",
@@ -978,7 +978,7 @@
    "section": "when",
    "kind": "text",
    "en": "Explore the famous mushroom-shaped and other naturally sculpted rocks.",
-   "t": ""
+   "t": "버섯 모양을 비롯해 자연이 조각한 바위들을 둘러봅니다."
   },
   {
    "key": "when.li[22]",
@@ -986,7 +986,7 @@
    "section": "when",
    "kind": "text",
    "en": "Stop at the best photography locations.",
-   "t": ""
+   "t": "사진 찍기 좋은 지점에 섭니다."
   },
   {
    "key": "when.strong[5]",
@@ -994,7 +994,7 @@
    "section": "when",
    "kind": "text",
    "en": "6. New White Desert",
-   "t": ""
+   "t": "6. 뉴 화이트 데저트"
   },
   {
    "key": "when.li[23]",
@@ -1002,7 +1002,7 @@
    "section": "when",
    "kind": "text",
    "en": "Continue to the heart of the White Desert National Park.",
-   "t": ""
+   "t": "화이트 데저트 국립공원의 중심부로 이동합니다."
   },
   {
    "key": "when.li[24]",
@@ -1010,7 +1010,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy the incredible white chalk landscape.",
-   "t": ""
+   "t": "믿기 어려운 하얀 백악 지형을 즐기십니다."
   },
   {
    "key": "when.li[25]",
@@ -1018,7 +1018,7 @@
    "section": "when",
    "kind": "text",
    "en": "Watch the sunset over the spectacular desert formations.",
-   "t": ""
+   "t": "장엄한 사막 지형 위로 지는 해를 바라봅니다."
   },
   {
    "key": "tl-stop.div[3]",
@@ -1026,7 +1026,7 @@
    "section": "tl-stop",
    "kind": "text",
    "en": "Evening · Bedouin camping experience",
-   "t": "저녁"
+   "t": "저녁 · 베두인 캠핑"
   },
   {
    "key": "when.li[26]",
@@ -1034,7 +1034,7 @@
    "section": "when",
    "kind": "text",
    "en": "Arrive at the selected camping location.",
-   "t": ""
+   "t": "정해진 캠핑 장소에 도착합니다."
   },
   {
    "key": "when.li[27]",
@@ -1042,7 +1042,7 @@
    "section": "when",
    "kind": "text",
    "en": "Set up your Bedouin-style campsite.",
-   "t": ""
+   "t": "베두인식 캠프를 차립니다."
   },
   {
    "key": "when.li[28]",
@@ -1050,7 +1050,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy a freshly prepared traditional Bedouin dinner.",
-   "t": ""
+   "t": "갓 지은 전통 베두인 저녁을 드십니다."
   },
   {
    "key": "when.li[29]",
@@ -1058,7 +1058,7 @@
    "section": "when",
    "kind": "text",
    "en": "Relax around the campfire.",
-   "t": ""
+   "t": "모닥불 곁에서 쉬어 갑니다."
   },
   {
    "key": "when.li[30]",
@@ -1066,7 +1066,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy Bedouin tea and the peaceful desert atmosphere.",
-   "t": ""
+   "t": "베두인 차와 고요한 사막의 분위기를 즐기십니다."
   },
   {
    "key": "when.li[31]",
@@ -1074,7 +1074,7 @@
    "section": "when",
    "kind": "text",
    "en": "Stargazing under the clear desert sky.",
-   "t": ""
+   "t": "맑은 사막 하늘 아래에서 별을 관측합니다."
   },
   {
    "key": "when.li[32]",
@@ -1082,7 +1082,7 @@
    "section": "when",
    "kind": "text",
    "en": "Overnight camping in the White Desert.",
-   "t": ""
+   "t": "화이트 데저트에서 하룻밤 캠핑합니다."
   },
   {
    "key": "daynum.h3[1]",
@@ -1090,7 +1090,7 @@
    "section": "daynum",
    "kind": "text",
    "en": "Day 2: White Desert - Bahariya Oasis - Cairo",
-   "t": "2일차: 일출 → 머쉬룸 락 → 카이로"
+   "t": "2일차: 화이트 데저트 - 바하리야 오아시스 - 카이로"
   },
   {
    "key": "tl-stop.div[4]",
@@ -1106,7 +1106,7 @@
    "section": "when",
    "kind": "text",
    "en": "Wake up to the beautiful sunrise over the White Desert.",
-   "t": ""
+   "t": "화이트 데저트 위로 떠오르는 일출과 함께 잠에서 깹니다."
   },
   {
    "key": "when.li[34]",
@@ -1114,7 +1114,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy the magical morning views and take unforgettable photos.",
-   "t": ""
+   "t": "아침의 마법 같은 풍경을 즐기고 잊지 못할 사진을 남깁니다."
   },
   {
    "key": "when.li[35]",
@@ -1122,7 +1122,7 @@
    "section": "when",
    "kind": "text",
    "en": "Fresh breakfast at the campsite.",
-   "t": ""
+   "t": "캠프에서 신선한 아침 식사를 드십니다."
   },
   {
    "key": "tl-stop.div[5]",
@@ -1130,7 +1130,7 @@
    "section": "tl-stop",
    "kind": "text",
    "en": "Morning desert exploration",
-   "t": "오전"
+   "t": "아침 사막 탐험"
   },
   {
    "key": "when.li[36]",
@@ -1138,7 +1138,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy another opportunity to explore the White Desert.",
-   "t": ""
+   "t": "화이트 데저트를 더 둘러볼 기회가 한 번 더 있습니다."
   },
   {
    "key": "when.li[37]",
@@ -1146,7 +1146,7 @@
    "section": "when",
    "kind": "text",
    "en": "Visit additional chalk formations and unique natural sculptures.",
-   "t": ""
+   "t": "백악 지형과 독특한 자연 조각을 더 찾아봅니다."
   },
   {
    "key": "when.li[38]",
@@ -1154,7 +1154,7 @@
    "section": "when",
    "kind": "text",
    "en": "Take photos and enjoy the peaceful atmosphere of the desert.",
-   "t": ""
+   "t": "사진을 찍고 사막의 고요함을 즐기십니다."
   },
   {
    "key": "tl-stop.div[6]",
@@ -1162,7 +1162,7 @@
    "section": "tl-stop",
    "kind": "text",
    "en": "Return to Bahariya Oasis",
-   "t": "한낮"
+   "t": "바하리야 오아시스로 복귀"
   },
   {
    "key": "when.li[39]",
@@ -1170,7 +1170,7 @@
    "section": "when",
    "kind": "text",
    "en": "Leave the White Desert by 4x4 Jeep.",
-   "t": ""
+   "t": "4x4 지프로 화이트 데저트를 떠납니다."
   },
   {
    "key": "when.li[40]",
@@ -1178,7 +1178,7 @@
    "section": "when",
    "kind": "text",
    "en": "Enjoy the desert scenery on the way back.",
-   "t": ""
+   "t": "돌아오는 길의 사막 풍경을 즐기십니다."
   },
   {
    "key": "when.li[41]",
@@ -1186,7 +1186,7 @@
    "section": "when",
    "kind": "text",
    "en": "Arrive at Bahariya Oasis.",
-   "t": ""
+   "t": "바하리야 오아시스에 도착합니다."
   },
   {
    "key": "tl-stop.div[7]",
@@ -1194,7 +1194,7 @@
    "section": "tl-stop",
    "kind": "text",
    "en": "Return to Cairo",
-   "t": "저녁"
+   "t": "카이로로 복귀"
   },
   {
    "key": "when.li[42]",
@@ -1202,7 +1202,7 @@
    "section": "when",
    "kind": "text",
    "en": "Transfer to your private air-conditioned vehicle.",
-   "t": ""
+   "t": "전용 에어컨 차량으로 갈아탑니다."
   },
   {
    "key": "when.li[43]",
@@ -1210,7 +1210,7 @@
    "section": "when",
    "kind": "text",
    "en": "Drive back to Cairo.",
-   "t": ""
+   "t": "카이로로 돌아갑니다."
   },
   {
    "key": "when.li[44]",
@@ -1218,7 +1218,7 @@
    "section": "when",
    "kind": "text",
    "en": "Drop-off at your hotel or agreed location.",
-   "t": ""
+   "t": "호텔이나 약속한 장소에서 내려 드립니다."
   },
   {
    "key": "ewd-top-price.span[0]",
@@ -1226,7 +1226,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "from $135",
-   "t": ""
+   "t": "1인당 135달러부터"
   },
   {
    "key": "ewd-top-price.span[1]",
@@ -1234,7 +1234,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "per person, and you pay after the trip",
-   "t": ""
+   "t": "1인당 요금이며, 결제는 여행 후에 하십니다"
   },
   {
    "key": "ewd-top-price.p[0]",
@@ -1242,7 +1242,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Or send the form below and we reply within 10 minutes.",
-   "t": ""
+   "t": "아래 양식을 보내주시면 10분 안에 답변드립니다."
   },
   {
    "key": "ewd-top-price.h2[0]",
@@ -1250,7 +1250,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Tell us your date",
-   "t": ""
+   "t": "원하시는 날짜를 알려주세요"
   },
   {
    "key": "ewd-top-price.span[2]",
@@ -1258,7 +1258,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Your name",
-   "t": ""
+   "t": "성함"
   },
   {
    "key": "ewd-top-price.span[3]",
@@ -1266,7 +1266,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Your date",
-   "t": ""
+   "t": "희망 날짜"
   },
   {
    "key": "ewd-top-price.span[4]",
@@ -1274,7 +1274,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "People",
-   "t": ""
+   "t": "인원"
   },
   {
    "key": "ewd-top-price.span[5]",
@@ -1282,7 +1282,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "WhatsApp number",
-   "t": ""
+   "t": "WhatsApp 번호"
   },
   {
    "key": "ewd-top-price.span[6]",
@@ -1290,7 +1290,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Email (optional)",
-   "t": ""
+   "t": "이메일 (선택)"
   },
   {
    "key": "ewd-top-price.span[7]",
@@ -1298,7 +1298,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Pickup area in Cairo",
-   "t": ""
+   "t": "카이로 픽업 지역"
   },
   {
    "key": "ewd-top-price.span[8]",
@@ -1306,7 +1306,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Anything we should know (optional)",
-   "t": ""
+   "t": "미리 알려주실 사항 (선택)"
   },
   {
    "key": "enq-actions.button[0]",
@@ -1322,7 +1322,7 @@
    "section": "enq-actions",
    "kind": "text",
    "en": "Hurghada",
-   "t": ""
+   "t": "후르가다"
   },
   {
    "key": "enq-actions.a[1]",
@@ -1330,7 +1330,7 @@
    "section": "enq-actions",
    "kind": "text",
    "en": "Sharm el-Sheikh",
-   "t": ""
+   "t": "샤름 엘 셰이크"
   },
   {
    "key": "enq-actions.a[2]",
@@ -1338,7 +1338,7 @@
    "section": "enq-actions",
    "kind": "text",
    "en": "Luxor",
-   "t": ""
+   "t": "룩소르"
   },
   {
    "key": "enq-actions.a[3]",
@@ -1346,7 +1346,7 @@
    "section": "enq-actions",
    "kind": "text",
    "en": "Alexandria",
-   "t": ""
+   "t": "알렉산드리아"
   },
   {
    "key": "enq-actions.a[4]",
@@ -1354,7 +1354,7 @@
    "section": "enq-actions",
    "kind": "text",
    "en": "Cairo",
-   "t": ""
+   "t": "카이로"
   },
   {
    "key": "wrap.p[2]",
@@ -1362,7 +1362,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The white marker is the White Desert, about 500 km southwest of Cairo - we drive you there and back.",
-   "t": "2일 1박이며 카이로에서 원하시는 주소에서 시작해 같은 곳에서 끝납니다. 소규모로 1명에서 10명까지입니다."
+   "t": "흰 표시가 화이트 데저트이며, 카이로에서 남서쪽으로 약 500km입니다. 저희가 모시고 다녀옵니다."
   },
   {
    "key": "bookcard.h3[0]",
@@ -1370,7 +1370,7 @@
    "section": "bookcard",
    "kind": "text",
    "en": "2-Day / 1-Night White Desert Safari",
-   "t": ""
+   "t": "화이트 데저트 2일 / 1박 사파리"
   },
   {
    "key": "bookcard.div[0]",
@@ -1378,7 +1378,7 @@
    "section": "bookcard",
    "kind": "text",
    "en": "from anywhere in Cairo - your hotel, the airport, or any address you choose and back",
-   "t": ""
+   "t": "카이로 어디서든 - 호텔, 공항 또는 원하시는 주소에서 출발해 같은 곳으로 돌아옵니다"
   },
   {
    "key": "sub.li[0]",
@@ -1386,7 +1386,7 @@
    "section": "sub",
    "kind": "text",
    "en": "Private trip or shared departure, 1 to 10 people",
-   "t": ""
+   "t": "전용 투어 또는 합동 출발, 1~10명"
   },
   {
    "key": "sub.p[0]",
@@ -1394,7 +1394,7 @@
    "section": "sub",
    "kind": "text",
    "en": "Write to us and we reply with the price and the open dates; you choose the date, and you pay after the trip.",
-   "t": ""
+   "t": "문의를 보내 주시면 가격과 가능한 날짜를 회신해 드립니다. 날짜는 고객님이 정하시고, 결제는 여행 후에 하십니다."
   },
   {
    "key": "sub.a[0]",
@@ -1402,7 +1402,7 @@
    "section": "sub",
    "kind": "text",
    "en": "whitedesert813@gmail.com",
-   "t": ""
+   "t": "whitedesert813@gmail.com"
   },
   {
    "key": "wrap.h2[0]",
@@ -1418,7 +1418,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "What’s included",
-   "t": "개요"
+   "t": "포함 사항"
   },
   {
    "key": "eyebrow.a[6]",
@@ -1426,7 +1426,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What is included, and what is not, in full detail →",
-   "t": ""
+   "t": "무엇이 포함되고 포함되지 않는지 자세히 →"
   },
   {
    "key": "eyebrow.a[7]",
@@ -1434,7 +1434,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What the two days actually look like, hour by hour →",
-   "t": ""
+   "t": "이틀이 실제로 어떻게 흘러가는지, 시간별로 →"
   },
   {
    "key": "eyebrow.h2[0]",
@@ -1442,7 +1442,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Everything on this trip, in the price.",
-   "t": "한눈에 보는 투어."
+   "t": "이 여행의 모든 것, 가격에 포함."
   },
   {
    "key": "eyebrow.li[0]",
@@ -1450,7 +1450,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Private air-conditioned transportation from Cairo and back.",
-   "t": ""
+   "t": "카이로 왕복 전용 에어컨 차량"
   },
   {
    "key": "eyebrow.li[1]",
@@ -1458,7 +1458,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Professional local English-speaking safari guide.",
-   "t": ""
+   "t": "영어를 구사하는 전문 현지 사파리 가이드"
   },
   {
    "key": "eyebrow.li[2]",
@@ -1466,7 +1466,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "4x4 Jeep safari throughout the desert.",
-   "t": ""
+   "t": "사막 전역을 달리는 4x4 지프 사파리"
   },
   {
    "key": "eyebrow.li[3]",
@@ -1474,7 +1474,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "One night camping in the White Desert.",
-   "t": ""
+   "t": "화이트 데저트에서 1박 캠핑"
   },
   {
    "key": "eyebrow.li[4]",
@@ -1482,7 +1482,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Camping equipment, including tents and sleeping arrangements.",
-   "t": ""
+   "t": "텐트와 침구를 포함한 캠핑 장비"
   },
   {
    "key": "eyebrow.li[5]",
@@ -1490,7 +1490,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "All meals during the trip: Day 1 lunch, Day 1 dinner, Day 2 breakfast.",
-   "t": ""
+   "t": "여행 중 모든 식사: 1일차 점심, 1일차 저녁, 2일차 아침"
   },
   {
    "key": "eyebrow.li[6]",
@@ -1498,7 +1498,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Bottled water and soft drinks.",
-   "t": ""
+   "t": "생수와 청량음료"
   },
   {
    "key": "eyebrow.li[7]",
@@ -1506,7 +1506,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Bedouin tea and campfire experience.",
-   "t": ""
+   "t": "베두인 차와 모닥불 체험"
   },
   {
    "key": "eyebrow.li[8]",
@@ -1514,7 +1514,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "National Park entrance fees.",
-   "t": ""
+   "t": "국립공원 입장료"
   },
   {
    "key": "eyebrow.li[9]",
@@ -1522,7 +1522,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "All transfers mentioned in the itinerary.",
-   "t": ""
+   "t": "일정에 명시된 모든 이동"
   },
   {
    "key": "eyebrow.h3[0]",
@@ -1530,7 +1530,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Not in the price",
-   "t": "경험은 필요 없습니다"
+   "t": "가격에 포함되지 않는 것"
   },
   {
    "key": "eyebrow.li[10]",
@@ -1538,7 +1538,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Your hotel in Cairo before or after the trip",
-   "t": ""
+   "t": "여행 전후 카이로 숙소"
   },
   {
    "key": "eyebrow.li[11]",
@@ -1546,7 +1546,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Personal extras and souvenirs",
-   "t": ""
+   "t": "개인 경비와 기념품"
   },
   {
    "key": "eyebrow.li[12]",
@@ -1554,7 +1554,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Tips for the team",
-   "t": ""
+   "t": "팀을 위한 팁"
   },
   {
    "key": "eyebrow.li[13]",
@@ -1562,7 +1562,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Travel insurance",
-   "t": ""
+   "t": "여행자 보험"
   },
   {
    "key": "note-price.a[0]",
@@ -1570,7 +1570,7 @@
    "section": "note-price",
    "kind": "text",
    "en": "booking and cancellation policy",
-   "t": ""
+   "t": "예약 및 취소 규정"
   },
   {
    "key": "note-price.a[1]",
@@ -1578,7 +1578,7 @@
    "section": "note-price",
    "kind": "text",
    "en": "Ask us on WhatsApp →",
-   "t": ""
+   "t": "WhatsApp으로 문의하기 →"
   },
   {
    "key": "wrap.div[1]",
@@ -1586,7 +1586,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Before you book",
-   "t": "알아두세요"
+   "t": "예약 전에"
   },
   {
    "key": "eyebrow.h2[1]",
@@ -1594,7 +1594,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Who this trip suits, and who it does not",
-   "t": "오시기 전에."
+   "t": "이 여행이 맞는 사람과 맞지 않는 사람"
   },
   {
    "key": "eyebrow.a[8]",
@@ -1602,7 +1602,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "who the White Desert suits and who it does not",
-   "t": ""
+   "t": "화이트 데저트가 맞는 사람과 맞지 않는 사람"
   },
   {
    "key": "eyebrow.p[0]",
@@ -1610,7 +1610,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "A couple who wants privacy should take the private trip rather than a shared departure, because the camp and the evening are shared. If you are bringing children, tell us their ages when you book and the stops get planned around them.",
-   "t": "운전, 캠프 설치, 요리는 베두인 가이드가 모두 맡습니다. 밤을 위한 따뜻한 옷, 자외선 차단제, 선글라스, 카메라를 챙겨오세요."
+   "t": "사생활을 원하는 커플이라면 합동 출발보다 전용 투어를 권합니다. 캠프와 저녁 시간은 함께 나누기 때문입니다. 아이와 함께 오신다면 예약할 때 나이를 알려 주십시오. 그에 맞춰 정차 지점을 계획합니다."
   },
   {
    "key": "eyebrow.b[0]",
@@ -1618,7 +1618,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "It suits you",
-   "t": ""
+   "t": "이런 분께 맞습니다"
   },
   {
    "key": "eyebrow.b[1]",
@@ -1626,7 +1626,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "It does not suit you",
-   "t": ""
+   "t": "이런 분께는 맞지 않습니다"
   },
   {
    "key": "eyebrow.p[1]",
@@ -1634,7 +1634,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "It also does not suit a tight itinerary. The trip takes two full days: pickup is around 07:00 on day 1 and drop-off around 17:00-18:00 on day 2, so the day you come back is not a day for a museum. And in the middle of summer the heat changes the trip; October to May is the season, and summer dates are on request.",
-   "t": "투어는 소규모 그룹으로 진행됩니다. 여성 혼자 오시는 게스트도 많으며 처음부터 끝까지 편안한 그룹의 일원이 됩니다."
+   "t": "빡빡한 일정에도 맞지 않습니다. 이 여행은 온전한 이틀이 걸립니다. 1일차 오전 7시경 픽업하고 2일차 오후 5-6시경 도착하므로, 돌아오는 날은 박물관을 볼 날이 아닙니다. 한여름에는 더위가 여행의 성격을 바꿉니다. 성수기는 10월부터 5월까지이며 여름 날짜는 요청 시에만 가능합니다."
   },
   {
    "key": "eyebrow.a[9]",
@@ -1642,7 +1642,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "day trip or overnight",
-   "t": ""
+   "t": "당일 여행인지 1박인지"
   },
   {
    "key": "eyebrow.a[10]",
@@ -1650,7 +1650,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "White Desert or Siwa",
-   "t": ""
+   "t": "화이트 데저트인지 시와인지"
   },
   {
    "key": "eyebrow.a[11]",
@@ -1658,7 +1658,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Fayoum",
-   "t": ""
+   "t": "파이움"
   },
   {
    "key": "eyebrow.a[12]",
@@ -1666,7 +1666,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "one page",
-   "t": ""
+   "t": "한 페이지로"
   },
   {
    "key": "eyebrow.a[13]",
@@ -1674,7 +1674,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "how to choose an operator",
-   "t": ""
+   "t": "업체를 고르는 방법"
   },
   {
    "key": "eyebrow.a[14]",
@@ -1682,7 +1682,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "what the cold does to the trip",
-   "t": ""
+   "t": "추위가 여행에 미치는 영향"
   },
   {
    "key": "wrap.div[2]",
@@ -1690,7 +1690,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Pickup",
-   "t": "부터"
+   "t": "픽업"
   },
   {
    "key": "eyebrow.h2[2]",
@@ -1698,7 +1698,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Where we collect you in Cairo",
-   "t": ""
+   "t": "카이로에서 모시는 장소"
   },
   {
    "key": "eyebrow.p[2]",
@@ -1706,7 +1706,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Any address in Cairo or Giza you choose, and you do not have to come to a meeting point to find us.",
-   "t": "WhatsApp +20 127 822 0004로 메시지를 보내주세요. 가격, 가능한 날짜, 필요한 모든 정보를 보내드립니다. 투어를 직접 운영하는 팀과 바로 소통합니다."
+   "t": "카이로나 기자 어디든 원하시는 주소로 모시며, 만나기 위해 약속 장소로 오실 필요가 없습니다."
   },
   {
    "key": "eyebrow.p[3]",
@@ -1714,7 +1714,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "We collect you at the address you give us: a hotel, an apartment, the airport or any address you send. Downtown, Zamalek, the pyramids area, Maadi, New Cairo and the airport hotels are the ones we are asked for most, and they are all the same arrangement: the car comes to you.",
-   "t": ""
+   "t": "알려 주신 주소로 모십니다. 호텔, 아파트, 공항, 또는 보내 주신 어떤 주소든 됩니다. 다운타운, 자말렉, 피라미드 일대, 마디, 뉴카이로, 공항 호텔이 가장 많이 요청되는 곳이며 모두 같은 방식입니다. 차가 고객님께로 갑니다."
   },
   {
    "key": "eyebrow.p[4]",
@@ -1722,7 +1722,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Pickup is around 07:00 on day 1. Send us the address on WhatsApp the day before, and we confirm the plan with you then. If you are arriving at the airport, send your arrival time and we will confirm whether the pickup fits the departure.",
-   "t": ""
+   "t": "픽업은 1일차 오전 7시경입니다. 하루 전에 왓츠앱으로 주소를 보내 주시면 그때 일정을 확정해 드립니다. 공항에 도착하시는 경우 도착 시간을 보내 주시면 픽업이 출발과 맞는지 확인해 드립니다."
   },
   {
    "key": "eyebrow.a[15]",
@@ -1730,7 +1730,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Cairo to the White Desert",
-   "t": ""
+   "t": "카이로에서 화이트 데저트까지"
   },
   {
    "key": "eyebrow.a[16]",
@@ -1738,7 +1738,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "how pickup in Cairo works",
-   "t": ""
+   "t": "카이로 픽업은 어떻게 진행되는지"
   },
   {
    "key": "wrap.div[3]",
@@ -1746,7 +1746,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The drive",
-   "t": ""
+   "t": "이동"
   },
   {
    "key": "eyebrow.h2[3]",
@@ -1754,7 +1754,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The road down, stage by stage",
-   "t": ""
+   "t": "남쪽으로 가는 길, 구간별로"
   },
   {
    "key": "eyebrow.a[17]",
@@ -1762,7 +1762,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Bahariya Oasis",
-   "t": ""
+   "t": "바하리야 오아시스"
   },
   {
    "key": "eyebrow.a[18]",
@@ -1770,7 +1770,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "how to get to the White Desert",
-   "t": ""
+   "t": "화이트 데저트 가는 방법"
   },
   {
    "key": "eyebrow.p[5]",
@@ -1778,7 +1778,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Most drivers leave Cairo through Giza and 6th of October, join the desert road toward Fayoum, and then turn north-west across open desert to the oasis. The other way is the Cairo to Alexandria desert road and the Bahariya turnoff: a little longer, and busier with lorries. Either way it is about 370 km of paved highway, about four hours with one stop, and there is a service area with fuel and bathrooms roughly halfway.",
-   "t": ""
+   "t": "대부분의 기사는 기자와 10월 6일시를 지나 파이움 방면 사막 도로로 들어선 뒤, 북서쪽으로 사막을 가로질러 오아시스로 향합니다. 다른 길은 카이로-알렉산드리아 사막 도로에서 바하리야로 빠지는 길로, 조금 더 길고 화물차가 많습니다. 어느 쪽이든 포장도로 약 370km, 한 번 쉬어 약 4시간이며 중간쯤에 주유와 화장실이 있는 휴게소가 있습니다."
   },
   {
    "key": "eyebrow.p[6]",
@@ -1786,7 +1786,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What you see on the way is the point of the drive rather than a gap between two places. The green of the Nile valley gives way to open desert long before you arrive, and then the palm trees of Bahariya come up out of it: olive and date orchards, small villages, and water standing between the palms.",
-   "t": ""
+   "t": "가는 길에 보이는 것이 이 이동의 목적이며, 두 장소 사이의 빈 시간이 아닙니다. 나일강 계곡의 초록은 도착하기 훨씬 전에 열린 사막으로 바뀌고, 이내 바하리야의 야자수가 모습을 드러냅니다. 올리브와 대추야자 과수원, 작은 마을들, 야자수 사이로 고인 물입니다."
   },
   {
    "key": "eyebrow.a[19]",
@@ -1794,7 +1794,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Black Desert guide",
-   "t": ""
+   "t": "흑사막 안내"
   },
   {
    "key": "wrap.div[4]",
@@ -1802,7 +1802,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Packing",
-   "t": ""
+   "t": "준비물"
   },
   {
    "key": "eyebrow.h2[4]",
@@ -1810,7 +1810,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What to bring, and what to leave at the hotel",
-   "t": ""
+   "t": "가져올 것과 호텔에 두고 갈 것"
   },
   {
    "key": "eyebrow.p[7]",
@@ -1818,7 +1818,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The camp provides more than most people expect, and the desert asks for less than most people pack.",
-   "t": ""
+   "t": "캠프는 대부분의 사람이 기대하는 것보다 더 많이 갖추고 있고, 사막은 대부분의 사람이 챙기는 것보다 적게 요구합니다."
   },
   {
    "key": "eyebrow.p[8]",
@@ -1826,7 +1826,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "You do not need your own tent, sleeping bag or cooking gear: it is all there at the camp.",
-   "t": ""
+   "t": "텐트, 침낭, 조리 도구를 직접 가져오실 필요가 없습니다. 모두 캠프에 있습니다."
   },
   {
    "key": "eyebrow.p[9]",
@@ -1834,7 +1834,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Bring warm layers for the night, sunscreen, sunglasses and a camera. The afternoon is hot and the night is cold, and winter nights drop to 7°C in December and 5°C in January, colder in a cold snap, which is what the thick blankets on your mattress are for. Bring a small torch and a power bank if you need them: there is no electricity at camp and no light except the fire and the stars.",
-   "t": ""
+   "t": "밤을 위한 따뜻한 옷, 자외선 차단제, 선글라스, 카메라를 챙기십시오. 오후는 덥고 밤은 춥습니다. 겨울 밤은 12월 7°C, 1월 5°C까지 내려가고 한파에는 더 춥습니다. 매트 위의 두꺼운 담요가 바로 그 때문입니다. 작은 손전등과 보조배터리가 필요하면 챙기십시오. 캠프에는 전기가 없고, 불과 별 외에는 빛이 없습니다."
   },
   {
    "key": "eyebrow.a[20]",
@@ -1842,7 +1842,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "what to pack for White Desert camping",
-   "t": ""
+   "t": "화이트 데저트 캠핑 준비물"
   },
   {
    "key": "eyebrow.a[21]",
@@ -1850,7 +1850,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "White Desert tour price",
-   "t": ""
+   "t": "화이트 데저트 투어 가격"
   },
   {
    "key": "wrap.div[5]",
@@ -1858,7 +1858,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Inside the park",
-   "t": ""
+   "t": "공원 안에서"
   },
   {
    "key": "eyebrow.a[22]",
@@ -1866,7 +1866,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "the checkpoint",
-   "t": ""
+   "t": "검문소"
   },
   {
    "key": "eyebrow.p[10]",
@@ -1874,7 +1874,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The White Desert is a protected area, and the paperwork is part of what you booked.",
-   "t": ""
+   "t": "화이트 데저트는 보호구역이며, 서류 작업도 예약에 포함된 부분입니다."
   },
   {
    "key": "eyebrow.p[11]",
@@ -1882,7 +1882,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Egypt declared the White Desert a protected area in January 2002, and it is managed as a national park: about 3,010 square kilometres at the northern end of the Farafra depression, with rangers, permits and rules. From the Agabat valley onward on day 1 you are inside it.",
-   "t": ""
+   "t": "이집트는 2002년 1월 화이트 데저트를 보호구역으로 지정했고 국립공원으로 관리합니다. 파라프라 분지 북쪽 끝의 약 3,010제곱킬로미터에 관리원과 허가, 규칙이 있습니다. 1일차 아가바트 계곡부터는 그 안에 들어갑니다."
   },
   {
    "key": "eyebrow.p[12]",
@@ -1890,7 +1890,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "There is a ranger checkpoint on the way in. The national park and camping permits are part of the trip, and you do not apply for anything yourself: nothing is paid at a gate, and you are not asked to produce a permit. The guide who knows the tracks, the permitted camping places and the rangers' instructions is the same guide you spend the two days with.",
-   "t": ""
+   "t": "들어가는 길에 관리원 초소가 있습니다. 국립공원과 캠핑 허가는 여행에 포함되어 있으며 고객님이 직접 신청하실 것은 없습니다. 입구에서 돈을 내지 않고 허가증을 제시하라는 요구도 받지 않습니다. 길과 허용된 야영지, 관리원의 지시를 아는 가이드가 이틀을 함께하는 그 가이드입니다."
   },
   {
    "key": "eyebrow.p[13]",
@@ -1898,7 +1898,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "One rule is worth knowing before you arrive, because it is the one visitors break without realising it exists: nothing leaves the park. No chalk, no crystal, no fossils, no plants. What you take out is a photograph.",
-   "t": ""
+   "t": "한 가지 규칙은 도착 전에 알아 두실 만합니다. 방문객들이 존재하는 줄도 모르고 어기는 규칙이기 때문입니다. 공원에서는 아무것도 가져나오지 않습니다. 백악도, 수정도, 화석도, 식물도 안 됩니다. 가져가실 것은 사진입니다."
   },
   {
    "key": "eyebrow.a[23]",
@@ -1906,7 +1906,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "White Desert National Park guide",
-   "t": ""
+   "t": "화이트 데저트 국립공원 안내"
   },
   {
    "key": "wrap.div[6]",
@@ -1914,7 +1914,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Reading the trip",
-   "t": ""
+   "t": "여행 읽기"
   },
   {
    "key": "eyebrow.h2[5]",
@@ -1922,7 +1922,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What the two days feel like",
-   "t": ""
+   "t": "이틀이 어떤 느낌인지"
   },
   {
    "key": "eyebrow.p[14]",
@@ -1930,7 +1930,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The itinerary tells you where you are. This is about what it is like to be there.",
-   "t": ""
+   "t": "일정은 어디에 있는지를 알려 줍니다. 이 부분은 그곳에 있다는 것이 어떤 느낌인지에 대한 이야기입니다."
   },
   {
    "key": "eyebrow.b[2]",
@@ -1938,7 +1938,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The first day is movement.",
-   "t": ""
+   "t": "첫째 날은 움직임입니다."
   },
   {
    "key": "eyebrow.b[3]",
@@ -1946,7 +1946,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The evening is the point.",
-   "t": ""
+   "t": "저녁이 핵심입니다."
   },
   {
    "key": "eyebrow.a[24]",
@@ -1954,7 +1954,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "an evening in the desert",
-   "t": ""
+   "t": "사막에서의 저녁"
   },
   {
    "key": "eyebrow.b[4]",
@@ -1962,7 +1962,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The second day is short and bright.",
-   "t": ""
+   "t": "둘째 날은 짧고 밝습니다."
   },
   {
    "key": "eyebrow.h2[6]",
@@ -1970,7 +1970,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "How to make the most of it",
-   "t": ""
+   "t": "알차게 보내는 방법"
   },
   {
    "key": "eyebrow.p[15]",
@@ -1978,7 +1978,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Get up for the sunrise even if the night was cold; it is the best forty minutes of the trip and it does not repeat. Bring a warm layer, shoes that cope with sand, a torch and a power bank. Keep the second day free: you are back in the evening, but not at a time that suits a dinner booking you have to hurry for.",
-   "t": ""
+   "t": "밤이 추웠더라도 일출을 보러 일어나십시오. 여행에서 가장 좋은 40분이며 다시 오지 않습니다. 따뜻한 옷 한 겹, 모래에 맞는 신발, 손전등, 보조배터리를 챙기십시오. 둘째 날은 비워 두십시오. 저녁에 돌아오지만, 서둘러야 하는 저녁 약속에 맞는 시간은 아닙니다."
   },
   {
    "key": "eyebrow.p[16]",
@@ -1986,7 +1986,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Tell us at the booking stage if anyone in your group has a health need, travels with children, or wants something particular from the trip, such as a night with no other groups or a stop for photographs. We would rather plan it with you than find out at the camp. The price is one number per person, it covers the round trip, the 4x4, the guide, the camp, the meals, water and tea and the park permits, and you pay after the trip.",
-   "t": ""
+   "t": "예약 단계에서 알려 주십시오. 일행 중 건강상 유의할 점이 있거나, 아이와 함께 오거나, 다른 팀이 없는 밤이나 사진을 위한 정차처럼 특별히 원하시는 것이 있으면 말씀해 주십시오. 캠프에서 알게 되는 것보다 함께 계획하는 편이 낫습니다. 가격은 1인당 하나의 금액이며 왕복 이동, 4x4, 가이드, 캠프, 식사, 물과 차, 공원 허가를 포함하고, 결제는 여행 후에 하십니다."
   },
   {
    "key": "eyebrow.p[17]",
@@ -1994,7 +1994,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "If you are comparing this with other operators, put the same questions to each: where do you sleep, who drives, who guides, what is in the price, and when do I pay. Those five answers tell you more than any photograph.",
-   "t": ""
+   "t": "다른 업체와 비교하고 계시다면 각 업체에 같은 질문을 해 보십시오. 어디에서 자는지, 누가 운전하는지, 누가 안내하는지, 가격에 무엇이 포함되는지, 언제 결제하는지. 이 다섯 가지 답이 어떤 사진보다 많은 것을 알려 줍니다."
   },
   {
    "key": "eyebrow.p[18]",
@@ -2002,7 +2002,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "A last practical point: the trip runs from October to May, so if your dates fall in that window, message us on WhatsApp with the day you have in mind and we will tell you whether it is free. There is no deposit, and you pay after the trip, so asking about a date commits you to nothing.",
-   "t": ""
+   "t": "마지막 실용적인 점: 여행은 10월부터 5월까지 운영됩니다. 날짜가 그 안에 있다면 왓츠앱으로 원하시는 날을 보내 주시면 가능한지 알려 드립니다. 예약금이 없고 결제는 여행 후에 하므로, 날짜를 묻는 것으로 아무것도 약속되지 않습니다."
   },
   {
    "key": "wrap.div[7]",
@@ -2010,7 +2010,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Practical",
-   "t": ""
+   "t": "실용 정보"
   },
   {
    "key": "eyebrow.h2[7]",
@@ -2018,7 +2018,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What the White Desert is made of",
-   "t": ""
+   "t": "화이트 데저트는 무엇으로 이루어져 있는가"
   },
   {
    "key": "eyebrow.p[19]",
@@ -2026,7 +2026,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The white shapes are chalk, and the chalk is the floor of a sea that is no longer there. Wind and sand have been carving it for around a million years, and the formations stand on a flat limestone platform covered with fine sand: pinnacles, mounds, ridges, and the shapes everybody names, the mushroom, the chicken, the ice-cream cone.",
-   "t": ""
+   "t": "하얀 형체는 백악이며, 그 백악은 더 이상 존재하지 않는 바다의 바닥입니다. 바람과 모래가 약 백만 년 동안 깎아 왔고, 지형은 고운 모래로 덮인 평평한 석회암 대지 위에 서 있습니다. 뾰족탑, 둔덕, 능선, 그리고 모두가 이름을 붙이는 모양들, 버섯, 닭, 아이스크림 콘입니다."
   },
   {
    "key": "eyebrow.p[20]",
@@ -2034,7 +2034,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Egypt declared the area a protected area in January 2002, and it is managed as a national park. It covers about 3,010 square kilometres in the Western Desert, at the northern end of the Farafra depression, and it holds more than the white chalk: the cliffs along the northern edge of the depression, dunes reaching in from the Great Sand Sea, the vegetated Wadi Hennis, and two small uninhabited oases.",
-   "t": ""
+   "t": "이집트는 2002년 1월 이 지역을 보호구역으로 지정했고 국립공원으로 관리합니다. 서부 사막의 파라프라 분지 북쪽 끝 약 3,010제곱킬로미터를 덮으며, 하얀 백악만 있는 것이 아닙니다. 분지 북쪽 가장자리의 절벽, 대모래사막에서 밀려온 모래 언덕, 식생이 있는 와디 헤니스, 그리고 사람이 살지 않는 작은 오아시스 두 곳이 있습니다."
   },
   {
    "key": "eyebrow.p[21]",
@@ -2042,7 +2042,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "In the southern part of the park the limestone layers carry fossils of invertebrates and prehistoric shark teeth. Chalk is soft. It looks permanent in a photograph and it is not, which is why we ask you not to climb the formations and not to carve anything into them.",
-   "t": ""
+   "t": "공원 남쪽에서는 석회암층에 무척추동물 화석과 선사시대 상어 이빨이 남아 있습니다. 백악은 무릅니다. 사진에서는 영원해 보이지만 그렇지 않습니다. 그래서 지형에 올라가지 말고 무엇도 새기지 말아 달라고 부탁드립니다."
   },
   {
    "key": "wmo-groups.span[0]",
@@ -2050,7 +2050,7 @@
    "section": "wmo-groups",
    "kind": "text",
    "en": "The rock, and why it looks like this",
-   "t": ""
+   "t": "바위, 그리고 왜 이렇게 생겼는지"
   },
   {
    "key": "wmo-groups.span[1]",
@@ -2058,7 +2058,7 @@
    "section": "wmo-groups",
    "kind": "text",
    "en": "4 sections",
-   "t": ""
+   "t": "4개 섹션"
   },
   {
    "key": "wmo-body.h2[0]",
@@ -2066,7 +2066,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Why the desert looks like this",
-   "t": ""
+   "t": "사막이 왜 이렇게 생겼는지"
   },
   {
    "key": "wmo-body.p[0]",
@@ -2074,7 +2074,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Most people arrive expecting sand and find something closer to a sculpture park, and the reason is geology rather than decoration.",
-   "t": ""
+   "t": "대부분은 모래를 기대하고 오지만 조각 공원에 가까운 풍경을 만납니다. 이유는 장식이 아니라 지질입니다."
   },
   {
    "key": "wmo-body.p[1]",
@@ -2082,7 +2082,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The white rock is chalk, laid down as the floor of a shallow sea. When the sea went, the chalk stayed, in layers, some harder than others. Wind carries sand at ankle height, and sand grinds. It eats the soft layers faster than the hard ones, so what is left standing is what happened to be tougher: caps of harder rock on stalks of softer chalk. That is why the shapes read as mushrooms and chickens rather than as random stones. It is the same process that makes a hoodoo anywhere in the world, running on a different rock.",
-   "t": ""
+   "t": "하얀 바위는 백악으로, 얕은 바다의 바닥으로 쌓인 것입니다. 바다가 사라진 뒤에도 백악은 층층이 남았고, 어떤 층은 다른 층보다 단단합니다. 바람은 발목 높이로 모래를 실어 오고, 모래는 갈아 냅니다. 무른 층을 단단한 층보다 빨리 먹어 내므로 서 있는 것은 더 질긴 부분입니다. 무른 백악 기둥 위에 단단한 암석이 모자처럼 얹힌 모습입니다. 그래서 형체가 무작위 돌이 아니라 버섯과 닭으로 읽힙니다. 세계 어디서든 후두를 만드는 것과 같은 과정이 다른 바위에서 일어나고 있는 것입니다."
   },
   {
    "key": "wmo-body.p[2]",
@@ -2090,7 +2090,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The black hills north of the reserve are the opposite story. They are volcanic, capped with dark rock and iron-rich stone over orange sand. Between the two, in one afternoon, you drive through two different geological arguments.",
-   "t": ""
+   "t": "보호구역 북쪽의 검은 언덕은 반대 이야기입니다. 화산 지대로, 주황빛 모래 위에 어두운 암석과 철분이 많은 돌이 덮여 있습니다. 둘 사이를 한 오후에 지나며 서로 다른 두 지질의 논증을 가로지릅니다."
   },
   {
    "key": "wmo-body.p[3]",
@@ -2098,7 +2098,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Crystal Mountain is quartz, a ridge of it standing out of the sand. Agabat is limestone, golden rather than white. The whole route is a sequence of different rocks in a few hours, which is why people who do not care about geology still notice it.",
-   "t": ""
+   "t": "크리스털 마운틴은 석영으로, 모래 위로 솟은 석영 능선입니다. 아가바트는 석회암이며 하얀색이 아니라 황금색입니다. 경로 전체가 몇 시간 안에 다른 암석들의 연속이며, 지질에 관심 없는 사람도 그것을 알아차리는 이유입니다."
   },
   {
    "key": "wmo-body.p[4]",
@@ -2106,7 +2106,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "And the chalk is soft. A footprint in it lasts. That is the reason for the rule about not climbing: you are not walking on stone, you are walking on something closer to hardened clay.",
-   "t": ""
+   "t": "그리고 백악은 무릅니다. 발자국이 남습니다. 올라가지 말라는 규칙이 있는 이유입니다. 돌 위를 걷는 것이 아니라 굳은 점토에 가까운 것을 걷는 것입니다."
   },
   {
    "key": "wmo-body.h2[1]",
@@ -2114,7 +2114,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The four stops before the white",
-   "t": ""
+   "t": "하얀 사막 전의 네 정차 지점"
   },
   {
    "key": "wmo-body.p[5]",
@@ -2122,7 +2122,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The White Desert is the end of an afternoon, not the whole of it. Between Bahariya and the camp the same route passes four places, in this order.",
-   "t": ""
+   "t": "화이트 데저트는 오후의 끝이지 오후 전체가 아닙니다. 바하리야와 캠프 사이에서 같은 경로가 네 곳을 이 순서로 지납니다."
   },
   {
    "key": "wmo-body.b[0]",
@@ -2130,7 +2130,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The Black Desert.",
-   "t": ""
+   "t": "흑사막."
   },
   {
    "key": "wmo-body.b[1]",
@@ -2138,7 +2138,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "El Heiz cold spring.",
-   "t": ""
+   "t": "엘 헤이즈 냉천."
   },
   {
    "key": "wmo-body.b[2]",
@@ -2146,7 +2146,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Crystal Mountain.",
-   "t": ""
+   "t": "크리스털 마운틴."
   },
   {
    "key": "wmo-body.b[3]",
@@ -2154,7 +2154,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Agabat Valley.",
-   "t": ""
+   "t": "아가바트 계곡."
   },
   {
    "key": "wmo-body.p[6]",
@@ -2162,7 +2162,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "What the photographs do not carry is the walking between them. You step off the track onto black gravel that shifts underfoot, what you hear is the wind and your own boots, and the hills are close enough to touch and small enough to climb.",
-   "t": ""
+   "t": "사진이 담지 못하는 것은 그 사이를 걷는 일입니다. 길에서 내려 발밑에서 밀리는 검은 자갈을 딛고, 들리는 것은 바람과 자기 부츠 소리뿐이며, 언덕은 만질 수 있을 만큼 가깝고 올라갈 수 있을 만큼 작습니다."
   },
   {
    "key": "wmo-body.h2[2]",
@@ -2170,7 +2170,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The reserve in numbers",
-   "t": ""
+   "t": "숫자로 보는 보호구역"
   },
   {
    "key": "wmo-body.p[7]",
@@ -2178,7 +2178,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The protected area was declared in January 2002 and covers about 3,010 square kilometres at the northern end of the Farafra depression. The chalk has been shaped by wind and sand for around a million years. The drive from Cairo is roughly 370 kilometres each way, about four hours with one stop. The camp sits inside the reserve, and the whole trip is about 36 hours door to door, of which eight or nine are on the road.",
-   "t": ""
+   "t": "보호구역은 2002년 1월에 지정되었고 파라프라 분지 북쪽 끝의 약 3,010제곱킬로미터를 덮습니다. 백악은 약 백만 년 동안 바람과 모래에 깎였습니다. 카이로에서 편도 약 370km, 한 번 쉬어 약 4시간입니다. 캠프는 보호구역 안에 있고, 전체 여행은 문에서 문까지 약 36시간이며 그중 8-9시간이 도로 위입니다."
   },
   {
    "key": "wmo-body.h2[3]",
@@ -2186,7 +2186,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The rules inside the reserve",
-   "t": ""
+   "t": "보호구역 안의 규칙"
   },
   {
    "key": "wmo-body.p[8]",
@@ -2194,7 +2194,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The White Desert is a protected area, not open desert. The rules are few and they are not optional.",
-   "t": ""
+   "t": "화이트 데저트는 열린 사막이 아니라 보호구역입니다. 규칙은 몇 가지뿐이고 선택 사항이 아닙니다."
   },
   {
    "key": "wmo-body.p[9]",
@@ -2202,7 +2202,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Do not climb the formations. Chalk is soft, it looks permanent and it is not, and a foot does damage that will still be there in twenty years. Do not carve or write anything into the rock. Do not take pieces of chalk or fossils home. Take your rubbish back out with you; the camp is packed out the same way it is packed in.",
-   "t": ""
+   "t": "지형에 올라가지 마십시오. 백악은 무르고, 영원해 보이지만 그렇지 않으며, 발 하나가 20년 뒤에도 남을 손상을 냅니다. 바위에 새기거나 쓰지 마십시오. 백악 조각이나 화석을 집에 가져가지 마십시오. 쓰레기는 되가져 나오십시오. 캠프도 들여온 방식 그대로 싣고 나옵니다."
   },
   {
    "key": "wmo-body.p[10]",
@@ -2210,7 +2210,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The permits for the park and for camping are arranged for you as part of the trip, and there is a checkpoint on the way in. That is what the paperwork in the car is.",
-   "t": ""
+   "t": "공원과 캠핑 허가는 여행의 일부로 준비되어 있고, 들어가는 길에 검문소가 있습니다. 차 안의 서류가 바로 그것입니다."
   },
   {
    "key": "wmo-body.span[0]",
@@ -2218,7 +2218,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The two days, hour by hour",
-   "t": ""
+   "t": "이틀, 시간별로"
   },
   {
    "key": "wmo-body.span[1]",
@@ -2226,7 +2226,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "1 sections",
-   "t": ""
+   "t": "1개 섹션"
   },
   {
    "key": "wmo-body.h2[4]",
@@ -2234,7 +2234,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "A night at the camp, hour by hour",
-   "t": ""
+   "t": "캠프에서의 밤, 시간별로"
   },
   {
    "key": "wmo-body.p[11]",
@@ -2242,7 +2242,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Nobody plans the evening at camp, and that is why it works. This is the shape it usually takes.",
-   "t": ""
+   "t": "캠프의 저녁은 누구도 계획하지 않습니다. 그래서 잘 작동합니다. 보통 이런 흐름입니다."
   },
   {
    "key": "wmo-body.p[12]",
@@ -2250,7 +2250,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "You arrive before sunset, while the light is still doing the thing it does on the chalk. The tents are already up and the mattresses are in them. People walk out among the formations with a phone in one hand and then, after ten minutes, put the phone away, because there is nothing to send it to.",
-   "t": ""
+   "t": "해가 지기 전에 도착합니다. 빛이 아직 백악 위에서 무언가를 하고 있을 때입니다. 텐트는 이미 세워져 있고 매트도 들어가 있습니다. 사람들은 한 손에 휴대폰을 들고 지형 사이를 걷다가, 십 분쯤 지나면 휴대폰을 넣습니다. 보낼 곳이 없기 때문입니다."
   },
   {
    "key": "wmo-body.p[13]",
@@ -2258,7 +2258,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The sun goes down quickly in the desert, without the long dusk of a city. The fire is lit, dinner is cooked on it, and the group sits around it because that is where the warmth and the tea are. This is the hour when people who arrived as strangers start talking.",
-   "t": ""
+   "t": "사막에서는 해가 금방 집니다. 도시처럼 긴 황혼이 없습니다. 불을 피우고 그 위에서 저녁을 짓고, 일행은 따뜻함과 차가 있는 그 자리에 둘러앉습니다. 낯선 사람으로 도착한 이들이 이야기를 시작하는 시간입니다."
   },
   {
    "key": "wmo-body.p[14]",
@@ -2266,7 +2266,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Then the fire dies down and the sky takes over. With no town lights, the Milky Way is not a photograph, it is a band across the sky. Guests who have never seen it usually go quiet for a while.",
-   "t": ""
+   "t": "그다음 불이 잦아들고 하늘이 주인공이 됩니다. 도시의 불빛이 없으니 은하수는 사진이 아니라 하늘을 가로지르는 띠입니다. 한 번도 본 적 없는 손님은 보통 한동안 말이 없어집니다."
   },
   {
    "key": "wmo-body.p[15]",
@@ -2274,7 +2274,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Sleep comes earlier than people expect. The tent is dark, the blankets are thick, and the desert is silent in a way that takes getting used to. The people who sleep in the open instead of the tent usually say it was the best part.",
-   "t": ""
+   "t": "잠은 사람들이 생각하는 것보다 일찍 옵니다. 텐트는 어둡고 담요는 두껍고, 사막의 고요함은 익숙해지는 데 시간이 걸립니다. 텐트 대신 야외에서 자는 사람들은 대개 그게 가장 좋았다고 말합니다."
   },
   {
    "key": "wmo-body.span[2]",
@@ -2282,7 +2282,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The night sky, and the photographs",
-   "t": ""
+   "t": "밤하늘과 사진"
   },
   {
    "key": "wmo-body.span[3]",
@@ -2290,7 +2290,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "3 sections",
-   "t": ""
+   "t": "3개 섹션"
   },
   {
    "key": "wmo-body.h2[5]",
@@ -2298,7 +2298,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Photography, and the sky",
-   "t": ""
+   "t": "사진과 하늘"
   },
   {
    "key": "wmo-body.p[16]",
@@ -2306,7 +2306,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The best hour of the whole trip is the last one before sunset, when the chalk goes from white to pink to grey in under an hour and the light does the work for you. The second best is the first hour after sunrise, for the same reason in reverse.",
-   "t": ""
+   "t": "여행 전체에서 가장 좋은 한 시간은 해 지기 전 마지막 한 시간입니다. 백악이 한 시간 안에 흰색에서 분홍, 회색으로 바뀌고 빛이 일을 대신 해 줍니다. 두 번째로 좋은 때는 일출 후 첫 한 시간이며, 같은 이유가 반대 순서로 작동합니다."
   },
   {
    "key": "wmo-body.p[17]",
@@ -2314,7 +2314,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "At night there are no town lights over the camp. If you have never seen the Milky Way with your own eyes, this is the place where most guests do, and it costs nothing but being awake.",
-   "t": ""
+   "t": "밤에는 캠프 위로 도시의 불빛이 없습니다. 은하수를 직접 본 적이 없다면, 대부분의 손님이 바로 이곳에서 봅니다. 깨어 있는 것 외에는 드는 비용이 없습니다."
   },
   {
    "key": "wmo-body.h2[6]",
@@ -2322,7 +2322,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Photographing the two days",
-   "t": ""
+   "t": "이틀을 사진으로 남기기"
   },
   {
    "key": "wmo-body.p[18]",
@@ -2330,7 +2330,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The light does most of the work, so the job is being in the right place when it changes.",
-   "t": ""
+   "t": "빛이 대부분의 일을 하므로, 빛이 바뀔 때 올바른 자리에 있는 것이 할 일입니다."
   },
   {
    "key": "wmo-body.p[19]",
@@ -2338,7 +2338,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The last hour before sunset is the best of the trip: the chalk goes from white to pink to grey in under an hour, and the formations turn from flat white shapes into things with sides and shadows. The first hour after sunrise does the same thing in reverse, with fewer people awake to see it.",
-   "t": ""
+   "t": "해 지기 전 마지막 한 시간이 여행에서 가장 좋습니다. 백악이 한 시간 안에 흰색에서 분홍, 회색으로 바뀌고, 지형은 평면적인 흰 형체에서 면과 그림자가 있는 것으로 바뀝니다. 일출 후 첫 한 시간은 같은 일을 반대로 하며, 그걸 보려고 깨어 있는 사람은 더 적습니다."
   },
   {
    "key": "wmo-body.p[20]",
@@ -2346,7 +2346,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Midday is the hard light, and it is also when you are driving between stops, which is convenient. The Black Desert in the early afternoon is contrast rather than subtlety: dark hills on orange sand, which photographs well in almost any light.",
-   "t": ""
+   "t": "정오는 빛이 강한 시간이고, 마침 정차 지점 사이를 이동하는 시간이라 편합니다. 이른 오후의 흑사막은 섬세함보다 대비입니다. 주황빛 모래 위의 검은 언덕은 거의 어떤 빛에서도 사진이 잘 나옵니다."
   },
   {
    "key": "wmo-body.p[21]",
@@ -2354,7 +2354,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "At night, a phone will not do the sky justice without a tripod and a long exposure, but the memory does not need one. If you carry a camera, a wide lens and something to rest it on is enough.",
-   "t": ""
+   "t": "밤에는 삼각대와 장노출 없이는 휴대폰으로 하늘을 제대로 담기 어렵지만, 기억에는 그런 것이 필요 없습니다. 카메라를 가져오신다면 광각 렌즈와 받쳐 둘 무언가면 충분합니다."
   },
   {
    "key": "gallery.h2[0]",
@@ -2362,7 +2362,7 @@
    "section": "gallery",
    "kind": "text",
    "en": "The trip, in forty-nine photographs.",
-   "t": ""
+   "t": "여행, 마흔아홉 장의 사진으로."
   },
   {
    "key": "gallery.p[0]",
@@ -2370,7 +2370,7 @@
    "section": "gallery",
    "kind": "text",
    "en": "Every picture below is from our own trips: the valleys, the formations, the camp at blue hour, the fire, the food and the stars. No stock, no other operators.",
-   "t": ""
+   "t": "아래 사진은 모두 저희 여행에서 찍은 것입니다. 계곡, 지형, 블루 아워의 캠프, 모닥불, 음식, 그리고 별. 스톡 사진도, 다른 업체 사진도 없습니다."
   },
   {
    "key": "gal.figcaption[0]",
@@ -2378,7 +2378,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Agabat valley seen from the ridge above, chalk formations and sand as far as the eye reaches.",
-   "t": ""
+   "t": "위 능선에서 본 아가바트 계곡, 눈이 닿는 데까지 이어지는 백악 지형과 모래."
   },
   {
    "key": "gal.figcaption[1]",
@@ -2386,7 +2386,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The wide Agabat valley, with the shapes of the white desert scattered across the sand.",
-   "t": ""
+   "t": "넓게 펼쳐진 아가바트 계곡, 모래 위에 흩어진 하얀 사막의 형체들."
   },
   {
    "key": "gal.figcaption[2]",
@@ -2394,7 +2394,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Camp set in the black desert, tents and vehicles sheltered in a hollow between dark hills.",
-   "t": ""
+   "t": "흑사막에 세운 캠프, 어두운 언덕 사이 움푹한 곳에 자리한 텐트와 차량."
   },
   {
    "key": "gal.figcaption[3]",
@@ -2402,7 +2402,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Moonrise over the black volcano, with the desert cooling into evening.",
-   "t": ""
+   "t": "검은 화산 위로 뜨는 달, 저녁으로 식어 가는 사막."
   },
   {
    "key": "gal.figcaption[4]",
@@ -2410,7 +2410,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Dark volcanic slopes running down into open sand and dunes.",
-   "t": ""
+   "t": "어두운 화산 비탈이 열린 모래와 언덕으로 흘러내립니다."
   },
   {
    "key": "gal.figcaption[5]",
@@ -2418,7 +2418,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The track running between canyon walls on the way south.",
-   "t": ""
+   "t": "남쪽으로 가는 길, 협곡 벽 사이를 지나는 트랙."
   },
   {
    "key": "gal.figcaption[6]",
@@ -2426,7 +2426,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Looking out through the window of a chalk arch at the desert beyond.",
-   "t": ""
+   "t": "백악 아치의 창을 통해 바라본 사막."
   },
   {
    "key": "gal.figcaption[7]",
@@ -2434,7 +2434,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Close on a chalk cliff, wind-carved and pale against the sky.",
-   "t": ""
+   "t": "바람에 깎인 백악 절벽을 가까이, 하늘을 배경으로 창백하게."
   },
   {
    "key": "gal.figcaption[8]",
@@ -2442,7 +2442,7 @@
    "section": "gal",
    "kind": "text",
    "en": "A chalk spire standing alone as storm clouds build behind it.",
-   "t": ""
+   "t": "뒤로 먹구름이 몰려오는 가운데 홀로 서 있는 백악 봉우리."
   },
   {
    "key": "gal.figcaption[9]",
@@ -2450,7 +2450,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The mushroom rock in daylight, its stem worn thin by wind.",
-   "t": ""
+   "t": "낮의 버섯 바위, 줄기가 바람에 가늘게 닳았습니다."
   },
   {
    "key": "gal.figcaption[10]",
@@ -2458,7 +2458,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Ripples of chalk and sand spreading out across the open field.",
-   "t": ""
+   "t": "열린 벌판으로 퍼져 나가는 백악과 모래의 물결."
   },
   {
    "key": "gal.figcaption[11]",
@@ -2466,7 +2466,7 @@
    "section": "gal",
    "kind": "text",
    "en": "A single dune under a thin feather of cloud.",
-   "t": ""
+   "t": "얇은 깃털 구름 아래의 모래 언덕 하나."
   },
   {
    "key": "gal.figcaption[12]",
@@ -2474,7 +2474,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The mushroom rock under a busy sky, chalk glowing warm.",
-   "t": ""
+   "t": "구름이 많은 하늘 아래 버섯 바위, 백악이 따뜻하게 빛납니다."
   },
   {
    "key": "gal.figcaption[13]",
@@ -2482,7 +2482,7 @@
    "section": "gal",
    "kind": "text",
    "en": "A formation shaped like a head, carved out of the chalk by wind.",
-   "t": ""
+   "t": "바람이 백악에 새긴, 머리 모양의 지형."
   },
   {
    "key": "gal.figcaption[14]",
@@ -2490,7 +2490,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Chalk mounds and the tracks our vehicles leave across the field.",
-   "t": ""
+   "t": "백악 둔덕과 벌판 위로 남은 저희 차량의 자국."
   },
   {
    "key": "gal.figcaption[15]",
@@ -2498,7 +2498,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The mushroom rock against a clean blue sky.",
-   "t": ""
+   "t": "깨끗한 푸른 하늘을 배경으로 한 버섯 바위."
   },
   {
    "key": "gal.figcaption[16]",
@@ -2506,7 +2506,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The mushroom rock and its neighbour in low golden light.",
-   "t": ""
+   "t": "낮게 깔린 황금빛 속의 버섯 바위와 그 옆 바위."
   },
   {
    "key": "gal.figcaption[17]",
@@ -2514,7 +2514,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Tyre tracks leading to the mushroom rock at the end of the day.",
-   "t": ""
+   "t": "하루가 끝날 무렵 버섯 바위로 이어지는 타이어 자국."
   },
   {
    "key": "gal.figcaption[18]",
@@ -2522,7 +2522,7 @@
    "section": "gal",
    "kind": "text",
    "en": "A rock tower with two of our guests walking beneath it.",
-   "t": ""
+   "t": "바위 탑 아래로 걸어가는 두 손님."
   },
   {
    "key": "gal.figcaption[19]",
@@ -2530,7 +2530,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Close on the grain and layering of a weathered formation.",
-   "t": ""
+   "t": "풍화된 지형의 결와 층을 가까이."
   },
   {
    "key": "gal.figcaption[20]",
@@ -2538,7 +2538,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The stone circle laid out on the volcanic hill.",
-   "t": ""
+   "t": "화산 언덕 위에 놓인 돌 원."
   },
   {
    "key": "gal.figcaption[21]",
@@ -2546,7 +2546,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Chalk mounds scattered across the white field.",
-   "t": ""
+   "t": "하얀 벌판에 흩어진 백악 둔덕."
   },
   {
    "key": "gal.figcaption[22]",
@@ -2554,7 +2554,7 @@
    "section": "gal",
    "kind": "text",
    "en": "A white dome formation in the morning light.",
-   "t": ""
+   "t": "아침 빛 속의 하얀 돔 지형."
   },
   {
    "key": "gal.figcaption[23]",
@@ -2562,7 +2562,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The white formations field, the heart of the desert.",
-   "t": ""
+   "t": "하얀 지형의 벌판, 사막의 심장."
   },
   {
    "key": "gal.figcaption[24]",
@@ -2570,7 +2570,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Camp at blue hour, the last light going out of the sky behind the tents.",
-   "t": ""
+   "t": "블루 아워의 캠프, 텐트 뒤로 하늘에서 마지막 빛이 빠져나갑니다."
   },
   {
    "key": "gal.figcaption[25]",
@@ -2578,7 +2578,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Camp at sunrise, tents and tables set out for breakfast.",
-   "t": ""
+   "t": "일출의 캠프, 아침 식사를 위해 차려진 텐트와 탁자."
   },
   {
    "key": "gal.figcaption[26]",
@@ -2586,7 +2586,7 @@
    "section": "gal",
    "kind": "text",
    "en": "A tent under an orange sky, with the fire already lit.",
-   "t": ""
+   "t": "주황빛 하늘 아래 텐트, 불은 이미 피워져 있습니다."
   },
   {
    "key": "gal.figcaption[27]",
@@ -2594,7 +2594,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The campfire burning in front of the tents.",
-   "t": ""
+   "t": "텐트 앞에서 타오르는 모닥불."
   },
   {
    "key": "gal.figcaption[28]",
@@ -2602,7 +2602,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The kettle on the fire at night, coals glowing in the stone ring.",
-   "t": ""
+   "t": "밤의 불 위에 걸린 주전자, 돌 원 안에서 빛나는 숯."
   },
   {
    "key": "gal.figcaption[29]",
@@ -2610,7 +2610,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The campfire at full burn, the heart of the evening.",
-   "t": ""
+   "t": "가장 활활 타오르는 모닥불, 저녁의 중심."
   },
   {
    "key": "gal.figcaption[30]",
@@ -2618,7 +2618,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The spread at camp, dishes laid out for everyone at the table.",
-   "t": ""
+   "t": "캠프의 상차림, 모두를 위해 놓인 접시들."
   },
   {
    "key": "gal.figcaption[31]",
@@ -2626,7 +2626,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Camp under the stars, tents lit from inside.",
-   "t": ""
+   "t": "별 아래의 캠프, 안에서 불이 켜진 텐트."
   },
   {
    "key": "gal.figcaption[32]",
@@ -2634,7 +2634,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The Milky Way over the dune line.",
-   "t": ""
+   "t": "모래 언덕 능선 위로 흐르는 은하수."
   },
   {
    "key": "gal.figcaption[33]",
@@ -2642,7 +2642,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The telescope set up under the Milky Way.",
-   "t": ""
+   "t": "은하수 아래에 세운 망원경."
   },
   {
    "key": "gal.figcaption[34]",
@@ -2650,7 +2650,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The Land Cruiser parked on the overlook above the valley.",
-   "t": ""
+   "t": "계곡을 내려다보는 전망대에 세워 둔 랜드크루저."
   },
   {
    "key": "gal.figcaption[35]",
@@ -2658,7 +2658,7 @@
    "section": "gal",
    "kind": "text",
    "en": "A figure walking the dune ridge, small against the sand.",
-   "t": ""
+   "t": "모래 능선을 걷는 사람, 모래에 비해 작게."
   },
   {
    "key": "gal.figcaption[36]",
@@ -2666,7 +2666,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Our guide walking out ahead across the dunes.",
-   "t": ""
+   "t": "앞서 모래 언덕을 걷는 저희 가이드."
   },
   {
    "key": "gal.figcaption[37]",
@@ -2674,7 +2674,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Standing on the ridge with the buttes in the distance.",
-   "t": ""
+   "t": "능선에 서서 멀리 뷰트를 바라봅니다."
   },
   {
    "key": "gal.figcaption[38]",
@@ -2682,7 +2682,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The corridor through the rock, with a figure at the far end.",
-   "t": ""
+   "t": "바위 사이 통로, 끝쪽에 사람 하나."
   },
   {
    "key": "gal.figcaption[39]",
@@ -2690,7 +2690,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The sky going gold over the oasis view.",
-   "t": ""
+   "t": "오아시스 전망 위로 금빛으로 물드는 하늘."
   },
   {
    "key": "gal.figcaption[40]",
@@ -2698,7 +2698,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The mushroom rock turning to silhouette at dusk.",
-   "t": ""
+   "t": "해질녘 실루엣이 되는 버섯 바위."
   },
   {
    "key": "gal.figcaption[41]",
@@ -2706,7 +2706,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Sunset behind the mushroom rock.",
-   "t": ""
+   "t": "버섯 바위 뒤로 지는 해."
   },
   {
    "key": "gal.figcaption[42]",
@@ -2714,7 +2714,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The rabbit rock against a fiery sunset.",
-   "t": ""
+   "t": "불타는 듯한 석양 앞의 토끼 바위."
   },
   {
    "key": "gal.figcaption[43]",
@@ -2722,7 +2722,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The sun dropping behind the mushroom rock.",
-   "t": ""
+   "t": "버섯 바위 뒤로 떨어지는 해."
   },
   {
    "key": "gal.figcaption[44]",
@@ -2730,7 +2730,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Sunset across the formations, the whole field going warm.",
-   "t": ""
+   "t": "지형 위로 번지는 석양, 벌판 전체가 따뜻해집니다."
   },
   {
    "key": "gal.figcaption[45]",
@@ -2738,7 +2738,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Formations in silhouette as the light goes.",
-   "t": ""
+   "t": "빛이 빠져나가며 실루엣이 된 지형들."
   },
   {
    "key": "gal.figcaption[46]",
@@ -2746,7 +2746,7 @@
    "section": "gal",
    "kind": "text",
    "en": "The last of the sun over the chalk field.",
-   "t": ""
+   "t": "백악 벌판 위 마지막 햇살."
   },
   {
    "key": "gal.span[0]",
@@ -2754,7 +2754,7 @@
    "section": "gal",
    "kind": "text",
    "en": "Cold, wind, and the month you pick",
-   "t": ""
+   "t": "추위, 바람, 그리고 고르는 달"
   },
   {
    "key": "gal.span[1]",
@@ -2762,7 +2762,7 @@
    "section": "gal",
    "kind": "text",
    "en": "4 sections",
-   "t": ""
+   "t": "4개 섹션"
   },
   {
    "key": "wmo-body.h2[7]",
@@ -2770,7 +2770,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "How cold the night gets, month by month",
-   "t": ""
+   "t": "밤이 얼마나 추운지, 월별로"
   },
   {
    "key": "wmo-body.p[22]",
@@ -2778,7 +2778,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "This is the question that decides whether people enjoy the night, so here is the honest table. Days are the easy part; the night is what you pack for.",
-   "t": ""
+   "t": "밤을 즐겁게 보낼 수 있는지를 가르는 질문이라, 솔직한 표를 준비했습니다. 낮은 쉬운 부분이고, 짐은 밤을 위해 싸는 것입니다."
   },
   {
    "key": "wmo-body.th[0]",
@@ -2786,7 +2786,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Month",
-   "t": ""
+   "t": "월"
   },
   {
    "key": "wmo-body.th[1]",
@@ -2794,7 +2794,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Day",
-   "t": ""
+   "t": "낮"
   },
   {
    "key": "wmo-body.th[2]",
@@ -2802,7 +2802,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Night",
-   "t": ""
+   "t": "밤"
   },
   {
    "key": "wmo-body.th[3]",
@@ -2810,7 +2810,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "What it means",
-   "t": ""
+   "t": "의미"
   },
   {
    "key": "wmo-body.td[0]",
@@ -2818,7 +2818,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "October",
-   "t": ""
+   "t": "10월"
   },
   {
    "key": "wmo-body.td[1]",
@@ -2826,7 +2826,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "29°C",
-   "t": ""
+   "t": "29°C"
   },
   {
    "key": "wmo-body.td[2]",
@@ -2834,7 +2834,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "around 16°C",
-   "t": ""
+   "t": "16°C 안팎"
   },
   {
    "key": "wmo-body.td[3]",
@@ -2842,7 +2842,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Warm and easy, one of the most popular months",
-   "t": ""
+   "t": "따뜻하고 편안하며, 가장 인기 있는 달 중 하나"
   },
   {
    "key": "wmo-body.td[4]",
@@ -2850,7 +2850,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "November",
-   "t": ""
+   "t": "11월"
   },
   {
    "key": "wmo-body.td[5]",
@@ -2858,7 +2858,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "25°C",
-   "t": ""
+   "t": "25°C"
   },
   {
    "key": "wmo-body.td[6]",
@@ -2866,7 +2866,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "11-13°C",
-   "t": ""
+   "t": "11-13°C"
   },
   {
    "key": "wmo-body.td[7]",
@@ -2874,7 +2874,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Perfect hiking weather, many people's favourite",
-   "t": ""
+   "t": "걷기 좋은 날씨, 많은 이가 가장 좋아하는 달"
   },
   {
    "key": "wmo-body.td[8]",
@@ -2882,7 +2882,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "December",
-   "t": ""
+   "t": "12월"
   },
   {
    "key": "wmo-body.td[9]",
@@ -2890,7 +2890,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "21°C",
-   "t": ""
+   "t": "21°C"
   },
   {
    "key": "wmo-body.td[10]",
@@ -2898,7 +2898,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "7°C",
-   "t": ""
+   "t": "7°C"
   },
   {
    "key": "wmo-body.td[11]",
@@ -2906,7 +2906,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Bring a warm jacket for the evening",
-   "t": ""
+   "t": "저녁에는 따뜻한 재킷을 챙기십시오"
   },
   {
    "key": "wmo-body.td[12]",
@@ -2914,7 +2914,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "January",
-   "t": ""
+   "t": "1월"
   },
   {
    "key": "wmo-body.td[13]",
@@ -2922,7 +2922,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "19°C",
-   "t": ""
+   "t": "19°C"
   },
   {
    "key": "wmo-body.td[14]",
@@ -2930,7 +2930,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "5-7°C, colder in a cold snap",
-   "t": ""
+   "t": "5-7°C, 한파에는 더 추움"
   },
   {
    "key": "wmo-body.td[15]",
@@ -2938,7 +2938,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The coldest month; thick blankets and the fire do the rest",
-   "t": ""
+   "t": "가장 추운 달, 두꺼운 담요와 불이 나머지를 해 줍니다"
   },
   {
    "key": "wmo-body.td[16]",
@@ -2946,7 +2946,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "February",
-   "t": ""
+   "t": "2월"
   },
   {
    "key": "wmo-body.td[17]",
@@ -2954,7 +2954,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "20°C",
-   "t": ""
+   "t": "20°C"
   },
   {
    "key": "wmo-body.td[18]",
@@ -2962,7 +2962,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "5-7°C",
-   "t": ""
+   "t": "5-7°C"
   },
   {
    "key": "wmo-body.td[19]",
@@ -2970,7 +2970,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Still properly cold after dark",
-   "t": ""
+   "t": "해가 진 뒤에는 여전히 제대로 춥습니다"
   },
   {
    "key": "wmo-body.td[20]",
@@ -2978,7 +2978,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "March",
-   "t": ""
+   "t": "3월"
   },
   {
    "key": "wmo-body.td[21]",
@@ -2986,7 +2986,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "24°C",
-   "t": ""
+   "t": "24°C"
   },
   {
    "key": "wmo-body.td[22]",
@@ -2994,7 +2994,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "10°C",
-   "t": ""
+   "t": "10°C"
   },
   {
    "key": "wmo-body.td[23]",
@@ -3002,7 +3002,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Watch for the khamsin, a hot dusty wind in spring",
-   "t": ""
+   "t": "봄의 뜨겁고 먼지 섞인 바람, 캄신을 주의하십시오"
   },
   {
    "key": "wmo-body.td[24]",
@@ -3010,7 +3010,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "April",
-   "t": ""
+   "t": "4월"
   },
   {
    "key": "wmo-body.td[25]",
@@ -3018,7 +3018,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "31°C",
-   "t": ""
+   "t": "31°C"
   },
   {
    "key": "wmo-body.td[26]",
@@ -3026,7 +3026,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "14°C",
-   "t": ""
+   "t": "14°C"
   },
   {
    "key": "wmo-body.td[27]",
@@ -3034,7 +3034,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The last easy month before summer",
-   "t": ""
+   "t": "여름 전 마지막으로 편한 달"
   },
   {
    "key": "wmo-body.td[28]",
@@ -3042,7 +3042,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "May to September",
-   "t": ""
+   "t": "5월~9월"
   },
   {
    "key": "wmo-body.td[29]",
@@ -3050,7 +3050,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "35-38°C",
-   "t": ""
+   "t": "35-38°C"
   },
   {
    "key": "wmo-body.td[30]",
@@ -3058,7 +3058,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "warm",
-   "t": ""
+   "t": "따뜻함"
   },
   {
    "key": "wmo-body.td[31]",
@@ -3066,7 +3066,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Trips are possible on request, but the heat makes camping hard work",
-   "t": ""
+   "t": "요청 시 여행이 가능하지만, 더위 때문에 캠핑이 힘듭니다"
   },
   {
    "key": "wmo-body.p[23]",
@@ -3074,7 +3074,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "A January night around 5°C in a sleeping bag feels very different from a European 5°C in a house, because the desert loses its heat fast after sunset. It is not dangerous, it is simply cold, and the warm layer you bring is the difference between a good night and a long one.",
-   "t": ""
+   "t": "1월의 5°C 밤은 침낭 안에서 유럽의 집 안 5°C와 아주 다르게 느껴집니다. 사막은 해가 진 뒤 열을 빨리 잃기 때문입니다. 위험한 것은 아니고 그저 추울 뿐이며, 챙기신 따뜻한 옷 한 겹이 좋은 밤과 긴 밤을 가릅니다."
   },
   {
    "key": "wmo-body.p[24]",
@@ -3082,7 +3082,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "These are the WMO normals for Bahariya station 62420. The camp sits in the open desert, a degree or two below the oasis station, so plan for the lower end.",
-   "t": ""
+   "t": "세계기상기구(WMO)의 바하리야 62420 지점 평년값입니다. 캠프는 열린 사막에 있어 오아시스 관측소보다 1-2도 낮으니 낮은 쪽으로 잡으십시오."
   },
   {
    "key": "wmo-body.h2[8]",
@@ -3090,7 +3090,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Weather, wind and the khamsin",
-   "t": ""
+   "t": "날씨, 바람, 그리고 캄신"
   },
   {
    "key": "wmo-body.p[25]",
@@ -3098,7 +3098,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Rain in this part of the Western Desert is rare, a few days a year at most. Wind matters more than rain. A breezy evening can make a mild night feel much colder, which is why camps are pitched in sheltered spots among the formations rather than in the open.",
-   "t": ""
+   "t": "서부 사막 이 지역에서 비는 드물어 1년에 많아야 며칠입니다. 비보다 바람이 더 중요합니다. 바람이 부는 저녁에는 온화한 밤도 훨씬 춥게 느껴지므로, 캠프는 탁 트인 곳이 아니라 지형 사이 바람이 막히는 자리에 칩니다."
   },
   {
    "key": "wmo-body.p[26]",
@@ -3106,7 +3106,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "In spring the khamsin can bring a day or two of hot, dusty wind. If the forecast looks bad for your date we tell you honestly and suggest moving it. That is the whole policy: no trip is worth a night of sand in your eyes.",
-   "t": ""
+   "t": "봄에는 캄신이 하루 이틀 뜨겁고 먼지 섞인 바람을 몰고 올 수 있습니다. 날짜에 대한 예보가 나쁘면 솔직하게 말씀드리고 날짜를 옮기자고 제안합니다. 방침은 그것뿐입니다. 눈에 모래가 들어오는 밤을 감수할 만한 여행은 없습니다."
   },
   {
    "key": "wmo-body.p[27]",
@@ -3114,7 +3114,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "If you can choose freely, come between October and May. If you want the desert nearly to yourself and do not mind cold nights, come in December or January.",
-   "t": ""
+   "t": "자유롭게 고르실 수 있다면 10월에서 5월 사이에 오십시오. 사막을 거의 혼자 쓰고 싶고 추운 밤이 괜찮다면 12월이나 1월에 오십시오."
   },
   {
    "key": "wmo-body.h2[9]",
@@ -3122,7 +3122,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "What each month is really like",
-   "t": ""
+   "t": "달마다 실제로 어떤지"
   },
   {
    "key": "wmo-body.p[28]",
@@ -3130,7 +3130,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "October is the month people book first, and for good reason: warm days around 30°C and nights around 16°C, which means one layer at night and no argument about it.",
-   "t": ""
+   "t": "10월은 가장 먼저 예약되는 달이며 이유도 분명합니다. 낮은 30°C 안팎으로 따뜻하고 밤은 16°C 안팎이라, 밤에 한 겹이면 되고 고민할 것도 없습니다."
   },
   {
    "key": "wmo-body.p[29]",
@@ -3138,7 +3138,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "November is the one guides pick for themselves. Days around 26°C, nights 11°C, and walking weather that makes the afternoon stops feel longer than they are.",
-   "t": ""
+   "t": "11월은 가이드들이 자기 여행에 고르는 달입니다. 낮 26°C 안팎, 밤 11°C, 걷기 좋은 날씨라 오후 정차가 실제보다 길게 느껴집니다."
   },
   {
    "key": "wmo-body.p[30]",
@@ -3146,7 +3146,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "December brings days around 21°C and nights around 7°C, and the clearest skies of the year. This is the month for the stars and for a proper jacket.",
-   "t": ""
+   "t": "12월은 낮 21°C 안팎, 밤 7°C 안팎이고 한 해 중 하늘이 가장 맑습니다. 별을 보기에, 그리고 제대로 된 재킷이 필요한 달입니다."
   },
   {
    "key": "wmo-body.p[31]",
@@ -3154,7 +3154,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "January is the coldest: days 20°C, nights around 5°C and occasionally colder in a cold snap. The blankets are thick and the fire does the rest, but this is not the month to leave the warm layer at the hotel.",
-   "t": ""
+   "t": "1월이 가장 춥습니다. 낮 20°C, 밤 5°C 안팎이며 한파에는 더 내려갑니다. 담요는 두껍고 불이 나머지를 해 주지만, 따뜻한 옷을 호텔에 두고 오는 달은 아닙니다."
   },
   {
    "key": "wmo-body.p[32]",
@@ -3162,7 +3162,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "February is still properly cold after dark, days 22°C, nights around 7°C, and it is quieter than December.",
-   "t": ""
+   "t": "2월은 해가 진 뒤에도 여전히 제대로 춥습니다. 낮 22°C, 밤 7°C 안팎이며 12월보다 한산합니다."
   },
   {
    "key": "wmo-body.p[33]",
@@ -3170,7 +3170,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "March warms up to 25°C by day and around 10°C at night, with the khamsin as the one thing to watch: a hot, dusty wind that can blow for a day or two in spring.",
-   "t": ""
+   "t": "3월은 낮 25°C, 밤 10°C 안팎으로 따뜻해지며, 주의할 것은 캄신 하나입니다. 봄에 하루 이틀 부는 뜨겁고 먼지 섞인 바람입니다."
   },
   {
    "key": "wmo-body.p[34]",
@@ -3178,7 +3178,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "April is the last easy month before summer, 31°C by day and around 14°C at night.",
-   "t": ""
+   "t": "4월은 여름 전 마지막으로 편한 달입니다. 낮 31°C, 밤 14°C 안팎입니다."
   },
   {
    "key": "wmo-body.a[0]",
@@ -3186,7 +3186,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "June to September",
-   "t": ""
+   "t": "6월~9월"
   },
   {
    "key": "wmo-body.h2[10]",
@@ -3194,7 +3194,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "When to go",
-   "t": ""
+   "t": "언제 가면 좋은지"
   },
   {
    "key": "wmo-body.a[1]",
@@ -3202,7 +3202,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "the best time to visit the White Desert",
-   "t": ""
+   "t": "화이트 데저트를 방문하기 좋은 시기"
   },
   {
    "key": "wmo-body.span[4]",
@@ -3210,7 +3210,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Safety, and what is arranged for you",
-   "t": ""
+   "t": "안전, 그리고 무엇이 준비되어 있는지"
   },
   {
    "key": "wmo-body.span[5]",
@@ -3218,7 +3218,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "3 sections",
-   "t": ""
+   "t": "3개 섹션"
   },
   {
    "key": "wmo-body.h2[11]",
@@ -3226,7 +3226,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Safety, and what is arranged for you",
-   "t": ""
+   "t": "안전, 그리고 무엇이 준비되어 있는지"
   },
   {
    "key": "wmo-body.p[35]",
@@ -3234,7 +3234,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "You are driven by a guide who grew up in the oasis and knows the route, in a 4x4, on tracks that are not on a public map. The national park and camping permits are arranged for you as part of the trip, and the reserve has a checkpoint on the way in.",
-   "t": ""
+   "t": "오아시스에서 자란 가이드가 공개 지도에 없는 길을 아는 4x4로 안내합니다. 국립공원과 캠핑 허가는 여행의 일부로 준비되어 있고, 보호구역에는 들어가는 길에 검문소가 있습니다."
   },
   {
    "key": "wmo-body.p[36]",
@@ -3242,7 +3242,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The honest version of the risk is this: the desert is remote, there is no phone signal at camp, and the main things that go wrong on trips like this are the small ones, a cold night, a sunburn, a twisted ankle on gravel. Bring the warm layer, the hat and closed shoes, tell us about any medical condition before you book, and the rest is the ordinary care of travelling with a guide who does this every week.",
-   "t": ""
+   "t": "위험을 솔직하게 말하면 이렇습니다. 사막은 외지고, 캠프에는 휴대폰 신호가 없으며, 이런 여행에서 생기는 문제는 대개 작은 것들입니다. 추운 밤, 햇볕에 탄 피부, 자갈 위에서 접질린 발목. 따뜻한 옷과 모자, 발을 감싸는 신발을 챙기시고, 예약 전에 지병이 있으면 알려 주십시오. 나머지는 매주 이 일을 하는 가이드와 함께 여행할 때의 평범한 주의입니다."
   },
   {
    "key": "wmo-body.h2[12]",
@@ -3250,7 +3250,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "When things go wrong",
-   "t": ""
+   "t": "문제가 생겼을 때"
   },
   {
    "key": "wmo-body.p[37]",
@@ -3258,7 +3258,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Most trips run exactly as described. Occasionally something does not, and it is worth saying what happens then.",
-   "t": ""
+   "t": "대부분의 여행은 설명한 그대로 진행됩니다. 가끔은 그렇지 않고, 그때 어떻게 되는지 말씀드리는 편이 좋습니다."
   },
   {
    "key": "wmo-body.p[38]",
@@ -3266,7 +3266,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "If the weather turns, we tell you before you leave rather than after, and we move the date if the forecast makes the night unpleasant. If a vehicle breaks down, the guide fixes it or calls the second car from the oasis; this is a family business with more than one 4x4, not a single rented vehicle. If you are unwell at camp, the car is there and Bahariya is the nearest town with a doctor; that is the honest limit of how remote this is, and it is why we ask about medical conditions before you book.",
-   "t": ""
+   "t": "날씨가 나빠지면 출발 후가 아니라 출발 전에 알려 드리고, 예보가 밤을 불편하게 만들면 날짜를 옮깁니다. 차량이 고장 나면 가이드가 고치거나 오아시스에서 두 번째 차를 부릅니다. 이곳은 4x4가 여러 대 있는 가족 사업이지, 빌린 차 한 대가 아닙니다. 캠프에서 몸이 좋지 않으면 차가 있고, 의사가 있는 가장 가까운 마을은 바하리야입니다. 이곳이 얼마나 외진지에 대한 솔직한 한계이며, 예약 전에 건강 상태를 묻는 이유입니다."
   },
   {
    "key": "wmo-body.p[39]",
@@ -3274,7 +3274,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "And if you are simply too cold, tell your guide. There are more blankets at the camp than there are guests.",
-   "t": ""
+   "t": "그리고 그저 너무 추우시면 가이드에게 말씀하십시오. 캠프에는 손님 수보다 담요가 더 많습니다."
   },
   {
    "key": "wmo-body.h2[13]",
@@ -3282,7 +3282,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "What this page cannot tell you",
-   "t": ""
+   "t": "이 페이지가 말해 줄 수 없는 것"
   },
   {
    "key": "wmo-body.p[40]",
@@ -3290,7 +3290,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "A page can give you the times, the temperatures and the rules. It cannot tell you what your particular night will feel like, because that depends on the moon, the wind and the people in the camp with you.",
-   "t": ""
+   "t": "페이지는 시간과 기온과 규칙을 알려 줄 수 있습니다. 다만 그날 밤이 어떤 느낌일지는 알려 줄 수 없습니다. 달과 바람, 그리고 함께 있는 사람들에 달려 있기 때문입니다."
   },
   {
    "key": "wmo-body.p[41]",
@@ -3298,7 +3298,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "So the last thing worth saying is the plain one: if something in this description makes you hesitate, say it in the chat before you book. The team answers within ten minutes, twenty-four hours a day, and the honest answer to a bad fit is worth more to everyone than a booking.",
-   "t": ""
+   "t": "그래서 마지막으로 드릴 말씀은 가장 단순합니다. 이 설명 중에 망설여지는 부분이 있으면 예약 전에 채팅으로 말씀해 주십시오. 팀은 하루 24시간, 10분 안에 답합니다. 맞지 않는 여행에 대한 솔직한 답이 예약 하나보다 모두에게 더 값집니다."
   },
   {
    "key": "wmo-body.span[6]",
@@ -3306,7 +3306,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Money, booking and dates",
-   "t": ""
+   "t": "비용, 예약, 날짜"
   },
   {
    "key": "wmo-body.span[7]",
@@ -3314,7 +3314,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "1 sections",
-   "t": ""
+   "t": "1개 섹션"
   },
   {
    "key": "wmo-body.h2[14]",
@@ -3322,7 +3322,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Booking, payment and cancellation, in full",
-   "t": ""
+   "t": "예약, 결제, 취소에 관한 모든 것"
   },
   {
    "key": "wmo-body.p[42]",
@@ -3330,7 +3330,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "You message us on WhatsApp with your date and group size, and we reply with the exact price and everything you need. You talk directly to the team that runs the trip: no middlemen, no account, no card.",
-   "t": ""
+   "t": "왓츠앱으로 날짜와 인원을 보내 주시면 정확한 가격과 필요한 모든 것을 회신해 드립니다. 여행을 운영하는 팀과 직접 이야기하십니다. 중간상도, 계정도, 카드도 없습니다."
   },
   {
    "key": "wmo-body.p[43]",
@@ -3338,7 +3338,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Everything is agreed in writing on WhatsApp before the trip, so the date, the pickup address and the price are all in one place before you travel. There are shared departures every Thursday; private trips on any date you choose.",
-   "t": ""
+   "t": "모든 것은 여행 전에 왓츠앱에서 글로 합의되므로, 날짜와 픽업 주소와 가격이 출발 전에 한곳에 모입니다. 합동 출발은 매주 목요일이고, 전용 투어는 원하시는 날짜에 가능합니다."
   },
   {
    "key": "wmo-body.p[44]",
@@ -3346,7 +3346,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Nothing is paid in advance. No deposit, no card, no payment link: nothing is paid before the trip, you pay after. You pay after the trip ends. You can cancel any time before your date, for any reason, and owe nothing. You can change your date any time, free, subject to availability. If we cancel for any reason, you owe nothing.",
-   "t": ""
+   "t": "미리 내는 돈은 없습니다. 예약금도, 카드도, 결제 링크도 없습니다. 여행 전에는 아무것도 내지 않고, 여행이 끝난 뒤에 결제합니다. 날짜 전에는 언제든, 어떤 이유로든 취소하실 수 있고 내실 것이 없습니다. 날짜는 언제든 무료로 변경하실 수 있으며 가능 여부에 따릅니다. 저희가 어떤 이유로든 취소하면 내실 것이 없습니다."
   },
   {
    "key": "wmo-body.p[45]",
@@ -3354,7 +3354,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "If you cannot come, tell us as early as you can, so the guide is not waiting at your hotel.",
-   "t": ""
+   "t": "오실 수 없게 되면 최대한 빨리 알려 주십시오. 가이드가 호텔에서 기다리고 있지 않도록 하기 위함입니다."
   },
   {
    "key": "wmo-body.span[8]",
@@ -3362,7 +3362,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The people, and the questions people ask",
-   "t": ""
+   "t": "사람들, 그리고 사람들이 묻는 질문"
   },
   {
    "key": "wmo-body.span[9]",
@@ -3370,7 +3370,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "1 sections",
-   "t": ""
+   "t": "1개 섹션"
   },
   {
    "key": "wmo-body.h2[15]",
@@ -3378,7 +3378,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The people who run this trip",
-   "t": ""
+   "t": "이 여행을 운영하는 사람들"
   },
   {
    "key": "wmo-body.p[46]",
@@ -3386,7 +3386,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "This is a Bedouin family business from Bahariya Oasis, not a booking platform with a call centre. The guides grew up in the oasis, they drive the same tracks every week, and the person who answers your WhatsApp message is part of the team that runs the trip.",
-   "t": ""
+   "t": "이곳은 콜센터가 있는 예약 플랫폼이 아니라 바하리야 오아시스의 베두인 가족 사업입니다. 가이드들은 오아시스에서 자랐고 매주 같은 길을 달리며, 왓츠앱 메시지에 답하는 사람도 여행을 운영하는 팀의 일원입니다."
   },
   {
    "key": "wmo-body.p[47]",
@@ -3394,7 +3394,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "That has two consequences worth knowing. The first is that you talk to the people who will actually be in the car with you, which is why the price and the date are agreed in writing in a chat rather than through a form. The second is that the trip is small: one car, one guide, one camp, groups of one to ten people.",
-   "t": ""
+   "t": "그래서 알아 두실 만한 결과가 두 가지 있습니다. 첫째, 실제로 차에 함께 탈 사람과 이야기하시게 됩니다. 가격과 날짜를 양식이 아니라 채팅에서 글로 정하는 이유입니다. 둘째, 여행이 작습니다. 차 한 대, 가이드 한 명, 캠프 한 곳, 1명에서 10명까지의 일행입니다."
   },
   {
    "key": "wmo-body.p[48]",
@@ -3402,7 +3402,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "It also means the answer to \"what is it like at the moment\" is a real answer, because they were there last week.",
-   "t": ""
+   "t": "지금은 어떤지라는 질문에 진짜 답이 나오는 이유이기도 합니다. 지난주에 그곳에 있었기 때문입니다."
   },
   {
    "key": "wmo-body.h2[16]",
@@ -3410,7 +3410,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Where this trip fits in a longer Egypt trip",
-   "t": ""
+   "t": "더 긴 이집트 여행에서 이 코스의 자리"
   },
   {
    "key": "wmo-body.p[49]",
@@ -3418,7 +3418,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The White Desert is not on the way to anywhere else in Egypt, which is exactly why it feels different from the rest of the trip.",
-   "t": ""
+   "t": "화이트 데저트는 이집트의 다른 어디로 가는 길목에 있지 않습니다. 그래서 여행의 나머지와 확실히 다른 느낌인 것입니다."
   },
   {
    "key": "wmo-body.a[2]",
@@ -3426,7 +3426,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "the natural two-day break",
-   "t": ""
+   "t": "자연스러운 2일의 휴식"
   },
   {
    "key": "wmo-body.p[50]",
@@ -3434,7 +3434,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The pattern most guests settle on is Cairo first, the desert second, then the Nile. The desert resets you in the middle, and the temples afterwards do not feel like more of the same.",
-   "t": ""
+   "t": "대부분의 손님이 정하는 순서는 카이로, 그다음 사막, 그다음 나일강입니다. 사막이 중간에서 머리를 비워 주고, 그 뒤의 신전들은 같은 것의 반복처럼 느껴지지 않습니다."
   },
   {
    "key": "wmo-body.h3[0]",
@@ -3442,7 +3442,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Can children come on the trip?",
-   "t": ""
+   "t": "아이도 함께 갈 수 있습니까?"
   },
   {
    "key": "wmo-body.p[51]",
@@ -3450,7 +3450,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Yes. The camp is a good place for children: there is space to run, a fire to sit around and nothing to break. The drive is long, about four hours with a stop, so bring something to do in the car, and the winter nights drop to 7°C in December and 5°C in January, colder in a cold snap, so warm layers for them matter more than for you.",
-   "t": ""
+   "t": "네. 캠프는 아이에게 좋은 곳입니다. 뛰어놀 공간이 있고, 둘러앉을 모닥불이 있고, 망가뜨릴 것이 없습니다. 이동이 길어 한 번 쉬어 약 4시간이니 차 안에서 할 것을 챙기시고, 겨울 밤은 12월 7°C, 1월 5°C까지 내려가며 한파에는 더 추우니 아이들의 따뜻한 옷이 어른보다 더 중요합니다."
   },
   {
    "key": "wmo-body.h3[1]",
@@ -3458,7 +3458,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Can I catch an evening flight after the trip?",
-   "t": ""
+   "t": "여행 후에 저녁 비행기를 탈 수 있습니까?"
   },
   {
    "key": "wmo-body.p[52]",
@@ -3466,7 +3466,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "We are back at your Cairo address around 17:00-18:00 on day 2, which is in time for an evening flight home or a night train south. Send us the flight time before you book and we will confirm it fits.",
-   "t": ""
+   "t": "2일차 오후 5-6시경 카이로 주소로 돌아옵니다. 저녁 비행기나 남쪽으로 가는 야간열차를 타기에 맞는 시간입니다. 예약 전에 항공편 시간을 보내 주시면 맞는지 확인해 드립니다."
   },
   {
    "key": "wrap.div[8]",
@@ -3474,7 +3474,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "All four programs",
-   "t": ""
+   "t": "네 가지 프로그램"
   },
   {
    "key": "eyebrow.h2[8]",
@@ -3482,7 +3482,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Two days or three: what the extra night changes",
-   "t": ""
+   "t": "2일인지 3일인지: 하룻밤이 더해지면 무엇이 달라지는가"
   },
   {
    "key": "eyebrow.p[22]",
@@ -3490,7 +3490,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The two-day trip is the one most guests take, and the honest reason is that it already contains the whole desert: the Black Desert, the cold spring, Crystal Mountain, Agabat Valley, the chalk at sunset, the camp, the stars and the sunrise. What a third day adds is not more desert. It adds a second night and a slower way back.",
-   "t": ""
+   "t": "2일 여행은 대부분의 손님이 선택하는 코스이며, 솔직한 이유는 사막 전체가 이미 들어 있기 때문입니다. 흑사막, 냉천, 크리스털 마운틴, 아가바트 계곡, 석양의 백악, 캠프, 별, 일출까지. 셋째 날이 더하는 것은 사막이 아닙니다. 둘째 밤과 더 느린 귀갓길을 더합니다."
   },
   {
    "key": "two-or-three.th[0]",
@@ -3498,7 +3498,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "2 Days / One Night Camping",
-   "t": ""
+   "t": "2일 / 1박 캠핑"
   },
   {
    "key": "two-or-three.th[1]",
@@ -3506,7 +3506,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "3 days / 2 nights",
-   "t": ""
+   "t": "3일 / 2박"
   },
   {
    "key": "two-or-three.td[0]",
@@ -3514,7 +3514,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "Nights in the desert",
-   "t": ""
+   "t": "사막에서의 밤"
   },
   {
    "key": "two-or-three.td[1]",
@@ -3522,7 +3522,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "One, at the camp among the chalk",
-   "t": ""
+   "t": "1박, 백악 사이의 캠프에서"
   },
   {
    "key": "two-or-three.td[2]",
@@ -3530,7 +3530,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "Two, the second one at camp or in Bahariya",
-   "t": ""
+   "t": "2박, 두 번째는 캠프 또는 바하리야에서"
   },
   {
    "key": "two-or-three.td[3]",
@@ -3538,7 +3538,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "What you add",
-   "t": ""
+   "t": "더해지는 것"
   },
   {
    "key": "two-or-three.td[4]",
@@ -3546,7 +3546,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "The whole first day and the sunrise",
-   "t": ""
+   "t": "첫째 날 전체와 일출"
   },
   {
    "key": "two-or-three.td[5]",
@@ -3554,7 +3554,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "A full day in Bahariya Oasis, or the Gara Cave on the way back",
-   "t": ""
+   "t": "바하리야 오아시스에서의 온전한 하루, 또는 돌아오는 길의 가라 동굴"
   },
   {
    "key": "two-or-three.td[6]",
@@ -3562,7 +3562,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "Price",
-   "t": ""
+   "t": "가격"
   },
   {
    "key": "two-or-three.td[7]",
@@ -3570,7 +3570,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "Confirmed on WhatsApp",
-   "t": ""
+   "t": "왓츠앱에서 확정"
   },
   {
    "key": "two-or-three.td[8]",
@@ -3578,7 +3578,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "Depends on your date and the size of your group, quoted on WhatsApp",
-   "t": ""
+   "t": "날짜와 인원에 따라 다르며 왓츠앱에서 안내"
   },
   {
    "key": "two-or-three.td[9]",
@@ -3586,7 +3586,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "Who it suits",
-   "t": ""
+   "t": "맞는 사람"
   },
   {
    "key": "two-or-three.td[10]",
@@ -3594,7 +3594,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "Anyone with two days, and anyone who wants the desert without a longer trip",
-   "t": ""
+   "t": "이틀이 있는 분, 더 긴 여행 없이 사막을 보고 싶은 분"
   },
   {
    "key": "two-or-three.td[11]",
@@ -3602,7 +3602,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "Guests who want the oasis as well as the desert, or a slower second day",
-   "t": ""
+   "t": "사막과 함께 오아시스도 원하시는 분, 또는 둘째 날을 느리게 보내고 싶은 분"
   },
   {
    "key": "two-or-three.a[0]",
@@ -3610,7 +3610,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "White Desert Explorer",
-   "t": ""
+   "t": "화이트 데저트 익스플로러"
   },
   {
    "key": "two-or-three.a[1]",
@@ -3618,7 +3618,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "White Desert and Bahariya",
-   "t": ""
+   "t": "화이트 데저트와 바하리야"
   },
   {
    "key": "two-or-three.h2[0]",
@@ -3626,7 +3626,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "Private trip or shared departure",
-   "t": ""
+   "t": "전용 투어인지 합동 출발인지"
   },
   {
    "key": "two-or-three.p[0]",
@@ -3634,7 +3634,7 @@
    "section": "two-or-three",
    "kind": "text",
    "en": "Both run the same road, stop at the same places and sleep at the same camp. The difference is who else is in the car, and how much of the morning is arranged around you.",
-   "t": ""
+   "t": "두 코스 모두 같은 길을 달리고 같은 곳에 서고 같은 캠프에서 잡니다. 차이는 차에 누가 더 있는지, 그리고 아침이 얼마나 고객님을 기준으로 짜이는지입니다."
   },
   {
    "key": "private-shared.th[0]",
@@ -3642,7 +3642,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "Private trip",
-   "t": ""
+   "t": "전용 투어"
   },
   {
    "key": "private-shared.th[1]",
@@ -3650,7 +3650,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "Shared departure",
-   "t": ""
+   "t": "합동 출발"
   },
   {
    "key": "private-shared.td[0]",
@@ -3658,7 +3658,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "Who is in the car",
-   "t": ""
+   "t": "차에 타는 사람"
   },
   {
    "key": "private-shared.td[1]",
@@ -3666,7 +3666,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "Your group only",
-   "t": ""
+   "t": "고객님 일행만"
   },
   {
    "key": "private-shared.td[2]",
@@ -3674,7 +3674,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "Your group and other guests, up to 10 in total",
-   "t": ""
+   "t": "고객님 일행과 다른 손님, 최대 10명"
   },
   {
    "key": "private-shared.td[3]",
@@ -3682,7 +3682,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "The date",
-   "t": ""
+   "t": "날짜"
   },
   {
    "key": "private-shared.td[4]",
@@ -3690,7 +3690,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "Yours to choose",
-   "t": ""
+   "t": "원하시는 대로"
   },
   {
    "key": "private-shared.td[5]",
@@ -3698,7 +3698,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "Every Thursday, or another date arranged on WhatsApp",
-   "t": ""
+   "t": "매주 목요일, 또는 왓츠앱으로 정한 다른 날짜"
   },
   {
    "key": "private-shared.td[6]",
@@ -3706,7 +3706,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "The morning",
-   "t": ""
+   "t": "아침"
   },
   {
    "key": "private-shared.td[7]",
@@ -3714,7 +3714,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "The pickup time is arranged around your address",
-   "t": ""
+   "t": "픽업 시간이 고객님 주소에 맞춰 정해집니다"
   },
   {
    "key": "private-shared.td[8]",
@@ -3722,7 +3722,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "The pickup time depends on the other pickups that morning",
-   "t": ""
+   "t": "픽업 시간이 그날 아침 다른 픽업에 따라 달라집니다"
   },
   {
    "key": "private-shared.p[0]",
@@ -3730,7 +3730,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "A private trip is the one to take if you want the pickup time to fit your flight, if you are travelling with children, or if you would rather not share the day with strangers. A shared departure is the cheaper-feeling way to do the same trip, and it is the one to take if your dates are flexible: the date is arranged on WhatsApp once enough guests are going the same way.",
-   "t": ""
+   "t": "전용 투어는 픽업 시간을 항공편에 맞추고 싶거나, 아이와 함께 여행하거나, 낯선 사람과 하루를 나누고 싶지 않을 때 고르실 코스입니다. 합동 출발은 같은 여행을 더 저렴하게 하는 방식이며, 날짜가 유연할 때 고르실 코스입니다. 같은 방향으로 가는 손님이 충분히 모이면 왓츠앱에서 날짜를 정합니다."
   },
   {
    "key": "private-shared.h2[0]",
@@ -3738,7 +3738,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "Other ways to do this trip.",
-   "t": ""
+   "t": "이 여행을 하는 다른 방법."
   },
   {
    "key": "private-shared.a[0]",
@@ -3746,7 +3746,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "three-day White Desert and Bahariya programme",
-   "t": ""
+   "t": "3일 화이트 데저트와 바하리야 프로그램"
   },
   {
    "key": "private-shared.b[0]",
@@ -3754,7 +3754,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "01 · White Desert Safari",
-   "t": ""
+   "t": "01 · 화이트 데저트 사파리"
   },
   {
    "key": "private-shared.span[0]",
@@ -3762,7 +3762,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "you are here",
-   "t": ""
+   "t": "지금 이 페이지"
   },
   {
    "key": "private-shared.a[1]",
@@ -3770,7 +3770,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "02 · White Desert Explorer",
-   "t": ""
+   "t": "02 · 화이트 데저트 익스플로러"
   },
   {
    "key": "private-shared.a[2]",
@@ -3778,7 +3778,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "03 · White Desert & Bahariya Adventure",
-   "t": ""
+   "t": "03 · 화이트 데저트 & 바하리야 어드벤처"
   },
   {
    "key": "private-shared.a[3]",
@@ -3786,7 +3786,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "04 · White Desert, Bahariya & Gara Cave",
-   "t": ""
+   "t": "04 · 화이트 데저트, 바하리야 & 가라 동굴"
   },
   {
    "key": "private-shared.a[4]",
@@ -3794,7 +3794,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "Both deserts in two days",
-   "t": ""
+   "t": "이틀에 두 사막"
   },
   {
    "key": "private-shared.a[5]",
@@ -3802,7 +3802,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "Bahariya Oasis tour",
-   "t": ""
+   "t": "바하리야 오아시스 투어"
   },
   {
    "key": "private-shared.a[6]",
@@ -3810,7 +3810,7 @@
    "section": "private-shared",
    "kind": "text",
    "en": "White Desert Egypt tour",
-   "t": ""
+   "t": "이집트 화이트 데저트 투어"
   },
   {
    "key": "wrap.p[3]",
@@ -3818,7 +3818,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Video",
-   "t": "10월부터 5월까지입니다. 낮은 온화하고 맑고, 밤은 춥고 공기가 깨끗합니다."
+   "t": "영상"
   },
   {
    "key": "wrap.h2[1]",
@@ -3826,7 +3826,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "See the trip before you book.",
-   "t": "자주 묻는 질문"
+   "t": "예약 전에 여행을 미리 보세요."
   },
   {
    "key": "wrap.p[4]",
@@ -3834,7 +3834,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Ten seconds from a real 2-day White Desert trip, filmed from the 4x4.",
-   "t": "아닙니다. 운전과 캠프 설치, 요리는 베두인 가이드가 합니다. 밤에 입을 따뜻한 옷, 자외선 차단제, 선글라스, 카메라를 챙기세요."
+   "t": "실제 2일 화이트 데저트 여행에서 담은 10초, 4x4에서 촬영했습니다."
   },
   {
    "key": "wrap.a[0]",
@@ -3842,7 +3842,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Download it here",
-   "t": "whitedesert813@gmail.com"
+   "t": "여기에서 내려받기"
   },
   {
    "key": "wrap.p[5]",
@@ -3850,7 +3850,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Ten seconds, filmed on one of our trips from the 4x4. Tap to play; the sound is the engine.",
-   "t": "네. 소규모 그룹이라 혼자 오신 분도 끝까지 편안한 그룹의 일원이 됩니다."
+   "t": "저희 여행 중 4x4에서 촬영한 10초입니다. 눌러서 재생하십시오. 들리는 소리는 엔진 소리입니다."
   },
   {
    "key": "wrap.div[9]",
@@ -3858,7 +3858,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Reviews",
-   "t": ""
+   "t": "후기"
   },
   {
    "key": "eyebrow.h2[9]",
@@ -3866,7 +3866,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What travelers say.",
-   "t": ""
+   "t": "여행자들의 이야기."
   },
   {
    "key": "score.div[0]",
@@ -3874,7 +3874,7 @@
    "section": "score",
    "kind": "text",
    "en": "★★★★★",
-   "t": ""
+   "t": "★★★★★"
   },
   {
    "key": "stars.b[0]",
@@ -3882,7 +3882,7 @@
    "section": "stars",
    "kind": "text",
    "en": "5.0 out of 5 from 15 reviews on TripAdvisor.",
-   "t": ""
+   "t": "TripAdvisor 리뷰 15개, 5.0점 만점에 5.0점."
   },
   {
    "key": "stars.b[1]",
@@ -3890,7 +3890,7 @@
    "section": "stars",
    "kind": "text",
    "en": "Explore White Desert Bawiti",
-   "t": ""
+   "t": "Explore White Desert Bawiti"
   },
   {
    "key": "stars.a[0]",
@@ -3898,7 +3898,7 @@
    "section": "stars",
    "kind": "text",
    "en": "Read the reviews on TripAdvisor →",
-   "t": ""
+   "t": "TripAdvisor에서 후기 보기 →"
   },
   {
    "key": "stars.div[0]",
@@ -3906,7 +3906,7 @@
    "section": "stars",
    "kind": "text",
    "en": "★★★★★",
-   "t": ""
+   "t": "★★★★★"
   },
   {
    "key": "stars.p[0]",
@@ -3914,7 +3914,7 @@
    "section": "stars",
    "kind": "text",
    "en": "\"Dinner was incredible: wood-fired meat, soup, vegetables and rice. … We were also lucky enough to see shooting stars!\"",
-   "t": ""
+   "t": "\"Dinner was incredible: wood-fired meat, soup, vegetables and rice. … We were also lucky enough to see shooting stars!\""
   },
   {
    "key": "stars.b[2]",
@@ -3922,7 +3922,7 @@
    "section": "stars",
    "kind": "text",
    "en": "Anaëlle O",
-   "t": ""
+   "t": "Anaëlle O"
   },
   {
    "key": "stars.div[1]",
@@ -3930,7 +3930,7 @@
    "section": "stars",
    "kind": "text",
    "en": "★★★★★",
-   "t": ""
+   "t": "★★★★★"
   },
   {
    "key": "stars.p[1]",
@@ -3938,7 +3938,7 @@
    "section": "stars",
    "kind": "text",
    "en": "\"A beautiful, peaceful, moonlit night in the White Desert, with tea by the fire. Karim was a great guide, and I really appreciated the relaxed pace of the experience. Highly recommended!\"",
-   "t": ""
+   "t": "\"A beautiful, peaceful, moonlit night in the White Desert, with tea by the fire. Karim was a great guide, and I really appreciated the relaxed pace of the experience. Highly recommended!\""
   },
   {
    "key": "stars.b[3]",
@@ -3946,7 +3946,7 @@
    "section": "stars",
    "kind": "text",
    "en": "Flo K",
-   "t": ""
+   "t": "Flo K"
   },
   {
    "key": "stars.div[2]",
@@ -3954,7 +3954,7 @@
    "section": "stars",
    "kind": "text",
    "en": "★★★★★",
-   "t": ""
+   "t": "★★★★★"
   },
   {
    "key": "stars.p[2]",
@@ -3962,7 +3962,7 @@
    "section": "stars",
    "kind": "text",
    "en": "\"It was a perfect experience in every way, and the team was very respectful and polite. A hospitable and fun team.\"",
-   "t": ""
+   "t": "\"It was a perfect experience in every way, and the team was very respectful and polite. A hospitable and fun team.\""
   },
   {
    "key": "stars.b[4]",
@@ -3970,7 +3970,7 @@
    "section": "stars",
    "kind": "text",
    "en": "Mehmetcan K",
-   "t": ""
+   "t": "Mehmetcan K"
   },
   {
    "key": "stars.a[1]",
@@ -3978,7 +3978,7 @@
    "section": "stars",
    "kind": "text",
    "en": "what a White Desert overnight from Cairo really costs",
-   "t": ""
+   "t": "카이로발 화이트 데저트 1박의 실제 비용"
   },
   {
    "key": "wrap.div[10]",
@@ -3986,7 +3986,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "FAQ",
-   "t": ""
+   "t": "자주 묻는 질문"
   },
   {
    "key": "eyebrow.h2[10]",
@@ -3994,7 +3994,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Questions, answered.",
-   "t": ""
+   "t": "질문에 답합니다."
   },
   {
    "key": "eyebrow.summary[0]",
@@ -4002,7 +4002,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "How do I book and pay?",
-   "t": ""
+   "t": "예약과 결제는 어떻게 합니까?"
   },
   {
    "key": "eyebrow.a[25]",
@@ -4010,7 +4010,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "what is included and what is not",
-   "t": ""
+   "t": "포함되는 것과 포함되지 않는 것"
   },
   {
    "key": "eyebrow.a[26]",
@@ -4018,7 +4018,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "booking, payment and cancellation policy",
-   "t": ""
+   "t": "예약, 결제, 취소 규정"
   },
   {
    "key": "eyebrow.summary[1]",
@@ -4026,7 +4026,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "When does the trip start and end?",
-   "t": ""
+   "t": "여행은 언제 시작하고 끝납니까?"
   },
   {
    "key": "eyebrow.a[27]",
@@ -4034,7 +4034,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "how pickup in Cairo works",
-   "t": ""
+   "t": "카이로 픽업은 어떻게 진행되는지"
   },
   {
    "key": "eyebrow.a[28]",
@@ -4042,7 +4042,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "whether the desert fits your stop",
-   "t": ""
+   "t": "이집트 일정에 사막이 맞는지"
   },
   {
    "key": "eyebrow.summary[2]",
@@ -4050,7 +4050,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Is the trip suitable for solo travelers and women?",
-   "t": ""
+   "t": "혼자 오는 여행자와 여성에게도 적합합니까?"
   },
   {
    "key": "eyebrow.p[23]",
@@ -4058,7 +4058,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Yes. Trips run in small groups of 1 to 10 people, and many of our guests are women traveling solo from Europe. You are part of a friendly group the whole way.",
-   "t": ""
+   "t": "네. 투어는 1~10명의 소규모로 진행되며, 많은 손님이 유럽에서 혼자 여행하는 여성입니다. 전 일정 동안 친근한 일행과 함께하십니다."
   },
   {
    "key": "eyebrow.summary[3]",
@@ -4066,7 +4066,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What should I bring?",
-   "t": ""
+   "t": "무엇을 챙겨야 합니까?"
   },
   {
    "key": "eyebrow.p[24]",
@@ -4074,7 +4074,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Warm layers for the desert night, sunscreen, sunglasses and a camera. We handle the driving, the camp and the cooking.",
-   "t": ""
+   "t": "사막의 밤을 위한 따뜻한 옷, 자외선 차단제, 선글라스, 카메라를 챙기십시오. 운전과 캠프, 요리는 저희가 맡습니다."
   },
   {
    "key": "eyebrow.summary[4]",
@@ -4082,7 +4082,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Which languages do you speak?",
-   "t": ""
+   "t": "어떤 언어를 하십니까?"
   },
   {
    "key": "eyebrow.p[25]",
@@ -4090,7 +4090,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The guides on the trip speak Arabic and English. Our team also answers messages in French, Italian, German, Korean and Spanish.",
-   "t": ""
+   "t": "투어 가이드는 아랍어와 영어를 합니다. 저희 팀은 프랑스어, 이탈리아어, 독일어, 한국어, 스페인어로도 메시지에 답합니다."
   },
   {
    "key": "eyebrow.summary[5]",
@@ -4098,7 +4098,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Can we bring alcohol?",
-   "t": ""
+   "t": "술을 가져가도 됩니까?"
   },
   {
    "key": "eyebrow.p[26]",
@@ -4106,7 +4106,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Ask us when you book; the answer depends on the group and the camp, and we would rather tell you honestly in the chat than have you guess.",
-   "t": ""
+   "t": "예약할 때 문의해 주십시오. 답은 일행과 캠프에 따라 다르며, 짐작하시게 두기보다 채팅으로 솔직하게 말씀드리는 편이 낫습니다."
   },
   {
    "key": "eyebrow.summary[6]",
@@ -4114,7 +4114,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What if the night is cloudy?",
-   "t": ""
+   "t": "밤이 흐리면 어떻게 됩니까?"
   },
   {
    "key": "eyebrow.p[27]",
@@ -4122,7 +4122,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Then it is cloudy. The trip does not depend on the stars, and a cloudy night in the desert is still a night in the desert.",
-   "t": ""
+   "t": "그러면 흐린 날입니다. 여행은 별에 달려 있지 않고, 사막의 흐린 밤도 여전히 사막의 밤입니다."
   },
   {
    "key": "eyebrow.summary[7]",
@@ -4130,7 +4130,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Where do I leave my luggage?",
-   "t": ""
+   "t": "짐은 어디에 두면 됩니까?"
   },
   {
    "key": "eyebrow.p[28]",
@@ -4138,7 +4138,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "At your hotel in Cairo. Bring a small bag for the night; there is no room for a suitcase in the 4x4 with four people in it.",
-   "t": ""
+   "t": "카이로 호텔에서입니다. 하룻밤용 작은 가방을 챙기십시오. 네 명이 타는 4x4에는 캐리어를 실을 자리가 없습니다."
   },
   {
    "key": "eyebrow.summary[8]",
@@ -4146,7 +4146,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What if someone gets ill at camp?",
-   "t": ""
+   "t": "캠프에서 누가 아프면 어떻게 됩니까?"
   },
   {
    "key": "eyebrow.p[29]",
@@ -4154,7 +4154,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Tell your guide. Blankets are at the camp and the car is there; the honest limit is that a doctor is in Bahariya or Cairo, not in the desert, which is why we ask about medical conditions before you book.",
-   "t": ""
+   "t": "가이드에게 말씀하십시오. 담요는 캠프에 있고 차도 있습니다. 솔직한 한계는 의사가 사막이 아니라 바하리야나 카이로에 있다는 점이며, 그래서 예약 전에 건강 상태를 묻습니다."
   },
   {
    "key": "eyebrow.a[29]",
@@ -4162,7 +4162,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Download the 2-day trip as a PDF",
-   "t": ""
+   "t": "2일 여행 일정을 PDF로 내려받기"
   },
   {
    "key": "wrap.h2[2]",
@@ -4170,7 +4170,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Ready to sleep under the stars?",
-   "t": "가격에 포함되는 것"
+   "t": "별 아래에서 하룻밤 어떠십니까?"
   },
   {
    "key": "wrap.p[6]",
@@ -4178,7 +4178,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Message us on WhatsApp and we'll send you the price and the next available dates. Winter dates fill up fast.",
-   "t": "홈페이지는 17개 언어로 되어 있습니다. 예약은 WhatsApp으로 하며, 쓰시는 언어로 보내시면 됩니다."
+   "t": "WhatsApp으로 메시지를 보내주시면 가격과 다음 가능한 날짜를 보내드립니다. 겨울 날짜는 빨리 찹니다."
   },
   {
    "key": "wrap.a[1]",
@@ -4186,7 +4186,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Ask us on WhatsApp →",
-   "t": "WhatsApp으로 문의하기 →"
+   "t": "왓츠앱으로 문의하기 →"
   },
   {
    "key": "ewd-proof.b[0]",
@@ -4194,7 +4194,7 @@
    "section": "ewd-proof",
    "kind": "text",
    "en": "Why travelers trust us:",
-   "t": ""
+   "t": "여행자들이 저희를 신뢰하는 이유:"
   },
   {
    "key": "ewd-proof.a[0]",
@@ -4202,7 +4202,7 @@
    "section": "ewd-proof",
    "kind": "text",
    "en": "read them",
-   "t": ""
+   "t": "읽어보세요"
   },
   {
    "key": "wrap.a[2]",
@@ -4210,7 +4210,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Leave a review on Google",
-   "t": "TripAdvisor에서 15개 모두 보기 →"
+   "t": "구글에 후기 남기기"
   },
   {
    "key": "wrap.div[11]",
@@ -4218,7 +4218,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Find us",
-   "t": ""
+   "t": "찾아오시는 길"
   },
   {
    "key": "eyebrow.h2[11]",
@@ -4226,7 +4226,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Where else to find us",
-   "t": ""
+   "t": "저희를 만날 수 있는 다른 곳"
   },
   {
    "key": "eyebrow.p[30]",
@@ -4234,7 +4234,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Our accounts on the platforms you already use, and the listings you can check before you book.",
-   "t": ""
+   "t": "이미 쓰시는 플랫폼의 저희 계정과, 예약 전에 확인하실 수 있는 등록 정보입니다."
   },
   {
    "key": "wrap.h2[3]",
@@ -4242,7 +4242,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Real trips",
-   "t": "별빛 아래에서 잠들 준비 되셨나요?"
+   "t": "실제 여행"
   },
   {
    "key": "wrap.p[7]",
@@ -4250,7 +4250,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Guests from past trips, in their own photographs.",
-   "t": "WhatsApp +20 127 822 0004로 메시지를 보내 주세요. 날짜와 인원을 알려주시면 정확한 가격과 가능한 날짜를 회신합니다. 투어를 직접 운영하는 팀과 이야기하십니다."
+   "t": "지난 여행의 손님들이 직접 찍은 사진."
   },
   {
    "key": "wrap.h2[4]",
@@ -4258,7 +4258,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Where this trip goes next",
-   "t": "게스트 후기"
+   "t": "이 여행 다음에 갈 곳"
   },
   {
    "key": "wrap.a[3]",
@@ -4266,7 +4266,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The White Desert, the place",
-   "t": ""
+   "t": "화이트 데저트, 그곳"
   },
   {
    "key": "wrap.a[4]",
@@ -4274,7 +4274,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Is the White Desert worth it?",
-   "t": ""
+   "t": "화이트 데저트, 갈 만한가요?"
   },
   {
    "key": "wrap.a[5]",
@@ -4282,7 +4282,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Overnight camping in the White Desert from Cairo",
-   "t": ""
+   "t": "카이로발 화이트 데저트 1박 캠핑"
   },
   {
    "key": "wrap.a[6]",
@@ -4290,7 +4290,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The best time to visit the White Desert",
-   "t": ""
+   "t": "화이트 데저트를 방문하기 좋은 시기"
   },
   {
    "key": "wrap.a[7]",
@@ -4298,7 +4298,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "What to pack for a night in the White Desert",
-   "t": ""
+   "t": "화이트 데저트 1박 준비물"
   },
   {
    "key": "wrap.a[8]",
@@ -4306,7 +4306,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The Black Desert, Egypt",
-   "t": ""
+   "t": "이집트 흑사막"
   },
   {
    "key": "wrap.a[9]",
@@ -4314,7 +4314,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "White Desert tour price",
-   "t": ""
+   "t": "화이트 데저트 투어 가격"
   },
   {
    "key": "wrap.a[10]",
@@ -4322,7 +4322,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Bahariya White Desert tour",
-   "t": ""
+   "t": "바하리야 화이트 데저트 투어"
   },
   {
    "key": "wrap.a[11]",
@@ -4330,7 +4330,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Three-day White Desert safari with Gara Cave",
-   "t": ""
+   "t": "가라 동굴이 포함된 3일 화이트 데저트 사파리"
   },
   {
    "key": "wrap.a[12]",
@@ -4338,7 +4338,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Pickup in Cairo",
-   "t": ""
+   "t": "카이로 픽업"
   },
   {
    "key": "wrap.a[13]",
@@ -4346,7 +4346,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Stargazing in the White Desert",
-   "t": ""
+   "t": "화이트 데저트 별 관측"
   },
   {
    "key": "wrap.a[14]",
@@ -4354,7 +4354,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "White Desert photography tour",
-   "t": ""
+   "t": "화이트 데저트 사진 투어"
   },
   {
    "key": "wrap.a[15]",
@@ -4362,7 +4362,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "White Desert travel guides",
-   "t": ""
+   "t": "화이트 데저트 여행 가이드"
   },
   {
    "key": "wrap.a[16]",
@@ -4370,7 +4370,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Reviews from real trips",
-   "t": ""
+   "t": "실제 여행 후기"
   },
   {
    "key": "wrap.a[17]",
@@ -4378,7 +4378,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "All White Desert questions",
-   "t": ""
+   "t": "화이트 데저트 관련 모든 질문"
   },
   {
    "key": "wrap.a[18]",
@@ -4386,7 +4386,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "New Year in the White Desert",
-   "t": ""
+   "t": "화이트 데저트에서의 새해"
   },
   {
    "key": "wrap.a[19]",
@@ -4394,7 +4394,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Valentine's in the White Desert",
-   "t": ""
+   "t": "화이트 데저트에서의 발렌타인데이"
   },
   {
    "key": "wrap.a[20]",
@@ -4402,7 +4402,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Orthodox Christmas in the White Desert",
-   "t": ""
+   "t": "화이트 데저트에서의 정교회 성탄절"
   },
   {
    "key": "wrap.b[0]",
@@ -4410,7 +4410,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Explore White Desert",
-   "t": "1인당 135달러부터"
+   "t": "Explore White Desert"
   },
   {
    "key": "footnav.a[0]",
@@ -4418,7 +4418,7 @@
    "section": "footnav",
    "kind": "text",
    "en": "Home",
-   "t": "일정"
+   "t": "홈"
   },
   {
    "key": "footnav.a[1]",
@@ -4426,7 +4426,7 @@
    "section": "footnav",
    "kind": "text",
    "en": "Itinerary",
-   "t": "FAQ"
+   "t": "일정"
   },
   {
    "key": "footnav.a[2]",
@@ -4434,7 +4434,7 @@
    "section": "footnav",
    "kind": "text",
    "en": "FAQ",
-   "t": "예약·취소"
+   "t": "자주 묻는 질문"
   },
   {
    "key": "footguides.a[0]",
@@ -4442,7 +4442,7 @@
    "section": "footguides",
    "kind": "text",
    "en": "All guides",
-   "t": "가이드"
+   "t": "모든 가이드"
   },
   {
    "key": "social.a[0]",
@@ -4490,7 +4490,7 @@
    "section": "social",
    "kind": "text",
    "en": "KakaoTalk",
-   "t": "카카오톡"
+   "t": "KakaoTalk"
   },
   {
    "key": "social.a[6]",
@@ -4570,7 +4570,7 @@
    "section": "social",
    "kind": "text",
    "en": "White Desert National Park",
-   "t": ""
+   "t": "화이트 데저트 국립공원"
   },
   {
    "key": "social.a[16]",
@@ -4578,7 +4578,7 @@
    "section": "social",
    "kind": "text",
    "en": "Black and White Desert",
-   "t": ""
+   "t": "흑사막과 백사막"
   },
   {
    "key": "social.small[0]",
@@ -4586,7 +4586,7 @@
    "section": "social",
    "kind": "text",
    "en": "© 2026 Explore White Desert · Cairo, Egypt · Office: open 24 hours, every day · All photos from our own trips",
-   "t": "© 2026 Explore White Desert · 이집트 카이로 · 모든 사진은 저희 투어에서 직접 촬영"
+   "t": "© 2026 Explore White Desert · 카이로, 이집트 · 사무실: 매일 24시간 운영 · 모든 사진은 저희가 직접 다닌 여행의 것입니다"
   },
   {
    "key": "foot-meta.a[0]",
@@ -4610,7 +4610,7 @@
    "section": "foot-meta",
    "kind": "text",
    "en": "We reply on WhatsApp within 10 minutes, 24 hours a day.",
-   "t": "WhatsApp은 10분 이내에 답변합니다(24시간)."
+   "t": "WhatsApp 문의는 하루 24시간, 10분 안에 답변드립니다."
   },
   {
    "key": "foot-meta.a[2]",
@@ -4618,7 +4618,7 @@
    "section": "foot-meta",
    "kind": "text",
    "en": "Privacy",
-   "t": "개인정보"
+   "t": "개인정보 처리방침"
   },
   {
    "key": "foot-meta.a[3]",
@@ -4634,7 +4634,7 @@
    "section": "waCta",
    "kind": "text",
    "en": "★ 5.0 on TripAdvisor · We answer on WhatsApp within 10 minutes, 24 hours a day.",
-   "t": "★ 트립어드바이저 5.0 · WhatsApp으로 10분 안에 답장합니다.24시간 언제든지."
+   "t": "★ 5.0 TripAdvisor · WhatsApp 문의는 하루 24시간, 10분 안에 답변드립니다."
   },
   {
    "key": "waCta.a[0]",
@@ -4650,7 +4650,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "All pages",
-   "t": ""
+   "t": "모든 페이지"
   },
   {
    "key": "sticky.a[0]",
@@ -4658,7 +4658,7 @@
    "section": "sticky",
    "kind": "text",
    "en": "Book on WhatsApp",
-   "t": "문의 보내기"
+   "t": "WhatsApp으로 예약"
   },
   {
    "key": "ewdNavPanel.button[0]",
@@ -4674,7 +4674,7 @@
    "section": "ewd-nav-in",
    "kind": "text",
    "en": "2 Days / One Night Camping",
-   "t": "1박 2일"
+   "t": "2일 / 1박 캠핑"
   },
   {
    "key": "ewd-nav-in.a[1]",
@@ -4706,7 +4706,7 @@
    "section": "ewd-nav-in",
    "kind": "text",
    "en": "Hotels and pickup",
-   "t": "카이로 픽업"
+   "t": "호텔과 픽업"
   },
   {
    "key": "ewd-nav-in.a[5]",
@@ -4882,7 +4882,7 @@
    "section": "wdCookie",
    "kind": "text",
    "en": "We use cookies to see how the site is used.",
-   "t": "사이트 이용 현황을 파악하기 위해 쿠키를 사용합니다. 광고 목적으로 공유하지 않습니다."
+   "t": "저희는 사이트 이용 현황을 보기 위해 쿠키를 사용합니다."
   },
   {
    "key": "wd-btns.button[0]",
