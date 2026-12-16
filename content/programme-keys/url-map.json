@@ -34,7 +34,7 @@
    },
    "fr": {
     "url": "https://explorewhitedesert.com/fr/safari-desert-blanc-2-jours/",
-    "status": "200"
+    "status": "new"
    },
    "it": {
     "url": "https://explorewhitedesert.com/it/safari-deserto-bianco-2-giorni/",
@@ -105,6 +105,10 @@
    "de": {
     "url": "https://explorewhitedesert.com/de/weisse-wueste-safari-3-tage/",
     "status": "new"
+   },
+   "fr": {
+    "url": "https://explorewhitedesert.com/fr/safari-desert-blanc-3-jours/",
+    "status": "new"
    }
   },
   "white-desert-bahariya-adventure-3-days": {
@@ -122,6 +126,10 @@
    },
    "de": {
     "url": "https://explorewhitedesert.com/de/weisse-wueste-bahariya-oase-3-tage/",
+    "status": "new"
+   },
+   "fr": {
+    "url": "https://explorewhitedesert.com/fr/safari-desert-blanc-bahariya-3-jours/",
     "status": "new"
    }
   },
@@ -148,7 +156,7 @@
    },
    "fr": {
     "url": "https://explorewhitedesert.com/fr/safari-desert-blanc-3-jours-grotte-gara/",
-    "status": "200"
+    "status": "new"
    },
    "it": {
     "url": "https://explorewhitedesert.com/it/safari-deserto-bianco-3-giorni-grotta-gara/",
@@ -195,6 +203,10 @@
    "de": {
     "url": "https://explorewhitedesert.com/de/weisse-wueste-safari-4-tage/",
     "status": "new"
+   },
+   "fr": {
+    "url": "https://explorewhitedesert.com/fr/safari-desert-blanc-4-jours/",
+    "status": "new"
    }
   },
   "pyramids-gem-white-desert-4-days": {
@@ -212,6 +224,10 @@
    },
    "de": {
     "url": "https://explorewhitedesert.com/de/pyramiden-gem-weisse-wueste-4-tage/",
+    "status": "new"
+   },
+   "fr": {
+    "url": "https://explorewhitedesert.com/fr/pyramides-gem-desert-blanc-4-jours/",
     "status": "new"
    }
   }
