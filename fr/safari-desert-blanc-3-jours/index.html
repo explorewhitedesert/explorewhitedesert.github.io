@@ -216,7 +216,7 @@ f.addEventListener('submit',function(e){if(window.ewdLogRequest)window.ewdLogReq
 <p class="enq-msg" id="askMsg" aria-live="polite"></p>
 </form>
 </div>
-<script src="/js/enquiry-form.js?v=20261216a" defer></script>
+<script src="/js/enquiry-form.js?v=20261217a" defer></script>
 <div class="sticky"><p class="promise">Nous répondons dans un jour ouvré.</p>
   <a data-placement="sticky-bar" class="btn" href="#askForm" data-enq-scroll>Envoyer une demande</a>
 </div><script>
@@ -274,7 +274,7 @@ window.addEventListener('resize',go);
 if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go);
 window.addEventListener('load',go);setTimeout(go,700);
 })();</script><script>(function(){var f=document.getElementById('waBook');if(!f)return;try{f.addEventListener('focusin',function(){try{if(window.gtag)window.gtag('event','availability_box_used',{page:location.pathname,field:'book_section'});}catch(e){}},{once:true});}catch(e){}
-f.addEventListener('submit',function(e){if(window.ewdLogRequest)window.ewdLogRequest({type:"booking form",date:f.date.value,people:f.people.value,name:(f.name?f.name.value:""),page:location.pathname,lang:document.documentElement.lang});try{if(window.gtag)window.gtag('event','availability_submit',{page:location.pathname,placement:'book_section',has_date:!!f.date.value,has_name:!!(f.name&&f.name.value.trim()),people:f.people.value});}catch(e){}e.preventDefault();var d=f.date.value||'';var p=f.people.value||'2';if(!p||+p<1){p='1';if(f.people)f.people.value=p;}var h=f.hotel?f.hotel.value.trim():'';var t="Hi Explore White Desert! I'd like to book the 3-day White Desert Explorer (3 days / 2 nights).";if(d){t+="\nDate: "+d;}else{t+="\nDate: not set yet";}t+="\nPeople: "+p;if(h)t+="\nPickup: "+h;window.location.href='https://wa.me/201278220004?text='+encodeURIComponent(t)+'&utm_source=website&utm_medium=whatsapp&utm_campaign='+encodeURIComponent(location.pathname.replace(/^\/|\/$/g,'').replace(/\//g,'-')||'home');});})();</script><script src="/js/platforms.js" defer></script><script src="/js/departures.js" defer></script><script src="/js/enquiry-form.js?v=20261216a" defer></script><script>
+f.addEventListener('submit',function(e){if(window.ewdLogRequest)window.ewdLogRequest({type:"booking form",date:f.date.value,people:f.people.value,name:(f.name?f.name.value:""),page:location.pathname,lang:document.documentElement.lang});try{if(window.gtag)window.gtag('event','availability_submit',{page:location.pathname,placement:'book_section',has_date:!!f.date.value,has_name:!!(f.name&&f.name.value.trim()),people:f.people.value});}catch(e){}e.preventDefault();var d=f.date.value||'';var p=f.people.value||'2';if(!p||+p<1){p='1';if(f.people)f.people.value=p;}var h=f.hotel?f.hotel.value.trim():'';var t="Hi Explore White Desert! I'd like to book the 3-day White Desert Explorer (3 days / 2 nights).";if(d){t+="\nDate: "+d;}else{t+="\nDate: not set yet";}t+="\nPeople: "+p;if(h)t+="\nPickup: "+h;window.location.href='https://wa.me/201278220004?text='+encodeURIComponent(t)+'&utm_source=website&utm_medium=whatsapp&utm_campaign='+encodeURIComponent(location.pathname.replace(/^\/|\/$/g,'').replace(/\//g,'-')||'home');});})();</script><script src="/js/platforms.js" defer></script><script src="/js/departures.js" defer></script><script src="/js/enquiry-form.js?v=20261217a" defer></script><script>
 (function(){
  var nav=document.querySelector('.nav');
  if(nav){var f=function(){nav.classList.toggle('scrolled',window.scrollY>40)};window.addEventListener('scroll',f,{passive:true});f();}

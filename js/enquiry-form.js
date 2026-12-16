@@ -84,8 +84,11 @@
         if (first) { try { first.focus(); } catch (err) {} }
         return;
       }
-      /* A filled honeypot or an instant submit is a bot: show the thank-you and post nothing. */
-      if (honey || (Date.now() - T0) < MIN_MS) { done(); return; }
+      /* A filled honeypot is a bot: show the thank-you and post nothing. A fast submit is NOT
+         treated as a bot here any more - autofill plus one click beats any timer, and the guest
+         was being told it went through when nothing had been sent. Success is shown only when a
+         request was actually sent. */
+      if (honey) { done(); return; }
       if (btn) { btn.disabled = true; btn.textContent = T.sending; }
       sayMsg('', '');
       var body = {
