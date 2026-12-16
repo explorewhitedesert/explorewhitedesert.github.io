@@ -1,0 +1,89 @@
+#!/usr/bin/env python3
+"""Extract every translatable string from an English programme page into stable keys.
+
+Usage: python3 scripts/extract_keys.py <page>/index.html <out.json> <page-slug>
+
+Key shape: <section>.<block>[<n>]  e.g. hero.h1[0], day1.li[3], faq.p[5]
+<section> is the nearest enclosing element id, else its class name, else "page".
+Attributes (alt, aria-label) are keyed as <section>.<tag>[<n>].alt.
+"""
+import sys, re, json, html
+
+TEXT_TAGS = ('h1','h2','h3','h4','h5','p','li','span','a','button','summary','td','th','figcaption','strong','em','div','b','small')
+SECTION_RE = re.compile(r'<(section|div|header|footer|nav|article|aside)\b([^>]*)>')
+ID_RE = re.compile(r'\bid="([^"]+)"')
+CLS_RE = re.compile(r'\bclass="([^"]+)"')
+
+def clean(s):
+    s = re.sub(r'<[^>]+>', '', s)
+    s = html.unescape(s)
+    return re.sub(r'\s+', ' ', s).strip()
+
+def main(path, out, slug):
+    src = open(path, encoding='utf-8').read()
+    # sections: record (start_offset, name)
+    marks = []
+    for m in SECTION_RE.finditer(src):
+        attrs = m.group(2)
+        i = ID_RE.search(attrs)
+        name = i.group(1) if i else None
+        if not name:
+            c = CLS_RE.search(attrs)
+            if c:
+                name = c.group(1).split()[0]
+        if name:
+            marks.append((m.end(), name))
+    def section_at(pos):
+        name = 'page'
+        for off, n in marks:
+            if off <= pos:
+                name = n
+            else:
+                break
+        return name
+
+    entries = []
+    counters = {}
+
+    def add(sec, tag, text, attr=None):
+        key = '%s.%s' % (sec, tag)
+        n = counters.get(key, 0)
+        counters[key] = n + 1
+        full = '%s[%d]' % (key, n) + ('.' + attr if attr else '')
+        entries.append({'key': full, 'tag': tag, 'section': sec,
+                        'kind': attr or 'text', 'en': text})
+
+    # title + meta
+    m = re.search(r'<title>(.*?)</title>', src, re.S)
+    if m: add('head', 'title', clean(m.group(1)))
+    for name in ('description', 'og:title', 'og:description', 'twitter:title', 'twitter:description', 'og:image:alt'):
+        m = re.search(r'<meta\s+(?:name|property)="%s"\s+content="([^"]*)"' % re.escape(name), src, re.I)
+        if not m:
+            m = re.search(r'<meta\s+content="([^"]*)"\s+(?:name|property)="%s"' % re.escape(name), src, re.I)
+        if m: add('head', 'meta-' + name.replace(':','-'), clean(m.group(1)))
+
+    # alt and aria-label attributes
+    for m in re.finditer(r'<img\b[^>]*\balt="([^"]*)"[^>]*>', src):
+        t = clean(m.group(1))
+        if t: add(section_at(m.start()), 'img', t, 'alt')
+    for m in re.finditer(r'<(\w+)\b[^>]*\baria-label="([^"]*)"[^>]*>', src):
+        t = clean(m.group(2))
+        if t: add(section_at(m.start()), m.group(1), t, 'aria-label')
+
+    # text-bearing elements with no nested tags
+    for m in re.finditer(r'<(%s)\b([^>]*)>([^<]+)</\1>' % '|'.join(TEXT_TAGS), src):
+        tag, text = m.group(1), clean(m.group(3))
+        if not text or len(text) < 2: continue
+        if re.fullmatch(r'[\s\d\.,/·|&–—-]+', text): continue
+        add(section_at(m.start()), tag, text)
+
+    seen, uniq = set(), []
+    for e in entries:
+        if e['key'] in seen: continue
+        seen.add(e['key']); uniq.append(e)
+    json.dump({'page': slug, 'reference': 'en', 'source': path, 'count': len(uniq), 'keys': uniq},
+              open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print(out, len(uniq), 'keys')
+
+if __name__ == '__main__':
+    main(sys.argv[1], sys.argv[2], sys.argv[3])
