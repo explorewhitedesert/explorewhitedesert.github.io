@@ -1,0 +1,35 @@
+{
+ "note": "Proposed URLs for locale programme pages that do not exist yet. Derived from each locale's own observed slugs in slug-conventions.json. Nothing is created from this file until the copy lane confirms the wording and the locale key file exists.",
+ "pages": {
+  "de": {
+   "white-desert-explorer-3-days": "/de/weisse-wueste-safari-3-tage",
+   "white-desert-bahariya-adventure-3-days": "/de/weisse-wueste-bahariya-oase-3-tage",
+   "white-desert-safari-4-days": "/de/weisse-wueste-safari-4-tage",
+   "pyramids-gem-white-desert-4-days": "/de/pyramiden-gem-weisse-wueste-4-tage"
+  },
+  "it": {
+   "white-desert-explorer-3-days": "/it/safari-deserto-bianco-3-giorni",
+   "white-desert-bahariya-adventure-3-days": "/it/safari-deserto-bianco-bahariya-3-giorni",
+   "white-desert-safari-4-days": "/it/safari-deserto-bianco-4-giorni",
+   "pyramids-gem-white-desert-4-days": "/it/piramidi-gem-deserto-bianco-4-giorni"
+  },
+  "es": {
+   "white-desert-explorer-3-days": "/es/safari-desierto-blanco-3-dias",
+   "white-desert-bahariya-adventure-3-days": "/es/safari-desierto-blanco-bahariya-3-dias",
+   "white-desert-safari-4-days": "/es/safari-desierto-blanco-4-dias",
+   "pyramids-gem-white-desert-4-days": "/es/piramides-gem-desierto-blanco-4-dias"
+  },
+  "fr": {
+   "white-desert-explorer-3-days": "/fr/safari-desert-blanc-3-jours",
+   "white-desert-bahariya-adventure-3-days": "/fr/safari-desert-blanc-bahariya-3-jours",
+   "white-desert-safari-4-days": "/fr/safari-desert-blanc-4-jours",
+   "pyramids-gem-white-desert-4-days": "/fr/pyramides-gem-desert-blanc-4-jours"
+  },
+  "ru": {
+   "white-desert-explorer-3-days": "/ru/safari-belaya-pustynya-3-dnya",
+   "white-desert-bahariya-adventure-3-days": "/ru/safari-belaya-pustynya-bahariya-3-dnya",
+   "white-desert-safari-4-days": "/ru/safari-belaya-pustynya-4-dnya",
+   "pyramids-gem-white-desert-4-days": "/ru/piramidy-gem-belaya-pustynya-4-dnya"
+  }
+ }
+}

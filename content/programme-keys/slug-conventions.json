@@ -1,0 +1,93 @@
+{
+ "note": "observed locale URL for each English programme page; used to keep new pages on the locale native slug pattern",
+ "locales": {
+  "en": {
+   "white-desert-safari-2-days": "/white-desert-safari-2-days",
+   "white-desert-explorer-3-days": "/white-desert-explorer-3-days",
+   "white-desert-bahariya-adventure-3-days": "/white-desert-bahariya-adventure-3-days",
+   "white-desert-safari-3-days-gara-cave": "/white-desert-safari-3-days-gara-cave",
+   "white-desert-safari-4-days": "/white-desert-safari-4-days",
+   "pyramids-gem-white-desert-4-days": "/pyramids-gem-white-desert-4-days"
+  },
+  "ar": {
+   "white-desert-safari-2-days": "/ar/safari-al-sahra-al-bayda-yawman",
+   "white-desert-explorer-3-days": "/ar/safari-al-sahra-al-bayda-thalatha-ayyam",
+   "white-desert-bahariya-adventure-3-days": "/ar/safari-al-sahra-al-bayda-wa-al-bahariya-thalatha-ayyam",
+   "white-desert-safari-3-days-gara-cave": "/ar/safari-al-sahra-al-bayda-thalatha-ayyam-kahf-gara",
+   "white-desert-safari-4-days": "/ar/safari-al-sahra-al-bayda-arbaat-ayyam",
+   "pyramids-gem-white-desert-4-days": "/ar/ahramat-wa-al-mathaf-al-misri-al-kabir-wa-al-sahra-al-bayda-arbaat-ayyam"
+  },
+  "cs": {
+   "white-desert-safari-2-days": "/cs/bila-poust-safari-2-dny"
+  },
+  "da": {
+   "white-desert-safari-2-days": "/da/hvide-orken-safari-2-dage"
+  },
+  "de": {
+   "white-desert-safari-2-days": "/de/weisse-wueste-safari-2-tage",
+   "white-desert-safari-3-days-gara-cave": "/de/weisse-wueste-safari-3-tage-gara-hoehle"
+  },
+  "es": {
+   "white-desert-safari-2-days": "/es/safari-desierto-blanco-2-dias",
+   "white-desert-safari-3-days-gara-cave": "/es/safari-desierto-blanco-3-dias-cueva-gara"
+  },
+  "es-MX": {
+   "white-desert-safari-2-days": "/es/safari-desierto-blanco-2-dias",
+   "white-desert-safari-3-days-gara-cave": "/es/safari-desierto-blanco-3-dias-cueva-gara"
+  },
+  "fr": {
+   "white-desert-safari-2-days": "/fr/safari-desert-blanc-2-jours",
+   "white-desert-safari-3-days-gara-cave": "/fr/safari-desert-blanc-3-jours-grotte-gara"
+  },
+  "it": {
+   "white-desert-safari-2-days": "/it/safari-deserto-bianco-2-giorni",
+   "white-desert-safari-3-days-gara-cave": "/it/safari-deserto-bianco-3-giorni-grotta-gara"
+  },
+  "ja": {
+   "white-desert-safari-2-days": "/ja/hakusabaku-safari-2nichi",
+   "white-desert-safari-3-days-gara-cave": "/ja/hakusabaku-safari-3nichi-gara"
+  },
+  "ko": {
+   "white-desert-safari-2-days": "/ko/hayan-sagmak-safari-2il"
+  },
+  "nl": {
+   "white-desert-safari-2-days": "/nl/witte-woestijn-safari-2-dagen",
+   "white-desert-safari-3-days-gara-cave": "/nl/witte-woestijn-safari-3-dagen-gara-grot"
+  },
+  "pl": {
+   "white-desert-safari-2-days": "/pl/biala-pustynia-safari-2-dni"
+  },
+  "pt": {
+   "white-desert-safari-2-days": "/pt/safari-deserto-branco-2-dias",
+   "white-desert-safari-3-days-gara-cave": "/pt/safari-deserto-branco-3-dias-gruta-gara"
+  },
+  "pt-BR": {
+   "white-desert-safari-2-days": "/pt/safari-deserto-branco-2-dias",
+   "white-desert-safari-3-days-gara-cave": "/pt/safari-deserto-branco-3-dias-gruta-gara"
+  },
+  "ru": {
+   "white-desert-safari-2-days": "/ru/safari-belaya-pustynya-2-dnya",
+   "white-desert-safari-3-days-gara-cave": "/ru/safari-belaya-pustynya-3-dnya-peshchera-gara"
+  },
+  "sv": {
+   "white-desert-safari-2-days": "/sv/vita-oknen-safari-2-dagar"
+  },
+  "tr": {
+   "white-desert-safari-2-days": "/tr/2-gunluk-beyaz-col-safari"
+  },
+  "zh": {
+   "white-desert-safari-2-days": "/zh/baishamo-2tian-safari"
+  },
+  "zh-Hans": {
+   "white-desert-safari-2-days": "/zh/baishamo-2tian-safari"
+  },
+  "x-default": {
+   "white-desert-safari-2-days": "/white-desert-safari-2-days",
+   "white-desert-explorer-3-days": "/white-desert-explorer-3-days",
+   "white-desert-bahariya-adventure-3-days": "/white-desert-bahariya-adventure-3-days",
+   "white-desert-safari-3-days-gara-cave": "/white-desert-safari-3-days-gara-cave",
+   "white-desert-safari-4-days": "/white-desert-safari-4-days",
+   "pyramids-gem-white-desert-4-days": "/pyramids-gem-white-desert-4-days"
+  }
+ }
+}
