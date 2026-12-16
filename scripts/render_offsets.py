@@ -33,12 +33,16 @@ def render(en_path, keyfile, out_path, chrome_from=None, locale=None):
         _, _, a_head, _, a_foot = chrome_regions(open(chrome_from, encoding="utf-8").read())
         # the locale chrome brings its own scripts; keeping them alongside the English ones makes
         # two reveal/sticky-bar implementations fight over the same body
-        a_head = re.sub(r'<script\b[^>]*>.*?</script>', '', a_head, flags=re.S)
-        a_foot = re.sub(r'<script\b[^>]*>.*?</script>', '', a_foot, flags=re.S)
+
         a_src = open(chrome_from, encoding='utf-8').read()
         # the locale footer carries its own markup but not the English page's behaviour scripts,
         # so keep the English scripts or the hero carousel and the reveals never run
         en_scripts = [t for t in re.findall(r'<script\b[^>]*>.*?</script>', src, re.S) if t not in a_foot]
+        # the price bar is injected by a script that sits in the header region we replace with the
+        # locale's chrome, so keep every English script, header region included
+        for t in re.findall(r'<script\b[^>]*>.*?</script>', e_head, re.S):
+            if t not in en_scripts:
+                en_scripts.append(t)
         body_with_scripts = e_body + ''.join(en_scripts)
         src = pre + a_head + body_with_scripts + a_foot
         src = re.sub(r'<html[^>]*>', re.search(r'<html[^>]*>', a_src).group(0), src, count=1)
