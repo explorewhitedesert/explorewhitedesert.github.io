@@ -120,6 +120,36 @@ def main(path, out, slug):
         if text:
             add(section_at(m.start()), 'cta', text, 'label', m.span(1))
 
+    # Text runs that no element owns: a sentence split by an inline element ("We are listed on
+    # TripAdvisor as <a>Explore White Desert</a> in Bahariya Oasis") leaves the runs on either side
+    # of the link with no key at all, because the container holds block content and the mixed pass
+    # skips it. Key each such run on its own so it can be translated; the run is a pure text node,
+    # so splicing a translation into it cannot break the markup.
+    covered = [(e['span'][0], e['span'][1]) for e in entries if e.get('span')]
+    covered.sort()
+    def is_covered(a, b):
+        for x, y in covered:
+            if x <= a and b <= y:
+                return True
+            if x > b:
+                break
+        return False
+    code_spans0 = [m.span() for m in re.finditer(r'<script\b[^>]*>[\s\S]*?</script>|<style\b[^>]*>[\s\S]*?</style>', src)]
+    for m in re.finditer(r'>([^<>]{8,})<', src):
+        a, b = m.span(1)
+        if any(x <= a < y for x, y in code_spans0):
+            continue
+        text = html.unescape(m.group(1)).strip()
+        if not text or not re.search(r'[a-zA-Z]{3}', text):
+            continue
+        if re.fullmatch(r"[\s\d\.,/·|&–—$%()'-]+", text):
+            continue
+        if is_covered(a, b):
+            continue
+        add(section_at(a), 'run', re.sub(r'\s+', ' ', text), 'run', m.span(1))
+        covered.append((a, b))
+        covered.sort()
+
     # a span inside <script> or <style> is code, not copy; splicing a translation into it
     # corrupts the page, so those regions are excluded from the key set entirely
     code_spans = [m.span() for m in re.finditer(r'<script\b[^>]*>[\s\S]*?</script>|<style\b[^>]*>[\s\S]*?</style>', src)]
