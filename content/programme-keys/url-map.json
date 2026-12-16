@@ -38,7 +38,7 @@
    },
    "it": {
     "url": "https://explorewhitedesert.com/it/safari-deserto-bianco-2-giorni/",
-    "status": "200"
+    "status": "new"
    },
    "ja": {
     "url": "https://explorewhitedesert.com/ja/hakusabaku-safari-2nichi/",
@@ -121,6 +121,10 @@
    "es": {
     "url": "https://explorewhitedesert.com/es/safari-desierto-blanco-3-dias/",
     "status": "new"
+   },
+   "it": {
+    "url": "https://explorewhitedesert.com/it/safari-deserto-bianco-3-giorni/",
+    "status": "new"
    }
   },
   "white-desert-bahariya-adventure-3-days": {
@@ -155,6 +159,10 @@
    "es": {
     "url": "https://explorewhitedesert.com/es/safari-desierto-blanco-bahariya-3-dias/",
     "status": "new"
+   },
+   "it": {
+    "url": "https://explorewhitedesert.com/it/safari-deserto-bianco-bahariya-3-giorni/",
+    "status": "new"
    }
   },
   "white-desert-safari-3-days-gara-cave": {
@@ -184,7 +192,7 @@
    },
    "it": {
     "url": "https://explorewhitedesert.com/it/safari-deserto-bianco-3-giorni-grotta-gara/",
-    "status": "200"
+    "status": "new"
    },
    "ja": {
     "url": "https://explorewhitedesert.com/ja/hakusabaku-safari-3nichi-gara/",
@@ -243,6 +251,10 @@
    "es": {
     "url": "https://explorewhitedesert.com/es/safari-desierto-blanco-4-dias/",
     "status": "new"
+   },
+   "it": {
+    "url": "https://explorewhitedesert.com/it/safari-deserto-bianco-4-giorni/",
+    "status": "new"
    }
   },
   "pyramids-gem-white-desert-4-days": {
@@ -276,6 +288,10 @@
    },
    "es": {
     "url": "https://explorewhitedesert.com/es/piramides-gem-desierto-blanco-4-dias/",
+    "status": "new"
+   },
+   "it": {
+    "url": "https://explorewhitedesert.com/it/piramidi-gem-deserto-bianco-4-giorni/",
     "status": "new"
    }
   }
