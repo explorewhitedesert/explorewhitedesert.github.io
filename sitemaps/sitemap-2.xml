@@ -728,6 +728,18 @@
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/taqyimat/"/>
  </url>
 <url>
+  <loc>https://explorewhitedesert.com/es/piramides-gem-desierto-blanco-4-dias/</loc>
+  <lastmod>2026-12-16</lastmod>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/ahramat-wa-al-mathaf-al-misri-al-kabir-wa-al-sahra-al-bayda-arbaat-ayyam/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/pyramids-gem-white-desert-4-days/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/pyramids-gem-white-desert-4-days/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/pyramiden-gem-weisse-wueste-4-tage/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/pyramides-gem-desert-blanc-4-jours/"/>
+  <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.com/nl/piramiden-gem-witte-woestijn-4-dagen/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.com/pt/piramides-gem-deserto-branco-4-dias/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/piramides-gem-desierto-blanco-4-dias/"/>
+ </url>
+<url>
   <loc>https://explorewhitedesert.com/es/planificar-viaje-desierto-blanco/</loc>
   <lastmod>2026-12-16</lastmod>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/planificar-viaje-desierto-blanco/"/>
@@ -752,11 +764,11 @@
 <url>
   <loc>https://explorewhitedesert.com/es/safari-desierto-blanco-2-dias/</loc>
   <lastmod>2026-12-16</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-safari-2-days/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/safari-al-sahra-al-bayda-yawman/"/>
   <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/bila-poust-safari-2-dny/"/>
   <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/hvide-orken-safari-2-dage/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weisse-wueste-safari-2-tage/"/>
-  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-safari-2-days/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/safari-desierto-blanco-2-dias/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/safari-desierto-blanco-2-dias/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/safari-desert-blanc-2-jours/"/>
@@ -777,19 +789,55 @@
 <url>
   <loc>https://explorewhitedesert.com/es/safari-desierto-blanco-3-dias-cueva-gara/</loc>
   <lastmod>2026-12-16</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-safari-3-days-gara-cave/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/safari-al-sahra-al-bayda-thalatha-ayyam-kahf-gara/"/>
   <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weisse-wueste-safari-3-tage-gara-hoehle/"/>
-  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-safari-3-days-gara-cave/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/safari-desierto-blanco-3-dias-cueva-gara/"/>
   <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/safari-desierto-blanco-3-dias-cueva-gara/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/safari-desert-blanc-3-jours-grotte-gara/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/safari-deserto-bianco-3-giorni-grotta-gara/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.com/ja/hakusabaku-safari-3nichi-gara/"/>
-  <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.com/nl/witte-woestijn-safari-3-dagen-gara-grot/"/>
   <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.com/pt/safari-deserto-branco-3-dias-gruta-gara/"/>
   <xhtml:link rel="alternate" hreflang="pt-BR" href="https://explorewhitedesert.com/pt/safari-deserto-branco-3-dias-gruta-gara/"/>
   <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.com/ru/safari-belaya-pustynya-3-dnya-peshchera-gara/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/white-desert-safari-3-days-gara-cave/"/>
+  <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.com/nl/witte-woestijn-safari-3-dagen-gara-grot/"/>
+ </url>
+<url>
+  <loc>https://explorewhitedesert.com/es/safari-desierto-blanco-3-dias/</loc>
+  <lastmod>2026-12-16</lastmod>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/safari-al-sahra-al-bayda-thalatha-ayyam/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-explorer-3-days/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/white-desert-explorer-3-days/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weisse-wueste-safari-3-tage/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/safari-desert-blanc-3-jours/"/>
+  <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.com/nl/witte-woestijn-safari-3-dagen/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.com/pt/safari-deserto-branco-3-dias/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/safari-desierto-blanco-3-dias/"/>
+ </url>
+<url>
+  <loc>https://explorewhitedesert.com/es/safari-desierto-blanco-4-dias/</loc>
+  <lastmod>2026-12-16</lastmod>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/safari-al-sahra-al-bayda-arbaat-ayyam/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-safari-4-days/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/white-desert-safari-4-days/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weisse-wueste-safari-4-tage/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/safari-desert-blanc-4-jours/"/>
+  <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.com/nl/witte-woestijn-safari-4-dagen/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.com/pt/safari-deserto-branco-4-dias/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/safari-desierto-blanco-4-dias/"/>
+ </url>
+<url>
+  <loc>https://explorewhitedesert.com/es/safari-desierto-blanco-bahariya-3-dias/</loc>
+  <lastmod>2026-12-16</lastmod>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/safari-al-sahra-al-bayda-wa-al-bahariya-thalatha-ayyam/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-bahariya-adventure-3-days/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/white-desert-bahariya-adventure-3-days/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weisse-wueste-bahariya-oase-3-tage/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/safari-desert-blanc-bahariya-3-jours/"/>
+  <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.com/nl/witte-woestijn-bahariya-3-dagen/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.com/pt/safari-deserto-branco-bahariya-3-dias/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/safari-desierto-blanco-bahariya-3-dias/"/>
  </url>
 <url>
   <loc>https://explorewhitedesert.com/es/sobre-nosotros/</loc>
@@ -1790,6 +1838,7 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/pyramids-gem-white-desert-4-days/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/pyramides-gem-desert-blanc-4-jours/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.com/nl/piramiden-gem-witte-woestijn-4-dagen/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.com/pt/piramides-gem-deserto-branco-4-dias/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/pyramids-gem-white-desert-4-days/"/>
  </url>
 <url>
@@ -1842,6 +1891,7 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-explorer-3-days/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/safari-desert-blanc-3-jours/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.com/nl/witte-woestijn-safari-3-dagen/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.com/pt/safari-deserto-branco-3-dias/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/white-desert-explorer-3-days/"/>
  </url>
 <url>
@@ -1852,6 +1902,7 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-safari-4-days/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/safari-desert-blanc-4-jours/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.com/nl/witte-woestijn-safari-4-dagen/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.com/pt/safari-deserto-branco-4-dias/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/white-desert-safari-4-days/"/>
  </url>
 <url>
@@ -1862,6 +1913,7 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-bahariya-adventure-3-days/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/safari-desert-blanc-bahariya-3-jours/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.com/nl/witte-woestijn-bahariya-3-dagen/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.com/pt/safari-deserto-branco-bahariya-3-dias/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/white-desert-bahariya-adventure-3-days/"/>
  </url>
 <url>
@@ -2960,73 +3012,5 @@
   <xhtml:link rel="alternate" hreflang="pt-BR" href="https://explorewhitedesert.com/pt/guides/vale-a-pena-deserto-branco-egito/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.com/nl/guides/is-de-witte-woestijn-de-moeite-waard/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/guides/is-white-desert-worth-it/"/>
- </url>
-<url>
-  <loc>https://explorewhitedesert.com/it/guides/deserto-nero-egitto/</loc>
-  <lastmod>2026-12-16</lastmod>
-  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/black-desert-egypt/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/schwarze-wueste-aegypten/"/>
-  <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/desierto-negro-egipto/"/>
-  <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/desierto-negro-egipto/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/desert-noir-egypte/"/>
-  <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/guides/deserto-nero-egitto/"/>
-  <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.com/ko/geomun-samak/"/>
-  <xhtml:link rel="alternate" hreflang="zh" href="https://explorewhitedesert.com/zh/hei-shamo/"/>
-  <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://explorewhitedesert.com/zh/hei-shamo/"/>
-  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/guides/black-desert-egypt/"/>
- </url>
-<url>
-  <loc>https://explorewhitedesert.com/it/guides/egyptian-museum-grand-egyptian-museum-white-desert/</loc>
-  <lastmod>2026-12-16</lastmod>
-  <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/guides/egyptian-museum-grand-egyptian-museum-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/egyptian-museum-grand-egyptian-museum-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/egyptian-museum-grand-egyptian-museum-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/egyptian-museum-grand-egyptian-museum-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/egyptian-museum-grand-egyptian-museum-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/egyptian-museum-grand-egyptian-museum-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.com/ja/guides/ejiputo-hakubutsukan-hakusabaku/"/>
-  <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.com/ko/guides/ijibteu-bangmulgwan-hayan-sagmak/"/>
-  <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.com/pt/guides/egyptian-museum-grand-egyptian-museum-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="pt-BR" href="https://explorewhitedesert.com/pt/guides/egyptian-museum-grand-egyptian-museum-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.com/ru/guides/egyptian-museum-grand-egyptian-museum-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/guides/egyptian-museum-grand-egyptian-museum-white-desert/"/>
- </url>
-<url>
-  <loc>https://explorewhitedesert.com/it/guides/escursione-giornata-o-notte-deserto-bianco/</loc>
-  <lastmod>2026-12-16</lastmod>
-  <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/guides/escursione-giornata-o-notte-deserto-bianco/"/>
-  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/white-desert-day-trip-vs-overnight/"/>
-  <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/guides/rihlat-yawm-aw-mabit-al-sahra-al-bayda/"/>
-  <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/guides/jednodenni-vylet-nebo-s-noclehem-bila-poust/"/>
-  <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/guides/dagstur-eller-overnatning-den-hvide-oerknen/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/tagesausflug-oder-uebernachtung-weisse-wueste/"/>
-  <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/excursion-de-un-dia-o-noche-desierto-blanco/"/>
-  <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/excursion-de-un-dia-o-noche-desierto-blanco/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/excursion-journee-ou-nuit-desert-blanc/"/>
-  <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.com/ja/guides/hakusabaku-higaeri-vs-1paku/"/>
-  <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.com/ko/guides/hayan-sagmak-dangil-vs-1bag/"/>
-  <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.com/nl/guides/dagtocht-of-overnachting-witte-woestijn/"/>
-  <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.com/pl/guides/wycieczka-jednodniowa-czy-z-noclegiem-biala-pustynia/"/>
-  <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.com/pt/guides/excursao-de-um-dia-ou-noite-deserto-branco/"/>
-  <xhtml:link rel="alternate" hreflang="pt-BR" href="https://explorewhitedesert.com/pt/guides/excursao-de-um-dia-ou-noite-deserto-branco/"/>
-  <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.com/ru/guides/den-ili-noch-belaya-pustynya/"/>
-  <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.com/sv/guides/dagstur-eller-overnattning-vita-oknen/"/>
-  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/guides/white-desert-day-trip-vs-overnight/"/>
- </url>
-<url>
-  <loc>https://explorewhitedesert.com/it/guides/farafra-vs-bahariya-oasi/</loc>
-  <lastmod>2026-12-16</lastmod>
-  <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/guides/farafra-vs-bahariya-oasi/"/>
-  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/farafra-vs-bahariya-oasis/"/>
-  <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/muqarana-al-farafra-wa-al-bahariya/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/farafra-vs-bahariya-oase/"/>
-  <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/farafra-vs-bahariya-oasis/"/>
-  <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/farafra-vs-bahariya-oasis/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/farafra-vs-bahariya-oasis/"/>
-  <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.com/ko/guides/parapeura-wa-bahariya/"/>
-  <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.com/pt/guides/farafra-vs-bahariya-oasis/"/>
-  <xhtml:link rel="alternate" hreflang="pt-BR" href="https://explorewhitedesert.com/pt/guides/farafra-vs-bahariya-oasis/"/>
-  <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.com/ru/guides/farafra-vs-bahariya-oazisy/"/>
-  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/guides/farafra-vs-bahariya-oasis/"/>
  </url>
 </urlset>
