@@ -1,0 +1,2817 @@
+{
+ "page": "white-desert-bahariya-adventure-3-days",
+ "reference": "en",
+ "locale": "ar",
+ "source": "ar/safari-al-sahra-al-bayda-wa-al-bahariya-thalatha-ayyam/index.html",
+ "count": 351,
+ "keys": [
+  {
+   "key": "head.title[0]",
+   "tag": "title",
+   "section": "head",
+   "kind": "text",
+   "en": "Bahariya Oasis and White Desert: 3 days, 2 nights",
+   "t": "الصحراء البيضاء وواحة البحرية: 3 أيام وليلتان من القاهرة"
+  },
+  {
+   "key": "head.meta-description[0]",
+   "tag": "meta-description",
+   "section": "head",
+   "kind": "text",
+   "en": "Three days from Cairo: two nights camping in the White Desert, then a Bahariya Oasis day on the way back - the palm grove and the salt lake.",
+   "t": "ثلاثة أيام من القاهرة: ليلتان تخييم في الصحراء البيضاء، ثم يوم في واحة البحرية في طريق العودة - بستان النخيل والبحيرة المالحة."
+  },
+  {
+   "key": "head.meta-og-title[0]",
+   "tag": "meta-og-title",
+   "section": "head",
+   "kind": "text",
+   "en": "White Desert and Bahariya Oasis: 3 Days, 2 Nights from Cairo",
+   "t": "الصحراء البيضاء وواحة البحرية: ثلاثة أيام وليلتين من القاهرة"
+  },
+  {
+   "key": "head.meta-og-description[0]",
+   "tag": "meta-og-description",
+   "section": "head",
+   "kind": "text",
+   "en": "Three days from Cairo: two nights camping in the White Desert, then a Bahariya Oasis day on the way back - the palm grove and the salt lake.",
+   "t": "ثلاثة أيام من القاهرة: ليلتان تخييم في الصحراء البيضاء، ثم يوم في واحة البحرية في طريق العودة - بستان النخيل والبحيرة المالحة."
+  },
+  {
+   "key": "head.meta-twitter-title[0]",
+   "tag": "meta-twitter-title",
+   "section": "head",
+   "kind": "text",
+   "en": "White Desert and Bahariya Oasis: 3 Days, 2 Nights from Cairo",
+   "t": "الصحراء البيضاء وواحة البحرية: ثلاثة أيام وليلتين من القاهرة"
+  },
+  {
+   "key": "head.meta-twitter-description[0]",
+   "tag": "meta-twitter-description",
+   "section": "head",
+   "kind": "text",
+   "en": "Three days from Cairo: two nights camping in the White Desert, then a Bahariya Oasis day on the way back - the palm grove, the old oasis, the salt lake and English Mountain.",
+   "t": "ثلاثة أيام من القاهرة: ليلتان تخييم في الصحراء البيضاء، ثم يوم في واحة البحرية في طريق العودة - بستان النخيل والبحيرة المالحة."
+  },
+  {
+   "key": "es.img[0].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "The black volcanic cone of the Black Desert under a deep blue sky",
+   "t": ""
+  },
+  {
+   "key": "es.img[1].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "Two palms standing in the oasis at Bahariya",
+   "t": ""
+  },
+  {
+   "key": "es.img[2].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "Guests at the cold spring at El Heiz",
+   "t": ""
+  },
+  {
+   "key": "es.img[3].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "Guests walking the black volcanic hills",
+   "t": ""
+  },
+  {
+   "key": "subhero.section[0].aria-label",
+   "tag": "section",
+   "section": "subhero",
+   "kind": "aria-label",
+   "en": "Bahariya and the White Desert in pictures",
+   "t": ""
+  },
+  {
+   "key": "es.button[0].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Previous image",
+   "t": ""
+  },
+  {
+   "key": "es.button[1].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Next image",
+   "t": ""
+  },
+  {
+   "key": "es.button[2].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 1",
+   "t": ""
+  },
+  {
+   "key": "es.button[3].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 2",
+   "t": ""
+  },
+  {
+   "key": "es.button[4].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 3",
+   "t": ""
+  },
+  {
+   "key": "es.button[5].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 4",
+   "t": ""
+  },
+  {
+   "key": "wrap.aside[0].aria-label",
+   "tag": "aside",
+   "section": "wrap",
+   "kind": "aria-label",
+   "en": "Book this trip",
+   "t": "Book this trip"
+  },
+  {
+   "key": "eyebrow.a[0].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Instagram",
+   "t": ""
+  },
+  {
+   "key": "eyebrow.a[1].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Facebook",
+   "t": ""
+  },
+  {
+   "key": "eyebrow.a[2].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Google Business Profile",
+   "t": ""
+  },
+  {
+   "key": "eyebrow.a[3].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Pinterest",
+   "t": ""
+  },
+  {
+   "key": "eyebrow.a[4].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "TripAdvisor",
+   "t": ""
+  },
+  {
+   "key": "eyebrow.a[5].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "YouTube",
+   "t": ""
+  },
+  {
+   "key": "waCta.div[0].aria-label",
+   "tag": "div",
+   "section": "waCta",
+   "kind": "aria-label",
+   "en": "Cookies",
+   "t": "Cookies"
+  },
+  {
+   "key": "ewd-nav.div[0].aria-label",
+   "tag": "div",
+   "section": "ewd-nav",
+   "kind": "aria-label",
+   "en": "Menu",
+   "t": "Menu"
+  },
+  {
+   "key": "ewd-top.span[0]",
+   "tag": "span",
+   "section": "ewd-top",
+   "kind": "text",
+   "en": "★ 5.0 on TripAdvisor (15)",
+   "t": "★ 5.0 على TripAdvisor (15)"
+  },
+  {
+   "key": "ewd-top.a[0]",
+   "tag": "a",
+   "section": "ewd-top",
+   "kind": "text",
+   "en": "WhatsApp",
+   "t": "واتساب"
+  },
+  {
+   "key": "nav-in.button[0]",
+   "tag": "button",
+   "section": "nav-in",
+   "kind": "text",
+   "en": "Menu",
+   "t": "القائمة"
+  },
+  {
+   "key": "nav-in.span[0]",
+   "tag": "span",
+   "section": "nav-in",
+   "kind": "text",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "nav-links.a[0]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "Tours",
+   "t": "الرحلات"
+  },
+  {
+   "key": "nav-links.a[1]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "The journey",
+   "t": "الرحلة"
+  },
+  {
+   "key": "nav-links.a[2]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "The night",
+   "t": "الليلة"
+  },
+  {
+   "key": "nav-links.a[3]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "Program",
+   "t": "البرنامج"
+  },
+  {
+   "key": "nav-links.a[4]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "Photos",
+   "t": "الصور"
+  },
+  {
+   "key": "nav-links.a[5]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "Blog",
+   "t": "المدونة"
+  },
+  {
+   "key": "nav-links.a[6]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "FAQ",
+   "t": "الأسئلة"
+  },
+  {
+   "key": "nav-right.a[0]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "EN",
+   "t": "EN"
+  },
+  {
+   "key": "nav-right.a[1]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "DE",
+   "t": "DE"
+  },
+  {
+   "key": "nav-right.a[2]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "FR",
+   "t": "FR"
+  },
+  {
+   "key": "nav-right.a[3]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "ES",
+   "t": "ES"
+  },
+  {
+   "key": "nav-right.a[4]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "IT",
+   "t": "IT"
+  },
+  {
+   "key": "nav-right.a[5]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "PT",
+   "t": "PT"
+  },
+  {
+   "key": "nav-right.a[6]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "NL",
+   "t": "NL"
+  },
+  {
+   "key": "nav-right.a[7]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "AR",
+   "t": "AR"
+  },
+  {
+   "key": "nav-right.a[8]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "RU",
+   "t": "RU"
+  },
+  {
+   "key": "nav-right.a[9]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "PL",
+   "t": "PL"
+  },
+  {
+   "key": "nav-right.a[10]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "SV",
+   "t": "SV"
+  },
+  {
+   "key": "nav-right.a[11]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "DA",
+   "t": "DA"
+  },
+  {
+   "key": "nav-right.a[12]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "CS",
+   "t": "CS"
+  },
+  {
+   "key": "nav-right.a[13]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "JA",
+   "t": "JA"
+  },
+  {
+   "key": "nav-right.a[14]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "KO",
+   "t": "KO"
+  },
+  {
+   "key": "nav-right.a[15]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "ZH",
+   "t": "ZH"
+  },
+  {
+   "key": "nav-right.a[16]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "TR",
+   "t": "TR"
+  },
+  {
+   "key": "es.span[0]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The Black Desert",
+   "t": ""
+  },
+  {
+   "key": "es.span[1]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The black volcano",
+   "t": ""
+  },
+  {
+   "key": "es.span[2]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "Bahariya",
+   "t": ""
+  },
+  {
+   "key": "es.span[3]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The palms in the oasis",
+   "t": ""
+  },
+  {
+   "key": "es.span[4]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "El Heiz",
+   "t": ""
+  },
+  {
+   "key": "es.span[5]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The cold spring",
+   "t": ""
+  },
+  {
+   "key": "es.span[6]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The Black Desert",
+   "t": ""
+  },
+  {
+   "key": "es.span[7]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "On the black hills",
+   "t": ""
+  },
+  {
+   "key": "wrap.a[0]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "5.0 on TripAdvisor (15 reviews)",
+   "t": "سياسة الحجز والإلغاء"
+  },
+  {
+   "key": "wrap.div[0]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Overview",
+   "t": "نظرة عامة"
+  },
+  {
+   "key": "eyebrow.h2[0]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The trip at a glance.",
+   "t": "الرحلة في لمحة."
+  },
+  {
+   "key": "fact.b[0]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Duration",
+   "t": "المدة"
+  },
+  {
+   "key": "fact.span[0]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "3 days / 2 nights",
+   "t": "3 أيام / ليلتان"
+  },
+  {
+   "key": "fact.b[1]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Start & end",
+   "t": "البداية والنهاية"
+  },
+  {
+   "key": "fact.span[1]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "anywhere in Cairo you choose",
+   "t": "من أي مكان تختاره في القاهرة"
+  },
+  {
+   "key": "fact.b[2]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Distance",
+   "t": "المسافة"
+  },
+  {
+   "key": "fact.span[2]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "About 500 km to the White Desert, 370 km of it to Bahariya Oasis",
+   "t": "نحو 570 كم إلى الصحراء البيضاء، منها 370 كم إلى واحة البحرية"
+  },
+  {
+   "key": "fact.b[3]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Group size",
+   "t": "حجم المجموعة"
+  },
+  {
+   "key": "fact.span[3]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "Private, 1 to 10",
+   "t": "خاصة، من شخص إلى 10"
+  },
+  {
+   "key": "fact.b[4]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Season",
+   "t": "الموسم"
+  },
+  {
+   "key": "fact.span[4]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "October to May (summer on request)",
+   "t": "من أكتوبر إلى مايو (الصيف عند الطلب)"
+  },
+  {
+   "key": "fact.b[5]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Languages",
+   "t": "اللغات"
+  },
+  {
+   "key": "fact.span[5]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "Arabic & English",
+   "t": "العربية والإنجليزية"
+  },
+  {
+   "key": "fact.b[6]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Booking",
+   "t": "الحجز"
+  },
+  {
+   "key": "fact.span[6]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "WhatsApp +20 127 822 0004",
+   "t": "واتساب +20 127 822 0004"
+  },
+  {
+   "key": "wrap.b[0]",
+   "tag": "b",
+   "section": "wrap",
+   "kind": "text",
+   "en": "You pay after the trip.",
+   "t": "تدفع بعد الرحلة."
+  },
+  {
+   "key": "wrap.a[1]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "booking and cancellation policy",
+   "t": "5.0 على TripAdvisor (15 تقييمًا)"
+  },
+  {
+   "key": "ewd-ask.span[0]",
+   "tag": "span",
+   "section": "ewd-ask",
+   "kind": "text",
+   "en": "Questions? Ask us anything on WhatsApp",
+   "t": "أسئلة؟ اسألنا أي شيء على واتساب"
+  },
+  {
+   "key": "ewd-ask.a[0]",
+   "tag": "a",
+   "section": "ewd-ask",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "اسألنا على واتساب →"
+  },
+  {
+   "key": "ewd-ask.span[1]",
+   "tag": "span",
+   "section": "ewd-ask",
+   "kind": "text",
+   "en": "+20 127 822 0004",
+   "t": "+20 127 822 0004"
+  },
+  {
+   "key": "wrap.div[1]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Highlights",
+   "t": "أبرز ما في الرحلة"
+  },
+  {
+   "key": "eyebrow.h2[1]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The moments you will talk about.",
+   "t": "اللحظات التي ستتحدث عنها."
+  },
+  {
+   "key": "eyebrow.li[0]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Two nights camping in the White Desert",
+   "t": "ليلتان تخييم في الصحراء البيضاء"
+  },
+  {
+   "key": "eyebrow.li[1]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The Black Desert's volcanic hills and Crystal Mountain",
+   "t": "تلال الصحراء السوداء البركانية وجبل الكريستال"
+  },
+  {
+   "key": "eyebrow.li[2]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The golden cliffs of Agabat Valley",
+   "t": "الجدران الذهبية لوادي عجبات"
+  },
+  {
+   "key": "eyebrow.li[3]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Sunset, Bedouin dinner and the campfire in the desert",
+   "t": "الغروب، وعشاء بدوي، والنار في الصحراء"
+  },
+  {
+   "key": "eyebrow.li[4]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "A full day of the White Desert on day 2, with lunch in the desert",
+   "t": "يوم كامل في الصحراء البيضاء في اليوم الثاني، مع غداء في الصحراء"
+  },
+  {
+   "key": "eyebrow.li[5]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Bahariya Oasis on day 3: the palm grove, the old oasis, the salt lake and English Mountain",
+   "t": "واحة البحرية في اليوم الثالث: بستان النخيل، الواحة القديمة، البحيرة المالحة وجبل إنجليزي"
+  },
+  {
+   "key": "eyebrow.li[6]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Free time in Bahariya before the drive back to Cairo",
+   "t": "وقت حر في البحرية قبل الطريق إلى القاهرة"
+  },
+  {
+   "key": "daynum.h3[0]",
+   "tag": "h3",
+   "section": "daynum",
+   "kind": "text",
+   "en": "Day 1: Cairo → Bahariya Oasis → the White Desert",
+   "t": "اليوم الأول: القاهرة → واحة البحرية → الصحراء البيضاء"
+  },
+  {
+   "key": "tl-stop.div[0]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Morning",
+   "t": "صباحًا"
+  },
+  {
+   "key": "when.p[0]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Early departure from Cairo and the drive south to Bahariya Oasis, then transfer to the 4x4 desert vehicles.",
+   "t": "انطلاق مبكر من القاهرة والطريق جنوبًا إلى واحة البحرية، ثم الانتقال إلى سيارات الدفع الرباعي."
+  },
+  {
+   "key": "tl-stop.div[1]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Midday",
+   "t": "الظهيرة"
+  },
+  {
+   "key": "when.p[1]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "The Black Desert and its volcanic hills, then Crystal Mountain and its natural crystal formations.",
+   "t": "الصحراء السوداء وتلالها البركانية، ثم جبل الكريستال وتشكيلاته البلورية الطبيعية."
+  },
+  {
+   "key": "tl-stop.div[2]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Afternoon",
+   "t": "بعد الظهر"
+  },
+  {
+   "key": "when.p[2]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Agabat Valley, then on into the White Desert National Park and its natural formations.",
+   "t": "وادي عجبات، ثم الدخول إلى متنزه الصحراء البيضاء الوطني وتشكيلاته الطبيعية."
+  },
+  {
+   "key": "tl-stop.div[3]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Evening",
+   "t": "المساء"
+  },
+  {
+   "key": "when.p[3]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Sunset, a traditional Bedouin dinner and the first night camping under the stars.",
+   "t": "الغروب، وعشاء بدوي تقليدي، وأول ليلة تخييم تحت النجوم."
+  },
+  {
+   "key": "daynum.h3[1]",
+   "tag": "h3",
+   "section": "daynum",
+   "kind": "text",
+   "en": "Day 2: White Desert exploration",
+   "t": "اليوم الثاني: استكشاف الصحراء البيضاء"
+  },
+  {
+   "key": "tl-stop.div[4]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Morning",
+   "t": "صباحًا"
+  },
+  {
+   "key": "when.p[4]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Breakfast at the campsite, then the beautiful areas of the White Desert and its unique rock formations.",
+   "t": "الفطور في المخيم، ثم أجمل مناطق الصحراء البيضاء وتشكيلاتها الصخرية الفريدة."
+  },
+  {
+   "key": "tl-stop.div[5]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Midday",
+   "t": "الظهيرة"
+  },
+  {
+   "key": "when.p[5]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Photography stops and time to walk in the desert, with lunch in the desert.",
+   "t": "وقفات تصوير ووقت للمشي في الصحراء، مع غداء في الصحراء."
+  },
+  {
+   "key": "tl-stop.div[6]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Evening",
+   "t": "المساء"
+  },
+  {
+   "key": "when.p[6]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Sunset and a traditional Bedouin dinner, then the second night camping in the White Desert.",
+   "t": "الغروب وعشاء بدوي تقليدي، ثم الليلة الثانية في الصحراء البيضاء."
+  },
+  {
+   "key": "daynum.h3[2]",
+   "tag": "h3",
+   "section": "daynum",
+   "kind": "text",
+   "en": "Day 3: White Desert → Bahariya Oasis → Cairo",
+   "t": "اليوم الثالث: الصحراء البيضاء → واحة البحرية → القاهرة"
+  },
+  {
+   "key": "tl-stop.div[7]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Early morning",
+   "t": "الصباح الباكر"
+  },
+  {
+   "key": "when.p[7]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Sunrise and breakfast at camp, then the return to Bahariya Oasis.",
+   "t": "الشروق والفطور في المخيم، ثم العودة إلى واحة البحرية."
+  },
+  {
+   "key": "tl-stop.div[8]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Morning",
+   "t": "صباحًا"
+  },
+  {
+   "key": "when.p[8]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "The Palm Grove and the Old Oasis, then the Salt Lake and English Mountain.",
+   "t": "بستان النخيل والواحة القديمة، ثم البحيرة المالحة وجبل إنجليزي."
+  },
+  {
+   "key": "tl-stop.div[9]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Midday",
+   "t": "الظهيرة"
+  },
+  {
+   "key": "when.p[9]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Free time in Bahariya Oasis, then the transfer back to Cairo and drop-off at the same place in Cairo.",
+   "t": "وقت حر في واحة البحرية، ثم الانتقال إلى القاهرة والوصول إلى المكان نفسه في القاهرة."
+  },
+  {
+   "key": "photos.a[0]",
+   "tag": "a",
+   "section": "photos",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "اسألنا على واتساب →"
+  },
+  {
+   "key": "ewd-top-price.span[0]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "from $135",
+   "t": ""
+  },
+  {
+   "key": "ewd-top-price.span[1]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "per person, and you pay after the trip",
+   "t": ""
+  },
+  {
+   "key": "ewd-top-price.p[0]",
+   "tag": "p",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Or send the form below and we reply within 10 minutes.",
+   "t": ""
+  },
+  {
+   "key": "ewd-top-price.h2[0]",
+   "tag": "h2",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Tell us your date",
+   "t": ""
+  },
+  {
+   "key": "ewd-top-price.span[2]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Your name",
+   "t": ""
+  },
+  {
+   "key": "ewd-top-price.span[3]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Your date",
+   "t": ""
+  },
+  {
+   "key": "ewd-top-price.span[4]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "People",
+   "t": ""
+  },
+  {
+   "key": "ewd-top-price.span[5]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "WhatsApp number",
+   "t": ""
+  },
+  {
+   "key": "ewd-top-price.span[6]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Email (optional)",
+   "t": ""
+  },
+  {
+   "key": "ewd-top-price.span[7]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Pickup area in Cairo",
+   "t": ""
+  },
+  {
+   "key": "ewd-top-price.span[8]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Anything we should know (optional)",
+   "t": ""
+  },
+  {
+   "key": "enq-actions.button[0]",
+   "tag": "button",
+   "section": "enq-actions",
+   "kind": "text",
+   "en": "Send enquiry",
+   "t": "أرسل الطلب"
+  },
+  {
+   "key": "wrap.p[0]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The white marker is the White Desert, about 500 km southwest of Cairo - we drive you there and back.",
+   "t": "العلامة البيضاء هي الصحراء البيضاء، على نحو 570 كم جنوب غرب القاهرة - نوصلّك إليها ونعيدك."
+  },
+  {
+   "key": "bookcard.h3[0]",
+   "tag": "h3",
+   "section": "bookcard",
+   "kind": "text",
+   "en": "3-Day White Desert & Bahariya Adventure",
+   "t": "الصحراء البيضاء وواحة البحرية: ثلاثة أيام"
+  },
+  {
+   "key": "bookcard.div[0]",
+   "tag": "div",
+   "section": "bookcard",
+   "kind": "text",
+   "en": "from anywhere in Cairo - your hotel, the airport, or any address you choose and back",
+   "t": "من أي مكان في القاهرة - فندقك أو المطار أو أي عنوان تختاره، والعودة"
+  },
+  {
+   "key": "sub.li[0]",
+   "tag": "li",
+   "section": "sub",
+   "kind": "text",
+   "en": "Two nights camping in the White Desert",
+   "t": "ليلتان تخييم في الصحراء البيضاء"
+  },
+  {
+   "key": "sub.li[1]",
+   "tag": "li",
+   "section": "sub",
+   "kind": "text",
+   "en": "Bahariya Oasis sights on day 3",
+   "t": "معالم واحة البحرية في اليوم الثالث"
+  },
+  {
+   "key": "sub.li[2]",
+   "tag": "li",
+   "section": "sub",
+   "kind": "text",
+   "en": "Private trip, 1 to 10 people",
+   "t": "رحلة خاصة، من شخص إلى 10 أشخاص"
+  },
+  {
+   "key": "flash.b[0]",
+   "tag": "b",
+   "section": "flash",
+   "kind": "text",
+   "en": "Paid after the trip.",
+   "t": "تُدفع بعد الرحلة."
+  },
+  {
+   "key": "flash.a[0]",
+   "tag": "a",
+   "section": "flash",
+   "kind": "text",
+   "en": "whitedesert813@gmail.com",
+   "t": "whitedesert813@gmail.com"
+  },
+  {
+   "key": "flash.div[0]",
+   "tag": "div",
+   "section": "flash",
+   "kind": "text",
+   "en": "Bedouin-run",
+   "t": "أسرة بدوية"
+  },
+  {
+   "key": "wrap.div[2]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "What’s included",
+   "t": "ما يشمله السعر"
+  },
+  {
+   "key": "eyebrow.h2[2]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Everything on this trip, in the price.",
+   "t": "كل شيء في هذه الرحلة، داخل السعر."
+  },
+  {
+   "key": "eyebrow.li[7]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Round-trip transportation from Cairo to Bahariya Oasis",
+   "t": "الانتقال ذهابًا وإيابًا من القاهرة إلى واحة البحرية"
+  },
+  {
+   "key": "eyebrow.li[8]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "4x4 jeep safari throughout the desert",
+   "t": "سفاري بسيارة دفع رباعي في الصحراء"
+  },
+  {
+   "key": "eyebrow.li[9]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Professional English-speaking desert guide",
+   "t": "مرشد صحراوي يتحدث الإنجليزية"
+  },
+  {
+   "key": "eyebrow.li[10]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Two nights camping in the White Desert",
+   "t": "ليلتان تخييم في الصحراء البيضاء"
+  },
+  {
+   "key": "eyebrow.li[11]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Camping equipment: tents, plus a mattress, a sleeping bag and a blanket for each guest",
+   "t": "معدات التخييم: خيام، ولكل ضيف مرتبة وحقيبة نوم وبطانية"
+  },
+  {
+   "key": "eyebrow.li[12]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Meals during the tour: 2 breakfasts, 3 lunches and 2 dinners",
+   "t": "الوجبات في الرحلة: فطوران، ثلاثة غداءات وعشاءان"
+  },
+  {
+   "key": "eyebrow.li[13]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Bottled drinking water during the safari",
+   "t": "مياه شرب معبأة في السفاري"
+  },
+  {
+   "key": "eyebrow.li[14]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Bedouin tea and traditional hospitality",
+   "t": "شاي بدوي وكرم ضيافة تقليدي"
+  },
+  {
+   "key": "eyebrow.li[15]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Visits to the Black Desert, Crystal Mountain and Agabat Valley",
+   "t": "زيارات الصحراء السوداء وجبل الكريستال ووادي عجبات"
+  },
+  {
+   "key": "eyebrow.li[16]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Visits to the Palm Grove, Old Oasis, Salt Lake and English Mountain",
+   "t": "زيارات بستان النخيل والواحة القديمة والبحيرة المالحة وجبل إنجليزي"
+  },
+  {
+   "key": "eyebrow.li[17]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Applicable national park and camping permits",
+   "t": "تصاريح المتنزه الوطني والتخييم المطلوبة"
+  },
+  {
+   "key": "eyebrow.h3[0]",
+   "tag": "h3",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Not in the price",
+   "t": "ليس في السعر"
+  },
+  {
+   "key": "eyebrow.li[18]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Your hotel in Cairo before or after the trip",
+   "t": "فندقك في القاهرة قبل الرحلة أو بعدها"
+  },
+  {
+   "key": "eyebrow.li[19]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Personal extras and souvenirs",
+   "t": "المصاريف الشخصية والتذكارات"
+  },
+  {
+   "key": "eyebrow.li[20]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Tips for the team",
+   "t": "البقشيش للفريق"
+  },
+  {
+   "key": "eyebrow.li[21]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Travel insurance",
+   "t": "تأمين السفر"
+  },
+  {
+   "key": "note-price.a[0]",
+   "tag": "a",
+   "section": "note-price",
+   "kind": "text",
+   "en": "booking and cancellation policy",
+   "t": "سياسة الحجز والإلغاء"
+  },
+  {
+   "key": "note-price.a[1]",
+   "tag": "a",
+   "section": "note-price",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "اسألنا على واتساب →"
+  },
+  {
+   "key": "wrap.p[1]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Video",
+   "t": "فيديو"
+  },
+  {
+   "key": "wrap.h2[0]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "See the trip before you book.",
+   "t": "شاهد الرحلة قبل أن تحجز."
+  },
+  {
+   "key": "wrap.p[2]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Ten seconds from a real Bahariya and White Desert trip, filmed from the 4x4.",
+   "t": "عشر ثوانٍ من رحلة حقيقية في البحرية والصحراء البيضاء، مصورة من سيارة الدفع الرباعي."
+  },
+  {
+   "key": "wrap.a[2]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Download it here",
+   "t": "حمّله من هنا"
+  },
+  {
+   "key": "wrap.p[3]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Ten seconds, filmed on one of our trips from the 4x4. Tap to play; the sound is the engine.",
+   "t": "عشر ثوانٍ، مصورة في إحدى رحلاتنا من سيارة الدفع الرباعي. اضغط للتشغيل؛ الصوت صوت المحرك."
+  },
+  {
+   "key": "wrap.div[3]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Reading the program",
+   "t": "طلب حجز"
+  },
+  {
+   "key": "eyebrow.h2[3]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The three days, at a glance",
+   "t": "اطلب تاريخك."
+  },
+  {
+   "key": "eyebrow.p[0]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Two nights in the White Desert and a morning in the oasis on the way home. This is how the three days fit together.",
+   "t": "أخبرنا بتاريخك وحجم مجموعتك ومن أين نستقبلك في القاهرة. يفتح هذا واتساب وبياناتك مكتوبة فيه، ونرد بالسعر الدقيق والتوفر."
+  },
+  {
+   "key": "bahariya-depth.th[0]",
+   "tag": "th",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "Day",
+   "t": "اليوم"
+  },
+  {
+   "key": "bahariya-depth.th[1]",
+   "tag": "th",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "What happens",
+   "t": "ما يحدث"
+  },
+  {
+   "key": "bahariya-depth.th[2]",
+   "tag": "th",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "Where you sleep or end",
+   "t": "أين تنام أو أين تنتهي"
+  },
+  {
+   "key": "bahariya-depth.td[0]",
+   "tag": "td",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "Day 1",
+   "t": "اليوم الأول"
+  },
+  {
+   "key": "bahariya-depth.td[1]",
+   "tag": "td",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "Cairo to Bahariya, the Black Desert, Crystal Mountain, Agabat Valley, into the park at sunset",
+   "t": "من القاهرة إلى البحرية، فالصحراء السوداء وجبل الكريستال ووادي عجبات، ثم الدخول إلى المتنزه عند الغروب"
+  },
+  {
+   "key": "bahariya-depth.td[2]",
+   "tag": "td",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "The camp in the White Desert",
+   "t": "المخيم في الصحراء البيضاء"
+  },
+  {
+   "key": "bahariya-depth.td[3]",
+   "tag": "td",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "Day 2",
+   "t": "اليوم الثاني"
+  },
+  {
+   "key": "bahariya-depth.td[4]",
+   "tag": "td",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "A full day in the park: the formations, photography stops, lunch in the desert, sunset, second night",
+   "t": "يوم كامل في المتنزه: التشكيلات، وقفات تصوير، غداء في الصحراء، الغروب، والليلة الثانية"
+  },
+  {
+   "key": "bahariya-depth.td[5]",
+   "tag": "td",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "The camp in the White Desert",
+   "t": "المخيم في الصحراء البيضاء"
+  },
+  {
+   "key": "bahariya-depth.td[6]",
+   "tag": "td",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "Day 3",
+   "t": "اليوم الثالث"
+  },
+  {
+   "key": "bahariya-depth.td[7]",
+   "tag": "td",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "Sunrise, then Bahariya: Palm Grove, Old Oasis, Salt Lake, English Mountain, free time, back to Cairo",
+   "t": "الشروق، ثم البحرية: بستان النخيل، الواحة القديمة، البحيرة المالحة، جبل إنجليزي، وقت حر، ثم العودة إلى القاهرة"
+  },
+  {
+   "key": "bahariya-depth.td[8]",
+   "tag": "td",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "Cairo, 17:00-18:00",
+   "t": "القاهرة، 17:00-18:00"
+  },
+  {
+   "key": "bahariya-depth.h2[0]",
+   "tag": "h2",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "What the oasis day adds",
+   "t": "ما يضيفه يوم الواحة"
+  },
+  {
+   "key": "bahariya-depth.p[0]",
+   "tag": "p",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "The other three-day program spends its middle day inside the reserve. This one spends the middle day there too, and then uses the drive home for the oasis instead of treating Bahariya as a place you pass through twice.",
+   "t": "البرنامج الآخر ثلاثة أيام يقضي يومه الأوسط داخل المحمية. وهذا كذلك يقضي يومه الأوسط هناك، ثم يستخدم طريق العودة للواحة بدل أن تكون البحرية مكانًا تمر به مرتين."
+  },
+  {
+   "key": "bahariya-depth.p[1]",
+   "tag": "p",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "On day 3, after sunrise and breakfast at camp, you come back to Bahariya and see the parts of it that most desert trips drive straight past: the palm grove, the old oasis, the salt lake and English Mountain. Then there is free time in the oasis before the road back to Cairo.",
+   "t": "في اليوم الثالث، بعد الشروق والفطور في المخيم، تعود إلى البحرية وترى منها ما تمر به معظم رحلات الصحراء دون توقف: بستان النخيل، الواحة القديمة، البحيرة المالحة وجبل إنجليزي. ثم وقت حر في الواحة قبل الطريق إلى القاهرة."
+  },
+  {
+   "key": "bahariya-depth.p[2]",
+   "tag": "p",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "It is a different kind of day from the two before it. After a night in a landscape with nothing in it, a working oasis with palms, water and streets is a good way to come back to the world, and it means the last morning is not just a long drive.",
+   "t": "إنه يوم مختلف عن اليومين قبله. بعد ليلة في منظر لا شيء فيه، واحة عامرة بالنخيل والماء والشوارع طريقة جيدة للعودة إلى العالم، وتعني أن صباحك الأخير ليس مجرد طريق طويل."
+  },
+  {
+   "key": "bahariya-depth.h2[1]",
+   "tag": "h2",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "Who this trip suits",
+   "t": "لمن تناسب هذه الرحلة"
+  },
+  {
+   "key": "bahariya-depth.p[3]",
+   "tag": "p",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "It suits people who want the desert to be the centre of the trip but would rather not end it in a car. It suits anyone curious about how people actually live out here, since Bahariya is a real place with farms and families, not a staged stop.",
+   "t": "تناسب من يريد الصحراء محور الرحلة ولا يحب أن ينتهي الأمر في سيارة. وتناسب كل من يهمه كيف يعيش الناس هنا فعلًا، فالبحرية مكان حقيقي فيه مزارع وعائلات، لا محطة معدّة للزوار."
+  },
+  {
+   "key": "bahariya-depth.p[4]",
+   "tag": "p",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "It suits families, because the middle day is spent on foot and in the 4x4 rather than covering distance, and the last day has things to look at rather than a road.",
+   "t": "تناسب العائلات، لأن اليوم الأوسط يمضي سيرًا وعلى سيارة الدفع الرباعي لا في قطع المسافات، ولأن في اليوم الأخير ما يُنظر إليه لا طريق فقط."
+  },
+  {
+   "key": "bahariya-depth.p[5]",
+   "tag": "p",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "It does not suit a short trip. Three days and two nights is the longest of our programs, and if you have less time than that the 2-day trip gives you the same landscape with one night instead of two.",
+   "t": "لا تناسب رحلة قصيرة. ثلاثة أيام وليلتان أطول برامجنا، وإن كان وقتك أقل، فرحلة اليومين تعطيك المنظر نفسه بليلة واحدة بدل ليلتين."
+  },
+  {
+   "key": "bahariya-depth.h2[2]",
+   "tag": "h2",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "What is in the price, and what is not",
+   "t": "ما في السعر وما ليس فيه"
+  },
+  {
+   "key": "bahariya-depth.p[6]",
+   "tag": "p",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "Included: the round trip from Cairo to Bahariya and back to your address, the 4x4 through the desert, an English-speaking guide, two nights camping in the White Desert, tents, and each guest gets a mattress, a sleeping bag and a blanket, two breakfasts, three lunches and two dinners, bottled water, Bedouin tea, the Black Desert, Crystal Mountain and Agabat Valley, the Palm Grove, Old Oasis, Salt Lake and English Mountain, and the national park and camping permits.",
+   "t": "مشمول: الانتقال ذهابًا وإيابًا من القاهرة إلى البحرية والعودة إلى عنوانك، وسيارة الدفع الرباعي في الصحراء، ومرشد يتحدث الإنجليزية، وليلتان تخييم في الصحراء البيضاء، والخيام ولكل ضيف مرتبة وحقيبة نوم وبطانية، وفطوران وثلاثة غداءات وعشاءان، ومياه معبأة، وشاي بدوي، والصحراء السوداء وجبل الكريستال ووادي عجبات، وبستان النخيل والواحة القديمة والبحيرة المالحة وجبل إنجليزي، وتصاريح المتنزه والتخييم."
+  },
+  {
+   "key": "bahariya-depth.p[7]",
+   "tag": "p",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "Not included: your hotel in Cairo before or after, personal extras and souvenirs, tips for the team, and travel insurance. You pay after the trip. No deposit, no card, no payment link: nothing is paid before the trip, you pay after.",
+   "t": "غير مشمول: فندقك في القاهرة قبل الرحلة أو بعدها، والمصاريف الشخصية والتذكارات، والبقشيش للفريق، وتأمين السفر. تدفع بعد الرحلة. بلا دفعة مقدمة، ولا بطاقة، ولا رابط دفع: لا شيء يُدفع قبل الرحلة، تدفع بعدها."
+  },
+  {
+   "key": "bahariya-depth.h2[3]",
+   "tag": "h2",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "What to bring",
+   "t": "ماذا تحضر"
+  },
+  {
+   "key": "bahariya-depth.p[8]",
+   "tag": "p",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "A warm layer for the nights, shoes that cope with sand, a torch for the walk back to the tents, a power bank because there is nothing to plug into at camp, and a small bag rather than a suitcase. The 4x4 carries what you bring into the desert; the rest stays at your hotel in Cairo.",
+   "t": "طبقة دافئة للليل، وحذاء يتحمل الرمل، ومصباح لجولة العودة إلى الخيام، وبطارية متنقلة لأنه لا شيء للشحن في المخيم، وحقيبة صغيرة لا حقيبة سفر. سيارة الدفع الرباعي تنقل ما تحضره إلى الصحراء، والباقي يبقى في فندقك في القاهرة."
+  },
+  {
+   "key": "bahariya-depth.h2[4]",
+   "tag": "h2",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "Dates, group size and paying",
+   "t": "التواريخ وحجم المجموعة والدفع"
+  },
+  {
+   "key": "bahariya-depth.p[9]",
+   "tag": "p",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "The trip runs from October to May, for one to ten people, privately on the dates you choose. The price is quoted on WhatsApp rather than printed here, because the date and the group size are what change it. Send us the date and we will tell you whether it is free. Pickup is at any address in Cairo you choose, around 07:00.",
+   "t": "الرحلة من أكتوبر إلى مايو، من شخص إلى عشرة، خاصة في التواريخ التي تختارها. السعر يُرسل على واتساب ولا يُطبع هنا، لأن التاريخ وحجم المجموعة هما ما يغيّره. أرسل لنا التاريخ ونخبرك إن كان متاحًا. الاستقبال من أي عنوان تختاره في القاهرة، نحو السابعة صباحًا."
+  },
+  {
+   "key": "wrap.h2[1]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Bahariya, the morning you drive through it",
+   "t": "البحرية، الصباح الذي تمر به"
+  },
+  {
+   "key": "wrap.p[4]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Most desert trips pass through Bahariya twice without stopping: once on the way in, once on the way out. On this trip the last morning belongs to the oasis.",
+   "t": "معظم رحلات الصحراء تمر بالبحرية مرتين دون توقف: مرة في الدخول ومرة في الخروج. في هذه الرحلة الصباح الأخير للواحة."
+  },
+  {
+   "key": "wrap.p[5]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The palm grove and the old oasis are the part that shows you how the place works: water underground, palms in rows, and a town that has been here long enough that nobody treats it as remarkable. The salt lake and English Mountain are the other side of it, and they are the two places people photograph.",
+   "t": "بستان النخيل والواحة القديمة هما الجزء الذي يريك كيف يعمل المكان: ماء تحت الأرض، نخيل في صفوف، وبلدة قديمة بما يكفي ألا يراها أحد شيئًا استثنائيًا. والبحيرة المالحة وجبل إنجليزي الوجه الآخر، وهما المكانان اللذان يصوّرهما الناس."
+  },
+  {
+   "key": "wrap.p[6]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Then there is free time before the road. That is deliberate: an hour to sit, buy something, or walk a street is what turns a stop into a place. It also means the last day is not a five-hour drive with nothing in it.",
+   "t": "ثم وقت حر قبل الطريق. وهذا مقصود: ساعة للجلوس أو الشراء أو المشي في شارع هي ما يحوّل الوقفة إلى مكان. وتعني أيضًا أن اليوم الأخير ليس خمس ساعات في سيارة لا شيء فيها."
+  },
+  {
+   "key": "wrap.h2[2]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "How the second day is spent",
+   "t": "كيف يمضي اليوم الثاني"
+  },
+  {
+   "key": "wrap.p[7]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The middle day is the one with no driving in it. Breakfast at camp, then the formations, with stops wherever the light is worth stopping for. Lunch happens out in the desert rather than back at the vehicles. The afternoon is still yours, and the sunset comes to you rather than the other way round.",
+   "t": "اليوم الأوسط هو الذي لا قيادة فيه. فطور في المخيم، ثم التشكيلات، بتوقفات حيث يستحق الضوء الوقوف. والغداء في الصحراء لا عند السيارات. وبعد الظهر يبقى لك، والغروب يأتي إليك لا أنت إليه."
+  },
+  {
+   "key": "wrap.p[8]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "That day is what separates the three-day trip from the two-day one. On the shorter trip you see the White Desert at the end of one day and the start of the next, with a drive in between. Here you get a whole day in it, which is when people stop taking photographs and start just sitting.",
+   "t": "هذا اليوم هو ما يفصل رحلة الثلاثة أيام عن رحلة اليومين. في الرحلة الأقصر ترى الصحراء البيضاء في آخر يوم وفي أول اليوم التالي، وبينهما طريق. وهنا تحصل على يوم كامل فيها، وهو حين يتوقف الناس عن التصوير ويبدأون بالجلوس."
+  },
+  {
+   "key": "wrap.h2[3]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Two nights at camp: what changes",
+   "t": "ليلتان في المخيم: ما يتغيّر"
+  },
+  {
+   "key": "wrap.p[9]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The first night you arrive from the road, the camp is new and you are tired. The second night you know where the toilet tent is, you have found the spot you want to sit in, and the fire is a familiar thing. Most guests say the second night is the better one, and it is the reason to take three days rather than two if your schedule allows it.",
+   "t": "الليلة الأولى تصل من الطريق، والمخيم جديد وأنت متعب. والليلة الثانية تعرف أين خيمة الحمام، وقد وجدت المكان الذي تريد الجلوس فيه، والنار شيء مألوف. معظم الضيوف يقولون إن الليلة الثانية أفضل، وهي سبب اختيار ثلاثة أيام بدل يومين إن سمح جدولك."
+  },
+  {
+   "key": "wrap.p[10]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Both nights are in tents with a mattress, a sleeping bag and a blanket for each guest, dinner cooked on the fire, water and tea through the evening, and a sky with nothing in the way of it. There is no shower and no electricity at camp.",
+   "t": "الليلتان في خيام، ولكل ضيف مرتبة وحقيبة نوم وبطانية، والعشاء مطبوخ على النار، وماء وشاي طوال المساء، وسماء لا شيء يحجبها. لا دش ولا كهرباء في المخيم."
+  },
+  {
+   "key": "wrap.h2[4]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "What to expect from the 4x4",
+   "t": "ما تتوقعه من سيارة الدفع الرباعي"
+  },
+  {
+   "key": "wrap.p[11]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The 4x4 is not a jeep ride for its own sake. It is how you get to the parts of the reserve a car cannot reach, and the driving is part of the day rather than an attraction in itself. Some of it is on track, some of it is over open ground, and the bumpiest sections are short.",
+   "t": "الدفع الرباعي ليس رحلة جيب لذاتها. هو طريقتك إلى أجزاء المحمية التي لا تصل إليها سيارة، والقيادة جزء من اليوم لا معلمًا في ذاته. بعضها على مسار، وبعضها على أرض مفتوحة، والمقاطع الأكثر وعورة قصيرة."
+  },
+  {
+   "key": "wrap.p[12]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "If anyone in your group has a bad back, tell us when you book. Sitting in the front rather than the back makes a difference, and we would rather plan it than find out at the oasis.",
+   "t": "إن كان في مجموعتك من يشكو من ظهره، أخبرنا عند الحجز. الجلوس في المقدمة لا الخلف يغيّر الفرق، ونفضل أن نخطط لذلك بدل أن نكتشفه في الواحة."
+  },
+  {
+   "key": "wrap.h2[5]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Two days or three, for this trip",
+   "t": "يومان أم ثلاثة، لهذه الرحلة"
+  },
+  {
+   "key": "wrap.p[13]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Most people choosing between our programs are really choosing between two days and three. Here is the honest comparison for this one.",
+   "t": "معظم من يختار بين برامجنا يختار في الحقيقة بين يومين وثلاثة. وهذه المقارنة الصادقة لهذه الرحلة."
+  },
+  {
+   "key": "bahariya-compare.th[0]",
+   "tag": "th",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "2-day trip",
+   "t": "رحلة اليومين"
+  },
+  {
+   "key": "bahariya-compare.th[1]",
+   "tag": "th",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "This trip",
+   "t": "هذه الرحلة"
+  },
+  {
+   "key": "bahariya-compare.td[0]",
+   "tag": "td",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "Length",
+   "t": "المدة"
+  },
+  {
+   "key": "bahariya-compare.td[1]",
+   "tag": "td",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "2 Days / One Night Camping",
+   "t": "يومان / ليلة تخييم"
+  },
+  {
+   "key": "bahariya-compare.td[2]",
+   "tag": "td",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "3 days, 2 nights",
+   "t": "3 أيام، ليلتان"
+  },
+  {
+   "key": "bahariya-compare.td[3]",
+   "tag": "td",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "Time inside the park",
+   "t": "الوقت داخل المتنزه"
+  },
+  {
+   "key": "bahariya-compare.td[4]",
+   "tag": "td",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "One afternoon and one morning",
+   "t": "بعد ظهر واحد وصباح واحد"
+  },
+  {
+   "key": "bahariya-compare.td[5]",
+   "tag": "td",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "A full day in the middle, plus both ends",
+   "t": "يوم كامل في الوسط، والطرفان أيضًا"
+  },
+  {
+   "key": "bahariya-compare.td[6]",
+   "tag": "td",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "Bahariya oasis",
+   "t": "واحة البحرية"
+  },
+  {
+   "key": "bahariya-compare.td[7]",
+   "tag": "td",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "Drive through, twice",
+   "t": "مرور سريع، مرتين"
+  },
+  {
+   "key": "bahariya-compare.td[8]",
+   "tag": "td",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "A morning in it: Palm Grove, Old Oasis, Salt Lake, English Mountain",
+   "t": "صباح فيها: بستان النخيل، الواحة القديمة، البحيرة المالحة، جبل إنجليزي"
+  },
+  {
+   "key": "bahariya-compare.td[9]",
+   "tag": "td",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "Best if",
+   "t": "الأفضل إن"
+  },
+  {
+   "key": "bahariya-compare.td[10]",
+   "tag": "td",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "You have two clear days in Cairo",
+   "t": "كان لديك يومان صافيان في القاهرة"
+  },
+  {
+   "key": "bahariya-compare.td[11]",
+   "tag": "td",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "You have three days and want the desert to be the trip",
+   "t": "كان لديك ثلاثة أيام وتريد أن تكون الصحراء هي الرحلة"
+  },
+  {
+   "key": "bahariya-compare.td[12]",
+   "tag": "td",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "Price",
+   "t": "السعر"
+  },
+  {
+   "key": "bahariya-compare.td[13]",
+   "tag": "td",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "Confirmed on WhatsApp",
+   "t": "يُؤكَّد على واتساب"
+  },
+  {
+   "key": "bahariya-compare.td[14]",
+   "tag": "td",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "Quoted for your group on WhatsApp",
+   "t": "يُرسل لمجموعتك على واتساب"
+  },
+  {
+   "key": "bahariya-compare.h2[0]",
+   "tag": "h2",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "What the three days ask of you",
+   "t": "ماذا تطلب منك الأيام الثلاثة"
+  },
+  {
+   "key": "bahariya-compare.p[0]",
+   "tag": "p",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "Nothing heroic. The walking is short and mostly flat: from the 4x4 to a formation, around it, back. The cave-free version of the three-day trip has no climbing and no long hikes, and the oasis morning is on your feet in a town rather than in sand.",
+   "t": "لا شيء بطولي. المشي قصير وأغلبه مستوٍ: من الدفع الرباعي إلى تشكيلة، وحولها، والعودة. النسخة بلا كهف من رحلة الثلاثة أيام لا صعود فيها ولا مشي طويل، وصباح الواحة على قدميك في بلدة لا في رمل."
+  },
+  {
+   "key": "bahariya-compare.p[1]",
+   "tag": "p",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "The part that takes something out of you is the driving, not the walking. About four hours from Cairo on the first day, and the same back on the last, with the bumpy off-road sections in between. If someone in your group has a bad back, say so when you book and we will put them in the front and plan the track accordingly.",
+   "t": "ما يأخذ منك هو القيادة لا المشي. نحو أربع ساعات من القاهرة في اليوم الأول، ومثلها في العودة في اليوم الأخير، وبينهما مقاطع وعرة خارج الطريق. وإن كان في مجموعتك من يشكو من ظهره، قل لنا عند الحجز ونضعه في المقدمة ونخطط المسار على ذلك."
+  },
+  {
+   "key": "bahariya-compare.h2[1]",
+   "tag": "h2",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "Questions people ask about this trip",
+   "t": "أسئلة يسألها الناس عن هذه الرحلة"
+  },
+  {
+   "key": "bahariya-compare.b[0]",
+   "tag": "b",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "Is the oasis a tourist site?",
+   "t": "هل الواحة موقع سياحي؟"
+  },
+  {
+   "key": "bahariya-compare.b[1]",
+   "tag": "b",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "Do we need to bring food?",
+   "t": "هل نحتاج أن نحضر طعامًا؟"
+  },
+  {
+   "key": "bahariya-compare.b[2]",
+   "tag": "b",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "Can we swim in the salt lake?",
+   "t": "هل يمكننا السباحة في البحيرة المالحة؟"
+  },
+  {
+   "key": "bahariya-compare.b[3]",
+   "tag": "b",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "Is three days too long for children?",
+   "t": "هل ثلاثة أيام طويلة على الأطفال؟"
+  },
+  {
+   "key": "wrap.div[4]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Questions",
+   "t": "قراءة البرنامج"
+  },
+  {
+   "key": "eyebrow.h2[4]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Before you book.",
+   "t": "الأيام الثلاثة في لمحة"
+  },
+  {
+   "key": "eyebrow.summary[0]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "How is this different from the White Desert Explorer?",
+   "t": "كيف تختلف عن مستكشف الصحراء البيضاء؟"
+  },
+  {
+   "key": "eyebrow.p[1]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The two desert days are the same. This program adds Bahariya Oasis on day 3: the palm grove, the old oasis, the salt lake and English Mountain, plus free time in the oasis before the drive to Cairo.",
+   "t": "ليلتان في الصحراء البيضاء وصباح في الواحة في طريق العودة. هكذا تتركب الأيام الثلاثة."
+  },
+  {
+   "key": "eyebrow.summary[1]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "How much does it cost?",
+   "t": "كم تكلفته؟"
+  },
+  {
+   "key": "eyebrow.p[2]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "For the 3-day trips we send the exact price on WhatsApp once we have your date and group size. The 2-day trip starts from $135 per person, and you pay after the trip. The date is yours to choose: send us the date and group size on WhatsApp and we confirm availability. The trip runs privately on the dates you choose. Nothing is paid in advance, and if you cancel you owe nothing.",
+   "t": "يوما الصحراء نفسهما. هذا البرنامج يضيف واحة البحرية في اليوم الثالث: بستان النخيل، الواحة القديمة، البحيرة المالحة وجبل إنجليزي، مع وقت حر في الواحة قبل الطريق إلى القاهرة."
+  },
+  {
+   "key": "eyebrow.summary[2]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "When does the trip run?",
+   "t": "متى تسير الرحلة؟"
+  },
+  {
+   "key": "eyebrow.p[3]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "October to May, with mild sunny days and cold, clear nights. Summer trips run on request.",
+   "t": "رحلات الثلاثة أيام نرسل سعرها الدقيق على واتساب حين نعرف تاريخك وحجم مجموعتك. ورحلة اليومين تبدأ من 135 دولارًا للفرد، وتدفع بعد الرحلة. التاريخ تختاره أنت: أرسل لنا التاريخ وحجم المجموعة على واتساب ونؤكد التوفر. الرحلة تسير بشكل خاص في التواريخ التي تختارها. لا شيء يُدفع مقدمًا، وإن ألغيت فلا تدين بشيء."
+  },
+  {
+   "key": "eyebrow.summary[3]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Do I need camping or safari experience?",
+   "t": "هل أحتاج خبرة في التخييم أو السفاري؟"
+  },
+  {
+   "key": "eyebrow.p[4]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "None. Our Bedouin guides handle the driving, the camp and the cooking. Bring warm layers for the night, sunscreen, sunglasses and a camera.",
+   "t": "من أكتوبر إلى مايو، بأيام مشمسة معتدلة وليالٍ باردة صافية. ورحلات الصيف عند الطلب."
+  },
+  {
+   "key": "eyebrow.summary[4]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "How do I book?",
+   "t": "كيف أحجز؟"
+  },
+  {
+   "key": "eyebrow.p[5]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Message us on WhatsApp at +20 127 822 0004 with your date and group size. You talk directly with the team that runs the trips.",
+   "t": "لا. مرشدونا البدو يتولون القيادة والمخيم والطبخ. أحضر طبقات دافئة للليل وواقي شمس ونظارة شمسية وكاميرا."
+  },
+  {
+   "key": "eyebrow.a[6]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": ""
+  },
+  {
+   "key": "wrap.div[5]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "All four programs",
+   "t": "الأسئلة"
+  },
+  {
+   "key": "eyebrow.h2[5]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Other ways to do this trip.",
+   "t": "قبل أن تحجز."
+  },
+  {
+   "key": "eyebrow.p[6]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Every program starts and ends at any address in Cairo you choose, with the same Bedouin team and the same 4x4.",
+   "t": "راسلنا على واتساب على +20 127 822 0004 بتاريخك وحجم مجموعتك. تتحدث مباشرة مع الفريق الذي يدير الرحلات."
+  },
+  {
+   "key": "eyebrow.a[7]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "01 · White Desert Safari",
+   "t": ""
+  },
+  {
+   "key": "eyebrow.a[8]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "02 · White Desert Explorer",
+   "t": ""
+  },
+  {
+   "key": "eyebrow.b[0]",
+   "tag": "b",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "03 · White Desert & Bahariya Adventure",
+   "t": "03 · الصحراء البيضاء والبحرية"
+  },
+  {
+   "key": "eyebrow.span[0]",
+   "tag": "span",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "you are here",
+   "t": "اختر تاريخك"
+  },
+  {
+   "key": "eyebrow.a[9]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "04 · White Desert, Bahariya & Gara Cave",
+   "t": ""
+  },
+  {
+   "key": "wrap.h2[6]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Ready to sleep under the stars?",
+   "t": "جاهز للنوم تحت النجوم؟"
+  },
+  {
+   "key": "wrap.p[14]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Send us your date on WhatsApp. We answer with the price, the open dates and everything you need to know.",
+   "t": "أرسل لنا تاريخك على واتساب. نرد بالسعر والتواريخ المتاحة وكل ما تحتاج معرفته."
+  },
+  {
+   "key": "wrap.a[3]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Leave a review on Google",
+   "t": "اكتب تقييمًا على Google"
+  },
+  {
+   "key": "wrap.div[6]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Find us",
+   "t": "البرامج الأربعة"
+  },
+  {
+   "key": "eyebrow.h2[6]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Where else to find us",
+   "t": "طرق أخرى لهذه الرحلة."
+  },
+  {
+   "key": "eyebrow.p[7]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Our accounts on the platforms you already use, and the listings you can check before you book.",
+   "t": "كل برنامج يبدأ وينتهي في أي عنوان تختاره في القاهرة، بالفريق البدوي نفسه والدفع الرباعي نفسه."
+  },
+  {
+   "key": "wrap.div[7]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Departure dates",
+   "t": "الأدلة والملفات"
+  },
+  {
+   "key": "eyebrow.h2[7]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Dates you can join",
+   "t": "أين تجدنا أيضًا"
+  },
+  {
+   "key": "eyebrow.p[8]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Confirmed departures for this programme. Message us to hold a place.",
+   "t": "قوائم وملفات يمكنك التحقق منها قبل الحجز."
+  },
+  {
+   "key": "wrap.h2[7]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "What guests say",
+   "t": "ماذا يقول الضيوف"
+  },
+  {
+   "key": "wrap.p[15]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "5.0 ★ · 15 reviews",
+   "t": "5.0 ★ · 15 تقييمًا"
+  },
+  {
+   "key": "trate.p[0]",
+   "tag": "p",
+   "section": "trate",
+   "kind": "text",
+   "en": "★★★★★",
+   "t": "★★★★★"
+  },
+  {
+   "key": "trate.span[0]",
+   "tag": "span",
+   "section": "trate",
+   "kind": "text",
+   "en": "Tripadvisor",
+   "t": "Tripadvisor"
+  },
+  {
+   "key": "trate.a[0]",
+   "tag": "a",
+   "section": "trate",
+   "kind": "text",
+   "en": "All 15 reviews on TripAdvisor →",
+   "t": "كل التقييمات الـ15 على TripAdvisor →"
+  },
+  {
+   "key": "sticky.p[0]",
+   "tag": "p",
+   "section": "sticky",
+   "kind": "text",
+   "en": "We answer within one working day.",
+   "t": "نرد في غضون يوم عمل واحد."
+  },
+  {
+   "key": "sticky.a[0]",
+   "tag": "a",
+   "section": "sticky",
+   "kind": "text",
+   "en": "Send enquiry",
+   "t": "أرسل الطلب"
+  },
+  {
+   "key": "waCta.span[0]",
+   "tag": "span",
+   "section": "waCta",
+   "kind": "text",
+   "en": "★ 5.0 on TripAdvisor · We answer on WhatsApp within 10 minutes, 24 hours a day.",
+   "t": "★ 5.0 على TripAdvisor · نرد على واتساب في غضون 10 دقائق، على مدار 24 ساعة."
+  },
+  {
+   "key": "waCta.a[0]",
+   "tag": "a",
+   "section": "waCta",
+   "kind": "text",
+   "en": "Free guide (PDF)",
+   "t": "دليل مجاني (PDF)"
+  },
+  {
+   "key": "wdCookie.p[0]",
+   "tag": "p",
+   "section": "wdCookie",
+   "kind": "text",
+   "en": "We use cookies to see how the site is used. Nothing is shared for advertising.",
+   "t": "نستخدم ملفات تعريف الارتباط لمعرفة كيف يُستخدم الموقع. لا شيء يُشارك للإعلانات."
+  },
+  {
+   "key": "wd-btns.button[0]",
+   "tag": "button",
+   "section": "wd-btns",
+   "kind": "text",
+   "en": "Accept",
+   "t": "موافق"
+  },
+  {
+   "key": "wd-btns.button[1]",
+   "tag": "button",
+   "section": "wd-btns",
+   "kind": "text",
+   "en": "Decline",
+   "t": "رفض"
+  },
+  {
+   "key": "wrap.h2[8]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Where this trip goes next",
+   "t": ""
+  },
+  {
+   "key": "wrap.a[4]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The White Desert, the place",
+   "t": ""
+  },
+  {
+   "key": "wrap.a[5]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Is the White Desert worth it?",
+   "t": ""
+  },
+  {
+   "key": "wrap.a[6]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Overnight camping in the White Desert from Cairo",
+   "t": ""
+  },
+  {
+   "key": "wrap.a[7]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The best time to visit the White Desert",
+   "t": ""
+  },
+  {
+   "key": "wrap.a[8]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "What to pack for a night in the White Desert",
+   "t": ""
+  },
+  {
+   "key": "wrap.a[9]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The Black Desert, Egypt",
+   "t": ""
+  },
+  {
+   "key": "wrap.a[10]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "White Desert tour price",
+   "t": ""
+  },
+  {
+   "key": "wrap.a[11]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Bahariya White Desert tour",
+   "t": ""
+  },
+  {
+   "key": "wrap.a[12]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Three-day White Desert safari with Gara Cave",
+   "t": ""
+  },
+  {
+   "key": "wrap.a[13]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Pickup in Cairo",
+   "t": ""
+  },
+  {
+   "key": "wrap.a[14]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Stargazing in the White Desert",
+   "t": ""
+  },
+  {
+   "key": "wrap.a[15]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "White Desert photography tour",
+   "t": ""
+  },
+  {
+   "key": "wrap.a[16]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "White Desert travel guides",
+   "t": ""
+  },
+  {
+   "key": "wrap.a[17]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Reviews from real trips",
+   "t": ""
+  },
+  {
+   "key": "wrap.a[18]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "All White Desert questions",
+   "t": ""
+  },
+  {
+   "key": "wrap.a[19]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "New Year in the White Desert",
+   "t": ""
+  },
+  {
+   "key": "wrap.a[20]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Valentine's in the White Desert",
+   "t": ""
+  },
+  {
+   "key": "wrap.a[21]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Orthodox Christmas in the White Desert",
+   "t": ""
+  },
+  {
+   "key": "wrap.b[1]",
+   "tag": "b",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "footnav.a[0]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "Home",
+   "t": "الرئيسية"
+  },
+  {
+   "key": "footnav.a[1]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "Itinerary",
+   "t": "المسار"
+  },
+  {
+   "key": "footnav.a[2]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "Full program",
+   "t": "البرنامج الكامل"
+  },
+  {
+   "key": "footnav.a[3]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "FAQ",
+   "t": "الأسئلة"
+  },
+  {
+   "key": "footguides.a[0]",
+   "tag": "a",
+   "section": "footguides",
+   "kind": "text",
+   "en": "All guides",
+   "t": "كل الأدلة"
+  },
+  {
+   "key": "social.a[0]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Instagram",
+   "t": "Instagram"
+  },
+  {
+   "key": "social.a[1]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Facebook",
+   "t": "Facebook"
+  },
+  {
+   "key": "social.a[2]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "TripAdvisor",
+   "t": "TripAdvisor"
+  },
+  {
+   "key": "social.a[3]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "WhatsApp +20 127 822 0004",
+   "t": "واتساب +20 127 822 0004"
+  },
+  {
+   "key": "social.a[4]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "LINE",
+   "t": "لاين"
+  },
+  {
+   "key": "social.a[5]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "KakaoTalk",
+   "t": "كاكاوتوك"
+  },
+  {
+   "key": "social.a[6]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Web Story",
+   "t": "قصة مصوّرة"
+  },
+  {
+   "key": "social.a[7]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Brownbook",
+   "t": "Brownbook"
+  },
+  {
+   "key": "social.a[8]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Tradel",
+   "t": "Tradel"
+  },
+  {
+   "key": "social.a[9]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Linktree",
+   "t": "Linktree"
+  },
+  {
+   "key": "social.a[10]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Flickr",
+   "t": "Flickr"
+  },
+  {
+   "key": "social.a[11]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Reddit",
+   "t": "Reddit"
+  },
+  {
+   "key": "social.a[12]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Atlas Obscura",
+   "t": "Atlas Obscura"
+  },
+  {
+   "key": "social.a[13]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "WorldTourOperators",
+   "t": "WorldTourOperators"
+  },
+  {
+   "key": "social.a[14]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Storeboard",
+   "t": "Storeboard"
+  },
+  {
+   "key": "social.a[15]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "LinkCentre",
+   "t": "LinkCentre"
+  },
+  {
+   "key": "social.a[16]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Booking & payment",
+   "t": "الحجز والدفع"
+  },
+  {
+   "key": "social.small[0]",
+   "tag": "small",
+   "section": "social",
+   "kind": "text",
+   "en": "© 2026 Explore White Desert · Cairo, Egypt · Office: open 24 hours, every day · All photos from our own trips",
+   "t": "© 2026 Explore White Desert · القاهرة، مصر · المكتب: مفتوح 24 ساعة يوميًا · كل الصور من رحلاتنا الخاصة"
+  },
+  {
+   "key": "foot-meta.a[0]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "foot-meta.a[1]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "+20 127 822 0004",
+   "t": "+20 127 822 0004"
+  },
+  {
+   "key": "foot-meta.span[0]",
+   "tag": "span",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "We reply on WhatsApp within 10 minutes, 24 hours a day.",
+   "t": "نرد على واتساب في غضون 10 دقائق، على مدار 24 ساعة."
+  },
+  {
+   "key": "foot-meta.a[2]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "Privacy",
+   "t": "الخصوصية"
+  },
+  {
+   "key": "foot-meta.a[3]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "Terms",
+   "t": "الشروط"
+  },
+  {
+   "key": "foot-meta.a[4]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "All pages",
+   "t": "كل الصفحات"
+  },
+  {
+   "key": "ewdNavPanel.button[0]",
+   "tag": "button",
+   "section": "ewdNavPanel",
+   "kind": "text",
+   "en": "Close",
+   "t": "إغلاق"
+  },
+  {
+   "key": "ewd-nav-in.a[0]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "2 Days / One Night Camping",
+   "t": "يومان / ليلة تخييم"
+  },
+  {
+   "key": "ewd-nav-in.a[1]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Tours",
+   "t": "الرحلات"
+  },
+  {
+   "key": "ewd-nav-in.a[2]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Destinations",
+   "t": "الوجهات"
+  },
+  {
+   "key": "ewd-nav-in.a[3]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "How to book",
+   "t": "كيف تحجز"
+  },
+  {
+   "key": "ewd-nav-in.a[4]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Hotels and pickup",
+   "t": "الفنادق والاصطحاب"
+  },
+  {
+   "key": "ewd-nav-in.a[5]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Guides",
+   "t": "الأدلة"
+  },
+  {
+   "key": "ewd-nav-in.a[6]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "The desert",
+   "t": "الصحراء"
+  },
+  {
+   "key": "ewd-nav-in.a[7]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "About",
+   "t": "من نحن"
+  },
+  {
+   "key": "ewd-nav-in.a[8]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Contact",
+   "t": "اتصل بنا"
+  },
+  {
+   "key": "ewd-langs.a[0]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "English",
+   "t": "الإنجليزية"
+  },
+  {
+   "key": "ewd-langs.a[1]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "العربية",
+   "t": "العربية"
+  },
+  {
+   "key": "ewd-langs.a[2]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Deutsch",
+   "t": "Deutsch"
+  },
+  {
+   "key": "ewd-langs.a[3]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Français",
+   "t": "Français"
+  },
+  {
+   "key": "ewd-langs.a[4]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Español",
+   "t": "Español"
+  },
+  {
+   "key": "ewd-langs.a[5]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Italiano",
+   "t": "Italiano"
+  },
+  {
+   "key": "ewd-langs.a[6]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Português",
+   "t": "Português"
+  },
+  {
+   "key": "ewd-langs.a[7]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Nederlands",
+   "t": "Nederlands"
+  },
+  {
+   "key": "ewd-langs.a[8]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Dansk",
+   "t": "Dansk"
+  },
+  {
+   "key": "ewd-langs.a[9]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Svenska",
+   "t": "Svenska"
+  },
+  {
+   "key": "ewd-langs.a[10]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Polski",
+   "t": "Polski"
+  },
+  {
+   "key": "ewd-langs.a[11]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Čeština",
+   "t": "Čeština"
+  },
+  {
+   "key": "ewd-langs.a[12]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Русский",
+   "t": "Русский"
+  },
+  {
+   "key": "ewd-langs.a[13]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Türkçe",
+   "t": "Türkçe"
+  },
+  {
+   "key": "ewd-langs.a[14]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "日本語",
+   "t": "日本語"
+  },
+  {
+   "key": "ewd-langs.a[15]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "한국어",
+   "t": "한국어"
+  },
+  {
+   "key": "ewd-langs.a[16]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "中文",
+   "t": "中文"
+  }
+ ]
+}
