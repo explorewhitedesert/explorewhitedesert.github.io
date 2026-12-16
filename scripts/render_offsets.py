@@ -97,22 +97,29 @@ def render(en_path, keyfile, out_path, chrome_from=None, locale=None):
         return vals.get(k['key'], default) if k else default
     # a page whose own copy says the price is quoted on WhatsApp must not show a figure in the
     # bar: the only number on such a page belongs to a different trip
-    quoted_on_whatsapp = any(('exact price on whatsapp' in (k['en'] or '').lower()
-                              or 'quoted on whatsapp' in (k['en'] or '').lower()) for k in keys)
+    # only the two pages whose own copy says the trip price is quoted, not printed
+    quoted_on_whatsapp = any(('quoted on whatsapp rather than printed' in (k['en'] or '').lower()
+                              or 'exact price on whatsapp once we have your date' in (k['en'] or '').lower())
+                             for k in keys)
     price = None
-    m_body = re.search(r'<body[^>]*>', src)
-    if m_body:
-        m_p = re.search(r'data-pb-price="([^"]*)"', m_body.group(0))
-        price = None if quoted_on_whatsapp else (m_p.group(1) if m_p else None)
+    en_body_m = re.search(r'<body[^>]*>', open(en_path, encoding='utf-8').read())
+    if en_body_m and not quoted_on_whatsapp:
+        m_p = re.search(r'data-pb-price="([^"]*)"', en_body_m.group(0))
+        price = m_p.group(1) if m_p else None
     per = val('per person')
     sub = None
-    if m_body:
-        m_s = re.search(r'data-pb-sub="([^"]*)"', m_body.group(0))
+    if en_body_m:
+        m_s = re.search(r'data-pb-sub="([^"]*)"', en_body_m.group(0))
         sub = m_s.group(1) if m_s else None
+    if not sub:
+        dur = next((k for k in keys if __import__('re').match(r'^\s*\d+\s*days?\s*/\s*\d+\s*nights?\s*$', k['en'] or '')), None)
+        if dur and vals.get(dur['key']):
+            sub = vals[dur['key']]
     cta_lbl = next((vals[k['key']] for k in keys if k['tag'] == 'cta' and vals.get(k['key'])), None)
-    m_href = re.search(r'href="(https://wa\.me/[^"]+)"', a_foot if chrome_from else src)
+    href_src = (open(chrome_from, encoding='utf-8').read() if chrome_from else src)
+    m_href = re.search(r'href="(https://wa\.me/[^"]+)"', href_src)
     amt_html = ('<div class="ewd-pb-p"><span class="ewd-pb-amt">%s</span><span class="ewd-pb-per">%s</span></div>' % (price, per or '')) if price else ''
-    if sub and cta_lbl and m_href and 'class="ewd-pb' not in src:
+    if sub and cta_lbl and m_href and 'data-static="1"' not in src:
         bar_style = ('position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;align-items:center;'
                      'gap:12px;background:#fdfaf4;border-top:1px solid rgba(23,19,15,.10);'
                      'box-shadow:0 -6px 20px rgba(0,0,0,.12);padding:10px 14px;min-height:62px;box-sizing:border-box')
