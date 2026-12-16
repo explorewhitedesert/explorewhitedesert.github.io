@@ -78,6 +78,41 @@ def main(path, out, slug):
         if re.fullmatch(r'[\s\d\.,/·|&–—-]+', text): continue
         add(section_at(m.start()), tag, text, None, m.span(3))
 
+    # Mixed content: an element whose text is interrupted by inline markup (a link, a bold
+    # phrase, a span) was skipped by the pass above, so whole sentences had no key in any
+    # language and no key file could ever translate them. Key those blocks too, with the inline
+    # markup kept as {tag}...{/tag} placeholders so a translation can place its own link or bold.
+    INLINE = ('a', 'b', 'strong', 'em', 'i', 'span', 'small', 'br')
+    INLINE_RE = re.compile(r'<(a|b|strong|em|i|span|small)\b[^>]*>(.*?)</\1>|<br\s*/?>', re.S)
+    def placeholder(inner):
+        out = inner
+        def rep(m):
+            if m.group(1) is None:
+                return '{br}'
+            tag = m.group(1)
+            if tag == 'span':
+                return '{span}' + placeholder(m.group(2)) + '{/span}'
+            return '{%s}%s{/%s}' % (tag, placeholder(m.group(2)), tag)
+        out = INLINE_RE.sub(rep, out)
+        out = re.sub(r'<[^>]+>', '', out)
+        return re.sub(r'\s+', ' ', html.unescape(out)).strip()
+
+    for m in re.finditer(r'<(%s)\b([^>]*)>(.*?)</\1>' % '|'.join(TEXT_TAGS), src, re.S):
+        tag, inner = m.group(1), m.group(3)
+        if '<' not in inner:
+            continue                      # plain text: already keyed above
+        if re.search(r'<(section|div|ul|ol|table|details|aside|header|footer|nav|p|li|h[1-6])\b', inner):
+            continue                      # block content: not a single translatable sentence
+        if not re.search(r'<(%s)\b' % '|'.join(INLINE), inner):
+            continue
+        text = placeholder(inner)
+        plain = clean(inner)
+        if not plain or len(plain) < 8:
+            continue
+        if re.fullmatch(r'[\s\d\.,/·|&–—-]+', plain):
+            continue
+        add(section_at(m.start()), tag, text, 'mixed', m.span(3))
+
     # call-to-action labels sit right after an inline icon, so they have a child element and
     # the plain text pass above skips them; an icon followed by text then </a> is a CTA label
     for m in re.finditer(r'</svg>([^<>]{2,})</a>', src):
