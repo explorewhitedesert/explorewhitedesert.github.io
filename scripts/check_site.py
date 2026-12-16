@@ -119,7 +119,7 @@ for page in PAGES:
     if '</html>' not in s:
         problems['page does not close </html>'].append(page)
     else:
-        foot = s.find('<footer')
+        foot = s.rfind('<footer')
         if foot != -1:
             st = open_stack(s, foot)
             if st != ['html', 'body']:
