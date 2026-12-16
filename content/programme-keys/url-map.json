@@ -50,7 +50,7 @@
    },
    "nl": {
     "url": "https://explorewhitedesert.com/nl/witte-woestijn-safari-2-dagen/",
-    "status": "200"
+    "status": "new"
    },
    "pl": {
     "url": "https://explorewhitedesert.com/pl/biala-pustynia-safari-2-dni/",
@@ -109,6 +109,10 @@
    "fr": {
     "url": "https://explorewhitedesert.com/fr/safari-desert-blanc-3-jours/",
     "status": "new"
+   },
+   "nl": {
+    "url": "https://explorewhitedesert.com/nl/witte-woestijn-safari-3-dagen/",
+    "status": "new"
    }
   },
   "white-desert-bahariya-adventure-3-days": {
@@ -130,6 +134,10 @@
    },
    "fr": {
     "url": "https://explorewhitedesert.com/fr/safari-desert-blanc-bahariya-3-jours/",
+    "status": "new"
+   },
+   "nl": {
+    "url": "https://explorewhitedesert.com/nl/witte-woestijn-bahariya-3-dagen/",
     "status": "new"
    }
   },
@@ -184,7 +192,7 @@
    },
    "nl": {
     "url": "https://explorewhitedesert.com/nl/witte-woestijn-safari-3-dagen-gara-grot/",
-    "status": "200"
+    "status": "new"
    }
   },
   "white-desert-safari-4-days": {
@@ -207,6 +215,10 @@
    "fr": {
     "url": "https://explorewhitedesert.com/fr/safari-desert-blanc-4-jours/",
     "status": "new"
+   },
+   "nl": {
+    "url": "https://explorewhitedesert.com/nl/witte-woestijn-safari-4-dagen/",
+    "status": "new"
    }
   },
   "pyramids-gem-white-desert-4-days": {
@@ -228,6 +240,10 @@
    },
    "fr": {
     "url": "https://explorewhitedesert.com/fr/pyramides-gem-desert-blanc-4-jours/",
+    "status": "new"
+   },
+   "nl": {
+    "url": "https://explorewhitedesert.com/nl/piramiden-gem-witte-woestijn-4-dagen/",
     "status": "new"
    }
   }
