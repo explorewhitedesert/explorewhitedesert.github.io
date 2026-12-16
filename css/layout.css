@@ -316,6 +316,14 @@ body:has(.ewd-top) .subhero.photo-band{padding-top:0!important}
   .subhero.photo-band img{height:min(45svh,420px)!important;min-height:0!important}
 }
 
+/* The rule above caps a plain hero photo at min(45svh,420px). A slideshow hero is a band of its own
+   and its photo has to fill it: at 1440x900 the photo rendered 405 in a 630 band and left a 225px
+   black void under it with the caption floating in the middle. The slideshow image always fills. */
+@media (min-width:1200px){
+  .subhero.photo-band .es .es-slide img{height:100%!important;min-height:0!important;max-height:none!important}
+}
+.subhero.photo-band:has(.es){min-height:0!important;display:block!important;padding:0!important;background:transparent!important}
+
 /* On desktop the WhatsApp card floats at the bottom right, and body copy was running underneath it.
    The article column now keeps a gutter as wide as the card, so no line of text ever sits behind it.
    Phones and tablets keep the full-width bottom bar, which the page's own bottom padding clears. */
