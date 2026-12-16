@@ -68,7 +68,7 @@ def render(en_path, loc_path, out_path):
     values = {k['key']: k['en'] for k in loc_keys}
     src = open(en_path, encoding='utf-8').read()
 
-    used, missing = 0, []
+    used, missing, same_as_english = 0, [], []
     cursor = 0
     for e in en_keys:
         en_text = e['en']
@@ -77,6 +77,7 @@ def render(en_path, loc_path, out_path):
             missing.append(e['key'])
             continue
         if loc_text == en_text:
+            same_as_english.append(e['key'])
             continue
         i = src.find(en_text, cursor)
         if i < 0:
@@ -89,11 +90,14 @@ def render(en_path, loc_path, out_path):
         used += 1
 
     open(out_path, 'w', encoding='utf-8').write(src)
-    return used, missing
+    return used, missing, same_as_english
 
 if __name__ == '__main__':
-    used, missing = render(*sys.argv[1:4])
+    used, missing, same = render(*sys.argv[1:4])
     print('strings replaced: %d' % used)
     print('keys with no locale value: %d' % len(missing))
     for m in missing[:20]:
         print('   missing', m)
+    print('keys whose locale value is still English: %d' % len(same))
+    for m in same[:20]:
+        print('   still-english', m)
