@@ -743,3 +743,18 @@
   },{threshold:0});
   io.observe(cta);
 })();
+
+/* 20261217a: content must never depend on a script to be seen. If the observer above never fires -
+   a throw earlier in the page, a browser that drops the callback, a very tall document - every
+   .reveal block stayed at opacity 0 and the page showed a long white band. This fallback adds the
+   class to anything still hidden, shortly after load and once more when the page finishes loading.
+   The observer keeps its animation; this only guarantees the text is visible either way. */
+(function(){
+  function revealAll(){
+    var a=document.querySelectorAll('.reveal:not(.in)'),i;
+    for(i=0;i<a.length;i++) a[i].classList.add('in');
+  }
+  setTimeout(revealAll,2000);
+  window.addEventListener('load',function(){setTimeout(revealAll,600);});
+  document.addEventListener('visibilitychange',function(){if(!document.hidden) setTimeout(revealAll,600);});
+})();
