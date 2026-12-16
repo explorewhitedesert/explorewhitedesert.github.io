@@ -95,11 +95,15 @@ def render(en_path, keyfile, out_path, chrome_from=None, locale=None):
     def val(en_text, default=None):
         k = next((x for x in keys if x['en'].strip().lower() == en_text.lower()), None)
         return vals.get(k['key'], default) if k else default
+    # a page whose own copy says the price is quoted on WhatsApp must not show a figure in the
+    # bar: the only number on such a page belongs to a different trip
+    quoted_on_whatsapp = any(('exact price on whatsapp' in (k['en'] or '').lower()
+                              or 'quoted on whatsapp' in (k['en'] or '').lower()) for k in keys)
     price = None
     m_body = re.search(r'<body[^>]*>', src)
     if m_body:
         m_p = re.search(r'data-pb-price="([^"]*)"', m_body.group(0))
-        price = m_p.group(1) if m_p else None
+        price = None if quoted_on_whatsapp else (m_p.group(1) if m_p else None)
     per = val('per person')
     sub = None
     if m_body:
@@ -107,14 +111,18 @@ def render(en_path, keyfile, out_path, chrome_from=None, locale=None):
         sub = m_s.group(1) if m_s else None
     cta_lbl = next((vals[k['key']] for k in keys if k['tag'] == 'cta' and vals.get(k['key'])), None)
     m_href = re.search(r'href="(https://wa\.me/[^"]+)"', a_foot if chrome_from else src)
-    if price and sub and cta_lbl and m_href and 'class="ewd-pb' not in src:
+    amt_html = ('<div class="ewd-pb-p"><span class="ewd-pb-amt">%s</span><span class="ewd-pb-per">%s</span></div>' % (price, per or '')) if price else ''
+    if sub and cta_lbl and m_href and 'class="ewd-pb' not in src:
         bar = ('<div class="ewd-pb show" data-static="1"><div class="ewd-pb-info">'
-               '<div class="ewd-pb-p"><span class="ewd-pb-amt">%s</span><span class="ewd-pb-per">%s</span></div>'
+               '%s'
                '<div class="ewd-pb-sub">%s</div></div>'
                '<a class="ewd-pb-b" href="%s" rel="noopener" data-placement="price-bar">'
                '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.3-1.3A10 10 0 1 0 12 2z"/></svg>'
-               '<span>%s</span></a></div>') % (price, per or '', sub, m_href.group(1), cta_lbl)
+               '<span>%s</span></a></div>') % (amt_html, sub, m_href.group(1), cta_lbl)
         src = src.replace('</body>', bar + '\n</body>', 1)
+    if quoted_on_whatsapp:
+        # also drop the attribute, so nothing else can put a figure back on the page
+        src = re.sub(r'\sdata-pb-price="[^"]*"', '', src)
     if locale:
         import render_locale
         page_slug = os.path.basename(os.path.dirname(os.path.abspath(en_path)))
