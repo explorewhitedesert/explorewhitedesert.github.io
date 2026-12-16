@@ -170,6 +170,15 @@ def render(en_path, keyfile, out_path, chrome_from=None, locale=None):
         src = src.replace('</body>', bar + '\n</body>', 1)
     if chrome_from:
         src = dedupe_ids(src)
+    # a link he sends a client must preview that trip, not a generic photo
+    hero = re.search(r'<(?:img)[^>]*data-es-src="([^"]+)"[^>]*alt="([^"]*)"', src) or \
+           re.search(r'<img[^>]*src="(/img/[^"]+)"[^>]*alt="([^"]*)"', src)
+    if hero:
+        img, alt = hero.group(1), hero.group(2)
+        absolute = 'https://explorewhitedesert.com' + img if img.startswith('/') else img
+        src = re.sub(r'<meta[^>]+property="og:image"[^>]*>', '<meta property="og:image" content="%s">' % absolute, src, count=1)
+        src = re.sub(r'<meta[^>]+name="twitter:image"[^>]*>', '<meta name="twitter:image" content="%s">' % absolute, src, count=1)
+        src = re.sub(r'<meta[^>]+property="og:image:alt"[^>]*>', '<meta property="og:image:alt" content="%s">' % alt.replace('"', '&quot;'), src, count=1)
     if quoted_on_whatsapp:
         # also drop the attribute, so nothing else can put a figure back on the page
         src = re.sub(r'\sdata-pb-price="[^"]*"', '', src)
