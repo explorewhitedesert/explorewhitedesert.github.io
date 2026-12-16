@@ -54,7 +54,7 @@
    },
    "pl": {
     "url": "https://explorewhitedesert.com/pl/biala-pustynia-safari-2-dni/",
-    "status": "200"
+    "status": "new"
    },
    "pt": {
     "url": "https://explorewhitedesert.com/pt/safari-deserto-branco-2-dias/",
@@ -145,6 +145,10 @@
    "zh": {
     "url": "https://explorewhitedesert.com/zh/baishamo-3tian/",
     "status": "new"
+   },
+   "pl": {
+    "url": "https://explorewhitedesert.com/pl/biala-pustynia-safari-3-dni/",
+    "status": "new"
    }
   },
   "white-desert-bahariya-adventure-3-days": {
@@ -202,6 +206,10 @@
    },
    "zh": {
     "url": "https://explorewhitedesert.com/zh/baishamo-bahaliya-3tian/",
+    "status": "new"
+   },
+   "pl": {
+    "url": "https://explorewhitedesert.com/pl/biala-pustynia-bahariya-3-dni/",
     "status": "new"
    }
   },
@@ -269,6 +277,10 @@
    "zh": {
     "url": "https://explorewhitedesert.com/zh/baishamo-3tian-gara-dong/",
     "status": "new"
+   },
+   "pl": {
+    "url": "https://explorewhitedesert.com/pl/biala-pustynia-safari-3-dni-jaskinia-gara/",
+    "status": "new"
    }
   },
   "white-desert-safari-4-days": {
@@ -327,6 +339,10 @@
    "zh": {
     "url": "https://explorewhitedesert.com/zh/baishamo-4tian/",
     "status": "new"
+   },
+   "pl": {
+    "url": "https://explorewhitedesert.com/pl/biala-pustynia-safari-4-dni/",
+    "status": "new"
    }
   },
   "pyramids-gem-white-desert-4-days": {
@@ -384,6 +400,10 @@
    },
    "zh": {
     "url": "https://explorewhitedesert.com/zh/jinzita-gem-baishamo-4tian/",
+    "status": "new"
+   },
+   "pl": {
+    "url": "https://explorewhitedesert.com/pl/piramidy-gem-biala-pustynia-4-dni/",
     "status": "new"
    }
   }
