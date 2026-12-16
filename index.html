@@ -289,6 +289,59 @@ window.addEventListener('load',go);setTimeout(go,700);
 
 
 
+<!-- programme cards -->
+<style>
+.ewd-pc{padding:44px 0 10px;background:var(--sand,#f7f1e7)}
+.ewd-pc .ewd-pc-wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.ewd-pc h2{font-family:'FrauncesHero','PlayfairHero',Georgia,serif;font-weight:600;font-size:1.4rem;line-height:1.2;letter-spacing:-.01em;margin:0 0 16px;max-width:22em}
+.ewd-pc-rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:2px 2px 14px;scrollbar-width:none}
+.ewd-pc-rail::-webkit-scrollbar{display:none}
+.ewd-pc-card{position:relative;flex:0 0 78%;max-width:300px;scroll-snap-align:start;display:flex;flex-direction:column;background:#fdfaf4;border-radius:16px;overflow:hidden;text-decoration:none;color:inherit;border:1px solid rgba(33,28,22,.10);box-shadow:0 3px 14px rgba(0,0,0,.10);cursor:pointer;-webkit-tap-highlight-color:rgba(33,28,22,.10);transition:transform .26s cubic-bezier(.2,.7,.3,1),box-shadow .26s ease}
+.ewd-pc-card:hover{transform:translateY(-4px);box-shadow:0 12px 26px rgba(0,0,0,.16)}
+.ewd-pc-card:active{transform:translateY(-1px)}
+.ewd-pc-card:focus-visible{outline:3px solid #211c16;outline-offset:3px}
+.ewd-pc-card:focus:not(:focus-visible){outline:none}
+.ewd-pc-shot{position:relative;display:block;aspect-ratio:262/252;overflow:hidden;background:#e7ddcd}
+.ewd-pc-shot img{display:block;width:100%;height:100%;object-fit:cover}
+.ewd-pc-veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,10,8,0) 42%,rgba(12,10,8,.30) 66%,rgba(12,10,8,.76) 100%)}
+.ewd-pc-over{position:absolute;inset-inline:14px;bottom:11px;color:#fff;display:block}
+.ewd-pc-name{display:block;font-weight:800;font-size:1.12rem;line-height:1.2;letter-spacing:-.01em;text-shadow:0 1px 10px rgba(0,0,0,.35)}
+.ewd-pc-dur{display:block;font-size:.76rem;font-weight:600;color:rgba(255,255,255,.88);margin-top:3px}
+.ewd-pc-body{display:flex;flex-direction:column;padding:13px 14px 15px}
+.ewd-pc-price{margin:0;display:flex;align-items:baseline;gap:5px}
+.ewd-pc-gold{font-weight:800;font-size:1.68rem;line-height:1;letter-spacing:.01em;background-image:linear-gradient(100deg,transparent 38%,rgba(255,248,214,.55) 50%,transparent 62%),linear-gradient(180deg,#e8cd6d 0%,#d0ad3e 3%,#b8922a 9%,#a8801a 20%,#9a7415 55%,#8a6512 100%);background-size:250% 100%,100% 100%;background-position:-120% 0,0 0;background-repeat:no-repeat;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#a8801a;animation:ewdPcSheen 7s linear infinite}
+@keyframes ewdPcSheen{0%{background-position:-120% 0,0 0}58%{background-position:220% 0,0 0}100%{background-position:220% 0,0 0}}
+@media (prefers-reduced-motion: reduce){.ewd-pc-gold{animation:none}.ewd-pc-card{transition:none}}
+.ewd-pc-pp{font-size:.72rem;font-weight:700;color:#6b6153}
+.ewd-pc-risk{margin-top:7px;font-size:.76rem;font-weight:700;color:#2f2a22;line-height:1.3}
+.ewd-pc-inc{margin:8px 0 0;font-size:.76rem;line-height:1.35;color:#5b5245}
+.ewd-pc-meta{margin:9px 0 0;display:flex;flex-direction:column;gap:3px;font-size:.7rem;color:#6b6153;line-height:1.3}
+.ewd-pc-meta b{font-weight:800;color:#3a332a}
+.ewd-pc-star{color:#8a6512;font-size:.72rem}
+@media (min-width:900px){
+ .ewd-pc-rail{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;overflow:visible;padding:2px 2px 4px}
+ .ewd-pc-card{flex:1 1 auto;max-width:none}
+ .ewd-pc h2{font-size:1.6rem}
+}
+</style>
+<section class="ewd-pc" id="programmes" aria-labelledby="ewd-pc-h"><div class="ewd-pc-wrap"><h2 id="ewd-pc-h">Four programmes, four ways to sleep out there</h2><p class="ewd-pc-lede" style="margin:-6px 0 18px;font-size:.95rem;color:#5b5245;max-width:44em">Every one starts and ends at any address in Cairo you choose, with our own Bedouin team and the same 4x4.</p><div class="ewd-pc-rail">
+<a class="ewd-pc-card" href="/white-desert-safari-2-days/" aria-label="Two days, one night in the White Desert">
+  <span class="ewd-pc-shot"><img src="/img/cards/card-2days-524.webp" srcset="/img/cards/card-2days-524.webp 524w, /img/cards/card-2days-786.webp 786w" sizes="(min-width:900px) 22vw, 78vw" width="262" height="252" alt="Two guests sitting on a chalk formation facing the sunset in the White Desert" loading="lazy" decoding="async"><span class="ewd-pc-veil"></span><span class="ewd-pc-over"><span class="ewd-pc-name">Two days, one night</span><span class="ewd-pc-dur">2 days / 1 night</span></span></span>
+  <span class="ewd-pc-body"><span class="ewd-pc-price"><span class="ewd-pc-gold">$135</span><span class="ewd-pc-pp">per person</span></span><span class="ewd-pc-risk">Pay after the trip &middot; no deposit</span><span class="ewd-pc-inc">4x4, Bedouin guide, all meals and the tent</span><span class="ewd-pc-meta"><span><span class="ewd-pc-star">&#9733;</span> <b>5.0 on TripAdvisor &middot; 15 reviews</b></span><span>Small groups, max 10</span></span></span>
+</a>
+<a class="ewd-pc-card" href="/white-desert-safari-3-days-gara-cave/" aria-label="Gara Cave, three days">
+  <span class="ewd-pc-shot"><img src="/img/cards/card-gara-524.webp" srcset="/img/cards/card-gara-524.webp 524w, /img/cards/card-gara-702.webp 702w" sizes="(min-width:900px) 22vw, 78vw" width="262" height="252" alt="Stalactites and columns inside the Gara Cave, lit warm" loading="lazy" decoding="async"><span class="ewd-pc-veil"></span><span class="ewd-pc-over"><span class="ewd-pc-name">Gara Cave, three days</span><span class="ewd-pc-dur">3 days / 2 nights</span></span></span>
+  <span class="ewd-pc-body"><span class="ewd-pc-price"><span class="ewd-pc-gold">$245</span><span class="ewd-pc-pp">per person</span></span><span class="ewd-pc-risk">Pay after the trip &middot; no deposit</span><span class="ewd-pc-inc">4x4, Bedouin guide, all meals, two nights in camp</span><span class="ewd-pc-meta"><span><span class="ewd-pc-star">&#9733;</span> <b>5.0 on TripAdvisor &middot; 15 reviews</b></span><span>Small groups, max 10</span></span></span>
+</a>
+<a class="ewd-pc-card" href="https://wa.me/201278220004?text=Hello%21%20I%20would%20like%20to%20book%20the%20Bahariya%20Oasis%2C%20four%20days%20programme%20%284%20days%20%2F%203%20nights%2C%20435%20USD%20per%20person%29.&utm_source=website&utm_medium=whatsapp&utm_campaign=cards-en-bahariya" rel="noopener" aria-label="Bahariya Oasis, four days">
+  <span class="ewd-pc-shot"><img src="/img/cards/card-bahariya-524.webp" srcset="/img/cards/card-bahariya-524.webp 524w, /img/cards/card-bahariya-712.webp 712w" sizes="(min-width:900px) 22vw, 78vw" width="262" height="252" alt="A camel walking towards the setting sun near Bahariya, with a small caravan behind" loading="lazy" decoding="async"><span class="ewd-pc-veil"></span><span class="ewd-pc-over"><span class="ewd-pc-name">Bahariya Oasis, four days</span><span class="ewd-pc-dur">4 days / 3 nights</span></span></span>
+  <span class="ewd-pc-body"><span class="ewd-pc-price"><span class="ewd-pc-gold">$435</span><span class="ewd-pc-pp">per person</span></span><span class="ewd-pc-risk">Pay after the trip &middot; no deposit</span><span class="ewd-pc-inc">4x4, Bedouin guide, all meals, three nights in camp</span><span class="ewd-pc-meta"><span><span class="ewd-pc-star">&#9733;</span> <b>5.0 on TripAdvisor &middot; 15 reviews</b></span><span>Small groups, max 10</span></span></span>
+</a>
+<a class="ewd-pc-card" href="https://wa.me/201278220004?text=Hello%21%20I%20would%20like%20to%20book%20the%20Pyramids%2C%20GEM%20and%20White%20Desert%20package%20%284%20days%20%2F%203%20nights%2C%20595%20USD%20per%20person%29.&utm_source=website&utm_medium=whatsapp&utm_campaign=cards-en-gem" rel="noopener" aria-label="Pyramids, GEM and White Desert package">
+  <span class="ewd-pc-shot"><img src="/img/cards/card-gem-524.webp" srcset="/img/cards/card-gem-524.webp 524w, /img/cards/card-gem-750.webp 750w" sizes="(min-width:900px) 22vw, 78vw" width="262" height="252" alt="A guest seen from behind with the three Pyramids of Giza ahead of her" loading="lazy" decoding="async"><span class="ewd-pc-veil"></span><span class="ewd-pc-over"><span class="ewd-pc-name">Pyramids, GEM and White Desert package</span><span class="ewd-pc-dur">4 days / 3 nights</span></span></span>
+  <span class="ewd-pc-body"><span class="ewd-pc-price"><span class="ewd-pc-gold">$595</span><span class="ewd-pc-pp">per person</span></span><span class="ewd-pc-risk">Pay after the trip &middot; no deposit</span><span class="ewd-pc-inc">Pyramids, GEM, Saqqara and the desert camp</span><span class="ewd-pc-meta"><span><span class="ewd-pc-star">&#9733;</span> <b>5.0 on TripAdvisor &middot; 15 reviews</b></span><span>Small groups, max 10</span></span></span>
+</a>
+</div></div></section>
 <section class="choice sec" id="trips">
   <div class="wrap">
     <div class="head r">
