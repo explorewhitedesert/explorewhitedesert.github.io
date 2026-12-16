@@ -3,7 +3,7 @@
  "reference": "en",
  "locale": "nl",
  "source": "english template",
- "count": 351,
+ "count": 355,
  "keys": [
   {
    "key": "head.title[0]",
@@ -2812,6 +2812,38 @@
    "kind": "text",
    "en": "中文",
    "t": "中文"
+  },
+  {
+   "key": "nav-right.cta[0].label",
+   "tag": "cta",
+   "section": "nav-right",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "t": ""
+  },
+  {
+   "key": "ewd-top-price.cta[0].label",
+   "tag": "cta",
+   "section": "ewd-top-price",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "t": ""
+  },
+  {
+   "key": "flash.cta[0].label",
+   "tag": "cta",
+   "section": "flash",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "t": ""
+  },
+  {
+   "key": "wrap.cta[0].label",
+   "tag": "cta",
+   "section": "wrap",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "t": ""
   }
  ]
 }

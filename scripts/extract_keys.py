@@ -78,6 +78,13 @@ def main(path, out, slug):
         if re.fullmatch(r'[\s\d\.,/·|&–—-]+', text): continue
         add(section_at(m.start()), tag, text, None, m.span(3))
 
+    # call-to-action labels sit right after an inline icon, so they have a child element and
+    # the plain text pass above skips them; an icon followed by text then </a> is a CTA label
+    for m in re.finditer(r'</svg>([^<>]{2,})</a>', src):
+        text = clean(m.group(1))
+        if text:
+            add(section_at(m.start()), 'cta', text, 'label', m.span(1))
+
     seen, uniq = set(), []
     for e in entries:
         if e['key'] in seen: continue

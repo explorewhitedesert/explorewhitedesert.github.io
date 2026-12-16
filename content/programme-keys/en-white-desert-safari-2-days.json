@@ -2,7 +2,7 @@
  "page": "white-desert-safari-2-days",
  "reference": "en",
  "source": "white-desert-safari-2-days/index.html",
- "count": 611,
+ "count": 615,
  "keys": [
   {
    "key": "head.title[0]",
@@ -6723,6 +6723,50 @@
    "span": [
     148216,
     148223
+   ]
+  },
+  {
+   "key": "nav-right.cta[0].label",
+   "tag": "cta",
+   "section": "nav-right",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "span": [
+    45170,
+    45186
+   ]
+  },
+  {
+   "key": "ewd-top-price.cta[0].label",
+   "tag": "cta",
+   "section": "ewd-top-price",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "span": [
+    57993,
+    58009
+   ]
+  },
+  {
+   "key": "sub.cta[0].label",
+   "tag": "cta",
+   "section": "sub",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "span": [
+    61529,
+    61545
+   ]
+  },
+  {
+   "key": "wrap.cta[0].label",
+   "tag": "cta",
+   "section": "wrap",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "span": [
+    117959,
+    117975
    ]
   }
  ]

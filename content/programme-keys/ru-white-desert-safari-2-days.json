@@ -5,7 +5,7 @@
  "source": "content/programme-keys/en-white-desert-safari-2-days.json",
  "captured_from": "https://explorewhitedesert.com/ru/safari-belaya-pustynya-2-dnya/",
  "chrome": "chrome-ru.json",
- "count": 611,
+ "count": 615,
  "filled": 103,
  "missing": 508,
  "keys": [
@@ -4896,6 +4896,38 @@
    "kind": "text",
    "en": "Decline",
    "t": "Отклонить"
+  },
+  {
+   "key": "nav-right.cta[0].label",
+   "tag": "cta",
+   "section": "nav-right",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "t": ""
+  },
+  {
+   "key": "ewd-top-price.cta[0].label",
+   "tag": "cta",
+   "section": "ewd-top-price",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "t": ""
+  },
+  {
+   "key": "sub.cta[0].label",
+   "tag": "cta",
+   "section": "sub",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "t": ""
+  },
+  {
+   "key": "wrap.cta[0].label",
+   "tag": "cta",
+   "section": "wrap",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "t": ""
   }
  ]
 }

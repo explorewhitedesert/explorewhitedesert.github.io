@@ -3,7 +3,7 @@
  "reference": "en",
  "locale": "ar",
  "source": "ar/safari-al-sahra-al-bayda-thalatha-ayyam-kahf-gara/index.html",
- "count": 361,
+ "count": 366,
  "keys": [
   {
    "key": "head.title[0]",
@@ -2892,6 +2892,46 @@
    "kind": "text",
    "en": "中文",
    "t": "中文"
+  },
+  {
+   "key": "nav-right.cta[0].label",
+   "tag": "cta",
+   "section": "nav-right",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "t": ""
+  },
+  {
+   "key": "ewd-top-price.cta[0].label",
+   "tag": "cta",
+   "section": "ewd-top-price",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "t": ""
+  },
+  {
+   "key": "sub.cta[0].label",
+   "tag": "cta",
+   "section": "sub",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "t": ""
+  },
+  {
+   "key": "eyebrow.cta[0].label",
+   "tag": "cta",
+   "section": "eyebrow",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "t": ""
+  },
+  {
+   "key": "wrap.cta[0].label",
+   "tag": "cta",
+   "section": "wrap",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "t": ""
   }
  ]
 }

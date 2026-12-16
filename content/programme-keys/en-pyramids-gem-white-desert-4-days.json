@@ -2,2247 +2,3560 @@
  "page": "pyramids-gem-white-desert-4-days",
  "reference": "en",
  "source": "pyramids-gem-white-desert-4-days/index.html",
- "count": 320,
+ "count": 323,
  "keys": [
   {
    "key": "head.title[0]",
    "tag": "title",
    "section": "head",
    "kind": "text",
-   "en": "Egypt Discovery and White Desert Safari - 4 Days / 3 Nights | Explore White Desert"
+   "en": "Egypt Discovery and White Desert Safari - 4 Days / 3 Nights | Explore White Desert",
+   "span": [
+    423,
+    505
+   ]
   },
   {
    "key": "head.meta-description[0]",
    "tag": "meta-description",
    "section": "head",
    "kind": "text",
-   "en": "Four days from Cairo with Explore White Desert: the Pyramids and the Sphinx, the Grand Egyptian Museum, Saqqara, the Black Desert and two nights camping in the White Desert. Pay after the trip."
+   "en": "Four days from Cairo with Explore White Desert: the Pyramids and the Sphinx, the Grand Egyptian Museum, Saqqara, the Black Desert and two nights camping in the White Desert. Pay after the trip.",
+   "span": [
+    547,
+    740
+   ]
   },
   {
    "key": "head.meta-og-title[0]",
    "tag": "meta-og-title",
    "section": "head",
    "kind": "text",
-   "en": "Egypt Discovery and White Desert Safari - 4 Days / 3 Nights"
+   "en": "Egypt Discovery and White Desert Safari - 4 Days / 3 Nights",
+   "span": [
+    1421,
+    1480
+   ]
   },
   {
    "key": "head.meta-og-description[0]",
    "tag": "meta-og-description",
    "section": "head",
    "kind": "text",
-   "en": "Four days from Cairo: Giza, the Grand Egyptian Museum, Saqqara, the Black Desert and two nights camping in the White Desert. One night in a Cairo hotel. Pay after the trip."
+   "en": "Four days from Cairo: Giza, the Grand Egyptian Museum, Saqqara, the Black Desert and two nights camping in the White Desert. One night in a Cairo hotel. Pay after the trip.",
+   "span": [
+    1523,
+    1695
+   ]
   },
   {
    "key": "head.meta-twitter-title[0]",
    "tag": "meta-twitter-title",
    "section": "head",
    "kind": "text",
-   "en": "Egypt Discovery and White Desert Safari - 4 Days / 3 Nights"
+   "en": "Egypt Discovery and White Desert Safari - 4 Days / 3 Nights",
+   "span": [
+    2230,
+    2289
+   ]
   },
   {
    "key": "head.meta-twitter-description[0]",
    "tag": "meta-twitter-description",
    "section": "head",
    "kind": "text",
-   "en": "Four days from Cairo: Giza, the Grand Egyptian Museum, Saqqara, the Black Desert and two nights camping in the White Desert. One night in a Cairo hotel. Pay after the trip."
+   "en": "Four days from Cairo: Giza, the Grand Egyptian Museum, Saqqara, the Black Desert and two nights camping in the White Desert. One night in a Cairo hotel. Pay after the trip.",
+   "span": [
+    2333,
+    2505
+   ]
   },
   {
    "key": "head.meta-og-image-alt[0]",
    "tag": "meta-og-image-alt",
    "section": "head",
    "kind": "text",
-   "en": "The Pyramids of Giza with a camel in the foreground"
+   "en": "The Pyramids of Giza with a camel in the foreground",
+   "span": [
+    2085,
+    2136
+   ]
   },
   {
    "key": "nav-in.img[0].alt",
    "tag": "img",
    "section": "nav-in",
    "kind": "alt",
-   "en": "Explore White Desert"
+   "en": "Explore White Desert",
+   "span": [
+    37202,
+    37222
+   ]
   },
   {
    "key": "es.img[0].alt",
    "tag": "img",
    "section": "es",
    "kind": "alt",
-   "en": "The Pyramids at Giza with a camel and rider in the foreground"
+   "en": "The Pyramids at Giza with a camel and rider in the foreground",
+   "span": [
+    40193,
+    40254
+   ]
   },
   {
    "key": "es.img[1].alt",
    "tag": "img",
    "section": "es",
    "kind": "alt",
-   "en": "The alabaster facade of the Grand Egyptian Museum and the obelisk in front of it"
+   "en": "The alabaster facade of the Grand Egyptian Museum and the obelisk in front of it",
+   "span": [
+    40547,
+    40627
+   ]
   },
   {
    "key": "es.img[2].alt",
    "tag": "img",
    "section": "es",
    "kind": "alt",
-   "en": "The colossal statue of Ramses II in the grand hall of the Grand Egyptian Museum"
+   "en": "The colossal statue of Ramses II in the grand hall of the Grand Egyptian Museum",
+   "span": [
+    40915,
+    40994
+   ]
   },
   {
    "key": "es.img[3].alt",
    "tag": "img",
    "section": "es",
    "kind": "alt",
-   "en": "The Pyramids of Giza seen through the great opening of the Grand Egyptian Museum"
+   "en": "The Pyramids of Giza seen through the great opening of the Grand Egyptian Museum",
+   "span": [
+    41288,
+    41368
+   ]
   },
   {
    "key": "es.img[4].alt",
    "tag": "img",
    "section": "es",
    "kind": "alt",
-   "en": "The Step Pyramid of Djoser at Saqqara in low sun"
+   "en": "The Step Pyramid of Djoser at Saqqara in low sun",
+   "span": [
+    41669,
+    41717
+   ]
   },
   {
    "key": "es.img[5].alt",
    "tag": "img",
    "section": "es",
    "kind": "alt",
-   "en": "A black volcanic mountain in the Black Desert near Bahariya"
+   "en": "A black volcanic mountain in the Black Desert near Bahariya",
+   "span": [
+    41996,
+    42055
+   ]
   },
   {
    "key": "es.img[6].alt",
    "tag": "img",
    "section": "es",
    "kind": "alt",
-   "en": "The whole rounded rock of Crystal Mountain with its fluted face and the sand at its foot"
+   "en": "The whole rounded rock of Crystal Mountain with its fluted face and the sand at its foot",
+   "span": [
+    42367,
+    42455
+   ]
   },
   {
    "key": "es.img[7].alt",
    "tag": "img",
    "section": "es",
    "kind": "alt",
-   "en": "Chalk formations in the White Desert under a red sunset"
+   "en": "Chalk formations in the White Desert under a red sunset",
+   "span": [
+    42740,
+    42795
+   ]
   },
   {
    "key": "es.img[8].alt",
    "tag": "img",
    "section": "es",
    "kind": "alt",
-   "en": "A guest standing on a chalk formation in the White Desert"
+   "en": "A guest standing on a chalk formation in the White Desert",
+   "span": [
+    43093,
+    43150
+   ]
   },
   {
    "key": "es.img[9].alt",
    "tag": "img",
    "section": "es",
    "kind": "alt",
-   "en": "The Chicken rock and the Mushroom rock side by side in the White Desert at golden hour"
+   "en": "The Chicken rock and the Mushroom rock side by side in the White Desert at golden hour",
+   "span": [
+    43443,
+    43529
+   ]
   },
   {
    "key": "es.img[10].alt",
    "tag": "img",
    "section": "es",
    "kind": "alt",
-   "en": "The Milky Way over the White Desert with a guest standing under it"
+   "en": "The Milky Way over the White Desert with a guest standing under it",
+   "span": [
+    43820,
+    43886
+   ]
   },
   {
    "key": "wrap.img[0].alt",
    "tag": "img",
    "section": "wrap",
    "kind": "alt",
-   "en": "Explore White Desert"
+   "en": "Explore White Desert",
+   "span": [
+    72581,
+    72601
+   ]
   },
   {
    "key": "nav-right.a[0].aria-label",
    "tag": "a",
    "section": "nav-right",
    "kind": "aria-label",
-   "en": "Book on WhatsApp"
+   "en": "Book on WhatsApp",
+   "span": [
+    37535,
+    37551
+   ]
   },
   {
    "key": "nav-right.a[1].aria-label",
    "tag": "a",
    "section": "nav-right",
    "kind": "aria-label",
-   "en": "Book on WhatsApp"
+   "en": "Book on WhatsApp",
+   "span": [
+    39220,
+    39236
+   ]
   },
   {
    "key": "subhero.section[0].aria-label",
    "tag": "section",
    "section": "subhero",
    "kind": "aria-label",
-   "en": "Giza, Saqqara and the White Desert in pictures"
+   "en": "Giza, Saqqara and the White Desert in pictures",
+   "span": [
+    39928,
+    39974
+   ]
   },
   {
    "key": "es.button[0].aria-label",
    "tag": "button",
    "section": "es",
    "kind": "aria-label",
-   "en": "Previous image"
+   "en": "Previous image",
+   "span": [
+    44119,
+    44133
+   ]
   },
   {
    "key": "es.button[1].aria-label",
    "tag": "button",
    "section": "es",
    "kind": "aria-label",
-   "en": "Next image"
+   "en": "Next image",
+   "span": [
+    44208,
+    44218
+   ]
   },
   {
    "key": "es.button[2].aria-label",
    "tag": "button",
    "section": "es",
    "kind": "aria-label",
-   "en": "Slide 1"
+   "en": "Slide 1",
+   "span": [
+    44294,
+    44301
+   ]
   },
   {
    "key": "es.button[3].aria-label",
    "tag": "button",
    "section": "es",
    "kind": "aria-label",
-   "en": "Slide 2"
+   "en": "Slide 2",
+   "span": [
+    44375,
+    44382
+   ]
   },
   {
    "key": "es.button[4].aria-label",
    "tag": "button",
    "section": "es",
    "kind": "aria-label",
-   "en": "Slide 3"
+   "en": "Slide 3",
+   "span": [
+    44436,
+    44443
+   ]
   },
   {
    "key": "es.button[5].aria-label",
    "tag": "button",
    "section": "es",
    "kind": "aria-label",
-   "en": "Slide 4"
+   "en": "Slide 4",
+   "span": [
+    44497,
+    44504
+   ]
   },
   {
    "key": "es.button[6].aria-label",
    "tag": "button",
    "section": "es",
    "kind": "aria-label",
-   "en": "Slide 5"
+   "en": "Slide 5",
+   "span": [
+    44558,
+    44565
+   ]
   },
   {
    "key": "es.button[7].aria-label",
    "tag": "button",
    "section": "es",
    "kind": "aria-label",
-   "en": "Slide 6"
+   "en": "Slide 6",
+   "span": [
+    44619,
+    44626
+   ]
   },
   {
    "key": "es.button[8].aria-label",
    "tag": "button",
    "section": "es",
    "kind": "aria-label",
-   "en": "Slide 7"
+   "en": "Slide 7",
+   "span": [
+    44680,
+    44687
+   ]
   },
   {
    "key": "es.button[9].aria-label",
    "tag": "button",
    "section": "es",
    "kind": "aria-label",
-   "en": "Slide 8"
+   "en": "Slide 8",
+   "span": [
+    44741,
+    44748
+   ]
   },
   {
    "key": "es.button[10].aria-label",
    "tag": "button",
    "section": "es",
    "kind": "aria-label",
-   "en": "Slide 9"
+   "en": "Slide 9",
+   "span": [
+    44802,
+    44809
+   ]
   },
   {
    "key": "es.button[11].aria-label",
    "tag": "button",
    "section": "es",
    "kind": "aria-label",
-   "en": "Slide 10"
+   "en": "Slide 10",
+   "span": [
+    44863,
+    44871
+   ]
   },
   {
    "key": "es.button[12].aria-label",
    "tag": "button",
    "section": "es",
    "kind": "aria-label",
-   "en": "Slide 11"
+   "en": "Slide 11",
+   "span": [
+    44925,
+    44933
+   ]
   },
   {
    "key": "eyebrow.a[0].aria-label",
    "tag": "a",
    "section": "eyebrow",
    "kind": "aria-label",
-   "en": "Instagram"
+   "en": "Instagram",
+   "span": [
+    63674,
+    63683
+   ]
   },
   {
    "key": "eyebrow.a[1].aria-label",
    "tag": "a",
    "section": "eyebrow",
    "kind": "aria-label",
-   "en": "Facebook"
+   "en": "Facebook",
+   "span": [
+    65941,
+    65949
+   ]
   },
   {
    "key": "eyebrow.a[2].aria-label",
    "tag": "a",
    "section": "eyebrow",
    "kind": "aria-label",
-   "en": "Google Business Profile"
+   "en": "Google Business Profile",
+   "span": [
+    66667,
+    66690
+   ]
   },
   {
    "key": "eyebrow.a[3].aria-label",
    "tag": "a",
    "section": "eyebrow",
    "kind": "aria-label",
-   "en": "Pinterest"
+   "en": "Pinterest",
+   "span": [
+    67317,
+    67326
+   ]
   },
   {
    "key": "eyebrow.a[4].aria-label",
    "tag": "a",
    "section": "eyebrow",
    "kind": "aria-label",
-   "en": "TripAdvisor"
+   "en": "TripAdvisor",
+   "span": [
+    68466,
+    68477
+   ]
   },
   {
    "key": "eyebrow.a[5].aria-label",
    "tag": "a",
    "section": "eyebrow",
    "kind": "aria-label",
-   "en": "YouTube"
+   "en": "YouTube",
+   "span": [
+    69389,
+    69396
+   ]
   },
   {
    "key": "ewd-nav.div[0].aria-label",
    "tag": "div",
    "section": "ewd-nav",
    "kind": "aria-label",
-   "en": "Menu"
+   "en": "Menu",
+   "span": [
+    80921,
+    80925
+   ]
   },
   {
    "key": "ewd-langs.div[0].aria-label",
    "tag": "div",
    "section": "ewd-langs",
    "kind": "aria-label",
-   "en": "Cookies"
+   "en": "Cookies",
+   "span": [
+    92323,
+    92330
+   ]
   },
   {
    "key": "ewd-top.span[0]",
    "tag": "span",
    "section": "ewd-top",
    "kind": "text",
-   "en": "★ 5.0 on TripAdvisor (15)"
+   "en": "★ 5.0 on TripAdvisor (15)",
+   "span": [
+    36488,
+    36519
+   ]
   },
   {
    "key": "ewd-top.a[0]",
    "tag": "a",
    "section": "ewd-top",
    "kind": "text",
-   "en": "WhatsApp"
+   "en": "WhatsApp",
+   "span": [
+    36937,
+    36945
+   ]
   },
   {
    "key": "nav-in.button[0]",
    "tag": "button",
    "section": "nav-in",
    "kind": "text",
-   "en": "Menu"
+   "en": "Menu",
+   "span": [
+    37106,
+    37110
+   ]
   },
   {
    "key": "nav-in.span[0]",
    "tag": "span",
    "section": "nav-in",
    "kind": "text",
-   "en": "Explore White Desert"
+   "en": "Explore White Desert",
+   "span": [
+    37249,
+    37269
+   ]
   },
   {
    "key": "nav-links.a[0]",
    "tag": "a",
    "section": "nav-links",
    "kind": "text",
-   "en": "Tours"
+   "en": "Tours",
+   "span": [
+    37321,
+    37326
+   ]
   },
   {
    "key": "nav-links.a[1]",
    "tag": "a",
    "section": "nav-links",
    "kind": "text",
-   "en": "The journey"
+   "en": "The journey",
+   "span": [
+    37350,
+    37361
+   ]
   },
   {
    "key": "nav-links.a[2]",
    "tag": "a",
    "section": "nav-links",
    "kind": "text",
-   "en": "The night"
+   "en": "The night",
+   "span": [
+    37382,
+    37391
+   ]
   },
   {
    "key": "nav-links.a[3]",
    "tag": "a",
    "section": "nav-links",
    "kind": "text",
-   "en": "FAQ"
+   "en": "FAQ",
+   "span": [
+    37411,
+    37414
+   ]
   },
   {
    "key": "nav-right.a[2]",
    "tag": "a",
    "section": "nav-right",
    "kind": "text",
-   "en": "EN"
+   "en": "EN",
+   "span": [
+    38428,
+    38430
+   ]
   },
   {
    "key": "nav-right.a[3]",
    "tag": "a",
    "section": "nav-right",
    "kind": "text",
-   "en": "DE"
+   "en": "DE",
+   "span": [
+    38449,
+    38451
+   ]
   },
   {
    "key": "nav-right.a[4]",
    "tag": "a",
    "section": "nav-right",
    "kind": "text",
-   "en": "FR"
+   "en": "FR",
+   "span": [
+    38470,
+    38472
+   ]
   },
   {
    "key": "nav-right.a[5]",
    "tag": "a",
    "section": "nav-right",
    "kind": "text",
-   "en": "ES"
+   "en": "ES",
+   "span": [
+    38491,
+    38493
+   ]
   },
   {
    "key": "nav-right.a[6]",
    "tag": "a",
    "section": "nav-right",
    "kind": "text",
-   "en": "IT"
+   "en": "IT",
+   "span": [
+    38512,
+    38514
+   ]
   },
   {
    "key": "nav-right.a[7]",
    "tag": "a",
    "section": "nav-right",
    "kind": "text",
-   "en": "PT"
+   "en": "PT",
+   "span": [
+    38533,
+    38535
+   ]
   },
   {
    "key": "nav-right.a[8]",
    "tag": "a",
    "section": "nav-right",
    "kind": "text",
-   "en": "NL"
+   "en": "NL",
+   "span": [
+    38554,
+    38556
+   ]
   },
   {
    "key": "nav-right.a[9]",
    "tag": "a",
    "section": "nav-right",
    "kind": "text",
-   "en": "AR"
+   "en": "AR",
+   "span": [
+    38575,
+    38577
+   ]
   },
   {
    "key": "nav-right.a[10]",
    "tag": "a",
    "section": "nav-right",
    "kind": "text",
-   "en": "RU"
+   "en": "RU",
+   "span": [
+    38596,
+    38598
+   ]
   },
   {
    "key": "nav-right.a[11]",
    "tag": "a",
    "section": "nav-right",
    "kind": "text",
-   "en": "PL"
+   "en": "PL",
+   "span": [
+    38617,
+    38619
+   ]
   },
   {
    "key": "nav-right.a[12]",
    "tag": "a",
    "section": "nav-right",
    "kind": "text",
-   "en": "SV"
+   "en": "SV",
+   "span": [
+    38638,
+    38640
+   ]
   },
   {
    "key": "nav-right.a[13]",
    "tag": "a",
    "section": "nav-right",
    "kind": "text",
-   "en": "DA"
+   "en": "DA",
+   "span": [
+    38659,
+    38661
+   ]
   },
   {
    "key": "nav-right.a[14]",
    "tag": "a",
    "section": "nav-right",
    "kind": "text",
-   "en": "CS"
+   "en": "CS",
+   "span": [
+    38680,
+    38682
+   ]
   },
   {
    "key": "nav-right.a[15]",
    "tag": "a",
    "section": "nav-right",
    "kind": "text",
-   "en": "JA"
+   "en": "JA",
+   "span": [
+    38701,
+    38703
+   ]
   },
   {
    "key": "nav-right.a[16]",
    "tag": "a",
    "section": "nav-right",
    "kind": "text",
-   "en": "KO"
+   "en": "KO",
+   "span": [
+    38722,
+    38724
+   ]
   },
   {
    "key": "nav-right.a[17]",
    "tag": "a",
    "section": "nav-right",
    "kind": "text",
-   "en": "ZH"
+   "en": "ZH",
+   "span": [
+    38743,
+    38745
+   ]
   },
   {
    "key": "nav-right.a[18]",
    "tag": "a",
    "section": "nav-right",
    "kind": "text",
-   "en": "TR"
+   "en": "TR",
+   "span": [
+    38764,
+    38766
+   ]
   },
   {
    "key": "es.span[0]",
    "tag": "span",
    "section": "es",
    "kind": "text",
-   "en": "Giza"
+   "en": "Giza",
+   "span": [
+    40337,
+    40341
+   ]
   },
   {
    "key": "es.span[1]",
    "tag": "span",
    "section": "es",
    "kind": "text",
-   "en": "The Pyramids and the camel"
+   "en": "The Pyramids and the camel",
+   "span": [
+    40370,
+    40396
+   ]
   },
   {
    "key": "es.span[2]",
    "tag": "span",
    "section": "es",
    "kind": "text",
-   "en": "Giza"
+   "en": "Giza",
+   "span": [
+    40709,
+    40713
+   ]
   },
   {
    "key": "es.span[3]",
    "tag": "span",
    "section": "es",
    "kind": "text",
-   "en": "The Grand Egyptian Museum"
+   "en": "The Grand Egyptian Museum",
+   "span": [
+    40742,
+    40767
+   ]
   },
   {
    "key": "es.span[4]",
    "tag": "span",
    "section": "es",
    "kind": "text",
-   "en": "Giza"
+   "en": "Giza",
+   "span": [
+    41076,
+    41080
+   ]
   },
   {
    "key": "es.span[5]",
    "tag": "span",
    "section": "es",
    "kind": "text",
-   "en": "Ramses II in the grand hall"
+   "en": "Ramses II in the grand hall",
+   "span": [
+    41109,
+    41136
+   ]
   },
   {
    "key": "es.span[6]",
    "tag": "span",
    "section": "es",
    "kind": "text",
-   "en": "Giza"
+   "en": "Giza",
+   "span": [
+    41450,
+    41454
+   ]
   },
   {
    "key": "es.span[7]",
    "tag": "span",
    "section": "es",
    "kind": "text",
-   "en": "The Pyramids through the museum"
+   "en": "The Pyramids through the museum",
+   "span": [
+    41483,
+    41514
+   ]
   },
   {
    "key": "es.span[8]",
    "tag": "span",
    "section": "es",
    "kind": "text",
-   "en": "Saqqara"
+   "en": "Saqqara",
+   "span": [
+    41799,
+    41806
+   ]
   },
   {
    "key": "es.span[9]",
    "tag": "span",
    "section": "es",
    "kind": "text",
-   "en": "The Step Pyramid"
+   "en": "The Step Pyramid",
+   "span": [
+    41835,
+    41851
+   ]
   },
   {
    "key": "es.span[10]",
    "tag": "span",
    "section": "es",
    "kind": "text",
-   "en": "Bahariya"
+   "en": "Bahariya",
+   "span": [
+    42137,
+    42145
+   ]
   },
   {
    "key": "es.span[11]",
    "tag": "span",
    "section": "es",
    "kind": "text",
-   "en": "The Black Desert"
+   "en": "The Black Desert",
+   "span": [
+    42174,
+    42190
+   ]
   },
   {
    "key": "es.span[12]",
    "tag": "span",
    "section": "es",
    "kind": "text",
-   "en": "Bahariya"
+   "en": "Bahariya",
+   "span": [
+    42537,
+    42545
+   ]
   },
   {
    "key": "es.span[13]",
    "tag": "span",
    "section": "es",
    "kind": "text",
-   "en": "Crystal Mountain"
+   "en": "Crystal Mountain",
+   "span": [
+    42574,
+    42590
+   ]
   },
   {
    "key": "es.span[14]",
    "tag": "span",
    "section": "es",
    "kind": "text",
-   "en": "The White Desert"
+   "en": "The White Desert",
+   "span": [
+    42877,
+    42893
+   ]
   },
   {
    "key": "es.span[15]",
    "tag": "span",
    "section": "es",
    "kind": "text",
-   "en": "The White Desert at sunset"
+   "en": "The White Desert at sunset",
+   "span": [
+    42922,
+    42948
+   ]
   },
   {
    "key": "es.span[16]",
    "tag": "span",
    "section": "es",
    "kind": "text",
-   "en": "The White Desert"
+   "en": "The White Desert",
+   "span": [
+    43232,
+    43248
+   ]
   },
   {
    "key": "es.span[17]",
    "tag": "span",
    "section": "es",
    "kind": "text",
-   "en": "The chalk field"
+   "en": "The chalk field",
+   "span": [
+    43277,
+    43292
+   ]
   },
   {
    "key": "es.span[18]",
    "tag": "span",
    "section": "es",
    "kind": "text",
-   "en": "The White Desert"
+   "en": "The White Desert",
+   "span": [
+    43611,
+    43627
+   ]
   },
   {
    "key": "es.span[19]",
    "tag": "span",
    "section": "es",
    "kind": "text",
-   "en": "The Mushroom and the Chicken"
+   "en": "The Mushroom and the Chicken",
+   "span": [
+    43656,
+    43684
+   ]
   },
   {
    "key": "es.span[20]",
    "tag": "span",
    "section": "es",
    "kind": "text",
-   "en": "The White Desert"
+   "en": "The White Desert",
+   "span": [
+    43968,
+    43984
+   ]
   },
   {
    "key": "es.span[21]",
    "tag": "span",
    "section": "es",
    "kind": "text",
-   "en": "The stars over the desert"
+   "en": "The stars over the desert",
+   "span": [
+    44013,
+    44038
+   ]
   },
   {
    "key": "wrap.h1[0]",
    "tag": "h1",
    "section": "wrap",
    "kind": "text",
-   "en": "Egypt Discovery & White Desert Safari"
+   "en": "Egypt Discovery & White Desert Safari",
+   "span": [
+    45093,
+    45134
+   ]
   },
   {
    "key": "wrap.p[0]",
    "tag": "p",
    "section": "wrap",
    "kind": "text",
-   "en": "4 Days / 3 Nights - Cairo & White Desert"
+   "en": "4 Days / 3 Nights - Cairo & White Desert",
+   "span": [
+    45195,
+    45239
+   ]
   },
   {
    "key": "wrap.p[1]",
    "tag": "p",
    "section": "wrap",
    "kind": "text",
-   "en": "2 nights in a Cairo hotel + 1 night desert camping"
+   "en": "2 nights in a Cairo hotel + 1 night desert camping",
+   "span": [
+    45283,
+    45333
+   ]
   },
   {
    "key": "wrap.div[0]",
    "tag": "div",
    "section": "wrap",
    "kind": "text",
-   "en": "Itinerary"
+   "en": "Itinerary",
+   "span": [
+    45358,
+    45367
+   ]
   },
   {
    "key": "eyebrow.p[0]",
    "tag": "p",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Starting and ending in Cairo"
+   "en": "Starting and ending in Cairo",
+   "span": [
+    45376,
+    45404
+   ]
   },
   {
    "key": "eyebrow.span[0]",
    "tag": "span",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Day 1 - Arrival in Cairo | Giza Pyramids & Egyptian Museum"
+   "en": "Day 1 - Arrival in Cairo | Giza Pyramids & Egyptian Museum",
+   "span": [
+    45496,
+    45558
+   ]
   },
   {
    "key": "eyebrow.li[0]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Meet and greet at Cairo International Airport by our representative."
+   "en": "Meet and greet at Cairo International Airport by our representative.",
+   "span": [
+    45583,
+    45651
+   ]
   },
   {
    "key": "eyebrow.li[1]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Assistance with arrival procedures and luggage."
+   "en": "Assistance with arrival procedures and luggage.",
+   "span": [
+    45660,
+    45707
+   ]
   },
   {
    "key": "eyebrow.li[2]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Private transfer to the Giza Plateau."
+   "en": "Private transfer to the Giza Plateau.",
+   "span": [
+    45716,
+    45753
+   ]
   },
   {
    "key": "eyebrow.li[3]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Great Pyramid of King Khufu."
+   "en": "Great Pyramid of King Khufu.",
+   "span": [
+    45815,
+    45843
+   ]
   },
   {
    "key": "eyebrow.li[4]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Pyramid of King Khafre."
+   "en": "Pyramid of King Khafre.",
+   "span": [
+    45852,
+    45875
+   ]
   },
   {
    "key": "eyebrow.li[5]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Pyramid of King Menkaure."
+   "en": "Pyramid of King Menkaure.",
+   "span": [
+    45884,
+    45909
+   ]
   },
   {
    "key": "eyebrow.li[6]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Enjoy panoramic views of the three pyramids and take memorable photos."
+   "en": "Enjoy panoramic views of the three pyramids and take memorable photos.",
+   "span": [
+    45928,
+    45998
+   ]
   },
   {
    "key": "eyebrow.li[7]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Visit the Great Sphinx and discover its fascinating history."
+   "en": "Visit the Great Sphinx and discover its fascinating history.",
+   "span": [
+    46007,
+    46067
+   ]
   },
   {
    "key": "eyebrow.li[8]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Enjoy lunch at a local restaurant."
+   "en": "Enjoy lunch at a local restaurant.",
+   "span": [
+    46076,
+    46110
+   ]
   },
   {
    "key": "eyebrow.li[9]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Visit the Grand Egyptian Museum and discover its remarkable collection of ancient Egyptian treasures."
+   "en": "Visit the Grand Egyptian Museum and discover its remarkable collection of ancient Egyptian treasures.",
+   "span": [
+    46119,
+    46220
+   ]
   },
   {
    "key": "eyebrow.li[10]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Transfer to your hotel in Cairo."
+   "en": "Transfer to your hotel in Cairo.",
+   "span": [
+    46229,
+    46261
+   ]
   },
   {
    "key": "eyebrow.li[11]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Hotel check-in and overnight in Cairo."
+   "en": "Hotel check-in and overnight in Cairo.",
+   "span": [
+    46270,
+    46308
+   ]
   },
   {
    "key": "eyebrow.span[1]",
    "tag": "span",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Day 2 - Saqqara | Discover Ancient Egypt"
+   "en": "Day 2 - Saqqara | Discover Ancient Egypt",
+   "span": [
+    46411,
+    46451
+   ]
   },
   {
    "key": "eyebrow.li[12]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Breakfast at the hotel."
+   "en": "Breakfast at the hotel.",
+   "span": [
+    46476,
+    46499
+   ]
   },
   {
    "key": "eyebrow.li[13]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Depart for Saqqara, one of Egypt’s most important archaeological sites."
+   "en": "Depart for Saqqara, one of Egypt’s most important archaeological sites.",
+   "span": [
+    46508,
+    46585
+   ]
   },
   {
    "key": "eyebrow.li[14]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Visit the Step Pyramid of King Djoser, the oldest major stone pyramid in Egypt."
+   "en": "Visit the Step Pyramid of King Djoser, the oldest major stone pyramid in Egypt.",
+   "span": [
+    46594,
+    46673
+   ]
   },
   {
    "key": "eyebrow.li[15]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Explore the surrounding ancient funerary complex."
+   "en": "Explore the surrounding ancient funerary complex.",
+   "span": [
+    46682,
+    46731
+   ]
   },
   {
    "key": "eyebrow.li[16]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Visit the ancient tombs and discover their beautiful wall paintings and inscriptions."
+   "en": "Visit the ancient tombs and discover their beautiful wall paintings and inscriptions.",
+   "span": [
+    46740,
+    46825
+   ]
   },
   {
    "key": "eyebrow.li[17]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Learn about the history of the Old Kingdom and the development of pyramid construction."
+   "en": "Learn about the history of the Old Kingdom and the development of pyramid construction.",
+   "span": [
+    46834,
+    46921
+   ]
   },
   {
    "key": "eyebrow.li[18]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Enjoy lunch at a local restaurant."
+   "en": "Enjoy lunch at a local restaurant.",
+   "span": [
+    46930,
+    46964
+   ]
   },
   {
    "key": "eyebrow.li[19]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Return to Cairo."
+   "en": "Return to Cairo.",
+   "span": [
+    46973,
+    46989
+   ]
   },
   {
    "key": "eyebrow.li[20]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Free time to relax or explore the city."
+   "en": "Free time to relax or explore the city.",
+   "span": [
+    46998,
+    47037
+   ]
   },
   {
    "key": "eyebrow.li[21]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Overnight at the hotel in Cairo."
+   "en": "Overnight at the hotel in Cairo.",
+   "span": [
+    47046,
+    47078
+   ]
   },
   {
    "key": "eyebrow.span[2]",
    "tag": "span",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Day 3 - Cairo to Bahariya Oasis | Black Desert & White Desert Camping"
+   "en": "Day 3 - Cairo to Bahariya Oasis | Black Desert & White Desert Camping",
+   "span": [
+    47181,
+    47254
+   ]
   },
   {
    "key": "eyebrow.li[22]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Early morning pickup from your hotel."
+   "en": "Early morning pickup from your hotel.",
+   "span": [
+    47279,
+    47316
+   ]
   },
   {
    "key": "eyebrow.li[23]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Drive from Cairo to Bahariya Oasis (approximately 4-5 hours)."
+   "en": "Drive from Cairo to Bahariya Oasis (approximately 4-5 hours).",
+   "span": [
+    47325,
+    47386
+   ]
   },
   {
    "key": "eyebrow.li[24]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Arrival at our guesthouse in Bahariya Oasis."
+   "en": "Arrival at our guesthouse in Bahariya Oasis.",
+   "span": [
+    47395,
+    47439
+   ]
   },
   {
    "key": "eyebrow.li[25]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Enjoy lunch and refreshments."
+   "en": "Enjoy lunch and refreshments.",
+   "span": [
+    47448,
+    47477
+   ]
   },
   {
    "key": "eyebrow.li[26]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Meet your local desert safari guide and start your adventure in a 4x4 Jeep."
+   "en": "Meet your local desert safari guide and start your adventure in a 4x4 Jeep.",
+   "span": [
+    47486,
+    47561
+   ]
   },
   {
    "key": "eyebrow.li[27]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Explore the Black Desert and its volcanic mountain landscapes."
+   "en": "Explore the Black Desert and its volcanic mountain landscapes.",
+   "span": [
+    47570,
+    47632
+   ]
   },
   {
    "key": "eyebrow.li[28]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Visit El Heiz Village and the Cold Spring."
+   "en": "Visit El Heiz Village and the Cold Spring.",
+   "span": [
+    47641,
+    47683
+   ]
   },
   {
    "key": "eyebrow.li[29]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Stop at Crystal Mountain, famous for its natural crystal formations."
+   "en": "Stop at Crystal Mountain, famous for its natural crystal formations.",
+   "span": [
+    47692,
+    47760
+   ]
   },
   {
    "key": "eyebrow.li[30]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Continue towards Agabat Valley, known for its spectacular limestone formations."
+   "en": "Continue towards Agabat Valley, known for its spectacular limestone formations.",
+   "span": [
+    47769,
+    47848
+   ]
   },
   {
    "key": "eyebrow.li[31]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Explore the beautiful desert scenery and enjoy photography stops."
+   "en": "Explore the beautiful desert scenery and enjoy photography stops.",
+   "span": [
+    47857,
+    47922
+   ]
   },
   {
    "key": "eyebrow.li[32]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Arrive at the White Desert National Park."
+   "en": "Arrive at the White Desert National Park.",
+   "span": [
+    47931,
+    47972
+   ]
   },
   {
    "key": "eyebrow.li[33]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Explore the extraordinary white chalk formations."
+   "en": "Explore the extraordinary white chalk formations.",
+   "span": [
+    47981,
+    48030
+   ]
   },
   {
    "key": "eyebrow.li[34]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Watch the sunset over the White Desert."
+   "en": "Watch the sunset over the White Desert.",
+   "span": [
+    48039,
+    48078
+   ]
   },
   {
    "key": "eyebrow.li[35]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Set up your campsite in the desert."
+   "en": "Set up your campsite in the desert.",
+   "span": [
+    48087,
+    48122
+   ]
   },
   {
    "key": "eyebrow.li[36]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Enjoy a traditional Bedouin dinner prepared by your desert team."
+   "en": "Enjoy a traditional Bedouin dinner prepared by your desert team.",
+   "span": [
+    48131,
+    48195
+   ]
   },
   {
    "key": "eyebrow.li[37]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Relax around the campfire and enjoy the incredible starry sky."
+   "en": "Relax around the campfire and enjoy the incredible starry sky.",
+   "span": [
+    48204,
+    48266
+   ]
   },
   {
    "key": "eyebrow.li[38]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "First night camping in the White Desert."
+   "en": "First night camping in the White Desert.",
+   "span": [
+    48275,
+    48315
+   ]
   },
   {
    "key": "eyebrow.span[3]",
    "tag": "span",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Day 4 - White Desert Exploration | Return to Cairo"
+   "en": "Day 4 - White Desert Exploration | Return to Cairo",
+   "span": [
+    48418,
+    48468
+   ]
   },
   {
    "key": "eyebrow.li[39]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Wake up to the peaceful atmosphere of the White Desert."
+   "en": "Wake up to the peaceful atmosphere of the White Desert.",
+   "span": [
+    48493,
+    48548
+   ]
   },
   {
    "key": "eyebrow.li[40]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Enjoy breakfast at the campsite."
+   "en": "Enjoy breakfast at the campsite.",
+   "span": [
+    48557,
+    48589
+   ]
   },
   {
    "key": "eyebrow.li[41]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Enjoy the beautiful morning views of the White Desert."
+   "en": "Enjoy the beautiful morning views of the White Desert.",
+   "span": [
+    48598,
+    48652
+   ]
   },
   {
    "key": "eyebrow.li[42]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Continue your 4x4 desert adventure."
+   "en": "Continue your 4x4 desert adventure.",
+   "span": [
+    48661,
+    48696
+   ]
   },
   {
    "key": "eyebrow.li[43]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Visit Magic Spring and enjoy the surrounding natural scenery."
+   "en": "Visit Magic Spring and enjoy the surrounding natural scenery.",
+   "span": [
+    48705,
+    48766
+   ]
   },
   {
    "key": "eyebrow.li[44]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Explore Big Valley and its impressive desert landscapes."
+   "en": "Explore Big Valley and its impressive desert landscapes.",
+   "span": [
+    48775,
+    48831
+   ]
   },
   {
    "key": "eyebrow.li[45]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Visit Paradise Window, one of the beautiful natural viewpoints in the area."
+   "en": "Visit Paradise Window, one of the beautiful natural viewpoints in the area.",
+   "span": [
+    48840,
+    48915
+   ]
   },
   {
    "key": "eyebrow.li[46]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Explore the Old White Desert and its unique chalk formations."
+   "en": "Explore the Old White Desert and its unique chalk formations.",
+   "span": [
+    48924,
+    48985
+   ]
   },
   {
    "key": "eyebrow.li[47]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Visit the famous Mushroom and Chicken rock formations."
+   "en": "Visit the famous Mushroom and Chicken rock formations.",
+   "span": [
+    48994,
+    49048
+   ]
   },
   {
    "key": "eyebrow.li[48]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Discover more extraordinary natural sculptures shaped by wind over thousands of years."
+   "en": "Discover more extraordinary natural sculptures shaped by wind over thousands of years.",
+   "span": [
+    49057,
+    49143
+   ]
   },
   {
    "key": "eyebrow.li[49]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Enjoy lunch in the desert."
+   "en": "Enjoy lunch in the desert.",
+   "span": [
+    49152,
+    49178
+   ]
   },
   {
    "key": "eyebrow.li[50]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Continue exploring the White Desert with stops for photography and relaxation."
+   "en": "Continue exploring the White Desert with stops for photography and relaxation.",
+   "span": [
+    49187,
+    49265
+   ]
   },
   {
    "key": "eyebrow.li[51]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Pack your camping equipment and prepare for departure."
+   "en": "Pack your camping equipment and prepare for departure.",
+   "span": [
+    49274,
+    49328
+   ]
   },
   {
    "key": "eyebrow.li[52]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Leave the White Desert and drive back towards Bahariya Oasis."
+   "en": "Leave the White Desert and drive back towards Bahariya Oasis.",
+   "span": [
+    49337,
+    49398
+   ]
   },
   {
    "key": "eyebrow.li[53]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Continue the journey from Bahariya Oasis to Cairo."
+   "en": "Continue the journey from Bahariya Oasis to Cairo.",
+   "span": [
+    49407,
+    49457
+   ]
   },
   {
    "key": "eyebrow.li[54]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Drop-off at Cairo International Airport or your preferred location."
+   "en": "Drop-off at Cairo International Airport or your preferred location.",
+   "span": [
+    49466,
+    49533
+   ]
   },
   {
    "key": "eyebrow.div[0]",
    "tag": "div",
    "section": "eyebrow",
    "kind": "text",
-   "en": "What’s included"
+   "en": "What’s included",
+   "span": [
+    49598,
+    49619
+   ]
   },
   {
    "key": "eyebrow.h2[0]",
    "tag": "h2",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Everything on this trip, in the price."
+   "en": "Everything on this trip, in the price.",
+   "span": [
+    49629,
+    49667
+   ]
   },
   {
    "key": "eyebrow.li[55]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Airport meet and greet service."
+   "en": "Airport meet and greet service.",
+   "span": [
+    49697,
+    49728
+   ]
   },
   {
    "key": "eyebrow.li[56]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Private airport transfers."
+   "en": "Private airport transfers.",
+   "span": [
+    49737,
+    49763
+   ]
   },
   {
    "key": "eyebrow.li[57]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Private air-conditioned transportation throughout the itinerary."
+   "en": "Private air-conditioned transportation throughout the itinerary.",
+   "span": [
+    49772,
+    49836
+   ]
   },
   {
    "key": "eyebrow.li[58]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "2 nights accommodation in a Cairo hotel."
+   "en": "2 nights accommodation in a Cairo hotel.",
+   "span": [
+    49845,
+    49885
+   ]
   },
   {
    "key": "eyebrow.li[59]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "1 night camping in the White Desert."
+   "en": "1 night camping in the White Desert.",
+   "span": [
+    49894,
+    49930
+   ]
   },
   {
    "key": "eyebrow.li[60]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "4x4 Jeep safari in the Western Desert."
+   "en": "4x4 Jeep safari in the Western Desert.",
+   "span": [
+    49939,
+    49977
+   ]
   },
   {
    "key": "eyebrow.li[61]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Professional local desert safari guide."
+   "en": "Professional local desert safari guide.",
+   "span": [
+    49986,
+    50025
+   ]
   },
   {
    "key": "eyebrow.li[62]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "All camping equipment (tents, mattresses and sleeping bags)."
+   "en": "All camping equipment (tents, mattresses and sleeping bags).",
+   "span": [
+    50034,
+    50094
+   ]
   },
   {
    "key": "eyebrow.li[63]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Meals during the desert safari."
+   "en": "Meals during the desert safari.",
+   "span": [
+    50103,
+    50134
+   ]
   },
   {
    "key": "eyebrow.li[64]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Breakfast at the Cairo hotel."
+   "en": "Breakfast at the Cairo hotel.",
+   "span": [
+    50143,
+    50172
+   ]
   },
   {
    "key": "eyebrow.li[65]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Bottled water and soft drinks during the desert safari."
+   "en": "Bottled water and soft drinks during the desert safari.",
+   "span": [
+    50181,
+    50236
+   ]
   },
   {
    "key": "eyebrow.li[66]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Entrance fees and permits for the mentioned desert safari areas."
+   "en": "Entrance fees and permits for the mentioned desert safari areas.",
+   "span": [
+    50245,
+    50309
+   ]
   },
   {
    "key": "eyebrow.li[67]",
    "tag": "li",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Not included: entrance tickets to the Grand Egyptian Museum, the Pyramids and Saqqara."
+   "en": "Not included: entrance tickets to the Grand Egyptian Museum, the Pyramids and Saqqara.",
+   "span": [
+    50351,
+    50437
+   ]
   },
   {
    "key": "eyebrow.p[1]",
    "tag": "p",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Explore White Desert"
+   "en": "Explore White Desert",
+   "span": [
+    50490,
+    50510
+   ]
   },
   {
    "key": "eyebrow.p[2]",
    "tag": "p",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Discover Ancient Egypt. Experience the Magic of the Desert."
+   "en": "Discover Ancient Egypt. Experience the Magic of the Desert.",
+   "span": [
+    50540,
+    50599
+   ]
   },
   {
    "key": "ewd-top-price.span[0]",
    "tag": "span",
    "section": "ewd-top-price",
    "kind": "text",
-   "en": "from $595"
+   "en": "from $595",
+   "span": [
+    50977,
+    50986
+   ]
   },
   {
    "key": "ewd-top-price.span[1]",
    "tag": "span",
    "section": "ewd-top-price",
    "kind": "text",
-   "en": "per person, and you pay after the trip"
+   "en": "per person, and you pay after the trip",
+   "span": [
+    51038,
+    51076
+   ]
   },
   {
    "key": "ewd-top-price.p[0]",
    "tag": "p",
    "section": "ewd-top-price",
    "kind": "text",
-   "en": "Or send the form below and we reply within 10 minutes."
+   "en": "Or send the form below and we reply within 10 minutes.",
+   "span": [
+    52380,
+    52434
+   ]
   },
   {
    "key": "ewd-top-price.h2[0]",
    "tag": "h2",
    "section": "ewd-top-price",
    "kind": "text",
-   "en": "Tell us your date"
+   "en": "Tell us your date",
+   "span": [
+    52475,
+    52492
+   ]
   },
   {
    "key": "ewd-top-price.span[2]",
    "tag": "span",
    "section": "ewd-top-price",
    "kind": "text",
-   "en": "Your name"
+   "en": "Your name",
+   "span": [
+    52575,
+    52584
+   ]
   },
   {
    "key": "ewd-top-price.span[3]",
    "tag": "span",
    "section": "ewd-top-price",
    "kind": "text",
-   "en": "Your date"
+   "en": "Your date",
+   "span": [
+    52689,
+    52698
+   ]
   },
   {
    "key": "ewd-top-price.span[4]",
    "tag": "span",
    "section": "ewd-top-price",
    "kind": "text",
-   "en": "People"
+   "en": "People",
+   "span": [
+    52776,
+    52782
+   ]
   },
   {
    "key": "ewd-top-price.span[5]",
    "tag": "span",
    "section": "ewd-top-price",
    "kind": "text",
-   "en": "WhatsApp number"
+   "en": "WhatsApp number",
+   "span": [
+    53032,
+    53047
+   ]
   },
   {
    "key": "ewd-top-price.span[6]",
    "tag": "span",
    "section": "ewd-top-price",
    "kind": "text",
-   "en": "Email (optional)"
+   "en": "Email (optional)",
+   "span": [
+    53150,
+    53166
+   ]
   },
   {
    "key": "ewd-top-price.span[7]",
    "tag": "span",
    "section": "ewd-top-price",
    "kind": "text",
-   "en": "Pickup area in Cairo"
+   "en": "Pickup area in Cairo",
+   "span": [
+    53266,
+    53286
+   ]
   },
   {
    "key": "ewd-top-price.span[8]",
    "tag": "span",
    "section": "ewd-top-price",
    "kind": "text",
-   "en": "Anything we should know (optional)"
+   "en": "Anything we should know (optional)",
+   "span": [
+    53439,
+    53473
+   ]
   },
   {
    "key": "enq-actions.button[0]",
    "tag": "button",
    "section": "enq-actions",
    "kind": "text",
-   "en": "Send enquiry"
+   "en": "Send enquiry",
+   "span": [
+    53801,
+    53813
+   ]
   },
   {
    "key": "wrap.p[2]",
    "tag": "p",
    "section": "wrap",
    "kind": "text",
-   "en": "The white marker is the White Desert, about 500 km southwest of Cairo - we drive you there and back."
+   "en": "The white marker is the White Desert, about 500 km southwest of Cairo - we drive you there and back.",
+   "span": [
+    54369,
+    54469
+   ]
   },
   {
    "key": "wrap.div[1]",
    "tag": "div",
    "section": "wrap",
    "kind": "text",
-   "en": "All four programs"
+   "en": "All four programs",
+   "span": [
+    54604,
+    54621
+   ]
   },
   {
    "key": "eyebrow.h2[1]",
    "tag": "h2",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Other ways to do this trip."
+   "en": "Other ways to do this trip.",
+   "span": [
+    54631,
+    54658
+   ]
   },
   {
    "key": "eyebrow.p[3]",
    "tag": "p",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Every program starts and ends at any address in Cairo you choose, with the same Bedouin team and the same 4x4."
+   "en": "Every program starts and ends at any address in Cairo you choose, with the same Bedouin team and the same 4x4.",
+   "span": [
+    54679,
+    54789
+   ]
   },
   {
    "key": "eyebrow.a[6]",
    "tag": "a",
    "section": "eyebrow",
    "kind": "text",
-   "en": "01 · White Desert Safari"
+   "en": "01 · White Desert Safari",
+   "span": [
+    54960,
+    54991
+   ]
   },
   {
    "key": "eyebrow.a[7]",
    "tag": "a",
    "section": "eyebrow",
    "kind": "text",
-   "en": "02 · White Desert Explorer"
+   "en": "02 · White Desert Explorer",
+   "span": [
+    55151,
+    55184
+   ]
   },
   {
    "key": "eyebrow.a[8]",
    "tag": "a",
    "section": "eyebrow",
    "kind": "text",
-   "en": "03 · White Desert & Bahariya Adventure"
+   "en": "03 · White Desert & Bahariya Adventure",
+   "span": [
+    55345,
+    55394
+   ]
   },
   {
    "key": "eyebrow.a[9]",
    "tag": "a",
    "section": "eyebrow",
    "kind": "text",
-   "en": "04 · White Desert, Bahariya & Gara Cave"
+   "en": "04 · White Desert, Bahariya & Gara Cave",
+   "span": [
+    55553,
+    55603
+   ]
   },
   {
    "key": "wrap.div[2]",
    "tag": "div",
    "section": "wrap",
    "kind": "text",
-   "en": "Reviews"
+   "en": "Reviews",
+   "span": [
+    55728,
+    55735
+   ]
   },
   {
    "key": "eyebrow.h2[2]",
    "tag": "h2",
    "section": "eyebrow",
    "kind": "text",
-   "en": "What travelers say."
+   "en": "What travelers say.",
+   "span": [
+    55745,
+    55764
+   ]
   },
   {
    "key": "score.div[0]",
    "tag": "div",
    "section": "score",
    "kind": "text",
-   "en": "★★★★★"
+   "en": "★★★★★",
+   "span": [
+    55841,
+    55876
+   ]
   },
   {
    "key": "stars.b[0]",
    "tag": "b",
    "section": "stars",
    "kind": "text",
-   "en": "5.0 out of 5 from 15 reviews on TripAdvisor."
+   "en": "5.0 out of 5 from 15 reviews on TripAdvisor.",
+   "span": [
+    55940,
+    55984
+   ]
   },
   {
    "key": "stars.b[1]",
    "tag": "b",
    "section": "stars",
    "kind": "text",
-   "en": "Explore White Desert Bawiti"
+   "en": "Explore White Desert Bawiti",
+   "span": [
+    56069,
+    56096
+   ]
   },
   {
    "key": "stars.a[0]",
    "tag": "a",
    "section": "stars",
    "kind": "text",
-   "en": "Read the reviews on TripAdvisor →"
+   "en": "Read the reviews on TripAdvisor →",
+   "span": [
+    56400,
+    56438
+   ]
   },
   {
    "key": "stars.div[0]",
    "tag": "div",
    "section": "stars",
    "kind": "text",
-   "en": "★★★★★"
+   "en": "★★★★★",
+   "span": [
+    56719,
+    56754
+   ]
   },
   {
    "key": "stars.p[0]",
    "tag": "p",
    "section": "stars",
    "kind": "text",
-   "en": "\"Dinner was incredible: wood-fired meat, soup, vegetables and rice. … We were also lucky enough to see shooting stars!\""
+   "en": "\"Dinner was incredible: wood-fired meat, soup, vegetables and rice. … We were also lucky enough to see shooting stars!\"",
+   "span": [
+    56788,
+    56907
+   ]
   },
   {
    "key": "stars.b[2]",
    "tag": "b",
    "section": "stars",
    "kind": "text",
-   "en": "Anaëlle O"
+   "en": "Anaëlle O",
+   "span": [
+    56972,
+    56986
+   ]
   },
   {
    "key": "stars.div[1]",
    "tag": "div",
    "section": "stars",
    "kind": "text",
-   "en": "★★★★★"
+   "en": "★★★★★",
+   "span": [
+    57180,
+    57215
+   ]
   },
   {
    "key": "stars.p[1]",
    "tag": "p",
    "section": "stars",
    "kind": "text",
-   "en": "\"A beautiful, peaceful, moonlit night in the White Desert, with tea by the fire. Karim was a great guide, and I really appreciated the relaxed pace of the experience. Highly recommended!\""
+   "en": "\"A beautiful, peaceful, moonlit night in the White Desert, with tea by the fire. Karim was a great guide, and I really appreciated the relaxed pace of the experience. Highly recommended!\"",
+   "span": [
+    57249,
+    57436
+   ]
   },
   {
    "key": "stars.b[3]",
    "tag": "b",
    "section": "stars",
    "kind": "text",
-   "en": "Flo K"
+   "en": "Flo K",
+   "span": [
+    57501,
+    57506
+   ]
   },
   {
    "key": "stars.div[2]",
    "tag": "div",
    "section": "stars",
    "kind": "text",
-   "en": "★★★★★"
+   "en": "★★★★★",
+   "span": [
+    57700,
+    57735
+   ]
   },
   {
    "key": "stars.p[2]",
    "tag": "p",
    "section": "stars",
    "kind": "text",
-   "en": "\"It was a perfect experience in every way, and the team was very respectful and polite. A hospitable and fun team.\""
+   "en": "\"It was a perfect experience in every way, and the team was very respectful and polite. A hospitable and fun team.\"",
+   "span": [
+    57769,
+    57884
+   ]
   },
   {
    "key": "stars.b[4]",
    "tag": "b",
    "section": "stars",
    "kind": "text",
-   "en": "Mehmetcan K"
+   "en": "Mehmetcan K",
+   "span": [
+    57949,
+    57960
+   ]
   },
   {
    "key": "wrap.div[3]",
    "tag": "div",
    "section": "wrap",
    "kind": "text",
-   "en": "FAQ"
+   "en": "FAQ",
+   "span": [
+    58222,
+    58225
+   ]
   },
   {
    "key": "eyebrow.h2[3]",
    "tag": "h2",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Questions, answered."
+   "en": "Questions, answered.",
+   "span": [
+    58235,
+    58255
+   ]
   },
   {
    "key": "eyebrow.summary[0]",
    "tag": "summary",
    "section": "eyebrow",
    "kind": "text",
-   "en": "How do I book and pay?"
+   "en": "How do I book and pay?",
+   "span": [
+    58278,
+    58300
+   ]
   },
   {
    "key": "eyebrow.a[10]",
    "tag": "a",
    "section": "eyebrow",
    "kind": "text",
-   "en": "what is included and what is not"
+   "en": "what is included and what is not",
+   "span": [
+    58528,
+    58560
+   ]
   },
   {
    "key": "eyebrow.a[11]",
    "tag": "a",
    "section": "eyebrow",
    "kind": "text",
-   "en": "booking, payment and cancellation policy"
+   "en": "booking, payment and cancellation policy",
+   "span": [
+    58655,
+    58695
+   ]
   },
   {
    "key": "eyebrow.summary[1]",
    "tag": "summary",
    "section": "eyebrow",
    "kind": "text",
-   "en": "When does the trip start and end?"
+   "en": "When does the trip start and end?",
+   "span": [
+    58732,
+    58765
+   ]
   },
   {
    "key": "eyebrow.a[12]",
    "tag": "a",
    "section": "eyebrow",
    "kind": "text",
-   "en": "how pickup in Cairo works"
+   "en": "how pickup in Cairo works",
+   "span": [
+    59043,
+    59068
+   ]
   },
   {
    "key": "eyebrow.a[13]",
    "tag": "a",
    "section": "eyebrow",
    "kind": "text",
-   "en": "whether the desert fits your stop"
+   "en": "whether the desert fits your stop",
+   "span": [
+    59164,
+    59197
+   ]
   },
   {
    "key": "eyebrow.summary[2]",
    "tag": "summary",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Is the trip suitable for solo travelers and women?"
+   "en": "Is the trip suitable for solo travelers and women?",
+   "span": [
+    59234,
+    59284
+   ]
   },
   {
    "key": "eyebrow.p[4]",
    "tag": "p",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Yes. Trips run in small groups of 1 to 10 people, and many of our guests are women traveling solo from Europe. You are part of a friendly group the whole way."
+   "en": "Yes. Trips run in small groups of 1 to 10 people, and many of our guests are women traveling solo from Europe. You are part of a friendly group the whole way.",
+   "span": [
+    59297,
+    59455
+   ]
   },
   {
    "key": "eyebrow.summary[3]",
    "tag": "summary",
    "section": "eyebrow",
    "kind": "text",
-   "en": "What should I bring?"
+   "en": "What should I bring?",
+   "span": [
+    59487,
+    59507
+   ]
   },
   {
    "key": "eyebrow.p[5]",
    "tag": "p",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Warm layers for the desert night, sunscreen, sunglasses and a camera. We handle the driving, the camp and the cooking."
+   "en": "Warm layers for the desert night, sunscreen, sunglasses and a camera. We handle the driving, the camp and the cooking.",
+   "span": [
+    59520,
+    59638
+   ]
   },
   {
    "key": "eyebrow.summary[4]",
    "tag": "summary",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Which languages do you speak?"
+   "en": "Which languages do you speak?",
+   "span": [
+    59670,
+    59699
+   ]
   },
   {
    "key": "eyebrow.p[6]",
    "tag": "p",
    "section": "eyebrow",
    "kind": "text",
-   "en": "The guides on the trip speak Arabic and English. Our team also answers messages in French, Italian, German, Korean and Spanish."
+   "en": "The guides on the trip speak Arabic and English. Our team also answers messages in French, Italian, German, Korean and Spanish.",
+   "span": [
+    59712,
+    59839
+   ]
   },
   {
    "key": "eyebrow.summary[5]",
    "tag": "summary",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Can we bring alcohol?"
+   "en": "Can we bring alcohol?",
+   "span": [
+    59871,
+    59892
+   ]
   },
   {
    "key": "eyebrow.p[7]",
    "tag": "p",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Ask us when you book; the answer depends on the group and the camp, and we would rather tell you honestly in the chat than have you guess."
+   "en": "Ask us when you book; the answer depends on the group and the camp, and we would rather tell you honestly in the chat than have you guess.",
+   "span": [
+    59905,
+    60043
+   ]
   },
   {
    "key": "eyebrow.summary[6]",
    "tag": "summary",
    "section": "eyebrow",
    "kind": "text",
-   "en": "What if the night is cloudy?"
+   "en": "What if the night is cloudy?",
+   "span": [
+    60075,
+    60103
+   ]
   },
   {
    "key": "eyebrow.p[8]",
    "tag": "p",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Then it is cloudy. The trip does not depend on the stars, and a cloudy night in the desert is still a night in the desert."
+   "en": "Then it is cloudy. The trip does not depend on the stars, and a cloudy night in the desert is still a night in the desert.",
+   "span": [
+    60116,
+    60238
+   ]
   },
   {
    "key": "eyebrow.summary[7]",
    "tag": "summary",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Where do I leave my luggage?"
+   "en": "Where do I leave my luggage?",
+   "span": [
+    60270,
+    60298
+   ]
   },
   {
    "key": "eyebrow.p[9]",
    "tag": "p",
    "section": "eyebrow",
    "kind": "text",
-   "en": "At your hotel in Cairo before you set off, or at the guesthouse in Bahariya on the way back. Bring a small bag for the two camping nights; there is no room for a suitcase in the 4x4 with four people in it."
+   "en": "At your hotel in Cairo before you set off, or at the guesthouse in Bahariya on the way back. Bring a small bag for the two camping nights; there is no room for a suitcase in the 4x4 with four people in it.",
+   "span": [
+    60311,
+    60516
+   ]
   },
   {
    "key": "eyebrow.summary[8]",
    "tag": "summary",
    "section": "eyebrow",
    "kind": "text",
-   "en": "What if someone gets ill at camp?"
+   "en": "What if someone gets ill at camp?",
+   "span": [
+    60548,
+    60581
+   ]
   },
   {
    "key": "eyebrow.p[10]",
    "tag": "p",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Tell your guide. Blankets are at the camp and the car is there; the honest limit is that a doctor is in Bahariya or Cairo, not in the desert, which is why we ask about medical conditions before you book."
+   "en": "Tell your guide. Blankets are at the camp and the car is there; the honest limit is that a doctor is in Bahariya or Cairo, not in the desert, which is why we ask about medical conditions before you book.",
+   "span": [
+    60594,
+    60797
+   ]
   },
   {
    "key": "wrap.h2[0]",
    "tag": "h2",
    "section": "wrap",
    "kind": "text",
-   "en": "Ready to sleep under the stars?"
+   "en": "Ready to sleep under the stars?",
+   "span": [
+    60882,
+    60913
+   ]
   },
   {
    "key": "wrap.p[3]",
    "tag": "p",
    "section": "wrap",
    "kind": "text",
-   "en": "Message us on WhatsApp and we'll send you the price and the next available dates. Winter dates fill up fast."
+   "en": "Message us on WhatsApp and we'll send you the price and the next available dates. Winter dates fill up fast.",
+   "span": [
+    60921,
+    61029
+   ]
   },
   {
    "key": "wrap.a[0]",
    "tag": "a",
    "section": "wrap",
    "kind": "text",
-   "en": "Ask us on WhatsApp →"
+   "en": "Ask us on WhatsApp →",
+   "span": [
+    62601,
+    62626
+   ]
   },
   {
    "key": "ewd-proof.b[0]",
    "tag": "b",
    "section": "ewd-proof",
    "kind": "text",
-   "en": "Why travelers trust us:"
+   "en": "Why travelers trust us:",
+   "span": [
+    62817,
+    62840
+   ]
   },
   {
    "key": "ewd-proof.a[0]",
    "tag": "a",
    "section": "ewd-proof",
    "kind": "text",
-   "en": "read them"
+   "en": "read them",
+   "span": [
+    62944,
+    62953
+   ]
   },
   {
    "key": "wrap.a[1]",
    "tag": "a",
    "section": "wrap",
    "kind": "text",
-   "en": "Leave a review on Google"
+   "en": "Leave a review on Google",
+   "span": [
+    63211,
+    63235
+   ]
   },
   {
    "key": "wrap.div[4]",
    "tag": "div",
    "section": "wrap",
    "kind": "text",
-   "en": "Find us"
+   "en": "Find us",
+   "span": [
+    63388,
+    63395
+   ]
   },
   {
    "key": "eyebrow.h2[4]",
    "tag": "h2",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Where else to find us"
+   "en": "Where else to find us",
+   "span": [
+    63405,
+    63426
+   ]
   },
   {
    "key": "eyebrow.p[11]",
    "tag": "p",
    "section": "eyebrow",
    "kind": "text",
-   "en": "Our accounts on the platforms you already use, and the listings you can check before you book."
+   "en": "Our accounts on the platforms you already use, and the listings you can check before you book.",
+   "span": [
+    63447,
+    63541
+   ]
   },
   {
    "key": "wrap.h2[1]",
    "tag": "h2",
    "section": "wrap",
    "kind": "text",
-   "en": "Where this trip goes next"
+   "en": "Where this trip goes next",
+   "span": [
+    70133,
+    70158
+   ]
   },
   {
    "key": "wrap.a[2]",
    "tag": "a",
    "section": "wrap",
    "kind": "text",
-   "en": "The White Desert, the place"
+   "en": "The White Desert, the place",
+   "span": [
+    70215,
+    70242
+   ]
   },
   {
    "key": "wrap.a[3]",
    "tag": "a",
    "section": "wrap",
    "kind": "text",
-   "en": "Is the White Desert worth it?"
+   "en": "Is the White Desert worth it?",
+   "span": [
+    70347,
+    70376
+   ]
   },
   {
    "key": "wrap.a[4]",
    "tag": "a",
    "section": "wrap",
    "kind": "text",
-   "en": "Overnight camping in the White Desert from Cairo"
+   "en": "Overnight camping in the White Desert from Cairo",
+   "span": [
+    70486,
+    70534
+   ]
   },
   {
    "key": "wrap.a[5]",
    "tag": "a",
    "section": "wrap",
    "kind": "text",
-   "en": "The best time to visit the White Desert"
+   "en": "The best time to visit the White Desert",
+   "span": [
+    70644,
+    70683
+   ]
   },
   {
    "key": "wrap.a[6]",
    "tag": "a",
    "section": "wrap",
    "kind": "text",
-   "en": "What to pack for a night in the White Desert"
+   "en": "What to pack for a night in the White Desert",
+   "span": [
+    70804,
+    70848
+   ]
   },
   {
    "key": "wrap.a[7]",
    "tag": "a",
    "section": "wrap",
    "kind": "text",
-   "en": "The Black Desert, Egypt"
+   "en": "The Black Desert, Egypt",
+   "span": [
+    70949,
+    70972
+   ]
   },
   {
    "key": "wrap.a[8]",
    "tag": "a",
    "section": "wrap",
    "kind": "text",
-   "en": "White Desert tour price"
+   "en": "White Desert tour price",
+   "span": [
+    71084,
+    71107
+   ]
   },
   {
    "key": "wrap.a[9]",
    "tag": "a",
    "section": "wrap",
    "kind": "text",
-   "en": "Bahariya White Desert tour"
+   "en": "Bahariya White Desert tour",
+   "span": [
+    71220,
+    71246
+   ]
   },
   {
    "key": "wrap.a[10]",
    "tag": "a",
    "section": "wrap",
    "kind": "text",
-   "en": "Three-day White Desert safari with Gara Cave"
+   "en": "Three-day White Desert safari with Gara Cave",
+   "span": [
+    71351,
+    71395
+   ]
   },
   {
    "key": "wrap.a[11]",
    "tag": "a",
    "section": "wrap",
    "kind": "text",
-   "en": "Pickup in Cairo"
+   "en": "Pickup in Cairo",
+   "span": [
+    71491,
+    71506
+   ]
   },
   {
    "key": "wrap.a[12]",
    "tag": "a",
    "section": "wrap",
    "kind": "text",
-   "en": "Stargazing in the White Desert"
+   "en": "Stargazing in the White Desert",
+   "span": [
+    71591,
+    71621
+   ]
   },
   {
    "key": "wrap.a[13]",
    "tag": "a",
    "section": "wrap",
    "kind": "text",
-   "en": "White Desert photography tour"
+   "en": "White Desert photography tour",
+   "span": [
+    71709,
+    71738
+   ]
   },
   {
    "key": "wrap.a[14]",
    "tag": "a",
    "section": "wrap",
    "kind": "text",
-   "en": "White Desert travel guides"
+   "en": "White Desert travel guides",
+   "span": [
+    71807,
+    71833
+   ]
   },
   {
    "key": "wrap.a[15]",
    "tag": "a",
    "section": "wrap",
    "kind": "text",
-   "en": "Reviews from real trips"
+   "en": "Reviews from real trips",
+   "span": [
+    71904,
+    71927
+   ]
   },
   {
    "key": "wrap.a[16]",
    "tag": "a",
    "section": "wrap",
    "kind": "text",
-   "en": "All White Desert questions"
+   "en": "All White Desert questions",
+   "span": [
+    71989,
+    72015
+   ]
   },
   {
    "key": "wrap.a[17]",
    "tag": "a",
    "section": "wrap",
    "kind": "text",
-   "en": "New Year in the White Desert"
+   "en": "New Year in the White Desert",
+   "span": [
+    72078,
+    72106
+   ]
   },
   {
    "key": "wrap.a[18]",
    "tag": "a",
    "section": "wrap",
    "kind": "text",
-   "en": "Valentine's in the White Desert"
+   "en": "Valentine's in the White Desert",
+   "span": [
+    72171,
+    72202
+   ]
   },
   {
    "key": "wrap.a[19]",
    "tag": "a",
    "section": "wrap",
    "kind": "text",
-   "en": "Orthodox Christmas in the White Desert"
+   "en": "Orthodox Christmas in the White Desert",
+   "span": [
+    72281,
+    72319
+   ]
   },
   {
    "key": "wrap.b[0]",
    "tag": "b",
    "section": "wrap",
    "kind": "text",
-   "en": "Explore White Desert"
+   "en": "Explore White Desert",
+   "span": [
+    72667,
+    72687
+   ]
   },
   {
    "key": "footnav.a[0]",
    "tag": "a",
    "section": "footnav",
    "kind": "text",
-   "en": "Home"
+   "en": "Home",
+   "span": [
+    72750,
+    72754
+   ]
   },
   {
    "key": "footnav.a[1]",
    "tag": "a",
    "section": "footnav",
    "kind": "text",
-   "en": "Itinerary"
+   "en": "Itinerary",
+   "span": [
+    72797,
+    72806
+   ]
   },
   {
    "key": "footnav.a[2]",
    "tag": "a",
    "section": "footnav",
    "kind": "text",
-   "en": "FAQ"
+   "en": "FAQ",
+   "span": [
+    72826,
+    72829
+   ]
   },
   {
    "key": "footguides.a[0]",
    "tag": "a",
    "section": "footguides",
    "kind": "text",
-   "en": "All guides"
+   "en": "All guides",
+   "span": [
+    72882,
+    72892
+   ]
   },
   {
    "key": "social.a[0]",
    "tag": "a",
    "section": "social",
    "kind": "text",
-   "en": "Instagram"
+   "en": "Instagram",
+   "span": [
+    72995,
+    73004
+   ]
   },
   {
    "key": "social.a[1]",
    "tag": "a",
    "section": "social",
    "kind": "text",
-   "en": "Facebook"
+   "en": "Facebook",
+   "span": [
+    73088,
+    73096
+   ]
   },
   {
    "key": "social.a[2]",
    "tag": "a",
    "section": "social",
    "kind": "text",
-   "en": "TripAdvisor"
+   "en": "TripAdvisor",
+   "span": [
+    73254,
+    73265
+   ]
   },
   {
    "key": "social.a[3]",
    "tag": "a",
    "section": "social",
    "kind": "text",
-   "en": "WhatsApp +20 127 822 0004"
+   "en": "WhatsApp +20 127 822 0004",
+   "span": [
+    73671,
+    73696
+   ]
   },
   {
    "key": "social.a[4]",
    "tag": "a",
    "section": "social",
    "kind": "text",
-   "en": "LINE"
+   "en": "LINE",
+   "span": [
+    73833,
+    73837
+   ]
   },
   {
    "key": "social.a[5]",
    "tag": "a",
    "section": "social",
    "kind": "text",
-   "en": "KakaoTalk"
+   "en": "KakaoTalk",
+   "span": [
+    73997,
+    74006
+   ]
   },
   {
    "key": "social.a[6]",
    "tag": "a",
    "section": "social",
    "kind": "text",
-   "en": "Brownbook"
+   "en": "Brownbook",
+   "span": [
+    74176,
+    74185
+   ]
   },
   {
    "key": "social.a[7]",
    "tag": "a",
    "section": "social",
    "kind": "text",
-   "en": "Tradel"
+   "en": "Tradel",
+   "span": [
+    74304,
+    74310
+   ]
   },
   {
    "key": "social.a[8]",
    "tag": "a",
    "section": "social",
    "kind": "text",
-   "en": "Linktree"
+   "en": "Linktree",
+   "span": [
+    74412,
+    74420
+   ]
   },
   {
    "key": "social.a[9]",
    "tag": "a",
    "section": "social",
    "kind": "text",
-   "en": "Flickr"
+   "en": "Flickr",
+   "span": [
+    74530,
+    74536
+   ]
   },
   {
    "key": "social.a[10]",
    "tag": "a",
    "section": "social",
    "kind": "text",
-   "en": "Reddit"
+   "en": "Reddit",
+   "span": [
+    74649,
+    74655
+   ]
   },
   {
    "key": "social.a[11]",
    "tag": "a",
    "section": "social",
    "kind": "text",
-   "en": "Atlas Obscura"
+   "en": "Atlas Obscura",
+   "span": [
+    74774,
+    74787
+   ]
   },
   {
    "key": "social.a[12]",
    "tag": "a",
    "section": "social",
    "kind": "text",
-   "en": "WorldTourOperators"
+   "en": "WorldTourOperators",
+   "span": [
+    74883,
+    74901
+   ]
   },
   {
    "key": "social.a[13]",
    "tag": "a",
    "section": "social",
    "kind": "text",
-   "en": "Storeboard"
+   "en": "Storeboard",
+   "span": [
+    75012,
+    75022
+   ]
   },
   {
    "key": "social.a[14]",
    "tag": "a",
    "section": "social",
    "kind": "text",
-   "en": "LinkCentre"
+   "en": "LinkCentre",
+   "span": [
+    75139,
+    75149
+   ]
   },
   {
    "key": "social.a[15]",
    "tag": "a",
    "section": "social",
    "kind": "text",
-   "en": "White Desert National Park"
+   "en": "White Desert National Park",
+   "span": [
+    75348,
+    75374
+   ]
   },
   {
    "key": "social.a[16]",
    "tag": "a",
    "section": "social",
    "kind": "text",
-   "en": "Black and White Desert"
+   "en": "Black and White Desert",
+   "span": [
+    75454,
+    75476
+   ]
   },
   {
    "key": "social.small[0]",
    "tag": "small",
    "section": "social",
    "kind": "text",
-   "en": "© 2026 Explore White Desert · Cairo, Egypt · Office: open 24 hours, every day · All photos from our own trips"
+   "en": "© 2026 Explore White Desert · Cairo, Egypt · Office: open 24 hours, every day · All photos from our own trips",
+   "span": [
+    75493,
+    75628
+   ]
   },
   {
    "key": "foot-meta.a[0]",
    "tag": "a",
    "section": "foot-meta",
    "kind": "text",
-   "en": "Explore White Desert"
+   "en": "Explore White Desert",
+   "span": [
+    75800,
+    75820
+   ]
   },
   {
    "key": "foot-meta.a[1]",
    "tag": "a",
    "section": "foot-meta",
    "kind": "text",
-   "en": "+20 127 822 0004"
+   "en": "+20 127 822 0004",
+   "span": [
+    76315,
+    76331
+   ]
   },
   {
    "key": "foot-meta.span[0]",
    "tag": "span",
    "section": "foot-meta",
    "kind": "text",
-   "en": "We reply on WhatsApp within 10 minutes, 24 hours a day."
+   "en": "We reply on WhatsApp within 10 minutes, 24 hours a day.",
+   "span": [
+    76364,
+    76419
+   ]
   },
   {
    "key": "foot-meta.p[0]",
    "tag": "p",
    "section": "foot-meta",
    "kind": "text",
-   "en": "Photographs from Wikimedia Commons, resized and used under their licences: Grand Egyptian Museum facade by Slyronit, CC BY-SA 4.0; Ramses II in the grand hall by Holger Uwe Schmitt, CC BY-SA 4.0; the Pyramids seen from the Grand Egyptian Museum by Caoimheen3, CC BY-SA 4.0; the Step Pyramid at Saqqara by Fora do Eixo, CC BY-SA 2.0."
+   "en": "Photographs from Wikimedia Commons, resized and used under their licences: Grand Egyptian Museum facade by Slyronit, CC BY-SA 4.0; Ramses II in the grand hall by Holger Uwe Schmitt, CC BY-SA 4.0; the Pyramids seen from the Grand Egyptian Museum by Caoimheen3, CC BY-SA 4.0; the Step Pyramid at Saqqara by Fora do Eixo, CC BY-SA 2.0.",
+   "span": [
+    76527,
+    76859
+   ]
   },
   {
    "key": "foot-meta.a[2]",
    "tag": "a",
    "section": "foot-meta",
    "kind": "text",
-   "en": "Privacy"
+   "en": "Privacy",
+   "span": [
+    76978,
+    76985
+   ]
   },
   {
    "key": "foot-meta.a[3]",
    "tag": "a",
    "section": "foot-meta",
    "kind": "text",
-   "en": "Terms"
+   "en": "Terms",
+   "span": [
+    77039,
+    77044
+   ]
   },
   {
    "key": "waCta.span[0]",
    "tag": "span",
    "section": "waCta",
    "kind": "text",
-   "en": "★ 5.0 on TripAdvisor · We answer on WhatsApp within 10 minutes, 24 hours a day."
+   "en": "★ 5.0 on TripAdvisor · We answer on WhatsApp within 10 minutes, 24 hours a day.",
+   "span": [
+    77099,
+    77191
+   ]
   },
   {
    "key": "waCta.a[0]",
    "tag": "a",
    "section": "waCta",
    "kind": "text",
-   "en": "Free guide (PDF)"
+   "en": "Free guide (PDF)",
+   "span": [
+    77615,
+    77631
+   ]
   },
   {
    "key": "wrap.a[20]",
    "tag": "a",
    "section": "wrap",
    "kind": "text",
-   "en": "All pages"
+   "en": "All pages",
+   "span": [
+    77688,
+    77697
+   ]
   },
   {
    "key": "sticky.a[0]",
    "tag": "a",
    "section": "sticky",
    "kind": "text",
-   "en": "Book on WhatsApp"
+   "en": "Book on WhatsApp",
+   "span": [
+    79643,
+    79659
+   ]
   },
   {
    "key": "ewdNavPanel.button[0]",
    "tag": "button",
    "section": "ewdNavPanel",
    "kind": "text",
-   "en": "Close"
+   "en": "Close",
+   "span": [
+    80971,
+    80976
+   ]
   },
   {
    "key": "ewd-nav-in.a[0]",
    "tag": "a",
    "section": "ewd-nav-in",
    "kind": "text",
-   "en": "2 Days / One Night Camping"
+   "en": "2 Days / One Night Camping",
+   "span": [
+    81061,
+    81087
+   ]
   },
   {
    "key": "ewd-nav-in.a[1]",
    "tag": "a",
    "section": "ewd-nav-in",
    "kind": "text",
-   "en": "Tours"
+   "en": "Tours",
+   "span": [
+    81109,
+    81114
+   ]
   },
   {
    "key": "ewd-nav-in.a[2]",
    "tag": "a",
    "section": "ewd-nav-in",
    "kind": "text",
-   "en": "Destinations"
+   "en": "Destinations",
+   "span": [
+    81142,
+    81154
+   ]
   },
   {
    "key": "ewd-nav-in.a[3]",
    "tag": "a",
    "section": "ewd-nav-in",
    "kind": "text",
-   "en": "How to book"
+   "en": "How to book",
+   "span": [
+    81184,
+    81195
+   ]
   },
   {
    "key": "ewd-nav-in.a[4]",
    "tag": "a",
    "section": "ewd-nav-in",
    "kind": "text",
-   "en": "Hotels and pickup"
+   "en": "Hotels and pickup",
+   "span": [
+    81251,
+    81268
+   ]
   },
   {
    "key": "ewd-nav-in.a[5]",
    "tag": "a",
    "section": "ewd-nav-in",
    "kind": "text",
-   "en": "Guides"
+   "en": "Guides",
+   "span": [
+    81300,
+    81306
+   ]
   },
   {
    "key": "ewd-nav-in.a[6]",
    "tag": "a",
    "section": "ewd-nav-in",
    "kind": "text",
-   "en": "The desert"
+   "en": "The desert",
+   "span": [
+    81358,
+    81368
+   ]
   },
   {
    "key": "ewd-nav-in.a[7]",
    "tag": "a",
    "section": "ewd-nav-in",
    "kind": "text",
-   "en": "About"
+   "en": "About",
+   "span": [
+    81399,
+    81404
+   ]
   },
   {
    "key": "ewd-nav-in.a[8]",
    "tag": "a",
    "section": "ewd-nav-in",
    "kind": "text",
-   "en": "Contact"
+   "en": "Contact",
+   "span": [
+    81437,
+    81444
+   ]
   },
   {
    "key": "ewd-langs.a[0]",
    "tag": "a",
    "section": "ewd-langs",
    "kind": "text",
-   "en": "English"
+   "en": "English",
+   "span": [
+    81497,
+    81504
+   ]
   },
   {
    "key": "ewd-langs.a[1]",
    "tag": "a",
    "section": "ewd-langs",
    "kind": "text",
-   "en": "العربية"
+   "en": "العربية",
+   "span": [
+    81537,
+    81544
+   ]
   },
   {
    "key": "ewd-langs.a[2]",
    "tag": "a",
    "section": "ewd-langs",
    "kind": "text",
-   "en": "Deutsch"
+   "en": "Deutsch",
+   "span": [
+    81577,
+    81584
+   ]
   },
   {
    "key": "ewd-langs.a[3]",
    "tag": "a",
    "section": "ewd-langs",
    "kind": "text",
-   "en": "Français"
+   "en": "Français",
+   "span": [
+    81617,
+    81625
+   ]
   },
   {
    "key": "ewd-langs.a[4]",
    "tag": "a",
    "section": "ewd-langs",
    "kind": "text",
-   "en": "Español"
+   "en": "Español",
+   "span": [
+    81658,
+    81665
+   ]
   },
   {
    "key": "ewd-langs.a[5]",
    "tag": "a",
    "section": "ewd-langs",
    "kind": "text",
-   "en": "Italiano"
+   "en": "Italiano",
+   "span": [
+    81698,
+    81706
+   ]
   },
   {
    "key": "ewd-langs.a[6]",
    "tag": "a",
    "section": "ewd-langs",
    "kind": "text",
-   "en": "Português"
+   "en": "Português",
+   "span": [
+    81739,
+    81748
+   ]
   },
   {
    "key": "ewd-langs.a[7]",
    "tag": "a",
    "section": "ewd-langs",
    "kind": "text",
-   "en": "Nederlands"
+   "en": "Nederlands",
+   "span": [
+    81781,
+    81791
+   ]
   },
   {
    "key": "ewd-langs.a[8]",
    "tag": "a",
    "section": "ewd-langs",
    "kind": "text",
-   "en": "Dansk"
+   "en": "Dansk",
+   "span": [
+    81824,
+    81829
+   ]
   },
   {
    "key": "ewd-langs.a[9]",
    "tag": "a",
    "section": "ewd-langs",
    "kind": "text",
-   "en": "Svenska"
+   "en": "Svenska",
+   "span": [
+    81862,
+    81869
+   ]
   },
   {
    "key": "ewd-langs.a[10]",
    "tag": "a",
    "section": "ewd-langs",
    "kind": "text",
-   "en": "Polski"
+   "en": "Polski",
+   "span": [
+    81902,
+    81908
+   ]
   },
   {
    "key": "ewd-langs.a[11]",
    "tag": "a",
    "section": "ewd-langs",
    "kind": "text",
-   "en": "Čeština"
+   "en": "Čeština",
+   "span": [
+    81941,
+    81948
+   ]
   },
   {
    "key": "ewd-langs.a[12]",
    "tag": "a",
    "section": "ewd-langs",
    "kind": "text",
-   "en": "Русский"
+   "en": "Русский",
+   "span": [
+    81981,
+    81988
+   ]
   },
   {
    "key": "ewd-langs.a[13]",
    "tag": "a",
    "section": "ewd-langs",
    "kind": "text",
-   "en": "Türkçe"
+   "en": "Türkçe",
+   "span": [
+    82021,
+    82027
+   ]
   },
   {
    "key": "ewd-langs.a[14]",
    "tag": "a",
    "section": "ewd-langs",
    "kind": "text",
-   "en": "日本語"
+   "en": "日本語",
+   "span": [
+    82060,
+    82063
+   ]
   },
   {
    "key": "ewd-langs.a[15]",
    "tag": "a",
    "section": "ewd-langs",
    "kind": "text",
-   "en": "한국어"
+   "en": "한국어",
+   "span": [
+    82096,
+    82099
+   ]
   },
   {
    "key": "ewd-langs.a[16]",
    "tag": "a",
    "section": "ewd-langs",
    "kind": "text",
-   "en": "中文"
+   "en": "中文",
+   "span": [
+    82132,
+    82134
+   ]
   },
   {
    "key": "wdCookie.p[0]",
    "tag": "p",
    "section": "wdCookie",
    "kind": "text",
-   "en": "We use cookies to see how the site is used."
+   "en": "We use cookies to see how the site is used.",
+   "span": [
+    92342,
+    92385
+   ]
   },
   {
    "key": "wd-btns.button[0]",
    "tag": "button",
    "section": "wd-btns",
    "kind": "text",
-   "en": "Accept"
+   "en": "Accept",
+   "span": [
+    92475,
+    92481
+   ]
   },
   {
    "key": "wd-btns.button[1]",
    "tag": "button",
    "section": "wd-btns",
    "kind": "text",
-   "en": "Decline"
+   "en": "Decline",
+   "span": [
+    92542,
+    92549
+   ]
+  },
+  {
+   "key": "nav-right.cta[0].label",
+   "tag": "cta",
+   "section": "nav-right",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "span": [
+    39742,
+    39758
+   ]
+  },
+  {
+   "key": "ewd-top-price.cta[0].label",
+   "tag": "cta",
+   "section": "ewd-top-price",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "span": [
+    52286,
+    52302
+   ]
+  },
+  {
+   "key": "wrap.cta[0].label",
+   "tag": "cta",
+   "section": "wrap",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "span": [
+    61954,
+    61970
+   ]
   }
  ]
 }
