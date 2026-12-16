@@ -90,6 +90,31 @@ def render(en_path, keyfile, out_path, chrome_from=None, locale=None):
                          lambda m: re.sub(r'%s="[^"]*"' % re.escape(name), '%s="%s"' % (name, value.replace('"', '&quot;')),
                                           m.group(0) if ('%s="' % name) in m.group(0) else m.group(0)[:-1] + ' %s="%s">' % (name, value.replace('"', '&quot;'))),
                          src, count=1)
+    # the price bar is normally injected by price-bar.js; emit it in the markup instead so it
+    # cannot depend on a script having run, and fill it from this page's own keys
+    def val(en_text, default=None):
+        k = next((x for x in keys if x['en'].strip().lower() == en_text.lower()), None)
+        return vals.get(k['key'], default) if k else default
+    price = None
+    m_body = re.search(r'<body[^>]*>', src)
+    if m_body:
+        m_p = re.search(r'data-pb-price="([^"]*)"', m_body.group(0))
+        price = m_p.group(1) if m_p else None
+    per = val('per person')
+    sub = None
+    if m_body:
+        m_s = re.search(r'data-pb-sub="([^"]*)"', m_body.group(0))
+        sub = m_s.group(1) if m_s else None
+    cta_lbl = next((vals[k['key']] for k in keys if k['tag'] == 'cta' and vals.get(k['key'])), None)
+    m_href = re.search(r'href="(https://wa\.me/[^"]+)"', a_foot if chrome_from else src)
+    if price and sub and cta_lbl and m_href and 'class="ewd-pb' not in src:
+        bar = ('<div class="ewd-pb show" data-static="1"><div class="ewd-pb-info">'
+               '<div class="ewd-pb-p"><span class="ewd-pb-amt">%s</span><span class="ewd-pb-per">%s</span></div>'
+               '<div class="ewd-pb-sub">%s</div></div>'
+               '<a class="ewd-pb-b" href="%s" rel="noopener" data-placement="price-bar">'
+               '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.3-1.3A10 10 0 1 0 12 2z"/></svg>'
+               '<span>%s</span></a></div>') % (price, per or '', sub, m_href.group(1), cta_lbl)
+        src = src.replace('</body>', bar + '\n</body>', 1)
     if locale:
         import render_locale
         page_slug = os.path.basename(os.path.dirname(os.path.abspath(en_path)))
