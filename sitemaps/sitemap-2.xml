@@ -1,6 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 <url>
+  <loc>https://explorewhitedesert.com/es/desierto-blanco-cielo-estrellado/</loc>
+  <lastmod>2026-12-16</lastmod>
+  <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/desierto-blanco-cielo-estrellado/"/>
+  <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/desierto-blanco-cielo-estrellado/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-stargazing/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weisse-wueste-sternenhimmel/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/desert-blanc-nuit-etoiles/"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/deserto-bianco-cielo-stellato/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/white-desert-stargazing/"/>
+ </url>
+<url>
+  <loc>https://explorewhitedesert.com/es/desierto-blanco-noche-desde-el-cairo/</loc>
+  <lastmod>2026-12-16</lastmod>
+  <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/desierto-blanco-noche-desde-el-cairo/"/>
+  <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/desierto-blanco-noche-desde-el-cairo/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-overnight-from-cairo/"/>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/al-sahra-al-bayda-laylah-min-al-qahira/"/>
+  <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/bila-poust-noc-z-kahiry/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weisse-wueste-uebernachtung-ab-kairo/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/desert-blanc-nuit-depuis-le-caire/"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/deserto-bianco-notte-dal-cairo/"/>
+  <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.com/ja/hakusabaku-ippaku-cairo/"/>
+  <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.com/ko/hayan-sagmak-1bak-cairo/"/>
+  <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.com/nl/witte-woestijn-overnachting-vanuit-cairo/"/>
+  <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.com/pl/biala-pustynia-noc-z-kairu/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.com/pt/deserto-branco-noite-a-partir-do-cairo/"/>
+  <xhtml:link rel="alternate" hreflang="pt-BR" href="https://explorewhitedesert.com/pt/deserto-branco-noite-a-partir-do-cairo/"/>
+  <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.com/ru/belaya-pustynya-nochyovka-iz-kaira/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/white-desert-overnight-from-cairo/"/>
+ </url>
+<url>
+  <loc>https://explorewhitedesert.com/es/desierto-blanco-y-negro/</loc>
+  <lastmod>2026-12-16</lastmod>
+  <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/desierto-blanco-y-negro/"/>
+  <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/desierto-blanco-y-negro/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/black-and-white-desert-tour/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/schwarz-weisse-wueste-tour/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/desert-noir-et-blanc/"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/deserto-bianco-e-nero/"/>
+  <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.com/ja/hakusabaku-kurosabaku-tsuaa/"/>
+  <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.com/nl/witte-en-zwarte-woestijn/"/>
+  <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.com/pl/biala-i-czarna-pustynia/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/black-and-white-desert-tour/"/>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/al-sahra-al-bayda-wa-al-sawda/"/>
+ </url>
+<url>
   <loc>https://explorewhitedesert.com/es/destination/</loc>
   <lastmod>2026-12-16</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/destination/"/>
@@ -3002,53 +3048,5 @@
   <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.com/ru/guides/"/>
   <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.com/sv/guides/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/guides/"/>
- </url>
-<url>
-  <loc>https://explorewhitedesert.com/it/guides/luxor-travel-guide-white-desert/</loc>
-  <lastmod>2026-12-16</lastmod>
-  <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/guides/luxor-travel-guide-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/luxor-travel-guide-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/luxor-travel-guide-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/luxor-travel-guide-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/luxor-travel-guide-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/luxor-travel-guide-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.com/ko/guides/ruksoreu-eseo-hayan-sagmak/"/>
-  <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.com/pt/guides/luxor-travel-guide-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="pt-BR" href="https://explorewhitedesert.com/pt/guides/luxor-travel-guide-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.com/ru/guides/luxor-travel-guide-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/guides/luxor-travel-guide-white-desert/"/>
- </url>
-<url>
-  <loc>https://explorewhitedesert.com/it/guides/meteo-deserto-bianco-per-mese/</loc>
-  <lastmod>2026-12-16</lastmod>
-  <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/guides/meteo-deserto-bianco-per-mese/"/>
-  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/white-desert-weather-by-month/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/weisse-wueste-wetter-nach-monat/"/>
-  <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/clima-desierto-blanco-por-mes/"/>
-  <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/clima-desierto-blanco-por-mes/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/meteo-desert-blanc-par-mois/"/>
-  <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.com/ja/guides/hakusabaku-tenki-tsuki-betsu/"/>
-  <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.com/ko/guides/hayan-sagmak-wolbyeol-nalssi/"/>
-  <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.com/pt/guides/clima-deserto-branco-por-mes/"/>
-  <xhtml:link rel="alternate" hreflang="pt-BR" href="https://explorewhitedesert.com/pt/guides/clima-deserto-branco-por-mes/"/>
-  <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.com/ru/guides/pogoda-belaya-pustynya-po-mesyacam/"/>
-  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/guides/white-desert-weather-by-month/"/>
- </url>
-<url>
-  <loc>https://explorewhitedesert.com/it/guides/periodo-migliore-deserto-bianco/</loc>
-  <lastmod>2026-12-16</lastmod>
-  <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/guides/periodo-migliore-deserto-bianco/"/>
-  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/guides/best-time-to-visit-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/guides/beste-reisezeit-weisse-wueste/"/>
-  <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/guides/mejor-epoca-desierto-blanco/"/>
-  <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/guides/mejor-epoca-desierto-blanco/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/guides/meilleure-periode-desert-blanc/"/>
-  <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.com/ja/guides/hakusabaku-best-season/"/>
-  <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.com/ko/guides/hayan-sagmak-choejeok-sigi/"/>
-  <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.com/pt/guides/melhor-epoca-deserto-branco/"/>
-  <xhtml:link rel="alternate" hreflang="pt-BR" href="https://explorewhitedesert.com/pt/guides/melhor-epoca-deserto-branco/"/>
-  <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.com/ru/guides/luchshee-vremya-belaya-pustynya/"/>
-  <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.com/pl/biala-pustynia-najlepsza-pora/"/>
-  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/guides/best-time-to-visit-white-desert/"/>
  </url>
 </urlset>

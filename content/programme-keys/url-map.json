@@ -101,6 +101,10 @@
    "x-default": {
     "url": "https://explorewhitedesert.com/white-desert-explorer-3-days/",
     "status": "200"
+   },
+   "de": {
+    "url": "https://explorewhitedesert.com/de/weisse-wueste-safari-3-tage/",
+    "status": "new"
    }
   },
   "white-desert-bahariya-adventure-3-days": {

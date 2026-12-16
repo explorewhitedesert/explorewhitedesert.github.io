@@ -29,7 +29,7 @@ def rewrite_urls(src, page_slug, locale, urlmap_path='content/programme-keys/url
     if not os.path.exists(urlmap_path):
         return src, [], []
     m = json.load(open(urlmap_path, encoding='utf-8'))['pages'].get(page_slug, {})
-    good = {h: v['url'] for h, v in m.items() if str(v.get('status')) == '200'}
+    good = {h: v['url'] for h, v in m.items() if str(v.get('status')) in ('200', 'new')}
     skipped = sorted(h for h in m if h not in good)
     applied = []
 
