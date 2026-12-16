@@ -58,7 +58,7 @@
    },
    "pt": {
     "url": "https://explorewhitedesert.com/pt/safari-deserto-branco-2-dias/",
-    "status": "200"
+    "status": "new"
    },
    "pt-BR": {
     "url": "https://explorewhitedesert.com/pt/safari-deserto-branco-2-dias/",
@@ -113,6 +113,10 @@
    "nl": {
     "url": "https://explorewhitedesert.com/nl/witte-woestijn-safari-3-dagen/",
     "status": "new"
+   },
+   "pt": {
+    "url": "https://explorewhitedesert.com/pt/safari-deserto-branco-3-dias/",
+    "status": "new"
    }
   },
   "white-desert-bahariya-adventure-3-days": {
@@ -138,6 +142,10 @@
    },
    "nl": {
     "url": "https://explorewhitedesert.com/nl/witte-woestijn-bahariya-3-dagen/",
+    "status": "new"
+   },
+   "pt": {
+    "url": "https://explorewhitedesert.com/pt/safari-deserto-branco-bahariya-3-dias/",
     "status": "new"
    }
   },
@@ -176,7 +184,7 @@
    },
    "pt": {
     "url": "https://explorewhitedesert.com/pt/safari-deserto-branco-3-dias-gruta-gara/",
-    "status": "200"
+    "status": "new"
    },
    "pt-BR": {
     "url": "https://explorewhitedesert.com/pt/safari-deserto-branco-3-dias-gruta-gara/",
@@ -219,6 +227,10 @@
    "nl": {
     "url": "https://explorewhitedesert.com/nl/witte-woestijn-safari-4-dagen/",
     "status": "new"
+   },
+   "pt": {
+    "url": "https://explorewhitedesert.com/pt/safari-deserto-branco-4-dias/",
+    "status": "new"
    }
   },
   "pyramids-gem-white-desert-4-days": {
@@ -244,6 +256,10 @@
    },
    "nl": {
     "url": "https://explorewhitedesert.com/nl/piramiden-gem-witte-woestijn-4-dagen/",
+    "status": "new"
+   },
+   "pt": {
+    "url": "https://explorewhitedesert.com/pt/piramides-gem-deserto-branco-4-dias/",
     "status": "new"
    }
   }
