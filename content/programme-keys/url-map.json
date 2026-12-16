@@ -1,0 +1,204 @@
+{
+ "generated": "2026-12-16",
+ "source": "hreflang alternates on each English programme page",
+ "note": "status is the HTTP code observed when this file was written; only 200 entries may be used for canonical/hreflang rewriting",
+ "pages": {
+  "white-desert-safari-2-days": {
+   "en": {
+    "url": "https://explorewhitedesert.com/white-desert-safari-2-days/",
+    "status": "200"
+   },
+   "ar": {
+    "url": "https://explorewhitedesert.com/ar/safari-al-sahra-al-bayda-yawman/",
+    "status": "200"
+   },
+   "cs": {
+    "url": "https://explorewhitedesert.com/cs/bila-poust-safari-2-dny/",
+    "status": "200"
+   },
+   "da": {
+    "url": "https://explorewhitedesert.com/da/hvide-orken-safari-2-dage/",
+    "status": "200"
+   },
+   "de": {
+    "url": "https://explorewhitedesert.com/de/weisse-wueste-safari-2-tage/",
+    "status": "200"
+   },
+   "es": {
+    "url": "https://explorewhitedesert.com/es/safari-desierto-blanco-2-dias/",
+    "status": "200"
+   },
+   "es-MX": {
+    "url": "https://explorewhitedesert.com/es/safari-desierto-blanco-2-dias/",
+    "status": "200"
+   },
+   "fr": {
+    "url": "https://explorewhitedesert.com/fr/safari-desert-blanc-2-jours/",
+    "status": "200"
+   },
+   "it": {
+    "url": "https://explorewhitedesert.com/it/safari-deserto-bianco-2-giorni/",
+    "status": "200"
+   },
+   "ja": {
+    "url": "https://explorewhitedesert.com/ja/hakusabaku-safari-2nichi/",
+    "status": "200"
+   },
+   "ko": {
+    "url": "https://explorewhitedesert.com/ko/hayan-sagmak-safari-2il/",
+    "status": "200"
+   },
+   "nl": {
+    "url": "https://explorewhitedesert.com/nl/witte-woestijn-safari-2-dagen/",
+    "status": "200"
+   },
+   "pl": {
+    "url": "https://explorewhitedesert.com/pl/biala-pustynia-safari-2-dni/",
+    "status": "200"
+   },
+   "pt": {
+    "url": "https://explorewhitedesert.com/pt/safari-deserto-branco-2-dias/",
+    "status": "200"
+   },
+   "pt-BR": {
+    "url": "https://explorewhitedesert.com/pt/safari-deserto-branco-2-dias/",
+    "status": "200"
+   },
+   "ru": {
+    "url": "https://explorewhitedesert.com/ru/safari-belaya-pustynya-2-dnya/",
+    "status": "200"
+   },
+   "sv": {
+    "url": "https://explorewhitedesert.com/sv/vita-oknen-safari-2-dagar/",
+    "status": "200"
+   },
+   "tr": {
+    "url": "https://explorewhitedesert.com/tr/2-gunluk-beyaz-col-safari/",
+    "status": "200"
+   },
+   "zh": {
+    "url": "https://explorewhitedesert.com/zh/baishamo-2tian-safari/",
+    "status": "200"
+   },
+   "zh-Hans": {
+    "url": "https://explorewhitedesert.com/zh/baishamo-2tian-safari/",
+    "status": "200"
+   },
+   "x-default": {
+    "url": "https://explorewhitedesert.com/white-desert-safari-2-days/",
+    "status": "200"
+   }
+  },
+  "white-desert-explorer-3-days": {
+   "ar": {
+    "url": "https://explorewhitedesert.com/ar/safari-al-sahra-al-bayda-thalatha-ayyam/",
+    "status": "200"
+   },
+   "en": {
+    "url": "https://explorewhitedesert.com/white-desert-explorer-3-days/",
+    "status": "200"
+   },
+   "x-default": {
+    "url": "https://explorewhitedesert.com/white-desert-explorer-3-days/",
+    "status": "200"
+   }
+  },
+  "white-desert-bahariya-adventure-3-days": {
+   "ar": {
+    "url": "https://explorewhitedesert.com/ar/safari-al-sahra-al-bayda-wa-al-bahariya-thalatha-ayyam/",
+    "status": "200"
+   },
+   "en": {
+    "url": "https://explorewhitedesert.com/white-desert-bahariya-adventure-3-days/",
+    "status": "200"
+   },
+   "x-default": {
+    "url": "https://explorewhitedesert.com/white-desert-bahariya-adventure-3-days/",
+    "status": "200"
+   }
+  },
+  "white-desert-safari-3-days-gara-cave": {
+   "en": {
+    "url": "https://explorewhitedesert.com/white-desert-safari-3-days-gara-cave/",
+    "status": "200"
+   },
+   "ar": {
+    "url": "https://explorewhitedesert.com/ar/safari-al-sahra-al-bayda-thalatha-ayyam-kahf-gara/",
+    "status": "200"
+   },
+   "de": {
+    "url": "https://explorewhitedesert.com/de/weisse-wueste-safari-3-tage-gara-hoehle/",
+    "status": "200"
+   },
+   "es": {
+    "url": "https://explorewhitedesert.com/es/safari-desierto-blanco-3-dias-cueva-gara/",
+    "status": "200"
+   },
+   "es-MX": {
+    "url": "https://explorewhitedesert.com/es/safari-desierto-blanco-3-dias-cueva-gara/",
+    "status": "200"
+   },
+   "fr": {
+    "url": "https://explorewhitedesert.com/fr/safari-desert-blanc-3-jours-grotte-gara/",
+    "status": "200"
+   },
+   "it": {
+    "url": "https://explorewhitedesert.com/it/safari-deserto-bianco-3-giorni-grotta-gara/",
+    "status": "200"
+   },
+   "ja": {
+    "url": "https://explorewhitedesert.com/ja/hakusabaku-safari-3nichi-gara/",
+    "status": "200"
+   },
+   "pt": {
+    "url": "https://explorewhitedesert.com/pt/safari-deserto-branco-3-dias-gruta-gara/",
+    "status": "200"
+   },
+   "pt-BR": {
+    "url": "https://explorewhitedesert.com/pt/safari-deserto-branco-3-dias-gruta-gara/",
+    "status": "200"
+   },
+   "ru": {
+    "url": "https://explorewhitedesert.com/ru/safari-belaya-pustynya-3-dnya-peshchera-gara/",
+    "status": "200"
+   },
+   "x-default": {
+    "url": "https://explorewhitedesert.com/white-desert-safari-3-days-gara-cave/",
+    "status": "200"
+   },
+   "nl": {
+    "url": "https://explorewhitedesert.com/nl/witte-woestijn-safari-3-dagen-gara-grot/",
+    "status": "200"
+   }
+  },
+  "white-desert-safari-4-days": {
+   "ar": {
+    "url": "https://explorewhitedesert.com/ar/safari-al-sahra-al-bayda-arbaat-ayyam/",
+    "status": "200"
+   },
+   "en": {
+    "url": "https://explorewhitedesert.com/white-desert-safari-4-days/",
+    "status": "200"
+   },
+   "x-default": {
+    "url": "https://explorewhitedesert.com/white-desert-safari-4-days/",
+    "status": "200"
+   }
+  },
+  "pyramids-gem-white-desert-4-days": {
+   "ar": {
+    "url": "https://explorewhitedesert.com/ar/ahramat-wa-al-mathaf-al-misri-al-kabir-wa-al-sahra-al-bayda-arbaat-ayyam/",
+    "status": "200"
+   },
+   "en": {
+    "url": "https://explorewhitedesert.com/pyramids-gem-white-desert-4-days/",
+    "status": "200"
+   },
+   "x-default": {
+    "url": "https://explorewhitedesert.com/pyramids-gem-white-desert-4-days/",
+    "status": "200"
+   }
+  }
+ },
+ "failures": {}
+}
