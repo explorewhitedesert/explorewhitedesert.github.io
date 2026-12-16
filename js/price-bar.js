@@ -16,9 +16,8 @@
     var dateMsg = 'Hello! I was reading "' + pageName + '" on explorewhitedesert.com and I would like to ask about dates for this trip.';
     var dateHref = 'https://wa.me/201278220004?text=' + encodeURIComponent(dateMsg) +
       '&utm_source=website&utm_medium=whatsapp&utm_campaign=dates';
-    bar.innerHTML = '<span class="ewd-pb-p"><span class="ewd-pb-in"><span class="ewd-pb-price">from <b>$125</b> per person</span>' +
-      '<a class="ewd-pb-d" href="' + dateHref + '" rel="noopener">Ask about your date</a></span></span>' +
-      '<a class="ewd-pb-b" href="' + target + '">See dates and book</a>';
+    bar.innerHTML = '<span class="ewd-pb-p"><span class="ewd-pb-in"><span class="ewd-pb-price">from <b>$135</b> per person</span></span></span>' +
+      '<a class="ewd-pb-b" href="' + dateHref + '" rel="noopener" data-placement="price-bar">Book on WhatsApp</a>';
     document.body.appendChild(bar);
 
     function fixedBottom() {
