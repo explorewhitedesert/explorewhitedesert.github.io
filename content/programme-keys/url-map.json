@@ -14,7 +14,7 @@
    },
    "cs": {
     "url": "https://explorewhitedesert.com/cs/bila-poust-safari-2-dny/",
-    "status": "200"
+    "status": "new"
    },
    "da": {
     "url": "https://explorewhitedesert.com/da/hvide-orken-safari-2-dage/",
@@ -137,6 +137,10 @@
    "ko": {
     "url": "https://explorewhitedesert.com/ko/hayan-sagmak-safari-3il/",
     "status": "new"
+   },
+   "cs": {
+    "url": "https://explorewhitedesert.com/cs/bila-poust-safari-3-dny/",
+    "status": "new"
    }
   },
   "white-desert-bahariya-adventure-3-days": {
@@ -186,6 +190,10 @@
    },
    "ko": {
     "url": "https://explorewhitedesert.com/ko/hayan-sagmak-bahariya-3il/",
+    "status": "new"
+   },
+   "cs": {
+    "url": "https://explorewhitedesert.com/cs/bila-poust-bahariya-3-dny/",
     "status": "new"
    }
   },
@@ -245,6 +253,10 @@
    "ko": {
     "url": "https://explorewhitedesert.com/ko/hayan-sagmak-safari-3il-gara/",
     "status": "new"
+   },
+   "cs": {
+    "url": "https://explorewhitedesert.com/cs/bila-poust-safari-3-dny-jeskyne-gara/",
+    "status": "new"
    }
   },
   "white-desert-safari-4-days": {
@@ -295,6 +307,10 @@
    "ko": {
     "url": "https://explorewhitedesert.com/ko/hayan-sagmak-safari-4il/",
     "status": "new"
+   },
+   "cs": {
+    "url": "https://explorewhitedesert.com/cs/bila-poust-safari-4-dny/",
+    "status": "new"
    }
   },
   "pyramids-gem-white-desert-4-days": {
@@ -344,6 +360,10 @@
    },
    "ko": {
     "url": "https://explorewhitedesert.com/ko/piramideu-gem-hayan-sagmak-4il/",
+    "status": "new"
+   },
+   "cs": {
+    "url": "https://explorewhitedesert.com/cs/pyramidy-gem-bila-poust-4-dny/",
     "status": "new"
    }
   }
