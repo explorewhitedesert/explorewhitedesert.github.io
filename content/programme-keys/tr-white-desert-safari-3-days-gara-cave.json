@@ -1,0 +1,2937 @@
+{
+ "page": "white-desert-safari-3-days-gara-cave",
+ "reference": "en",
+ "locale": "tr",
+ "source": "english template",
+ "count": 366,
+ "keys": [
+  {
+   "key": "head.title[0]",
+   "tag": "title",
+   "section": "head",
+   "kind": "text",
+   "en": "White Desert Tour 3 Days with the Gara Cave",
+   "t": "Gara Mağarası ile 3 Günlük Beyaz Çöl Turu"
+  },
+  {
+   "key": "head.meta-description[0]",
+   "tag": "meta-description",
+   "section": "head",
+   "kind": "text",
+   "en": "3 days and 2 nights from Cairo: the Black Desert, Agabat, camping in the White Desert and the Gara Cave. Bedouin guide, camp and meals, paid after the trip.",
+   "t": "Kahire'den 3 gün 2 gece: Kara Çöl, Ağabat, Beyaz Çöl'de kamp ve Gara Mağarası. Bedevi rehber, kamp ve yemekler dahil, ödeme turdan sonra."
+  },
+  {
+   "key": "head.meta-og-title[0]",
+   "tag": "meta-og-title",
+   "section": "head",
+   "kind": "text",
+   "en": "White Desert Tour 3 Days with the Gara Cave",
+   "t": "Gara Mağarası ile 3 Günlük Beyaz Çöl Turu"
+  },
+  {
+   "key": "head.meta-og-description[0]",
+   "tag": "meta-og-description",
+   "section": "head",
+   "kind": "text",
+   "en": "3 days and 2 nights from Cairo: the Black Desert, Agabat, camping in the White Desert and the Gara Cave. Bedouin guide, camp and meals, paid after the trip.",
+   "t": "Kahire'den 3 gün 2 gece: Kara Çöl, Ağabat, Beyaz Çöl'de kamp ve Gara Mağarası. Bedevi rehber, kamp ve yemekler dahil, ödeme turdan sonra."
+  },
+  {
+   "key": "head.meta-twitter-title[0]",
+   "tag": "meta-twitter-title",
+   "section": "head",
+   "kind": "text",
+   "en": "White Desert Safari 3 Days 2 Nights with Gara Cave: Program",
+   "t": "Gara Mağarası ile 3 Gün 2 Gece Beyaz Çöl Safari: Program"
+  },
+  {
+   "key": "head.meta-twitter-description[0]",
+   "tag": "meta-twitter-description",
+   "section": "head",
+   "kind": "text",
+   "en": "3 days and 2 nights from Cairo: the Black Desert, Agabat, camping in the White Desert and the Gara Cave. Bedouin guide, camp and meals, paid after the trip.",
+   "t": "Kahire'den 3 gün 2 gece: Kara Çöl, Ağabat, Beyaz Çöl'de kamp ve Gara Mağarası. Bedevi rehber, kamp ve yemekler dahil, ödeme turdan sonra."
+  },
+  {
+   "key": "head.meta-og-image-alt[0]",
+   "tag": "meta-og-image-alt",
+   "section": "head",
+   "kind": "text",
+   "en": "Guests below the dark peaks of the Black Desert",
+   "t": "Kara Çöl'ün koyu tepelerinin altındaki misafirler"
+  },
+  {
+   "key": "es.img[0].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "A guest standing with arms out in the middle of the Gara Cave chamber, the lit ceiling above him",
+   "t": "Gara Mağarası'nın salonunun ortasında kollarını açmış duran bir misafir, üzerinde aydınlatılmış tavan"
+  },
+  {
+   "key": "es.img[1].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "The lit stalactite ceiling of the Gara Cave chamber",
+   "t": "Gara Mağarası salonunun aydınlatılmış sarkıt tavanı"
+  },
+  {
+   "key": "es.img[2].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "A lit column of flowstone rising from the floor of the Gara Cave",
+   "t": "Gara Mağarası'nın tabanından yükselen aydınlatılmış bir damlataş sütunu"
+  },
+  {
+   "key": "es.img[3].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "A curtain of stalactites hanging from the ceiling of the Gara Cave",
+   "t": "Gara Mağarası'nın tavanından sarkan sarkıt perdesi"
+  },
+  {
+   "key": "subhero.section[0].aria-label",
+   "tag": "section",
+   "section": "subhero",
+   "kind": "aria-label",
+   "en": "The Gara Cave trip in pictures",
+   "t": "Fotoğraflarla Gara Mağarası turu"
+  },
+  {
+   "key": "es.button[0].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 1",
+   "t": "Görsel 1"
+  },
+  {
+   "key": "es.button[1].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 2",
+   "t": "Görsel 2"
+  },
+  {
+   "key": "es.button[2].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 3",
+   "t": "Görsel 3"
+  },
+  {
+   "key": "es.button[3].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 4",
+   "t": "Görsel 4"
+  },
+  {
+   "key": "es.button[4].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Previous image",
+   "t": "Önceki görsel"
+  },
+  {
+   "key": "es.button[5].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Next image",
+   "t": "Sonraki görsel"
+  },
+  {
+   "key": "es.button[6].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 1",
+   "t": "Görsel 1"
+  },
+  {
+   "key": "es.button[7].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 2",
+   "t": "Görsel 2"
+  },
+  {
+   "key": "es.button[8].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 3",
+   "t": "Görsel 3"
+  },
+  {
+   "key": "es.button[9].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 4",
+   "t": "Görsel 4"
+  },
+  {
+   "key": "es.section[0].aria-label",
+   "tag": "section",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Trip photos",
+   "t": "Tur fotoğrafları"
+  },
+  {
+   "key": "wrap.aside[0].aria-label",
+   "tag": "aside",
+   "section": "wrap",
+   "kind": "aria-label",
+   "en": "Book this trip",
+   "t": "Bu turu ayırt"
+  },
+  {
+   "key": "eyebrow.a[0].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Instagram",
+   "t": "Instagram"
+  },
+  {
+   "key": "eyebrow.a[1].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Facebook",
+   "t": "Facebook"
+  },
+  {
+   "key": "eyebrow.a[2].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Google Business Profile",
+   "t": "Google Business Profile"
+  },
+  {
+   "key": "eyebrow.a[3].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Pinterest",
+   "t": "Pinterest"
+  },
+  {
+   "key": "eyebrow.a[4].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "TripAdvisor",
+   "t": "TripAdvisor"
+  },
+  {
+   "key": "eyebrow.a[5].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "YouTube",
+   "t": "YouTube"
+  },
+  {
+   "key": "waCta.div[0].aria-label",
+   "tag": "div",
+   "section": "waCta",
+   "kind": "aria-label",
+   "en": "Cookies",
+   "t": "Çerezler"
+  },
+  {
+   "key": "ewd-nav.div[0].aria-label",
+   "tag": "div",
+   "section": "ewd-nav",
+   "kind": "aria-label",
+   "en": "Menu",
+   "t": "Menü"
+  },
+  {
+   "key": "ewd-top.span[0]",
+   "tag": "span",
+   "section": "ewd-top",
+   "kind": "text",
+   "en": "★ 5.0 on TripAdvisor (15)",
+   "t": "★ TripAdvisor'da 5.0 (15)"
+  },
+  {
+   "key": "ewd-top.a[0]",
+   "tag": "a",
+   "section": "ewd-top",
+   "kind": "text",
+   "en": "WhatsApp",
+   "t": "WhatsApp"
+  },
+  {
+   "key": "nav-in.button[0]",
+   "tag": "button",
+   "section": "nav-in",
+   "kind": "text",
+   "en": "Menu",
+   "t": "Menü"
+  },
+  {
+   "key": "nav-in.span[0]",
+   "tag": "span",
+   "section": "nav-in",
+   "kind": "text",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "nav-links.a[0]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "Tours",
+   "t": "Turlar"
+  },
+  {
+   "key": "nav-links.a[1]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "The journey",
+   "t": "Yolculuk"
+  },
+  {
+   "key": "nav-links.a[2]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "The night",
+   "t": "Gece"
+  },
+  {
+   "key": "nav-links.a[3]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "Program",
+   "t": "Program"
+  },
+  {
+   "key": "nav-links.a[4]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "Photos",
+   "t": "Fotoğraflar"
+  },
+  {
+   "key": "nav-links.a[5]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "Blog",
+   "t": "Blog"
+  },
+  {
+   "key": "nav-links.a[6]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "FAQ",
+   "t": "SSS"
+  },
+  {
+   "key": "nav-right.a[0]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "EN",
+   "t": "EN"
+  },
+  {
+   "key": "nav-right.a[1]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "DE",
+   "t": "DE"
+  },
+  {
+   "key": "nav-right.a[2]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "FR",
+   "t": "FR"
+  },
+  {
+   "key": "nav-right.a[3]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "ES",
+   "t": "ES"
+  },
+  {
+   "key": "nav-right.a[4]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "IT",
+   "t": "IT"
+  },
+  {
+   "key": "nav-right.a[5]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "PT",
+   "t": "PT"
+  },
+  {
+   "key": "nav-right.a[6]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "NL",
+   "t": "NL"
+  },
+  {
+   "key": "nav-right.a[7]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "AR",
+   "t": "AR"
+  },
+  {
+   "key": "nav-right.a[8]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "RU",
+   "t": "RU"
+  },
+  {
+   "key": "nav-right.a[9]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "PL",
+   "t": "PL"
+  },
+  {
+   "key": "nav-right.a[10]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "SV",
+   "t": "SV"
+  },
+  {
+   "key": "nav-right.a[11]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "DA",
+   "t": "DA"
+  },
+  {
+   "key": "nav-right.a[12]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "CS",
+   "t": "CS"
+  },
+  {
+   "key": "nav-right.a[13]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "JA",
+   "t": "JA"
+  },
+  {
+   "key": "nav-right.a[14]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "KO",
+   "t": "KO"
+  },
+  {
+   "key": "nav-right.a[15]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "ZH",
+   "t": "ZH"
+  },
+  {
+   "key": "nav-right.a[16]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "TR",
+   "t": "TR"
+  },
+  {
+   "key": "es.span[0]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The Gara Cave",
+   "t": "Gara Mağarası"
+  },
+  {
+   "key": "es.span[1]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "Inside the chamber",
+   "t": "Salonun içinde"
+  },
+  {
+   "key": "es.span[2]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The Gara Cave",
+   "t": "Gara Mağarası"
+  },
+  {
+   "key": "es.span[3]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The lit ceiling",
+   "t": "Aydınlatılmış tavan"
+  },
+  {
+   "key": "es.span[4]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The Gara Cave",
+   "t": "Gara Mağarası"
+  },
+  {
+   "key": "es.span[5]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The lit column",
+   "t": "Aydınlatılmış sütun"
+  },
+  {
+   "key": "es.span[6]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The Gara Cave",
+   "t": "Gara Mağarası"
+  },
+  {
+   "key": "es.span[7]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The stalactite curtain",
+   "t": "Sarkıt perdesi"
+  },
+  {
+   "key": "wrap.div[0]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Overview",
+   "t": "Genel bakış"
+  },
+  {
+   "key": "eyebrow.h2[0]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The trip at a glance.",
+   "t": "Tura bir bakışta."
+  },
+  {
+   "key": "fact.b[0]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Duration",
+   "t": "Süre"
+  },
+  {
+   "key": "fact.span[0]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "3 days / 2 nights",
+   "t": "3 gün / 2 gece"
+  },
+  {
+   "key": "fact.b[1]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Start & end",
+   "t": "Başlangıç ve bitiş"
+  },
+  {
+   "key": "fact.span[1]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "anywhere in Cairo you choose",
+   "t": "Kahire'de seçtiğiniz herhangi bir adres"
+  },
+  {
+   "key": "fact.b[2]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Distance",
+   "t": "Mesafe"
+  },
+  {
+   "key": "fact.span[2]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "About 500 km to the White Desert, 370 km of it to Bahariya Oasis",
+   "t": "Beyaz Çöl'e yaklaşık 500 km, bunun 370 km'si Bahariya Vahası'na"
+  },
+  {
+   "key": "fact.b[3]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Group size",
+   "t": "Grup büyüklüğü"
+  },
+  {
+   "key": "fact.span[3]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "Private, 1 to 10",
+   "t": "Özel, 1 ila 10 kişi"
+  },
+  {
+   "key": "fact.b[4]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Season",
+   "t": "Sezon"
+  },
+  {
+   "key": "fact.span[4]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "October to May (summer on request)",
+   "t": "Ekim - Mayıs (yaz aylarında talep üzerine)"
+  },
+  {
+   "key": "fact.b[5]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Languages",
+   "t": "Diller"
+  },
+  {
+   "key": "fact.span[5]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "Arabic & English",
+   "t": "Arapça & İngilizce"
+  },
+  {
+   "key": "fact.b[6]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Booking",
+   "t": "Rezervasyon"
+  },
+  {
+   "key": "fact.span[6]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "WhatsApp +20 127 822 0004",
+   "t": "WhatsApp +20 127 822 0004"
+  },
+  {
+   "key": "ewd-ask.span[0]",
+   "tag": "span",
+   "section": "ewd-ask",
+   "kind": "text",
+   "en": "Questions? Ask us anything on WhatsApp",
+   "t": "Sorunuz mu var? WhatsApp'tan her şeyi sorabilirsiniz"
+  },
+  {
+   "key": "ewd-ask.a[0]",
+   "tag": "a",
+   "section": "ewd-ask",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "WhatsApp'tan sorun →"
+  },
+  {
+   "key": "ewd-ask.span[1]",
+   "tag": "span",
+   "section": "ewd-ask",
+   "kind": "text",
+   "en": "+20 127 822 0004",
+   "t": "+20 127 822 0004"
+  },
+  {
+   "key": "wrap.div[1]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Highlights",
+   "t": "Öne çıkanlar"
+  },
+  {
+   "key": "eyebrow.h2[1]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The moments you will talk about.",
+   "t": "Sonra anlatacağınız anlar."
+  },
+  {
+   "key": "eyebrow.li[0]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Crystal Mountain, a ridge of natural quartz in the sand",
+   "t": "Kumun içinde doğal kuvars sırtı olan Kristal Dağ"
+  },
+  {
+   "key": "eyebrow.li[1]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The golden cliffs of Agabat Valley",
+   "t": "Ağabat Vadisi'nin altın rengi yarları"
+  },
+  {
+   "key": "eyebrow.li[2]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The Black Desert's volcanic hills, then a swim in a cold natural spring",
+   "t": "Kara Çöl'ün volkanik tepeleri, ardından soğuk doğal pınarda yüzme"
+  },
+  {
+   "key": "eyebrow.li[3]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Gara Cave on day 2",
+   "t": "2. gün Gara Mağarası"
+  },
+  {
+   "key": "eyebrow.li[4]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Sunset between the white chalk formations",
+   "t": "Beyaz tebeşir oluşumları arasında gün batımı"
+  },
+  {
+   "key": "eyebrow.li[5]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Campfire evening at the Bedouin camp",
+   "t": "Bedevi kampında ateş başında akşam"
+  },
+  {
+   "key": "eyebrow.li[6]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "A sky full of stars over your tent, no town lights",
+   "t": "Çadırınızın üzerinde yıldızlarla dolu bir gökyüzü, kasaba ışığı yok"
+  },
+  {
+   "key": "eyebrow.li[7]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Sunrise between the white rocks",
+   "t": "Beyaz kayalar arasında gün doğumu"
+  },
+  {
+   "key": "eyebrow.li[8]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The Mushroom and Chicken Rock, plus sandboarding on the dunes",
+   "t": "Mantar ve Tavuk Kaya, ayrıca kumullarda kum sörfü"
+  },
+  {
+   "key": "daynum.h3[0]",
+   "tag": "h3",
+   "section": "daynum",
+   "kind": "text",
+   "en": "Day 1: Cairo → Bahariya → the White Desert",
+   "t": "1. Gün: Kahire → Bahariya → Beyaz Çöl"
+  },
+  {
+   "key": "tl-stop.div[0]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Morning",
+   "t": "Sabah"
+  },
+  {
+   "key": "when.p[0]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "We pick you up at any address in Cairo you choose around 7:00 and drive south toward Bahariya Oasis (about four hours with a short stop). At the oasis we switch to the 4x4 and head into the desert.",
+   "t": "Sizi Kahire'de seçtiğiniz herhangi bir adresten saat 7:00 civarında alıyor ve güneye, Bahariya Vahası'na doğru yola çıkıyoruz (kısa bir molayla yaklaşık dört saat). Vahada 4x4'e geçip çöle giriyoruz."
+  },
+  {
+   "key": "tl-stop.div[1]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Midday",
+   "t": "Öğle"
+  },
+  {
+   "key": "when.p[1]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Into the desert: the Black Desert's volcanic hills, then a swim in a cold natural spring hidden in the dunes.",
+   "t": "Çöle giriş: Kara Çöl'ün volkanik tepeleri, ardından kumullarda saklı soğuk bir doğal pınarda yüzme."
+  },
+  {
+   "key": "tl-stop.div[2]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Afternoon",
+   "t": "Öğleden sonra"
+  },
+  {
+   "key": "when.p[2]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Crystal Mountain and the golden cliffs of Agabat Valley, before the landscape turns white.",
+   "t": "Manzara beyaza dönmeden önce Kristal Dağ ve Ağabat Vadisi'nin altın rengi yarları."
+  },
+  {
+   "key": "tl-stop.div[3]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Evening",
+   "t": "Akşam"
+  },
+  {
+   "key": "when.p[3]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Sunset between the chalk formations. Our Bedouin team sets up camp, and the fire is lit in the evening. Then stargazing: no town lights, just the stars over your tent.",
+   "t": "Tebeşir oluşumları arasında gün batımı. Bedevi ekibimiz kampı kuruyor ve akşam ateş yakılıyor. Sonra yıldız izleme: kasaba ışığı yok, sadece çadırınızın üzerindeki yıldızlar."
+  },
+  {
+   "key": "daynum.h3[1]",
+   "tag": "h3",
+   "section": "daynum",
+   "kind": "text",
+   "en": "Day 2: White Desert → Gara Cave",
+   "t": "2. Gün: Beyaz Çöl → Gara Mağarası"
+  },
+  {
+   "key": "tl-stop.div[4]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Morning",
+   "t": "Sabah"
+  },
+  {
+   "key": "when.p[4]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Breakfast at the campsite, then we leave for the Gara Cave area.",
+   "t": "Kampta kahvaltı, ardından Gara Mağarası bölgesine hareket."
+  },
+  {
+   "key": "tl-stop.div[5]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Midday",
+   "t": "Öğle"
+  },
+  {
+   "key": "when.p[5]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Gara Cave and its limestone formations, then the surrounding desert landscapes with scenic photography stops.",
+   "t": "Gara Mağarası ve kireçtaşı oluşumları, ardından manzaralı fotoğraf molalarıyla çevredeki çöl."
+  },
+  {
+   "key": "tl-stop.div[6]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Afternoon",
+   "t": "Öğleden sonra"
+  },
+  {
+   "key": "when.p[6]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Lunch during the expedition, then back to the designated camping area.",
+   "t": "Keşif sırasında öğle yemeği, sonra belirlenen kamp alanına dönüş."
+  },
+  {
+   "key": "tl-stop.div[7]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Evening",
+   "t": "Akşam"
+  },
+  {
+   "key": "when.p[7]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "A traditional Bedouin dinner and the second night camping under the stars.",
+   "t": "Geleneksel Bedevi akşam yemeği ve yıldızların altında ikinci gece kampı."
+  },
+  {
+   "key": "when.b[0]",
+   "tag": "b",
+   "section": "when",
+   "kind": "text",
+   "en": "Gara Cave access",
+   "t": "Gara Mağarası'na erişim"
+  },
+  {
+   "key": "daynum.h3[2]",
+   "tag": "h3",
+   "section": "daynum",
+   "kind": "text",
+   "en": "Day 3: White Desert → Bahariya Oasis → Cairo",
+   "t": "3. Gün: Beyaz Çöl → Bahariya Vahası → Kahire"
+  },
+  {
+   "key": "tl-stop.div[8]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Early morning",
+   "t": "Sabah erken"
+  },
+  {
+   "key": "when.p[8]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Sunrise between the white rocks and breakfast at camp.",
+   "t": "Beyaz kayalar arasında gün doğumu ve kampta kahvaltı."
+  },
+  {
+   "key": "tl-stop.div[9]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Morning",
+   "t": "Sabah"
+  },
+  {
+   "key": "when.p[9]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Return to Bahariya Oasis.",
+   "t": "Bahariya Vahası'na dönüş."
+  },
+  {
+   "key": "tl-stop.div[10]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Afternoon",
+   "t": "Öğleden sonra"
+  },
+  {
+   "key": "when.p[10]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Transfer back to Cairo and drop-off at the same place in Cairo.",
+   "t": "Kahire'ye dönüş ve Kahire'de aynı adrese bırakılma."
+  },
+  {
+   "key": "photos.a[0]",
+   "tag": "a",
+   "section": "photos",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "WhatsApp'tan sorun →"
+  },
+  {
+   "key": "ewd-top-price.span[0]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "from $245",
+   "t": "245 $'dan itibaren"
+  },
+  {
+   "key": "ewd-top-price.span[1]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "per person, and you pay after the trip",
+   "t": "kişi başı, ödemeyi turdan sonra yaparsınız"
+  },
+  {
+   "key": "ewd-top-price.p[0]",
+   "tag": "p",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Or send the form below and we reply within 10 minutes.",
+   "t": "Ya da aşağıdaki formu gönderin, 10 dakika içinde yanıt veriyoruz."
+  },
+  {
+   "key": "ewd-top-price.h2[0]",
+   "tag": "h2",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Tell us your date",
+   "t": "Tarihinizi söyleyin"
+  },
+  {
+   "key": "ewd-top-price.span[2]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Your name",
+   "t": "Adınız"
+  },
+  {
+   "key": "ewd-top-price.span[3]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Your date",
+   "t": "Tarihiniz"
+  },
+  {
+   "key": "ewd-top-price.span[4]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "People",
+   "t": "Kişi sayısı"
+  },
+  {
+   "key": "ewd-top-price.span[5]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "WhatsApp number",
+   "t": "WhatsApp numaranız"
+  },
+  {
+   "key": "ewd-top-price.span[6]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Email (optional)",
+   "t": "E-posta (isteğe bağlı)"
+  },
+  {
+   "key": "ewd-top-price.span[7]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Pickup area in Cairo",
+   "t": "Kahire'de alım bölgesi"
+  },
+  {
+   "key": "ewd-top-price.span[8]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Anything we should know (optional)",
+   "t": "Bilmemiz gereken bir şey (isteğe bağlı)"
+  },
+  {
+   "key": "enq-actions.button[0]",
+   "tag": "button",
+   "section": "enq-actions",
+   "kind": "text",
+   "en": "Send enquiry",
+   "t": "Talep gönder"
+  },
+  {
+   "key": "wrap.p[0]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Three days and two nights in the White Desert, driven from Cairo. The 4x4, your Bedouin guide, the camp and all meals are included. You choose the date, and you pay after the trip.",
+   "t": "Beyaz Çöl'de üç gün iki gece, Kahire'den araçla. 4x4, Bedevi rehberiniz, kamp ve tüm yemekler dahil. Tarihi siz seçiyorsunuz ve ödemeyi turdan sonra yapıyorsunuz."
+  },
+  {
+   "key": "wrap.a[0]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Hurghada",
+   "t": "Hurgada"
+  },
+  {
+   "key": "wrap.a[1]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Sharm el-Sheikh",
+   "t": "Şarm El Şeyh"
+  },
+  {
+   "key": "wrap.a[2]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Luxor",
+   "t": "Luksor"
+  },
+  {
+   "key": "wrap.a[3]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Alexandria",
+   "t": "İskenderiye"
+  },
+  {
+   "key": "wrap.a[4]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Cairo",
+   "t": "Kahire"
+  },
+  {
+   "key": "wrap.p[1]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The white marker is the White Desert, about 500 km southwest of Cairo - we drive you there and back.",
+   "t": "Beyaz işaret Beyaz Çöl, Kahire'nin yaklaşık 500 km güneybatısında - sizi oraya götürüp geri getiriyoruz."
+  },
+  {
+   "key": "bookcard.h3[0]",
+   "tag": "h3",
+   "section": "bookcard",
+   "kind": "text",
+   "en": "3-Day / 2-Night White Desert Safari with Gara Cave",
+   "t": "Gara Mağarası ile 3 Gün / 2 Gece Beyaz Çöl Safari"
+  },
+  {
+   "key": "bookcard.div[0]",
+   "tag": "div",
+   "section": "bookcard",
+   "kind": "text",
+   "en": "from anywhere in Cairo - your hotel, the airport, or any address you choose and back",
+   "t": "Kahire'nin her yerinden - oteliniz, havalimanı ya da seçtiğiniz herhangi bir adres - gidiş dönüş"
+  },
+  {
+   "key": "sub.li[0]",
+   "tag": "li",
+   "section": "sub",
+   "kind": "text",
+   "en": "Private trip, 1 to 10 people",
+   "t": "Özel tur, 1 ila 10 kişi"
+  },
+  {
+   "key": "sub.a[0]",
+   "tag": "a",
+   "section": "sub",
+   "kind": "text",
+   "en": "whitedesert813@gmail.com",
+   "t": "whitedesert813@gmail.com"
+  },
+  {
+   "key": "sub.div[0]",
+   "tag": "div",
+   "section": "sub",
+   "kind": "text",
+   "en": "Bedouin-run",
+   "t": "Bedevi işletmesi"
+  },
+  {
+   "key": "wrap.div[2]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "What’s included",
+   "t": "Neler dahil"
+  },
+  {
+   "key": "eyebrow.h2[2]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Everything on this trip, in the price.",
+   "t": "Bu turdaki her şey, fiyata dahil."
+  },
+  {
+   "key": "eyebrow.li[9]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Round-trip transportation from Cairo to Bahariya Oasis",
+   "t": "Kahire ile Bahariya Vahası arasında gidiş dönüş ulaşım"
+  },
+  {
+   "key": "eyebrow.li[10]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "4x4 jeep safari throughout the desert",
+   "t": "Çöl boyunca 4x4 cip safari"
+  },
+  {
+   "key": "eyebrow.li[11]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Professional English-speaking desert guide",
+   "t": "Profesyonel, İngilizce konuşan çöl rehberi"
+  },
+  {
+   "key": "eyebrow.li[12]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Two nights camping during the expedition",
+   "t": "Keşif boyunca iki gece kamp"
+  },
+  {
+   "key": "eyebrow.li[13]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Camping equipment: tents, plus a mattress, a sleeping bag and a blanket for each guest",
+   "t": "Kamp ekipmanı: çadırlar, ayrıca her misafir için bir şilte, bir uyku tulumu ve bir battaniye"
+  },
+  {
+   "key": "eyebrow.li[14]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Meals during the tour: 2 breakfasts, 3 lunches and 2 dinners",
+   "t": "Tur boyunca yemekler: 2 kahvaltı, 3 öğle yemeği ve 2 akşam yemeği"
+  },
+  {
+   "key": "eyebrow.li[15]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Bottled drinking water during the safari",
+   "t": "Safari boyunca şişe içme suyu"
+  },
+  {
+   "key": "eyebrow.li[16]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Bedouin tea and traditional hospitality",
+   "t": "Bedevi çayı ve geleneksel misafirperverlik"
+  },
+  {
+   "key": "eyebrow.li[17]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Visits to the Black Desert, Crystal Mountain and Agabat Valley",
+   "t": "Kara Çöl, Kristal Dağ ve Ağabat Vadisi ziyaretleri"
+  },
+  {
+   "key": "eyebrow.li[18]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Gara Cave expedition, subject to permits and access arrangements",
+   "t": "Gara Mağarası keşfi, izinlere ve erişim düzenlemelerine bağlı"
+  },
+  {
+   "key": "eyebrow.li[19]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Applicable national park and camping permits",
+   "t": "Geçerli milli park ve kamp izinleri"
+  },
+  {
+   "key": "eyebrow.h3[0]",
+   "tag": "h3",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Not in the price",
+   "t": "Fiyata dahil olmayanlar"
+  },
+  {
+   "key": "eyebrow.li[20]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Your hotel in Cairo before or after the trip",
+   "t": "Tur öncesi veya sonrası Kahire'deki oteliniz"
+  },
+  {
+   "key": "eyebrow.li[21]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Personal extras and souvenirs",
+   "t": "Kişisel harcamalar ve hediyelik eşyalar"
+  },
+  {
+   "key": "eyebrow.li[22]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Tips for the team",
+   "t": "Ekibe bahşiş"
+  },
+  {
+   "key": "eyebrow.li[23]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Travel insurance",
+   "t": "Seyahat sigortası"
+  },
+  {
+   "key": "note-price.a[0]",
+   "tag": "a",
+   "section": "note-price",
+   "kind": "text",
+   "en": "booking and cancellation policy",
+   "t": "rezervasyon ve iptal koşulları"
+  },
+  {
+   "key": "note-price.a[1]",
+   "tag": "a",
+   "section": "note-price",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "WhatsApp'tan sorun →"
+  },
+  {
+   "key": "wrap.div[3]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "All four programs",
+   "t": "Dört programın hepsi"
+  },
+  {
+   "key": "eyebrow.h2[3]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Other ways to do this trip.",
+   "t": "Bu turu yapmanın başka yolları."
+  },
+  {
+   "key": "eyebrow.p[0]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Every program starts and ends at any address in Cairo you choose, with the same Bedouin team and the same 4x4.",
+   "t": "Her program, Kahire'de seçtiğiniz herhangi bir adreste başlar ve biter; aynı Bedevi ekiple ve aynı 4x4 ile."
+  },
+  {
+   "key": "eyebrow.a[6]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "01 · White Desert Safari",
+   "t": "01 · Beyaz Çöl Safari"
+  },
+  {
+   "key": "eyebrow.a[7]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "02 · White Desert Explorer",
+   "t": "02 · Beyaz Çöl Kâşifi"
+  },
+  {
+   "key": "eyebrow.a[8]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "03 · White Desert & Bahariya Adventure",
+   "t": "03 · Beyaz Çöl & Bahariya Macerası"
+  },
+  {
+   "key": "eyebrow.b[0]",
+   "tag": "b",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "04 · White Desert, Bahariya & Gara Cave",
+   "t": "04 · Beyaz Çöl, Bahariya & Gara Mağarası"
+  },
+  {
+   "key": "eyebrow.span[0]",
+   "tag": "span",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "you are here",
+   "t": "buradasınız"
+  },
+  {
+   "key": "wrap.p[2]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Video",
+   "t": "Video"
+  },
+  {
+   "key": "wrap.h2[0]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "See the trip before you book.",
+   "t": "Rezervasyondan önce turu görün."
+  },
+  {
+   "key": "wrap.p[3]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Ten seconds from a real Gara Cave trip, filmed from the 4x4.",
+   "t": "Gerçek bir Gara Mağarası turundan on saniye, 4x4'ün içinden çekildi."
+  },
+  {
+   "key": "wrap.a[5]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Download it here",
+   "t": "Buradan indirin"
+  },
+  {
+   "key": "wrap.p[4]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Ten seconds, filmed on one of our trips from the 4x4. Tap to play; the sound is the engine.",
+   "t": "On saniye, turlarımızdan birinde 4x4'ün içinden çekildi. Oynatmak için dokunun; duyduğunuz ses motor."
+  },
+  {
+   "key": "wrap.div[4]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Reviews",
+   "t": "Yorumlar"
+  },
+  {
+   "key": "eyebrow.h2[4]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "What travelers say.",
+   "t": "Gezginler ne diyor."
+  },
+  {
+   "key": "score.div[0]",
+   "tag": "div",
+   "section": "score",
+   "kind": "text",
+   "en": "★★★★★",
+   "t": "★★★★★"
+  },
+  {
+   "key": "stars.b[0]",
+   "tag": "b",
+   "section": "stars",
+   "kind": "text",
+   "en": "5.0 out of 5 from 15 reviews on TripAdvisor.",
+   "t": "TripAdvisor'da 15 yorumdan 5 üzerinden 5.0."
+  },
+  {
+   "key": "stars.b[1]",
+   "tag": "b",
+   "section": "stars",
+   "kind": "text",
+   "en": "Explore White Desert Bawiti",
+   "t": "Explore White Desert Bawiti"
+  },
+  {
+   "key": "stars.a[0]",
+   "tag": "a",
+   "section": "stars",
+   "kind": "text",
+   "en": "Read the reviews on TripAdvisor →",
+   "t": "TripAdvisor'daki yorumları okuyun →"
+  },
+  {
+   "key": "wrap.div[5]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Reading the program",
+   "t": "Programı okumak"
+  },
+  {
+   "key": "eyebrow.h2[5]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The three days, at a glance",
+   "t": "Üç gün, bir bakışta"
+  },
+  {
+   "key": "eyebrow.p[1]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "This is the only program of the four with a cave in the middle of it. Here is how the three days sit together.",
+   "t": "Dört program içinde ortasında bir mağara olan tek program bu. Üç günün nasıl bir araya geldiği şöyle."
+  },
+  {
+   "key": "gara-depth.th[0]",
+   "tag": "th",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "Day",
+   "t": "Gündüz"
+  },
+  {
+   "key": "gara-depth.th[1]",
+   "tag": "th",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "What happens",
+   "t": "Ne oluyor"
+  },
+  {
+   "key": "gara-depth.th[2]",
+   "tag": "th",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "Where you sleep or end",
+   "t": "Nerede uyuyorsunuz, nerede bitiyor"
+  },
+  {
+   "key": "gara-depth.td[0]",
+   "tag": "td",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "Day 1",
+   "t": "1. Gün"
+  },
+  {
+   "key": "gara-depth.td[1]",
+   "tag": "td",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "Cairo to Bahariya, then the Black Desert, the cold spring, Crystal Mountain and Agabat Valley",
+   "t": "Kahire'den Bahariya'ya, ardından Kara Çöl, soğuk pınar, Kristal Dağ ve Ağabat Vadisi"
+  },
+  {
+   "key": "gara-depth.td[2]",
+   "tag": "td",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "The camp",
+   "t": "Kamp"
+  },
+  {
+   "key": "gara-depth.td[3]",
+   "tag": "td",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "Day 2",
+   "t": "2. Gün"
+  },
+  {
+   "key": "gara-depth.td[4]",
+   "tag": "td",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "Breakfast, then the drive to the Gara Cave area, the cave and the surrounding desert",
+   "t": "Kahvaltı, ardından Gara Mağarası bölgesine yol, mağara ve çevresindeki çöl"
+  },
+  {
+   "key": "gara-depth.td[5]",
+   "tag": "td",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "The camp",
+   "t": "Kamp"
+  },
+  {
+   "key": "gara-depth.td[6]",
+   "tag": "td",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "Day 3",
+   "t": "3. Gün"
+  },
+  {
+   "key": "gara-depth.td[7]",
+   "tag": "td",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "Sunrise, breakfast, Bahariya, the road back to Cairo",
+   "t": "Gün doğumu, kahvaltı, Bahariya, Kahire'ye dönüş yolu"
+  },
+  {
+   "key": "gara-depth.td[8]",
+   "tag": "td",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "Cairo, 17:00-18:00",
+   "t": "Kahire, 17:00-18:00"
+  },
+  {
+   "key": "gara-depth.h2[0]",
+   "tag": "h2",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "What the Gara Cave day actually is",
+   "t": "Gara Mağarası günü gerçekte ne demek"
+  },
+  {
+   "key": "gara-depth.a[0]",
+   "tag": "a",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "the Gara Cave",
+   "t": "Gara Mağarası"
+  },
+  {
+   "key": "gara-depth.p[0]",
+   "tag": "p",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "It is worth being straight about one thing: the cave is the part of the trip that depends on conditions outside our control. Access is subject to road conditions, permits and local regulations, and we confirm the route and the timing with you before you book rather than on the morning. If the cave cannot be reached on your dates we will tell you, not drive you at it and hope.",
+   "t": "Bir konuda açık olmakta fayda var: mağara, turun bizim denetimimizde olmayan koşullara bağlı olan kısmı. Erişim yol koşullarına, izinlere ve yerel düzenlemelere bağlı ve güzergâhı ve zamanlamayı sizinle sabah değil, rezervasyondan önce teyit ediyoruz. Mağaraya tarihlerinizde ulaşılamıyorsa bunu size söyleriz; sizi oraya sürüp umut etmeyiz."
+  },
+  {
+   "key": "gara-depth.p[1]",
+   "tag": "p",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "The rest of the day is not filler. The desert around the cave is the same landscape you came for, seen from a different road, and the light in the late afternoon on the way back to camp is the light photographers wait for.",
+   "t": "Günün geri kalanı dolgu değil. Mağaranın çevresindeki çöl, geldiğiniz manzaranın aynısı, başka bir yoldan görülmüş hâli ve kampa dönerken öğleden sonranın sonundaki ışık, fotoğrafçıların beklediği ışık."
+  },
+  {
+   "key": "gara-depth.h2[1]",
+   "tag": "h2",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "Who this trip suits",
+   "t": "Bu tur kime uygun"
+  },
+  {
+   "key": "gara-depth.p[2]",
+   "tag": "p",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "It suits anyone who has already decided on three days and wants the extra day to be something specific rather than more of the same. Two nights in the desert, one of them after a day underground, is a different trip from two nights spent entirely among the chalk.",
+   "t": "Üç güne çoktan karar vermiş ve ekstra günün aynı şeyin devamı değil, belirli bir şey olmasını isteyen herkese uygun. Çölde iki gece, biri yer altında geçen bir günün ardından, tamamen tebeşirin arasında geçen iki geceden farklı bir tur."
+  },
+  {
+   "key": "gara-depth.p[3]",
+   "tag": "p",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "It suits photographers, walkers and people who like the idea of a cave more than they like the idea of a fourth viewpoint. It suits families with older children who can handle a longer day out.",
+   "t": "Fotoğrafçılara, yürüyüş yapanlara ve mağara fikrini dördüncü bir manzara noktası fikrinden daha çok sevenlere uygun. Daha uzun bir günü kaldırabilen büyük çocuklu ailelere uygun."
+  },
+  {
+   "key": "gara-depth.p[4]",
+   "tag": "p",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "It does not suit anyone on a tight schedule, and it is not the right first choice if this is your only desert trip and you want the classic route: for that, the 2-day program is shorter, cheaper to arrange and does the thing people actually come for.",
+   "t": "Zamanı sıkışık olanlara uygun değil ve bu tek çöl turunuzsa, klasik güzergâhı istiyorsanız doğru ilk seçim değil: onun için 2 günlük program daha kısa, düzenlemesi daha kolay ve insanların aslında gelme nedenini yapıyor."
+  },
+  {
+   "key": "gara-depth.h2[2]",
+   "tag": "h2",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "What is in the price, and what is not",
+   "t": "Fiyata neler dahil, neler değil"
+  },
+  {
+   "key": "gara-depth.p[5]",
+   "tag": "p",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "Included: the round trip from Cairo to Bahariya and back to your address, the 4x4 through the desert, an English-speaking guide, two nights camping, tents, and each guest gets a mattress, a sleeping bag and a blanket, two breakfasts, three lunches and two dinners, bottled water, Bedouin tea, the Black Desert, Crystal Mountain and Agabat Valley, the Gara Cave expedition subject to permits and access, and the national park and camping permits.",
+   "t": "Dahil: Kahire'den Bahariya'ya ve adresinize dönüş, çölde 4x4, İngilizce konuşan bir rehber, iki gece kamp, çadırlar ve her misafire bir şilte, bir uyku tulumu ve bir battaniye, iki kahvaltı, üç öğle yemeği ve iki akşam yemeği, şişe su, Bedevi çayı, Kara Çöl, Kristal Dağ ve Ağabat Vadisi, izinlere ve erişime bağlı Gara Mağarası keşfi ve milli park ile kamp izinleri."
+  },
+  {
+   "key": "gara-depth.p[6]",
+   "tag": "p",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "Not included: your hotel in Cairo before or after, personal extras and souvenirs, tips for the team, and travel insurance. You pay after the trip, nothing is paid in advance, and if you cancel you owe nothing.",
+   "t": "Dahil değil: öncesinde veya sonrasında Kahire'deki oteliniz, kişisel harcamalar ve hediyelik eşyalar, ekibe bahşiş ve seyahat sigortası. Ödemeyi turdan sonra yaparsınız, önceden hiçbir şey ödenmez ve iptal ederseniz borcunuz olmaz."
+  },
+  {
+   "key": "gara-depth.h2[3]",
+   "tag": "h2",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "What to bring for two nights and a cave",
+   "t": "İki gece ve bir mağara için neler gerekli"
+  },
+  {
+   "key": "gara-depth.p[7]",
+   "tag": "p",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "A warm layer, because desert nights are cold even in the warm months and the middle of the season is properly cold after midnight. Shoes that can take sand and a little walking, since the cave day involves more time on your feet than the camp does. A torch, which is useful at camp and more useful underground. A power bank, because there is nothing to plug into.",
+   "t": "Kalın bir kat, çünkü sıcak aylarda bile çöl geceleri soğuk ve sezonun ortasında gece yarısından sonra gerçekten soğuk. Kumu ve biraz yürümeyi kaldıran ayakkabılar, çünkü mağara günü kamptan daha çok ayakta geçiyor. Bir el feneri; kampta işe yarar, yer altında daha çok. Bir powerbank, çünkü takacak bir priz yok."
+  },
+  {
+   "key": "gara-depth.p[8]",
+   "tag": "p",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "Leave the suitcase in Cairo. The 4x4 carries what you bring, and one small bag is the right amount for three days.",
+   "t": "Bavulu Kahire'de bırakın. 4x4 getirdiğinizi taşıyor ve üç gün için doğru miktar tek bir küçük çanta."
+  },
+  {
+   "key": "gara-depth.h2[4]",
+   "tag": "h2",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "Dates, group size and paying",
+   "t": "Tarihler, grup büyüklüğü ve ödeme"
+  },
+  {
+   "key": "gara-depth.p[9]",
+   "tag": "p",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "The trip runs from October to May, for one to ten people, as a private trip on the dates you choose. The 3-day program is quoted on WhatsApp rather than printed here, because the date and the group size are what change it. Send us the date you have in mind and we will tell you whether it is free. Pickup is at any address in Cairo you choose, around 07:00.",
+   "t": "Tur Ekim'den Mayıs'a kadar, bir ila on kişi için, seçtiğiniz tarihlerde özel tur olarak yapılıyor. 3 günlük programın fiyatı burada yazılı değil, WhatsApp'ta bildiriliyor, çünkü fiyatı değiştiren şey tarih ve grup büyüklüğü. Aklınızdaki tarihi yazın, müsait olup olmadığını söyleyelim. Alım, Kahire'de seçtiğiniz herhangi bir adreste, saat 07:00 civarında."
+  },
+  {
+   "key": "wrap.h2[1]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The two three-day programs, side by side",
+   "t": "İki üç günlük program, yan yana"
+  },
+  {
+   "key": "wrap.p[5]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "We run two trips of three days and two nights, and people often ask which one to take. The difference is what the middle day is for.",
+   "t": "Üç gün iki gece süren iki turumuz var ve insanlar sık sık hangisini seçeceklerini soruyor. Fark, ortadaki günün ne için olduğu."
+  },
+  {
+   "key": "gara-compare.th[0]",
+   "tag": "th",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "This trip (Gara Cave)",
+   "t": "Bu tur (Gara Mağarası)"
+  },
+  {
+   "key": "gara-compare.th[1]",
+   "tag": "th",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "White Desert Explorer",
+   "t": "Beyaz Çöl Kâşifi"
+  },
+  {
+   "key": "gara-compare.td[0]",
+   "tag": "td",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "Middle day",
+   "t": "Orta gün"
+  },
+  {
+   "key": "gara-compare.td[1]",
+   "tag": "td",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "The Gara Cave area, the cave and the desert around it",
+   "t": "Gara Mağarası bölgesi, mağara ve çevresindeki çöl"
+  },
+  {
+   "key": "gara-compare.td[2]",
+   "tag": "td",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "A full day in the White Desert, lunch in the desert",
+   "t": "Beyaz Çöl'de dolu bir gün, çölde öğle yemeği"
+  },
+  {
+   "key": "gara-compare.td[3]",
+   "tag": "td",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "Last morning",
+   "t": "Son sabah"
+  },
+  {
+   "key": "gara-compare.td[4]",
+   "tag": "td",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "Sunrise, then straight back through Bahariya",
+   "t": "Gün doğumu, sonra doğrudan Bahariya üzerinden dönüş"
+  },
+  {
+   "key": "gara-compare.td[5]",
+   "tag": "td",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "Sunrise, then the oasis: Palm Grove, Old Oasis, Salt Lake, English Mountain",
+   "t": "Gün doğumu, sonra vaha: Palmiye Korusu, Eski Vaha, Tuz Gölü, English Mountain"
+  },
+  {
+   "key": "gara-compare.td[6]",
+   "tag": "td",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "Best for",
+   "t": "En uygun olduğu kişiler"
+  },
+  {
+   "key": "gara-compare.td[7]",
+   "tag": "td",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "Anyone who wants the extra day to be something specific",
+   "t": "Ekstra günün belirli bir şey olmasını isteyenlere"
+  },
+  {
+   "key": "gara-compare.td[8]",
+   "tag": "td",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "Anyone who wants the desert itself to be the whole trip",
+   "t": "Çölün kendisinin bütün tur olmasını isteyenlere"
+  },
+  {
+   "key": "gara-compare.td[9]",
+   "tag": "td",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "Depends on",
+   "t": "Bağlı olduğu şey"
+  },
+  {
+   "key": "gara-compare.td[10]",
+   "tag": "td",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "Road conditions, permits and local regulations for the cave",
+   "t": "Mağara için yol koşulları, izinler ve yerel düzenlemeler"
+  },
+  {
+   "key": "gara-compare.td[11]",
+   "tag": "td",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "Nothing beyond the normal park permits",
+   "t": "Olağan park izinlerinin ötesinde bir şey yok"
+  },
+  {
+   "key": "gara-compare.p[0]",
+   "tag": "p",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "If the cave is the reason you are looking at this page, take this one. If you are choosing between them for no particular reason, the Explorer is the simpler trip: one less thing that depends on permits, and a last morning in the oasis instead of a straight drive.",
+   "t": "Bu sayfaya mağara yüzünden bakıyorsanız bunu seçin. İkisi arasında belirli bir neden olmadan seçim yapıyorsanız Explorer daha basit tur: izinlere bağlı bir şey daha az ve doğrudan yola çıkmak yerine vahada bir son sabah."
+  },
+  {
+   "key": "gara-compare.h2[0]",
+   "tag": "h2",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "The desert around the cave",
+   "t": "Mağaranın çevresindeki çöl"
+  },
+  {
+   "key": "gara-compare.p[1]",
+   "tag": "p",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "The cave is one part of the day, not the whole of it. The road to it crosses the same country you came through on day one, seen from a different line: more open ground, fewer formations, and long stretches where the only thing to look at is the colour of the sand and the shape of the horizon.",
+   "t": "Mağara günün bir parçası, tamamı değil. Oraya giden yol, birinci gün geçtiğiniz aynı araziden geçiyor, başka bir hattan görülmüş hâliyle: daha açık zemin, daha az oluşum ve bakılacak tek şeyin kumun rengi ile ufkun biçimi olduğu uzun bölümler."
+  },
+  {
+   "key": "gara-compare.p[2]",
+   "tag": "p",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "The stops on the way are for photographs, and they are worth taking because the light in the middle of the day flattens the desert in a way that is hard to describe and easy to see. On the way back to camp in the late afternoon the same ground looks like a different place.",
+   "t": "Yoldaki duraklar fotoğraf için ve bunlara değer, çünkü öğle vakti ışığı çölü anlatması zor, görülmesi kolay bir biçimde düzleştiriyor. Öğleden sonranın sonunda kampa dönerken aynı arazi başka bir yer gibi görünüyor."
+  },
+  {
+   "key": "gara-compare.h2[1]",
+   "tag": "h2",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "What the cave day asks of you",
+   "t": "Mağara günü sizden ne istiyor"
+  },
+  {
+   "key": "gara-compare.p[3]",
+   "tag": "p",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "It is a longer day on your feet than the camp days. You will be in and out of the 4x4, walking to the cave, and walking again at the stops, and lunch happens out on the expedition rather than back at the car.",
+   "t": "Kamp günlerinden daha uzun bir ayakta gün. 4x4'e inip bineceksiniz, mağaraya yürüyeceksiniz ve duraklarda yine yürüyeceksiniz; öğle yemeği arabaya dönmek yerine keşif sırasında yeniyor."
+  },
+  {
+   "key": "gara-compare.p[4]",
+   "tag": "p",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "That is not difficult walking, but it is more than sitting by a fire. If anyone in your group has a knee, a back or a heart condition that limits a day out, tell us when you book and we will plan the day honestly with you rather than discover the problem at the cave.",
+   "t": "Bu zor bir yürüyüş değil, ama ateşin başında oturmaktan fazlası. Grubunuzda bir günlük çıkmayı kısıtlayan diz, bel ya da kalp rahatsızlığı olan biri varsa rezervasyon sırasında söyleyin; sorunu mağarada keşfetmek yerine günü sizinle dürüstçe planlayalım."
+  },
+  {
+   "key": "gara-compare.h2[2]",
+   "tag": "h2",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "What we confirm before you book",
+   "t": "Rezervasyondan önce neyi teyit ediyoruz"
+  },
+  {
+   "key": "gara-compare.p[5]",
+   "tag": "p",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "Because the cave depends on conditions we do not control, we confirm the route and the timing with you before you book rather than on the morning of the trip. That means: whether the cave is reachable on your dates, how the day will be ordered, and what happens if it is not.",
+   "t": "Mağara denetimimizde olmayan koşullara bağlı olduğu için güzergâhı ve zamanlamayı turun sabahında değil, rezervasyondan önce sizinle teyit ediyoruz. Yani: mağaraya tarihlerinizde ulaşılıp ulaşılamayacağı, günün nasıl sıralanacağı ve ulaşılamazsa ne olacağı."
+  },
+  {
+   "key": "gara-compare.p[6]",
+   "tag": "p",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "If the cave cannot be reached, we tell you before you commit, not after you have paid for a flight. The rest of the trip still runs, and the desert around the cave is not a consolation prize.",
+   "t": "Mağaraya ulaşılamıyorsa bunu siz uçağa para ödedikten sonra değil, karar vermeden önce söyleriz. Turun geri kalanı yine yapılıyor ve mağaranın çevresindeki çöl bir teselli ödülü değil."
+  },
+  {
+   "key": "wrap.div[6]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Good to know",
+   "t": "Bilmeniz iyi olur"
+  },
+  {
+   "key": "eyebrow.h2[6]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Before you come.",
+   "t": "Gelmeden önce."
+  },
+  {
+   "key": "eyebrow.h3[1]",
+   "tag": "h3",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "No experience needed",
+   "t": "Deneyim gerekmiyor"
+  },
+  {
+   "key": "eyebrow.p[2]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Our Bedouin guides handle the driving, the camp and the cooking. Bring warm layers for the night, sunscreen, sunglasses and a camera.",
+   "t": "Bedevi rehberlerimiz sürüşü, kampı ve yemek pişirmeyi hallediyor. Gece için kalın katlar, güneş kremi, güneş gözlüğü ve bir fotoğraf makinesi getirin."
+  },
+  {
+   "key": "eyebrow.h3[2]",
+   "tag": "h3",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Solo travelers and women welcome",
+   "t": "Tek başına seyahat edenler ve kadınlar memnuniyetle"
+  },
+  {
+   "key": "eyebrow.p[3]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Trips run in small groups. Many of our guests are women traveling solo from Europe, and you are part of a friendly group the whole way.",
+   "t": "Turlar küçük gruplarla yapılıyor. Misafirlerimizin çoğu Avrupa'dan tek başına seyahat eden kadınlar ve yol boyunca dost canlısı bir grubun parçasısınız."
+  },
+  {
+   "key": "eyebrow.h3[3]",
+   "tag": "h3",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "How to book",
+   "t": "Nasıl rezervasyon yapılır"
+  },
+  {
+   "key": "eyebrow.p[4]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Message us on WhatsApp at +20 127 822 0004. We reply with the price, open dates and everything you need.",
+   "t": "Bize WhatsApp'tan +20 127 822 0004 numarasından yazın. Fiyatı, açık tarihleri ve ihtiyacınız olan her şeyi söylüyoruz."
+  },
+  {
+   "key": "eyebrow.a[9]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "WhatsApp'tan sorun →"
+  },
+  {
+   "key": "wrap.div[7]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "FAQ",
+   "t": "SSS"
+  },
+  {
+   "key": "eyebrow.h2[7]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Questions, answered.",
+   "t": "Sorular ve yanıtları."
+  },
+  {
+   "key": "eyebrow.summary[0]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "How do I book and pay?",
+   "t": "Nasıl rezervasyon yapıp öderim?"
+  },
+  {
+   "key": "eyebrow.a[10]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "booking, payment and cancellation policy",
+   "t": "rezervasyon, ödeme ve iptal koşulları"
+  },
+  {
+   "key": "eyebrow.summary[1]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "When does the trip start and end?",
+   "t": "Tur ne zaman başlıyor ve bitiyor?"
+  },
+  {
+   "key": "eyebrow.p[5]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "We pick you up at any address in Cairo you choose around 7:00 on day 1 and drop you back there around 17:00-18:00 on day 3.",
+   "t": "1. gün saat 7:00 civarında Kahire'de seçtiğiniz herhangi bir adresten alıyor, 3. gün 17:00-18:00 civarında aynı yere bırakıyoruz."
+  },
+  {
+   "key": "eyebrow.summary[2]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Is the trip suitable for solo travelers and women?",
+   "t": "Tur tek başına seyahat edenler ve kadınlar için uygun mu?"
+  },
+  {
+   "key": "eyebrow.p[6]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Yes. Trips run in small groups of 1 to 10 people, and many of our guests are women traveling solo from Europe. You are part of a friendly group the whole way.",
+   "t": "Evet. Turlar 1 ila 10 kişilik küçük gruplarla yapılıyor ve misafirlerimizin çoğu Avrupa'dan tek başına seyahat eden kadınlar. Yol boyunca dost canlısı bir grubun parçasısınız."
+  },
+  {
+   "key": "eyebrow.summary[3]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "What should I bring?",
+   "t": "Neler getirmeliyim?"
+  },
+  {
+   "key": "eyebrow.p[7]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Warm layers for the desert night, sunscreen, sunglasses and a camera. We handle the driving, the camp and the cooking.",
+   "t": "Çöl gecesi için kalın katlar, güneş kremi, güneş gözlüğü ve bir fotoğraf makinesi. Sürüşü, kampı ve yemek pişirmeyi biz hallediyoruz."
+  },
+  {
+   "key": "eyebrow.summary[4]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Which languages do you speak?",
+   "t": "Hangi dilleri konuşuyorsunuz?"
+  },
+  {
+   "key": "eyebrow.p[8]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Our team speaks Arabic, English, French, Italian, German, Korean and Spanish.",
+   "t": "Ekibimiz Arapça, İngilizce, Fransızca, İtalyanca, Almanca, Korece ve İspanyolca konuşuyor."
+  },
+  {
+   "key": "eyebrow.a[11]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Download the 2-day trip as a PDF",
+   "t": "2 günlük turu PDF olarak indirin"
+  },
+  {
+   "key": "wrap.h2[2]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Ready to sleep under the stars?",
+   "t": "Yıldızların altında uyumaya hazır mısınız?"
+  },
+  {
+   "key": "wrap.p[6]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Message us on WhatsApp and we'll send you the price and the next available dates. Winter dates fill up fast.",
+   "t": "Bize WhatsApp'tan yazın, fiyatı ve en yakın müsait tarihleri gönderelim. Kış tarihleri hızla doluyor."
+  },
+  {
+   "key": "wrap.a[6]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "WhatsApp'tan sorun →"
+  },
+  {
+   "key": "ewd-proof.b[0]",
+   "tag": "b",
+   "section": "ewd-proof",
+   "kind": "text",
+   "en": "Why travelers trust us:",
+   "t": "Gezginler bize neden güveniyor:"
+  },
+  {
+   "key": "ewd-proof.a[0]",
+   "tag": "a",
+   "section": "ewd-proof",
+   "kind": "text",
+   "en": "read them",
+   "t": "yorumları okuyun"
+  },
+  {
+   "key": "wrap.a[7]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Leave a review on Google",
+   "t": "Google'da yorum bırakın"
+  },
+  {
+   "key": "wrap.div[8]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Find us",
+   "t": "Bizi bulun"
+  },
+  {
+   "key": "eyebrow.h2[8]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Where else to find us",
+   "t": "Bizi başka nerede bulabilirsiniz"
+  },
+  {
+   "key": "eyebrow.p[9]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Our accounts on the platforms you already use, and the listings you can check before you book.",
+   "t": "Zaten kullandığınız platformlardaki hesaplarımız ve rezervasyondan önce kontrol edebileceğiniz listeler."
+  },
+  {
+   "key": "wrap.div[9]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Departure dates",
+   "t": "Hareket tarihleri"
+  },
+  {
+   "key": "eyebrow.h2[9]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Dates you can join",
+   "t": "Katılabileceğiniz tarihler"
+  },
+  {
+   "key": "eyebrow.p[10]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Confirmed departures for this programme. Message us to hold a place.",
+   "t": "Bu program için teyitli hareketler. Yer ayırtmak için bize yazın."
+  },
+  {
+   "key": "sticky.p[0]",
+   "tag": "p",
+   "section": "sticky",
+   "kind": "text",
+   "en": "We answer within one working day.",
+   "t": "Bir iş günü içinde yanıt veriyoruz."
+  },
+  {
+   "key": "sticky.a[0]",
+   "tag": "a",
+   "section": "sticky",
+   "kind": "text",
+   "en": "Send enquiry",
+   "t": "Talep gönder"
+  },
+  {
+   "key": "waCta.span[0]",
+   "tag": "span",
+   "section": "waCta",
+   "kind": "text",
+   "en": "★ 5.0 on TripAdvisor · We answer on WhatsApp within 10 minutes, 24 hours a day.",
+   "t": "★ TripAdvisor'da 5.0 · WhatsApp'ta günün 24 saati, 10 dakika içinde yanıtlıyoruz."
+  },
+  {
+   "key": "waCta.a[0]",
+   "tag": "a",
+   "section": "waCta",
+   "kind": "text",
+   "en": "Free guide (PDF)",
+   "t": "Ücretsiz rehber (PDF)"
+  },
+  {
+   "key": "wdCookie.p[0]",
+   "tag": "p",
+   "section": "wdCookie",
+   "kind": "text",
+   "en": "We use cookies to see how the site is used. Nothing is shared for advertising.",
+   "t": "Sitenin nasıl kullanıldığını görmek için çerezler kullanıyoruz. Reklam için hiçbir şey paylaşılmıyor."
+  },
+  {
+   "key": "wd-btns.button[0]",
+   "tag": "button",
+   "section": "wd-btns",
+   "kind": "text",
+   "en": "Accept",
+   "t": "Kabul et"
+  },
+  {
+   "key": "wd-btns.button[1]",
+   "tag": "button",
+   "section": "wd-btns",
+   "kind": "text",
+   "en": "Decline",
+   "t": "Reddet"
+  },
+  {
+   "key": "wrap.h2[3]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Where this trip goes next",
+   "t": "Bu tur nereden devam ediyor"
+  },
+  {
+   "key": "wrap.a[8]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The White Desert, the place",
+   "t": "Beyaz Çöl, yerin kendisi"
+  },
+  {
+   "key": "wrap.a[9]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Is the White Desert worth it?",
+   "t": "Beyaz Çöl buna değer mi?"
+  },
+  {
+   "key": "wrap.a[10]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Overnight camping in the White Desert from Cairo",
+   "t": "Kahire'den Beyaz Çöl'de gecelik kamp"
+  },
+  {
+   "key": "wrap.a[11]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The best time to visit the White Desert",
+   "t": "Beyaz Çöl'ü ziyaret etmek için en iyi zaman"
+  },
+  {
+   "key": "wrap.a[12]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "What to pack for a night in the White Desert",
+   "t": "Beyaz Çöl'de bir gece için neler almalı"
+  },
+  {
+   "key": "wrap.a[13]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The Black Desert, Egypt",
+   "t": "Kara Çöl, Mısır"
+  },
+  {
+   "key": "wrap.a[14]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "White Desert tour price",
+   "t": "Beyaz Çöl turu fiyatı"
+  },
+  {
+   "key": "wrap.a[15]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Bahariya White Desert tour",
+   "t": "Bahariya Beyaz Çöl turu"
+  },
+  {
+   "key": "wrap.a[16]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Pickup in Cairo",
+   "t": "Kahire'de alım"
+  },
+  {
+   "key": "wrap.a[17]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Stargazing in the White Desert",
+   "t": "Beyaz Çöl'de yıldız izleme"
+  },
+  {
+   "key": "wrap.a[18]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "White Desert photography tour",
+   "t": "Beyaz Çöl fotoğraf turu"
+  },
+  {
+   "key": "wrap.a[19]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "White Desert travel guides",
+   "t": "Beyaz Çöl seyahat rehberleri"
+  },
+  {
+   "key": "wrap.a[20]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Reviews from real trips",
+   "t": "Gerçek turlardan yorumlar"
+  },
+  {
+   "key": "wrap.a[21]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "All White Desert questions",
+   "t": "Beyaz Çöl ile ilgili tüm sorular"
+  },
+  {
+   "key": "wrap.a[22]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "New Year in the White Desert",
+   "t": "Beyaz Çöl'de yılbaşı"
+  },
+  {
+   "key": "wrap.a[23]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Valentine's in the White Desert",
+   "t": "Beyaz Çöl'de Sevgililer Günü"
+  },
+  {
+   "key": "wrap.a[24]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Orthodox Christmas in the White Desert",
+   "t": "Beyaz Çöl'de Ortodoks Noeli"
+  },
+  {
+   "key": "wrap.b[0]",
+   "tag": "b",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "footnav.a[0]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "Home",
+   "t": "Ana sayfa"
+  },
+  {
+   "key": "footnav.a[1]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "Itinerary",
+   "t": "Güzergâh"
+  },
+  {
+   "key": "footnav.a[2]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "Full program",
+   "t": "Tam program"
+  },
+  {
+   "key": "footnav.a[3]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "FAQ",
+   "t": "SSS"
+  },
+  {
+   "key": "footguides.a[0]",
+   "tag": "a",
+   "section": "footguides",
+   "kind": "text",
+   "en": "All guides",
+   "t": "Tüm rehberler"
+  },
+  {
+   "key": "social.a[0]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Instagram",
+   "t": "Instagram"
+  },
+  {
+   "key": "social.a[1]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Facebook",
+   "t": "Facebook"
+  },
+  {
+   "key": "social.a[2]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "TripAdvisor",
+   "t": "TripAdvisor"
+  },
+  {
+   "key": "social.a[3]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "WhatsApp +20 127 822 0004",
+   "t": "WhatsApp +20 127 822 0004"
+  },
+  {
+   "key": "social.a[4]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "LINE",
+   "t": "LINE"
+  },
+  {
+   "key": "social.a[5]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "KakaoTalk",
+   "t": "KakaoTalk"
+  },
+  {
+   "key": "social.a[6]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Web Story",
+   "t": "Web Story"
+  },
+  {
+   "key": "social.a[7]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Brownbook",
+   "t": "Brownbook"
+  },
+  {
+   "key": "social.a[8]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Tradel",
+   "t": "Tradel"
+  },
+  {
+   "key": "social.a[9]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Linktree",
+   "t": "Linktree"
+  },
+  {
+   "key": "social.a[10]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Flickr",
+   "t": "Flickr"
+  },
+  {
+   "key": "social.a[11]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Reddit",
+   "t": "Reddit"
+  },
+  {
+   "key": "social.a[12]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Atlas Obscura",
+   "t": "Atlas Obscura"
+  },
+  {
+   "key": "social.a[13]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "WorldTourOperators",
+   "t": "WorldTourOperators"
+  },
+  {
+   "key": "social.a[14]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Storeboard",
+   "t": "Storeboard"
+  },
+  {
+   "key": "social.a[15]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "LinkCentre",
+   "t": "LinkCentre"
+  },
+  {
+   "key": "social.a[16]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Booking & payment",
+   "t": "Rezervasyon & ödeme"
+  },
+  {
+   "key": "social.small[0]",
+   "tag": "small",
+   "section": "social",
+   "kind": "text",
+   "en": "© 2026 Explore White Desert · Cairo, Egypt · Office: open 24 hours, every day · All photos from our own trips",
+   "t": "© 2026 Explore White Desert · Kahire, Mısır · Ofis: günün 24 saati, her gün açık · Tüm fotoğraflar kendi turlarımızdan"
+  },
+  {
+   "key": "foot-meta.a[0]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "foot-meta.a[1]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "+20 127 822 0004",
+   "t": "+20 127 822 0004"
+  },
+  {
+   "key": "foot-meta.span[0]",
+   "tag": "span",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "We reply on WhatsApp within 10 minutes, 24 hours a day.",
+   "t": "WhatsApp'ta günün 24 saati, 10 dakika içinde yanıtlıyoruz."
+  },
+  {
+   "key": "foot-meta.a[2]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "Privacy",
+   "t": "Gizlilik"
+  },
+  {
+   "key": "foot-meta.a[3]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "Terms",
+   "t": "Koşullar"
+  },
+  {
+   "key": "foot-meta.a[4]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "All pages",
+   "t": "Tüm sayfalar"
+  },
+  {
+   "key": "ewdNavPanel.button[0]",
+   "tag": "button",
+   "section": "ewdNavPanel",
+   "kind": "text",
+   "en": "Close",
+   "t": "Kapat"
+  },
+  {
+   "key": "ewd-nav-in.a[0]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "2 Days / One Night Camping",
+   "t": "2 Gün / Bir Gece Kamp"
+  },
+  {
+   "key": "ewd-nav-in.a[1]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Tours",
+   "t": "Turlar"
+  },
+  {
+   "key": "ewd-nav-in.a[2]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Destinations",
+   "t": "Destinasyonlar"
+  },
+  {
+   "key": "ewd-nav-in.a[3]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "How to book",
+   "t": "Nasıl rezervasyon yapılır"
+  },
+  {
+   "key": "ewd-nav-in.a[4]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Hotels and pickup",
+   "t": "Oteller ve alım"
+  },
+  {
+   "key": "ewd-nav-in.a[5]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Guides",
+   "t": "Rehberler"
+  },
+  {
+   "key": "ewd-nav-in.a[6]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "The desert",
+   "t": "Çöl"
+  },
+  {
+   "key": "ewd-nav-in.a[7]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "About",
+   "t": "Hakkında"
+  },
+  {
+   "key": "ewd-nav-in.a[8]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Contact",
+   "t": "İletişim"
+  },
+  {
+   "key": "ewd-langs.a[0]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "English",
+   "t": "English"
+  },
+  {
+   "key": "ewd-langs.a[1]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "العربية",
+   "t": "العربية"
+  },
+  {
+   "key": "ewd-langs.a[2]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Deutsch",
+   "t": "Deutsch"
+  },
+  {
+   "key": "ewd-langs.a[3]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Français",
+   "t": "Français"
+  },
+  {
+   "key": "ewd-langs.a[4]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Español",
+   "t": "Español"
+  },
+  {
+   "key": "ewd-langs.a[5]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Italiano",
+   "t": "Italiano"
+  },
+  {
+   "key": "ewd-langs.a[6]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Português",
+   "t": "Português"
+  },
+  {
+   "key": "ewd-langs.a[7]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Nederlands",
+   "t": "Nederlands"
+  },
+  {
+   "key": "ewd-langs.a[8]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Dansk",
+   "t": "Dansk"
+  },
+  {
+   "key": "ewd-langs.a[9]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Svenska",
+   "t": "Svenska"
+  },
+  {
+   "key": "ewd-langs.a[10]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Polski",
+   "t": "Polski"
+  },
+  {
+   "key": "ewd-langs.a[11]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Čeština",
+   "t": "Čeština"
+  },
+  {
+   "key": "ewd-langs.a[12]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Русский",
+   "t": "Русский"
+  },
+  {
+   "key": "ewd-langs.a[13]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Türkçe",
+   "t": "Türkçe"
+  },
+  {
+   "key": "ewd-langs.a[14]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "日本語",
+   "t": "日本語"
+  },
+  {
+   "key": "ewd-langs.a[15]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "한국어",
+   "t": "한국어"
+  },
+  {
+   "key": "ewd-langs.a[16]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "中文",
+   "t": "中文"
+  },
+  {
+   "key": "nav-right.cta[0].label",
+   "tag": "cta",
+   "section": "nav-right",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "t": "WhatsApp'tan yazın"
+  },
+  {
+   "key": "ewd-top-price.cta[0].label",
+   "tag": "cta",
+   "section": "ewd-top-price",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "t": "WhatsApp'tan yazın"
+  },
+  {
+   "key": "sub.cta[0].label",
+   "tag": "cta",
+   "section": "sub",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "t": "WhatsApp'tan yazın"
+  },
+  {
+   "key": "eyebrow.cta[0].label",
+   "tag": "cta",
+   "section": "eyebrow",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "t": "WhatsApp'tan yazın"
+  },
+  {
+   "key": "wrap.cta[0].label",
+   "tag": "cta",
+   "section": "wrap",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "t": "WhatsApp'tan yazın"
+  }
+ ]
+}

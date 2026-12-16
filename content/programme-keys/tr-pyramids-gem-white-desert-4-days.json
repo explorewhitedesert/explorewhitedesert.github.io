@@ -1,0 +1,2593 @@
+{
+ "page": "pyramids-gem-white-desert-4-days",
+ "reference": "en",
+ "locale": "tr",
+ "source": "english template",
+ "count": 323,
+ "keys": [
+  {
+   "key": "head.title[0]",
+   "tag": "title",
+   "section": "head",
+   "kind": "text",
+   "en": "Egypt Discovery and White Desert Safari - 4 Days / 3 Nights | Explore White Desert",
+   "t": "Mısır Keşfi ve Beyaz Çöl Safari - 4 Gün / 3 Gece | Explore White Desert"
+  },
+  {
+   "key": "head.meta-description[0]",
+   "tag": "meta-description",
+   "section": "head",
+   "kind": "text",
+   "en": "Four days from Cairo with Explore White Desert: the Pyramids and the Sphinx, the Grand Egyptian Museum, Saqqara, the Black Desert and two nights camping in the White Desert. Pay after the trip.",
+   "t": "Explore White Desert ile Kahire'den dört gün: piramitler ve Sfenks, Büyük Mısır Müzesi, Sakkara, Kara Çöl ve Beyaz Çöl'de iki gece kamp. Ödeme turdan sonra."
+  },
+  {
+   "key": "head.meta-og-title[0]",
+   "tag": "meta-og-title",
+   "section": "head",
+   "kind": "text",
+   "en": "Egypt Discovery and White Desert Safari - 4 Days / 3 Nights",
+   "t": "Mısır Keşfi ve Beyaz Çöl Safari - 4 Gün / 3 Gece"
+  },
+  {
+   "key": "head.meta-og-description[0]",
+   "tag": "meta-og-description",
+   "section": "head",
+   "kind": "text",
+   "en": "Four days from Cairo: Giza, the Grand Egyptian Museum, Saqqara, the Black Desert and two nights camping in the White Desert. One night in a Cairo hotel. Pay after the trip.",
+   "t": "Kahire'den dört gün: Gize, Büyük Mısır Müzesi, Sakkara, Kara Çöl ve Beyaz Çöl'de iki gece kamp. Kahire'de bir otelde bir gece. Ödeme turdan sonra."
+  },
+  {
+   "key": "head.meta-twitter-title[0]",
+   "tag": "meta-twitter-title",
+   "section": "head",
+   "kind": "text",
+   "en": "Egypt Discovery and White Desert Safari - 4 Days / 3 Nights",
+   "t": "Mısır Keşfi ve Beyaz Çöl Safari - 4 Gün / 3 Gece"
+  },
+  {
+   "key": "head.meta-twitter-description[0]",
+   "tag": "meta-twitter-description",
+   "section": "head",
+   "kind": "text",
+   "en": "Four days from Cairo: Giza, the Grand Egyptian Museum, Saqqara, the Black Desert and two nights camping in the White Desert. One night in a Cairo hotel. Pay after the trip.",
+   "t": "Kahire'den dört gün: Gize, Büyük Mısır Müzesi, Sakkara, Kara Çöl ve Beyaz Çöl'de iki gece kamp. Kahire'de bir otelde bir gece. Ödeme turdan sonra."
+  },
+  {
+   "key": "head.meta-og-image-alt[0]",
+   "tag": "meta-og-image-alt",
+   "section": "head",
+   "kind": "text",
+   "en": "The Pyramids of Giza with a camel in the foreground",
+   "t": "Önde bir deveye yer veren Gize piramitleri"
+  },
+  {
+   "key": "nav-in.img[0].alt",
+   "tag": "img",
+   "section": "nav-in",
+   "kind": "alt",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "es.img[0].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "The Pyramids at Giza with a camel and rider in the foreground",
+   "t": "Önde bir deve ve binicisiyle Gize'deki piramitler"
+  },
+  {
+   "key": "es.img[1].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "The alabaster facade of the Grand Egyptian Museum and the obelisk in front of it",
+   "t": "Büyük Mısır Müzesi'nin kaymaktaşı cephesi ve önündeki dikilitaş"
+  },
+  {
+   "key": "es.img[2].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "The colossal statue of Ramses II in the grand hall of the Grand Egyptian Museum",
+   "t": "Büyük Mısır Müzesi'nin büyük salonundaki dev II. Ramses heykeli"
+  },
+  {
+   "key": "es.img[3].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "The Pyramids of Giza seen through the great opening of the Grand Egyptian Museum",
+   "t": "Büyük Mısır Müzesi'nin büyük açıklığından görünen Gize piramitleri"
+  },
+  {
+   "key": "es.img[4].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "The Step Pyramid of Djoser at Saqqara in low sun",
+   "t": "Alçak güneşte Sakkara'daki Djoser Basamaklı Piramidi"
+  },
+  {
+   "key": "es.img[5].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "A black volcanic mountain in the Black Desert near Bahariya",
+   "t": "Bahariya yakınlarındaki Kara Çöl'de siyah volkanik bir dağ"
+  },
+  {
+   "key": "es.img[6].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "The whole rounded rock of Crystal Mountain with its fluted face and the sand at its foot",
+   "t": "Yivli yüzü ve eteğindeki kumla Kristal Dağ'ın yuvarlak kayasının tamamı"
+  },
+  {
+   "key": "es.img[7].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "Chalk formations in the White Desert under a red sunset",
+   "t": "Kızıl bir gün batımı altında Beyaz Çöl'de tebeşir oluşumları"
+  },
+  {
+   "key": "es.img[8].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "A guest standing on a chalk formation in the White Desert",
+   "t": "Beyaz Çöl'de bir tebeşir oluşumunun üzerinde duran misafir"
+  },
+  {
+   "key": "es.img[9].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "The Chicken rock and the Mushroom rock side by side in the White Desert at golden hour",
+   "t": "Altın saatte Beyaz Çöl'de yan yana Tavuk kaya ve Mantar kaya"
+  },
+  {
+   "key": "es.img[10].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "The Milky Way over the White Desert with a guest standing under it",
+   "t": "Altında bir misafirin durduğu, Beyaz Çöl üzerindeki Samanyolu"
+  },
+  {
+   "key": "wrap.img[0].alt",
+   "tag": "img",
+   "section": "wrap",
+   "kind": "alt",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "nav-right.a[0].aria-label",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "aria-label",
+   "en": "Book on WhatsApp",
+   "t": "WhatsApp'tan rezervasyon"
+  },
+  {
+   "key": "nav-right.a[1].aria-label",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "aria-label",
+   "en": "Book on WhatsApp",
+   "t": "WhatsApp'tan rezervasyon"
+  },
+  {
+   "key": "subhero.section[0].aria-label",
+   "tag": "section",
+   "section": "subhero",
+   "kind": "aria-label",
+   "en": "Giza, Saqqara and the White Desert in pictures",
+   "t": "Fotoğraflarla Gize, Sakkara ve Beyaz Çöl"
+  },
+  {
+   "key": "es.button[0].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Previous image",
+   "t": "Önceki görsel"
+  },
+  {
+   "key": "es.button[1].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Next image",
+   "t": "Sonraki görsel"
+  },
+  {
+   "key": "es.button[2].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 1",
+   "t": "Görsel 1"
+  },
+  {
+   "key": "es.button[3].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 2",
+   "t": "Görsel 2"
+  },
+  {
+   "key": "es.button[4].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 3",
+   "t": "Görsel 3"
+  },
+  {
+   "key": "es.button[5].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 4",
+   "t": "Görsel 4"
+  },
+  {
+   "key": "es.button[6].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 5",
+   "t": "Görsel 5"
+  },
+  {
+   "key": "es.button[7].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 6",
+   "t": "Görsel 6"
+  },
+  {
+   "key": "es.button[8].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 7",
+   "t": "Görsel 7"
+  },
+  {
+   "key": "es.button[9].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 8",
+   "t": "Görsel 8"
+  },
+  {
+   "key": "es.button[10].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 9",
+   "t": "Görsel 9"
+  },
+  {
+   "key": "es.button[11].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 10",
+   "t": "Görsel 10"
+  },
+  {
+   "key": "es.button[12].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 11",
+   "t": "Görsel 11"
+  },
+  {
+   "key": "eyebrow.a[0].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Instagram",
+   "t": "Instagram"
+  },
+  {
+   "key": "eyebrow.a[1].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Facebook",
+   "t": "Facebook"
+  },
+  {
+   "key": "eyebrow.a[2].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Google Business Profile",
+   "t": "Google Business Profile"
+  },
+  {
+   "key": "eyebrow.a[3].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Pinterest",
+   "t": "Pinterest"
+  },
+  {
+   "key": "eyebrow.a[4].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "TripAdvisor",
+   "t": "TripAdvisor"
+  },
+  {
+   "key": "eyebrow.a[5].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "YouTube",
+   "t": "YouTube"
+  },
+  {
+   "key": "ewd-nav.div[0].aria-label",
+   "tag": "div",
+   "section": "ewd-nav",
+   "kind": "aria-label",
+   "en": "Menu",
+   "t": "Menü"
+  },
+  {
+   "key": "ewd-langs.div[0].aria-label",
+   "tag": "div",
+   "section": "ewd-langs",
+   "kind": "aria-label",
+   "en": "Cookies",
+   "t": "Çerezler"
+  },
+  {
+   "key": "ewd-top.span[0]",
+   "tag": "span",
+   "section": "ewd-top",
+   "kind": "text",
+   "en": "★ 5.0 on TripAdvisor (15)",
+   "t": "★ TripAdvisor'da 5.0 (15)"
+  },
+  {
+   "key": "ewd-top.a[0]",
+   "tag": "a",
+   "section": "ewd-top",
+   "kind": "text",
+   "en": "WhatsApp",
+   "t": "WhatsApp"
+  },
+  {
+   "key": "nav-in.button[0]",
+   "tag": "button",
+   "section": "nav-in",
+   "kind": "text",
+   "en": "Menu",
+   "t": "Menü"
+  },
+  {
+   "key": "nav-in.span[0]",
+   "tag": "span",
+   "section": "nav-in",
+   "kind": "text",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "nav-links.a[0]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "Tours",
+   "t": "Turlar"
+  },
+  {
+   "key": "nav-links.a[1]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "The journey",
+   "t": "Yolculuk"
+  },
+  {
+   "key": "nav-links.a[2]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "The night",
+   "t": "Gece"
+  },
+  {
+   "key": "nav-links.a[3]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "FAQ",
+   "t": "SSS"
+  },
+  {
+   "key": "nav-right.a[2]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "EN",
+   "t": "EN"
+  },
+  {
+   "key": "nav-right.a[3]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "DE",
+   "t": "DE"
+  },
+  {
+   "key": "nav-right.a[4]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "FR",
+   "t": "FR"
+  },
+  {
+   "key": "nav-right.a[5]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "ES",
+   "t": "ES"
+  },
+  {
+   "key": "nav-right.a[6]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "IT",
+   "t": "IT"
+  },
+  {
+   "key": "nav-right.a[7]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "PT",
+   "t": "PT"
+  },
+  {
+   "key": "nav-right.a[8]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "NL",
+   "t": "NL"
+  },
+  {
+   "key": "nav-right.a[9]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "AR",
+   "t": "AR"
+  },
+  {
+   "key": "nav-right.a[10]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "RU",
+   "t": "RU"
+  },
+  {
+   "key": "nav-right.a[11]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "PL",
+   "t": "PL"
+  },
+  {
+   "key": "nav-right.a[12]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "SV",
+   "t": "SV"
+  },
+  {
+   "key": "nav-right.a[13]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "DA",
+   "t": "DA"
+  },
+  {
+   "key": "nav-right.a[14]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "CS",
+   "t": "CS"
+  },
+  {
+   "key": "nav-right.a[15]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "JA",
+   "t": "JA"
+  },
+  {
+   "key": "nav-right.a[16]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "KO",
+   "t": "KO"
+  },
+  {
+   "key": "nav-right.a[17]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "ZH",
+   "t": "ZH"
+  },
+  {
+   "key": "nav-right.a[18]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "TR",
+   "t": "TR"
+  },
+  {
+   "key": "es.span[0]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "Giza",
+   "t": "Gize"
+  },
+  {
+   "key": "es.span[1]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The Pyramids and the camel",
+   "t": "Piramitler ve deve"
+  },
+  {
+   "key": "es.span[2]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "Giza",
+   "t": "Gize"
+  },
+  {
+   "key": "es.span[3]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The Grand Egyptian Museum",
+   "t": "Büyük Mısır Müzesi"
+  },
+  {
+   "key": "es.span[4]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "Giza",
+   "t": "Gize"
+  },
+  {
+   "key": "es.span[5]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "Ramses II in the grand hall",
+   "t": "Büyük salonda II. Ramses"
+  },
+  {
+   "key": "es.span[6]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "Giza",
+   "t": "Gize"
+  },
+  {
+   "key": "es.span[7]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The Pyramids through the museum",
+   "t": "Müzeden görünen piramitler"
+  },
+  {
+   "key": "es.span[8]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "Saqqara",
+   "t": "Sakkara"
+  },
+  {
+   "key": "es.span[9]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The Step Pyramid",
+   "t": "Basamaklı Piramit"
+  },
+  {
+   "key": "es.span[10]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "Bahariya",
+   "t": "Bahariya"
+  },
+  {
+   "key": "es.span[11]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The Black Desert",
+   "t": "Kara Çöl"
+  },
+  {
+   "key": "es.span[12]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "Bahariya",
+   "t": "Bahariya"
+  },
+  {
+   "key": "es.span[13]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "Crystal Mountain",
+   "t": "Kristal Dağ"
+  },
+  {
+   "key": "es.span[14]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The White Desert",
+   "t": "Beyaz Çöl"
+  },
+  {
+   "key": "es.span[15]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The White Desert at sunset",
+   "t": "Gün batımında Beyaz Çöl"
+  },
+  {
+   "key": "es.span[16]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The White Desert",
+   "t": "Beyaz Çöl"
+  },
+  {
+   "key": "es.span[17]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The chalk field",
+   "t": "Tebeşir alanı"
+  },
+  {
+   "key": "es.span[18]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The White Desert",
+   "t": "Beyaz Çöl"
+  },
+  {
+   "key": "es.span[19]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The Mushroom and the Chicken",
+   "t": "Mantar ve Tavuk"
+  },
+  {
+   "key": "es.span[20]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The White Desert",
+   "t": "Beyaz Çöl"
+  },
+  {
+   "key": "es.span[21]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The stars over the desert",
+   "t": "Çöl üzerindeki yıldızlar"
+  },
+  {
+   "key": "wrap.h1[0]",
+   "tag": "h1",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Egypt Discovery & White Desert Safari",
+   "t": "Mısır Keşfi & Beyaz Çöl Safari"
+  },
+  {
+   "key": "wrap.p[0]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "4 Days / 3 Nights - Cairo & White Desert",
+   "t": "4 Gün / 3 Gece - Kahire & Beyaz Çöl"
+  },
+  {
+   "key": "wrap.p[1]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "2 nights in a Cairo hotel + 1 night desert camping",
+   "t": "Kahire otelinde 2 gece + çölde 1 gece kamp"
+  },
+  {
+   "key": "wrap.div[0]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Itinerary",
+   "t": "Güzergâh"
+  },
+  {
+   "key": "eyebrow.p[0]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Starting and ending in Cairo",
+   "t": "Kahire'de başlar ve Kahire'de biter"
+  },
+  {
+   "key": "eyebrow.span[0]",
+   "tag": "span",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Day 1 - Arrival in Cairo | Giza Pyramids & Egyptian Museum",
+   "t": "1. Gün - Kahire'ye varış | Gize Piramitleri & Mısır Müzesi"
+  },
+  {
+   "key": "eyebrow.li[0]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Meet and greet at Cairo International Airport by our representative.",
+   "t": "Kahire Uluslararası Havalimanı'nda temsilcimiz tarafından karşılama."
+  },
+  {
+   "key": "eyebrow.li[1]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Assistance with arrival procedures and luggage.",
+   "t": "Varış işlemleri ve bagaj konusunda yardım."
+  },
+  {
+   "key": "eyebrow.li[2]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Private transfer to the Giza Plateau.",
+   "t": "Gize Platosu'na özel transfer."
+  },
+  {
+   "key": "eyebrow.li[3]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Great Pyramid of King Khufu.",
+   "t": "Kral Khufu'nun Büyük Piramidi."
+  },
+  {
+   "key": "eyebrow.li[4]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Pyramid of King Khafre.",
+   "t": "Kral Khafre'nin piramidi."
+  },
+  {
+   "key": "eyebrow.li[5]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Pyramid of King Menkaure.",
+   "t": "Kral Menkaure'nin piramidi."
+  },
+  {
+   "key": "eyebrow.li[6]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Enjoy panoramic views of the three pyramids and take memorable photos.",
+   "t": "Üç piramidin panoramik manzarasının keyfini çıkarın ve unutulmaz fotoğraflar çekin."
+  },
+  {
+   "key": "eyebrow.li[7]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Visit the Great Sphinx and discover its fascinating history.",
+   "t": "Büyük Sfenks'i ziyaret edin ve etkileyici tarihini keşfedin."
+  },
+  {
+   "key": "eyebrow.li[8]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Enjoy lunch at a local restaurant.",
+   "t": "Yerel bir restoranda öğle yemeği."
+  },
+  {
+   "key": "eyebrow.li[9]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Visit the Grand Egyptian Museum and discover its remarkable collection of ancient Egyptian treasures.",
+   "t": "Büyük Mısır Müzesi'ni ziyaret edin ve etkileyici antik Mısır hazineleri koleksiyonunu keşfedin."
+  },
+  {
+   "key": "eyebrow.li[10]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Transfer to your hotel in Cairo.",
+   "t": "Kahire'deki otelinize transfer."
+  },
+  {
+   "key": "eyebrow.li[11]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Hotel check-in and overnight in Cairo.",
+   "t": "Otele giriş ve Kahire'de konaklama."
+  },
+  {
+   "key": "eyebrow.span[1]",
+   "tag": "span",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Day 2 - Saqqara | Discover Ancient Egypt",
+   "t": "2. Gün - Sakkara | Antik Mısır'ı keşfedin"
+  },
+  {
+   "key": "eyebrow.li[12]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Breakfast at the hotel.",
+   "t": "Otelde kahvaltı."
+  },
+  {
+   "key": "eyebrow.li[13]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Depart for Saqqara, one of Egypt’s most important archaeological sites.",
+   "t": "Mısır'ın en önemli arkeolojik alanlarından biri olan Sakkara'ya hareket."
+  },
+  {
+   "key": "eyebrow.li[14]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Visit the Step Pyramid of King Djoser, the oldest major stone pyramid in Egypt.",
+   "t": "Mısır'ın en eski büyük taş piramidi olan Kral Djoser'in Basamaklı Piramidi'ni ziyaret edin."
+  },
+  {
+   "key": "eyebrow.li[15]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Explore the surrounding ancient funerary complex.",
+   "t": "Çevredeki antik mezar kompleksini keşfedin."
+  },
+  {
+   "key": "eyebrow.li[16]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Visit the ancient tombs and discover their beautiful wall paintings and inscriptions.",
+   "t": "Antik mezarları ziyaret edin, güzel duvar resimlerini ve yazıtlarını keşfedin."
+  },
+  {
+   "key": "eyebrow.li[17]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Learn about the history of the Old Kingdom and the development of pyramid construction.",
+   "t": "Eski Krallık'ın tarihini ve piramit yapımının gelişimini öğrenin."
+  },
+  {
+   "key": "eyebrow.li[18]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Enjoy lunch at a local restaurant.",
+   "t": "Yerel bir restoranda öğle yemeği."
+  },
+  {
+   "key": "eyebrow.li[19]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Return to Cairo.",
+   "t": "Kahire'ye dönüş."
+  },
+  {
+   "key": "eyebrow.li[20]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Free time to relax or explore the city.",
+   "t": "Dinlenmek ya da şehri keşfetmek için boş zaman."
+  },
+  {
+   "key": "eyebrow.li[21]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Overnight at the hotel in Cairo.",
+   "t": "Kahire'deki otelde konaklama."
+  },
+  {
+   "key": "eyebrow.span[2]",
+   "tag": "span",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Day 3 - Cairo to Bahariya Oasis | Black Desert & White Desert Camping",
+   "t": "3. Gün - Kahire'den Bahariya Vahası'na | Kara Çöl & Beyaz Çöl kampı"
+  },
+  {
+   "key": "eyebrow.li[22]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Early morning pickup from your hotel.",
+   "t": "Sabah erken otelinizden alım."
+  },
+  {
+   "key": "eyebrow.li[23]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Drive from Cairo to Bahariya Oasis (approximately 4-5 hours).",
+   "t": "Kahire'den Bahariya Vahası'na yol (yaklaşık 4-5 saat)."
+  },
+  {
+   "key": "eyebrow.li[24]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Arrival at our guesthouse in Bahariya Oasis.",
+   "t": "Bahariya Vahası'ndaki misafirhanemize varış."
+  },
+  {
+   "key": "eyebrow.li[25]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Enjoy lunch and refreshments.",
+   "t": "Öğle yemeği ve ikramlar."
+  },
+  {
+   "key": "eyebrow.li[26]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Meet your local desert safari guide and start your adventure in a 4x4 Jeep.",
+   "t": "Yerel çöl safari rehberinizle tanışın ve 4x4 ciple maceranıza başlayın."
+  },
+  {
+   "key": "eyebrow.li[27]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Explore the Black Desert and its volcanic mountain landscapes.",
+   "t": "Kara Çöl ve volkanik dağ manzaralarını keşfedin."
+  },
+  {
+   "key": "eyebrow.li[28]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Visit El Heiz Village and the Cold Spring.",
+   "t": "El Heiz Köyü ve soğuk pınar ziyareti."
+  },
+  {
+   "key": "eyebrow.li[29]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Stop at Crystal Mountain, famous for its natural crystal formations.",
+   "t": "Doğal kristal oluşumlarıyla ünlü Kristal Dağ'da durun."
+  },
+  {
+   "key": "eyebrow.li[30]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Continue towards Agabat Valley, known for its spectacular limestone formations.",
+   "t": "Görkemli kireçtaşı oluşumlarıyla bilinen Ağabat Vadisi'ne doğru devam edin."
+  },
+  {
+   "key": "eyebrow.li[31]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Explore the beautiful desert scenery and enjoy photography stops.",
+   "t": "Güzel çöl manzaralarını keşfedin ve fotoğraf molalarının keyfini çıkarın."
+  },
+  {
+   "key": "eyebrow.li[32]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Arrive at the White Desert National Park.",
+   "t": "Beyaz Çöl Milli Parkı'na varış."
+  },
+  {
+   "key": "eyebrow.li[33]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Explore the extraordinary white chalk formations.",
+   "t": "Olağanüstü beyaz tebeşir oluşumlarını keşfedin."
+  },
+  {
+   "key": "eyebrow.li[34]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Watch the sunset over the White Desert.",
+   "t": "Beyaz Çöl üzerinde gün batımını izleyin."
+  },
+  {
+   "key": "eyebrow.li[35]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Set up your campsite in the desert.",
+   "t": "Çölde kamp alanınızı kurun."
+  },
+  {
+   "key": "eyebrow.li[36]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Enjoy a traditional Bedouin dinner prepared by your desert team.",
+   "t": "Çöl ekibinizin hazırladığı geleneksel Bedevi akşam yemeğinin keyfini çıkarın."
+  },
+  {
+   "key": "eyebrow.li[37]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Relax around the campfire and enjoy the incredible starry sky.",
+   "t": "Kamp ateşinin etrafında dinlenin ve inanılmaz yıldızlı gökyüzünün keyfini çıkarın."
+  },
+  {
+   "key": "eyebrow.li[38]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "First night camping in the White Desert.",
+   "t": "Beyaz Çöl'de ilk gece kampı."
+  },
+  {
+   "key": "eyebrow.span[3]",
+   "tag": "span",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Day 4 - White Desert Exploration | Return to Cairo",
+   "t": "4. Gün - Beyaz Çöl keşfi | Kahire'ye dönüş"
+  },
+  {
+   "key": "eyebrow.li[39]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Wake up to the peaceful atmosphere of the White Desert.",
+   "t": "Beyaz Çöl'ün huzurlu atmosferiyle uyanın."
+  },
+  {
+   "key": "eyebrow.li[40]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Enjoy breakfast at the campsite.",
+   "t": "Kampta kahvaltı."
+  },
+  {
+   "key": "eyebrow.li[41]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Enjoy the beautiful morning views of the White Desert.",
+   "t": "Beyaz Çöl'ün güzel sabah manzaralarının keyfini çıkarın."
+  },
+  {
+   "key": "eyebrow.li[42]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Continue your 4x4 desert adventure.",
+   "t": "4x4 çöl maceranızı sürdürün."
+  },
+  {
+   "key": "eyebrow.li[43]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Visit Magic Spring and enjoy the surrounding natural scenery.",
+   "t": "Magic Spring'i ziyaret edin ve çevredeki doğal manzaranın keyfini çıkarın."
+  },
+  {
+   "key": "eyebrow.li[44]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Explore Big Valley and its impressive desert landscapes.",
+   "t": "Big Valley ve etkileyici çöl manzaralarını keşfedin."
+  },
+  {
+   "key": "eyebrow.li[45]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Visit Paradise Window, one of the beautiful natural viewpoints in the area.",
+   "t": "Bölgenin güzel doğal seyir noktalarından biri olan Paradise Window'u ziyaret edin."
+  },
+  {
+   "key": "eyebrow.li[46]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Explore the Old White Desert and its unique chalk formations.",
+   "t": "Eski Beyaz Çöl ve eşsiz tebeşir oluşumlarını keşfedin."
+  },
+  {
+   "key": "eyebrow.li[47]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Visit the famous Mushroom and Chicken rock formations.",
+   "t": "Ünlü Mantar ve Tavuk kaya oluşumlarını ziyaret edin."
+  },
+  {
+   "key": "eyebrow.li[48]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Discover more extraordinary natural sculptures shaped by wind over thousands of years.",
+   "t": "Rüzgârın binlerce yılda biçimlendirdiği daha pek çok olağanüstü doğal heykeli keşfedin."
+  },
+  {
+   "key": "eyebrow.li[49]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Enjoy lunch in the desert.",
+   "t": "Çölde öğle yemeği."
+  },
+  {
+   "key": "eyebrow.li[50]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Continue exploring the White Desert with stops for photography and relaxation.",
+   "t": "Fotoğraf ve dinlenme molalarıyla Beyaz Çöl'ü keşfetmeye devam edin."
+  },
+  {
+   "key": "eyebrow.li[51]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Pack your camping equipment and prepare for departure.",
+   "t": "Kamp ekipmanınızı toplayın ve hareket için hazırlanın."
+  },
+  {
+   "key": "eyebrow.li[52]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Leave the White Desert and drive back towards Bahariya Oasis.",
+   "t": "Beyaz Çöl'den ayrılın ve Bahariya Vahası'na doğru yola çıkın."
+  },
+  {
+   "key": "eyebrow.li[53]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Continue the journey from Bahariya Oasis to Cairo.",
+   "t": "Yolculuğa Bahariya Vahası'ndan Kahire'ye devam edin."
+  },
+  {
+   "key": "eyebrow.li[54]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Drop-off at Cairo International Airport or your preferred location.",
+   "t": "Kahire Uluslararası Havalimanı'nda ya da tercih ettiğiniz yerde bırakılma."
+  },
+  {
+   "key": "eyebrow.div[0]",
+   "tag": "div",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "What’s included",
+   "t": "Neler dahil"
+  },
+  {
+   "key": "eyebrow.h2[0]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Everything on this trip, in the price.",
+   "t": "Bu turdaki her şey, fiyata dahil."
+  },
+  {
+   "key": "eyebrow.li[55]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Airport meet and greet service.",
+   "t": "Havalimanında karşılama hizmeti."
+  },
+  {
+   "key": "eyebrow.li[56]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Private airport transfers.",
+   "t": "Özel havalimanı transferleri."
+  },
+  {
+   "key": "eyebrow.li[57]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Private air-conditioned transportation throughout the itinerary.",
+   "t": "Program boyunca özel klimalı ulaşım."
+  },
+  {
+   "key": "eyebrow.li[58]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "2 nights accommodation in a Cairo hotel.",
+   "t": "Kahire otelinde 2 gece konaklama."
+  },
+  {
+   "key": "eyebrow.li[59]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "1 night camping in the White Desert.",
+   "t": "Beyaz Çöl'de 1 gece kamp."
+  },
+  {
+   "key": "eyebrow.li[60]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "4x4 Jeep safari in the Western Desert.",
+   "t": "Batı Çölü'nde 4x4 cip safari."
+  },
+  {
+   "key": "eyebrow.li[61]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Professional local desert safari guide.",
+   "t": "Profesyonel yerel çöl safari rehberi."
+  },
+  {
+   "key": "eyebrow.li[62]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "All camping equipment (tents, mattresses and sleeping bags).",
+   "t": "Tüm kamp ekipmanı (çadırlar, şilteler ve uyku tulumları)."
+  },
+  {
+   "key": "eyebrow.li[63]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Meals during the desert safari.",
+   "t": "Çöl safari boyunca yemekler."
+  },
+  {
+   "key": "eyebrow.li[64]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Breakfast at the Cairo hotel.",
+   "t": "Kahire otelinde kahvaltı."
+  },
+  {
+   "key": "eyebrow.li[65]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Bottled water and soft drinks during the desert safari.",
+   "t": "Çöl safari boyunca şişe su ve meşrubat."
+  },
+  {
+   "key": "eyebrow.li[66]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Entrance fees and permits for the mentioned desert safari areas.",
+   "t": "Belirtilen çöl safari alanları için giriş ücretleri ve izinler."
+  },
+  {
+   "key": "eyebrow.li[67]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Not included: entrance tickets to the Grand Egyptian Museum, the Pyramids and Saqqara.",
+   "t": "Dahil değil: Büyük Mısır Müzesi, piramitler ve Sakkara giriş biletleri."
+  },
+  {
+   "key": "eyebrow.p[1]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "eyebrow.p[2]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Discover Ancient Egypt. Experience the Magic of the Desert.",
+   "t": "Antik Mısır'ı keşfedin. Çölün büyüsünü yaşayın."
+  },
+  {
+   "key": "ewd-top-price.span[0]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "from $595",
+   "t": "595 $'dan itibaren"
+  },
+  {
+   "key": "ewd-top-price.span[1]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "per person, and you pay after the trip",
+   "t": "kişi başı, ödemeyi turdan sonra yaparsınız"
+  },
+  {
+   "key": "ewd-top-price.p[0]",
+   "tag": "p",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Or send the form below and we reply within 10 minutes.",
+   "t": "Ya da aşağıdaki formu gönderin, 10 dakika içinde yanıt veriyoruz."
+  },
+  {
+   "key": "ewd-top-price.h2[0]",
+   "tag": "h2",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Tell us your date",
+   "t": "Tarihinizi söyleyin"
+  },
+  {
+   "key": "ewd-top-price.span[2]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Your name",
+   "t": "Adınız"
+  },
+  {
+   "key": "ewd-top-price.span[3]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Your date",
+   "t": "Tarihiniz"
+  },
+  {
+   "key": "ewd-top-price.span[4]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "People",
+   "t": "Kişi sayısı"
+  },
+  {
+   "key": "ewd-top-price.span[5]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "WhatsApp number",
+   "t": "WhatsApp numaranız"
+  },
+  {
+   "key": "ewd-top-price.span[6]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Email (optional)",
+   "t": "E-posta (isteğe bağlı)"
+  },
+  {
+   "key": "ewd-top-price.span[7]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Pickup area in Cairo",
+   "t": "Kahire'de alım bölgesi"
+  },
+  {
+   "key": "ewd-top-price.span[8]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Anything we should know (optional)",
+   "t": "Bilmemiz gereken bir şey (isteğe bağlı)"
+  },
+  {
+   "key": "enq-actions.button[0]",
+   "tag": "button",
+   "section": "enq-actions",
+   "kind": "text",
+   "en": "Send enquiry",
+   "t": "Talep gönder"
+  },
+  {
+   "key": "wrap.p[2]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The white marker is the White Desert, about 500 km southwest of Cairo - we drive you there and back.",
+   "t": "Beyaz işaret Beyaz Çöl, Kahire'nin yaklaşık 500 km güneybatısında - sizi oraya götürüp geri getiriyoruz."
+  },
+  {
+   "key": "wrap.div[1]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "All four programs",
+   "t": "Dört programın hepsi"
+  },
+  {
+   "key": "eyebrow.h2[1]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Other ways to do this trip.",
+   "t": "Bu turu yapmanın başka yolları."
+  },
+  {
+   "key": "eyebrow.p[3]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Every program starts and ends at any address in Cairo you choose, with the same Bedouin team and the same 4x4.",
+   "t": "Her program, Kahire'de seçtiğiniz herhangi bir adreste başlar ve biter; aynı Bedevi ekiple ve aynı 4x4 ile."
+  },
+  {
+   "key": "eyebrow.a[6]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "01 · White Desert Safari",
+   "t": "01 · Beyaz Çöl Safari"
+  },
+  {
+   "key": "eyebrow.a[7]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "02 · White Desert Explorer",
+   "t": "02 · Beyaz Çöl Kâşifi"
+  },
+  {
+   "key": "eyebrow.a[8]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "03 · White Desert & Bahariya Adventure",
+   "t": "03 · Beyaz Çöl & Bahariya Macerası"
+  },
+  {
+   "key": "eyebrow.a[9]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "04 · White Desert, Bahariya & Gara Cave",
+   "t": "04 · Beyaz Çöl, Bahariya & Gara Mağarası"
+  },
+  {
+   "key": "wrap.div[2]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Reviews",
+   "t": "Yorumlar"
+  },
+  {
+   "key": "eyebrow.h2[2]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "What travelers say.",
+   "t": "Gezginler ne diyor."
+  },
+  {
+   "key": "score.div[0]",
+   "tag": "div",
+   "section": "score",
+   "kind": "text",
+   "en": "★★★★★",
+   "t": "★★★★★"
+  },
+  {
+   "key": "stars.b[0]",
+   "tag": "b",
+   "section": "stars",
+   "kind": "text",
+   "en": "5.0 out of 5 from 15 reviews on TripAdvisor.",
+   "t": "TripAdvisor'da 15 yorumdan 5 üzerinden 5.0."
+  },
+  {
+   "key": "stars.b[1]",
+   "tag": "b",
+   "section": "stars",
+   "kind": "text",
+   "en": "Explore White Desert Bawiti",
+   "t": "Explore White Desert Bawiti"
+  },
+  {
+   "key": "stars.a[0]",
+   "tag": "a",
+   "section": "stars",
+   "kind": "text",
+   "en": "Read the reviews on TripAdvisor →",
+   "t": "TripAdvisor'daki yorumları okuyun →"
+  },
+  {
+   "key": "stars.div[0]",
+   "tag": "div",
+   "section": "stars",
+   "kind": "text",
+   "en": "★★★★★",
+   "t": "★★★★★"
+  },
+  {
+   "key": "stars.p[0]",
+   "tag": "p",
+   "section": "stars",
+   "kind": "text",
+   "en": "\"Dinner was incredible: wood-fired meat, soup, vegetables and rice. … We were also lucky enough to see shooting stars!\"",
+   "t": "\"Dinner was incredible: wood-fired meat, soup, vegetables and rice. … We were also lucky enough to see shooting stars!\""
+  },
+  {
+   "key": "stars.b[2]",
+   "tag": "b",
+   "section": "stars",
+   "kind": "text",
+   "en": "Anaëlle O",
+   "t": "Anaëlle O"
+  },
+  {
+   "key": "stars.div[1]",
+   "tag": "div",
+   "section": "stars",
+   "kind": "text",
+   "en": "★★★★★",
+   "t": "★★★★★"
+  },
+  {
+   "key": "stars.p[1]",
+   "tag": "p",
+   "section": "stars",
+   "kind": "text",
+   "en": "\"A beautiful, peaceful, moonlit night in the White Desert, with tea by the fire. Karim was a great guide, and I really appreciated the relaxed pace of the experience. Highly recommended!\"",
+   "t": "\"A beautiful, peaceful, moonlit night in the White Desert, with tea by the fire. Karim was a great guide, and I really appreciated the relaxed pace of the experience. Highly recommended!\""
+  },
+  {
+   "key": "stars.b[3]",
+   "tag": "b",
+   "section": "stars",
+   "kind": "text",
+   "en": "Flo K",
+   "t": "Flo K"
+  },
+  {
+   "key": "stars.div[2]",
+   "tag": "div",
+   "section": "stars",
+   "kind": "text",
+   "en": "★★★★★",
+   "t": "★★★★★"
+  },
+  {
+   "key": "stars.p[2]",
+   "tag": "p",
+   "section": "stars",
+   "kind": "text",
+   "en": "\"It was a perfect experience in every way, and the team was very respectful and polite. A hospitable and fun team.\"",
+   "t": "\"It was a perfect experience in every way, and the team was very respectful and polite. A hospitable and fun team.\""
+  },
+  {
+   "key": "stars.b[4]",
+   "tag": "b",
+   "section": "stars",
+   "kind": "text",
+   "en": "Mehmetcan K",
+   "t": "Mehmetcan K"
+  },
+  {
+   "key": "wrap.div[3]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "FAQ",
+   "t": "SSS"
+  },
+  {
+   "key": "eyebrow.h2[3]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Questions, answered.",
+   "t": "Sorular ve yanıtları."
+  },
+  {
+   "key": "eyebrow.summary[0]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "How do I book and pay?",
+   "t": "Nasıl rezervasyon yapıp öderim?"
+  },
+  {
+   "key": "eyebrow.a[10]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "what is included and what is not",
+   "t": "neler dahil, neler değil"
+  },
+  {
+   "key": "eyebrow.a[11]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "booking, payment and cancellation policy",
+   "t": "rezervasyon, ödeme ve iptal koşulları"
+  },
+  {
+   "key": "eyebrow.summary[1]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "When does the trip start and end?",
+   "t": "Tur ne zaman başlıyor ve bitiyor?"
+  },
+  {
+   "key": "eyebrow.a[12]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "how pickup in Cairo works",
+   "t": "Kahire'de alım nasıl işliyor"
+  },
+  {
+   "key": "eyebrow.a[13]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "whether the desert fits your stop",
+   "t": "çöl, sizin molanıza uyar mı"
+  },
+  {
+   "key": "eyebrow.summary[2]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Is the trip suitable for solo travelers and women?",
+   "t": "Tur tek başına seyahat edenler ve kadınlar için uygun mu?"
+  },
+  {
+   "key": "eyebrow.p[4]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Yes. Trips run in small groups of 1 to 10 people, and many of our guests are women traveling solo from Europe. You are part of a friendly group the whole way.",
+   "t": "Evet. Turlar 1 ila 10 kişilik küçük gruplarla yapılıyor ve misafirlerimizin çoğu Avrupa'dan tek başına seyahat eden kadınlar. Yol boyunca dost canlısı bir grubun parçasısınız."
+  },
+  {
+   "key": "eyebrow.summary[3]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "What should I bring?",
+   "t": "Neler getirmeliyim?"
+  },
+  {
+   "key": "eyebrow.p[5]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Warm layers for the desert night, sunscreen, sunglasses and a camera. We handle the driving, the camp and the cooking.",
+   "t": "Çöl gecesi için kalın katlar, güneş kremi, güneş gözlüğü ve bir fotoğraf makinesi. Sürüşü, kampı ve yemek pişirmeyi biz hallediyoruz."
+  },
+  {
+   "key": "eyebrow.summary[4]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Which languages do you speak?",
+   "t": "Hangi dilleri konuşuyorsunuz?"
+  },
+  {
+   "key": "eyebrow.p[6]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The guides on the trip speak Arabic and English. Our team also answers messages in French, Italian, German, Korean and Spanish.",
+   "t": "Turdaki rehberler Arapça ve İngilizce konuşuyor. Ekibimiz ayrıca Fransızca, İtalyanca, Almanca, Korece ve İspanyolca mesajlara da yanıt veriyor."
+  },
+  {
+   "key": "eyebrow.summary[5]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Can we bring alcohol?",
+   "t": "Yanımızda alkol getirebilir miyiz?"
+  },
+  {
+   "key": "eyebrow.p[7]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Ask us when you book; the answer depends on the group and the camp, and we would rather tell you honestly in the chat than have you guess.",
+   "t": "Rezervasyon sırasında bize sorun; yanıt gruba ve kampa bağlı ve tahmin etmenizdense sohbette dürüstçe söylemeyi tercih ederiz."
+  },
+  {
+   "key": "eyebrow.summary[6]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "What if the night is cloudy?",
+   "t": "Gece bulutlu olursa ne olur?"
+  },
+  {
+   "key": "eyebrow.p[8]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Then it is cloudy. The trip does not depend on the stars, and a cloudy night in the desert is still a night in the desert.",
+   "t": "O zaman hava bulutlu olur. Tur yıldızlara bağlı değil ve çölde bulutlu bir gece yine çölde bir gecedir."
+  },
+  {
+   "key": "eyebrow.summary[7]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Where do I leave my luggage?",
+   "t": "Bavulumu nerede bırakırım?"
+  },
+  {
+   "key": "eyebrow.p[9]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "At your hotel in Cairo before you set off, or at the guesthouse in Bahariya on the way back. Bring a small bag for the two camping nights; there is no room for a suitcase in the 4x4 with four people in it.",
+   "t": "Yola çıkmadan önce Kahire'deki otelinizde ya da dönüşte Bahariya'daki misafirhanede. İki kamp gecesi için küçük bir çanta alın; dört kişi varken 4x4'te bavula yer yok."
+  },
+  {
+   "key": "eyebrow.summary[8]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "What if someone gets ill at camp?",
+   "t": "Kampta biri hastalanırsa ne olur?"
+  },
+  {
+   "key": "eyebrow.p[10]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Tell your guide. Blankets are at the camp and the car is there; the honest limit is that a doctor is in Bahariya or Cairo, not in the desert, which is why we ask about medical conditions before you book.",
+   "t": "Rehberinize söyleyin. Battaniyeler kampta ve araba orada; dürüst sınır şu ki doktor çölde değil, Bahariya'da ya da Kahire'de, sağlık durumlarını rezervasyondan önce bu yüzden soruyoruz."
+  },
+  {
+   "key": "wrap.h2[0]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Ready to sleep under the stars?",
+   "t": "Yıldızların altında uyumaya hazır mısınız?"
+  },
+  {
+   "key": "wrap.p[3]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Message us on WhatsApp and we'll send you the price and the next available dates. Winter dates fill up fast.",
+   "t": "Bize WhatsApp'tan yazın, fiyatı ve en yakın müsait tarihleri gönderelim. Kış tarihleri hızla doluyor."
+  },
+  {
+   "key": "wrap.a[0]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "WhatsApp'tan sorun →"
+  },
+  {
+   "key": "ewd-proof.b[0]",
+   "tag": "b",
+   "section": "ewd-proof",
+   "kind": "text",
+   "en": "Why travelers trust us:",
+   "t": "Gezginler bize neden güveniyor:"
+  },
+  {
+   "key": "ewd-proof.a[0]",
+   "tag": "a",
+   "section": "ewd-proof",
+   "kind": "text",
+   "en": "read them",
+   "t": "yorumları okuyun"
+  },
+  {
+   "key": "wrap.a[1]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Leave a review on Google",
+   "t": "Google'da yorum bırakın"
+  },
+  {
+   "key": "wrap.div[4]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Find us",
+   "t": "Bizi bulun"
+  },
+  {
+   "key": "eyebrow.h2[4]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Where else to find us",
+   "t": "Bizi başka nerede bulabilirsiniz"
+  },
+  {
+   "key": "eyebrow.p[11]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Our accounts on the platforms you already use, and the listings you can check before you book.",
+   "t": "Zaten kullandığınız platformlardaki hesaplarımız ve rezervasyondan önce kontrol edebileceğiniz listeler."
+  },
+  {
+   "key": "wrap.h2[1]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Where this trip goes next",
+   "t": "Bu tur nereden devam ediyor"
+  },
+  {
+   "key": "wrap.a[2]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The White Desert, the place",
+   "t": "Beyaz Çöl, yerin kendisi"
+  },
+  {
+   "key": "wrap.a[3]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Is the White Desert worth it?",
+   "t": "Beyaz Çöl buna değer mi?"
+  },
+  {
+   "key": "wrap.a[4]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Overnight camping in the White Desert from Cairo",
+   "t": "Kahire'den Beyaz Çöl'de gecelik kamp"
+  },
+  {
+   "key": "wrap.a[5]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The best time to visit the White Desert",
+   "t": "Beyaz Çöl'ü ziyaret etmek için en iyi zaman"
+  },
+  {
+   "key": "wrap.a[6]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "What to pack for a night in the White Desert",
+   "t": "Beyaz Çöl'de bir gece için neler almalı"
+  },
+  {
+   "key": "wrap.a[7]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The Black Desert, Egypt",
+   "t": "Kara Çöl, Mısır"
+  },
+  {
+   "key": "wrap.a[8]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "White Desert tour price",
+   "t": "Beyaz Çöl turu fiyatı"
+  },
+  {
+   "key": "wrap.a[9]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Bahariya White Desert tour",
+   "t": "Bahariya Beyaz Çöl turu"
+  },
+  {
+   "key": "wrap.a[10]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Three-day White Desert safari with Gara Cave",
+   "t": "Gara Mağarası ile üç günlük Beyaz Çöl safari"
+  },
+  {
+   "key": "wrap.a[11]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Pickup in Cairo",
+   "t": "Kahire'de alım"
+  },
+  {
+   "key": "wrap.a[12]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Stargazing in the White Desert",
+   "t": "Beyaz Çöl'de yıldız izleme"
+  },
+  {
+   "key": "wrap.a[13]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "White Desert photography tour",
+   "t": "Beyaz Çöl fotoğraf turu"
+  },
+  {
+   "key": "wrap.a[14]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "White Desert travel guides",
+   "t": "Beyaz Çöl seyahat rehberleri"
+  },
+  {
+   "key": "wrap.a[15]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Reviews from real trips",
+   "t": "Gerçek turlardan yorumlar"
+  },
+  {
+   "key": "wrap.a[16]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "All White Desert questions",
+   "t": "Beyaz Çöl ile ilgili tüm sorular"
+  },
+  {
+   "key": "wrap.a[17]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "New Year in the White Desert",
+   "t": "Beyaz Çöl'de yılbaşı"
+  },
+  {
+   "key": "wrap.a[18]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Valentine's in the White Desert",
+   "t": "Beyaz Çöl'de Sevgililer Günü"
+  },
+  {
+   "key": "wrap.a[19]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Orthodox Christmas in the White Desert",
+   "t": "Beyaz Çöl'de Ortodoks Noeli"
+  },
+  {
+   "key": "wrap.b[0]",
+   "tag": "b",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "footnav.a[0]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "Home",
+   "t": "Ana sayfa"
+  },
+  {
+   "key": "footnav.a[1]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "Itinerary",
+   "t": "Güzergâh"
+  },
+  {
+   "key": "footnav.a[2]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "FAQ",
+   "t": "SSS"
+  },
+  {
+   "key": "footguides.a[0]",
+   "tag": "a",
+   "section": "footguides",
+   "kind": "text",
+   "en": "All guides",
+   "t": "Tüm rehberler"
+  },
+  {
+   "key": "social.a[0]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Instagram",
+   "t": "Instagram"
+  },
+  {
+   "key": "social.a[1]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Facebook",
+   "t": "Facebook"
+  },
+  {
+   "key": "social.a[2]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "TripAdvisor",
+   "t": "TripAdvisor"
+  },
+  {
+   "key": "social.a[3]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "WhatsApp +20 127 822 0004",
+   "t": "WhatsApp +20 127 822 0004"
+  },
+  {
+   "key": "social.a[4]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "LINE",
+   "t": "LINE"
+  },
+  {
+   "key": "social.a[5]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "KakaoTalk",
+   "t": "KakaoTalk"
+  },
+  {
+   "key": "social.a[6]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Brownbook",
+   "t": "Brownbook"
+  },
+  {
+   "key": "social.a[7]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Tradel",
+   "t": "Tradel"
+  },
+  {
+   "key": "social.a[8]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Linktree",
+   "t": "Linktree"
+  },
+  {
+   "key": "social.a[9]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Flickr",
+   "t": "Flickr"
+  },
+  {
+   "key": "social.a[10]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Reddit",
+   "t": "Reddit"
+  },
+  {
+   "key": "social.a[11]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Atlas Obscura",
+   "t": "Atlas Obscura"
+  },
+  {
+   "key": "social.a[12]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "WorldTourOperators",
+   "t": "WorldTourOperators"
+  },
+  {
+   "key": "social.a[13]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Storeboard",
+   "t": "Storeboard"
+  },
+  {
+   "key": "social.a[14]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "LinkCentre",
+   "t": "LinkCentre"
+  },
+  {
+   "key": "social.a[15]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "White Desert National Park",
+   "t": "Beyaz Çöl Milli Parkı"
+  },
+  {
+   "key": "social.a[16]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Black and White Desert",
+   "t": "Kara ve Beyaz Çöl"
+  },
+  {
+   "key": "social.small[0]",
+   "tag": "small",
+   "section": "social",
+   "kind": "text",
+   "en": "© 2026 Explore White Desert · Cairo, Egypt · Office: open 24 hours, every day · All photos from our own trips",
+   "t": "© 2026 Explore White Desert · Kahire, Mısır · Ofis: günün 24 saati, her gün açık · Tüm fotoğraflar kendi turlarımızdan"
+  },
+  {
+   "key": "foot-meta.a[0]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "foot-meta.a[1]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "+20 127 822 0004",
+   "t": "+20 127 822 0004"
+  },
+  {
+   "key": "foot-meta.span[0]",
+   "tag": "span",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "We reply on WhatsApp within 10 minutes, 24 hours a day.",
+   "t": "WhatsApp'ta günün 24 saati, 10 dakika içinde yanıtlıyoruz."
+  },
+  {
+   "key": "foot-meta.p[0]",
+   "tag": "p",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "Photographs from Wikimedia Commons, resized and used under their licences: Grand Egyptian Museum facade by Slyronit, CC BY-SA 4.0; Ramses II in the grand hall by Holger Uwe Schmitt, CC BY-SA 4.0; the Pyramids seen from the Grand Egyptian Museum by Caoimheen3, CC BY-SA 4.0; the Step Pyramid at Saqqara by Fora do Eixo, CC BY-SA 2.0.",
+   "t": "Fotoğraflar Wikimedia Commons'tan alınmış, yeniden boyutlandırılmış ve lisanslarına göre kullanılmıştır: Büyük Mısır Müzesi cephesi Slyronit, CC BY-SA 4.0; büyük salonda II. Ramses Holger Uwe Schmitt, CC BY-SA 4.0; Büyük Mısır Müzesi'nden görünen piramitler Caoimheen3, CC BY-SA 4.0; Sakkara'daki Basamaklı Piramit Fora do Eixo, CC BY-SA 2.0."
+  },
+  {
+   "key": "foot-meta.a[2]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "Privacy",
+   "t": "Gizlilik"
+  },
+  {
+   "key": "foot-meta.a[3]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "Terms",
+   "t": "Koşullar"
+  },
+  {
+   "key": "waCta.span[0]",
+   "tag": "span",
+   "section": "waCta",
+   "kind": "text",
+   "en": "★ 5.0 on TripAdvisor · We answer on WhatsApp within 10 minutes, 24 hours a day.",
+   "t": "★ TripAdvisor'da 5.0 · WhatsApp'ta günün 24 saati, 10 dakika içinde yanıtlıyoruz."
+  },
+  {
+   "key": "waCta.a[0]",
+   "tag": "a",
+   "section": "waCta",
+   "kind": "text",
+   "en": "Free guide (PDF)",
+   "t": "Ücretsiz rehber (PDF)"
+  },
+  {
+   "key": "wrap.a[20]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "All pages",
+   "t": "Tüm sayfalar"
+  },
+  {
+   "key": "sticky.a[0]",
+   "tag": "a",
+   "section": "sticky",
+   "kind": "text",
+   "en": "Book on WhatsApp",
+   "t": "WhatsApp'tan rezervasyon"
+  },
+  {
+   "key": "ewdNavPanel.button[0]",
+   "tag": "button",
+   "section": "ewdNavPanel",
+   "kind": "text",
+   "en": "Close",
+   "t": "Kapat"
+  },
+  {
+   "key": "ewd-nav-in.a[0]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "2 Days / One Night Camping",
+   "t": "2 Gün / Bir Gece Kamp"
+  },
+  {
+   "key": "ewd-nav-in.a[1]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Tours",
+   "t": "Turlar"
+  },
+  {
+   "key": "ewd-nav-in.a[2]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Destinations",
+   "t": "Destinasyonlar"
+  },
+  {
+   "key": "ewd-nav-in.a[3]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "How to book",
+   "t": "Nasıl rezervasyon yapılır"
+  },
+  {
+   "key": "ewd-nav-in.a[4]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Hotels and pickup",
+   "t": "Oteller ve alım"
+  },
+  {
+   "key": "ewd-nav-in.a[5]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Guides",
+   "t": "Rehberler"
+  },
+  {
+   "key": "ewd-nav-in.a[6]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "The desert",
+   "t": "Çöl"
+  },
+  {
+   "key": "ewd-nav-in.a[7]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "About",
+   "t": "Hakkında"
+  },
+  {
+   "key": "ewd-nav-in.a[8]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Contact",
+   "t": "İletişim"
+  },
+  {
+   "key": "ewd-langs.a[0]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "English",
+   "t": "English"
+  },
+  {
+   "key": "ewd-langs.a[1]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "العربية",
+   "t": "العربية"
+  },
+  {
+   "key": "ewd-langs.a[2]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Deutsch",
+   "t": "Deutsch"
+  },
+  {
+   "key": "ewd-langs.a[3]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Français",
+   "t": "Français"
+  },
+  {
+   "key": "ewd-langs.a[4]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Español",
+   "t": "Español"
+  },
+  {
+   "key": "ewd-langs.a[5]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Italiano",
+   "t": "Italiano"
+  },
+  {
+   "key": "ewd-langs.a[6]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Português",
+   "t": "Português"
+  },
+  {
+   "key": "ewd-langs.a[7]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Nederlands",
+   "t": "Nederlands"
+  },
+  {
+   "key": "ewd-langs.a[8]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Dansk",
+   "t": "Dansk"
+  },
+  {
+   "key": "ewd-langs.a[9]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Svenska",
+   "t": "Svenska"
+  },
+  {
+   "key": "ewd-langs.a[10]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Polski",
+   "t": "Polski"
+  },
+  {
+   "key": "ewd-langs.a[11]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Čeština",
+   "t": "Čeština"
+  },
+  {
+   "key": "ewd-langs.a[12]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Русский",
+   "t": "Русский"
+  },
+  {
+   "key": "ewd-langs.a[13]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Türkçe",
+   "t": "Türkçe"
+  },
+  {
+   "key": "ewd-langs.a[14]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "日本語",
+   "t": "日本語"
+  },
+  {
+   "key": "ewd-langs.a[15]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "한국어",
+   "t": "한국어"
+  },
+  {
+   "key": "ewd-langs.a[16]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "中文",
+   "t": "中文"
+  },
+  {
+   "key": "wdCookie.p[0]",
+   "tag": "p",
+   "section": "wdCookie",
+   "kind": "text",
+   "en": "We use cookies to see how the site is used.",
+   "t": "Sitenin nasıl kullanıldığını görmek için çerezler kullanıyoruz."
+  },
+  {
+   "key": "wd-btns.button[0]",
+   "tag": "button",
+   "section": "wd-btns",
+   "kind": "text",
+   "en": "Accept",
+   "t": "Kabul et"
+  },
+  {
+   "key": "wd-btns.button[1]",
+   "tag": "button",
+   "section": "wd-btns",
+   "kind": "text",
+   "en": "Decline",
+   "t": "Reddet"
+  },
+  {
+   "key": "nav-right.cta[0].label",
+   "tag": "cta",
+   "section": "nav-right",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "t": "WhatsApp'tan yazın"
+  },
+  {
+   "key": "ewd-top-price.cta[0].label",
+   "tag": "cta",
+   "section": "ewd-top-price",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "t": "WhatsApp'tan yazın"
+  },
+  {
+   "key": "wrap.cta[0].label",
+   "tag": "cta",
+   "section": "wrap",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "t": "WhatsApp'tan yazın"
+  }
+ ]
+}
