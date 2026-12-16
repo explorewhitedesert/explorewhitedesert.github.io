@@ -70,7 +70,7 @@
    },
    "sv": {
     "url": "https://explorewhitedesert.com/sv/vita-oknen-safari-2-dagar/",
-    "status": "200"
+    "status": "new"
    },
    "tr": {
     "url": "https://explorewhitedesert.com/tr/2-gunluk-beyaz-col-safari/",
@@ -149,6 +149,10 @@
    "pl": {
     "url": "https://explorewhitedesert.com/pl/biala-pustynia-safari-3-dni/",
     "status": "new"
+   },
+   "sv": {
+    "url": "https://explorewhitedesert.com/sv/vita-oknen-safari-3-dagar/",
+    "status": "new"
    }
   },
   "white-desert-bahariya-adventure-3-days": {
@@ -210,6 +214,10 @@
    },
    "pl": {
     "url": "https://explorewhitedesert.com/pl/biala-pustynia-bahariya-3-dni/",
+    "status": "new"
+   },
+   "sv": {
+    "url": "https://explorewhitedesert.com/sv/vita-oknen-bahariya-3-dagar/",
     "status": "new"
    }
   },
@@ -281,6 +289,10 @@
    "pl": {
     "url": "https://explorewhitedesert.com/pl/biala-pustynia-safari-3-dni-jaskinia-gara/",
     "status": "new"
+   },
+   "sv": {
+    "url": "https://explorewhitedesert.com/sv/vita-oknen-safari-3-dagar-gara-grottan/",
+    "status": "new"
    }
   },
   "white-desert-safari-4-days": {
@@ -343,6 +355,10 @@
    "pl": {
     "url": "https://explorewhitedesert.com/pl/biala-pustynia-safari-4-dni/",
     "status": "new"
+   },
+   "sv": {
+    "url": "https://explorewhitedesert.com/sv/vita-oknen-safari-4-dagar/",
+    "status": "new"
    }
   },
   "pyramids-gem-white-desert-4-days": {
@@ -404,6 +420,10 @@
    },
    "pl": {
     "url": "https://explorewhitedesert.com/pl/piramidy-gem-biala-pustynia-4-dni/",
+    "status": "new"
+   },
+   "sv": {
+    "url": "https://explorewhitedesert.com/sv/pyramiderna-gem-vita-oknen-4-dagar/",
     "status": "new"
    }
   }
