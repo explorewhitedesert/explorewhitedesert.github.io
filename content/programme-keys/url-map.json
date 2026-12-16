@@ -46,7 +46,7 @@
    },
    "ko": {
     "url": "https://explorewhitedesert.com/ko/hayan-sagmak-safari-2il/",
-    "status": "200"
+    "status": "new"
    },
    "nl": {
     "url": "https://explorewhitedesert.com/nl/witte-woestijn-safari-2-dagen/",
@@ -133,6 +133,10 @@
    "ja": {
     "url": "https://explorewhitedesert.com/ja/hakusabaku-safari-3nichi/",
     "status": "new"
+   },
+   "ko": {
+    "url": "https://explorewhitedesert.com/ko/hayan-sagmak-safari-3il/",
+    "status": "new"
    }
   },
   "white-desert-bahariya-adventure-3-days": {
@@ -178,6 +182,10 @@
    },
    "ja": {
     "url": "https://explorewhitedesert.com/ja/hakusabaku-safari-bahariya-3nichi/",
+    "status": "new"
+   },
+   "ko": {
+    "url": "https://explorewhitedesert.com/ko/hayan-sagmak-bahariya-3il/",
     "status": "new"
    }
   },
@@ -233,6 +241,10 @@
    "nl": {
     "url": "https://explorewhitedesert.com/nl/witte-woestijn-safari-3-dagen-gara-grot/",
     "status": "new"
+   },
+   "ko": {
+    "url": "https://explorewhitedesert.com/ko/hayan-sagmak-safari-3il-gara/",
+    "status": "new"
    }
   },
   "white-desert-safari-4-days": {
@@ -279,6 +291,10 @@
    "ja": {
     "url": "https://explorewhitedesert.com/ja/hakusabaku-safari-4nichi/",
     "status": "new"
+   },
+   "ko": {
+    "url": "https://explorewhitedesert.com/ko/hayan-sagmak-safari-4il/",
+    "status": "new"
    }
   },
   "pyramids-gem-white-desert-4-days": {
@@ -324,6 +340,10 @@
    },
    "ja": {
     "url": "https://explorewhitedesert.com/ja/piramiddo-gem-hakusabaku-4nichi/",
+    "status": "new"
+   },
+   "ko": {
+    "url": "https://explorewhitedesert.com/ko/piramideu-gem-hayan-sagmak-4il/",
     "status": "new"
    }
   }
