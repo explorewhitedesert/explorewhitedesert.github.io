@@ -1,0 +1,2897 @@
+{
+ "page": "white-desert-safari-3-days-gara-cave",
+ "reference": "en",
+ "locale": "cs",
+ "source": "english template",
+ "count": 361,
+ "keys": [
+  {
+   "key": "head.title[0]",
+   "tag": "title",
+   "section": "head",
+   "kind": "text",
+   "en": "White Desert Tour 3 Days with the Gara Cave",
+   "t": "Zájezd do Bílé pouště na 3 dny s jeskyní Gara"
+  },
+  {
+   "key": "head.meta-description[0]",
+   "tag": "meta-description",
+   "section": "head",
+   "kind": "text",
+   "en": "3 days and 2 nights from Cairo: the Black Desert, Agabat, camping in the White Desert and the Gara Cave. Bedouin guide, camp and meals, paid after the trip.",
+   "t": "3 dny a 2 noci z Káhiry: Černá poušť, Agabat, tábor v Bílé poušti a jeskyně Gara. Beduínský průvodce, tábor a jídla, platba po výletu."
+  },
+  {
+   "key": "head.meta-og-title[0]",
+   "tag": "meta-og-title",
+   "section": "head",
+   "kind": "text",
+   "en": "White Desert Tour 3 Days with the Gara Cave",
+   "t": "Zájezd do Bílé pouště na 3 dny s jeskyní Gara"
+  },
+  {
+   "key": "head.meta-og-description[0]",
+   "tag": "meta-og-description",
+   "section": "head",
+   "kind": "text",
+   "en": "3 days and 2 nights from Cairo: the Black Desert, Agabat, camping in the White Desert and the Gara Cave. Bedouin guide, camp and meals, paid after the trip.",
+   "t": "3 dny a 2 noci z Káhiry: Černá poušť, Agabat, tábor v Bílé poušti a jeskyně Gara. Beduínský průvodce, tábor a jídla, platba po výletu."
+  },
+  {
+   "key": "head.meta-twitter-title[0]",
+   "tag": "meta-twitter-title",
+   "section": "head",
+   "kind": "text",
+   "en": "White Desert Safari 3 Days 2 Nights with Gara Cave: Program",
+   "t": "Safari v Bílé poušti na 3 dny a 2 noci s jeskyní Gara: program"
+  },
+  {
+   "key": "head.meta-twitter-description[0]",
+   "tag": "meta-twitter-description",
+   "section": "head",
+   "kind": "text",
+   "en": "3 days and 2 nights from Cairo: the Black Desert, Agabat, camping in the White Desert and the Gara Cave. Bedouin guide, camp and meals, paid after the trip.",
+   "t": "3 dny a 2 noci z Káhiry: Černá poušť, Agabat, tábor v Bílé poušti a jeskyně Gara. Beduínský průvodce, tábor a jídla, platba po výletu."
+  },
+  {
+   "key": "head.meta-og-image-alt[0]",
+   "tag": "meta-og-image-alt",
+   "section": "head",
+   "kind": "text",
+   "en": "Guests below the dark peaks of the Black Desert",
+   "t": "Hosté pod tmavými vrcholy Černé pouště"
+  },
+  {
+   "key": "es.img[0].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "A guest standing with arms out in the middle of the Gara Cave chamber, the lit ceiling above him",
+   "t": "Host stojí s rozpaženýma rukama uprostřed sálu jeskyně Gara, nad ním osvětlený strop"
+  },
+  {
+   "key": "es.img[1].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "The lit stalactite ceiling of the Gara Cave chamber",
+   "t": "Osvětlený strop se stalaktity v sálu jeskyně Gara"
+  },
+  {
+   "key": "es.img[2].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "A lit column of flowstone rising from the floor of the Gara Cave",
+   "t": "Osvětlený sintrový sloupec stoupající z podlahy jeskyně Gara"
+  },
+  {
+   "key": "es.img[3].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "A curtain of stalactites hanging from the ceiling of the Gara Cave",
+   "t": "Záclona stalaktitů visící ze stropu jeskyně Gara"
+  },
+  {
+   "key": "subhero.section[0].aria-label",
+   "tag": "section",
+   "section": "subhero",
+   "kind": "aria-label",
+   "en": "The Gara Cave trip in pictures",
+   "t": "Výlet do jeskyně Gara na fotografiích"
+  },
+  {
+   "key": "es.button[0].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 1",
+   "t": "Snímek 1"
+  },
+  {
+   "key": "es.button[1].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 2",
+   "t": "Snímek 2"
+  },
+  {
+   "key": "es.button[2].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 3",
+   "t": "Snímek 3"
+  },
+  {
+   "key": "es.button[3].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 4",
+   "t": "Snímek 4"
+  },
+  {
+   "key": "es.button[4].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Previous image",
+   "t": "Předchozí obrázek"
+  },
+  {
+   "key": "es.button[5].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Next image",
+   "t": "Další obrázek"
+  },
+  {
+   "key": "es.button[6].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 1",
+   "t": "Snímek 1"
+  },
+  {
+   "key": "es.button[7].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 2",
+   "t": "Snímek 2"
+  },
+  {
+   "key": "es.button[8].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 3",
+   "t": "Snímek 3"
+  },
+  {
+   "key": "es.button[9].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 4",
+   "t": "Snímek 4"
+  },
+  {
+   "key": "es.section[0].aria-label",
+   "tag": "section",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Trip photos",
+   "t": "Fotky z výletu"
+  },
+  {
+   "key": "wrap.aside[0].aria-label",
+   "tag": "aside",
+   "section": "wrap",
+   "kind": "aria-label",
+   "en": "Book this trip",
+   "t": "Rezervovat tento zájezd"
+  },
+  {
+   "key": "eyebrow.a[0].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Instagram",
+   "t": "Instagram"
+  },
+  {
+   "key": "eyebrow.a[1].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Facebook",
+   "t": "Facebook"
+  },
+  {
+   "key": "eyebrow.a[2].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Google Business Profile",
+   "t": "Profil firmy na Google"
+  },
+  {
+   "key": "eyebrow.a[3].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Pinterest",
+   "t": "Pinterest"
+  },
+  {
+   "key": "eyebrow.a[4].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "TripAdvisor",
+   "t": "TripAdvisor"
+  },
+  {
+   "key": "eyebrow.a[5].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "YouTube",
+   "t": "YouTube"
+  },
+  {
+   "key": "waCta.div[0].aria-label",
+   "tag": "div",
+   "section": "waCta",
+   "kind": "aria-label",
+   "en": "Cookies",
+   "t": "Cookies"
+  },
+  {
+   "key": "ewd-nav.div[0].aria-label",
+   "tag": "div",
+   "section": "ewd-nav",
+   "kind": "aria-label",
+   "en": "Menu",
+   "t": "Menu"
+  },
+  {
+   "key": "ewd-top.span[0]",
+   "tag": "span",
+   "section": "ewd-top",
+   "kind": "text",
+   "en": "★ 5.0 on TripAdvisor (15)",
+   "t": "★ 5,0 na TripAdvisoru (15)"
+  },
+  {
+   "key": "ewd-top.a[0]",
+   "tag": "a",
+   "section": "ewd-top",
+   "kind": "text",
+   "en": "WhatsApp",
+   "t": "WhatsApp"
+  },
+  {
+   "key": "nav-in.button[0]",
+   "tag": "button",
+   "section": "nav-in",
+   "kind": "text",
+   "en": "Menu",
+   "t": "Menu"
+  },
+  {
+   "key": "nav-in.span[0]",
+   "tag": "span",
+   "section": "nav-in",
+   "kind": "text",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "nav-links.a[0]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "Tours",
+   "t": "Zájezdy"
+  },
+  {
+   "key": "nav-links.a[1]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "The journey",
+   "t": "Cesta"
+  },
+  {
+   "key": "nav-links.a[2]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "The night",
+   "t": "Noc"
+  },
+  {
+   "key": "nav-links.a[3]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "Program",
+   "t": "Program"
+  },
+  {
+   "key": "nav-links.a[4]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "Photos",
+   "t": "Fotky"
+  },
+  {
+   "key": "nav-links.a[5]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "Blog",
+   "t": "Blog"
+  },
+  {
+   "key": "nav-links.a[6]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "FAQ",
+   "t": "Časté dotazy"
+  },
+  {
+   "key": "nav-right.a[0]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "EN",
+   "t": "EN"
+  },
+  {
+   "key": "nav-right.a[1]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "DE",
+   "t": "DE"
+  },
+  {
+   "key": "nav-right.a[2]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "FR",
+   "t": "FR"
+  },
+  {
+   "key": "nav-right.a[3]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "ES",
+   "t": "ES"
+  },
+  {
+   "key": "nav-right.a[4]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "IT",
+   "t": "IT"
+  },
+  {
+   "key": "nav-right.a[5]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "PT",
+   "t": "PT"
+  },
+  {
+   "key": "nav-right.a[6]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "NL",
+   "t": "NL"
+  },
+  {
+   "key": "nav-right.a[7]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "AR",
+   "t": "AR"
+  },
+  {
+   "key": "nav-right.a[8]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "RU",
+   "t": "RU"
+  },
+  {
+   "key": "nav-right.a[9]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "PL",
+   "t": "PL"
+  },
+  {
+   "key": "nav-right.a[10]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "SV",
+   "t": "SV"
+  },
+  {
+   "key": "nav-right.a[11]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "DA",
+   "t": "DA"
+  },
+  {
+   "key": "nav-right.a[12]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "CS",
+   "t": "CS"
+  },
+  {
+   "key": "nav-right.a[13]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "JA",
+   "t": "JA"
+  },
+  {
+   "key": "nav-right.a[14]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "KO",
+   "t": "KO"
+  },
+  {
+   "key": "nav-right.a[15]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "ZH",
+   "t": "ZH"
+  },
+  {
+   "key": "nav-right.a[16]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "TR",
+   "t": "TR"
+  },
+  {
+   "key": "es.span[0]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The Gara Cave",
+   "t": "Jeskyně Gara"
+  },
+  {
+   "key": "es.span[1]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "Inside the chamber",
+   "t": "Uvnitř sálu"
+  },
+  {
+   "key": "es.span[2]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The Gara Cave",
+   "t": "Jeskyně Gara"
+  },
+  {
+   "key": "es.span[3]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The lit ceiling",
+   "t": "Osvětlený strop"
+  },
+  {
+   "key": "es.span[4]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The Gara Cave",
+   "t": "Jeskyně Gara"
+  },
+  {
+   "key": "es.span[5]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The lit column",
+   "t": "Osvětlený sloupec"
+  },
+  {
+   "key": "es.span[6]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The Gara Cave",
+   "t": "Jeskyně Gara"
+  },
+  {
+   "key": "es.span[7]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The stalactite curtain",
+   "t": "Záclona stalaktitů"
+  },
+  {
+   "key": "wrap.div[0]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Overview",
+   "t": "Přehled"
+  },
+  {
+   "key": "eyebrow.h2[0]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The trip at a glance.",
+   "t": "Zájezd v kostce."
+  },
+  {
+   "key": "fact.b[0]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Duration",
+   "t": "Délka"
+  },
+  {
+   "key": "fact.span[0]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "3 days / 2 nights",
+   "t": "3 dny / 2 noci"
+  },
+  {
+   "key": "fact.b[1]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Start & end",
+   "t": "Začátek a konec"
+  },
+  {
+   "key": "fact.span[1]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "anywhere in Cairo you choose",
+   "t": "kdekoli v Káhiře, kde si vyberete"
+  },
+  {
+   "key": "fact.b[2]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Distance",
+   "t": "Vzdálenost"
+  },
+  {
+   "key": "fact.span[2]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "About 500 km to the White Desert, 370 km of it to Bahariya Oasis",
+   "t": "Asi 500 km do Bílé pouště, z toho 370 km do oázy Bahariya"
+  },
+  {
+   "key": "fact.b[3]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Group size",
+   "t": "Velikost skupiny"
+  },
+  {
+   "key": "fact.span[3]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "Private, 1 to 10",
+   "t": "Soukromě, 1 až 10"
+  },
+  {
+   "key": "fact.b[4]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Season",
+   "t": "Sezóna"
+  },
+  {
+   "key": "fact.span[4]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "October to May (summer on request)",
+   "t": "Říjen až květen (léto na vyžádání)"
+  },
+  {
+   "key": "fact.b[5]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Languages",
+   "t": "Jazyky"
+  },
+  {
+   "key": "fact.span[5]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "Arabic & English",
+   "t": "Arabština a angličtina"
+  },
+  {
+   "key": "fact.b[6]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Booking",
+   "t": "Rezervace"
+  },
+  {
+   "key": "fact.span[6]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "WhatsApp +20 127 822 0004",
+   "t": "WhatsApp +20 127 822 0004"
+  },
+  {
+   "key": "ewd-ask.span[0]",
+   "tag": "span",
+   "section": "ewd-ask",
+   "kind": "text",
+   "en": "Questions? Ask us anything on WhatsApp",
+   "t": "Máte otázky? Zeptejte se nás na WhatsAppu na cokoli"
+  },
+  {
+   "key": "ewd-ask.a[0]",
+   "tag": "a",
+   "section": "ewd-ask",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "Zeptejte se nás na WhatsAppu →"
+  },
+  {
+   "key": "ewd-ask.span[1]",
+   "tag": "span",
+   "section": "ewd-ask",
+   "kind": "text",
+   "en": "+20 127 822 0004",
+   "t": "+20 127 822 0004"
+  },
+  {
+   "key": "wrap.div[1]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Highlights",
+   "t": "To nejlepší"
+  },
+  {
+   "key": "eyebrow.h2[1]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The moments you will talk about.",
+   "t": "Momenty, o kterých budete vyprávět."
+  },
+  {
+   "key": "eyebrow.li[0]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Crystal Mountain, a ridge of natural quartz in the sand",
+   "t": "Křišťálová hora, hřeben přírodního křemene v písku"
+  },
+  {
+   "key": "eyebrow.li[1]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The golden cliffs of Agabat Valley",
+   "t": "Zlaté útesy údolí Agabat"
+  },
+  {
+   "key": "eyebrow.li[2]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The Black Desert's volcanic hills, then a swim in a cold natural spring",
+   "t": "Sopečné kopce Černé pouště a pak koupání ve studeném přírodním prameni"
+  },
+  {
+   "key": "eyebrow.li[3]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Gara Cave on day 2",
+   "t": "Jeskyně Gara druhý den"
+  },
+  {
+   "key": "eyebrow.li[4]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Sunset between the white chalk formations",
+   "t": "Západ slunce mezi bílými křídovými útvary"
+  },
+  {
+   "key": "eyebrow.li[5]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Campfire evening at the Bedouin camp",
+   "t": "Večer u táboráku v beduínském táboře"
+  },
+  {
+   "key": "eyebrow.li[6]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "A sky full of stars over your tent, no town lights",
+   "t": "Obloha plná hvězd nad vaším stanem, žádná světla města"
+  },
+  {
+   "key": "eyebrow.li[7]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Sunrise between the white rocks",
+   "t": "Východ slunce mezi bílými skalami"
+  },
+  {
+   "key": "eyebrow.li[8]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The Mushroom and Chicken Rock, plus sandboarding on the dunes",
+   "t": "Houbová a Kuřecí skála a sandboarding na dunách"
+  },
+  {
+   "key": "daynum.h3[0]",
+   "tag": "h3",
+   "section": "daynum",
+   "kind": "text",
+   "en": "Day 1: Cairo → Bahariya → the White Desert",
+   "t": "Den 1: Káhira → Bahariya → Bílá poušť"
+  },
+  {
+   "key": "tl-stop.div[0]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Morning",
+   "t": "Ráno"
+  },
+  {
+   "key": "when.p[0]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "We pick you up at any address in Cairo you choose around 7:00 and drive south toward Bahariya Oasis (about four hours with a short stop). At the oasis we switch to the 4x4 and head into the desert.",
+   "t": "Vyzvedneme vás na jakékoli adrese v Káhiře, kterou si vyberete, kolem 7:00, a jedeme na jih k oáze Bahariya (asi čtyři hodiny s krátkou zastávkou). V oáze přestoupíme do 4x4 a vyrazíme do pouště."
+  },
+  {
+   "key": "tl-stop.div[1]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Midday",
+   "t": "Poledne"
+  },
+  {
+   "key": "when.p[1]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Into the desert: the Black Desert's volcanic hills, then a swim in a cold natural spring hidden in the dunes.",
+   "t": "Do pouště: sopečné kopce Černé pouště a pak koupání ve studeném přírodním prameni ukrytém v dunách."
+  },
+  {
+   "key": "tl-stop.div[2]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Afternoon",
+   "t": "Odpoledne"
+  },
+  {
+   "key": "when.p[2]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Crystal Mountain and the golden cliffs of Agabat Valley, before the landscape turns white.",
+   "t": "Křišťálová hora a zlaté útesy údolí Agabat, než krajina zbělá."
+  },
+  {
+   "key": "tl-stop.div[3]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Evening",
+   "t": "Večer"
+  },
+  {
+   "key": "when.p[3]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Sunset between the chalk formations. Our Bedouin team sets up camp, and the fire is lit in the evening. Then stargazing: no town lights, just the stars over your tent.",
+   "t": "Západ slunce mezi křídovými útvary. Náš beduínský tým postaví tábor a večer se rozdělá oheň. Pak pozorování hvězd: žádná světla města, jen hvězdy nad vaším stanem."
+  },
+  {
+   "key": "daynum.h3[1]",
+   "tag": "h3",
+   "section": "daynum",
+   "kind": "text",
+   "en": "Day 2: White Desert → Gara Cave",
+   "t": "Den 2: Bílá poušť → jeskyně Gara"
+  },
+  {
+   "key": "tl-stop.div[4]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Morning",
+   "t": "Ráno"
+  },
+  {
+   "key": "when.p[4]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Breakfast at the campsite, then we leave for the Gara Cave area.",
+   "t": "Snídaně v táboře a pak vyrážíme do oblasti jeskyně Gara."
+  },
+  {
+   "key": "tl-stop.div[5]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Midday",
+   "t": "Poledne"
+  },
+  {
+   "key": "when.p[5]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Gara Cave and its limestone formations, then the surrounding desert landscapes with scenic photography stops.",
+   "t": "Jeskyně Gara a její vápencové útvary, potom okolní pouštní krajina se zastávkami na fotografie."
+  },
+  {
+   "key": "tl-stop.div[6]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Afternoon",
+   "t": "Odpoledne"
+  },
+  {
+   "key": "when.p[6]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Lunch during the expedition, then back to the designated camping area.",
+   "t": "Oběd během expedice a pak návrat do určeného tábořiště."
+  },
+  {
+   "key": "tl-stop.div[7]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Evening",
+   "t": "Večer"
+  },
+  {
+   "key": "when.p[7]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "A traditional Bedouin dinner and the second night camping under the stars.",
+   "t": "Tradiční beduínská večeře a druhá noc v táboře pod hvězdami."
+  },
+  {
+   "key": "when.b[0]",
+   "tag": "b",
+   "section": "when",
+   "kind": "text",
+   "en": "Gara Cave access",
+   "t": "Přístup do jeskyně Gara"
+  },
+  {
+   "key": "daynum.h3[2]",
+   "tag": "h3",
+   "section": "daynum",
+   "kind": "text",
+   "en": "Day 3: White Desert → Bahariya Oasis → Cairo",
+   "t": "Den 3: Bílá poušť → oáza Bahariya → Káhira"
+  },
+  {
+   "key": "tl-stop.div[8]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Early morning",
+   "t": "Časné ráno"
+  },
+  {
+   "key": "when.p[8]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Sunrise between the white rocks and breakfast at camp.",
+   "t": "Východ slunce mezi bílými skalami a snídaně v táboře."
+  },
+  {
+   "key": "tl-stop.div[9]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Morning",
+   "t": "Ráno"
+  },
+  {
+   "key": "when.p[9]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Return to Bahariya Oasis.",
+   "t": "Návrat do oázy Bahariya."
+  },
+  {
+   "key": "tl-stop.div[10]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Afternoon",
+   "t": "Odpoledne"
+  },
+  {
+   "key": "when.p[10]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Transfer back to Cairo and drop-off at the same place in Cairo.",
+   "t": "Přesun zpět do Káhiry a vysazení na stejném místě v Káhiře."
+  },
+  {
+   "key": "photos.a[0]",
+   "tag": "a",
+   "section": "photos",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "Zeptejte se nás na WhatsAppu →"
+  },
+  {
+   "key": "ewd-top-price.span[0]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "from $245",
+   "t": "od $245"
+  },
+  {
+   "key": "ewd-top-price.span[1]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "per person, and you pay after the trip",
+   "t": "za osobu a platíte po výletu"
+  },
+  {
+   "key": "ewd-top-price.p[0]",
+   "tag": "p",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Or send the form below and we reply within 10 minutes.",
+   "t": "Nebo pošlete formulář níže a odpovíme do 10 minut."
+  },
+  {
+   "key": "ewd-top-price.h2[0]",
+   "tag": "h2",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Tell us your date",
+   "t": "Sdělte nám termín"
+  },
+  {
+   "key": "ewd-top-price.span[2]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Your name",
+   "t": "Vaše jméno"
+  },
+  {
+   "key": "ewd-top-price.span[3]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Your date",
+   "t": "Váš termín"
+  },
+  {
+   "key": "ewd-top-price.span[4]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "People",
+   "t": "Počet osob"
+  },
+  {
+   "key": "ewd-top-price.span[5]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "WhatsApp number",
+   "t": "Číslo na WhatsApp"
+  },
+  {
+   "key": "ewd-top-price.span[6]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Email (optional)",
+   "t": "E-mail (nepovinné)"
+  },
+  {
+   "key": "ewd-top-price.span[7]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Pickup area in Cairo",
+   "t": "Místo vyzvednutí v Káhiře"
+  },
+  {
+   "key": "ewd-top-price.span[8]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Anything we should know (optional)",
+   "t": "Co bychom měli vědět (nepovinné)"
+  },
+  {
+   "key": "enq-actions.button[0]",
+   "tag": "button",
+   "section": "enq-actions",
+   "kind": "text",
+   "en": "Send enquiry",
+   "t": "Odeslat poptávku"
+  },
+  {
+   "key": "wrap.p[0]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Three days and two nights in the White Desert, driven from Cairo. The 4x4, your Bedouin guide, the camp and all meals are included. You choose the date, and you pay after the trip.",
+   "t": "Tři dny a dvě noci v Bílé poušti, s odvozem z Káhiry. 4x4, váš beduínský průvodce, tábor a všechna jídla jsou v ceně. Termín si vyberete vy a platíte po výletu."
+  },
+  {
+   "key": "wrap.a[0]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Hurghada",
+   "t": "Hurghada"
+  },
+  {
+   "key": "wrap.a[1]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Sharm el-Sheikh",
+   "t": "Šarm aš-Šajch"
+  },
+  {
+   "key": "wrap.a[2]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Luxor",
+   "t": "Luxor"
+  },
+  {
+   "key": "wrap.a[3]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Alexandria",
+   "t": "Alexandrie"
+  },
+  {
+   "key": "wrap.a[4]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Cairo",
+   "t": "Káhira"
+  },
+  {
+   "key": "wrap.p[1]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The white marker is the White Desert, about 500 km southwest of Cairo - we drive you there and back.",
+   "t": "Bílý bod je Bílá poušť, asi 500 km jihozápadně od Káhiry – vezmeme vás tam a zase zpět."
+  },
+  {
+   "key": "bookcard.h3[0]",
+   "tag": "h3",
+   "section": "bookcard",
+   "kind": "text",
+   "en": "3-Day / 2-Night White Desert Safari with Gara Cave",
+   "t": "Safari v Bílé poušti na 3 dny / 2 noci s jeskyní Gara"
+  },
+  {
+   "key": "bookcard.div[0]",
+   "tag": "div",
+   "section": "bookcard",
+   "kind": "text",
+   "en": "from anywhere in Cairo - your hotel, the airport, or any address you choose and back",
+   "t": "odkudkoli v Káhiře – váš hotel, letiště nebo jakákoli adresa, kterou si vyberete, a zpět"
+  },
+  {
+   "key": "sub.li[0]",
+   "tag": "li",
+   "section": "sub",
+   "kind": "text",
+   "en": "Private trip, 1 to 10 people",
+   "t": "Soukromý zájezd, 1 až 10 lidí"
+  },
+  {
+   "key": "sub.a[0]",
+   "tag": "a",
+   "section": "sub",
+   "kind": "text",
+   "en": "whitedesert813@gmail.com",
+   "t": "whitedesert813@gmail.com"
+  },
+  {
+   "key": "sub.div[0]",
+   "tag": "div",
+   "section": "sub",
+   "kind": "text",
+   "en": "Bedouin-run",
+   "t": "Provozuje beduínská rodina"
+  },
+  {
+   "key": "wrap.div[2]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "What’s included",
+   "t": "Co je v ceně"
+  },
+  {
+   "key": "eyebrow.h2[2]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Everything on this trip, in the price.",
+   "t": "Vše z tohoto výletu je v ceně."
+  },
+  {
+   "key": "eyebrow.li[9]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Round-trip transportation from Cairo to Bahariya Oasis",
+   "t": "Doprava tam i zpět z Káhiry do oázy Bahariya"
+  },
+  {
+   "key": "eyebrow.li[10]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "4x4 jeep safari throughout the desert",
+   "t": "Safari vozem 4x4 po celé poušti"
+  },
+  {
+   "key": "eyebrow.li[11]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Professional English-speaking desert guide",
+   "t": "Profesionální průvodce pouští, který mluví anglicky"
+  },
+  {
+   "key": "eyebrow.li[12]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Two nights camping during the expedition",
+   "t": "Dvě noci v táboře během expedice"
+  },
+  {
+   "key": "eyebrow.li[13]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Camping equipment: tents, plus a mattress, a sleeping bag and a blanket for each guest",
+   "t": "Táborové vybavení: stany, k tomu matrace, spací pytel a deka pro každého hosta"
+  },
+  {
+   "key": "eyebrow.li[14]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Meals during the tour: 2 breakfasts, 3 lunches and 2 dinners",
+   "t": "Jídla během zájezdu: 2 snídaně, 3 obědy a 2 večeře"
+  },
+  {
+   "key": "eyebrow.li[15]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Bottled drinking water during the safari",
+   "t": "Balená pitná voda během safari"
+  },
+  {
+   "key": "eyebrow.li[16]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Bedouin tea and traditional hospitality",
+   "t": "Beduínský čaj a tradiční pohostinnost"
+  },
+  {
+   "key": "eyebrow.li[17]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Visits to the Black Desert, Crystal Mountain and Agabat Valley",
+   "t": "Návštěvy Černé pouště, Křišťálové hory a údolí Agabat"
+  },
+  {
+   "key": "eyebrow.li[18]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Gara Cave expedition, subject to permits and access arrangements",
+   "t": "Expedice do jeskyně Gara, podle povolení a podmínek přístupu"
+  },
+  {
+   "key": "eyebrow.li[19]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Applicable national park and camping permits",
+   "t": "Příslušná povolení do národního parku a k táboření"
+  },
+  {
+   "key": "eyebrow.h3[0]",
+   "tag": "h3",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Not in the price",
+   "t": "Není v ceně"
+  },
+  {
+   "key": "eyebrow.li[20]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Your hotel in Cairo before or after the trip",
+   "t": "Váš hotel v Káhiře před výletem nebo po něm"
+  },
+  {
+   "key": "eyebrow.li[21]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Personal extras and souvenirs",
+   "t": "Osobní doplňky a suvenýry"
+  },
+  {
+   "key": "eyebrow.li[22]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Tips for the team",
+   "t": "Spropitné pro tým"
+  },
+  {
+   "key": "eyebrow.li[23]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Travel insurance",
+   "t": "Cestovní pojištění"
+  },
+  {
+   "key": "note-price.a[0]",
+   "tag": "a",
+   "section": "note-price",
+   "kind": "text",
+   "en": "booking and cancellation policy",
+   "t": "podmínky rezervace a storna"
+  },
+  {
+   "key": "note-price.a[1]",
+   "tag": "a",
+   "section": "note-price",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "Zeptejte se nás na WhatsAppu →"
+  },
+  {
+   "key": "wrap.div[3]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "All four programs",
+   "t": "Všechny čtyři programy"
+  },
+  {
+   "key": "eyebrow.h2[3]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Other ways to do this trip.",
+   "t": "Další způsoby, jak tenhle výlet udělat."
+  },
+  {
+   "key": "eyebrow.p[0]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Every program starts and ends at any address in Cairo you choose, with the same Bedouin team and the same 4x4.",
+   "t": "Každý program začíná a končí na jakékoli adrese v Káhiře, kterou si vyberete, se stejným beduínským týmem a stejným 4x4."
+  },
+  {
+   "key": "eyebrow.a[6]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "01 · White Desert Safari",
+   "t": "01 · Safari v Bílé poušti"
+  },
+  {
+   "key": "eyebrow.a[7]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "02 · White Desert Explorer",
+   "t": "02 · Průzkumník Bílé pouště"
+  },
+  {
+   "key": "eyebrow.a[8]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "03 · White Desert & Bahariya Adventure",
+   "t": "03 · Bílá poušť a dobrodružství v Bahariyi"
+  },
+  {
+   "key": "eyebrow.b[0]",
+   "tag": "b",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "04 · White Desert, Bahariya & Gara Cave",
+   "t": "04 · Bílá poušť, Bahariya a jeskyně Gara"
+  },
+  {
+   "key": "eyebrow.span[0]",
+   "tag": "span",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "you are here",
+   "t": "jste tady"
+  },
+  {
+   "key": "wrap.p[2]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Video",
+   "t": "Video"
+  },
+  {
+   "key": "wrap.h2[0]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "See the trip before you book.",
+   "t": "Podívejte se na výlet, než zarezervujete."
+  },
+  {
+   "key": "wrap.p[3]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Ten seconds from a real Gara Cave trip, filmed from the 4x4.",
+   "t": "Deset sekund ze skutečného výletu do jeskyně Gara, natočených z 4x4."
+  },
+  {
+   "key": "wrap.a[5]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Download it here",
+   "t": "Stáhněte si ho tady"
+  },
+  {
+   "key": "wrap.p[4]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Ten seconds, filmed on one of our trips from the 4x4. Tap to play; the sound is the engine.",
+   "t": "Deset sekund, natočených na jednom z našich výletů z 4x4. Klepněte pro přehrání; zvuk je motor."
+  },
+  {
+   "key": "wrap.div[4]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Reviews",
+   "t": "Recenze"
+  },
+  {
+   "key": "eyebrow.h2[4]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "What travelers say.",
+   "t": "Co říkají cestovatelé."
+  },
+  {
+   "key": "score.div[0]",
+   "tag": "div",
+   "section": "score",
+   "kind": "text",
+   "en": "★★★★★",
+   "t": "★★★★★"
+  },
+  {
+   "key": "stars.b[0]",
+   "tag": "b",
+   "section": "stars",
+   "kind": "text",
+   "en": "5.0 out of 5 from 15 reviews on TripAdvisor.",
+   "t": "5,0 z 5 podle 15 recenzí na TripAdvisoru."
+  },
+  {
+   "key": "stars.b[1]",
+   "tag": "b",
+   "section": "stars",
+   "kind": "text",
+   "en": "Explore White Desert Bawiti",
+   "t": "Explore White Desert Bawiti"
+  },
+  {
+   "key": "stars.a[0]",
+   "tag": "a",
+   "section": "stars",
+   "kind": "text",
+   "en": "Read the reviews on TripAdvisor →",
+   "t": "Přečíst recenze na TripAdvisoru →"
+  },
+  {
+   "key": "wrap.div[5]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Reading the program",
+   "t": "Jak číst program"
+  },
+  {
+   "key": "eyebrow.h2[5]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The three days, at a glance",
+   "t": "Ty tři dny v kostce"
+  },
+  {
+   "key": "eyebrow.p[1]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "This is the only program of the four with a cave in the middle of it. Here is how the three days sit together.",
+   "t": "Tohle je jediný ze čtyř programů, který má uprostřed jeskyni. Takhle ty tři dny do sebe zapadají."
+  },
+  {
+   "key": "gara-depth.th[0]",
+   "tag": "th",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "Day",
+   "t": "Den"
+  },
+  {
+   "key": "gara-depth.th[1]",
+   "tag": "th",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "What happens",
+   "t": "Co se děje"
+  },
+  {
+   "key": "gara-depth.th[2]",
+   "tag": "th",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "Where you sleep or end",
+   "t": "Kde spíte nebo končíte"
+  },
+  {
+   "key": "gara-depth.td[0]",
+   "tag": "td",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "Day 1",
+   "t": "Den 1"
+  },
+  {
+   "key": "gara-depth.td[1]",
+   "tag": "td",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "Cairo to Bahariya, then the Black Desert, the cold spring, Crystal Mountain and Agabat Valley",
+   "t": "Z Káhiry do Bahariyi, potom Černá poušť, studený pramen, Křišťálová hora a údolí Agabat"
+  },
+  {
+   "key": "gara-depth.td[2]",
+   "tag": "td",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "The camp",
+   "t": "Tábor"
+  },
+  {
+   "key": "gara-depth.td[3]",
+   "tag": "td",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "Day 2",
+   "t": "Den 2"
+  },
+  {
+   "key": "gara-depth.td[4]",
+   "tag": "td",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "Breakfast, then the drive to the Gara Cave area, the cave and the surrounding desert",
+   "t": "Snídaně, potom cesta do oblasti jeskyně Gara, jeskyně a okolní poušť"
+  },
+  {
+   "key": "gara-depth.td[5]",
+   "tag": "td",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "The camp",
+   "t": "Tábor"
+  },
+  {
+   "key": "gara-depth.td[6]",
+   "tag": "td",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "Day 3",
+   "t": "Den 3"
+  },
+  {
+   "key": "gara-depth.td[7]",
+   "tag": "td",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "Sunrise, breakfast, Bahariya, the road back to Cairo",
+   "t": "Východ slunce, snídaně, Bahariya, cesta zpět do Káhiry"
+  },
+  {
+   "key": "gara-depth.td[8]",
+   "tag": "td",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "Cairo, 17:00-18:00",
+   "t": "Káhira, 17:00-18:00"
+  },
+  {
+   "key": "gara-depth.h2[0]",
+   "tag": "h2",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "What the Gara Cave day actually is",
+   "t": "Co je den v jeskyni Gara doopravdy"
+  },
+  {
+   "key": "gara-depth.a[0]",
+   "tag": "a",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "the Gara Cave",
+   "t": "jeskyně Gara"
+  },
+  {
+   "key": "gara-depth.p[0]",
+   "tag": "p",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "It is worth being straight about one thing: the cave is the part of the trip that depends on conditions outside our control. Access is subject to road conditions, permits and local regulations, and we confirm the route and the timing with you before you book rather than on the morning. If the cave cannot be reached on your dates we will tell you, not drive you at it and hope.",
+   "t": "U jedné věci je dobré být přímí: jeskyně je ta část výletu, která závisí na podmínkách mimo naši kontrolu. Přístup závisí na stavu silnic, povoleních a místních předpisech, a trasu i časování s vámi potvrdíme před rezervací, ne ráno v den odjezdu. Pokud se na vaše termíny do jeskyně nedostaneme, řekneme vám to, nepojedeme k ní s nadějí, že to vyjde."
+  },
+  {
+   "key": "gara-depth.p[1]",
+   "tag": "p",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "The rest of the day is not filler. The desert around the cave is the same landscape you came for, seen from a different road, and the light in the late afternoon on the way back to camp is the light photographers wait for.",
+   "t": "Zbytek dne není výplň. Poušť kolem jeskyně je stejná krajina, pro kterou jste přijeli, jen z jiné cesty, a světlo v pozdním odpoledni na cestě zpět do tábora je světlo, na které fotografové čekají."
+  },
+  {
+   "key": "gara-depth.h2[1]",
+   "tag": "h2",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "Who this trip suits",
+   "t": "Komu tenhle výlet sedne"
+  },
+  {
+   "key": "gara-depth.p[2]",
+   "tag": "p",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "It suits anyone who has already decided on three days and wants the extra day to be something specific rather than more of the same. Two nights in the desert, one of them after a day underground, is a different trip from two nights spent entirely among the chalk.",
+   "t": "Sedne každému, kdo už se rozhodl pro tři dny a chce, aby den navíc byl něco konkrétního, ne další porce toho samého. Dvě noci v poušti, jedna z nich po dni pod zemí, je jiný výlet než dvě noci strávené celé mezi křídou."
+  },
+  {
+   "key": "gara-depth.p[3]",
+   "tag": "p",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "It suits photographers, walkers and people who like the idea of a cave more than they like the idea of a fourth viewpoint. It suits families with older children who can handle a longer day out.",
+   "t": "Sedne fotografům, pěším turistům a lidem, kterým se víc líbí představa jeskyně než představa čtvrté vyhlídky. Sedne rodinám se staršími dětmi, které zvládnou delší den mimo tábor."
+  },
+  {
+   "key": "gara-depth.p[4]",
+   "tag": "p",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "It does not suit anyone on a tight schedule, and it is not the right first choice if this is your only desert trip and you want the classic route: for that, the 2-day program is shorter, cheaper to arrange and does the thing people actually come for.",
+   "t": "Nesedne nikomu, kdo je v časové tísni, a není to správná první volba, pokud je to váš jediný výlet do pouště a chcete klasickou trasu: na to je dvoudenní program kratší, snáz zaříditelný a dělá to, pro co lidé skutečně jezdí."
+  },
+  {
+   "key": "gara-depth.h2[2]",
+   "tag": "h2",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "What is in the price, and what is not",
+   "t": "Co je v ceně a co ne"
+  },
+  {
+   "key": "gara-depth.p[5]",
+   "tag": "p",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "Included: the round trip from Cairo to Bahariya and back to your address, the 4x4 through the desert, an English-speaking guide, two nights camping, tents, and each guest gets a mattress, a sleeping bag and a blanket, two breakfasts, three lunches and two dinners, bottled water, Bedouin tea, the Black Desert, Crystal Mountain and Agabat Valley, the Gara Cave expedition subject to permits and access, and the national park and camping permits.",
+   "t": "V ceně: cesta tam i zpět z Káhiry do Bahariyi a zpět na vaši adresu, 4x4 pouští, průvodce, který mluví anglicky, dvě noci v táboře, stany, a každý host dostane matraci, spací pytel a deku, dvě snídaně, tři obědy a dvě večeře, balenou vodu, beduínský čaj, Černou poušť, Křišťálovou horu a údolí Agabat, expedici do jeskyně Gara podle povolení a přístupu a povolení do národního parku a k táboření."
+  },
+  {
+   "key": "gara-depth.p[6]",
+   "tag": "p",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "Not included: your hotel in Cairo before or after, personal extras and souvenirs, tips for the team, and travel insurance. You pay after the trip, nothing is paid in advance, and if you cancel you owe nothing.",
+   "t": "Není v ceně: váš hotel v Káhiře před nebo po výletu, osobní doplňky a suvenýry, spropitné pro tým a cestovní pojištění. Platíte po výletu, předem se neplatí nic, a pokud zrušíte, nedlužíte nic."
+  },
+  {
+   "key": "gara-depth.h2[3]",
+   "tag": "h2",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "What to bring for two nights and a cave",
+   "t": "Co si vzít na dvě noci a jeskyni"
+  },
+  {
+   "key": "gara-depth.p[7]",
+   "tag": "p",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "A warm layer, because desert nights are cold even in the warm months and the middle of the season is properly cold after midnight. Shoes that can take sand and a little walking, since the cave day involves more time on your feet than the camp does. A torch, which is useful at camp and more useful underground. A power bank, because there is nothing to plug into.",
+   "t": "Teplou vrstvu, protože pouštní noci jsou studené i v teplých měsících a uprostřed sezóny je po půlnoci pořádná zima. Boty, které zvládnou písek a trochu chození, protože den v jeskyni znamená víc času na nohou než tábor. Baterku, která se hodí v táboře a víc pod zemí. Powerbanku, protože není kam zapojit."
+  },
+  {
+   "key": "gara-depth.p[8]",
+   "tag": "p",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "Leave the suitcase in Cairo. The 4x4 carries what you bring, and one small bag is the right amount for three days.",
+   "t": "Kufr nechte v Káhiře. 4x4 veze to, co si přivezete, a jedna malá taška je na tři dny tak akorát."
+  },
+  {
+   "key": "gara-depth.h2[4]",
+   "tag": "h2",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "Dates, group size and paying",
+   "t": "Termíny, velikost skupiny a platba"
+  },
+  {
+   "key": "gara-depth.p[9]",
+   "tag": "p",
+   "section": "gara-depth",
+   "kind": "text",
+   "en": "The trip runs from October to May, for one to ten people, as a private trip on the dates you choose. The 3-day program is quoted on WhatsApp rather than printed here, because the date and the group size are what change it. Send us the date you have in mind and we will tell you whether it is free. Pickup is at any address in Cairo you choose, around 07:00.",
+   "t": "Výlet jezdí od října do května, pro jednoho až deset lidí, jako soukromý zájezd v termínech, které si vyberete. Třídenní program se cení na WhatsAppu, ne tiskem tady, protože ho mění termín a velikost skupiny. Pošlete nám termín, který máte na mysli, a řekneme vám, jestli je volný. Vyzvednutí je na jakékoli adrese v Káhiře, kterou si vyberete, kolem 07:00."
+  },
+  {
+   "key": "wrap.h2[1]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The two three-day programs, side by side",
+   "t": "Dva třídenní programy vedle sebe"
+  },
+  {
+   "key": "wrap.p[5]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "We run two trips of three days and two nights, and people often ask which one to take. The difference is what the middle day is for.",
+   "t": "Jezdíme dva výlety na tři dny a dvě noci a lidé se často ptají, který si vzít. Rozdíl je v tom, k čemu je den uprostřed."
+  },
+  {
+   "key": "gara-compare.th[0]",
+   "tag": "th",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "This trip (Gara Cave)",
+   "t": "Tento výlet (jeskyně Gara)"
+  },
+  {
+   "key": "gara-compare.th[1]",
+   "tag": "th",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "White Desert Explorer",
+   "t": "Průzkumník Bílé pouště"
+  },
+  {
+   "key": "gara-compare.td[0]",
+   "tag": "td",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "Middle day",
+   "t": "Den uprostřed"
+  },
+  {
+   "key": "gara-compare.td[1]",
+   "tag": "td",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "The Gara Cave area, the cave and the desert around it",
+   "t": "Oblast jeskyně Gara, jeskyně a poušť kolem ní"
+  },
+  {
+   "key": "gara-compare.td[2]",
+   "tag": "td",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "A full day in the White Desert, lunch in the desert",
+   "t": "Celý den v Bílé poušti, oběd v poušti"
+  },
+  {
+   "key": "gara-compare.td[3]",
+   "tag": "td",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "Last morning",
+   "t": "Poslední ráno"
+  },
+  {
+   "key": "gara-compare.td[4]",
+   "tag": "td",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "Sunrise, then straight back through Bahariya",
+   "t": "Východ slunce a pak přímo zpět přes Bahariyu"
+  },
+  {
+   "key": "gara-compare.td[5]",
+   "tag": "td",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "Sunrise, then the oasis: Palm Grove, Old Oasis, Salt Lake, English Mountain",
+   "t": "Východ slunce a pak oáza: Palmerový háj, Stará oáza, Solné jezero, Anglická hora"
+  },
+  {
+   "key": "gara-compare.td[6]",
+   "tag": "td",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "Best for",
+   "t": "Nejlepší pro"
+  },
+  {
+   "key": "gara-compare.td[7]",
+   "tag": "td",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "Anyone who wants the extra day to be something specific",
+   "t": "Každého, kdo chce, aby den navíc byl něco konkrétního"
+  },
+  {
+   "key": "gara-compare.td[8]",
+   "tag": "td",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "Anyone who wants the desert itself to be the whole trip",
+   "t": "Každého, kdo chce, aby celý výlet byla sama poušť"
+  },
+  {
+   "key": "gara-compare.td[9]",
+   "tag": "td",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "Depends on",
+   "t": "Závisí na"
+  },
+  {
+   "key": "gara-compare.td[10]",
+   "tag": "td",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "Road conditions, permits and local regulations for the cave",
+   "t": "Stavu silnic, povoleních a místních předpisech pro jeskyni"
+  },
+  {
+   "key": "gara-compare.td[11]",
+   "tag": "td",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "Nothing beyond the normal park permits",
+   "t": "Na ničem nad rámec běžných povolení do parku"
+  },
+  {
+   "key": "gara-compare.p[0]",
+   "tag": "p",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "If the cave is the reason you are looking at this page, take this one. If you are choosing between them for no particular reason, the Explorer is the simpler trip: one less thing that depends on permits, and a last morning in the oasis instead of a straight drive.",
+   "t": "Pokud je jeskyně důvod, proč se díváte na tuhle stránku, vezměte tenhle. Pokud vybíráte mezi nimi bez zvláštního důvodu, Průzkumník je jednodušší výlet: o jednu věc míň, která závisí na povoleních, a poslední ráno v oáze místo přímé cesty."
+  },
+  {
+   "key": "gara-compare.h2[0]",
+   "tag": "h2",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "The desert around the cave",
+   "t": "Poušť kolem jeskyně"
+  },
+  {
+   "key": "gara-compare.p[1]",
+   "tag": "p",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "The cave is one part of the day, not the whole of it. The road to it crosses the same country you came through on day one, seen from a different line: more open ground, fewer formations, and long stretches where the only thing to look at is the colour of the sand and the shape of the horizon.",
+   "t": "Jeskyně je jedna část dne, ne celý den. Cesta k ní prochází stejnou krajinou, kterou jste projeli první den, jen z jiné linie: víc otevřené země, méně útvarů a dlouhé úseky, kde je jediné, na co se dá dívat, barva písku a tvar obzoru."
+  },
+  {
+   "key": "gara-compare.p[2]",
+   "tag": "p",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "The stops on the way are for photographs, and they are worth taking because the light in the middle of the day flattens the desert in a way that is hard to describe and easy to see. On the way back to camp in the late afternoon the same ground looks like a different place.",
+   "t": "Zastávky po cestě jsou na fotografie a stojí za to, protože světlo uprostřed dne zplošťuje poušť způsobem, který se těžko popisuje a snadno vidí. Na cestě zpět do tábora v pozdním odpoledni vypadá stejná země jako jiné místo."
+  },
+  {
+   "key": "gara-compare.h2[1]",
+   "tag": "h2",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "What the cave day asks of you",
+   "t": "Co po vás den v jeskyni chce"
+  },
+  {
+   "key": "gara-compare.p[3]",
+   "tag": "p",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "It is a longer day on your feet than the camp days. You will be in and out of the 4x4, walking to the cave, and walking again at the stops, and lunch happens out on the expedition rather than back at the car.",
+   "t": "Je to delší den na nohou než dny v táboře. Budete nastupovat a vystupovat z 4x4, dojít k jeskyni a zase chodit na zastávkách, a oběd je na expedici, ne zpátky u auta."
+  },
+  {
+   "key": "gara-compare.p[4]",
+   "tag": "p",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "That is not difficult walking, but it is more than sitting by a fire. If anyone in your group has a knee, a back or a heart condition that limits a day out, tell us when you book and we will plan the day honestly with you rather than discover the problem at the cave.",
+   "t": "Není to těžká chůze, ale je to víc než sezení u ohně. Pokud má někdo ve vaší skupině problém s kolenem, zády nebo srdcem, který omezuje celodenní program, řekněte nám to při rezervaci a den s vámi poctivě naplánujeme, místo abychom problém objevili u jeskyně."
+  },
+  {
+   "key": "gara-compare.h2[2]",
+   "tag": "h2",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "What we confirm before you book",
+   "t": "Co potvrzujeme, než zarezervujete"
+  },
+  {
+   "key": "gara-compare.p[5]",
+   "tag": "p",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "Because the cave depends on conditions we do not control, we confirm the route and the timing with you before you book rather than on the morning of the trip. That means: whether the cave is reachable on your dates, how the day will be ordered, and what happens if it is not.",
+   "t": "Protože jeskyně závisí na podmínkách, které neovlivníme, potvrzujeme trasu a časování s vámi před rezervací, ne ráno v den výletu. To znamená: jestli je jeskyně ve vašich termínech dostupná, jak bude den seřazený a co se stane, když ne."
+  },
+  {
+   "key": "gara-compare.p[6]",
+   "tag": "p",
+   "section": "gara-compare",
+   "kind": "text",
+   "en": "If the cave cannot be reached, we tell you before you commit, not after you have paid for a flight. The rest of the trip still runs, and the desert around the cave is not a consolation prize.",
+   "t": "Pokud se do jeskyně nedostaneme, řekneme vám to dřív, než se zavážete, ne poté, co zaplatíte letenku. Zbytek výletu běží dál a poušť kolem jeskyně není cena útěchy."
+  },
+  {
+   "key": "wrap.div[6]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Good to know",
+   "t": "Dobré vědět"
+  },
+  {
+   "key": "eyebrow.h2[6]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Before you come.",
+   "t": "Než přijedete."
+  },
+  {
+   "key": "eyebrow.h3[1]",
+   "tag": "h3",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "No experience needed",
+   "t": "Nepotřebujete žádné zkušenosti"
+  },
+  {
+   "key": "eyebrow.p[2]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Our Bedouin guides handle the driving, the camp and the cooking. Bring warm layers for the night, sunscreen, sunglasses and a camera.",
+   "t": "O řízení, tábor a vaření se starají naši beduínští průvodci. Vezměte si teplé vrstvy na noc, opalovací krém, sluneční brýle a fotoaparát."
+  },
+  {
+   "key": "eyebrow.h3[2]",
+   "tag": "h3",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Solo travelers and women welcome",
+   "t": "Hosté, kteří cestují sami, a ženy jsou vítáni"
+  },
+  {
+   "key": "eyebrow.p[3]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Trips run in small groups. Many of our guests are women traveling solo from Europe, and you are part of a friendly group the whole way.",
+   "t": "Výlety jezdí v malých skupinách. Mnoho našich hostů jsou ženy, které cestují samy z Evropy, a celou cestu jste součástí přátelské skupiny."
+  },
+  {
+   "key": "eyebrow.h3[3]",
+   "tag": "h3",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "How to book",
+   "t": "Jak rezervovat"
+  },
+  {
+   "key": "eyebrow.p[4]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Message us on WhatsApp at +20 127 822 0004. We reply with the price, open dates and everything you need.",
+   "t": "Napište nám na WhatsApp na +20 127 822 0004. Odpovíme cenou, volnými termíny a vším, co potřebujete."
+  },
+  {
+   "key": "eyebrow.a[9]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "Zeptejte se nás na WhatsAppu →"
+  },
+  {
+   "key": "wrap.div[7]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "FAQ",
+   "t": "Časté dotazy"
+  },
+  {
+   "key": "eyebrow.h2[7]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Questions, answered.",
+   "t": "Otázky a odpovědi."
+  },
+  {
+   "key": "eyebrow.summary[0]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "How do I book and pay?",
+   "t": "Jak rezervuji a platím?"
+  },
+  {
+   "key": "eyebrow.a[10]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "booking, payment and cancellation policy",
+   "t": "podmínky rezervace, platby a storna"
+  },
+  {
+   "key": "eyebrow.summary[1]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "When does the trip start and end?",
+   "t": "Kdy výlet začíná a končí?"
+  },
+  {
+   "key": "eyebrow.p[5]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "We pick you up at any address in Cairo you choose around 7:00 on day 1 and drop you back there around 17:00-18:00 on day 3.",
+   "t": "První den vás vyzvedneme na jakékoli adrese v Káhiře, kterou si vyberete, kolem 7:00, a třetí den vás tam vrátíme kolem 17:00-18:00."
+  },
+  {
+   "key": "eyebrow.summary[2]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Is the trip suitable for solo travelers and women?",
+   "t": "Hodí se výlet pro ty, kdo cestují sami, a pro ženy?"
+  },
+  {
+   "key": "eyebrow.p[6]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Yes. Trips run in small groups of 1 to 10 people, and many of our guests are women traveling solo from Europe. You are part of a friendly group the whole way.",
+   "t": "Ano. Výlety jezdí v malých skupinách od 1 do 10 lidí a mnoho našich hostů jsou ženy, které cestují samy z Evropy. Celou cestu jste součástí přátelské skupiny."
+  },
+  {
+   "key": "eyebrow.summary[3]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "What should I bring?",
+   "t": "Co si mám vzít?"
+  },
+  {
+   "key": "eyebrow.p[7]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Warm layers for the desert night, sunscreen, sunglasses and a camera. We handle the driving, the camp and the cooking.",
+   "t": "Teplé vrstvy na pouštní noc, opalovací krém, sluneční brýle a fotoaparát. O řízení, tábor a vaření se staráme my."
+  },
+  {
+   "key": "eyebrow.summary[4]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Which languages do you speak?",
+   "t": "Jakými jazyky mluvíte?"
+  },
+  {
+   "key": "eyebrow.p[8]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Our team speaks Arabic, English, French, Italian, German, Korean and Spanish.",
+   "t": "Náš tým mluví arabsky, anglicky, francouzsky, italsky, německy, korejsky a španělsky."
+  },
+  {
+   "key": "eyebrow.a[11]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Download the 2-day trip as a PDF",
+   "t": "Stáhnout dvoudenní výlet jako PDF"
+  },
+  {
+   "key": "wrap.h2[2]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Ready to sleep under the stars?",
+   "t": "Připraveni spát pod hvězdami?"
+  },
+  {
+   "key": "wrap.p[6]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Message us on WhatsApp and we'll send you the price and the next available dates. Winter dates fill up fast.",
+   "t": "Napište nám na WhatsApp a pošleme vám cenu a nejbližší volné termíny. Zimní termíny se plní rychle."
+  },
+  {
+   "key": "wrap.a[6]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "Zeptejte se nás na WhatsAppu →"
+  },
+  {
+   "key": "ewd-proof.b[0]",
+   "tag": "b",
+   "section": "ewd-proof",
+   "kind": "text",
+   "en": "Why travelers trust us:",
+   "t": "Proč nám cestovatelé věří:"
+  },
+  {
+   "key": "ewd-proof.a[0]",
+   "tag": "a",
+   "section": "ewd-proof",
+   "kind": "text",
+   "en": "read them",
+   "t": "přečtěte si je"
+  },
+  {
+   "key": "wrap.a[7]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Leave a review on Google",
+   "t": "Napsat recenzi na Google"
+  },
+  {
+   "key": "wrap.div[8]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Find us",
+   "t": "Kde nás najdete"
+  },
+  {
+   "key": "eyebrow.h2[8]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Where else to find us",
+   "t": "Kde nás ještě najdete"
+  },
+  {
+   "key": "eyebrow.p[9]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Our accounts on the platforms you already use, and the listings you can check before you book.",
+   "t": "Naše účty na platformách, které už používáte, a profily, které si můžete prohlédnout před rezervací."
+  },
+  {
+   "key": "wrap.div[9]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Departure dates",
+   "t": "Termíny odjezdů"
+  },
+  {
+   "key": "eyebrow.h2[9]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Dates you can join",
+   "t": "Termíny, ke kterým se můžete přidat"
+  },
+  {
+   "key": "eyebrow.p[10]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Confirmed departures for this programme. Message us to hold a place.",
+   "t": "Potvrzené odjezdy tohoto programu. Napište nám, ať vám držíme místo."
+  },
+  {
+   "key": "sticky.p[0]",
+   "tag": "p",
+   "section": "sticky",
+   "kind": "text",
+   "en": "We answer within one working day.",
+   "t": "Odpovídáme do jednoho pracovního dne."
+  },
+  {
+   "key": "sticky.a[0]",
+   "tag": "a",
+   "section": "sticky",
+   "kind": "text",
+   "en": "Send enquiry",
+   "t": "Odeslat poptávku"
+  },
+  {
+   "key": "waCta.span[0]",
+   "tag": "span",
+   "section": "waCta",
+   "kind": "text",
+   "en": "★ 5.0 on TripAdvisor · We answer on WhatsApp within 10 minutes, 24 hours a day.",
+   "t": "★ 5,0 na TripAdvisoru · Odpovídáme na WhatsAppu do 10 minut, 24 hodin denně."
+  },
+  {
+   "key": "waCta.a[0]",
+   "tag": "a",
+   "section": "waCta",
+   "kind": "text",
+   "en": "Free guide (PDF)",
+   "t": "Průvodce zdarma (PDF)"
+  },
+  {
+   "key": "wdCookie.p[0]",
+   "tag": "p",
+   "section": "wdCookie",
+   "kind": "text",
+   "en": "We use cookies to see how the site is used. Nothing is shared for advertising.",
+   "t": "Cookies používáme, abychom viděli, jak se stránky používají. Nic se nesdílí pro reklamu."
+  },
+  {
+   "key": "wd-btns.button[0]",
+   "tag": "button",
+   "section": "wd-btns",
+   "kind": "text",
+   "en": "Accept",
+   "t": "Přijmout"
+  },
+  {
+   "key": "wd-btns.button[1]",
+   "tag": "button",
+   "section": "wd-btns",
+   "kind": "text",
+   "en": "Decline",
+   "t": "Odmítnout"
+  },
+  {
+   "key": "wrap.h2[3]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Where this trip goes next",
+   "t": "Kam tenhle výlet vede dál"
+  },
+  {
+   "key": "wrap.a[8]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The White Desert, the place",
+   "t": "Bílá poušť, to místo"
+  },
+  {
+   "key": "wrap.a[9]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Is the White Desert worth it?",
+   "t": "Stojí Bílá poušť za to?"
+  },
+  {
+   "key": "wrap.a[10]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Overnight camping in the White Desert from Cairo",
+   "t": "Noc v táboře v Bílé poušti z Káhiry"
+  },
+  {
+   "key": "wrap.a[11]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The best time to visit the White Desert",
+   "t": "Nejlepší čas na návštěvu Bílé pouště"
+  },
+  {
+   "key": "wrap.a[12]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "What to pack for a night in the White Desert",
+   "t": "Co si sbalit na noc v Bílé poušti"
+  },
+  {
+   "key": "wrap.a[13]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The Black Desert, Egypt",
+   "t": "Černá poušť, Egypt"
+  },
+  {
+   "key": "wrap.a[14]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "White Desert tour price",
+   "t": "Cena zájezdu do Bílé pouště"
+  },
+  {
+   "key": "wrap.a[15]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Bahariya White Desert tour",
+   "t": "Zájezd do Bílé pouště a Bahariyi"
+  },
+  {
+   "key": "wrap.a[16]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Pickup in Cairo",
+   "t": "Vyzvednutí v Káhiře"
+  },
+  {
+   "key": "wrap.a[17]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Stargazing in the White Desert",
+   "t": "Pozorování hvězd v Bílé poušti"
+  },
+  {
+   "key": "wrap.a[18]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "White Desert photography tour",
+   "t": "Fotografický zájezd do Bílé pouště"
+  },
+  {
+   "key": "wrap.a[19]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "White Desert travel guides",
+   "t": "Průvodci po Bílé poušti"
+  },
+  {
+   "key": "wrap.a[20]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Reviews from real trips",
+   "t": "Recenze ze skutečných výletů"
+  },
+  {
+   "key": "wrap.a[21]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "All White Desert questions",
+   "t": "Všechny otázky o Bílé poušti"
+  },
+  {
+   "key": "wrap.a[22]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "New Year in the White Desert",
+   "t": "Nový rok v Bílé poušti"
+  },
+  {
+   "key": "wrap.a[23]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Valentine's in the White Desert",
+   "t": "Valentýn v Bílé poušti"
+  },
+  {
+   "key": "wrap.a[24]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Orthodox Christmas in the White Desert",
+   "t": "Pravoslavné Vánoce v Bílé poušti"
+  },
+  {
+   "key": "wrap.b[0]",
+   "tag": "b",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "footnav.a[0]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "Home",
+   "t": "Domů"
+  },
+  {
+   "key": "footnav.a[1]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "Itinerary",
+   "t": "Itinerář"
+  },
+  {
+   "key": "footnav.a[2]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "Full program",
+   "t": "Celý program"
+  },
+  {
+   "key": "footnav.a[3]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "FAQ",
+   "t": "Časté dotazy"
+  },
+  {
+   "key": "footguides.a[0]",
+   "tag": "a",
+   "section": "footguides",
+   "kind": "text",
+   "en": "All guides",
+   "t": "Všichni průvodci"
+  },
+  {
+   "key": "social.a[0]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Instagram",
+   "t": "Instagram"
+  },
+  {
+   "key": "social.a[1]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Facebook",
+   "t": "Facebook"
+  },
+  {
+   "key": "social.a[2]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "TripAdvisor",
+   "t": "TripAdvisor"
+  },
+  {
+   "key": "social.a[3]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "WhatsApp +20 127 822 0004",
+   "t": "WhatsApp +20 127 822 0004"
+  },
+  {
+   "key": "social.a[4]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "LINE",
+   "t": "LINE"
+  },
+  {
+   "key": "social.a[5]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "KakaoTalk",
+   "t": "KakaoTalk"
+  },
+  {
+   "key": "social.a[6]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Web Story",
+   "t": "Web Story"
+  },
+  {
+   "key": "social.a[7]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Brownbook",
+   "t": "Brownbook"
+  },
+  {
+   "key": "social.a[8]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Tradel",
+   "t": "Tradel"
+  },
+  {
+   "key": "social.a[9]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Linktree",
+   "t": "Linktree"
+  },
+  {
+   "key": "social.a[10]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Flickr",
+   "t": "Flickr"
+  },
+  {
+   "key": "social.a[11]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Reddit",
+   "t": "Reddit"
+  },
+  {
+   "key": "social.a[12]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Atlas Obscura",
+   "t": "Atlas Obscura"
+  },
+  {
+   "key": "social.a[13]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "WorldTourOperators",
+   "t": "WorldTourOperators"
+  },
+  {
+   "key": "social.a[14]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Storeboard",
+   "t": "Storeboard"
+  },
+  {
+   "key": "social.a[15]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "LinkCentre",
+   "t": "LinkCentre"
+  },
+  {
+   "key": "social.a[16]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Booking & payment",
+   "t": "Rezervace a platba"
+  },
+  {
+   "key": "social.small[0]",
+   "tag": "small",
+   "section": "social",
+   "kind": "text",
+   "en": "© 2026 Explore White Desert · Cairo, Egypt · Office: open 24 hours, every day · All photos from our own trips",
+   "t": "© 2026 Explore White Desert · Káhira, Egypt · Kancelář: otevřeno 24 hodin denně, každý den · Všechny fotografie jsou z našich vlastních výletů"
+  },
+  {
+   "key": "foot-meta.a[0]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "foot-meta.a[1]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "+20 127 822 0004",
+   "t": "+20 127 822 0004"
+  },
+  {
+   "key": "foot-meta.span[0]",
+   "tag": "span",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "We reply on WhatsApp within 10 minutes, 24 hours a day.",
+   "t": "Odpovídáme na WhatsAppu do 10 minut, 24 hodin denně."
+  },
+  {
+   "key": "foot-meta.a[2]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "Privacy",
+   "t": "Soukromí"
+  },
+  {
+   "key": "foot-meta.a[3]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "Terms",
+   "t": "Podmínky"
+  },
+  {
+   "key": "foot-meta.a[4]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "All pages",
+   "t": "Všechny stránky"
+  },
+  {
+   "key": "ewdNavPanel.button[0]",
+   "tag": "button",
+   "section": "ewdNavPanel",
+   "kind": "text",
+   "en": "Close",
+   "t": "Zavřít"
+  },
+  {
+   "key": "ewd-nav-in.a[0]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "2 Days / One Night Camping",
+   "t": "2 dny / 1 noc v táboře"
+  },
+  {
+   "key": "ewd-nav-in.a[1]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Tours",
+   "t": "Zájezdy"
+  },
+  {
+   "key": "ewd-nav-in.a[2]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Destinations",
+   "t": "Destinace"
+  },
+  {
+   "key": "ewd-nav-in.a[3]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "How to book",
+   "t": "Jak rezervovat"
+  },
+  {
+   "key": "ewd-nav-in.a[4]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Hotels and pickup",
+   "t": "Hotely a vyzvednutí"
+  },
+  {
+   "key": "ewd-nav-in.a[5]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Guides",
+   "t": "Průvodci"
+  },
+  {
+   "key": "ewd-nav-in.a[6]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "The desert",
+   "t": "Poušť"
+  },
+  {
+   "key": "ewd-nav-in.a[7]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "About",
+   "t": "O nás"
+  },
+  {
+   "key": "ewd-nav-in.a[8]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Contact",
+   "t": "Kontakt"
+  },
+  {
+   "key": "ewd-langs.a[0]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "English",
+   "t": "English"
+  },
+  {
+   "key": "ewd-langs.a[1]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "العربية",
+   "t": "العربية"
+  },
+  {
+   "key": "ewd-langs.a[2]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Deutsch",
+   "t": "Deutsch"
+  },
+  {
+   "key": "ewd-langs.a[3]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Français",
+   "t": "Français"
+  },
+  {
+   "key": "ewd-langs.a[4]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Español",
+   "t": "Español"
+  },
+  {
+   "key": "ewd-langs.a[5]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Italiano",
+   "t": "Italiano"
+  },
+  {
+   "key": "ewd-langs.a[6]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Português",
+   "t": "Português"
+  },
+  {
+   "key": "ewd-langs.a[7]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Nederlands",
+   "t": "Nederlands"
+  },
+  {
+   "key": "ewd-langs.a[8]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Dansk",
+   "t": "Dansk"
+  },
+  {
+   "key": "ewd-langs.a[9]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Svenska",
+   "t": "Svenska"
+  },
+  {
+   "key": "ewd-langs.a[10]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Polski",
+   "t": "Polski"
+  },
+  {
+   "key": "ewd-langs.a[11]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Čeština",
+   "t": "Čeština"
+  },
+  {
+   "key": "ewd-langs.a[12]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Русский",
+   "t": "Русский"
+  },
+  {
+   "key": "ewd-langs.a[13]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Türkçe",
+   "t": "Türkçe"
+  },
+  {
+   "key": "ewd-langs.a[14]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "日本語",
+   "t": "日本語"
+  },
+  {
+   "key": "ewd-langs.a[15]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "한국어",
+   "t": "한국어"
+  },
+  {
+   "key": "ewd-langs.a[16]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "中文",
+   "t": "中文"
+  }
+ ]
+}
