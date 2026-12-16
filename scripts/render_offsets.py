@@ -133,7 +133,11 @@ def render(en_path, keyfile, out_path, chrome_from=None, locale=None):
                 continue
             opens = sum(1 for t in real_tags if not t.startswith('</') and not t.startswith('<br'))
             closes = sum(1 for t in real_tags if t.startswith('</'))
-            if en_tokens != tr_tokens or len(real_tags) != len(en_tokens) or opens != closes:
+            # every tag inside the span must be one the placeholders account for: a span that also
+            # wraps an <img>, <div> or <p> belongs to a bigger block, and splicing text over it
+            # deletes that markup and unbalances the document
+            all_tags = re.findall(r'<[^>]+>', src[a:b], re.S)
+            if en_tokens != tr_tokens or len(real_tags) != len(en_tokens) or opens != closes or all_tags != real_tags:
                 missing.append(k['key'] + ' (placeholder mismatch, left in English)')
                 continue
             out, i = [], 0
@@ -144,6 +148,15 @@ def render(en_path, keyfile, out_path, chrome_from=None, locale=None):
             out.append(t[i:])
             t = ''.join(out)
         edits.append((a, b, t))
+    # a key nested inside a bigger block's span is already carried by that block's translation.
+    # applying both leaves the inner edit's stale offset pointing into the outer replacement, which
+    # deletes whatever sat between them - on the 2-day page that ate "</p><" and nine div closers
+    kept = []
+    for e in sorted(edits, key=lambda x: (x[0], -x[1])):
+        if kept and e[0] >= kept[-1][0] and e[1] <= kept[-1][1]:
+            continue
+        kept.append(e)
+    edits = kept
     for a, b, t in sorted(edits, reverse=True):
         src = src[:a] + t + src[b:]
         used += 1
