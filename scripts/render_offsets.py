@@ -8,6 +8,7 @@ drift. With a chrome source page, the locale's own header/top strip/nav/switcher
 and footer replace the English ones and html gets the locale's lang and dir.
 """
 import sys, json, os, re, subprocess
+import html
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -121,7 +122,18 @@ def render(en_path, keyfile, out_path, chrome_from=None, locale=None):
             real_tags = re.findall(r'<(?:/)?(?:a|b|strong|em|i|span|small)\b[^>]*>|<br\s*/?>', src[a:b], re.S)
             en_tokens = re.findall(r'\{[^}]+\}', k['en'] or '')
             tr_tokens = re.findall(r'\{[^}]+\}', t)
-            if en_tokens != tr_tokens or len(real_tags) != len(en_tokens):
+            # the span must actually be the English block this value was written for: strip the
+            # placeholders from the English value and compare it with the text inside the span
+            plain_en = re.sub(r'\{[^}]+\}', '', k['en'] or '')
+            plain_en = re.sub(r'\s+', ' ', html.unescape(plain_en)).strip()
+            span_txt = re.sub(r'<[^>]+>', '', src[a:b])
+            span_txt = re.sub(r'\s+', ' ', html.unescape(span_txt)).strip()
+            if plain_en != span_txt or len(span_txt) > 3 * max(len(plain_en), 20):
+                missing.append(k['key'] + ' (span does not match the English value, left in English)')
+                continue
+            opens = sum(1 for t in real_tags if not t.startswith('</') and not t.startswith('<br'))
+            closes = sum(1 for t in real_tags if t.startswith('</'))
+            if en_tokens != tr_tokens or len(real_tags) != len(en_tokens) or opens != closes:
                 missing.append(k['key'] + ' (placeholder mismatch, left in English)')
                 continue
             out, i = [], 0

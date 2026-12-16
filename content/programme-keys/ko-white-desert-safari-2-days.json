@@ -2,7 +2,7 @@
  "page": "white-desert-safari-2-days",
  "reference": "en",
  "locale": "ko",
- "count": 616,
+ "count": 684,
  "keys": [
   {
    "key": "head.title[0]",
@@ -2225,7 +2225,7 @@
    "tag": "span",
    "section": "wmo-body",
    "kind": "text",
-   "en": "1 sections",
+   "en": "1 section",
    "t": "1개 섹션"
   },
   {
@@ -3313,7 +3313,7 @@
    "tag": "span",
    "section": "wmo-body",
    "kind": "text",
-   "en": "1 sections",
+   "en": "1 section",
    "t": "1개 섹션"
   },
   {
@@ -3369,7 +3369,7 @@
    "tag": "span",
    "section": "wmo-body",
    "kind": "text",
-   "en": "1 sections",
+   "en": "1 section",
    "t": "1개 섹션"
   },
   {
@@ -4899,6 +4899,550 @@
    "kind": "text",
    "en": "Decline",
    "t": "거부"
+  },
+  {
+   "key": "page.div[0].mixed",
+   "tag": "div",
+   "section": "page",
+   "kind": "mixed",
+   "en": "{span}★ 5.0 on TripAdvisor (15){/span}{span}{a}WhatsApp{/a}{/span}",
+   "t": "{span}★ TripAdvisor 5.0 (15개){/span}{span}{a}WhatsApp{/a}{/span}"
+  },
+  {
+   "key": "es.li[0].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The White Desert{/span}{span}Two guests at sunset{/span}",
+   "t": "{span}기자{/span}{span}피라미드와 낙타{/span}"
+  },
+  {
+   "key": "es.li[1].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The Black Desert{/span}{span}The black volcano{/span}",
+   "t": "{span}기자{/span}{span}대이집트박물관{/span}"
+  },
+  {
+   "key": "es.li[2].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The White Desert{/span}{span}The dune and the feather cloud{/span}",
+   "t": "{span}기자{/span}{span}대전시홀의 람세스 2세{/span}"
+  },
+  {
+   "key": "es.li[3].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}Crystal Mountain{/span}{span}The dripped stone{/span}",
+   "t": "{span}기자{/span}{span}박물관 너머의 피라미드{/span}"
+  },
+  {
+   "key": "es.li[4].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The White Desert{/span}{span}The spire and the storm{/span}",
+   "t": "{span}사카라{/span}{span}계단 피라미드{/span}"
+  },
+  {
+   "key": "es.li[5].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The Moon Cave{/span}{span}The arch from inside{/span}",
+   "t": "{span}바하리야{/span}{span}흑사막{/span}"
+  },
+  {
+   "key": "es.li[6].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The White Desert{/span}{span}The mushroom at sunset{/span}",
+   "t": "{span}바하리야{/span}{span}크리스털 마운틴{/span}"
+  },
+  {
+   "key": "es.li[7].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The camp{/span}{span}The tent at sunset{/span}",
+   "t": "{span}화이트 데저트{/span}{span}석양의 화이트 데저트{/span}"
+  },
+  {
+   "key": "es.li[8].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The camp{/span}{span}Under the Milky Way{/span}",
+   "t": "{span}화이트 데저트{/span}{span}백악 벌판{/span}"
+  },
+  {
+   "key": "es.li[9].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The camp{/span}{span}The lit tent{/span}",
+   "t": "{span}화이트 데저트{/span}{span}버섯 바위와 닭 바위{/span}"
+  },
+  {
+   "key": "when.p[0].mixed",
+   "tag": "p",
+   "section": "when",
+   "kind": "mixed",
+   "en": "{strong}1. Black Desert{/strong}",
+   "t": "{strong}1. 흑사막{/strong}"
+  },
+  {
+   "key": "when.p[1].mixed",
+   "tag": "p",
+   "section": "when",
+   "kind": "mixed",
+   "en": "{strong}2. El Heiz Village{/strong}",
+   "t": "{strong}2. 엘 헤이즈 마을{/strong}"
+  },
+  {
+   "key": "when.p[2].mixed",
+   "tag": "p",
+   "section": "when",
+   "kind": "mixed",
+   "en": "{strong}3. Crystal Mountain{/strong}",
+   "t": "{strong}3. 크리스털 마운틴{/strong}"
+  },
+  {
+   "key": "when.p[3].mixed",
+   "tag": "p",
+   "section": "when",
+   "kind": "mixed",
+   "en": "{strong}4. Agabat Valley{/strong}",
+   "t": "{strong}4. 아가바트 계곡{/strong}"
+  },
+  {
+   "key": "when.p[4].mixed",
+   "tag": "p",
+   "section": "when",
+   "kind": "mixed",
+   "en": "{strong}5. Old White Desert{/strong}",
+   "t": "{strong}5. 올드 화이트 데저트{/strong}"
+  },
+  {
+   "key": "when.p[5].mixed",
+   "tag": "p",
+   "section": "when",
+   "kind": "mixed",
+   "en": "{strong}6. New White Desert{/strong}",
+   "t": "{strong}6. 뉴 화이트 데저트{/strong}"
+  },
+  {
+   "key": "enq-actions.p[0].mixed",
+   "tag": "p",
+   "section": "enq-actions",
+   "kind": "mixed",
+   "en": "Already in Egypt? See the trip from {a}Hurghada{/a}, {a}Sharm el-Sheikh{/a}, {a}Luxor{/a}, {a}Alexandria{/a} or {a}Cairo{/a}.",
+   "t": "이미 이집트에 계십니까? {a}후르가다{/a}, {a}샤름 엘 셰이크{/a}, {a}룩소르{/a}, {a}알렉산드리아{/a}, {a}카이로{/a} 출발 상품도 살펴보십시오."
+  },
+  {
+   "key": "eyebrow.p[31].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}What is included, and what is not, in full detail →{/a}",
+   "t": "{a}무엇이 포함되고 포함되지 않는지 자세히 →{/a}"
+  },
+  {
+   "key": "eyebrow.p[32].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}What the two days actually look like, hour by hour →{/a}",
+   "t": "{a}이틀이 실제로 어떻게 흘러가는지, 시간별로 →{/a}"
+  },
+  {
+   "key": "eyebrow.div[0].mixed",
+   "tag": "div",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{b}You pay after the trip. The date is yours to choose: send us the date and we confirm availability on WhatsApp. A private trip runs on the dates you choose; shared departures run every Thursday, and another shared date can be arranged over WhatsApp. Nothing is paid in advance, and if you cancel you owe nothing: see our {a}booking and cancellation policy{/a}. The total depends on four things: how many of you there are, private or shared, the season, and whether you add a second night.{/b}",
+   "t": "{b}결제는 여행 후에 하십니다. 날짜는 고객님이 정하십니다. 원하시는 날짜를 보내 주시면 왓츠앱으로 가능 여부를 확인해 드립니다. 여행은 고객님이 고르신 날짜에 전용으로 진행합니다. 미리 내는 돈은 없고, 취소하셔도 내실 것이 없습니다. {a}예약 및 취소 규정{/a}을 보십시오.{/b}"
+  },
+  {
+   "key": "note-price.p[0].mixed",
+   "tag": "p",
+   "section": "note-price",
+   "kind": "mixed",
+   "en": "{a}Ask us on WhatsApp →{/a}",
+   "t": "{a}왓츠앱으로 문의하기 →{/a}"
+  },
+  {
+   "key": "eyebrow.p[33].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "Two days in a 4x4 and a night in a tent is not for everyone, and it is better to know that now than at the camp, which is why we wrote out {a}who the White Desert suits and who it does not{/a}.",
+   "t": "4x4 차량으로 이틀, 텐트에서 하룻밤은 누구에게나 맞는 여행이 아닙니다. 캠프에서보다 지금 아는 편이 낫기에 {a}화이트 데저트가 맞는 사람과 맞지 않는 사람{/a}을 적어 두었습니다."
+  },
+  {
+   "key": "eyebrow.p[34].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{b}It suits you{/b} if you have two clear days in Cairo and want the desert to be the thing you remember rather than a stop on a bus. It suits couples, friends, photographers and families: the camp is a good place for children, and they tend to remember it. It suits anyone who would rather sit by a fire than watch a show, and anyone content to be without a phone signal for an evening, because the signal fades quickly once you leave Bahariya.",
+   "t": "{b}이런 분께 맞습니다.{/b} 카이로에서 온전한 이틀이 있고, 사막이 버스의 정차 지점이 아니라 기억에 남는 것이기를 바라는 분입니다. 커플, 친구, 사진가, 가족에게 맞습니다. 캠프는 아이에게 좋은 곳이고 아이들은 대개 그곳을 기억합니다. 공연을 보는 것보다 불가에 앉아 있는 편을 좋아하는 분, 하룻밤쯤 전화 신호가 없어도 괜찮은 분에게도 맞습니다. 바하리야를 벗어나면 신호가 빠르게 약해지기 때문입니다."
+  },
+  {
+   "key": "eyebrow.p[35].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{b}It does not suit you{/b} if what you want at the end of the day is a hotel room. At camp you sleep in a proper tent with a mattress, a sleeping bag and a blanket, and there is a private toilet tent a short walk from the tents; there is no shower and no electricity at camp. That is a camp, not a hotel, and the difference is the whole point of going.",
+   "t": "{b}이런 분께는 맞지 않습니다.{/b} 하루의 끝에 원하시는 것이 호텔 객실이라면 그렇습니다. 캠프에서는 매트리스와 침낭, 담요가 있는 제대로 된 텐트에서 주무시고, 텐트에서 조금 걸으면 전용 화장실 텐트가 있습니다. 캠프에는 샤워도 전기도 없습니다. 이곳은 호텔이 아니라 캠프이며, 그 차이가 바로 이 여행을 가는 이유입니다."
+  },
+  {
+   "key": "eyebrow.p[36].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "If you are weighing it against a day trip, the difference is the night: sunset, the fire, the stars and the sunrise are what people remember. That comparison is set out in {a}day trip or overnight{/a}. If you are weighing the desert against Siwa instead, the honest comparison is in {a}White Desert or Siwa{/a} or {a}Fayoum{/a} (all five desert trips from Cairo are compared in {a}one page{/a}), and if you are still checking who to book with, start with {a}how to choose an operator{/a}. Travelling between December and February, read {a}what the cold does to the trip{/a} first.",
+   "t": "당일 여행과 견주신다면 차이는 밤입니다. 석양과 불, 별과 일출이 사람들이 기억하는 것입니다. 그 비교는 {a}당일 여행인지 1박인지{/a}에 정리해 두었습니다. 사막을 시와와 견주신다면 솔직한 비교는 {a}화이트 데저트인지 시와인지{/a} 또는 {a}파이움{/a}에 있습니다(카이로 출발 사막 여행 다섯 개를 {a}한 페이지{/a}에서 비교합니다). 어디에 예약할지 아직 살피고 계시다면 {a}업체를 고르는 방법{/a}부터 보십시오. 12월에서 2월 사이에 여행하신다면 {a}추위가 여행에 미치는 영향{/a}을 먼저 읽어 주십시오."
+  },
+  {
+   "key": "eyebrow.p[37].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "The full explanation of how pickup works, including arriving at the airport rather than a hotel, is on the {a}Cairo to the White Desert{/a} page and in {a}how pickup in Cairo works{/a}.",
+   "t": "호텔이 아니라 공항에 도착하는 경우를 포함해 픽업이 어떻게 진행되는지 전체 설명은 {a}카이로에서 화이트 데저트까지{/a} 페이지와 {a}카이로 픽업은 어떻게 진행되는지{/a}에 있습니다."
+  },
+  {
+   "key": "eyebrow.p[38].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "370 km to {a}Bahariya Oasis{/a} and 500 km to the White Desert itself, about four hours to the oasis and two more into the park, one stop, and a landscape that changes three times. The whole route, stage by stage, is in {a}how to get to the White Desert{/a}.",
+   "t": "{a}바하리야 오아시스{/a}까지 370km, 화이트 데저트까지 500km이며, 오아시스까지 약 네 시간, 공원 안으로 두 시간 더, 한 번 쉬어 가고 풍경이 세 번 바뀝니다. 전체 경로를 구간별로 {a}화이트 데저트 가는 방법{/a}에 정리했습니다."
+  },
+  {
+   "key": "eyebrow.p[39].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "You stop there for lunch, and the 4x4 takes over from the road vehicle. The last part is the part you came for: the dark hills of the Black Desert, the cold spring, Crystal Mountain, the cliffs of Agabat Valley, and then the ground turns white and you are in the White Desert with the light going down. The order of the stops, and what each one looks like, is in the {a}Black Desert guide{/a}.",
+   "t": "그곳에서 점심을 드시고, 도로 차량에서 4x4로 바꿔 탑니다. 마지막 구간이 바로 오신 이유입니다. 흑사막의 어두운 언덕, 냉천, 크리스털 마운틴, 아가바트 계곡의 절벽을 지나 땅이 하얗게 바뀌고 빛이 낮아지면 화이트 데저트입니다. 정차 순서와 각 지점의 모습은 {a}흑사막 안내{/a}에 있습니다."
+  },
+  {
+   "key": "eyebrow.p[40].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "What you do not need is your own tent, sleeping bag or cooking gear, because all of it is there. The detailed list, including what the camp provides and what people forget, is in {a}what to pack for White Desert camping{/a}.",
+   "t": "필요 없는 것은 텐트와 침낭, 조리 도구입니다. 모두 현지에 있습니다. 캠프가 제공하는 것과 사람들이 흔히 잊는 것을 포함한 자세한 목록은 {a}화이트 데저트 캠핑 준비물{/a}에 있습니다."
+  },
+  {
+   "key": "eyebrow.p[41].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "The 2-day trip is one price per person; the 3-day trips depend on your date and the size of your group, and the price is confirmed on WhatsApp before you book; the moving parts are explained on the {a}White Desert tour price{/a} page. You pay after the trip, and nothing is paid in advance.",
+   "t": "2일 여행은 1인당 하나의 금액이고, 3일 여행은 날짜와 인원에 따라 달라지며 가격은 예약 전에 왓츠앱으로 확정합니다. 구성은 {a}화이트 데저트 투어 가격{/a} 페이지에 설명되어 있습니다. 결제는 여행 후에 하시고 미리 내는 돈은 없습니다."
+  },
+  {
+   "key": "eyebrow.h2[12].mixed",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "The reserve, {a}the checkpoint{/a}, and what is arranged for you",
+   "t": "보호구역, {a}검문소{/a}, 그리고 저희가 준비해 드리는 것"
+  },
+  {
+   "key": "eyebrow.p[42].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "The full explanation of the park, what it protects and how the rules work in practice is in the {a}White Desert National Park guide{/a}.",
+   "t": "공원이 무엇이고 무엇을 보호하며 규칙이 실제로 어떻게 적용되는지 전체 설명은 {a}화이트 데저트 국립공원 안내{/a}에 있습니다."
+  },
+  {
+   "key": "eyebrow.p[43].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{b}The first day is movement.{/b} You are collected around 07:00 from the address you gave us, and for about four hours the trip is a car, a window and the desert road, with one stop on the way. Nothing happens, and that is part of it: the city thins out, the colour changes, and by the time you reach Bahariya around midday you have already left Cairo behind. Then the 4x4 takes over, and the afternoon becomes the Black Desert, the cold spring, the crystal mountain and the valley of Agabat, one after another, until the chalk appears and the light goes soft.",
+   "t": "{b}첫째 날은 움직임입니다.{/b} 알려 주신 주소로 07:00경 모시러 가고, 약 네 시간 동안 여행은 차와 창문과 사막 도로입니다. 가는 길에 한 번 쉽니다. 아무 일도 일어나지 않으며 그것도 이 여행의 일부입니다. 도시가 옅어지고 색이 바뀌고, 정오 무렵 바하리야에 닿을 때면 카이로는 이미 멀리 뒤에 있습니다. 그다음 4x4로 바꿔 타면 오후는 흑사막, 냉천, 크리스털 마운틴, 아가바트 계곡으로 이어지고, 백악이 나타나 빛이 부드러워집니다."
+  },
+  {
+   "key": "eyebrow.p[44].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{b}The evening is the point.{/b} Dinner is cooked on the fire at camp. After it there is tea, and then very little: no screen, no schedule, a sky with no town under it. Most people talk for an hour and then go quiet without noticing. More on what a camp night is like, and why it is the part people remember, in {a}an evening in the desert{/a}.",
+   "t": "{b}핵심은 저녁입니다.{/b} 저녁은 캠프의 불 위에서 짓습니다. 그 뒤에는 차가 있고, 그리고 거의 아무것도 없습니다. 화면도 일정도 없고, 아래에 도시가 없는 하늘만 있습니다. 대부분 한 시간쯤 이야기하다가 모르는 사이 조용해집니다. 캠프의 밤이 어떤지, 왜 기억에 남는지 더 알고 싶다면 {a}사막에서의 저녁{/a}을 보십시오."
+  },
+  {
+   "key": "eyebrow.p[45].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{b}The second day is short and bright.{/b} Sunrise comes early, the formations are low and long-shadowed, and the guide walks you through the mushrooms and the chicken before breakfast is over. Then it is back through Bahariya and onto the road, and you are at the same address in Cairo between 17:00 and 18:00.",
+   "t": "{b}둘째 날은 짧고 밝습니다.{/b} 일출이 이르고 지형은 낮아 그림자가 길며, 아침 식사가 끝나기 전에 가이드가 버섯 바위와 닭 바위 사이를 안내합니다. 그다음 바하리야를 지나 도로로 나와 17:00에서 18:00 사이에 카이로의 같은 주소로 돌아옵니다."
+  },
+  {
+   "key": "wmo-body.summary[0].mixed",
+   "tag": "summary",
+   "section": "wmo-body",
+   "kind": "mixed",
+   "en": "{span}02{/span}{span}The two days, hour by hour{/span}{span}1 section{/span}{span}+{/span}",
+   "t": "{span}02{/span}{span}이틀, 시간별로{/span}{span}1개 섹션{/span}{span}+{/span}"
+  },
+  {
+   "key": "wmo-body.summary[1].mixed",
+   "tag": "summary",
+   "section": "wmo-body",
+   "kind": "mixed",
+   "en": "{span}04{/span}{span}The night sky, and the photographs{/span}{span}3 sections{/span}{span}+{/span}",
+   "t": "{span}04{/span}{span}밤하늘과 사진{/span}{span}3개 섹션{/span}{span}+{/span}"
+  },
+  {
+   "key": "gal.summary[0].mixed",
+   "tag": "summary",
+   "section": "gal",
+   "kind": "mixed",
+   "en": "{span}05{/span}{span}Cold, wind, and the month you pick{/span}{span}4 sections{/span}{span}+{/span}",
+   "t": "{span}05{/span}{span}추위와 바람, 고르는 달{/span}{span}4개 섹션{/span}{span}+{/span}"
+  },
+  {
+   "key": "wmo-body.p[53].mixed",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "mixed",
+   "en": "May is already hot, and {a}June to September{/a} is regularly 35-38°C by day. Trips are possible on request, but the honest advice is to come in the other half of the year.",
+   "t": "5월은 이미 덥고 {a}6월에서 9월{/a}은 낮에 보통 35-38°C입니다. 요청 시 여행이 가능하지만, 솔직한 권유는 한 해의 나머지 절반에 오시라는 것입니다."
+  },
+  {
+   "key": "wmo-body.p[54].mixed",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "mixed",
+   "en": "The season runs from October to May. Summer dates are on request, and the middle of summer changes the shape of the day because the heat moves everything to the early morning and the evening. If you are choosing between months rather than fixing a date, {a}the best time to visit the White Desert{/a} sets out what each season actually feels like.",
+   "t": "시즌은 10월부터 5월까지입니다. 여름 날짜는 요청 시에 가능하고, 한여름에는 더위 때문에 하루의 모양이 달라집니다. 모든 것이 이른 아침과 저녁으로 옮겨 가기 때문입니다. 날짜를 정하는 대신 달을 고르신다면 {a}화이트 데저트를 방문하기 좋은 시기{/a}가 계절마다 실제 느낌을 정리해 두었습니다."
+  },
+  {
+   "key": "wmo-body.summary[2].mixed",
+   "tag": "summary",
+   "section": "wmo-body",
+   "kind": "mixed",
+   "en": "{span}06{/span}{span}Safety, and what is arranged for you{/span}{span}3 sections{/span}{span}+{/span}",
+   "t": "{span}06{/span}{span}안전, 그리고 준비해 드리는 것{/span}{span}3개 섹션{/span}{span}+{/span}"
+  },
+  {
+   "key": "wmo-body.summary[3].mixed",
+   "tag": "summary",
+   "section": "wmo-body",
+   "kind": "mixed",
+   "en": "{span}07{/span}{span}Money, booking and dates{/span}{span}1 section{/span}{span}+{/span}",
+   "t": "{span}07{/span}{span}비용, 예약, 날짜{/span}{span}1개 섹션{/span}{span}+{/span}"
+  },
+  {
+   "key": "wmo-body.summary[4].mixed",
+   "tag": "summary",
+   "section": "wmo-body",
+   "kind": "mixed",
+   "en": "{span}09{/span}{span}The people, and the questions people ask{/span}{span}1 section{/span}{span}+{/span}",
+   "t": "{span}09{/span}{span}사람들, 그리고 사람들이 묻는 질문{/span}{span}1개 섹션{/span}{span}+{/span}"
+  },
+  {
+   "key": "two-or-three.p[1].mixed",
+   "tag": "p",
+   "section": "two-or-three",
+   "kind": "mixed",
+   "en": "If your dates are fixed and short, the two-day trip is the one to take: it leaves Cairo at about 07:00 on day 1 and puts you back at your address around 17:00-18:00 on day 2, which fits a stay of any length. If you have a day to spare and want the oasis as well as the chalk, the three-day programmes are on {a}White Desert Explorer{/a} and {a}White Desert and Bahariya{/a}.",
+   "t": "날짜가 정해져 있고 짧다면 2일 여행이 맞습니다. 1일차 07:00경 카이로를 떠나 2일차 17:00-18:00경 같은 주소로 돌아오므로 어떤 길이의 체류에도 맞습니다. 하루가 더 있고 백악뿐 아니라 오아시스도 보고 싶다면 3일 프로그램이 {a}White Desert Explorer{/a}와 {a}화이트 데저트와 바하리야{/a}에 있습니다."
+  },
+  {
+   "key": "private-shared.p[1].mixed",
+   "tag": "p",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "Every program starts and ends at any address in Cairo you choose, with the same Bedouin team and the same 4x4. If you would rather add a full day in Bahariya Oasis on the way back, that is the {a}three-day White Desert and Bahariya programme{/a}.",
+   "t": "모든 프로그램은 카이로에서 원하시는 주소에서 시작해 같은 베두인 팀과 같은 4x4로 끝납니다. 돌아오는 길에 바하리야 오아시스에서 온전한 하루를 더하고 싶다면 그것이 {a}3일 화이트 데저트와 바하리야 프로그램{/a}입니다."
+  },
+  {
+   "key": "private-shared.li[0].mixed",
+   "tag": "li",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "{b}01 · White Desert Safari{/b} · 2 Days / One Night Camping — {span}you are here{/span}",
+   "t": "{b}01 · 화이트 데저트 사파리{/b} · 2일 / 텐트 1박 — {span}지금 이 페이지{/span}"
+  },
+  {
+   "key": "private-shared.li[1].mixed",
+   "tag": "li",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "{a}02 · White Desert Explorer{/a} · 3 days / 2 nights",
+   "t": "{a}02 · White Desert Explorer{/a} · 3일 / 2박"
+  },
+  {
+   "key": "private-shared.li[2].mixed",
+   "tag": "li",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "{a}03 · White Desert & Bahariya Adventure{/a} · 3 days / 2 nights",
+   "t": "{a}03 · 화이트 데저트 & 바하리야 어드벤처{/a} · 3일 / 2박"
+  },
+  {
+   "key": "private-shared.li[3].mixed",
+   "tag": "li",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "{a}04 · White Desert, Bahariya & Gara Cave{/a} · 3 days / 2 nights",
+   "t": "{a}04 · 화이트 데저트, 바하리야 & 가라 동굴{/a} · 3일 / 2박"
+  },
+  {
+   "key": "private-shared.li[4].mixed",
+   "tag": "li",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "{a}Both deserts in two days{/a} · the Black Desert and the White Desert on one route",
+   "t": "{a}이틀에 두 사막{/a} · 흑사막과 화이트 데저트를 한 경로로"
+  },
+  {
+   "key": "private-shared.li[5].mixed",
+   "tag": "li",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "{a}Bahariya Oasis tour{/a} · the oasis as a place, and how it fits the trip",
+   "t": "{a}바하리야 오아시스 투어{/a} · 오아시스라는 장소, 그리고 여행에서의 자리"
+  },
+  {
+   "key": "private-shared.li[6].mixed",
+   "tag": "li",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "{a}White Desert Egypt tour{/a} · the same two days, described as a tour",
+   "t": "{a}이집트 화이트 데저트 투어{/a} · 같은 이틀을 투어로 소개"
+  },
+  {
+   "key": "stars.p[3].mixed",
+   "tag": "p",
+   "section": "stars",
+   "kind": "mixed",
+   "en": "{b}Anaëlle O{/b} · TripAdvisor, November 2026",
+   "t": "{b}Anaëlle O{/b} · TripAdvisor, 2026년 11월"
+  },
+  {
+   "key": "stars.p[4].mixed",
+   "tag": "p",
+   "section": "stars",
+   "kind": "mixed",
+   "en": "{b}Flo K{/b} · TripAdvisor, November 2026",
+   "t": "{b}Flo K{/b} · TripAdvisor, 2026년 11월"
+  },
+  {
+   "key": "stars.p[5].mixed",
+   "tag": "p",
+   "section": "stars",
+   "kind": "mixed",
+   "en": "{b}Mehmetcan K{/b} · TripAdvisor, October 2026",
+   "t": "{b}Mehmetcan K{/b} · TripAdvisor, 2026년 10월"
+  },
+  {
+   "key": "stars.p[6].mixed",
+   "tag": "p",
+   "section": "stars",
+   "kind": "mixed",
+   "en": "Wondering where the money goes? Read {a}what a White Desert overnight from Cairo really costs{/a}, line by line.",
+   "t": "돈이 어디로 가는지 궁금하십니까? {a}카이로발 화이트 데저트 1박의 실제 비용{/a}을 항목별로 읽어 보십시오."
+  },
+  {
+   "key": "eyebrow.p[46].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "Message us on WhatsApp at +20 127 822 0004 and we reply with the price, open dates and everything you need. See {a}what is included and what is not{/a}, and the full {a}booking, payment and cancellation policy{/a}.",
+   "t": "왓츠앱 +20 127 822 0004로 연락 주시면 가격과 가능한 날짜, 필요한 모든 것을 회신해 드립니다. {a}포함되는 것과 포함되지 않는 것{/a}, 그리고 {a}예약·결제·취소 규정{/a} 전문을 보십시오."
+  },
+  {
+   "key": "eyebrow.p[47].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "We pick you up at any address in Cairo you choose around 7:00 on day 1 and drop you back there around 17:00-18:00 on day 2. If you want the pickup spelled out, including addresses outside the centre and the airport, read {a}how pickup in Cairo works{/a}. If you are arriving on a layover, read {a}whether the desert fits your stop{/a}.",
+   "t": "1일차 7:00경 카이로에서 원하시는 주소로 모시고, 2일차 17:00-18:00경 같은 곳에 내려 드립니다. 중심가 밖 주소와 공항을 포함한 자세한 픽업 안내는 {a}카이로 픽업은 어떻게 진행되는지{/a}를 읽어 주십시오. 환승으로 오신다면 {a}환승 일정에 사막이 맞는지{/a}를 보십시오."
+  },
+  {
+   "key": "eyebrow.p[48].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}Download the 2-day trip as a PDF{/a}",
+   "t": "{a}2일 여행 일정을 PDF로 내려받기{/a}"
+  },
+  {
+   "key": "wrap.p[8].mixed",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "mixed",
+   "en": "{a}Ask us on WhatsApp →{/a}",
+   "t": "{a}왓츠앱으로 문의하기 →{/a}"
+  },
+  {
+   "key": "wrap.div[12].mixed",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "mixed",
+   "en": "{b}Why travelers trust us:{/b} · Bedouin-run, local White Desert guides · 5.0 from 15 reviews, {a}read them{/a} · Based at Al Bawiti, Bahariya Oasis",
+   "t": "{b}여행자들이 저희를 신뢰하는 이유:{/b} · 베두인 가족 사업, 화이트 데저트 현지 가이드 · 리뷰 15개에 5.0, {a}읽어 보기{/a} · 바하리야 오아시스 알 바위티 소재"
+  },
+  {
+   "key": "footnav.div[0].mixed",
+   "tag": "div",
+   "section": "footnav",
+   "kind": "mixed",
+   "en": "{a}All guides{/a}",
+   "t": "{a}모든 안내{/a}"
+  },
+  {
+   "key": "footguides.div[0].mixed",
+   "tag": "div",
+   "section": "footguides",
+   "kind": "mixed",
+   "en": "{a}Instagram{/a}{a}Facebook{/a}{a}TripAdvisor{/a}{a}WhatsApp +20 127 822 0004{/a} {span}·{/span} {a}LINE{/a} {span}·{/span} {a}KakaoTalk{/a}",
+   "t": "{a}Instagram{/a}{a}Facebook{/a}{a}TripAdvisor{/a}{a}WhatsApp +20 127 822 0004{/a} {span}·{/span} {a}LINE{/a} {span}·{/span} {a}KakaoTalk{/a}"
+  },
+  {
+   "key": "social.div[0].mixed",
+   "tag": "div",
+   "section": "social",
+   "kind": "mixed",
+   "en": "Find us on: {a}Brownbook{/a} {span}·{/span} {a}Tradel{/a} {span}·{/span} {a}Linktree{/a} {span}·{/span} {a}Flickr{/a} {span}·{/span} {a}Reddit{/a} {span}·{/span} {a}Atlas Obscura{/a} {span}·{/span} {a}WorldTourOperators{/a} {span}·{/span} {a}Storeboard{/a} {span}·{/span} {a}LinkCentre{/a}",
+   "t": "이곳에서 찾으실 수 있습니다: {a}Brownbook{/a} {span}·{/span} {a}Tradel{/a} {span}·{/span} {a}Linktree{/a} {span}·{/span} {a}Flickr{/a} {span}·{/span} {a}Reddit{/a} {span}·{/span} {a}Atlas Obscura{/a} {span}·{/span} {a}WorldTourOperators{/a} {span}·{/span} {a}Storeboard{/a} {span}·{/span} {a}LinkCentre{/a}"
+  },
+  {
+   "key": "social.div[1].mixed",
+   "tag": "div",
+   "section": "social",
+   "kind": "mixed",
+   "en": "{a}{/a} {span}·{/span} {a}White Desert National Park{/a} {span}·{/span} {a}Black and White Desert{/a}",
+   "t": "{a}{/a} {span}·{/span} {a}화이트 데저트 국립공원{/a} {span}·{/span} {a}흑사막과 화이트 데저트{/a}"
+  },
+  {
+   "key": "foot-meta.div[0].mixed",
+   "tag": "div",
+   "section": "foot-meta",
+   "kind": "mixed",
+   "en": "{span}★ 5.0 on TripAdvisor · We answer on WhatsApp within 10 minutes, 24 hours a day.{/span}{a}Free guide (PDF){/a}",
+   "t": "{span}★ TripAdvisor 5.0 · 왓츠앱은 24시간, 10분 안에 답합니다.{/span}{a}무료 안내서 (PDF){/a}"
+  },
+  {
+   "key": "waCta.div[0].mixed",
+   "tag": "div",
+   "section": "waCta",
+   "kind": "mixed",
+   "en": "{a}All pages{/a}",
+   "t": "{a}모든 페이지{/a}"
   },
   {
    "key": "nav-right.cta[0].label",

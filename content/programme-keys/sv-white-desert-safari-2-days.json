@@ -2,7 +2,7 @@
  "page": "white-desert-safari-2-days",
  "reference": "en",
  "locale": "sv",
- "count": 616,
+ "count": 684,
  "keys": [
   {
    "key": "head.title[0]",
@@ -2225,7 +2225,7 @@
    "tag": "span",
    "section": "wmo-body",
    "kind": "text",
-   "en": "1 sections",
+   "en": "1 section",
    "t": "1 avsnitt"
   },
   {
@@ -3313,7 +3313,7 @@
    "tag": "span",
    "section": "wmo-body",
    "kind": "text",
-   "en": "1 sections",
+   "en": "1 section",
    "t": "1 avsnitt"
   },
   {
@@ -3369,7 +3369,7 @@
    "tag": "span",
    "section": "wmo-body",
    "kind": "text",
-   "en": "1 sections",
+   "en": "1 section",
    "t": "1 avsnitt"
   },
   {
@@ -4899,6 +4899,550 @@
    "kind": "text",
    "en": "Decline",
    "t": "Avböj"
+  },
+  {
+   "key": "page.div[0].mixed",
+   "tag": "div",
+   "section": "page",
+   "kind": "mixed",
+   "en": "{span}★ 5.0 on TripAdvisor (15){/span}{span}{a}WhatsApp{/a}{/span}",
+   "t": "{span}★ 5.0 på TripAdvisor (15){/span}{span}{a}WhatsApp{/a}{/span}"
+  },
+  {
+   "key": "es.li[0].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The White Desert{/span}{span}Two guests at sunset{/span}",
+   "t": "{span}Giza{/span}{span}Pyramiderna och kamelen{/span}"
+  },
+  {
+   "key": "es.li[1].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The Black Desert{/span}{span}The black volcano{/span}",
+   "t": "{span}Giza{/span}{span}Grand Egyptian Museum{/span}"
+  },
+  {
+   "key": "es.li[2].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The White Desert{/span}{span}The dune and the feather cloud{/span}",
+   "t": "{span}Giza{/span}{span}Ramses II i stora hallen{/span}"
+  },
+  {
+   "key": "es.li[3].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}Crystal Mountain{/span}{span}The dripped stone{/span}",
+   "t": "{span}Giza{/span}{span}Pyramiderna genom museet{/span}"
+  },
+  {
+   "key": "es.li[4].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The White Desert{/span}{span}The spire and the storm{/span}",
+   "t": "{span}Saqqara{/span}{span}Stegpyramiden{/span}"
+  },
+  {
+   "key": "es.li[5].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The Moon Cave{/span}{span}The arch from inside{/span}",
+   "t": "{span}Bahariya{/span}{span}Svarta öknen{/span}"
+  },
+  {
+   "key": "es.li[6].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The White Desert{/span}{span}The mushroom at sunset{/span}",
+   "t": "{span}Bahariya{/span}{span}Kristallberget{/span}"
+  },
+  {
+   "key": "es.li[7].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The camp{/span}{span}The tent at sunset{/span}",
+   "t": "{span}Vita öknen{/span}{span}Vita öknen vid solnedgången{/span}"
+  },
+  {
+   "key": "es.li[8].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The camp{/span}{span}Under the Milky Way{/span}",
+   "t": "{span}Vita öknen{/span}{span}Kritfältet{/span}"
+  },
+  {
+   "key": "es.li[9].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The camp{/span}{span}The lit tent{/span}",
+   "t": "{span}Vita öknen{/span}{span}Svampen och hönan{/span}"
+  },
+  {
+   "key": "when.p[0].mixed",
+   "tag": "p",
+   "section": "when",
+   "kind": "mixed",
+   "en": "{strong}1. Black Desert{/strong}",
+   "t": "{strong}1. Svarta öknen{/strong}"
+  },
+  {
+   "key": "when.p[1].mixed",
+   "tag": "p",
+   "section": "when",
+   "kind": "mixed",
+   "en": "{strong}2. El Heiz Village{/strong}",
+   "t": "{strong}2. Byn El Heiz{/strong}"
+  },
+  {
+   "key": "when.p[2].mixed",
+   "tag": "p",
+   "section": "when",
+   "kind": "mixed",
+   "en": "{strong}3. Crystal Mountain{/strong}",
+   "t": "{strong}3. Kristallberget{/strong}"
+  },
+  {
+   "key": "when.p[3].mixed",
+   "tag": "p",
+   "section": "when",
+   "kind": "mixed",
+   "en": "{strong}4. Agabat Valley{/strong}",
+   "t": "{strong}4. Agabatdalen{/strong}"
+  },
+  {
+   "key": "when.p[4].mixed",
+   "tag": "p",
+   "section": "when",
+   "kind": "mixed",
+   "en": "{strong}5. Old White Desert{/strong}",
+   "t": "{strong}5. Gamla Vita öknen{/strong}"
+  },
+  {
+   "key": "when.p[5].mixed",
+   "tag": "p",
+   "section": "when",
+   "kind": "mixed",
+   "en": "{strong}6. New White Desert{/strong}",
+   "t": "{strong}6. Nya Vita öknen{/strong}"
+  },
+  {
+   "key": "enq-actions.p[0].mixed",
+   "tag": "p",
+   "section": "enq-actions",
+   "kind": "mixed",
+   "en": "Already in Egypt? See the trip from {a}Hurghada{/a}, {a}Sharm el-Sheikh{/a}, {a}Luxor{/a}, {a}Alexandria{/a} or {a}Cairo{/a}.",
+   "t": "Redan i Egypten? Se resan från {a}Hurghada{/a}, {a}Sharm el-Sheikh{/a}, {a}Luxor{/a}, {a}Alexandria{/a} eller {a}Kairo{/a}."
+  },
+  {
+   "key": "eyebrow.p[31].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}What is included, and what is not, in full detail →{/a}",
+   "t": "{a}Vad som ingår och vad som inte gör det, i detalj →{/a}"
+  },
+  {
+   "key": "eyebrow.p[32].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}What the two days actually look like, hour by hour →{/a}",
+   "t": "{a}Hur de två dagarna faktiskt ser ut, timme för timme →{/a}"
+  },
+  {
+   "key": "eyebrow.div[0].mixed",
+   "tag": "div",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{b}You pay after the trip. The date is yours to choose: send us the date and we confirm availability on WhatsApp. A private trip runs on the dates you choose; shared departures run every Thursday, and another shared date can be arranged over WhatsApp. Nothing is paid in advance, and if you cancel you owe nothing: see our {a}booking and cancellation policy{/a}. The total depends on four things: how many of you there are, private or shared, the season, and whether you add a second night.{/b}",
+   "t": "{b}Du betalar efter resan. Datumet väljer du: skicka datumet till oss så bekräftar vi tillgängligheten på WhatsApp. Resan går privat på de datum du väljer. Inget betalas i förskott, och om du avbokar är du skyldig ingenting: se vår {a}boknings- och avbokningspolicy{/a}.{/b}"
+  },
+  {
+   "key": "note-price.p[0].mixed",
+   "tag": "p",
+   "section": "note-price",
+   "kind": "mixed",
+   "en": "{a}Ask us on WhatsApp →{/a}",
+   "t": "{a}Fråga oss på WhatsApp →{/a}"
+  },
+  {
+   "key": "eyebrow.p[33].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "Two days in a 4x4 and a night in a tent is not for everyone, and it is better to know that now than at the camp, which is why we wrote out {a}who the White Desert suits and who it does not{/a}.",
+   "t": "Två dagar i en 4x4 och en natt i tält passar inte alla, och det är bättre att veta det nu än i lägret, därför har vi skrivit ut {a}vem Vita öknen passar och vem den inte passar{/a}."
+  },
+  {
+   "key": "eyebrow.p[34].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{b}It suits you{/b} if you have two clear days in Cairo and want the desert to be the thing you remember rather than a stop on a bus. It suits couples, friends, photographers and families: the camp is a good place for children, and they tend to remember it. It suits anyone who would rather sit by a fire than watch a show, and anyone content to be without a phone signal for an evening, because the signal fades quickly once you leave Bahariya.",
+   "t": "{b}Den passar dig{/b} om du har två hela dagar i Kairo och vill att öknen ska vara det du minns, inte ett stopp på en buss. Den passar par, vänner, fotografer och familjer: lägret är en bra plats för barn och de brukar minnas det. Den passar alla som hellre sitter vid en eld än ser en show, och alla som gärna är utan mobilsignal en kväll, för signalen försvinner snabbt när ni lämnat Bahariya."
+  },
+  {
+   "key": "eyebrow.p[35].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{b}It does not suit you{/b} if what you want at the end of the day is a hotel room. At camp you sleep in a proper tent with a mattress, a sleeping bag and a blanket, and there is a private toilet tent a short walk from the tents; there is no shower and no electricity at camp. That is a camp, not a hotel, and the difference is the whole point of going.",
+   "t": "{b}Den passar dig inte{/b} om det du vill ha i slutet av dagen är ett hotellrum. I lägret sover du i ett riktigt tält med madrass, sovsäck och filt, och det finns ett eget toalettält en kort promenad från tälten; det finns ingen dusch och ingen el i lägret. Det är ett läger, inte ett hotell, och skillnaden är hela poängen med att åka."
+  },
+  {
+   "key": "eyebrow.p[36].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "If you are weighing it against a day trip, the difference is the night: sunset, the fire, the stars and the sunrise are what people remember. That comparison is set out in {a}day trip or overnight{/a}. If you are weighing the desert against Siwa instead, the honest comparison is in {a}White Desert or Siwa{/a} or {a}Fayoum{/a} (all five desert trips from Cairo are compared in {a}one page{/a}), and if you are still checking who to book with, start with {a}how to choose an operator{/a}. Travelling between December and February, read {a}what the cold does to the trip{/a} first.",
+   "t": "Om du väger det mot en dagstur är skillnaden natten: solnedgången, elden, stjärnorna och soluppgången är det folk minns. Jämförelsen finns i {a}dagstur eller övernattning{/a}. Om du i stället väger öknen mot Siwa finns den ärliga jämförelsen i {a}Vita öknen eller Siwa{/a} eller {a}Fayoum{/a} (alla fem ökenresorna från Kairo jämförs på {a}en sida{/a}), och om du fortfarande undrar vem du ska boka hos börjar du med {a}hur du väljer arrangör{/a}. Reser du mellan december och februari, läs {a}vad kylan gör med resan{/a} först."
+  },
+  {
+   "key": "eyebrow.p[37].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "The full explanation of how pickup works, including arriving at the airport rather than a hotel, is on the {a}Cairo to the White Desert{/a} page and in {a}how pickup in Cairo works{/a}.",
+   "t": "Den fullständiga förklaringen av hur upphämtningen fungerar, inklusive att komma till flygplatsen i stället för ett hotell, finns på sidan {a}Kairo till Vita öknen{/a} och i {a}hur upphämtningen i Kairo fungerar{/a}."
+  },
+  {
+   "key": "eyebrow.p[38].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "370 km to {a}Bahariya Oasis{/a} and 500 km to the White Desert itself, about four hours to the oasis and two more into the park, one stop, and a landscape that changes three times. The whole route, stage by stage, is in {a}how to get to the White Desert{/a}.",
+   "t": "370 km till {a}Bahariyaoasen{/a} och 500 km till själva Vita öknen, ungefär fyra timmar till oasen och två till in i parken, ett stopp, och ett landskap som ändras tre gånger. Hela rutten, etapp för etapp, finns i {a}hur du tar dig till Vita öknen{/a}."
+  },
+  {
+   "key": "eyebrow.p[39].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "You stop there for lunch, and the 4x4 takes over from the road vehicle. The last part is the part you came for: the dark hills of the Black Desert, the cold spring, Crystal Mountain, the cliffs of Agabat Valley, and then the ground turns white and you are in the White Desert with the light going down. The order of the stops, and what each one looks like, is in the {a}Black Desert guide{/a}.",
+   "t": "Där stannar ni för lunch, och sedan tar 4x4:an över efter vägfordonet. Den sista delen är den du kom för: Svarta öknens mörka kullar, den kalla källan, Kristallberget, klipporna i Agabatdalen, och sedan vitnar marken och ni är i Vita öknen medan ljuset sjunker. Ordningen på stoppen, och hur varje ställe ser ut, finns i {a}guiden till Svarta öknen{/a}."
+  },
+  {
+   "key": "eyebrow.p[40].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "What you do not need is your own tent, sleeping bag or cooking gear, because all of it is there. The detailed list, including what the camp provides and what people forget, is in {a}what to pack for White Desert camping{/a}.",
+   "t": "Det du inte behöver är eget tält, sovsäck eller kök, för allt finns där. Den detaljerade listan, inklusive vad lägret har och vad folk glömmer, finns i {a}vad du packar för camping i Vita öknen{/a}."
+  },
+  {
+   "key": "eyebrow.p[41].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "The 2-day trip is one price per person; the 3-day trips depend on your date and the size of your group, and the price is confirmed on WhatsApp before you book; the moving parts are explained on the {a}White Desert tour price{/a} page. You pay after the trip, and nothing is paid in advance.",
+   "t": "Tvådagarsresan har ett pris per person; tre dagar beror på ditt datum och gruppens storlek, och priset bekräftas på WhatsApp före bokning; delarna förklaras på sidan {a}pris för tur i Vita öknen{/a}. Du betalar efter resan, och inget betalas i förskott."
+  },
+  {
+   "key": "eyebrow.h2[12].mixed",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "The reserve, {a}the checkpoint{/a}, and what is arranged for you",
+   "t": "Reservatet, {a}kontrollpunkten{/a} och vad som ordnas åt dig"
+  },
+  {
+   "key": "eyebrow.p[42].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "The full explanation of the park, what it protects and how the rules work in practice is in the {a}White Desert National Park guide{/a}.",
+   "t": "Den fullständiga förklaringen av parken, vad den skyddar och hur reglerna fungerar i praktiken finns i {a}guiden till White Desert nationalpark{/a}."
+  },
+  {
+   "key": "eyebrow.p[43].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{b}The first day is movement.{/b} You are collected around 07:00 from the address you gave us, and for about four hours the trip is a car, a window and the desert road, with one stop on the way. Nothing happens, and that is part of it: the city thins out, the colour changes, and by the time you reach Bahariya around midday you have already left Cairo behind. Then the 4x4 takes over, and the afternoon becomes the Black Desert, the cold spring, the crystal mountain and the valley of Agabat, one after another, until the chalk appears and the light goes soft.",
+   "t": "{b}Första dagen är rörelse.{/b} Du hämtas omkring 07:00 på adressen du gav oss, och i ungefär fyra timmar är resan en bil, ett fönster och ökenvägen, med ett stopp på vägen. Inget händer, och det är en del av det: staden tunnas ut, färgen ändras, och när ni når Bahariya vid middagstid har ni redan lämnat Kairo bakom er. Sedan tar 4x4:an över och eftermiddagen blir Svarta öknen, den kalla källan, kristallberget och Agabatdalen, det ena efter det andra, tills kritan dyker upp och ljuset mjuknar."
+  },
+  {
+   "key": "eyebrow.p[44].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{b}The evening is the point.{/b} Dinner is cooked on the fire at camp. After it there is tea, and then very little: no screen, no schedule, a sky with no town under it. Most people talk for an hour and then go quiet without noticing. More on what a camp night is like, and why it is the part people remember, in {a}an evening in the desert{/a}.",
+   "t": "{b}Kvällen är poängen.{/b} Middagen lagas över elden i lägret. Efter den blir det te och sedan väldigt lite: ingen skärm, inget schema, en himmel utan stad under. De flesta pratar en timme och blir sedan tysta utan att märka det. Mer om hur en natt i lägret är, och varför det är delen folk minns, finns i {a}en kväll i öknen{/a}."
+  },
+  {
+   "key": "eyebrow.p[45].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{b}The second day is short and bright.{/b} Sunrise comes early, the formations are low and long-shadowed, and the guide walks you through the mushrooms and the chicken before breakfast is over. Then it is back through Bahariya and onto the road, and you are at the same address in Cairo between 17:00 and 18:00.",
+   "t": "{b}Andra dagen är kort och ljus.{/b} Soluppgången kommer tidigt, formationerna är låga med långa skuggor, och guiden går med er genom svamparna och hönan innan frukosten är över. Sedan bär det av tillbaka genom Bahariya och ut på vägen, och ni är på samma adress i Kairo mellan 17:00 och 18:00."
+  },
+  {
+   "key": "wmo-body.summary[0].mixed",
+   "tag": "summary",
+   "section": "wmo-body",
+   "kind": "mixed",
+   "en": "{span}02{/span}{span}The two days, hour by hour{/span}{span}1 section{/span}{span}+{/span}",
+   "t": "{span}02{/span}{span}De två dagarna, timme för timme{/span}{span}1 avsnitt{/span}{span}+{/span}"
+  },
+  {
+   "key": "wmo-body.summary[1].mixed",
+   "tag": "summary",
+   "section": "wmo-body",
+   "kind": "mixed",
+   "en": "{span}04{/span}{span}The night sky, and the photographs{/span}{span}3 sections{/span}{span}+{/span}",
+   "t": "{span}04{/span}{span}Natthimlen och fotograferna{/span}{span}3 avsnitt{/span}{span}+{/span}"
+  },
+  {
+   "key": "gal.summary[0].mixed",
+   "tag": "summary",
+   "section": "gal",
+   "kind": "mixed",
+   "en": "{span}05{/span}{span}Cold, wind, and the month you pick{/span}{span}4 sections{/span}{span}+{/span}",
+   "t": "{span}05{/span}{span}Kyla, vind och månaden du väljer{/span}{span}4 avsnitt{/span}{span}+{/span}"
+  },
+  {
+   "key": "wmo-body.p[53].mixed",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "mixed",
+   "en": "May is already hot, and {a}June to September{/a} is regularly 35-38°C by day. Trips are possible on request, but the honest advice is to come in the other half of the year.",
+   "t": "Maj är redan varm, och {a}juni till september{/a} ligger oftast på 35-38°C på dagen. Resor är möjliga på förfrågan, men det ärliga rådet är att komma under årets andra hälft."
+  },
+  {
+   "key": "wmo-body.p[54].mixed",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "mixed",
+   "en": "The season runs from October to May. Summer dates are on request, and the middle of summer changes the shape of the day because the heat moves everything to the early morning and the evening. If you are choosing between months rather than fixing a date, {a}the best time to visit the White Desert{/a} sets out what each season actually feels like.",
+   "t": "Säsongen går från oktober till maj. Sommardatum är på förfrågan, och midsommaren ändrar dagens form eftersom värmen flyttar allt till tidig morgon och kväll. Om du väljer mellan månader i stället för att låsa ett datum, beskriver {a}bästa tiden att besöka Vita öknen{/a} hur varje säsong faktiskt känns."
+  },
+  {
+   "key": "wmo-body.summary[2].mixed",
+   "tag": "summary",
+   "section": "wmo-body",
+   "kind": "mixed",
+   "en": "{span}06{/span}{span}Safety, and what is arranged for you{/span}{span}3 sections{/span}{span}+{/span}",
+   "t": "{span}06{/span}{span}Säkerhet och vad som ordnas åt dig{/span}{span}3 avsnitt{/span}{span}+{/span}"
+  },
+  {
+   "key": "wmo-body.summary[3].mixed",
+   "tag": "summary",
+   "section": "wmo-body",
+   "kind": "mixed",
+   "en": "{span}07{/span}{span}Money, booking and dates{/span}{span}1 section{/span}{span}+{/span}",
+   "t": "{span}07{/span}{span}Pengar, bokning och datum{/span}{span}1 avsnitt{/span}{span}+{/span}"
+  },
+  {
+   "key": "wmo-body.summary[4].mixed",
+   "tag": "summary",
+   "section": "wmo-body",
+   "kind": "mixed",
+   "en": "{span}09{/span}{span}The people, and the questions people ask{/span}{span}1 section{/span}{span}+{/span}",
+   "t": "{span}09{/span}{span}Människorna och frågorna folk ställer{/span}{span}1 avsnitt{/span}{span}+{/span}"
+  },
+  {
+   "key": "two-or-three.p[1].mixed",
+   "tag": "p",
+   "section": "two-or-three",
+   "kind": "mixed",
+   "en": "If your dates are fixed and short, the two-day trip is the one to take: it leaves Cairo at about 07:00 on day 1 and puts you back at your address around 17:00-18:00 on day 2, which fits a stay of any length. If you have a day to spare and want the oasis as well as the chalk, the three-day programmes are on {a}White Desert Explorer{/a} and {a}White Desert and Bahariya{/a}.",
+   "t": "Om dina datum är fasta och korta är tvådagarsresan den du ska ta: den lämnar Kairo omkring 07:00 dag 1 och sätter dig tillbaka på din adress omkring 17:00-18:00 dag 2, vilket passar en vistelse av vilken längd som helst. Har du en dag över och vill ha oasen också, inte bara kritan, finns tre dagar på {a}White Desert Explorer{/a} och {a}Vita öknen och Bahariya{/a}."
+  },
+  {
+   "key": "private-shared.p[1].mixed",
+   "tag": "p",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "Every program starts and ends at any address in Cairo you choose, with the same Bedouin team and the same 4x4. If you would rather add a full day in Bahariya Oasis on the way back, that is the {a}three-day White Desert and Bahariya programme{/a}.",
+   "t": "Varje program börjar och slutar på vilken adress du vill i Kairo, med samma beduinteam och samma 4x4. Om du hellre lägger till en hel dag i Bahariyaoasen på vägen tillbaka är det {a}tre dagar i Vita öknen och Bahariya{/a}."
+  },
+  {
+   "key": "private-shared.li[0].mixed",
+   "tag": "li",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "{b}01 · White Desert Safari{/b} · 2 Days / One Night Camping — {span}you are here{/span}",
+   "t": "{b}01 · Safari i Vita öknen{/b} · 2 dagar / en natt i tält — {span}du är här{/span}"
+  },
+  {
+   "key": "private-shared.li[1].mixed",
+   "tag": "li",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "{a}02 · White Desert Explorer{/a} · 3 days / 2 nights",
+   "t": "{a}02 · White Desert Explorer{/a} · 3 dagar / 2 nätter"
+  },
+  {
+   "key": "private-shared.li[2].mixed",
+   "tag": "li",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "{a}03 · White Desert & Bahariya Adventure{/a} · 3 days / 2 nights",
+   "t": "{a}03 · Vita öknen & Bahariya-äventyret{/a} · 3 dagar / 2 nätter"
+  },
+  {
+   "key": "private-shared.li[3].mixed",
+   "tag": "li",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "{a}04 · White Desert, Bahariya & Gara Cave{/a} · 3 days / 2 nights",
+   "t": "{a}04 · Vita öknen, Bahariya & Garagrottan{/a} · 3 dagar / 2 nätter"
+  },
+  {
+   "key": "private-shared.li[4].mixed",
+   "tag": "li",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "{a}Both deserts in two days{/a} · the Black Desert and the White Desert on one route",
+   "t": "{a}Båda öknarna på två dagar{/a} · Svarta och Vita öknen på en rutt"
+  },
+  {
+   "key": "private-shared.li[5].mixed",
+   "tag": "li",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "{a}Bahariya Oasis tour{/a} · the oasis as a place, and how it fits the trip",
+   "t": "{a}Tur till Bahariyaoasen{/a} · oasen som plats, och hur den passar in"
+  },
+  {
+   "key": "private-shared.li[6].mixed",
+   "tag": "li",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "{a}White Desert Egypt tour{/a} · the same two days, described as a tour",
+   "t": "{a}Tur i Vita öknen, Egypten{/a} · samma två dagar, beskrivna som en tur"
+  },
+  {
+   "key": "stars.p[3].mixed",
+   "tag": "p",
+   "section": "stars",
+   "kind": "mixed",
+   "en": "{b}Anaëlle O{/b} · TripAdvisor, November 2026",
+   "t": "{b}Anaëlle O{/b} · TripAdvisor, november 2026"
+  },
+  {
+   "key": "stars.p[4].mixed",
+   "tag": "p",
+   "section": "stars",
+   "kind": "mixed",
+   "en": "{b}Flo K{/b} · TripAdvisor, November 2026",
+   "t": "{b}Flo K{/b} · TripAdvisor, november 2026"
+  },
+  {
+   "key": "stars.p[5].mixed",
+   "tag": "p",
+   "section": "stars",
+   "kind": "mixed",
+   "en": "{b}Mehmetcan K{/b} · TripAdvisor, October 2026",
+   "t": "{b}Mehmetcan K{/b} · TripAdvisor, oktober 2026"
+  },
+  {
+   "key": "stars.p[6].mixed",
+   "tag": "p",
+   "section": "stars",
+   "kind": "mixed",
+   "en": "Wondering where the money goes? Read {a}what a White Desert overnight from Cairo really costs{/a}, line by line.",
+   "t": "Undrar du vart pengarna går? Läs {a}vad en natt i Vita öknen från Kairo verkligen kostar{/a}, post för post."
+  },
+  {
+   "key": "eyebrow.p[46].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "Message us on WhatsApp at +20 127 822 0004 and we reply with the price, open dates and everything you need. See {a}what is included and what is not{/a}, and the full {a}booking, payment and cancellation policy{/a}.",
+   "t": "Skriv till oss på WhatsApp på +20 127 822 0004 så svarar vi med priset, lediga datum och allt du behöver. Se {a}vad som ingår och vad som inte gör det{/a}, och hela {a}boknings-, betalnings- och avbokningspolicyn{/a}."
+  },
+  {
+   "key": "eyebrow.p[47].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "We pick you up at any address in Cairo you choose around 7:00 on day 1 and drop you back there around 17:00-18:00 on day 2. If you want the pickup spelled out, including addresses outside the centre and the airport, read {a}how pickup in Cairo works{/a}. If you are arriving on a layover, read {a}whether the desert fits your stop{/a}.",
+   "t": "Vi hämtar dig på vilken adress du vill i Kairo omkring 7:00 dag 1 och sätter av dig där igen omkring 17:00-18:00 dag 2. Vill du ha upphämtningen utförlig, inklusive adresser utanför centrum och flygplatsen, läs {a}hur upphämtningen i Kairo fungerar{/a}. Är du på genomresa, läs {a}om öknen passar ditt uppehåll{/a}."
+  },
+  {
+   "key": "eyebrow.p[48].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}Download the 2-day trip as a PDF{/a}",
+   "t": "{a}Ladda ner tvådagarsresan som PDF{/a}"
+  },
+  {
+   "key": "wrap.p[8].mixed",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "mixed",
+   "en": "{a}Ask us on WhatsApp →{/a}",
+   "t": "{a}Fråga oss på WhatsApp →{/a}"
+  },
+  {
+   "key": "wrap.div[12].mixed",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "mixed",
+   "en": "{b}Why travelers trust us:{/b} · Bedouin-run, local White Desert guides · 5.0 from 15 reviews, {a}read them{/a} · Based at Al Bawiti, Bahariya Oasis",
+   "t": "{b}Därför litar resenärer på oss:{/b} · Beduindrivet, lokala guider i Vita öknen · 5.0 av 15 omdömen, {a}läs dem{/a} · Baserade i Al Bawiti, Bahariyaoasen"
+  },
+  {
+   "key": "footnav.div[0].mixed",
+   "tag": "div",
+   "section": "footnav",
+   "kind": "mixed",
+   "en": "{a}All guides{/a}",
+   "t": "{a}Alla guider{/a}"
+  },
+  {
+   "key": "footguides.div[0].mixed",
+   "tag": "div",
+   "section": "footguides",
+   "kind": "mixed",
+   "en": "{a}Instagram{/a}{a}Facebook{/a}{a}TripAdvisor{/a}{a}WhatsApp +20 127 822 0004{/a} {span}·{/span} {a}LINE{/a} {span}·{/span} {a}KakaoTalk{/a}",
+   "t": "{a}Instagram{/a}{a}Facebook{/a}{a}TripAdvisor{/a}{a}WhatsApp +20 127 822 0004{/a} {span}·{/span} {a}LINE{/a} {span}·{/span} {a}KakaoTalk{/a}"
+  },
+  {
+   "key": "social.div[0].mixed",
+   "tag": "div",
+   "section": "social",
+   "kind": "mixed",
+   "en": "Find us on: {a}Brownbook{/a} {span}·{/span} {a}Tradel{/a} {span}·{/span} {a}Linktree{/a} {span}·{/span} {a}Flickr{/a} {span}·{/span} {a}Reddit{/a} {span}·{/span} {a}Atlas Obscura{/a} {span}·{/span} {a}WorldTourOperators{/a} {span}·{/span} {a}Storeboard{/a} {span}·{/span} {a}LinkCentre{/a}",
+   "t": "Hitta oss på: {a}Brownbook{/a} {span}·{/span} {a}Tradel{/a} {span}·{/span} {a}Linktree{/a} {span}·{/span} {a}Flickr{/a} {span}·{/span} {a}Reddit{/a} {span}·{/span} {a}Atlas Obscura{/a} {span}·{/span} {a}WorldTourOperators{/a} {span}·{/span} {a}Storeboard{/a} {span}·{/span} {a}LinkCentre{/a}"
+  },
+  {
+   "key": "social.div[1].mixed",
+   "tag": "div",
+   "section": "social",
+   "kind": "mixed",
+   "en": "{a}{/a} {span}·{/span} {a}White Desert National Park{/a} {span}·{/span} {a}Black and White Desert{/a}",
+   "t": "{a}{/a} {span}·{/span} {a}White Desert nationalpark{/a} {span}·{/span} {a}Svarta och Vita öknen{/a}"
+  },
+  {
+   "key": "foot-meta.div[0].mixed",
+   "tag": "div",
+   "section": "foot-meta",
+   "kind": "mixed",
+   "en": "{span}★ 5.0 on TripAdvisor · We answer on WhatsApp within 10 minutes, 24 hours a day.{/span}{a}Free guide (PDF){/a}",
+   "t": "{span}★ 5.0 på TripAdvisor · Vi svarar på WhatsApp inom 10 minuter, dygnet runt.{/span}{a}Gratis guide (PDF){/a}"
+  },
+  {
+   "key": "waCta.div[0].mixed",
+   "tag": "div",
+   "section": "waCta",
+   "kind": "mixed",
+   "en": "{a}All pages{/a}",
+   "t": "{a}Alla sidor{/a}"
   },
   {
    "key": "nav-right.cta[0].label",

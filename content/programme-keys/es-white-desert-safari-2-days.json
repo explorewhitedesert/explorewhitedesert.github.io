@@ -2,7 +2,7 @@
  "page": "white-desert-safari-2-days",
  "reference": "en",
  "locale": "es",
- "count": 616,
+ "count": 684,
  "keys": [
   {
    "key": "head.title[0]",
@@ -2225,7 +2225,7 @@
    "tag": "span",
    "section": "wmo-body",
    "kind": "text",
-   "en": "1 sections",
+   "en": "1 section",
    "t": "1 sección"
   },
   {
@@ -3313,7 +3313,7 @@
    "tag": "span",
    "section": "wmo-body",
    "kind": "text",
-   "en": "1 sections",
+   "en": "1 section",
    "t": "1 sección"
   },
   {
@@ -3369,7 +3369,7 @@
    "tag": "span",
    "section": "wmo-body",
    "kind": "text",
-   "en": "1 sections",
+   "en": "1 section",
    "t": "1 sección"
   },
   {
@@ -4899,6 +4899,550 @@
    "kind": "text",
    "en": "Decline",
    "t": "Rechazar"
+  },
+  {
+   "key": "page.div[0].mixed",
+   "tag": "div",
+   "section": "page",
+   "kind": "mixed",
+   "en": "{span}★ 5.0 on TripAdvisor (15){/span}{span}{a}WhatsApp{/a}{/span}",
+   "t": "{span}★ 5,0 en TripAdvisor (15){/span}{span}{a}WhatsApp{/a}{/span}"
+  },
+  {
+   "key": "es.li[0].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The White Desert{/span}{span}Two guests at sunset{/span}",
+   "t": "{span}Guiza{/span}{span}Las pirámides y el camello{/span}"
+  },
+  {
+   "key": "es.li[1].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The Black Desert{/span}{span}The black volcano{/span}",
+   "t": "{span}Guiza{/span}{span}El Gran Museo Egipcio{/span}"
+  },
+  {
+   "key": "es.li[2].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The White Desert{/span}{span}The dune and the feather cloud{/span}",
+   "t": "{span}Guiza{/span}{span}Ramsés II en la gran sala{/span}"
+  },
+  {
+   "key": "es.li[3].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}Crystal Mountain{/span}{span}The dripped stone{/span}",
+   "t": "{span}Guiza{/span}{span}Las pirámides a través del museo{/span}"
+  },
+  {
+   "key": "es.li[4].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The White Desert{/span}{span}The spire and the storm{/span}",
+   "t": "{span}Saqqara{/span}{span}La pirámide escalonada{/span}"
+  },
+  {
+   "key": "es.li[5].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The Moon Cave{/span}{span}The arch from inside{/span}",
+   "t": "{span}Bahariya{/span}{span}El Desierto Negro{/span}"
+  },
+  {
+   "key": "es.li[6].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The White Desert{/span}{span}The mushroom at sunset{/span}",
+   "t": "{span}Bahariya{/span}{span}La Montaña de Cristal{/span}"
+  },
+  {
+   "key": "es.li[7].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The camp{/span}{span}The tent at sunset{/span}",
+   "t": "{span}El Desierto Blanco{/span}{span}El Desierto Blanco al atardecer{/span}"
+  },
+  {
+   "key": "es.li[8].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The camp{/span}{span}Under the Milky Way{/span}",
+   "t": "{span}El Desierto Blanco{/span}{span}El campo de yeso{/span}"
+  },
+  {
+   "key": "es.li[9].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The camp{/span}{span}The lit tent{/span}",
+   "t": "{span}El Desierto Blanco{/span}{span}El Hongo y la Gallina{/span}"
+  },
+  {
+   "key": "when.p[0].mixed",
+   "tag": "p",
+   "section": "when",
+   "kind": "mixed",
+   "en": "{strong}1. Black Desert{/strong}",
+   "t": "{strong}1. Desierto Negro{/strong}"
+  },
+  {
+   "key": "when.p[1].mixed",
+   "tag": "p",
+   "section": "when",
+   "kind": "mixed",
+   "en": "{strong}2. El Heiz Village{/strong}",
+   "t": "{strong}2. El Heiz{/strong}"
+  },
+  {
+   "key": "when.p[2].mixed",
+   "tag": "p",
+   "section": "when",
+   "kind": "mixed",
+   "en": "{strong}3. Crystal Mountain{/strong}",
+   "t": "{strong}3. Montaña de Cristal{/strong}"
+  },
+  {
+   "key": "when.p[3].mixed",
+   "tag": "p",
+   "section": "when",
+   "kind": "mixed",
+   "en": "{strong}4. Agabat Valley{/strong}",
+   "t": "{strong}4. Valle de Agabat{/strong}"
+  },
+  {
+   "key": "when.p[4].mixed",
+   "tag": "p",
+   "section": "when",
+   "kind": "mixed",
+   "en": "{strong}5. Old White Desert{/strong}",
+   "t": "{strong}5. Desierto Blanco Antiguo{/strong}"
+  },
+  {
+   "key": "when.p[5].mixed",
+   "tag": "p",
+   "section": "when",
+   "kind": "mixed",
+   "en": "{strong}6. New White Desert{/strong}",
+   "t": "{strong}6. Desierto Blanco Nuevo{/strong}"
+  },
+  {
+   "key": "enq-actions.p[0].mixed",
+   "tag": "p",
+   "section": "enq-actions",
+   "kind": "mixed",
+   "en": "Already in Egypt? See the trip from {a}Hurghada{/a}, {a}Sharm el-Sheikh{/a}, {a}Luxor{/a}, {a}Alexandria{/a} or {a}Cairo{/a}.",
+   "t": "¿Ya estás en Egipto? Mira el viaje desde {a}Hurgada{/a}, {a}Sharm el-Sheij{/a}, {a}Luxor{/a}, {a}Alejandría{/a} o {a}El Cairo{/a}."
+  },
+  {
+   "key": "eyebrow.p[31].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}What is included, and what is not, in full detail →{/a}",
+   "t": "{a}Qué incluye y qué no, con todo detalle →{/a}"
+  },
+  {
+   "key": "eyebrow.p[32].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}What the two days actually look like, hour by hour →{/a}",
+   "t": "{a}Cómo son los dos días, hora a hora →{/a}"
+  },
+  {
+   "key": "eyebrow.div[0].mixed",
+   "tag": "div",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{b}You pay after the trip. The date is yours to choose: send us the date and we confirm availability on WhatsApp. A private trip runs on the dates you choose; shared departures run every Thursday, and another shared date can be arranged over WhatsApp. Nothing is paid in advance, and if you cancel you owe nothing: see our {a}booking and cancellation policy{/a}. The total depends on four things: how many of you there are, private or shared, the season, and whether you add a second night.{/b}",
+   "t": "{b}Pagas después del viaje. La fecha la eliges tú: envíanos el día y te confirmamos la disponibilidad por WhatsApp. El viaje se hace de forma privada en las fechas que elijas. No se paga nada por adelantado, y si cancelas no debes nada: consulta nuestra {a}política de reserva y cancelación{/a}.{/b}"
+  },
+  {
+   "key": "note-price.p[0].mixed",
+   "tag": "p",
+   "section": "note-price",
+   "kind": "mixed",
+   "en": "{a}Ask us on WhatsApp →{/a}",
+   "t": "{a}Pregúntanos por WhatsApp →{/a}"
+  },
+  {
+   "key": "eyebrow.p[33].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "Two days in a 4x4 and a night in a tent is not for everyone, and it is better to know that now than at the camp, which is why we wrote out {a}who the White Desert suits and who it does not{/a}.",
+   "t": "Dos días en un 4x4 y una noche en una tienda no son para todo el mundo, y es mejor saberlo ahora que en el campamento, por eso hemos escrito {a}a quién le va bien el Desierto Blanco y a quién no{/a}."
+  },
+  {
+   "key": "eyebrow.p[34].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{b}It suits you{/b} if you have two clear days in Cairo and want the desert to be the thing you remember rather than a stop on a bus. It suits couples, friends, photographers and families: the camp is a good place for children, and they tend to remember it. It suits anyone who would rather sit by a fire than watch a show, and anyone content to be without a phone signal for an evening, because the signal fades quickly once you leave Bahariya.",
+   "t": "{b}Te va bien{/b} si tienes dos días libres en El Cairo y quieres que el desierto sea lo que recuerdes y no una parada de autobús. Les va bien a parejas, amigos, fotógrafos y familias: el campamento es un buen sitio para niños, y suelen acordarse. Le va bien a quien prefiere sentarse junto al fuego antes que ver un espectáculo, y a quien no le importa pasar una noche sin cobertura, porque la señal se pierde rápido en cuanto sales de Bahariya."
+  },
+  {
+   "key": "eyebrow.p[35].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{b}It does not suit you{/b} if what you want at the end of the day is a hotel room. At camp you sleep in a proper tent with a mattress, a sleeping bag and a blanket, and there is a private toilet tent a short walk from the tents; there is no shower and no electricity at camp. That is a camp, not a hotel, and the difference is the whole point of going.",
+   "t": "{b}No te va bien{/b} si lo que quieres al final del día es una habitación de hotel. En el campamento duermes en una tienda de verdad con colchón, saco de dormir y manta, y hay una tienda de aseo privada a un paseo corto de las tiendas; en el campamento no hay ducha ni electricidad. Eso es un campamento, no un hotel, y la diferencia es justo la razón de ir."
+  },
+  {
+   "key": "eyebrow.p[36].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "If you are weighing it against a day trip, the difference is the night: sunset, the fire, the stars and the sunrise are what people remember. That comparison is set out in {a}day trip or overnight{/a}. If you are weighing the desert against Siwa instead, the honest comparison is in {a}White Desert or Siwa{/a} or {a}Fayoum{/a} (all five desert trips from Cairo are compared in {a}one page{/a}), and if you are still checking who to book with, start with {a}how to choose an operator{/a}. Travelling between December and February, read {a}what the cold does to the trip{/a} first.",
+   "t": "Si lo estás comparando con una excursión de un día, la diferencia es la noche: el atardecer, el fuego, las estrellas y el amanecer son lo que la gente recuerda. Esa comparación está en {a}excursión de un día o con noche{/a}. Si lo que comparas es el desierto con Siwa, la comparación honesta está en {a}Desierto Blanco o Siwa{/a} o {a}Fayoum{/a} (los cinco viajes al desierto desde El Cairo se comparan en {a}una página{/a}), y si todavía estás mirando con quién reservar, empieza por {a}cómo elegir un operador{/a}. Si viajas entre diciembre y febrero, lee primero {a}qué le hace el frío al viaje{/a}."
+  },
+  {
+   "key": "eyebrow.p[37].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "The full explanation of how pickup works, including arriving at the airport rather than a hotel, is on the {a}Cairo to the White Desert{/a} page and in {a}how pickup in Cairo works{/a}.",
+   "t": "La explicación completa de cómo funciona la recogida, incluido llegar al aeropuerto en lugar de a un hotel, está en la página {a}De El Cairo al Desierto Blanco{/a} y en {a}cómo funciona la recogida en El Cairo{/a}."
+  },
+  {
+   "key": "eyebrow.p[38].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "370 km to {a}Bahariya Oasis{/a} and 500 km to the White Desert itself, about four hours to the oasis and two more into the park, one stop, and a landscape that changes three times. The whole route, stage by stage, is in {a}how to get to the White Desert{/a}.",
+   "t": "370 km hasta el {a}oasis de Bahariya{/a} y 500 km hasta el Desierto Blanco en sí, unas cuatro horas hasta el oasis y dos más hasta el parque, una parada, y un paisaje que cambia tres veces. La ruta entera, etapa por etapa, está en {a}cómo llegar al Desierto Blanco{/a}."
+  },
+  {
+   "key": "eyebrow.p[39].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "You stop there for lunch, and the 4x4 takes over from the road vehicle. The last part is the part you came for: the dark hills of the Black Desert, the cold spring, Crystal Mountain, the cliffs of Agabat Valley, and then the ground turns white and you are in the White Desert with the light going down. The order of the stops, and what each one looks like, is in the {a}Black Desert guide{/a}.",
+   "t": "Paras allí para comer, y el 4x4 toma el relevo del coche de carretera. La última parte es la que has venido a ver: las colinas oscuras del Desierto Negro, el manantial frío, la Montaña de Cristal, los acantilados del valle de Agabat, y entonces el suelo se vuelve blanco y ya estás en el Desierto Blanco con la luz cayendo. El orden de las paradas, y cómo es cada una, está en la {a}guía del Desierto Negro{/a}."
+  },
+  {
+   "key": "eyebrow.p[40].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "What you do not need is your own tent, sleeping bag or cooking gear, because all of it is there. The detailed list, including what the camp provides and what people forget, is in {a}what to pack for White Desert camping{/a}.",
+   "t": "Lo que no necesitas es tu propia tienda, saco de dormir ni equipo de cocina, porque todo está allí. La lista detallada, con lo que pone el campamento y lo que la gente olvida, está en {a}qué llevar para acampar en el Desierto Blanco{/a}."
+  },
+  {
+   "key": "eyebrow.p[41].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "The 2-day trip is one price per person; the 3-day trips depend on your date and the size of your group, and the price is confirmed on WhatsApp before you book; the moving parts are explained on the {a}White Desert tour price{/a} page. You pay after the trip, and nothing is paid in advance.",
+   "t": "El viaje de 2 días tiene un precio por persona; los viajes de 3 días dependen de tu fecha y del tamaño del grupo, y el precio se confirma por WhatsApp antes de reservar; las piezas que lo mueven se explican en la página {a}precio del tour por el Desierto Blanco{/a}. Pagas después del viaje, y no se paga nada por adelantado."
+  },
+  {
+   "key": "eyebrow.h2[12].mixed",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "The reserve, {a}the checkpoint{/a}, and what is arranged for you",
+   "t": "La reserva, {a}el punto de control{/a} y lo que se arregla por ti"
+  },
+  {
+   "key": "eyebrow.p[42].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "The full explanation of the park, what it protects and how the rules work in practice is in the {a}White Desert National Park guide{/a}.",
+   "t": "La explicación completa del parque, qué protege y cómo funcionan las reglas en la práctica está en la {a}guía del Parque Nacional del Desierto Blanco{/a}."
+  },
+  {
+   "key": "eyebrow.p[43].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{b}The first day is movement.{/b} You are collected around 07:00 from the address you gave us, and for about four hours the trip is a car, a window and the desert road, with one stop on the way. Nothing happens, and that is part of it: the city thins out, the colour changes, and by the time you reach Bahariya around midday you have already left Cairo behind. Then the 4x4 takes over, and the afternoon becomes the Black Desert, the cold spring, the crystal mountain and the valley of Agabat, one after another, until the chalk appears and the light goes soft.",
+   "t": "{b}El primer día es movimiento.{/b} Te recogen hacia las 07:00 en la dirección que nos diste, y durante unas cuatro horas el viaje es un coche, una ventanilla y la carretera del desierto, con una parada por el camino. No pasa nada, y eso forma parte: la ciudad se despeja, el color cambia, y para cuando llegas a Bahariya hacia el mediodía ya has dejado El Cairo atrás. Entonces toma el relevo el 4x4, y la tarde se convierte en el Desierto Negro, el manantial frío, la montaña de cristal y el valle de Agabat, uno tras otro, hasta que aparece el yeso y la luz se vuelve suave."
+  },
+  {
+   "key": "eyebrow.p[44].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{b}The evening is the point.{/b} Dinner is cooked on the fire at camp. After it there is tea, and then very little: no screen, no schedule, a sky with no town under it. Most people talk for an hour and then go quiet without noticing. More on what a camp night is like, and why it is the part people remember, in {a}an evening in the desert{/a}.",
+   "t": "{b}La noche es el motivo.{/b} La cena se cocina al fuego en el campamento. Después hay té, y luego muy poco: ni pantalla, ni horario, un cielo sin pueblo debajo. La mayoría habla una hora y luego se calla sin darse cuenta. Más sobre cómo es una noche de campamento, y por qué es la parte que la gente recuerda, en {a}una noche en el desierto{/a}."
+  },
+  {
+   "key": "eyebrow.p[45].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{b}The second day is short and bright.{/b} Sunrise comes early, the formations are low and long-shadowed, and the guide walks you through the mushrooms and the chicken before breakfast is over. Then it is back through Bahariya and onto the road, and you are at the same address in Cairo between 17:00 and 18:00.",
+   "t": "{b}El segundo día es corto y luminoso.{/b} El amanecer llega pronto, las formaciones son bajas y de sombras largas, y el guía te pasea entre los hongos y la gallina antes de que termine el desayuno. Después, vuelta por Bahariya y a la carretera, y estás en la misma dirección de El Cairo entre las 17:00 y las 18:00."
+  },
+  {
+   "key": "wmo-body.summary[0].mixed",
+   "tag": "summary",
+   "section": "wmo-body",
+   "kind": "mixed",
+   "en": "{span}02{/span}{span}The two days, hour by hour{/span}{span}1 section{/span}{span}+{/span}",
+   "t": "{span}02{/span}{span}Los dos días, hora a hora{/span}{span}1 sección{/span}{span}+{/span}"
+  },
+  {
+   "key": "wmo-body.summary[1].mixed",
+   "tag": "summary",
+   "section": "wmo-body",
+   "kind": "mixed",
+   "en": "{span}04{/span}{span}The night sky, and the photographs{/span}{span}3 sections{/span}{span}+{/span}",
+   "t": "{span}04{/span}{span}El cielo nocturno y las fotos{/span}{span}3 secciones{/span}{span}+{/span}"
+  },
+  {
+   "key": "gal.summary[0].mixed",
+   "tag": "summary",
+   "section": "gal",
+   "kind": "mixed",
+   "en": "{span}05{/span}{span}Cold, wind, and the month you pick{/span}{span}4 sections{/span}{span}+{/span}",
+   "t": "{span}05{/span}{span}Frío, viento y el mes que eliges{/span}{span}4 secciones{/span}{span}+{/span}"
+  },
+  {
+   "key": "wmo-body.p[53].mixed",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "mixed",
+   "en": "May is already hot, and {a}June to September{/a} is regularly 35-38°C by day. Trips are possible on request, but the honest advice is to come in the other half of the year.",
+   "t": "Mayo ya es caluroso, y {a}de junio a septiembre{/a} lo normal es que haga 35-38°C de día. Hay viajes bajo petición, pero el consejo honesto es venir en la otra mitad del año."
+  },
+  {
+   "key": "wmo-body.p[54].mixed",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "mixed",
+   "en": "The season runs from October to May. Summer dates are on request, and the middle of summer changes the shape of the day because the heat moves everything to the early morning and the evening. If you are choosing between months rather than fixing a date, {a}the best time to visit the White Desert{/a} sets out what each season actually feels like.",
+   "t": "La temporada va de octubre a mayo. Las fechas de verano son bajo petición, y el pleno verano cambia la forma del día porque el calor lo traslada todo a primera hora y al atardecer. Si estás eligiendo entre meses en lugar de fijar una fecha, {a}la mejor época para visitar el Desierto Blanco{/a} cuenta cómo se siente de verdad cada temporada."
+  },
+  {
+   "key": "wmo-body.summary[2].mixed",
+   "tag": "summary",
+   "section": "wmo-body",
+   "kind": "mixed",
+   "en": "{span}06{/span}{span}Safety, and what is arranged for you{/span}{span}3 sections{/span}{span}+{/span}",
+   "t": "{span}06{/span}{span}Seguridad y lo que está arreglado para ti{/span}{span}3 secciones{/span}{span}+{/span}"
+  },
+  {
+   "key": "wmo-body.summary[3].mixed",
+   "tag": "summary",
+   "section": "wmo-body",
+   "kind": "mixed",
+   "en": "{span}07{/span}{span}Money, booking and dates{/span}{span}1 section{/span}{span}+{/span}",
+   "t": "{span}07{/span}{span}Dinero, reserva y fechas{/span}{span}1 sección{/span}{span}+{/span}"
+  },
+  {
+   "key": "wmo-body.summary[4].mixed",
+   "tag": "summary",
+   "section": "wmo-body",
+   "kind": "mixed",
+   "en": "{span}09{/span}{span}The people, and the questions people ask{/span}{span}1 section{/span}{span}+{/span}",
+   "t": "{span}09{/span}{span}El equipo y las preguntas que hace la gente{/span}{span}1 sección{/span}{span}+{/span}"
+  },
+  {
+   "key": "two-or-three.p[1].mixed",
+   "tag": "p",
+   "section": "two-or-three",
+   "kind": "mixed",
+   "en": "If your dates are fixed and short, the two-day trip is the one to take: it leaves Cairo at about 07:00 on day 1 and puts you back at your address around 17:00-18:00 on day 2, which fits a stay of any length. If you have a day to spare and want the oasis as well as the chalk, the three-day programmes are on {a}White Desert Explorer{/a} and {a}White Desert and Bahariya{/a}.",
+   "t": "Si tus fechas son fijas y cortas, el viaje de dos días es el que hay que hacer: sale de El Cairo hacia las 07:00 el día 1 y te deja en tu dirección hacia las 17:00-18:00 del día 2, lo que encaja con una estancia de cualquier duración. Si te sobra un día y quieres el oasis además del yeso, los programas de tres días están en {a}Explorador del Desierto Blanco{/a} y {a}Desierto Blanco y Bahariya{/a}."
+  },
+  {
+   "key": "private-shared.p[1].mixed",
+   "tag": "p",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "Every program starts and ends at any address in Cairo you choose, with the same Bedouin team and the same 4x4. If you would rather add a full day in Bahariya Oasis on the way back, that is the {a}three-day White Desert and Bahariya programme{/a}.",
+   "t": "Todos los programas empiezan y terminan en cualquier dirección de El Cairo que elijas, con el mismo equipo beduino y el mismo 4x4. Si prefieres añadir un día completo en el oasis de Bahariya a la vuelta, ese es el {a}programa de tres días por el Desierto Blanco y Bahariya{/a}."
+  },
+  {
+   "key": "private-shared.li[0].mixed",
+   "tag": "li",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "{b}01 · White Desert Safari{/b} · 2 Days / One Night Camping — {span}you are here{/span}",
+   "t": "{b}01 · Safari del Desierto Blanco{/b} · 2 días / 1 noche de acampada — {span}estás aquí{/span}"
+  },
+  {
+   "key": "private-shared.li[1].mixed",
+   "tag": "li",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "{a}02 · White Desert Explorer{/a} · 3 days / 2 nights",
+   "t": "{a}02 · Explorador del Desierto Blanco{/a} · 3 días / 2 noches"
+  },
+  {
+   "key": "private-shared.li[2].mixed",
+   "tag": "li",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "{a}03 · White Desert & Bahariya Adventure{/a} · 3 days / 2 nights",
+   "t": "{a}03 · Desierto Blanco y aventura en Bahariya{/a} · 3 días / 2 noches"
+  },
+  {
+   "key": "private-shared.li[3].mixed",
+   "tag": "li",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "{a}04 · White Desert, Bahariya & Gara Cave{/a} · 3 days / 2 nights",
+   "t": "{a}04 · Desierto Blanco, Bahariya y cueva de Gara{/a} · 3 días / 2 noches"
+  },
+  {
+   "key": "private-shared.li[4].mixed",
+   "tag": "li",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "{a}Both deserts in two days{/a} · the Black Desert and the White Desert on one route",
+   "t": "{a}Los dos desiertos en dos días{/a} · el Desierto Negro y el Desierto Blanco en una ruta"
+  },
+  {
+   "key": "private-shared.li[5].mixed",
+   "tag": "li",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "{a}Bahariya Oasis tour{/a} · the oasis as a place, and how it fits the trip",
+   "t": "{a}Tour por el oasis de Bahariya{/a} · el oasis como lugar, y cómo encaja en el viaje"
+  },
+  {
+   "key": "private-shared.li[6].mixed",
+   "tag": "li",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "{a}White Desert Egypt tour{/a} · the same two days, described as a tour",
+   "t": "{a}Tour por el Desierto Blanco de Egipto{/a} · los mismos dos días, contados como un tour"
+  },
+  {
+   "key": "stars.p[3].mixed",
+   "tag": "p",
+   "section": "stars",
+   "kind": "mixed",
+   "en": "{b}Anaëlle O{/b} · TripAdvisor, November 2026",
+   "t": "{b}Anaëlle O{/b} · TripAdvisor, noviembre de 2026"
+  },
+  {
+   "key": "stars.p[4].mixed",
+   "tag": "p",
+   "section": "stars",
+   "kind": "mixed",
+   "en": "{b}Flo K{/b} · TripAdvisor, November 2026",
+   "t": "{b}Flo K{/b} · TripAdvisor, noviembre de 2026"
+  },
+  {
+   "key": "stars.p[5].mixed",
+   "tag": "p",
+   "section": "stars",
+   "kind": "mixed",
+   "en": "{b}Mehmetcan K{/b} · TripAdvisor, October 2026",
+   "t": "{b}Mehmetcan K{/b} · TripAdvisor, octubre de 2026"
+  },
+  {
+   "key": "stars.p[6].mixed",
+   "tag": "p",
+   "section": "stars",
+   "kind": "mixed",
+   "en": "Wondering where the money goes? Read {a}what a White Desert overnight from Cairo really costs{/a}, line by line.",
+   "t": "¿Te preguntas a dónde va el dinero? Lee {a}cuánto cuesta de verdad una noche en el Desierto Blanco desde El Cairo{/a}, línea por línea."
+  },
+  {
+   "key": "eyebrow.p[46].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "Message us on WhatsApp at +20 127 822 0004 and we reply with the price, open dates and everything you need. See {a}what is included and what is not{/a}, and the full {a}booking, payment and cancellation policy{/a}.",
+   "t": "Escríbenos por WhatsApp al +20 127 822 0004 y te respondemos con el precio, las fechas libres y todo lo que necesitas. Mira {a}qué incluye y qué no{/a}, y la {a}política completa de reserva, pago y cancelación{/a}."
+  },
+  {
+   "key": "eyebrow.p[47].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "We pick you up at any address in Cairo you choose around 7:00 on day 1 and drop you back there around 17:00-18:00 on day 2. If you want the pickup spelled out, including addresses outside the centre and the airport, read {a}how pickup in Cairo works{/a}. If you are arriving on a layover, read {a}whether the desert fits your stop{/a}.",
+   "t": "Te recogemos en cualquier dirección de El Cairo que elijas hacia las 7:00 del día 1 y te dejamos allí hacia las 17:00-18:00 del día 2. Si quieres la recogida explicada, incluidas direcciones fuera del centro y el aeropuerto, lee {a}cómo funciona la recogida en El Cairo{/a}. Si llegas en una escala, lee {a}si el desierto encaja con tu parada{/a}."
+  },
+  {
+   "key": "eyebrow.p[48].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}Download the 2-day trip as a PDF{/a}",
+   "t": "{a}Descargar el viaje de 2 días en PDF{/a}"
+  },
+  {
+   "key": "wrap.p[8].mixed",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "mixed",
+   "en": "{a}Ask us on WhatsApp →{/a}",
+   "t": "{a}Pregúntanos por WhatsApp →{/a}"
+  },
+  {
+   "key": "wrap.div[12].mixed",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "mixed",
+   "en": "{b}Why travelers trust us:{/b} · Bedouin-run, local White Desert guides · 5.0 from 15 reviews, {a}read them{/a} · Based at Al Bawiti, Bahariya Oasis",
+   "t": "{b}Por qué los viajeros confían en nosotros:{/b} · Gestionado por beduinos, guías locales del Desierto Blanco · 5,0 de 15 opiniones, {a}léelas{/a} · Con base en Al Bawiti, oasis de Bahariya"
+  },
+  {
+   "key": "footnav.div[0].mixed",
+   "tag": "div",
+   "section": "footnav",
+   "kind": "mixed",
+   "en": "{a}All guides{/a}",
+   "t": "{a}Todas las guías{/a}"
+  },
+  {
+   "key": "footguides.div[0].mixed",
+   "tag": "div",
+   "section": "footguides",
+   "kind": "mixed",
+   "en": "{a}Instagram{/a}{a}Facebook{/a}{a}TripAdvisor{/a}{a}WhatsApp +20 127 822 0004{/a} {span}·{/span} {a}LINE{/a} {span}·{/span} {a}KakaoTalk{/a}",
+   "t": "{a}Instagram{/a}{a}Facebook{/a}{a}TripAdvisor{/a}{a}WhatsApp +20 127 822 0004{/a} {span}·{/span} {a}LINE{/a} {span}·{/span} {a}KakaoTalk{/a}"
+  },
+  {
+   "key": "social.div[0].mixed",
+   "tag": "div",
+   "section": "social",
+   "kind": "mixed",
+   "en": "Find us on: {a}Brownbook{/a} {span}·{/span} {a}Tradel{/a} {span}·{/span} {a}Linktree{/a} {span}·{/span} {a}Flickr{/a} {span}·{/span} {a}Reddit{/a} {span}·{/span} {a}Atlas Obscura{/a} {span}·{/span} {a}WorldTourOperators{/a} {span}·{/span} {a}Storeboard{/a} {span}·{/span} {a}LinkCentre{/a}",
+   "t": "Encuéntranos en: {a}Brownbook{/a} {span}·{/span} {a}Tradel{/a} {span}·{/span} {a}Linktree{/a} {span}·{/span} {a}Flickr{/a} {span}·{/span} {a}Reddit{/a} {span}·{/span} {a}Atlas Obscura{/a} {span}·{/span} {a}WorldTourOperators{/a} {span}·{/span} {a}Storeboard{/a} {span}·{/span} {a}LinkCentre{/a}"
+  },
+  {
+   "key": "social.div[1].mixed",
+   "tag": "div",
+   "section": "social",
+   "kind": "mixed",
+   "en": "{a}{/a} {span}·{/span} {a}White Desert National Park{/a} {span}·{/span} {a}Black and White Desert{/a}",
+   "t": "{a}{/a} {span}·{/span} {a}Parque Nacional del Desierto Blanco{/a} {span}·{/span} {a}Desierto Negro y Blanco{/a}"
+  },
+  {
+   "key": "foot-meta.div[0].mixed",
+   "tag": "div",
+   "section": "foot-meta",
+   "kind": "mixed",
+   "en": "{span}★ 5.0 on TripAdvisor · We answer on WhatsApp within 10 minutes, 24 hours a day.{/span}{a}Free guide (PDF){/a}",
+   "t": "{span}★ 5,0 en TripAdvisor · Respondemos por WhatsApp en 10 minutos, 24 horas al día.{/span}{a}Guía gratis (PDF){/a}"
+  },
+  {
+   "key": "waCta.div[0].mixed",
+   "tag": "div",
+   "section": "waCta",
+   "kind": "mixed",
+   "en": "{a}All pages{/a}",
+   "t": "{a}Todas las páginas{/a}"
   },
   {
    "key": "nav-right.cta[0].label",
