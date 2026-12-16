@@ -1,0 +1,2569 @@
+{
+ "page": "pyramids-gem-white-desert-4-days",
+ "reference": "en",
+ "locale": "de",
+ "source": "english template",
+ "count": 320,
+ "keys": [
+  {
+   "key": "head.title[0]",
+   "tag": "title",
+   "section": "head",
+   "kind": "text",
+   "en": "Egypt Discovery and White Desert Safari - 4 Days / 3 Nights | Explore White Desert",
+   "t": "Ägypten entdecken und Weiße Wüste Safari - 4 Tage / 3 Nächte | Explore White Desert"
+  },
+  {
+   "key": "head.meta-description[0]",
+   "tag": "meta-description",
+   "section": "head",
+   "kind": "text",
+   "en": "Four days from Cairo with Explore White Desert: the Pyramids and the Sphinx, the Grand Egyptian Museum, Saqqara, the Black Desert and two nights camping in the White Desert. Pay after the trip.",
+   "t": "Vier Tage ab Kairo mit Explore White Desert: die Pyramiden und die Sphinx, das Grand Egyptian Museum, Saqqara, die Schwarze Wüste und zwei Nächte Camping in der Weißen Wüste. Bezahlung nach der Tour."
+  },
+  {
+   "key": "head.meta-og-title[0]",
+   "tag": "meta-og-title",
+   "section": "head",
+   "kind": "text",
+   "en": "Egypt Discovery and White Desert Safari - 4 Days / 3 Nights",
+   "t": "Ägypten entdecken und Weiße Wüste Safari - 4 Tage / 3 Nächte"
+  },
+  {
+   "key": "head.meta-og-description[0]",
+   "tag": "meta-og-description",
+   "section": "head",
+   "kind": "text",
+   "en": "Four days from Cairo: Giza, the Grand Egyptian Museum, Saqqara, the Black Desert and two nights camping in the White Desert. One night in a Cairo hotel. Pay after the trip.",
+   "t": "Vier Tage ab Kairo: Gizeh, das Grand Egyptian Museum, Saqqara, die Schwarze Wüste und zwei Nächte Camping in der Weißen Wüste. Eine Nacht im Hotel in Kairo. Bezahlung nach der Tour."
+  },
+  {
+   "key": "head.meta-twitter-title[0]",
+   "tag": "meta-twitter-title",
+   "section": "head",
+   "kind": "text",
+   "en": "Egypt Discovery and White Desert Safari - 4 Days / 3 Nights",
+   "t": "Ägypten entdecken und Weiße Wüste Safari - 4 Tage / 3 Nächte"
+  },
+  {
+   "key": "head.meta-twitter-description[0]",
+   "tag": "meta-twitter-description",
+   "section": "head",
+   "kind": "text",
+   "en": "Four days from Cairo: Giza, the Grand Egyptian Museum, Saqqara, the Black Desert and two nights camping in the White Desert. One night in a Cairo hotel. Pay after the trip.",
+   "t": "Vier Tage ab Kairo: Gizeh, das Grand Egyptian Museum, Saqqara, die Schwarze Wüste und zwei Nächte Camping in der Weißen Wüste. Eine Nacht im Hotel in Kairo. Bezahlung nach der Tour."
+  },
+  {
+   "key": "head.meta-og-image-alt[0]",
+   "tag": "meta-og-image-alt",
+   "section": "head",
+   "kind": "text",
+   "en": "The Pyramids of Giza with a camel in the foreground",
+   "t": "Die Pyramiden von Gizeh mit einem Kamel im Vordergrund"
+  },
+  {
+   "key": "nav-in.img[0].alt",
+   "tag": "img",
+   "section": "nav-in",
+   "kind": "alt",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "es.img[0].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "The Pyramids at Giza with a camel and rider in the foreground",
+   "t": "Die Pyramiden von Gizeh mit einem Kamel und Reiter im Vordergrund"
+  },
+  {
+   "key": "es.img[1].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "The alabaster facade of the Grand Egyptian Museum and the obelisk in front of it",
+   "t": "Die Alabasterfassade des Grand Egyptian Museum und der Obelisk davor"
+  },
+  {
+   "key": "es.img[2].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "The colossal statue of Ramses II in the grand hall of the Grand Egyptian Museum",
+   "t": "Die Kolossalstatue von Ramses II. in der großen Halle des Grand Egyptian Museum"
+  },
+  {
+   "key": "es.img[3].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "The Pyramids of Giza seen through the great opening of the Grand Egyptian Museum",
+   "t": "Die Pyramiden von Gizeh durch die große Öffnung des Grand Egyptian Museum gesehen"
+  },
+  {
+   "key": "es.img[4].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "The Step Pyramid of Djoser at Saqqara in low sun",
+   "t": "Die Stufenpyramide des Djoser in Saqqara in tiefer Sonne"
+  },
+  {
+   "key": "es.img[5].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "A black volcanic mountain in the Black Desert near Bahariya",
+   "t": "Ein schwarzer Vulkanberg in der Schwarzen Wüste bei Bahariya"
+  },
+  {
+   "key": "es.img[6].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "The whole rounded rock of Crystal Mountain with its fluted face and the sand at its foot",
+   "t": "Der ganze gerundete Felsen des Kristallbergs mit seiner geriffelten Fläche und dem Sand zu seinen Füßen"
+  },
+  {
+   "key": "es.img[7].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "Chalk formations in the White Desert under a red sunset",
+   "t": "Kreideformationen in der Weißen Wüste unter rotem Sonnenuntergang"
+  },
+  {
+   "key": "es.img[8].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "A guest standing on a chalk formation in the White Desert",
+   "t": "Ein Gast steht auf einer Kreideformation in der Weißen Wüste"
+  },
+  {
+   "key": "es.img[9].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "The Chicken rock and the Mushroom rock side by side in the White Desert at golden hour",
+   "t": "Der Hühnerfelsen und der Pilzfelsen nebeneinander in der Weißen Wüste zur goldenen Stunde"
+  },
+  {
+   "key": "es.img[10].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "The Milky Way over the White Desert with a guest standing under it",
+   "t": "Die Milchstraße über der Weißen Wüste mit einem Gast, der darunter steht"
+  },
+  {
+   "key": "wrap.img[0].alt",
+   "tag": "img",
+   "section": "wrap",
+   "kind": "alt",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "nav-right.a[0].aria-label",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "aria-label",
+   "en": "Book on WhatsApp",
+   "t": "Auf WhatsApp buchen"
+  },
+  {
+   "key": "nav-right.a[1].aria-label",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "aria-label",
+   "en": "Book on WhatsApp",
+   "t": "Auf WhatsApp buchen"
+  },
+  {
+   "key": "subhero.section[0].aria-label",
+   "tag": "section",
+   "section": "subhero",
+   "kind": "aria-label",
+   "en": "Giza, Saqqara and the White Desert in pictures",
+   "t": "Gizeh, Saqqara und die Weiße Wüste in Bildern"
+  },
+  {
+   "key": "es.button[0].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Previous image",
+   "t": "Vorheriges Bild"
+  },
+  {
+   "key": "es.button[1].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Next image",
+   "t": "Nächstes Bild"
+  },
+  {
+   "key": "es.button[2].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 1",
+   "t": "Bild 1"
+  },
+  {
+   "key": "es.button[3].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 2",
+   "t": "Bild 2"
+  },
+  {
+   "key": "es.button[4].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 3",
+   "t": "Bild 3"
+  },
+  {
+   "key": "es.button[5].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 4",
+   "t": "Bild 4"
+  },
+  {
+   "key": "es.button[6].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 5",
+   "t": "Bild 5"
+  },
+  {
+   "key": "es.button[7].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 6",
+   "t": "Bild 6"
+  },
+  {
+   "key": "es.button[8].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 7",
+   "t": "Bild 7"
+  },
+  {
+   "key": "es.button[9].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 8",
+   "t": "Bild 8"
+  },
+  {
+   "key": "es.button[10].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 9",
+   "t": "Bild 9"
+  },
+  {
+   "key": "es.button[11].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 10",
+   "t": "Bild 10"
+  },
+  {
+   "key": "es.button[12].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 11",
+   "t": "Bild 11"
+  },
+  {
+   "key": "eyebrow.a[0].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Instagram",
+   "t": "Instagram"
+  },
+  {
+   "key": "eyebrow.a[1].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Facebook",
+   "t": "Facebook"
+  },
+  {
+   "key": "eyebrow.a[2].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Google Business Profile",
+   "t": "Google-Unternehmensprofil"
+  },
+  {
+   "key": "eyebrow.a[3].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Pinterest",
+   "t": "Pinterest"
+  },
+  {
+   "key": "eyebrow.a[4].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "TripAdvisor",
+   "t": "TripAdvisor"
+  },
+  {
+   "key": "eyebrow.a[5].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "YouTube",
+   "t": "YouTube"
+  },
+  {
+   "key": "ewd-nav.div[0].aria-label",
+   "tag": "div",
+   "section": "ewd-nav",
+   "kind": "aria-label",
+   "en": "Menu",
+   "t": "Menü"
+  },
+  {
+   "key": "ewd-langs.div[0].aria-label",
+   "tag": "div",
+   "section": "ewd-langs",
+   "kind": "aria-label",
+   "en": "Cookies",
+   "t": "Cookies"
+  },
+  {
+   "key": "ewd-top.span[0]",
+   "tag": "span",
+   "section": "ewd-top",
+   "kind": "text",
+   "en": "★ 5.0 on TripAdvisor (15)",
+   "t": "★ 5,0 auf TripAdvisor (15)"
+  },
+  {
+   "key": "ewd-top.a[0]",
+   "tag": "a",
+   "section": "ewd-top",
+   "kind": "text",
+   "en": "WhatsApp",
+   "t": "WhatsApp"
+  },
+  {
+   "key": "nav-in.button[0]",
+   "tag": "button",
+   "section": "nav-in",
+   "kind": "text",
+   "en": "Menu",
+   "t": "Menü"
+  },
+  {
+   "key": "nav-in.span[0]",
+   "tag": "span",
+   "section": "nav-in",
+   "kind": "text",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "nav-links.a[0]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "Tours",
+   "t": "Touren"
+  },
+  {
+   "key": "nav-links.a[1]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "The journey",
+   "t": "Die Reise"
+  },
+  {
+   "key": "nav-links.a[2]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "The night",
+   "t": "Die Nacht"
+  },
+  {
+   "key": "nav-links.a[3]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "FAQ",
+   "t": "FAQ"
+  },
+  {
+   "key": "nav-right.a[2]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "EN",
+   "t": "EN"
+  },
+  {
+   "key": "nav-right.a[3]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "DE",
+   "t": "DE"
+  },
+  {
+   "key": "nav-right.a[4]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "FR",
+   "t": "FR"
+  },
+  {
+   "key": "nav-right.a[5]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "ES",
+   "t": "ES"
+  },
+  {
+   "key": "nav-right.a[6]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "IT",
+   "t": "IT"
+  },
+  {
+   "key": "nav-right.a[7]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "PT",
+   "t": "PT"
+  },
+  {
+   "key": "nav-right.a[8]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "NL",
+   "t": "NL"
+  },
+  {
+   "key": "nav-right.a[9]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "AR",
+   "t": "AR"
+  },
+  {
+   "key": "nav-right.a[10]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "RU",
+   "t": "RU"
+  },
+  {
+   "key": "nav-right.a[11]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "PL",
+   "t": "PL"
+  },
+  {
+   "key": "nav-right.a[12]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "SV",
+   "t": "SV"
+  },
+  {
+   "key": "nav-right.a[13]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "DA",
+   "t": "DA"
+  },
+  {
+   "key": "nav-right.a[14]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "CS",
+   "t": "CS"
+  },
+  {
+   "key": "nav-right.a[15]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "JA",
+   "t": "JA"
+  },
+  {
+   "key": "nav-right.a[16]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "KO",
+   "t": "KO"
+  },
+  {
+   "key": "nav-right.a[17]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "ZH",
+   "t": "ZH"
+  },
+  {
+   "key": "nav-right.a[18]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "TR",
+   "t": "TR"
+  },
+  {
+   "key": "es.span[0]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "Giza",
+   "t": "Gizeh"
+  },
+  {
+   "key": "es.span[1]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The Pyramids and the camel",
+   "t": "Die Pyramiden und das Kamel"
+  },
+  {
+   "key": "es.span[2]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "Giza",
+   "t": "Gizeh"
+  },
+  {
+   "key": "es.span[3]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The Grand Egyptian Museum",
+   "t": "Das Grand Egyptian Museum"
+  },
+  {
+   "key": "es.span[4]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "Giza",
+   "t": "Gizeh"
+  },
+  {
+   "key": "es.span[5]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "Ramses II in the grand hall",
+   "t": "Ramses II. in der großen Halle"
+  },
+  {
+   "key": "es.span[6]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "Giza",
+   "t": "Gizeh"
+  },
+  {
+   "key": "es.span[7]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The Pyramids through the museum",
+   "t": "Die Pyramiden durch das Museum"
+  },
+  {
+   "key": "es.span[8]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "Saqqara",
+   "t": "Saqqara"
+  },
+  {
+   "key": "es.span[9]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The Step Pyramid",
+   "t": "Die Stufenpyramide"
+  },
+  {
+   "key": "es.span[10]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "Bahariya",
+   "t": "Bahariya"
+  },
+  {
+   "key": "es.span[11]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The Black Desert",
+   "t": "Die Schwarze Wüste"
+  },
+  {
+   "key": "es.span[12]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "Bahariya",
+   "t": "Bahariya"
+  },
+  {
+   "key": "es.span[13]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "Crystal Mountain",
+   "t": "Der Kristallberg"
+  },
+  {
+   "key": "es.span[14]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The White Desert",
+   "t": "Die Weiße Wüste"
+  },
+  {
+   "key": "es.span[15]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The White Desert at sunset",
+   "t": "Die Weiße Wüste bei Sonnenuntergang"
+  },
+  {
+   "key": "es.span[16]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The White Desert",
+   "t": "Die Weiße Wüste"
+  },
+  {
+   "key": "es.span[17]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The chalk field",
+   "t": "Das Kreidefeld"
+  },
+  {
+   "key": "es.span[18]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The White Desert",
+   "t": "Die Weiße Wüste"
+  },
+  {
+   "key": "es.span[19]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The Mushroom and the Chicken",
+   "t": "Der Pilz- und der Hühnerfelsen"
+  },
+  {
+   "key": "es.span[20]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The White Desert",
+   "t": "Die Weiße Wüste"
+  },
+  {
+   "key": "es.span[21]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The stars over the desert",
+   "t": "Die Sterne über der Wüste"
+  },
+  {
+   "key": "wrap.h1[0]",
+   "tag": "h1",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Egypt Discovery & White Desert Safari",
+   "t": "Ägypten entdecken & Weiße Wüste Safari"
+  },
+  {
+   "key": "wrap.p[0]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "4 Days / 3 Nights - Cairo & White Desert",
+   "t": "4 Tage / 3 Nächte - Kairo & Weiße Wüste"
+  },
+  {
+   "key": "wrap.p[1]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "2 nights in a Cairo hotel + 1 night desert camping",
+   "t": "2 Nächte im Hotel in Kairo + 1 Nacht Camping in der Wüste"
+  },
+  {
+   "key": "wrap.div[0]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Itinerary",
+   "t": "Reiseverlauf"
+  },
+  {
+   "key": "eyebrow.p[0]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Starting and ending in Cairo",
+   "t": "Start und Ende in Kairo"
+  },
+  {
+   "key": "eyebrow.span[0]",
+   "tag": "span",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Day 1 - Arrival in Cairo | Giza Pyramids & Egyptian Museum",
+   "t": "Tag 1 - Ankunft in Kairo | Pyramiden von Gizeh & Ägyptisches Museum"
+  },
+  {
+   "key": "eyebrow.li[0]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Meet and greet at Cairo International Airport by our representative.",
+   "t": "Empfang am Flughafen Kairo durch unseren Vertreter."
+  },
+  {
+   "key": "eyebrow.li[1]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Assistance with arrival procedures and luggage.",
+   "t": "Hilfe bei den Ankunftsformalitäten und beim Gepäck."
+  },
+  {
+   "key": "eyebrow.li[2]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Private transfer to the Giza Plateau.",
+   "t": "Privater Transfer zum Plateau von Gizeh."
+  },
+  {
+   "key": "eyebrow.li[3]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Great Pyramid of King Khufu.",
+   "t": "Die Große Pyramide des Königs Cheops."
+  },
+  {
+   "key": "eyebrow.li[4]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Pyramid of King Khafre.",
+   "t": "Die Pyramide des Königs Chephren."
+  },
+  {
+   "key": "eyebrow.li[5]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Pyramid of King Menkaure.",
+   "t": "Die Pyramide des Königs Mykerinos."
+  },
+  {
+   "key": "eyebrow.li[6]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Enjoy panoramic views of the three pyramids and take memorable photos.",
+   "t": "Panoramablick auf die drei Pyramiden und unvergessliche Fotos."
+  },
+  {
+   "key": "eyebrow.li[7]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Visit the Great Sphinx and discover its fascinating history.",
+   "t": "Besuch der Großen Sphinx und Entdeckung ihrer faszinierenden Geschichte."
+  },
+  {
+   "key": "eyebrow.li[8]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Enjoy lunch at a local restaurant.",
+   "t": "Mittagessen in einem lokalen Restaurant."
+  },
+  {
+   "key": "eyebrow.li[9]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Visit the Grand Egyptian Museum and discover its remarkable collection of ancient Egyptian treasures.",
+   "t": "Besuch des Grand Egyptian Museum und Entdeckung seiner bemerkenswerten Sammlung altägyptischer Schätze."
+  },
+  {
+   "key": "eyebrow.li[10]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Transfer to your hotel in Cairo.",
+   "t": "Transfer zu Ihrem Hotel in Kairo."
+  },
+  {
+   "key": "eyebrow.li[11]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Hotel check-in and overnight in Cairo.",
+   "t": "Check-in im Hotel und Übernachtung in Kairo."
+  },
+  {
+   "key": "eyebrow.span[1]",
+   "tag": "span",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Day 2 - Saqqara | Discover Ancient Egypt",
+   "t": "Tag 2 - Saqqara | Das alte Ägypten entdecken"
+  },
+  {
+   "key": "eyebrow.li[12]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Breakfast at the hotel.",
+   "t": "Frühstück im Hotel."
+  },
+  {
+   "key": "eyebrow.li[13]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Depart for Saqqara, one of Egypt’s most important archaeological sites.",
+   "t": "Abfahrt nach Saqqara, einer der wichtigsten archäologischen Stätten Ägyptens."
+  },
+  {
+   "key": "eyebrow.li[14]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Visit the Step Pyramid of King Djoser, the oldest major stone pyramid in Egypt.",
+   "t": "Besuch der Stufenpyramide des Königs Djoser, der ältesten großen Steinpyramide Ägyptens."
+  },
+  {
+   "key": "eyebrow.li[15]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Explore the surrounding ancient funerary complex.",
+   "t": "Erkundung des umliegenden antiken Grabkomplexes."
+  },
+  {
+   "key": "eyebrow.li[16]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Visit the ancient tombs and discover their beautiful wall paintings and inscriptions.",
+   "t": "Besuch der antiken Gräber und Entdeckung ihrer schönen Wandmalereien und Inschriften."
+  },
+  {
+   "key": "eyebrow.li[17]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Learn about the history of the Old Kingdom and the development of pyramid construction.",
+   "t": "Erfahren Sie mehr über die Geschichte des Alten Reiches und die Entwicklung des Pyramidenbaus."
+  },
+  {
+   "key": "eyebrow.li[18]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Enjoy lunch at a local restaurant.",
+   "t": "Mittagessen in einem lokalen Restaurant."
+  },
+  {
+   "key": "eyebrow.li[19]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Return to Cairo.",
+   "t": "Rückkehr nach Kairo."
+  },
+  {
+   "key": "eyebrow.li[20]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Free time to relax or explore the city.",
+   "t": "Freie Zeit zum Ausruhen oder Erkunden der Stadt."
+  },
+  {
+   "key": "eyebrow.li[21]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Overnight at the hotel in Cairo.",
+   "t": "Übernachtung im Hotel in Kairo."
+  },
+  {
+   "key": "eyebrow.span[2]",
+   "tag": "span",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Day 3 - Cairo to Bahariya Oasis | Black Desert & White Desert Camping",
+   "t": "Tag 3 - Von Kairo zur Bahariya-Oase | Schwarze Wüste & Camping in der Weißen Wüste"
+  },
+  {
+   "key": "eyebrow.li[22]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Early morning pickup from your hotel.",
+   "t": "Abholung am frühen Morgen von Ihrem Hotel."
+  },
+  {
+   "key": "eyebrow.li[23]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Drive from Cairo to Bahariya Oasis (approximately 4-5 hours).",
+   "t": "Fahrt von Kairo zur Bahariya-Oase (etwa 4-5 Stunden)."
+  },
+  {
+   "key": "eyebrow.li[24]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Arrival at our guesthouse in Bahariya Oasis.",
+   "t": "Ankunft in unserem Gästehaus in der Bahariya-Oase."
+  },
+  {
+   "key": "eyebrow.li[25]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Enjoy lunch and refreshments.",
+   "t": "Mittagessen und Erfrischungen."
+  },
+  {
+   "key": "eyebrow.li[26]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Meet your local desert safari guide and start your adventure in a 4x4 Jeep.",
+   "t": "Treffen Sie Ihren lokalen Wüstensafari-Guide und starten Sie Ihr Abenteuer im 4x4-Jeep."
+  },
+  {
+   "key": "eyebrow.li[27]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Explore the Black Desert and its volcanic mountain landscapes.",
+   "t": "Erkundung der Schwarzen Wüste und ihrer Vulkanlandschaften."
+  },
+  {
+   "key": "eyebrow.li[28]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Visit El Heiz Village and the Cold Spring.",
+   "t": "Besuch des Dorfes El Heiz und der kalten Quelle."
+  },
+  {
+   "key": "eyebrow.li[29]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Stop at Crystal Mountain, famous for its natural crystal formations.",
+   "t": "Halt am Kristallberg, bekannt für seine natürlichen Kristallformationen."
+  },
+  {
+   "key": "eyebrow.li[30]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Continue towards Agabat Valley, known for its spectacular limestone formations.",
+   "t": "Weiter zum Agabat-Tal, bekannt für seine spektakulären Kalksteinformationen."
+  },
+  {
+   "key": "eyebrow.li[31]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Explore the beautiful desert scenery and enjoy photography stops.",
+   "t": "Die schöne Wüstenlandschaft erkunden und Fotostopps genießen."
+  },
+  {
+   "key": "eyebrow.li[32]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Arrive at the White Desert National Park.",
+   "t": "Ankunft im Nationalpark Weiße Wüste."
+  },
+  {
+   "key": "eyebrow.li[33]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Explore the extraordinary white chalk formations.",
+   "t": "Erkundung der außergewöhnlichen weißen Kreideformationen."
+  },
+  {
+   "key": "eyebrow.li[34]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Watch the sunset over the White Desert.",
+   "t": "Den Sonnenuntergang über der Weißen Wüste erleben."
+  },
+  {
+   "key": "eyebrow.li[35]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Set up your campsite in the desert.",
+   "t": "Campingplatz in der Wüste aufschlagen."
+  },
+  {
+   "key": "eyebrow.li[36]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Enjoy a traditional Bedouin dinner prepared by your desert team.",
+   "t": "Traditionelles Beduinen-Abendessen, zubereitet von Ihrem Wüstenteam."
+  },
+  {
+   "key": "eyebrow.li[37]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Relax around the campfire and enjoy the incredible starry sky.",
+   "t": "Am Lagerfeuer entspannen und den unglaublichen Sternenhimmel genießen."
+  },
+  {
+   "key": "eyebrow.li[38]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "First night camping in the White Desert.",
+   "t": "Erste Nacht beim Camping in der Weißen Wüste."
+  },
+  {
+   "key": "eyebrow.span[3]",
+   "tag": "span",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Day 4 - White Desert Exploration | Return to Cairo",
+   "t": "Tag 4 - Die Weiße Wüste erkunden | Rückkehr nach Kairo"
+  },
+  {
+   "key": "eyebrow.li[39]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Wake up to the peaceful atmosphere of the White Desert.",
+   "t": "Aufwachen in der friedlichen Atmosphäre der Weißen Wüste."
+  },
+  {
+   "key": "eyebrow.li[40]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Enjoy breakfast at the campsite.",
+   "t": "Frühstück am Campingplatz."
+  },
+  {
+   "key": "eyebrow.li[41]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Enjoy the beautiful morning views of the White Desert.",
+   "t": "Die schönen Morgenblicke der Weißen Wüste genießen."
+  },
+  {
+   "key": "eyebrow.li[42]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Continue your 4x4 desert adventure.",
+   "t": "Ihr 4x4-Wüstenabenteuer fortsetzen."
+  },
+  {
+   "key": "eyebrow.li[43]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Visit Magic Spring and enjoy the surrounding natural scenery.",
+   "t": "Besuch der Magic Spring und Genuss der natürlichen Umgebung."
+  },
+  {
+   "key": "eyebrow.li[44]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Explore Big Valley and its impressive desert landscapes.",
+   "t": "Erkundung des Big Valley und seiner eindrucksvollen Wüstenlandschaften."
+  },
+  {
+   "key": "eyebrow.li[45]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Visit Paradise Window, one of the beautiful natural viewpoints in the area.",
+   "t": "Besuch des Paradise Window, eines der schönen natürlichen Aussichtspunkte der Gegend."
+  },
+  {
+   "key": "eyebrow.li[46]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Explore the Old White Desert and its unique chalk formations.",
+   "t": "Erkundung der alten Weißen Wüste und ihrer einzigartigen Kreideformationen."
+  },
+  {
+   "key": "eyebrow.li[47]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Visit the famous Mushroom and Chicken rock formations.",
+   "t": "Besuch der berühmten Pilz- und Hühnerfelsen."
+  },
+  {
+   "key": "eyebrow.li[48]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Discover more extraordinary natural sculptures shaped by wind over thousands of years.",
+   "t": "Entdecken Sie weitere außergewöhnliche Naturskulpturen, die der Wind über Jahrtausende geformt hat."
+  },
+  {
+   "key": "eyebrow.li[49]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Enjoy lunch in the desert.",
+   "t": "Mittagessen in der Wüste."
+  },
+  {
+   "key": "eyebrow.li[50]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Continue exploring the White Desert with stops for photography and relaxation.",
+   "t": "Weiter durch die Weiße Wüste mit Stopps zum Fotografieren und Ausruhen."
+  },
+  {
+   "key": "eyebrow.li[51]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Pack your camping equipment and prepare for departure.",
+   "t": "Campingausrüstung zusammenpacken und zur Abfahrt bereit machen."
+  },
+  {
+   "key": "eyebrow.li[52]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Leave the White Desert and drive back towards Bahariya Oasis.",
+   "t": "Die Weiße Wüste verlassen und zurück Richtung Bahariya-Oase fahren."
+  },
+  {
+   "key": "eyebrow.li[53]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Continue the journey from Bahariya Oasis to Cairo.",
+   "t": "Weiter von der Bahariya-Oase nach Kairo."
+  },
+  {
+   "key": "eyebrow.li[54]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Drop-off at Cairo International Airport or your preferred location.",
+   "t": "Absetzen am Flughafen Kairo oder an einem Ort Ihrer Wahl."
+  },
+  {
+   "key": "eyebrow.div[0]",
+   "tag": "div",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "What’s included",
+   "t": "Was inklusive ist"
+  },
+  {
+   "key": "eyebrow.h2[0]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Everything on this trip, in the price.",
+   "t": "Alles auf dieser Tour, im Preis enthalten."
+  },
+  {
+   "key": "eyebrow.li[55]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Airport meet and greet service.",
+   "t": "Empfangsservice am Flughafen."
+  },
+  {
+   "key": "eyebrow.li[56]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Private airport transfers.",
+   "t": "Private Flughafentransfers."
+  },
+  {
+   "key": "eyebrow.li[57]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Private air-conditioned transportation throughout the itinerary.",
+   "t": "Privater Transport mit Klimaanlage während des gesamten Programms."
+  },
+  {
+   "key": "eyebrow.li[58]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "2 nights accommodation in a Cairo hotel.",
+   "t": "2 Nächte Unterkunft im Hotel in Kairo."
+  },
+  {
+   "key": "eyebrow.li[59]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "1 night camping in the White Desert.",
+   "t": "1 Nacht Camping in der Weißen Wüste."
+  },
+  {
+   "key": "eyebrow.li[60]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "4x4 Jeep safari in the Western Desert.",
+   "t": "4x4-Jeep-Safari in der Westlichen Wüste."
+  },
+  {
+   "key": "eyebrow.li[61]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Professional local desert safari guide.",
+   "t": "Professioneller lokaler Wüstensafari-Guide."
+  },
+  {
+   "key": "eyebrow.li[62]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "All camping equipment (tents, mattresses and sleeping bags).",
+   "t": "Die gesamte Campingausrüstung (Zelte, Matratzen und Schlafsäcke)."
+  },
+  {
+   "key": "eyebrow.li[63]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Meals during the desert safari.",
+   "t": "Mahlzeiten während der Wüstensafari."
+  },
+  {
+   "key": "eyebrow.li[64]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Breakfast at the Cairo hotel.",
+   "t": "Frühstück im Hotel in Kairo."
+  },
+  {
+   "key": "eyebrow.li[65]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Bottled water and soft drinks during the desert safari.",
+   "t": "Wasser in Flaschen und Erfrischungsgetränke während der Wüstensafari."
+  },
+  {
+   "key": "eyebrow.li[66]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Entrance fees and permits for the mentioned desert safari areas.",
+   "t": "Eintrittsgelder und Genehmigungen für die genannten Wüstensafari-Gebiete."
+  },
+  {
+   "key": "eyebrow.li[67]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Not included: entrance tickets to the Grand Egyptian Museum, the Pyramids and Saqqara.",
+   "t": "Nicht inklusive: Eintrittskarten für das Grand Egyptian Museum, die Pyramiden und Saqqara."
+  },
+  {
+   "key": "eyebrow.p[1]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "eyebrow.p[2]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Discover Ancient Egypt. Experience the Magic of the Desert.",
+   "t": "Das alte Ägypten entdecken. Den Zauber der Wüste erleben."
+  },
+  {
+   "key": "ewd-top-price.span[0]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "from $595",
+   "t": "ab 595 $"
+  },
+  {
+   "key": "ewd-top-price.span[1]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "per person, and you pay after the trip",
+   "t": "pro Person, und Sie zahlen nach der Tour"
+  },
+  {
+   "key": "ewd-top-price.p[0]",
+   "tag": "p",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Or send the form below and we reply within 10 minutes.",
+   "t": "Oder schicken Sie das Formular unten, wir antworten innerhalb von 10 Minuten."
+  },
+  {
+   "key": "ewd-top-price.h2[0]",
+   "tag": "h2",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Tell us your date",
+   "t": "Nennen Sie uns Ihr Datum"
+  },
+  {
+   "key": "ewd-top-price.span[2]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Your name",
+   "t": "Ihr Name"
+  },
+  {
+   "key": "ewd-top-price.span[3]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Your date",
+   "t": "Ihr Datum"
+  },
+  {
+   "key": "ewd-top-price.span[4]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "People",
+   "t": "Personen"
+  },
+  {
+   "key": "ewd-top-price.span[5]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "WhatsApp number",
+   "t": "WhatsApp-Nummer"
+  },
+  {
+   "key": "ewd-top-price.span[6]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Email (optional)",
+   "t": "E-Mail (optional)"
+  },
+  {
+   "key": "ewd-top-price.span[7]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Pickup area in Cairo",
+   "t": "Abholbereich in Kairo"
+  },
+  {
+   "key": "ewd-top-price.span[8]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Anything we should know (optional)",
+   "t": "Etwas, das wir wissen sollten (optional)"
+  },
+  {
+   "key": "enq-actions.button[0]",
+   "tag": "button",
+   "section": "enq-actions",
+   "kind": "text",
+   "en": "Send enquiry",
+   "t": "Anfrage senden"
+  },
+  {
+   "key": "wrap.p[2]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The white marker is the White Desert, about 500 km southwest of Cairo - we drive you there and back.",
+   "t": "Die weiße Markierung ist die Weiße Wüste, etwa 500 km südwestlich von Kairo - wir fahren Sie hin und zurück."
+  },
+  {
+   "key": "wrap.div[1]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "All four programs",
+   "t": "Alle vier Programme"
+  },
+  {
+   "key": "eyebrow.h2[1]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Other ways to do this trip.",
+   "t": "Andere Wege, diese Tour zu machen."
+  },
+  {
+   "key": "eyebrow.p[3]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Every program starts and ends at any address in Cairo you choose, with the same Bedouin team and the same 4x4.",
+   "t": "Jedes Programm beginnt und endet an jeder Adresse in Kairo, die Sie wählen, mit demselben Beduinen-Team und demselben 4x4."
+  },
+  {
+   "key": "eyebrow.a[6]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "01 · White Desert Safari",
+   "t": "01 · Weiße Wüste Safari"
+  },
+  {
+   "key": "eyebrow.a[7]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "02 · White Desert Explorer",
+   "t": "02 · Weiße Wüste Explorer"
+  },
+  {
+   "key": "eyebrow.a[8]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "03 · White Desert & Bahariya Adventure",
+   "t": "03 · Weiße Wüste & Bahariya-Abenteuer"
+  },
+  {
+   "key": "eyebrow.a[9]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "04 · White Desert, Bahariya & Gara Cave",
+   "t": "04 · Weiße Wüste, Bahariya & Gara-Höhle"
+  },
+  {
+   "key": "wrap.div[2]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Reviews",
+   "t": "Bewertungen"
+  },
+  {
+   "key": "eyebrow.h2[2]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "What travelers say.",
+   "t": "Was Reisende sagen."
+  },
+  {
+   "key": "score.div[0]",
+   "tag": "div",
+   "section": "score",
+   "kind": "text",
+   "en": "★★★★★",
+   "t": "★★★★★"
+  },
+  {
+   "key": "stars.b[0]",
+   "tag": "b",
+   "section": "stars",
+   "kind": "text",
+   "en": "5.0 out of 5 from 15 reviews on TripAdvisor.",
+   "t": "5,0 von 5 aus 15 Bewertungen auf TripAdvisor."
+  },
+  {
+   "key": "stars.b[1]",
+   "tag": "b",
+   "section": "stars",
+   "kind": "text",
+   "en": "Explore White Desert Bawiti",
+   "t": "Explore White Desert Bawiti"
+  },
+  {
+   "key": "stars.a[0]",
+   "tag": "a",
+   "section": "stars",
+   "kind": "text",
+   "en": "Read the reviews on TripAdvisor →",
+   "t": "Die Bewertungen auf TripAdvisor lesen →"
+  },
+  {
+   "key": "stars.div[0]",
+   "tag": "div",
+   "section": "stars",
+   "kind": "text",
+   "en": "★★★★★",
+   "t": "★★★★★"
+  },
+  {
+   "key": "stars.p[0]",
+   "tag": "p",
+   "section": "stars",
+   "kind": "text",
+   "en": "\"Dinner was incredible: wood-fired meat, soup, vegetables and rice. … We were also lucky enough to see shooting stars!\"",
+   "t": "\"Dinner was incredible: wood-fired meat, soup, vegetables and rice. … We were also lucky enough to see shooting stars!\""
+  },
+  {
+   "key": "stars.b[2]",
+   "tag": "b",
+   "section": "stars",
+   "kind": "text",
+   "en": "Anaëlle O",
+   "t": "Anaëlle O"
+  },
+  {
+   "key": "stars.div[1]",
+   "tag": "div",
+   "section": "stars",
+   "kind": "text",
+   "en": "★★★★★",
+   "t": "★★★★★"
+  },
+  {
+   "key": "stars.p[1]",
+   "tag": "p",
+   "section": "stars",
+   "kind": "text",
+   "en": "\"A beautiful, peaceful, moonlit night in the White Desert, with tea by the fire. Karim was a great guide, and I really appreciated the relaxed pace of the experience. Highly recommended!\"",
+   "t": "\"A beautiful, peaceful, moonlit night in the White Desert, with tea by the fire. Karim was a great guide, and I really appreciated the relaxed pace of the experience. Highly recommended!\""
+  },
+  {
+   "key": "stars.b[3]",
+   "tag": "b",
+   "section": "stars",
+   "kind": "text",
+   "en": "Flo K",
+   "t": "Flo K"
+  },
+  {
+   "key": "stars.div[2]",
+   "tag": "div",
+   "section": "stars",
+   "kind": "text",
+   "en": "★★★★★",
+   "t": "★★★★★"
+  },
+  {
+   "key": "stars.p[2]",
+   "tag": "p",
+   "section": "stars",
+   "kind": "text",
+   "en": "\"It was a perfect experience in every way, and the team was very respectful and polite. A hospitable and fun team.\"",
+   "t": "\"It was a perfect experience in every way, and the team was very respectful and polite. A hospitable and fun team.\""
+  },
+  {
+   "key": "stars.b[4]",
+   "tag": "b",
+   "section": "stars",
+   "kind": "text",
+   "en": "Mehmetcan K",
+   "t": "Mehmetcan K"
+  },
+  {
+   "key": "wrap.div[3]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "FAQ",
+   "t": "FAQ"
+  },
+  {
+   "key": "eyebrow.h2[3]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Questions, answered.",
+   "t": "Fragen, beantwortet."
+  },
+  {
+   "key": "eyebrow.summary[0]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "How do I book and pay?",
+   "t": "Wie buche ich und wie bezahle ich?"
+  },
+  {
+   "key": "eyebrow.a[10]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "what is included and what is not",
+   "t": "was enthalten ist und was nicht"
+  },
+  {
+   "key": "eyebrow.a[11]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "booking, payment and cancellation policy",
+   "t": "Buchungs-, Zahlungs- und Stornierungsbedingungen"
+  },
+  {
+   "key": "eyebrow.summary[1]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "When does the trip start and end?",
+   "t": "Wann beginnt und endet die Tour?"
+  },
+  {
+   "key": "eyebrow.a[12]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "how pickup in Cairo works",
+   "t": "wie die Abholung in Kairo läuft"
+  },
+  {
+   "key": "eyebrow.a[13]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "whether the desert fits your stop",
+   "t": "ob die Wüste zu Ihrem Aufenthalt passt"
+  },
+  {
+   "key": "eyebrow.summary[2]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Is the trip suitable for solo travelers and women?",
+   "t": "Ist die Tour für Alleinreisende und Frauen geeignet?"
+  },
+  {
+   "key": "eyebrow.p[4]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Yes. Trips run in small groups of 1 to 10 people, and many of our guests are women traveling solo from Europe. You are part of a friendly group the whole way.",
+   "t": "Ja. Die Touren laufen in kleinen Gruppen von 1 bis 10 Personen, und viele unserer Gäste sind Frauen, die allein aus Europa reisen. Sie sind den ganzen Weg Teil einer freundlichen Gruppe."
+  },
+  {
+   "key": "eyebrow.summary[3]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "What should I bring?",
+   "t": "Was sollte ich mitbringen?"
+  },
+  {
+   "key": "eyebrow.p[5]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Warm layers for the desert night, sunscreen, sunglasses and a camera. We handle the driving, the camp and the cooking.",
+   "t": "Warme Schichten für die Wüstennacht, Sonnencreme, Sonnenbrille und eine Kamera. Wir übernehmen Fahren, Camp und Kochen."
+  },
+  {
+   "key": "eyebrow.summary[4]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Which languages do you speak?",
+   "t": "Welche Sprachen sprechen Sie?"
+  },
+  {
+   "key": "eyebrow.p[6]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The guides on the trip speak Arabic and English. Our team also answers messages in French, Italian, German, Korean and Spanish.",
+   "t": "Die Guides auf der Tour sprechen Arabisch und Englisch. Unser Team beantwortet Nachrichten auch auf Französisch, Italienisch, Deutsch, Koreanisch und Spanisch."
+  },
+  {
+   "key": "eyebrow.summary[5]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Can we bring alcohol?",
+   "t": "Dürfen wir Alkohol mitbringen?"
+  },
+  {
+   "key": "eyebrow.p[7]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Ask us when you book; the answer depends on the group and the camp, and we would rather tell you honestly in the chat than have you guess.",
+   "t": "Fragen Sie uns bei der Buchung; die Antwort hängt von der Gruppe und vom Camp ab, und wir sagen es Ihnen lieber ehrlich im Chat, als Sie raten zu lassen."
+  },
+  {
+   "key": "eyebrow.summary[6]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "What if the night is cloudy?",
+   "t": "Was ist, wenn die Nacht bewölkt ist?"
+  },
+  {
+   "key": "eyebrow.p[8]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Then it is cloudy. The trip does not depend on the stars, and a cloudy night in the desert is still a night in the desert.",
+   "t": "Dann ist sie bewölkt. Die Tour hängt nicht von den Sternen ab, und eine bewölkte Nacht in der Wüste ist immer noch eine Nacht in der Wüste."
+  },
+  {
+   "key": "eyebrow.summary[7]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Where do I leave my luggage?",
+   "t": "Wo lasse ich mein Gepäck?"
+  },
+  {
+   "key": "eyebrow.p[9]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "At your hotel in Cairo before you set off, or at the guesthouse in Bahariya on the way back. Bring a small bag for the two camping nights; there is no room for a suitcase in the 4x4 with four people in it.",
+   "t": "In Ihrem Hotel in Kairo, bevor Sie losfahren, oder im Gästehaus in Bahariya auf dem Rückweg. Bringen Sie für die zwei Campingnächte eine kleine Tasche mit; im 4x4 mit vier Personen ist kein Platz für einen Koffer."
+  },
+  {
+   "key": "eyebrow.summary[8]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "What if someone gets ill at camp?",
+   "t": "Was ist, wenn jemand im Camp krank wird?"
+  },
+  {
+   "key": "eyebrow.p[10]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Tell your guide. Blankets are at the camp and the car is there; the honest limit is that a doctor is in Bahariya or Cairo, not in the desert, which is why we ask about medical conditions before you book.",
+   "t": "Sagen Sie es Ihrem Guide. Decken sind im Camp und das Auto ist da; die ehrliche Grenze ist, dass ein Arzt in Bahariya oder Kairo ist und nicht in der Wüste, und deshalb fragen wir vor der Buchung nach gesundheitlichen Einschränkungen."
+  },
+  {
+   "key": "wrap.h2[0]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Ready to sleep under the stars?",
+   "t": "Bereit, unter den Sternen zu schlafen?"
+  },
+  {
+   "key": "wrap.p[3]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Message us on WhatsApp and we'll send you the price and the next available dates. Winter dates fill up fast.",
+   "t": "Schreiben Sie uns auf WhatsApp, und wir schicken Ihnen den Preis und die nächsten freien Termine. Wintertermine sind schnell ausgebucht."
+  },
+  {
+   "key": "wrap.a[0]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "Fragen Sie uns auf WhatsApp →"
+  },
+  {
+   "key": "ewd-proof.b[0]",
+   "tag": "b",
+   "section": "ewd-proof",
+   "kind": "text",
+   "en": "Why travelers trust us:",
+   "t": "Warum Reisende uns vertrauen:"
+  },
+  {
+   "key": "ewd-proof.a[0]",
+   "tag": "a",
+   "section": "ewd-proof",
+   "kind": "text",
+   "en": "read them",
+   "t": "lesen Sie sie"
+  },
+  {
+   "key": "wrap.a[1]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Leave a review on Google",
+   "t": "Bewertung auf Google abgeben"
+  },
+  {
+   "key": "wrap.div[4]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Find us",
+   "t": "Finden Sie uns"
+  },
+  {
+   "key": "eyebrow.h2[4]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Where else to find us",
+   "t": "Wo Sie uns sonst finden"
+  },
+  {
+   "key": "eyebrow.p[11]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Our accounts on the platforms you already use, and the listings you can check before you book.",
+   "t": "Unsere Konten auf den Plattformen, die Sie ohnehin nutzen, und die Einträge, die Sie vor der Buchung prüfen können."
+  },
+  {
+   "key": "wrap.h2[1]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Where this trip goes next",
+   "t": "Wohin es von dieser Tour aus weitergeht"
+  },
+  {
+   "key": "wrap.a[2]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The White Desert, the place",
+   "t": "Die Weiße Wüste, der Ort"
+  },
+  {
+   "key": "wrap.a[3]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Is the White Desert worth it?",
+   "t": "Lohnt sich die Weiße Wüste?"
+  },
+  {
+   "key": "wrap.a[4]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Overnight camping in the White Desert from Cairo",
+   "t": "Übernachten in der Weißen Wüste ab Kairo"
+  },
+  {
+   "key": "wrap.a[5]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The best time to visit the White Desert",
+   "t": "Die beste Reisezeit für die Weiße Wüste"
+  },
+  {
+   "key": "wrap.a[6]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "What to pack for a night in the White Desert",
+   "t": "Was Sie für eine Nacht in der Weißen Wüste einpacken sollten"
+  },
+  {
+   "key": "wrap.a[7]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The Black Desert, Egypt",
+   "t": "Die Schwarze Wüste, Ägypten"
+  },
+  {
+   "key": "wrap.a[8]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "White Desert tour price",
+   "t": "Preis der Tour in die Weiße Wüste"
+  },
+  {
+   "key": "wrap.a[9]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Bahariya White Desert tour",
+   "t": "Tour zur Weißen Wüste ab Bahariya"
+  },
+  {
+   "key": "wrap.a[10]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Three-day White Desert safari with Gara Cave",
+   "t": "Dreitägige Safari in die Weiße Wüste mit der Gara-Höhle"
+  },
+  {
+   "key": "wrap.a[11]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Pickup in Cairo",
+   "t": "Abholung in Kairo"
+  },
+  {
+   "key": "wrap.a[12]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Stargazing in the White Desert",
+   "t": "Sterne schauen in der Weißen Wüste"
+  },
+  {
+   "key": "wrap.a[13]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "White Desert photography tour",
+   "t": "Fototour in die Weiße Wüste"
+  },
+  {
+   "key": "wrap.a[14]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "White Desert travel guides",
+   "t": "Reiseführer zur Weißen Wüste"
+  },
+  {
+   "key": "wrap.a[15]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Reviews from real trips",
+   "t": "Bewertungen von echten Touren"
+  },
+  {
+   "key": "wrap.a[16]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "All White Desert questions",
+   "t": "Alle Fragen zur Weißen Wüste"
+  },
+  {
+   "key": "wrap.a[17]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "New Year in the White Desert",
+   "t": "Silvester in der Weißen Wüste"
+  },
+  {
+   "key": "wrap.a[18]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Valentine's in the White Desert",
+   "t": "Valentinstag in der Weißen Wüste"
+  },
+  {
+   "key": "wrap.a[19]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Orthodox Christmas in the White Desert",
+   "t": "Orthodoxes Weihnachten in der Weißen Wüste"
+  },
+  {
+   "key": "wrap.b[0]",
+   "tag": "b",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "footnav.a[0]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "Home",
+   "t": "Startseite"
+  },
+  {
+   "key": "footnav.a[1]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "Itinerary",
+   "t": "Reiseverlauf"
+  },
+  {
+   "key": "footnav.a[2]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "FAQ",
+   "t": "FAQ"
+  },
+  {
+   "key": "footguides.a[0]",
+   "tag": "a",
+   "section": "footguides",
+   "kind": "text",
+   "en": "All guides",
+   "t": "Alle Ratgeber"
+  },
+  {
+   "key": "social.a[0]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Instagram",
+   "t": "Instagram"
+  },
+  {
+   "key": "social.a[1]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Facebook",
+   "t": "Facebook"
+  },
+  {
+   "key": "social.a[2]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "TripAdvisor",
+   "t": "TripAdvisor"
+  },
+  {
+   "key": "social.a[3]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "WhatsApp +20 127 822 0004",
+   "t": "WhatsApp +20 127 822 0004"
+  },
+  {
+   "key": "social.a[4]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "LINE",
+   "t": "LINE"
+  },
+  {
+   "key": "social.a[5]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "KakaoTalk",
+   "t": "KakaoTalk"
+  },
+  {
+   "key": "social.a[6]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Brownbook",
+   "t": "Brownbook"
+  },
+  {
+   "key": "social.a[7]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Tradel",
+   "t": "Tradel"
+  },
+  {
+   "key": "social.a[8]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Linktree",
+   "t": "Linktree"
+  },
+  {
+   "key": "social.a[9]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Flickr",
+   "t": "Flickr"
+  },
+  {
+   "key": "social.a[10]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Reddit",
+   "t": "Reddit"
+  },
+  {
+   "key": "social.a[11]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Atlas Obscura",
+   "t": "Atlas Obscura"
+  },
+  {
+   "key": "social.a[12]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "WorldTourOperators",
+   "t": "WorldTourOperators"
+  },
+  {
+   "key": "social.a[13]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Storeboard",
+   "t": "Storeboard"
+  },
+  {
+   "key": "social.a[14]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "LinkCentre",
+   "t": "LinkCentre"
+  },
+  {
+   "key": "social.a[15]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "White Desert National Park",
+   "t": "Nationalpark Weiße Wüste"
+  },
+  {
+   "key": "social.a[16]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Black and White Desert",
+   "t": "Schwarze und Weiße Wüste"
+  },
+  {
+   "key": "social.small[0]",
+   "tag": "small",
+   "section": "social",
+   "kind": "text",
+   "en": "© 2026 Explore White Desert · Cairo, Egypt · Office: open 24 hours, every day · All photos from our own trips",
+   "t": "© 2026 Explore White Desert · Kairo, Ägypten · Büro: 24 Stunden geöffnet, jeden Tag · Alle Fotos von unseren eigenen Touren"
+  },
+  {
+   "key": "foot-meta.a[0]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "foot-meta.a[1]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "+20 127 822 0004",
+   "t": "+20 127 822 0004"
+  },
+  {
+   "key": "foot-meta.span[0]",
+   "tag": "span",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "We reply on WhatsApp within 10 minutes, 24 hours a day.",
+   "t": "Wir antworten auf WhatsApp innerhalb von 10 Minuten, 24 Stunden am Tag."
+  },
+  {
+   "key": "foot-meta.p[0]",
+   "tag": "p",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "Photographs from Wikimedia Commons, resized and used under their licences: Grand Egyptian Museum facade by Slyronit, CC BY-SA 4.0; Ramses II in the grand hall by Holger Uwe Schmitt, CC BY-SA 4.0; the Pyramids seen from the Grand Egyptian Museum by Caoimheen3, CC BY-SA 4.0; the Step Pyramid at Saqqara by Fora do Eixo, CC BY-SA 2.0.",
+   "t": "Fotos von Wikimedia Commons, in der Größe angepasst und unter ihren Lizenzen verwendet: Fassade des Grand Egyptian Museum von Slyronit, CC BY-SA 4.0; Ramses II. in der großen Halle von Holger Uwe Schmitt, CC BY-SA 4.0; die Pyramiden vom Grand Egyptian Museum aus gesehen von Caoimheen3, CC BY-SA 4.0; die Stufenpyramide von Saqqara von Fora do Eixo, CC BY-SA 2.0."
+  },
+  {
+   "key": "foot-meta.a[2]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "Privacy",
+   "t": "Datenschutz"
+  },
+  {
+   "key": "foot-meta.a[3]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "Terms",
+   "t": "AGB"
+  },
+  {
+   "key": "waCta.span[0]",
+   "tag": "span",
+   "section": "waCta",
+   "kind": "text",
+   "en": "★ 5.0 on TripAdvisor · We answer on WhatsApp within 10 minutes, 24 hours a day.",
+   "t": "★ 5,0 auf TripAdvisor · Wir antworten auf WhatsApp innerhalb von 10 Minuten, 24 Stunden am Tag."
+  },
+  {
+   "key": "waCta.a[0]",
+   "tag": "a",
+   "section": "waCta",
+   "kind": "text",
+   "en": "Free guide (PDF)",
+   "t": "Kostenloser Ratgeber (PDF)"
+  },
+  {
+   "key": "wrap.a[20]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "All pages",
+   "t": "Alle Seiten"
+  },
+  {
+   "key": "sticky.a[0]",
+   "tag": "a",
+   "section": "sticky",
+   "kind": "text",
+   "en": "Book on WhatsApp",
+   "t": "Auf WhatsApp buchen"
+  },
+  {
+   "key": "ewdNavPanel.button[0]",
+   "tag": "button",
+   "section": "ewdNavPanel",
+   "kind": "text",
+   "en": "Close",
+   "t": "Schließen"
+  },
+  {
+   "key": "ewd-nav-in.a[0]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "2 Days / One Night Camping",
+   "t": "2 Tage / eine Nacht Camping"
+  },
+  {
+   "key": "ewd-nav-in.a[1]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Tours",
+   "t": "Touren"
+  },
+  {
+   "key": "ewd-nav-in.a[2]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Destinations",
+   "t": "Reiseziele"
+  },
+  {
+   "key": "ewd-nav-in.a[3]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "How to book",
+   "t": "So buchen Sie"
+  },
+  {
+   "key": "ewd-nav-in.a[4]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Hotels and pickup",
+   "t": "Hotels und Abholung"
+  },
+  {
+   "key": "ewd-nav-in.a[5]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Guides",
+   "t": "Ratgeber"
+  },
+  {
+   "key": "ewd-nav-in.a[6]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "The desert",
+   "t": "Die Wüste"
+  },
+  {
+   "key": "ewd-nav-in.a[7]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "About",
+   "t": "Über uns"
+  },
+  {
+   "key": "ewd-nav-in.a[8]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Contact",
+   "t": "Kontakt"
+  },
+  {
+   "key": "ewd-langs.a[0]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "English",
+   "t": "English"
+  },
+  {
+   "key": "ewd-langs.a[1]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "العربية",
+   "t": "العربية"
+  },
+  {
+   "key": "ewd-langs.a[2]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Deutsch",
+   "t": "Deutsch"
+  },
+  {
+   "key": "ewd-langs.a[3]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Français",
+   "t": "Français"
+  },
+  {
+   "key": "ewd-langs.a[4]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Español",
+   "t": "Español"
+  },
+  {
+   "key": "ewd-langs.a[5]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Italiano",
+   "t": "Italiano"
+  },
+  {
+   "key": "ewd-langs.a[6]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Português",
+   "t": "Português"
+  },
+  {
+   "key": "ewd-langs.a[7]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Nederlands",
+   "t": "Nederlands"
+  },
+  {
+   "key": "ewd-langs.a[8]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Dansk",
+   "t": "Dansk"
+  },
+  {
+   "key": "ewd-langs.a[9]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Svenska",
+   "t": "Svenska"
+  },
+  {
+   "key": "ewd-langs.a[10]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Polski",
+   "t": "Polski"
+  },
+  {
+   "key": "ewd-langs.a[11]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Čeština",
+   "t": "Čeština"
+  },
+  {
+   "key": "ewd-langs.a[12]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Русский",
+   "t": "Русский"
+  },
+  {
+   "key": "ewd-langs.a[13]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Türkçe",
+   "t": "Türkçe"
+  },
+  {
+   "key": "ewd-langs.a[14]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "日本語",
+   "t": "日本語"
+  },
+  {
+   "key": "ewd-langs.a[15]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "한국어",
+   "t": "한국어"
+  },
+  {
+   "key": "ewd-langs.a[16]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "中文",
+   "t": "中文"
+  },
+  {
+   "key": "wdCookie.p[0]",
+   "tag": "p",
+   "section": "wdCookie",
+   "kind": "text",
+   "en": "We use cookies to see how the site is used.",
+   "t": "Wir verwenden Cookies, um zu sehen, wie die Seite genutzt wird."
+  },
+  {
+   "key": "wd-btns.button[0]",
+   "tag": "button",
+   "section": "wd-btns",
+   "kind": "text",
+   "en": "Accept",
+   "t": "Akzeptieren"
+  },
+  {
+   "key": "wd-btns.button[1]",
+   "tag": "button",
+   "section": "wd-btns",
+   "kind": "text",
+   "en": "Decline",
+   "t": "Ablehnen"
+  }
+ ]
+}
