@@ -178,7 +178,7 @@
    "section": "subhero",
    "kind": "aria-label",
    "en": "The White Desert in pictures",
-   "t": "The White Desert in pictures"
+   "t": "الصحراء البيضاء بالصور"
   },
   {
    "key": "es.button[0].aria-label",
@@ -202,7 +202,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 1",
-   "t": "Slide 1"
+   "t": "الشريحة 1"
   },
   {
    "key": "es.button[3].aria-label",
@@ -210,7 +210,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 2",
-   "t": "Slide 2"
+   "t": "الشريحة 2"
   },
   {
    "key": "es.button[4].aria-label",
@@ -218,7 +218,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 3",
-   "t": "Slide 3"
+   "t": "الشريحة 3"
   },
   {
    "key": "es.button[5].aria-label",
@@ -226,7 +226,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 4",
-   "t": "Slide 4"
+   "t": "الشريحة 4"
   },
   {
    "key": "es.button[6].aria-label",
@@ -234,7 +234,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 5",
-   "t": "Slide 5"
+   "t": "الشريحة 5"
   },
   {
    "key": "es.button[7].aria-label",
@@ -242,7 +242,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 6",
-   "t": "Slide 6"
+   "t": "الشريحة 6"
   },
   {
    "key": "es.button[8].aria-label",
@@ -250,7 +250,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 7",
-   "t": "Slide 7"
+   "t": "الشريحة 7"
   },
   {
    "key": "es.button[9].aria-label",
@@ -258,7 +258,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 8",
-   "t": "Slide 8"
+   "t": "الشريحة 8"
   },
   {
    "key": "es.button[10].aria-label",
@@ -266,7 +266,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 9",
-   "t": "Slide 9"
+   "t": "الشريحة 9"
   },
   {
    "key": "es.button[11].aria-label",
@@ -274,7 +274,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 10",
-   "t": "Slide 10"
+   "t": "الشريحة 10"
   },
   {
    "key": "wrap.aside[0].aria-label",
