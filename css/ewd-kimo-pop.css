@@ -20,3 +20,11 @@
    scrolled away. No .hero-cta on the page = never add the class.
    Verified: display grid -> none, box collapses to 0x0. */
 html.kimo-pop-hidden #kimoPop{display:none!important}
+
+/* 3. The bubble must never sit on the booking bar or on the text above it.
+   While a sticky bar is on screen the bubble steps aside: the bar already carries its
+   own WhatsApp or enquiry button, so nothing is lost, and this holds at every width and
+   in RTL without a measured offset. display is the one property the widget does not set
+   inline (see the note at the top), which is why this can win where bottom cannot.
+   Reported by QA on /pl/ at 390, 16 Dec: the bubble covered the reply-time sentence. */
+html:has(.sticky.show) #kimoPop{display:none!important}
