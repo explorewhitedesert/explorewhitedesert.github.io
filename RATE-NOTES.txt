@@ -1,7 +1,7 @@
 The price, and every local-currency figure that goes with it
 
 THE PRICE
-One figure is the price: 125 USD per person. Nothing else is a price.
+One figure is the price: 135 USD per person. Nothing else is a price.
 
 THE CONVERTED FIGURES
 Seventeen pages print a local figure beside the dollar, always as an approximation, always with
@@ -34,7 +34,7 @@ per euro: local per dollar = (local per euro) / 1.0733.
 
 HOW TO REGENERATE
 Do not hand-edit the figures. Take the ECB reference rates for the day, divide each currency by the
-dollar rate to get "per dollar", multiply 125, round to something a reader can read, and write the
+dollar rate to get "per dollar", multiply 135, round to something a reader can read, and write the
 figure, the per-dollar rate and the date in the same sentence. The script used for the 15 December
 pass is /tmp/rate_refresh.py on the box that ran it; rewrite it from these instructions if it is gone,
 it is twenty lines.
