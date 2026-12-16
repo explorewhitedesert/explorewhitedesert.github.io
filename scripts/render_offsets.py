@@ -61,6 +61,23 @@ def render(en_path, keyfile, out_path, chrome_from=None, locale=None):
     for a, b, t in sorted(edits, reverse=True):
         src = src[:a] + t + src[b:]
         used += 1
+    # the price bar reads three attributes on the body tag; a locale chrome that lacks them
+    # falls back to the 2-day English defaults, so write them from this page's own values
+    en_body = re.search(r'<body[^>]*>', open(en_path, encoding='utf-8').read())
+    if en_body:
+        attrs = dict(re.findall(r'(data-[a-z-]+)="([^"]*)"', en_body.group(0)))
+        by_en = {k['en']: k['key'] for k in keys}
+        for name in ('data-pb-price', 'data-pb-sub', 'data-trip-name'):
+            if name not in attrs:
+                continue
+            value = attrs[name]
+            key = by_en.get(value)
+            if key and vals.get(key):
+                value = vals[key]
+            src = re.sub(r'<body[^>]*>',
+                         lambda m: re.sub(r'%s="[^"]*"' % re.escape(name), '%s="%s"' % (name, value.replace('"', '&quot;')),
+                                          m.group(0) if ('%s="' % name) in m.group(0) else m.group(0)[:-1] + ' %s="%s">' % (name, value.replace('"', '&quot;'))),
+                         src, count=1)
     if locale:
         import render_locale
         page_slug = os.path.basename(os.path.dirname(os.path.abspath(en_path)))
