@@ -226,3 +226,16 @@ html body.home:has(#kimoPop) .ewd-pb.kimo-price-clear{
 @media (min-width:901px){
   html body #kimoPop .kp-say{left:auto!important;width:max-content!important;max-width:220px!important}
 }
+
+/* 20261216fo: the avatar sits in the viewport's bottom corner, and the short-answer card's copy
+   runs underneath it - the kicker, the question, the sub-line and the counter all reach the card's
+   right edge. Reported by QA at 390 in every locale and at 1024 in EN, DE, PL and TR, where the
+   bubble clipped the last 14px of the kicker line.
+   The copy is given room on the inline-end side instead of moving the avatar off its corner: 84px
+   is the 62px button plus its 12px inset and a 10px gap at desktop, and 52+12+20 on phones. Only
+   below 1200px, because above that the card's right edge never reaches the corner the avatar
+   occupies. inline-end so RTL, where the avatar moves to the left edge, gets the same clearance. */
+@media (max-width:1200px){
+  .ig-carousel .ig-cap{padding-inline-end:84px!important}
+  .ig-carousel .ig-num{padding-inline-end:84px!important}
+}
