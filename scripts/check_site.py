@@ -9,6 +9,7 @@ or a sitemap that disagrees with the tree.
 """
 import collections
 import glob
+import json
 import os
 import re
 import sys
@@ -184,6 +185,32 @@ for url in sorted(sitemap_urls - indexable):
     problems['in the sitemap, not in the tree'].append(url)
 for url in sorted(indexable - sitemap_urls):
     problems['in the tree, not in the sitemap'].append(url)
+
+# a locale page must carry every style block its English page carries: without them the carousel
+# and hero rules are gone, slides stack one under another and the page looks broken in that language
+def _style_blocks(s):
+    return re.findall(r'<style\b[^>]*>.*?</style>', s, re.S)
+
+_umap = os.path.join(ROOT, 'content/programme-keys/url-map.json')
+if os.path.exists(_umap):
+    _sig = lambda b: re.sub(r'\s+', '', b)[:60]
+    for _en, _by in json.load(open(_umap, encoding='utf-8'))['pages'].items():
+        _enp = os.path.join(ROOT, _en, 'index.html')
+        if not os.path.exists(_enp):
+            continue
+        _eb = _style_blocks(open(_enp, encoding='utf-8', errors='ignore').read())
+        for _loc, _v in _by.items():
+            if _loc == 'en':
+                continue
+            _p = os.path.join(ROOT, _v.get('url', '').replace(BASE, '').strip('/'), 'index.html')
+            if not os.path.exists(_p):
+                continue
+            _have = {_sig(b) for b in _style_blocks(open(_p, encoding='utf-8', errors='ignore').read())}
+            _miss = [b for b in _eb if _sig(b) not in _have]
+            if _miss:
+                problems['style block missing that the English page carries'].append(
+                    '%s: %d of %d blocks missing, %d bytes of CSS'
+                    % (_v.get('url', '').replace(BASE, ''), len(_miss), len(_eb), sum(len(b) for b in _miss)))
 
 total = sum(len(v) for v in problems.values())
 known_total = sum(len(v) for v in known.values())
