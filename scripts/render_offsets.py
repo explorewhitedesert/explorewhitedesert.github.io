@@ -72,6 +72,14 @@ def render(en_path, keyfile, out_path, chrome_from=None, locale=None):
                 continue
             value = attrs[name]
             key = by_en.get(value)
+            if key is None and name == 'data-pb-sub':
+                # the sub is "3 days · 2 nights · no deposit"; the duration alone is a key of its own
+                m_dur = re.match(r'(\d+)\s*days?\s*[·/]\s*(\d+)\s*nights?', value)
+                if m_dur:
+                    want = re.compile(r'^\s*%s\s*days?\s*/\s*%s\s*nights?\s*$' % (m_dur.group(1), m_dur.group(2)), re.I)
+                    for k in keys:
+                        if want.match(k['en']):
+                            key = k['key']; break
             if key and vals.get(key):
                 value = vals[key]
             src = re.sub(r'<body[^>]*>',
