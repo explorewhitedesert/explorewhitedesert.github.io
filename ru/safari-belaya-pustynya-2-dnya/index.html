@@ -537,5 +537,89 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})
  .subhero.photo-band .pgrid{grid-template-rows:1fr}
 }
 </style><script src="/js/lightbox.js?v=20261214a" defer></script><script src="/js/nav-fit.js?v=20261215a" defer></script><script src="https://ewd-visits.touroperator256.workers.dev/c.js" defer></script><style>body{padding-bottom:88px}</style><div class="ewd-pb show" data-static="1" style="position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;align-items:center;gap:12px;background:#fdfaf4;border-top:1px solid rgba(23,19,15,.10);box-shadow:0 -6px 20px rgba(0,0,0,.12);padding:10px 14px;min-height:62px;box-sizing:border-box"><div class="ewd-pb-info"><div class="ewd-pb-sub">3 days · 2 nights · no deposit</div></div><a class="ewd-pb-b" href="https://wa.me/201278220004?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%AF%20%D0%BF%D1%80%D0%BE%D1%87%D0%B8%D1%82%D0%B0%D0%BB%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%83%20%C2%AB%D0%A1%D0%B0%D1%84%D0%B0%D1%80%D0%B8%20%D0%B2%20%D0%91%D0%B5%D0%BB%D1%83%D1%8E%20%D0%BF%D1%83%D1%81%D1%82%D1%8B%D0%BD%D1%8E%20%D0%BD%D0%B0%203%20%D0%B4%D0%BD%D1%8F%20%D1%81%20%D0%BF%D0%B5%D1%89%D0%B5%D1%80%D0%BE%D0%B9%20%D0%93%D0%B0%D1%80%D0%B0%2C%20%D1%88%D0%B0%D0%B3...%C2%BB%20%D0%BD%D0%B0%20explorewhitedesert.com%20%D0%B8%20%D1%85%D0%BE%D1%87%D1%83%20%D1%81%D0%BF%D1%80%D0%BE%D1%81%D0%B8%D1%82%D1%8C%20%D0%BE%20%D0%B4%D0%B0%D1%82%D0%B0%D1%85%20%D0%B8%20%D1%86%D0%B5%D0%BD%D0%B5.&utm_source=website&utm_medium=whatsapp&utm_campaign=ru-safari-belaya-pustynya-3-dnya-peshchera-gara" rel="noopener" data-placement="price-bar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.3-1.3A10 10 0 1 0 12 2z"/></svg><span>Забронировать</span></a></div>
-</body>
+<style id="enq-css">
+.enq{background:#fffdf9;border:1px solid rgba(23,19,15,.14);border-radius:18px;padding:22px 20px;margin:34px 0 10px;box-shadow:0 2px 12px rgba(0,0,0,.05)}
+.enq h2.enq-h{font-size:clamp(1.2rem,2.4vw,1.5rem);margin:0 0 14px;font-weight:600}
+.enq-form{display:flex;flex-wrap:wrap;gap:12px}
+.enq-form label{display:flex;flex-direction:column;gap:5px;flex:1 1 220px;font-size:.82rem;font-weight:700;letter-spacing:.02em;color:#5b5245}
+.enq-form .enq-wide{flex:1 1 100%}
+.enq-form input,.enq-form select{font:inherit;font-size:.98rem;color:#17130f;background:#fbf7f0;border:1px solid rgba(23,19,15,.2);border-radius:10px;padding:11px 12px;min-height:46px;width:100%}
+.enq-form input:focus,.enq-form select:focus{outline:2px solid #b8501c;outline-offset:1px}
+.enq-actions{flex:1 1 100%;display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:4px}
+.enq-actions button{font:inherit;font-weight:800;font-size:1rem;background:#158443;color:#fff;border:0;border-radius:999px;padding:14px 30px;cursor:pointer;min-height:48px}
+.enq-actions button[disabled]{opacity:.6;cursor:default}
+.enq-wa{font-weight:700;color:#b8501c;text-decoration:none}
+.enq-msg{margin:0;font-size:.9rem;color:#5b5245;flex:1 1 100%}
+.enq-msg.ok{color:#158443}
+.enq-msg.bad{color:#b3261e}
+.enq-hp{position:absolute!important;left:0!important;top:0!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;border:0!important;opacity:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;pointer-events:none!important}
+.enq-form.enq-sent label,.enq-form.enq-sent .enq-actions{display:none}
+.enq-msg.ok{font-size:1.02rem;font-weight:700}
+@media(max-width:560px){.enq-form label{flex:1 1 100%}.enq-actions button{width:100%}}
+</style><style>/* phone first screen: two tiles in one row, 170px tall, so the photos read as photographs and the headline, the rating and the answer land above the fold. The third tile was a flat blue square and the fourth carries the gallery pill, so the third is dropped and the pill is replaced by a plain link under the band (16 Dec) */
+@media (max-width:430px){.subhero.photo-band .pgrid.gal-grid{height:170px!important;min-height:0!important;grid-template-columns:1fr 1fr!important;grid-template-rows:1fr!important}.subhero.photo-band .pgrid a.pg-t:nth-child(3),.subhero.photo-band .pgrid a.pg-t.pg-more{display:none!important}.band-all{display:block!important}}
+.band-all{display:none;text-align:center;font-size:.85rem;padding:8px 0 2px;color:#8a7f6d;text-decoration:none}
+.band-all:hover{text-decoration:underline}</style><style>
+.es{position:relative;width:100%;height:clamp(380px,54vh,470px);overflow:hidden;background:#0c0a08;margin:0}
+@media(min-width:761px){.es{height:clamp(460px,70vh,720px)}}
+.es-track{list-style:none;margin:0;padding:0;position:absolute;inset:0}
+.es-slide{position:absolute;inset:0;margin:0;opacity:0;transition:opacity .9s ease;pointer-events:none}
+.es-slide.is-on{opacity:1;pointer-events:auto}
+.es-slide img,.es-slide video{position:absolute;inset:0;width:100%!important;height:100%!important;max-width:none!important;object-fit:cover;display:block}
+.es-slide{overflow:hidden}
+.es-slide:not(.is-on) .es-cap{opacity:0;transition:none}
+.es-cap{position:absolute;left:0;right:0;bottom:0;display:block;padding:96px 20px 30px;color:#fff;text-align:left;opacity:1;transition:opacity .5s ease .1s;background:linear-gradient(to top,rgba(10,8,6,.62) 0%,rgba(10,8,6,.34) 42%,rgba(10,8,6,0) 100%)}
+.es-kick{display:block;font:600 .6rem/1.4 system-ui,-apple-system,sans-serif;letter-spacing:.24em;text-transform:uppercase;opacity:.88;margin:0 0 6px}
+.es-name{display:block;font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:clamp(1.15rem,4.6vw,1.55rem);line-height:1.15;letter-spacing:.005em}
+.es-dots button{width:6px;height:6px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.45);cursor:pointer}
+.es-dots button[aria-current="true"]{background:#fff}
+.es-dots button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+@media(min-width:761px){.es-btn{display:flex}}
+@media(prefers-reduced-motion:reduce){.es-slide{transition:none}}
+</style><style>html body .wd-cookie{padding:2px 8px calc(2px + env(safe-area-inset-bottom))!important}html body .wd-cookie p{font-size:.66rem!important;line-height:1.05!important}html body .wd-cookie button{min-height:30px!important;padding:5px 9px!important;font-size:.68rem!important}</style><style id="cookie-and-cta">
+html body .wd-cookie{display:flex!important;align-items:center!important;gap:6px!important;flex-wrap:nowrap!important;position:fixed!important;left:0!important;right:0!important;bottom:0!important;padding:2px 8px calc(2px + env(safe-area-inset-bottom))!important;height:auto!important;min-height:0!important;max-height:none!important;background:rgba(23,16,8,.95)!important;color:#f4ece0!important;z-index:70!important;box-shadow:0 -2px 8px rgba(0,0,0,.18)!important}
+html body .wd-cookie p{flex:1 1 auto!important;min-width:0!important;margin:0!important;font-size:.66rem!important;line-height:1.05!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;max-width:none!important;color:#f4ece0!important}
+html body .wd-cookie .wd-btns{display:flex!important;gap:5px!important;margin-inline-start:auto!important;flex:0 0 auto!important;align-items:center!important}
+html body .wd-cookie button{font:700 .68rem/1 system-ui,-apple-system,sans-serif!important;border-radius:7px!important;padding:5px 9px!important;min-height:30px!important;height:auto!important;width:auto!important;max-width:none!important;min-width:0!important;border:1px solid rgba(255,255,255,.35)!important;background:transparent!important;color:#f4ece0!important;box-shadow:none!important;transform:none!important;white-space:nowrap!important;display:inline-block!important}
+html body .wd-cookie button.wd-ok{background:#158443!important;border-color:#158443!important;color:#fff!important}
+html body #bookblock > a{display:flex!important;align-items:center!important;justify-content:center!important;gap:10px!important;width:100%!important;min-height:58px!important;border-radius:14px!important;background:#1faa53!important;color:#fff!important;font-weight:800!important;text-decoration:none!important;font-size:1.06rem!important;box-shadow:0 6px 18px rgba(31,170,83,.28)!important}
+html body #bookblock > a svg{fill:#fff!important;width:22px!important;height:22px!important}
+</style><style id="cookie-final">
+html body #wdCookie{display:flex!important;align-items:center!important;gap:6px!important;flex-wrap:nowrap!important;position:fixed!important;left:0!important;right:0!important;inset-inline:0!important;bottom:0!important;width:auto!important;max-width:none!important;padding:2px 8px calc(2px + env(safe-area-inset-bottom))!important;height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;border-radius:0!important;background:rgba(23,16,8,.95)!important;color:#f4ece0!important;z-index:10001!important;box-shadow:0 -2px 8px rgba(0,0,0,.18)!important;font:400 .66rem/1.05 system-ui,-apple-system,sans-serif!important}
+html body #wdCookie[hidden]{display:none!important}
+html body #wdCookie p{flex:1 1 auto!important;min-width:0!important;margin:0!important;font-size:.66rem!important;line-height:1.05!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;max-width:none!important;color:#f4ece0!important}
+html body #wdCookie .wd-btns{display:flex!important;flex-wrap:nowrap!important;gap:5px!important;margin-inline-start:auto!important;margin-left:auto!important;flex:0 0 auto!important;align-items:center!important}
+html body #wdCookie .wd-btns button{font:700 .68rem/1 system-ui,-apple-system,sans-serif!important;border-radius:7px!important;padding:5px 9px!important;min-height:30px!important;height:auto!important;width:auto!important;max-width:none!important;min-width:0!important;flex:0 0 auto!important;border:1px solid rgba(255,255,255,.35)!important;background:transparent!important;color:#f4ece0!important;box-shadow:none!important;transform:none!important;white-space:nowrap!important;display:inline-block!important;line-height:1!important}
+html body #wdCookie .wd-btns button.wd-ok{background:#158443!important;border-color:#158443!important;color:#fff!important}
+html body .ewd-pb .ewd-pb-price,html body .ewd-pb .ewd-pb-price b{font-weight:800!important;color:#9a5b00!important;letter-spacing:.005em!important}
+
+/* every block that sits outside the article column goes on the page's own 18px column */
+html body>p.past-cta,html body>p.money-line,html body>aside.bookcard,html body>section#what-its-made-of>h3,html body>section#what-its-made-of>p{margin-left:calc(max(0px,(100% - 1280px)/2) + var(--pad))!important;margin-right:calc(max(0px,(100% - 1280px)/2) + var(--pad))!important;width:auto!important;max-width:none!important}
+html body>aside.bookcard{padding:24px 22px!important}
+html body>p.money-line{max-width:760px!important;text-align:start!important}
+html body p.map-cap{text-align:start!important}
+html body>div#enq.enq{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;margin:0!important;border-radius:0!important}
+html body>aside.bookcard>a{display:flex!important;align-items:center!important;justify-content:center!important;gap:10px!important;width:100%!important;min-height:58px!important;border-radius:14px!important;background:#1faa53!important;color:#fff!important;font-weight:800!important;font-size:1.06rem!important;text-decoration:none!important;border:0!important;box-shadow:0 6px 18px rgba(31,170,83,.28)!important}
+html body>aside.bookcard>a svg{fill:#fff!important;width:22px!important;height:22px!important}
+html body>aside.bookcard .lic{display:none!important}
+html body>section{padding-top:44px!important;padding-bottom:44px!important}
+html body .ewd-pb{--pb-bg:#fff;--pb-fg:#9a5b00;--pb-per:#5b5245;--pb-sub:#8a8175;--pb-green:#158443;--pb-pad:11px 14px;--pb-radius:16px;--pb-shadow:0 -10px 26px rgba(23,19,15,.14);display:flex!important;align-items:center!important;gap:12px!important;background:var(--pb-bg)!important;border:0!important;border-top:1px solid rgba(23,19,15,.07)!important;border-radius:var(--pb-radius) var(--pb-radius) 0 0!important;box-shadow:var(--pb-shadow)!important;padding:var(--pb-pad)!important;min-height:62px!important;color:var(--pb-fg)!important}
+html body .ewd-pb .ewd-pb-info{flex:1 1 auto!important;min-width:0!important;display:flex!important;flex-direction:column!important;justify-content:center!important;gap:3px!important}
+html body .ewd-pb .ewd-pb-p{display:flex!important;align-items:baseline!important;gap:6px!important;line-height:1!important;margin:0!important}
+html body .ewd-pb .ewd-pb-amt{font-family:Georgia,"Times New Roman",serif!important;font-size:27px!important;font-weight:700!important;line-height:1!important;letter-spacing:-.01em!important;color:var(--pb-fg)!important}
+html body .ewd-pb .ewd-pb-per{font:600 11px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif!important;color:var(--pb-per)!important}
+html body .ewd-pb .ewd-pb-sub{font:600 10.5px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif!important;color:var(--pb-sub)!important;letter-spacing:.01em!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important}
+html body .ewd-pb .ewd-pb-b{flex:0 0 auto!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:7px!important;background:var(--pb-green)!important;color:#fff!important;font:700 13.5px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif!important;padding:13px 17px!important;border-radius:999px!important;text-decoration:none!important;white-space:nowrap!important;min-height:0!important;box-shadow:none!important;margin-left:auto!important}
+html body .ewd-pb .ewd-pb-b svg{width:16px!important;height:16px!important;fill:#fff!important;flex:0 0 auto!important}
+@media (min-width:901px){html body .ewd-pb{display:flex!important;position:fixed!important;left:0!important;right:0!important;bottom:var(--pbB,0px)!important;margin:0 auto!important;max-width:1280px!important;border-radius:16px 16px 0 0!important}}
+</style><style id="hero-band-fill">
+/* The hero photo fills its band at every width: the desktop rule that capped every image inside the
+   photo band at min(45svh,420px) left a black void under the slideshow. */
+html body .subhero.photo-band .es img{height:100%!important;min-height:0!important;max-height:none!important}
+html body .subhero.photo-band{min-height:0!important;display:block!important;padding:0!important;background:transparent!important}
+</style><style id="headline-clear">
+/* The headline under the photo band clears the fixed bottom strip at 1280 and 1440: the 108px gap
+   between the band and the h1 was pushing its last line under it. */
+@media (min-width:761px){html body #program{padding-top:64px!important}}
+</style><style id="next-list-20261216">#next .next-list{padding-inline-start:22px;margin:12px 0 0}#next .next-list li{margin-bottom:.5em}</style><style id="findus-strip-20261216">.fu-icons{display:flex;flex-wrap:wrap;gap:14px;list-style:none;padding:0;margin:24px 0 8px}.fu-icons li{flex:0 0 auto}.fu-icons a{display:inline-flex;align-items:center;justify-content:center;width:54px;height:54px;border-radius:15px;background:var(--sand);border:1px solid var(--sand-dark);color:var(--ink);text-decoration:none;box-shadow:0 2px 10px rgba(33,28,22,.06);transition:transform .18s ease,box-shadow .18s ease,background .18s ease}.fu-icons a:hover,.fu-icons a:focus-visible{transform:translateY(-2px);box-shadow:0 10px 20px rgba(33,28,22,.14);background:#fff}.fu-icons svg{width:26px;height:26px;fill:currentColor;display:block}@media(max-width:430px){.fu-icons{gap:10px}.fu-icons a{width:47px;height:47px;border-radius:13px}.fu-icons svg{width:23px;height:23px}}</style><style id="tour-fold-20261216">/* Keep the tour headline above the fixed price bar on desktop. Only whitespace and the band height flex. */@media (min-width:1024px){html body .subhero.photo-band + section#program{padding-top:clamp(16px, calc(100svh - 900px), 64px) !important}}@media (min-width:1024px) and (max-height:780px){html body .subhero.photo-band .es{height:min(62svh, 630px) !important}}</style></body>
 </html>
