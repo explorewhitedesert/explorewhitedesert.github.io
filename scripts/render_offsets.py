@@ -113,12 +113,17 @@ def render(en_path, keyfile, out_path, chrome_from=None, locale=None):
     m_href = re.search(r'href="(https://wa\.me/[^"]+)"', a_foot if chrome_from else src)
     amt_html = ('<div class="ewd-pb-p"><span class="ewd-pb-amt">%s</span><span class="ewd-pb-per">%s</span></div>' % (price, per or '')) if price else ''
     if sub and cta_lbl and m_href and 'class="ewd-pb' not in src:
-        bar = ('<div class="ewd-pb show" data-static="1"><div class="ewd-pb-info">'
-               '%s'
-               '<div class="ewd-pb-sub">%s</div></div>'
-               '<a class="ewd-pb-b" href="%s" rel="noopener" data-placement="price-bar">'
+        bar_style = ('position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;align-items:center;'
+                     'gap:12px;background:#fdfaf4;border-top:1px solid rgba(23,19,15,.10);'
+                     'box-shadow:0 -6px 20px rgba(0,0,0,.12);padding:10px 14px;min-height:62px;box-sizing:border-box')
+        bar = ('<style>body{padding-bottom:88px}</style>'
+               '<div class="ewd-pb show" data-static="1" style="' + bar_style + '">'
+               '<div class="ewd-pb-info">'
+               + amt_html +
+               '<div class="ewd-pb-sub">' + sub + '</div></div>'
+               '<a class="ewd-pb-b" href="' + m_href.group(1) + '" rel="noopener" data-placement="price-bar">'
                '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.3-1.3A10 10 0 1 0 12 2z"/></svg>'
-               '<span>%s</span></a></div>') % (amt_html, sub, m_href.group(1), cta_lbl)
+               '<span>' + cta_lbl + '</span></a></div>')
         src = src.replace('</body>', bar + '\n</body>', 1)
     if quoted_on_whatsapp:
         # also drop the attribute, so nothing else can put a figure back on the page
