@@ -31,6 +31,10 @@ def render(en_path, keyfile, out_path, chrome_from=None, locale=None):
     if chrome_from:
         _, pre, e_head, e_body, e_foot = chrome_regions(src)
         _, _, a_head, _, a_foot = chrome_regions(open(chrome_from, encoding="utf-8").read())
+        # the locale chrome brings its own scripts; keeping them alongside the English ones makes
+        # two reveal/sticky-bar implementations fight over the same body
+        a_head = re.sub(r'<script\b[^>]*>.*?</script>', '', a_head, flags=re.S)
+        a_foot = re.sub(r'<script\b[^>]*>.*?</script>', '', a_foot, flags=re.S)
         a_src = open(chrome_from, encoding='utf-8').read()
         # the locale footer carries its own markup but not the English page's behaviour scripts,
         # so keep the English scripts or the hero carousel and the reveals never run
