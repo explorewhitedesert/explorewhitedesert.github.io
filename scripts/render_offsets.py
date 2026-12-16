@@ -61,6 +61,7 @@ def dedupe_ids(src):
 
 def render(en_path, keyfile, out_path, chrome_from=None, locale=None):
     src = open(en_path, encoding='utf-8').read()
+    src0 = src
     kf = json.load(open(keyfile, encoding='utf-8'))
     vals = {k['key']: k.get('t') for k in kf['keys'] if k.get('t')}
 
@@ -81,6 +82,22 @@ def render(en_path, keyfile, out_path, chrome_from=None, locale=None):
                 en_scripts.append(t)
         body_with_scripts = e_body + ''.join(en_scripts)
         src = pre + a_head + body_with_scripts + a_foot
+        # the English page keeps most of its page-specific styles in its own FOOTER region, which the
+        # chrome footer replaces: the 2-day template alone loses nine to twelve blocks that way - the
+        # hero caption rules, the reveal rules, the layout blocks - leaving the caption inline and the
+        # body unstyled. Carry every English style block the chrome does not already have, and fail
+        # loudly if the composed page still has fewer than its English source.
+        en_style_blocks = re.findall(r'<style\b[^>]*>.*?</style>', src0, re.S)
+        missing_styles = [t for t in en_style_blocks if t not in src]
+        if missing_styles:
+            cut = src.rfind('</body>')
+            if cut == -1:
+                src = src + ''.join(missing_styles)
+            else:
+                src = src[:cut] + ''.join(missing_styles) + src[cut:]
+        if src.count('<style') < src0.count('<style'):
+            raise SystemExit('composed page carries %d style blocks, its English source has %d'
+                             % (src.count('<style'), src0.count('<style')))
         src = re.sub(r'<html[^>]*>', re.search(r'<html[^>]*>', a_src).group(0), src, count=1)
 
     # keys must be measured on the composed document, because chrome replacement moves every offset
