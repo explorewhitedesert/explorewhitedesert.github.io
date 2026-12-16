@@ -2862,3 +2862,12 @@ html.wd-cookie-open body:has(.ewd-top):has(.ewd-pb) .sticky{
 html body .langdd .langs a{color:rgba(255,255,255,.9)!important}
 html body .langdd .langs a.on{color:#f0c473!important}
 html body .langdd .langs a:hover,html body .langdd .langs a:focus-visible{color:#fff!important}
+
+/* 20261217c: the Polish footer's guide column was pushed past the right edge at 768 (its two
+   columns measured 671px + 92px inside a 692px container, because a long link set the column's
+   min-content width). Let the columns shrink and let long links wrap. */
+footer .footcols>*,footer .footcols{min-width:0}
+footer .footcols>*,footer .footnav,footer .social{overflow-wrap:anywhere}
+@media (max-width:900px){
+  footer:not(.foot) .footcols{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
