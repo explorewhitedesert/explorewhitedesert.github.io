@@ -21,10 +21,11 @@
    Verified: display grid -> none, box collapses to 0x0. */
 html.kimo-pop-hidden #kimoPop{display:none!important}
 
-/* 3. The bubble must never sit on the booking bar or on the text above it.
-   While a sticky bar is on screen the bubble steps aside: the bar already carries its
-   own WhatsApp or enquiry button, so nothing is lost, and this holds at every width and
-   in RTL without a measured offset. display is the one property the widget does not set
-   inline (see the note at the top), which is why this can win where bottom cannot.
-   Reported by QA on /pl/ at 390, 16 Dec: the bubble covered the reply-time sentence. */
-html:has(.sticky.show) #kimoPop{display:none!important}
+/* 3. The avatar stays put. It used to be hidden whenever a sticky booking bar carried
+   .show, which on a phone is on and off repeatedly while scrolling: the avatar appeared
+   once the hero CTA left, vanished the moment the bar slid in, and came back when it slid
+   out. That is the flicker Kareem reported on his phone, 16 Dec. The bar is handled by
+   placePop() instead, which measures the fixed bars and lifts the avatar above them
+   through --kimo-pop-bottom, so the two never meet and nothing has to be hidden.
+   After the hero CTA is gone this element is never hidden on scroll again; it only moves.
+   (layout.css used to fade it out with body.hero-out as well; that rule is gone too.) */

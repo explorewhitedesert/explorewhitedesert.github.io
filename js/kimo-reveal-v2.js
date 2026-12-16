@@ -377,7 +377,9 @@
   stage.addEventListener('click',function(e){
     if(e.target.closest('.kimo-x')) return;
     if(typing||idx<lines.length-1){ e.preventDefault(); e.stopPropagation(); skip(); return; }
-    if(e.target===stage) hide();
+    /* 20261216fm: a tap on the panel's own background used to close it. Kimo's photo is the
+       thing the visitor came for, and a stray tap on the photo or on the empty band beside
+       it took it away. The X and Escape are the only ways out now. */
   },true);
   if(document.fonts&&document.fonts.ready) document.fonts.ready.then(function(){
     if(revealed) placeChat();

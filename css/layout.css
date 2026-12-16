@@ -2696,8 +2696,12 @@ html body #kimoPop[data-say="up"] .kp-say::after{
 
 /* ===== 20261215er: the guide photo and its bubble are anchored to the hero, so they leave with it.
    While any of the hero is on screen nothing about them changes; once it has scrolled away they fade
-   out and stop taking clicks, instead of floating over the page content below. ===== */
-body.hero-out #kimoPop{opacity:0!important;pointer-events:none!important}
+   out and stop taking clicks, instead of floating over the page content below.
+   20261216fl: that fade is gone. The avatar is the page's only way into Kimo's panel, so fading it
+   out past the hero left it visible in a 72px band and then invisible for the rest of the page -
+   which reads as a photo that appears and then disappears. placePop() keeps it clear of the
+   fixed bars and of the words around it, so it can stay. The body.hero-out class is still
+   toggled; nothing hides the avatar with it. ===== */
 @media (prefers-reduced-motion:no-preference){
   #kimoPop{transition:opacity .3s ease,transform .22s ease}
 }
