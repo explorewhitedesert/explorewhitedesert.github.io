@@ -2850,7 +2850,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "November",
-   "t": "November"
+   "t": "november"
   },
   {
    "key": "wmo-body.td[5]",
@@ -2882,7 +2882,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "December",
-   "t": "December"
+   "t": "december"
   },
   {
    "key": "wmo-body.td[9]",
@@ -3010,7 +3010,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "April",
-   "t": "April"
+   "t": "april"
   },
   {
    "key": "wmo-body.td[25]",
@@ -3986,7 +3986,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "FAQ",
-   "t": "FAQ"
+   "t": "Veelgestelde vragen"
   },
   {
    "key": "eyebrow.h2[10]",
@@ -4434,7 +4434,7 @@
    "section": "footnav",
    "kind": "text",
    "en": "FAQ",
-   "t": "FAQ"
+   "t": "Veelgestelde vragen"
   },
   {
    "key": "footguides.a[0]",

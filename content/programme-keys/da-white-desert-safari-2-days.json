@@ -602,7 +602,7 @@
    "section": "es",
    "kind": "text",
    "en": "Crystal Mountain",
-   "t": "Crystal Mountain"
+   "t": "Krystalbjerget"
   },
   {
    "key": "es.span[7]",
@@ -898,7 +898,7 @@
    "section": "when",
    "kind": "text",
    "en": "3. Crystal Mountain",
-   "t": "3. Crystal Mountain"
+   "t": "3. Krystalbjerget"
   },
   {
    "key": "when.li[14]",
@@ -2146,7 +2146,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Crystal Mountain.",
-   "t": "Crystal Mountain."
+   "t": "Krystalbjerget."
   },
   {
    "key": "wmo-body.b[3]",
@@ -3914,7 +3914,7 @@
    "section": "stars",
    "kind": "text",
    "en": "\"Dinner was incredible: wood-fired meat, soup, vegetables and rice. … We were also lucky enough to see shooting stars!\"",
-   "t": ""
+   "t": "\"Dinner was incredible: wood-fired meat, soup, vegetables and rice. … We were also lucky enough to see shooting stars!\""
   },
   {
    "key": "stars.b[2]",
@@ -3938,7 +3938,7 @@
    "section": "stars",
    "kind": "text",
    "en": "\"A beautiful, peaceful, moonlit night in the White Desert, with tea by the fire. Karim was a great guide, and I really appreciated the relaxed pace of the experience. Highly recommended!\"",
-   "t": ""
+   "t": "\"A beautiful, peaceful, moonlit night in the White Desert, with tea by the fire. Karim was a great guide, and I really appreciated the relaxed pace of the experience. Highly recommended!\""
   },
   {
    "key": "stars.b[3]",
@@ -3962,7 +3962,7 @@
    "section": "stars",
    "kind": "text",
    "en": "\"It was a perfect experience in every way, and the team was very respectful and polite. A hospitable and fun team.\"",
-   "t": ""
+   "t": "\"It was a perfect experience in every way, and the team was very respectful and polite. A hospitable and fun team.\""
   },
   {
    "key": "stars.b[4]",
@@ -4434,7 +4434,7 @@
    "section": "footnav",
    "kind": "text",
    "en": "FAQ",
-   "t": "FAQ"
+   "t": "Ofte stillede spørgsmål"
   },
   {
    "key": "footguides.a[0]",
@@ -4714,7 +4714,7 @@
    "section": "ewd-nav-in",
    "kind": "text",
    "en": "Guides",
-   "t": "Guides"
+   "t": "Guider"
   },
   {
    "key": "ewd-nav-in.a[6]",

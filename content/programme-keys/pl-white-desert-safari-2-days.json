@@ -410,7 +410,7 @@
    "section": "nav-links",
    "kind": "text",
    "en": "FAQ",
-   "t": "FAQ"
+   "t": "Często zadawane pytania"
   },
   {
    "key": "nav-right.a[2]",
@@ -602,7 +602,7 @@
    "section": "es",
    "kind": "text",
    "en": "Crystal Mountain",
-   "t": "Crystal Mountain"
+   "t": "Kryształowa Góra"
   },
   {
    "key": "es.span[7]",
@@ -898,7 +898,7 @@
    "section": "when",
    "kind": "text",
    "en": "3. Crystal Mountain",
-   "t": "3. Crystal Mountain"
+   "t": "3. Kryształowa Góra"
   },
   {
    "key": "when.li[14]",
@@ -2146,7 +2146,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "Crystal Mountain.",
-   "t": "Crystal Mountain."
+   "t": "Kryształowa Góra."
   },
   {
    "key": "wmo-body.b[3]",
@@ -3914,7 +3914,7 @@
    "section": "stars",
    "kind": "text",
    "en": "\"Dinner was incredible: wood-fired meat, soup, vegetables and rice. … We were also lucky enough to see shooting stars!\"",
-   "t": ""
+   "t": "\"Dinner was incredible: wood-fired meat, soup, vegetables and rice. … We were also lucky enough to see shooting stars!\""
   },
   {
    "key": "stars.b[2]",
@@ -3938,7 +3938,7 @@
    "section": "stars",
    "kind": "text",
    "en": "\"A beautiful, peaceful, moonlit night in the White Desert, with tea by the fire. Karim was a great guide, and I really appreciated the relaxed pace of the experience. Highly recommended!\"",
-   "t": ""
+   "t": "\"A beautiful, peaceful, moonlit night in the White Desert, with tea by the fire. Karim was a great guide, and I really appreciated the relaxed pace of the experience. Highly recommended!\""
   },
   {
    "key": "stars.b[3]",
@@ -3962,7 +3962,7 @@
    "section": "stars",
    "kind": "text",
    "en": "\"It was a perfect experience in every way, and the team was very respectful and polite. A hospitable and fun team.\"",
-   "t": ""
+   "t": "\"It was a perfect experience in every way, and the team was very respectful and polite. A hospitable and fun team.\""
   },
   {
    "key": "stars.b[4]",
@@ -3986,7 +3986,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "FAQ",
-   "t": "FAQ"
+   "t": "Często zadawane pytania"
   },
   {
    "key": "eyebrow.h2[10]",
@@ -4434,7 +4434,7 @@
    "section": "footnav",
    "kind": "text",
    "en": "FAQ",
-   "t": "FAQ"
+   "t": "Często zadawane pytania"
   },
   {
    "key": "footguides.a[0]",
@@ -5010,7 +5010,7 @@
    "section": "when",
    "kind": "mixed",
    "en": "{strong}3. Crystal Mountain{/strong}",
-   "t": "{strong}3. Crystal Mountain{/strong}"
+   "t": "{strong}3. Kryształowa Góra{/strong}"
   },
   {
    "key": "when.p[3].mixed",
