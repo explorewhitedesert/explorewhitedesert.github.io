@@ -94,9 +94,10 @@ def render(en_path, keyfile, out_path, chrome_from=None, locale=None):
     # WhatsApp label so the same action is worded the same way everywhere on the page
     label = None
     if chrome_from:
-        m = re.search(r'<a[^>]*btn-wa[^>]*>(?:[\s\S]*?)</a>', a_head + a_foot)
+        loc_src = open(chrome_from, encoding='utf-8').read()
+        m = re.search(r'<a[^>]*btn-wa[^>]*>([\s\S]*?)</a>', loc_src)
         if m:
-            label = re.sub(r'<[^>]+>', '', m.group(0)).strip()
+            label = re.sub(r'<[^>]+>', '', m.group(1)).strip()
     if not label:
         cta = next((k for k in keys if k['en'].strip() == 'Book on WhatsApp' and vals.get(k['key'])), None)
         label = vals[cta['key']] if cta else None
