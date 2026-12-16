@@ -1,0 +1,19 @@
+{
+ "_note": "The four WhatsApp CTA keys, per locale. Same value for all four on a page, and the same on every programme page. These are the per-key form of whatsapp-button-label.json.",
+ "ar": {"nav-right.cta[0].label": "احجز عبر واتساب", "ewd-top-price.cta[0].label": "احجز عبر واتساب", "sub.cta[0].label": "احجز عبر واتساب", "wrap.cta[0].label": "احجز عبر واتساب"},
+ "cs": {"nav-right.cta[0].label": "Rezervovat", "ewd-top-price.cta[0].label": "Rezervovat", "sub.cta[0].label": "Rezervovat", "wrap.cta[0].label": "Rezervovat"},
+ "da": {"nav-right.cta[0].label": "Book nu", "ewd-top-price.cta[0].label": "Book nu", "sub.cta[0].label": "Book nu", "wrap.cta[0].label": "Book nu"},
+ "de": {"nav-right.cta[0].label": "Jetzt buchen", "ewd-top-price.cta[0].label": "Jetzt buchen", "sub.cta[0].label": "Jetzt buchen", "wrap.cta[0].label": "Jetzt buchen"},
+ "es": {"nav-right.cta[0].label": "Reservar", "ewd-top-price.cta[0].label": "Reservar", "sub.cta[0].label": "Reservar", "wrap.cta[0].label": "Reservar"},
+ "fr": {"nav-right.cta[0].label": "Réserver", "ewd-top-price.cta[0].label": "Réserver", "sub.cta[0].label": "Réserver", "wrap.cta[0].label": "Réserver"},
+ "it": {"nav-right.cta[0].label": "Prenota", "ewd-top-price.cta[0].label": "Prenota", "sub.cta[0].label": "Prenota", "wrap.cta[0].label": "Prenota"},
+ "ja": {"nav-right.cta[0].label": "WhatsAppで予約", "ewd-top-price.cta[0].label": "WhatsAppで予約", "sub.cta[0].label": "WhatsAppで予約", "wrap.cta[0].label": "WhatsAppで予約"},
+ "ko": {"nav-right.cta[0].label": "WhatsApp 예약", "ewd-top-price.cta[0].label": "WhatsApp 예약", "sub.cta[0].label": "WhatsApp 예약", "wrap.cta[0].label": "WhatsApp 예약"},
+ "nl": {"nav-right.cta[0].label": "Boek nu", "ewd-top-price.cta[0].label": "Boek nu", "sub.cta[0].label": "Boek nu", "wrap.cta[0].label": "Boek nu"},
+ "pl": {"nav-right.cta[0].label": "Zarezerwuj", "ewd-top-price.cta[0].label": "Zarezerwuj", "sub.cta[0].label": "Zarezerwuj", "wrap.cta[0].label": "Zarezerwuj"},
+ "pt": {"nav-right.cta[0].label": "Reservar", "ewd-top-price.cta[0].label": "Reservar", "sub.cta[0].label": "Reservar", "wrap.cta[0].label": "Reservar"},
+ "ru": {"nav-right.cta[0].label": "Забронировать", "ewd-top-price.cta[0].label": "Забронировать", "sub.cta[0].label": "Забронировать", "wrap.cta[0].label": "Забронировать"},
+ "sv": {"nav-right.cta[0].label": "Boka nu", "ewd-top-price.cta[0].label": "Boka nu", "sub.cta[0].label": "Boka nu", "wrap.cta[0].label": "Boka nu"},
+ "tr": {"nav-right.cta[0].label": "Rezervasyon", "ewd-top-price.cta[0].label": "Rezervasyon", "sub.cta[0].label": "Rezervasyon", "wrap.cta[0].label": "Rezervasyon"},
+ "zh": {"nav-right.cta[0].label": "WhatsApp预订", "ewd-top-price.cta[0].label": "WhatsApp预订", "sub.cta[0].label": "WhatsApp预订", "wrap.cta[0].label": "WhatsApp预订"}
+}
