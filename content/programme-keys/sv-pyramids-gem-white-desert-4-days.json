@@ -1,0 +1,3888 @@
+{
+"page": "pyramids-gem-white-desert-4-days",
+"reference": "en",
+"locale": "sv",
+"source": "content/programme-keys/en-pyramids-gem-white-desert-4-days.json",
+"chrome": "chrome-sv.json",
+"keys": [
+{
+"key": "head.title[0]",
+"tag": "title",
+"section": "head",
+"kind": "text",
+"en": "Egypt Discovery and White Desert Safari - 4 Days / 3 Nights | Explore White Desert",
+"span": [
+423,
+505
+],
+"t": "Egypt Discovery och safari i Vita öknen - 4 dagar / 3 nätter | Explore White Desert"
+},
+{
+"key": "head.meta-description[0]",
+"tag": "meta-description",
+"section": "head",
+"kind": "text",
+"en": "Four days from Cairo with Explore White Desert: the Pyramids and the Sphinx, the Grand Egyptian Museum, Saqqara, the Black Desert and two nights camping in the White Desert. Pay after the trip.",
+"span": [
+547,
+740
+],
+"t": "Fyra dagar från Kairo med Explore White Desert: pyramiderna och Sfinxen, Grand Egyptian Museum, Saqqara, Svarta öknen och två nätter i tält i Vita öknen. Betalning efter resan."
+},
+{
+"key": "head.meta-og-title[0]",
+"tag": "meta-og-title",
+"section": "head",
+"kind": "text",
+"en": "Egypt Discovery and White Desert Safari - 4 Days / 3 Nights",
+"span": [
+1421,
+1480
+],
+"t": "Egypt Discovery och safari i Vita öknen - 4 dagar / 3 nätter"
+},
+{
+"key": "head.meta-og-description[0]",
+"tag": "meta-og-description",
+"section": "head",
+"kind": "text",
+"en": "Four days from Cairo: Giza, the Grand Egyptian Museum, Saqqara, the Black Desert and two nights camping in the White Desert. One night in a Cairo hotel. Pay after the trip.",
+"span": [
+1523,
+1695
+],
+"t": "Fyra dagar från Kairo: Giza, Grand Egyptian Museum, Saqqara, Svarta öknen och två nätter i tält i Vita öknen. En natt på hotell i Kairo. Betalning efter resan."
+},
+{
+"key": "head.meta-twitter-title[0]",
+"tag": "meta-twitter-title",
+"section": "head",
+"kind": "text",
+"en": "Egypt Discovery and White Desert Safari - 4 Days / 3 Nights",
+"span": [
+2230,
+2289
+],
+"t": "Egypt Discovery och safari i Vita öknen - 4 dagar / 3 nätter"
+},
+{
+"key": "head.meta-twitter-description[0]",
+"tag": "meta-twitter-description",
+"section": "head",
+"kind": "text",
+"en": "Four days from Cairo: Giza, the Grand Egyptian Museum, Saqqara, the Black Desert and two nights camping in the White Desert. One night in a Cairo hotel. Pay after the trip.",
+"span": [
+2333,
+2505
+],
+"t": "Fyra dagar från Kairo: Giza, Grand Egyptian Museum, Saqqara, Svarta öknen och två nätter i tält i Vita öknen. En natt på hotell i Kairo. Betalning efter resan."
+},
+{
+"key": "head.meta-og-image-alt[0]",
+"tag": "meta-og-image-alt",
+"section": "head",
+"kind": "text",
+"en": "The Pyramids of Giza with a camel in the foreground",
+"span": [
+2085,
+2136
+],
+"t": "Pyramiderna i Giza med en kamel i förgrunden"
+},
+{
+"key": "nav-in.img[0].alt",
+"tag": "img",
+"section": "nav-in",
+"kind": "alt",
+"en": "Explore White Desert",
+"span": [
+37202,
+37222
+],
+"t": "Explore White Desert"
+},
+{
+"key": "es.img[0].alt",
+"tag": "img",
+"section": "es",
+"kind": "alt",
+"en": "The Pyramids at Giza with a camel and rider in the foreground",
+"span": [
+40193,
+40254
+],
+"t": "Pyramiderna i Giza med en kamel och ryttare i förgrunden"
+},
+{
+"key": "es.img[1].alt",
+"tag": "img",
+"section": "es",
+"kind": "alt",
+"en": "The alabaster facade of the Grand Egyptian Museum and the obelisk in front of it",
+"span": [
+40547,
+40627
+],
+"t": "Alabasterfasaden på Grand Egyptian Museum och obelisken framför"
+},
+{
+"key": "es.img[2].alt",
+"tag": "img",
+"section": "es",
+"kind": "alt",
+"en": "The colossal statue of Ramses II in the grand hall of the Grand Egyptian Museum",
+"span": [
+40915,
+40994
+],
+"t": "Den kolossala statyn av Ramses II i museets stora sal"
+},
+{
+"key": "es.img[3].alt",
+"tag": "img",
+"section": "es",
+"kind": "alt",
+"en": "The Pyramids of Giza seen through the great opening of the Grand Egyptian Museum",
+"span": [
+41288,
+41368
+],
+"t": "Pyramiderna i Giza sedda genom Grand Egyptian Museums stora öppning"
+},
+{
+"key": "es.img[4].alt",
+"tag": "img",
+"section": "es",
+"kind": "alt",
+"en": "The Step Pyramid of Djoser at Saqqara in low sun",
+"span": [
+41669,
+41717
+],
+"t": "Djosers trappstegspyramid i Saqqara i lågt solsken"
+},
+{
+"key": "es.img[5].alt",
+"tag": "img",
+"section": "es",
+"kind": "alt",
+"en": "A black volcanic mountain in the Black Desert near Bahariya",
+"span": [
+41996,
+42055
+],
+"t": "Ett svart vulkanberg i Svarta öknen nära Bahariya"
+},
+{
+"key": "es.img[6].alt",
+"tag": "img",
+"section": "es",
+"kind": "alt",
+"en": "The whole rounded rock of Crystal Mountain with its fluted face and the sand at its foot",
+"span": [
+42367,
+42455
+],
+"t": "Hela den rundade klippan på Kristallberget med sin räfflade sida och sanden vid foten"
+},
+{
+"key": "es.img[7].alt",
+"tag": "img",
+"section": "es",
+"kind": "alt",
+"en": "Chalk formations in the White Desert under a red sunset",
+"span": [
+42740,
+42795
+],
+"t": "Kritformationer i Vita öknen under en röd solnedgång"
+},
+{
+"key": "es.img[8].alt",
+"tag": "img",
+"section": "es",
+"kind": "alt",
+"en": "A guest standing on a chalk formation in the White Desert",
+"span": [
+43093,
+43150
+],
+"t": "En gäst som står på en kritformation i Vita öknen"
+},
+{
+"key": "es.img[9].alt",
+"tag": "img",
+"section": "es",
+"kind": "alt",
+"en": "The Chicken rock and the Mushroom rock side by side in the White Desert at golden hour",
+"span": [
+43443,
+43529
+],
+"t": "Klippan Hönan och klippan Svampen sida vid sida i Vita öknen i gyllene timmen"
+},
+{
+"key": "es.img[10].alt",
+"tag": "img",
+"section": "es",
+"kind": "alt",
+"en": "The Milky Way over the White Desert with a guest standing under it",
+"span": [
+43820,
+43886
+],
+"t": "Vintergatan över Vita öknen med en gäst som står under den"
+},
+{
+"key": "wrap.img[0].alt",
+"tag": "img",
+"section": "wrap",
+"kind": "alt",
+"en": "Explore White Desert",
+"span": [
+72581,
+72601
+],
+"t": "Explore White Desert"
+},
+{
+"key": "nav-right.a[0].aria-label",
+"tag": "a",
+"section": "nav-right",
+"kind": "aria-label",
+"en": "Book on WhatsApp",
+"span": [
+37535,
+37551
+],
+"t": "Boka på WhatsApp"
+},
+{
+"key": "nav-right.a[1].aria-label",
+"tag": "a",
+"section": "nav-right",
+"kind": "aria-label",
+"en": "Book on WhatsApp",
+"span": [
+39220,
+39236
+],
+"t": "Boka på WhatsApp"
+},
+{
+"key": "subhero.section[0].aria-label",
+"tag": "section",
+"section": "subhero",
+"kind": "aria-label",
+"en": "Giza, Saqqara and the White Desert in pictures",
+"span": [
+39928,
+39974
+],
+"t": "Giza, Saqqara och Vita öknen i bilder"
+},
+{
+"key": "es.button[0].aria-label",
+"tag": "button",
+"section": "es",
+"kind": "aria-label",
+"en": "Previous image",
+"span": [
+44119,
+44133
+],
+"t": "Föregående bild"
+},
+{
+"key": "es.button[1].aria-label",
+"tag": "button",
+"section": "es",
+"kind": "aria-label",
+"en": "Next image",
+"span": [
+44208,
+44218
+],
+"t": "Nästa bild"
+},
+{
+"key": "es.button[2].aria-label",
+"tag": "button",
+"section": "es",
+"kind": "aria-label",
+"en": "Slide 1",
+"span": [
+44294,
+44301
+],
+"t": "Bild 1"
+},
+{
+"key": "es.button[3].aria-label",
+"tag": "button",
+"section": "es",
+"kind": "aria-label",
+"en": "Slide 2",
+"span": [
+44375,
+44382
+],
+"t": "Bild 2"
+},
+{
+"key": "es.button[4].aria-label",
+"tag": "button",
+"section": "es",
+"kind": "aria-label",
+"en": "Slide 3",
+"span": [
+44436,
+44443
+],
+"t": "Bild 3"
+},
+{
+"key": "es.button[5].aria-label",
+"tag": "button",
+"section": "es",
+"kind": "aria-label",
+"en": "Slide 4",
+"span": [
+44497,
+44504
+],
+"t": "Bild 4"
+},
+{
+"key": "es.button[6].aria-label",
+"tag": "button",
+"section": "es",
+"kind": "aria-label",
+"en": "Slide 5",
+"span": [
+44558,
+44565
+],
+"t": "Bild 5"
+},
+{
+"key": "es.button[7].aria-label",
+"tag": "button",
+"section": "es",
+"kind": "aria-label",
+"en": "Slide 6",
+"span": [
+44619,
+44626
+],
+"t": "Bild 6"
+},
+{
+"key": "es.button[8].aria-label",
+"tag": "button",
+"section": "es",
+"kind": "aria-label",
+"en": "Slide 7",
+"span": [
+44680,
+44687
+],
+"t": "Bild 7"
+},
+{
+"key": "es.button[9].aria-label",
+"tag": "button",
+"section": "es",
+"kind": "aria-label",
+"en": "Slide 8",
+"span": [
+44741,
+44748
+],
+"t": "Bild 8"
+},
+{
+"key": "es.button[10].aria-label",
+"tag": "button",
+"section": "es",
+"kind": "aria-label",
+"en": "Slide 9",
+"span": [
+44802,
+44809
+],
+"t": "Bild 9"
+},
+{
+"key": "es.button[11].aria-label",
+"tag": "button",
+"section": "es",
+"kind": "aria-label",
+"en": "Slide 10",
+"span": [
+44863,
+44871
+],
+"t": "Bild 10"
+},
+{
+"key": "es.button[12].aria-label",
+"tag": "button",
+"section": "es",
+"kind": "aria-label",
+"en": "Slide 11",
+"span": [
+44925,
+44933
+],
+"t": "Bild 11"
+},
+{
+"key": "eyebrow.a[0].aria-label",
+"tag": "a",
+"section": "eyebrow",
+"kind": "aria-label",
+"en": "Instagram",
+"span": [
+63674,
+63683
+],
+"t": "Instagram"
+},
+{
+"key": "eyebrow.a[1].aria-label",
+"tag": "a",
+"section": "eyebrow",
+"kind": "aria-label",
+"en": "Facebook",
+"span": [
+65941,
+65949
+],
+"t": "Facebook"
+},
+{
+"key": "eyebrow.a[2].aria-label",
+"tag": "a",
+"section": "eyebrow",
+"kind": "aria-label",
+"en": "Google Business Profile",
+"span": [
+66667,
+66690
+],
+"t": "Google Business-profil"
+},
+{
+"key": "eyebrow.a[3].aria-label",
+"tag": "a",
+"section": "eyebrow",
+"kind": "aria-label",
+"en": "Pinterest",
+"span": [
+67317,
+67326
+],
+"t": "Pinterest"
+},
+{
+"key": "eyebrow.a[4].aria-label",
+"tag": "a",
+"section": "eyebrow",
+"kind": "aria-label",
+"en": "TripAdvisor",
+"span": [
+68466,
+68477
+],
+"t": "TripAdvisor"
+},
+{
+"key": "eyebrow.a[5].aria-label",
+"tag": "a",
+"section": "eyebrow",
+"kind": "aria-label",
+"en": "YouTube",
+"span": [
+69389,
+69396
+],
+"t": "YouTube"
+},
+{
+"key": "ewd-nav.div[0].aria-label",
+"tag": "div",
+"section": "ewd-nav",
+"kind": "aria-label",
+"en": "Menu",
+"span": [
+80921,
+80925
+],
+"t": "Meny"
+},
+{
+"key": "ewd-langs.div[0].aria-label",
+"tag": "div",
+"section": "ewd-langs",
+"kind": "aria-label",
+"en": "Cookies",
+"span": [
+92323,
+92330
+],
+"t": "Kakor"
+},
+{
+"key": "ewd-top.span[0]",
+"tag": "span",
+"section": "ewd-top",
+"kind": "text",
+"en": "★ 5.0 on TripAdvisor (15)",
+"span": [
+36488,
+36519
+],
+"t": "★ 5,0 på TripAdvisor (15 omdömen)"
+},
+{
+"key": "ewd-top.a[0]",
+"tag": "a",
+"section": "ewd-top",
+"kind": "text",
+"en": "WhatsApp",
+"span": [
+36937,
+36945
+],
+"t": "WhatsApp"
+},
+{
+"key": "nav-in.button[0]",
+"tag": "button",
+"section": "nav-in",
+"kind": "text",
+"en": "Menu",
+"span": [
+37106,
+37110
+],
+"t": "Meny"
+},
+{
+"key": "nav-in.span[0]",
+"tag": "span",
+"section": "nav-in",
+"kind": "text",
+"en": "Explore White Desert",
+"span": [
+37249,
+37269
+],
+"t": "Explore White Desert"
+},
+{
+"key": "nav-links.a[0]",
+"tag": "a",
+"section": "nav-links",
+"kind": "text",
+"en": "Tours",
+"span": [
+37321,
+37326
+],
+"t": "Resor"
+},
+{
+"key": "nav-links.a[1]",
+"tag": "a",
+"section": "nav-links",
+"kind": "text",
+"en": "The journey",
+"span": [
+37350,
+37361
+],
+"t": "Resan"
+},
+{
+"key": "nav-links.a[2]",
+"tag": "a",
+"section": "nav-links",
+"kind": "text",
+"en": "The night",
+"span": [
+37382,
+37391
+],
+"t": "Natten"
+},
+{
+"key": "nav-links.a[3]",
+"tag": "a",
+"section": "nav-links",
+"kind": "text",
+"en": "FAQ",
+"span": [
+37411,
+37414
+],
+"t": "FAQ"
+},
+{
+"key": "nav-right.a[2]",
+"tag": "a",
+"section": "nav-right",
+"kind": "text",
+"en": "EN",
+"span": [
+38428,
+38430
+],
+"t": "EN"
+},
+{
+"key": "nav-right.a[3]",
+"tag": "a",
+"section": "nav-right",
+"kind": "text",
+"en": "DE",
+"span": [
+38449,
+38451
+],
+"t": "DE"
+},
+{
+"key": "nav-right.a[4]",
+"tag": "a",
+"section": "nav-right",
+"kind": "text",
+"en": "FR",
+"span": [
+38470,
+38472
+],
+"t": "FR"
+},
+{
+"key": "nav-right.a[5]",
+"tag": "a",
+"section": "nav-right",
+"kind": "text",
+"en": "ES",
+"span": [
+38491,
+38493
+],
+"t": "ES"
+},
+{
+"key": "nav-right.a[6]",
+"tag": "a",
+"section": "nav-right",
+"kind": "text",
+"en": "IT",
+"span": [
+38512,
+38514
+],
+"t": "IT"
+},
+{
+"key": "nav-right.a[7]",
+"tag": "a",
+"section": "nav-right",
+"kind": "text",
+"en": "PT",
+"span": [
+38533,
+38535
+],
+"t": "PT"
+},
+{
+"key": "nav-right.a[8]",
+"tag": "a",
+"section": "nav-right",
+"kind": "text",
+"en": "NL",
+"span": [
+38554,
+38556
+],
+"t": "NL"
+},
+{
+"key": "nav-right.a[9]",
+"tag": "a",
+"section": "nav-right",
+"kind": "text",
+"en": "AR",
+"span": [
+38575,
+38577
+],
+"t": "AR"
+},
+{
+"key": "nav-right.a[10]",
+"tag": "a",
+"section": "nav-right",
+"kind": "text",
+"en": "RU",
+"span": [
+38596,
+38598
+],
+"t": "RU"
+},
+{
+"key": "nav-right.a[11]",
+"tag": "a",
+"section": "nav-right",
+"kind": "text",
+"en": "PL",
+"span": [
+38617,
+38619
+],
+"t": "PL"
+},
+{
+"key": "nav-right.a[12]",
+"tag": "a",
+"section": "nav-right",
+"kind": "text",
+"en": "SV",
+"span": [
+38638,
+38640
+],
+"t": "SV"
+},
+{
+"key": "nav-right.a[13]",
+"tag": "a",
+"section": "nav-right",
+"kind": "text",
+"en": "DA",
+"span": [
+38659,
+38661
+],
+"t": "DA"
+},
+{
+"key": "nav-right.a[14]",
+"tag": "a",
+"section": "nav-right",
+"kind": "text",
+"en": "CS",
+"span": [
+38680,
+38682
+],
+"t": "CS"
+},
+{
+"key": "nav-right.a[15]",
+"tag": "a",
+"section": "nav-right",
+"kind": "text",
+"en": "JA",
+"span": [
+38701,
+38703
+],
+"t": "JA"
+},
+{
+"key": "nav-right.a[16]",
+"tag": "a",
+"section": "nav-right",
+"kind": "text",
+"en": "KO",
+"span": [
+38722,
+38724
+],
+"t": "KO"
+},
+{
+"key": "nav-right.a[17]",
+"tag": "a",
+"section": "nav-right",
+"kind": "text",
+"en": "ZH",
+"span": [
+38743,
+38745
+],
+"t": "ZH"
+},
+{
+"key": "nav-right.a[18]",
+"tag": "a",
+"section": "nav-right",
+"kind": "text",
+"en": "TR",
+"span": [
+38764,
+38766
+],
+"t": "TR"
+},
+{
+"key": "es.span[0]",
+"tag": "span",
+"section": "es",
+"kind": "text",
+"en": "Giza",
+"span": [
+40337,
+40341
+],
+"t": "Giza"
+},
+{
+"key": "es.span[1]",
+"tag": "span",
+"section": "es",
+"kind": "text",
+"en": "The Pyramids and the camel",
+"span": [
+40370,
+40396
+],
+"t": "Pyramiderna och kamelen"
+},
+{
+"key": "es.span[2]",
+"tag": "span",
+"section": "es",
+"kind": "text",
+"en": "Giza",
+"span": [
+40709,
+40713
+],
+"t": "Giza"
+},
+{
+"key": "es.span[3]",
+"tag": "span",
+"section": "es",
+"kind": "text",
+"en": "The Grand Egyptian Museum",
+"span": [
+40742,
+40767
+],
+"t": "Grand Egyptian Museum"
+},
+{
+"key": "es.span[4]",
+"tag": "span",
+"section": "es",
+"kind": "text",
+"en": "Giza",
+"span": [
+41076,
+41080
+],
+"t": "Giza"
+},
+{
+"key": "es.span[5]",
+"tag": "span",
+"section": "es",
+"kind": "text",
+"en": "Ramses II in the grand hall",
+"span": [
+41109,
+41136
+],
+"t": "Ramses II i stora salen"
+},
+{
+"key": "es.span[6]",
+"tag": "span",
+"section": "es",
+"kind": "text",
+"en": "Giza",
+"span": [
+41450,
+41454
+],
+"t": "Giza"
+},
+{
+"key": "es.span[7]",
+"tag": "span",
+"section": "es",
+"kind": "text",
+"en": "The Pyramids through the museum",
+"span": [
+41483,
+41514
+],
+"t": "Pyramiderna genom museet"
+},
+{
+"key": "es.span[8]",
+"tag": "span",
+"section": "es",
+"kind": "text",
+"en": "Saqqara",
+"span": [
+41799,
+41806
+],
+"t": "Saqqara"
+},
+{
+"key": "es.span[9]",
+"tag": "span",
+"section": "es",
+"kind": "text",
+"en": "The Step Pyramid",
+"span": [
+41835,
+41851
+],
+"t": "Trappstegspyramiden"
+},
+{
+"key": "es.span[10]",
+"tag": "span",
+"section": "es",
+"kind": "text",
+"en": "Bahariya",
+"span": [
+42137,
+42145
+],
+"t": "Bahariya"
+},
+{
+"key": "es.span[11]",
+"tag": "span",
+"section": "es",
+"kind": "text",
+"en": "The Black Desert",
+"span": [
+42174,
+42190
+],
+"t": "Svarta öknen"
+},
+{
+"key": "es.span[12]",
+"tag": "span",
+"section": "es",
+"kind": "text",
+"en": "Bahariya",
+"span": [
+42537,
+42545
+],
+"t": "Bahariya"
+},
+{
+"key": "es.span[13]",
+"tag": "span",
+"section": "es",
+"kind": "text",
+"en": "Crystal Mountain",
+"span": [
+42574,
+42590
+],
+"t": "Kristallberget"
+},
+{
+"key": "es.span[14]",
+"tag": "span",
+"section": "es",
+"kind": "text",
+"en": "The White Desert",
+"span": [
+42877,
+42893
+],
+"t": "Vita öknen"
+},
+{
+"key": "es.span[15]",
+"tag": "span",
+"section": "es",
+"kind": "text",
+"en": "The White Desert at sunset",
+"span": [
+42922,
+42948
+],
+"t": "Vita öknen i solnedgången"
+},
+{
+"key": "es.span[16]",
+"tag": "span",
+"section": "es",
+"kind": "text",
+"en": "The White Desert",
+"span": [
+43232,
+43248
+],
+"t": "Vita öknen"
+},
+{
+"key": "es.span[17]",
+"tag": "span",
+"section": "es",
+"kind": "text",
+"en": "The chalk field",
+"span": [
+43277,
+43292
+],
+"t": "Kritfältet"
+},
+{
+"key": "es.span[18]",
+"tag": "span",
+"section": "es",
+"kind": "text",
+"en": "The White Desert",
+"span": [
+43611,
+43627
+],
+"t": "Vita öknen"
+},
+{
+"key": "es.span[19]",
+"tag": "span",
+"section": "es",
+"kind": "text",
+"en": "The Mushroom and the Chicken",
+"span": [
+43656,
+43684
+],
+"t": "Svampen och Hönan"
+},
+{
+"key": "es.span[20]",
+"tag": "span",
+"section": "es",
+"kind": "text",
+"en": "The White Desert",
+"span": [
+43968,
+43984
+],
+"t": "Vita öknen"
+},
+{
+"key": "es.span[21]",
+"tag": "span",
+"section": "es",
+"kind": "text",
+"en": "The stars over the desert",
+"span": [
+44013,
+44038
+],
+"t": "Stjärnorna över öknen"
+},
+{
+"key": "wrap.h1[0]",
+"tag": "h1",
+"section": "wrap",
+"kind": "text",
+"en": "Egypt Discovery & White Desert Safari",
+"span": [
+45093,
+45134
+],
+"t": "Egypt Discovery och safari i Vita öknen"
+},
+{
+"key": "wrap.p[0]",
+"tag": "p",
+"section": "wrap",
+"kind": "text",
+"en": "4 Days / 3 Nights - Cairo & White Desert",
+"span": [
+45195,
+45239
+],
+"t": "4 dagar / 3 nätter - Kairo och Vita öknen"
+},
+{
+"key": "wrap.p[1]",
+"tag": "p",
+"section": "wrap",
+"kind": "text",
+"en": "2 nights in a Cairo hotel + 1 night desert camping",
+"span": [
+45283,
+45333
+],
+"t": "2 nätter på hotell i Kairo + 1 natt i tält i öknen"
+},
+{
+"key": "wrap.div[0]",
+"tag": "div",
+"section": "wrap",
+"kind": "text",
+"en": "Itinerary",
+"span": [
+45358,
+45367
+],
+"t": "Skicka ett WhatsApp, så skickar vi priset och närmaste lediga datum. Vinterdatumen tar snabbt slut."
+},
+{
+"key": "eyebrow.p[0]",
+"tag": "p",
+"section": "eyebrow",
+"kind": "text",
+"en": "Starting and ending in Cairo",
+"span": [
+45376,
+45404
+],
+"t": "Tre av de 15 omdömena, citerade exakt som de skrevs på TripAdvisor."
+},
+{
+"key": "eyebrow.span[0]",
+"tag": "span",
+"section": "eyebrow",
+"kind": "text",
+"en": "Day 1 - Arrival in Cairo | Giza Pyramids & Egyptian Museum",
+"span": [
+45496,
+45558
+],
+"t": "Dag 1 - ankomst till Kairo | pyramiderna i Giza och Egyptiska museet"
+},
+{
+"key": "eyebrow.li[0]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Meet and greet at Cairo International Airport by our representative.",
+"span": [
+45583,
+45651
+],
+"t": "Mottagande på Kairos internationella flygplats av vår representant."
+},
+{
+"key": "eyebrow.li[1]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Assistance with arrival procedures and luggage.",
+"span": [
+45660,
+45707
+],
+"t": "Hjälp med ankomstformaliteter och bagage."
+},
+{
+"key": "eyebrow.li[2]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Private transfer to the Giza Plateau.",
+"span": [
+45716,
+45753
+],
+"t": "Privat transfer till Gizaplatån."
+},
+{
+"key": "eyebrow.li[3]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Great Pyramid of King Khufu.",
+"span": [
+45815,
+45843
+],
+"t": "Kung Khufus stora pyramid."
+},
+{
+"key": "eyebrow.li[4]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Pyramid of King Khafre.",
+"span": [
+45852,
+45875
+],
+"t": "Kung Khafres pyramid."
+},
+{
+"key": "eyebrow.li[5]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Pyramid of King Menkaure.",
+"span": [
+45884,
+45909
+],
+"t": "Kung Menkaures pyramid."
+},
+{
+"key": "eyebrow.li[6]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Enjoy panoramic views of the three pyramids and take memorable photos.",
+"span": [
+45928,
+45998
+],
+"t": "Panoramavy över de tre pyramiderna och minnesvärda foton."
+},
+{
+"key": "eyebrow.li[7]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Visit the Great Sphinx and discover its fascinating history.",
+"span": [
+46007,
+46067
+],
+"t": "Besök vid Stora Sfinxen och dess fascinerande historia."
+},
+{
+"key": "eyebrow.li[8]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Enjoy lunch at a local restaurant.",
+"span": [
+46076,
+46110
+],
+"t": "Lunch på en lokal restaurang."
+},
+{
+"key": "eyebrow.li[9]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Visit the Grand Egyptian Museum and discover its remarkable collection of ancient Egyptian treasures.",
+"span": [
+46119,
+46220
+],
+"t": "Besök på Grand Egyptian Museum och dess enastående samling av forntida egyptiska skatter."
+},
+{
+"key": "eyebrow.li[10]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Transfer to your hotel in Cairo.",
+"span": [
+46229,
+46261
+],
+"t": "Transfer till ditt hotell i Kairo."
+},
+{
+"key": "eyebrow.li[11]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Hotel check-in and overnight in Cairo.",
+"span": [
+46270,
+46308
+],
+"t": "Incheckning på hotellet och övernattning i Kairo."
+},
+{
+"key": "eyebrow.span[1]",
+"tag": "span",
+"section": "eyebrow",
+"kind": "text",
+"en": "Day 2 - Saqqara | Discover Ancient Egypt",
+"span": [
+46411,
+46451
+],
+"t": "Dag 2 - Saqqara | upptäck det forntida Egypten"
+},
+{
+"key": "eyebrow.li[12]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Breakfast at the hotel.",
+"span": [
+46476,
+46499
+],
+"t": "Frukost på hotellet."
+},
+{
+"key": "eyebrow.li[13]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Depart for Saqqara, one of Egypt’s most important archaeological sites.",
+"span": [
+46508,
+46585
+],
+"t": "Avfärd mot Saqqara, en av Egyptens viktigaste arkeologiska platser."
+},
+{
+"key": "eyebrow.li[14]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Visit the Step Pyramid of King Djoser, the oldest major stone pyramid in Egypt.",
+"span": [
+46594,
+46673
+],
+"t": "Besök vid kung Djosers trappstegspyramid, Egyptens äldsta stora stenpyramid."
+},
+{
+"key": "eyebrow.li[15]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Explore the surrounding ancient funerary complex.",
+"span": [
+46682,
+46731
+],
+"t": "Utforska det omgivande forntida gravkomplexet."
+},
+{
+"key": "eyebrow.li[16]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Visit the ancient tombs and discover their beautiful wall paintings and inscriptions.",
+"span": [
+46740,
+46825
+],
+"t": "Besök de forntida gravarna och deras vackra väggmålningar och inskrifter."
+},
+{
+"key": "eyebrow.li[17]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Learn about the history of the Old Kingdom and the development of pyramid construction.",
+"span": [
+46834,
+46921
+],
+"t": "Lär dig om Gamla rikets historia och pyramidbyggandets utveckling."
+},
+{
+"key": "eyebrow.li[18]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Enjoy lunch at a local restaurant.",
+"span": [
+46930,
+46964
+],
+"t": "Lunch på en lokal restaurang."
+},
+{
+"key": "eyebrow.li[19]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Return to Cairo.",
+"span": [
+46973,
+46989
+],
+"t": "Tillbaka till Kairo."
+},
+{
+"key": "eyebrow.li[20]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Free time to relax or explore the city.",
+"span": [
+46998,
+47037
+],
+"t": "Fri tid att koppla av eller utforska staden."
+},
+{
+"key": "eyebrow.li[21]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Overnight at the hotel in Cairo.",
+"span": [
+47046,
+47078
+],
+"t": "Övernattning på hotellet i Kairo."
+},
+{
+"key": "eyebrow.span[2]",
+"tag": "span",
+"section": "eyebrow",
+"kind": "text",
+"en": "Day 3 - Cairo to Bahariya Oasis | Black Desert & White Desert Camping",
+"span": [
+47181,
+47254
+],
+"t": "Dag 3 - Kairo till Bahariyaoasen | Svarta öknen och tältning i Vita öknen"
+},
+{
+"key": "eyebrow.li[22]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Early morning pickup from your hotel.",
+"span": [
+47279,
+47316
+],
+"t": "Upphämtning tidigt på morgonen från ditt hotell."
+},
+{
+"key": "eyebrow.li[23]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Drive from Cairo to Bahariya Oasis (approximately 4-5 hours).",
+"span": [
+47325,
+47386
+],
+"t": "Färd från Kairo till Bahariyaoasen (ungefär 4-5 timmar)."
+},
+{
+"key": "eyebrow.li[24]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Arrival at our guesthouse in Bahariya Oasis.",
+"span": [
+47395,
+47439
+],
+"t": "Framme vid vårt gästhus i Bahariyaoasen."
+},
+{
+"key": "eyebrow.li[25]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Enjoy lunch and refreshments.",
+"span": [
+47448,
+47477
+],
+"t": "Lunch och förfriskningar."
+},
+{
+"key": "eyebrow.li[26]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Meet your local desert safari guide and start your adventure in a 4x4 Jeep.",
+"span": [
+47486,
+47561
+],
+"t": "Möt din lokala safariguide och börja äventyret i en fyrhjulsdriven jeep."
+},
+{
+"key": "eyebrow.li[27]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Explore the Black Desert and its volcanic mountain landscapes.",
+"span": [
+47570,
+47632
+],
+"t": "Utforska Svarta öknen och dess vulkaniska bergslandskap."
+},
+{
+"key": "eyebrow.li[28]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Visit El Heiz Village and the Cold Spring.",
+"span": [
+47641,
+47683
+],
+"t": "Besök i byn El Heiz och vid den kalla källan."
+},
+{
+"key": "eyebrow.li[29]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Stop at Crystal Mountain, famous for its natural crystal formations.",
+"span": [
+47692,
+47760
+],
+"t": "Stopp vid Kristallberget, känt för sina naturliga kristallformationer."
+},
+{
+"key": "eyebrow.li[30]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Continue towards Agabat Valley, known for its spectacular limestone formations.",
+"span": [
+47769,
+47848
+],
+"t": "Fortsätt mot Agabatdalen, känd för sina spektakulära kalkstensformationer."
+},
+{
+"key": "eyebrow.li[31]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Explore the beautiful desert scenery and enjoy photography stops.",
+"span": [
+47857,
+47922
+],
+"t": "Njut av det vackra ökenlandskapet och stanna för foton."
+},
+{
+"key": "eyebrow.li[32]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Arrive at the White Desert National Park.",
+"span": [
+47931,
+47972
+],
+"t": "Framme vid nationalparken Vita öknen."
+},
+{
+"key": "eyebrow.li[33]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Explore the extraordinary white chalk formations.",
+"span": [
+47981,
+48030
+],
+"t": "Utforska de enastående vita kritformationerna."
+},
+{
+"key": "eyebrow.li[34]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Watch the sunset over the White Desert.",
+"span": [
+48039,
+48078
+],
+"t": "Se solnedgången över Vita öknen."
+},
+{
+"key": "eyebrow.li[35]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Set up your campsite in the desert.",
+"span": [
+48087,
+48122
+],
+"t": "Slå upp lägret i öknen."
+},
+{
+"key": "eyebrow.li[36]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Enjoy a traditional Bedouin dinner prepared by your desert team.",
+"span": [
+48131,
+48195
+],
+"t": "Njut av en traditionell beduinmiddag som ditt ökenteam lagat."
+},
+{
+"key": "eyebrow.li[37]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Relax around the campfire and enjoy the incredible starry sky.",
+"span": [
+48204,
+48266
+],
+"t": "Koppla av runt lägerelden och njut av den otroliga stjärnhimlen."
+},
+{
+"key": "eyebrow.li[38]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "First night camping in the White Desert.",
+"span": [
+48275,
+48315
+],
+"t": "Första natten i tält i Vita öknen."
+},
+{
+"key": "eyebrow.span[3]",
+"tag": "span",
+"section": "eyebrow",
+"kind": "text",
+"en": "Day 4 - White Desert Exploration | Return to Cairo",
+"span": [
+48418,
+48468
+],
+"t": "Dag 4 - utforska Vita öknen | tillbaka till Kairo"
+},
+{
+"key": "eyebrow.li[39]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Wake up to the peaceful atmosphere of the White Desert.",
+"span": [
+48493,
+48548
+],
+"t": "Vakna till Vita öknens fridfulla stämning."
+},
+{
+"key": "eyebrow.li[40]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Enjoy breakfast at the campsite.",
+"span": [
+48557,
+48589
+],
+"t": "Frukost i lägret."
+},
+{
+"key": "eyebrow.li[41]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Enjoy the beautiful morning views of the White Desert.",
+"span": [
+48598,
+48652
+],
+"t": "Njut av de vackra morgonvyerna över Vita öknen."
+},
+{
+"key": "eyebrow.li[42]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Continue your 4x4 desert adventure.",
+"span": [
+48661,
+48696
+],
+"t": "Fortsätt äventyret i jeepen."
+},
+{
+"key": "eyebrow.li[43]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Visit Magic Spring and enjoy the surrounding natural scenery.",
+"span": [
+48705,
+48766
+],
+"t": "Besök vid Magic Spring och njut av den omgivande naturen."
+},
+{
+"key": "eyebrow.li[44]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Explore Big Valley and its impressive desert landscapes.",
+"span": [
+48775,
+48831
+],
+"t": "Utforska Big Valley och dess imponerande ökenlandskap."
+},
+{
+"key": "eyebrow.li[45]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Visit Paradise Window, one of the beautiful natural viewpoints in the area.",
+"span": [
+48840,
+48915
+],
+"t": "Besök Paradise Window, en av de vackra naturliga utsiktspunkterna i området."
+},
+{
+"key": "eyebrow.li[46]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Explore the Old White Desert and its unique chalk formations.",
+"span": [
+48924,
+48985
+],
+"t": "Utforska Gamla Vita öknen och dess unika kritformationer."
+},
+{
+"key": "eyebrow.li[47]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Visit the famous Mushroom and Chicken rock formations.",
+"span": [
+48994,
+49048
+],
+"t": "Besök de berömda formationerna Svampen och Hönan."
+},
+{
+"key": "eyebrow.li[48]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Discover more extraordinary natural sculptures shaped by wind over thousands of years.",
+"span": [
+49057,
+49143
+],
+"t": "Upptäck fler enastående naturskulpturer formade av vind under tusentals år."
+},
+{
+"key": "eyebrow.li[49]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Enjoy lunch in the desert.",
+"span": [
+49152,
+49178
+],
+"t": "Lunch i öknen."
+},
+{
+"key": "eyebrow.li[50]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Continue exploring the White Desert with stops for photography and relaxation.",
+"span": [
+49187,
+49265
+],
+"t": "Fortsätt utforska Vita öknen med stopp för foto och vila."
+},
+{
+"key": "eyebrow.li[51]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Pack your camping equipment and prepare for departure.",
+"span": [
+49274,
+49328
+],
+"t": "Packa tältutrustningen och förbered avfärd."
+},
+{
+"key": "eyebrow.li[52]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Leave the White Desert and drive back towards Bahariya Oasis.",
+"span": [
+49337,
+49398
+],
+"t": "Lämna Vita öknen och kör tillbaka mot Bahariyaoasen."
+},
+{
+"key": "eyebrow.li[53]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Continue the journey from Bahariya Oasis to Cairo.",
+"span": [
+49407,
+49457
+],
+"t": "Fortsätt resan från Bahariyaoasen till Kairo."
+},
+{
+"key": "eyebrow.li[54]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Drop-off at Cairo International Airport or your preferred location.",
+"span": [
+49466,
+49533
+],
+"t": "Avlämning på Kairos internationella flygplats eller önskad plats."
+},
+{
+"key": "eyebrow.div[0]",
+"tag": "div",
+"section": "eyebrow",
+"kind": "text",
+"en": "What’s included",
+"span": [
+49598,
+49619
+],
+"t": "Översikt"
+},
+{
+"key": "eyebrow.h2[0]",
+"tag": "h2",
+"section": "eyebrow",
+"kind": "text",
+"en": "Everything on this trip, in the price.",
+"span": [
+49629,
+49667
+],
+"t": "Hela turen i korthet."
+},
+{
+"key": "eyebrow.li[55]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Airport meet and greet service.",
+"span": [
+49697,
+49728
+],
+"t": "Mottagande på flygplatsen."
+},
+{
+"key": "eyebrow.li[56]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Private airport transfers.",
+"span": [
+49737,
+49763
+],
+"t": "Privata flygplatstransferer."
+},
+{
+"key": "eyebrow.li[57]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Private air-conditioned transportation throughout the itinerary.",
+"span": [
+49772,
+49836
+],
+"t": "Privat klimatiserad transport genom hela programmet."
+},
+{
+"key": "eyebrow.li[58]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "2 nights accommodation in a Cairo hotel.",
+"span": [
+49845,
+49885
+],
+"t": "2 nätter på hotell i Kairo."
+},
+{
+"key": "eyebrow.li[59]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "1 night camping in the White Desert.",
+"span": [
+49894,
+49930
+],
+"t": "1 natt i tält i Vita öknen."
+},
+{
+"key": "eyebrow.li[60]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "4x4 Jeep safari in the Western Desert.",
+"span": [
+49939,
+49977
+],
+"t": "Safari med fyrhjulsdriven jeep i Västra öknen."
+},
+{
+"key": "eyebrow.li[61]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Professional local desert safari guide.",
+"span": [
+49986,
+50025
+],
+"t": "Professionell lokal safariguide."
+},
+{
+"key": "eyebrow.li[62]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "All camping equipment (tents, mattresses and sleeping bags).",
+"span": [
+50034,
+50094
+],
+"t": "All tältutrustning (tält, madrasser och sovsäckar)."
+},
+{
+"key": "eyebrow.li[63]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Meals during the desert safari.",
+"span": [
+50103,
+50134
+],
+"t": "Måltider under safarin i öknen."
+},
+{
+"key": "eyebrow.li[64]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Breakfast at the Cairo hotel.",
+"span": [
+50143,
+50172
+],
+"t": "Frukost på hotellet i Kairo."
+},
+{
+"key": "eyebrow.li[65]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Bottled water and soft drinks during the desert safari.",
+"span": [
+50181,
+50236
+],
+"t": "Vatten på flaska och läsk under safarin."
+},
+{
+"key": "eyebrow.li[66]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Entrance fees and permits for the mentioned desert safari areas.",
+"span": [
+50245,
+50309
+],
+"t": "Entréavgifter och tillstånd för de nämnda safariområdena."
+},
+{
+"key": "eyebrow.li[67]",
+"tag": "li",
+"section": "eyebrow",
+"kind": "text",
+"en": "Not included: entrance tickets to the Grand Egyptian Museum, the Pyramids and Saqqara.",
+"span": [
+50351,
+50437
+],
+"t": "Ingår inte: inträdesbiljetter till Grand Egyptian Museum, pyramiderna och Saqqara."
+},
+{
+"key": "eyebrow.p[1]",
+"tag": "p",
+"section": "eyebrow",
+"kind": "text",
+"en": "Explore White Desert",
+"span": [
+50490,
+50510
+],
+"t": "Explore White Desert"
+},
+{
+"key": "eyebrow.p[2]",
+"tag": "p",
+"section": "eyebrow",
+"kind": "text",
+"en": "Discover Ancient Egypt. Experience the Magic of the Desert.",
+"span": [
+50540,
+50599
+],
+"t": "Upptäck det forntida Egypten. Upplev magin i öknen."
+},
+{
+"key": "ewd-top-price.span[0]",
+"tag": "span",
+"section": "ewd-top-price",
+"kind": "text",
+"en": "from $595",
+"span": [
+50977,
+50986
+],
+"t": "från $595"
+},
+{
+"key": "ewd-top-price.span[1]",
+"tag": "span",
+"section": "ewd-top-price",
+"kind": "text",
+"en": "per person, and you pay after the trip",
+"span": [
+51038,
+51076
+],
+"t": "per person, och du betalar efter resan"
+},
+{
+"key": "ewd-top-price.p[0]",
+"tag": "p",
+"section": "ewd-top-price",
+"kind": "text",
+"en": "Or send the form below and we reply within 10 minutes.",
+"span": [
+52380,
+52434
+],
+"t": "Eller skicka formuläret nedan så svarar vi inom 10 minuter."
+},
+{
+"key": "ewd-top-price.h2[0]",
+"tag": "h2",
+"section": "ewd-top-price",
+"kind": "text",
+"en": "Tell us your date",
+"span": [
+52475,
+52492
+],
+"t": "Berätta ditt datum"
+},
+{
+"key": "ewd-top-price.span[2]",
+"tag": "span",
+"section": "ewd-top-price",
+"kind": "text",
+"en": "Your name",
+"span": [
+52575,
+52584
+],
+"t": "Ditt namn"
+},
+{
+"key": "ewd-top-price.span[3]",
+"tag": "span",
+"section": "ewd-top-price",
+"kind": "text",
+"en": "Your date",
+"span": [
+52689,
+52698
+],
+"t": "Ditt datum"
+},
+{
+"key": "ewd-top-price.span[4]",
+"tag": "span",
+"section": "ewd-top-price",
+"kind": "text",
+"en": "People",
+"span": [
+52776,
+52782
+],
+"t": "Antal personer"
+},
+{
+"key": "ewd-top-price.span[5]",
+"tag": "span",
+"section": "ewd-top-price",
+"kind": "text",
+"en": "WhatsApp number",
+"span": [
+53032,
+53047
+],
+"t": "WhatsApp-nummer"
+},
+{
+"key": "ewd-top-price.span[6]",
+"tag": "span",
+"section": "ewd-top-price",
+"kind": "text",
+"en": "Email (optional)",
+"span": [
+53150,
+53166
+],
+"t": "E-post (valfritt)"
+},
+{
+"key": "ewd-top-price.span[7]",
+"tag": "span",
+"section": "ewd-top-price",
+"kind": "text",
+"en": "Pickup area in Cairo",
+"span": [
+53266,
+53286
+],
+"t": "Upphämtningsområde i Kairo"
+},
+{
+"key": "ewd-top-price.span[8]",
+"tag": "span",
+"section": "ewd-top-price",
+"kind": "text",
+"en": "Anything we should know (optional)",
+"span": [
+53439,
+53473
+],
+"t": "Något vi bör veta (valfritt)"
+},
+{
+"key": "enq-actions.button[0]",
+"tag": "button",
+"section": "enq-actions",
+"kind": "text",
+"en": "Send enquiry",
+"span": [
+53801,
+53813
+],
+"t": "Skicka förfrågan"
+},
+{
+"key": "wrap.p[2]",
+"tag": "p",
+"section": "wrap",
+"kind": "text",
+"en": "The white marker is the White Desert, about 500 km southwest of Cairo - we drive you there and back.",
+"span": [
+54369,
+54469
+],
+"t": "“A beautiful, peaceful, moonlit night in the White Desert, with tea by the fire. Karim was a great guide, and I really appreciated the relaxed pace of the experience. Highly recommended!”"
+},
+{
+"key": "wrap.div[1]",
+"tag": "div",
+"section": "wrap",
+"kind": "text",
+"en": "All four programs",
+"span": [
+54604,
+54621
+],
+"t": "Alla fyra program"
+},
+{
+"key": "eyebrow.h2[1]",
+"tag": "h2",
+"section": "eyebrow",
+"kind": "text",
+"en": "Other ways to do this trip.",
+"span": [
+54631,
+54658
+],
+"t": "Andra sätt att göra den här resan."
+},
+{
+"key": "eyebrow.p[3]",
+"tag": "p",
+"section": "eyebrow",
+"kind": "text",
+"en": "Every program starts and ends at any address in Cairo you choose, with the same Bedouin team and the same 4x4.",
+"span": [
+54679,
+54789
+],
+"t": "Varje program börjar och slutar på valfri adress i Kairo, med samma beduinteam och samma jeep."
+},
+{
+"key": "eyebrow.a[6]",
+"tag": "a",
+"section": "eyebrow",
+"kind": "text",
+"en": "01 · White Desert Safari",
+"span": [
+54960,
+54991
+],
+"t": "01 · Safari i Vita öknen"
+},
+{
+"key": "eyebrow.a[7]",
+"tag": "a",
+"section": "eyebrow",
+"kind": "text",
+"en": "02 · White Desert Explorer",
+"span": [
+55151,
+55184
+],
+"t": "02 · White Desert Explorer"
+},
+{
+"key": "eyebrow.a[8]",
+"tag": "a",
+"section": "eyebrow",
+"kind": "text",
+"en": "03 · White Desert & Bahariya Adventure",
+"span": [
+55345,
+55394
+],
+"t": "03 · Äventyret Vita öknen och Bahariya"
+},
+{
+"key": "eyebrow.a[9]",
+"tag": "a",
+"section": "eyebrow",
+"kind": "text",
+"en": "04 · White Desert, Bahariya & Gara Cave",
+"span": [
+55553,
+55603
+],
+"t": "04 · Vita öknen, Bahariya och Garagrottan"
+},
+{
+"key": "wrap.div[2]",
+"tag": "div",
+"section": "wrap",
+"kind": "text",
+"en": "Reviews",
+"span": [
+55728,
+55735
+],
+"t": "Omdömen"
+},
+{
+"key": "eyebrow.h2[2]",
+"tag": "h2",
+"section": "eyebrow",
+"kind": "text",
+"en": "What travelers say.",
+"span": [
+55745,
+55764
+],
+"t": "Vad resenärerna säger."
+},
+{
+"key": "score.div[0]",
+"tag": "div",
+"section": "score",
+"kind": "text",
+"en": "★★★★★",
+"span": [
+55841,
+55876
+],
+"t": "★★★★★"
+},
+{
+"key": "stars.b[0]",
+"tag": "b",
+"section": "stars",
+"kind": "text",
+"en": "5.0 out of 5 from 15 reviews on TripAdvisor.",
+"span": [
+55940,
+55984
+],
+"t": "5,0 av 5 från 15 omdömen på TripAdvisor."
+},
+{
+"key": "stars.b[1]",
+"tag": "b",
+"section": "stars",
+"kind": "text",
+"en": "Explore White Desert Bawiti",
+"span": [
+56069,
+56096
+],
+"t": "Explore White Desert Bawiti"
+},
+{
+"key": "stars.a[0]",
+"tag": "a",
+"section": "stars",
+"kind": "text",
+"en": "Read the reviews on TripAdvisor →",
+"span": [
+56400,
+56438
+],
+"t": "Läs omdömena på TripAdvisor →"
+},
+{
+"key": "stars.div[0]",
+"tag": "div",
+"section": "stars",
+"kind": "text",
+"en": "★★★★★",
+"span": [
+56719,
+56754
+],
+"t": "★★★★★"
+},
+{
+"key": "stars.p[0]",
+"tag": "p",
+"section": "stars",
+"kind": "text",
+"en": "\"Dinner was incredible: wood-fired meat, soup, vegetables and rice. … We were also lucky enough to see shooting stars!\"",
+"span": [
+56788,
+56907
+],
+"t": "\"Dinner was incredible: wood-fired meat, soup, vegetables and rice. … We were also lucky enough to see shooting stars!\""
+},
+{
+"key": "stars.b[2]",
+"tag": "b",
+"section": "stars",
+"kind": "text",
+"en": "Anaëlle O",
+"span": [
+56972,
+56986
+],
+"t": "Anaëlle O"
+},
+{
+"key": "stars.div[1]",
+"tag": "div",
+"section": "stars",
+"kind": "text",
+"en": "★★★★★",
+"span": [
+57180,
+57215
+],
+"t": "★★★★★"
+},
+{
+"key": "stars.p[1]",
+"tag": "p",
+"section": "stars",
+"kind": "text",
+"en": "\"A beautiful, peaceful, moonlit night in the White Desert, with tea by the fire. Karim was a great guide, and I really appreciated the relaxed pace of the experience. Highly recommended!\"",
+"span": [
+57249,
+57436
+],
+"t": "\"A beautiful, peaceful, moonlit night in the White Desert, with tea by the fire. Karim was a great guide, and I really appreciated the relaxed pace of the experience. Highly recommended!\""
+},
+{
+"key": "stars.b[3]",
+"tag": "b",
+"section": "stars",
+"kind": "text",
+"en": "Flo K",
+"span": [
+57501,
+57506
+],
+"t": "Flo K"
+},
+{
+"key": "stars.div[2]",
+"tag": "div",
+"section": "stars",
+"kind": "text",
+"en": "★★★★★",
+"span": [
+57700,
+57735
+],
+"t": "★★★★★"
+},
+{
+"key": "stars.p[2]",
+"tag": "p",
+"section": "stars",
+"kind": "text",
+"en": "\"It was a perfect experience in every way, and the team was very respectful and polite. A hospitable and fun team.\"",
+"span": [
+57769,
+57884
+],
+"t": "\"It was a perfect experience in every way, and the team was very respectful and polite. A hospitable and fun team.\""
+},
+{
+"key": "stars.b[4]",
+"tag": "b",
+"section": "stars",
+"kind": "text",
+"en": "Mehmetcan K",
+"span": [
+57949,
+57960
+],
+"t": "Mehmetcan K"
+},
+{
+"key": "wrap.div[3]",
+"tag": "div",
+"section": "wrap",
+"kind": "text",
+"en": "FAQ",
+"span": [
+58222,
+58225
+],
+"t": "FAQ"
+},
+{
+"key": "eyebrow.h2[3]",
+"tag": "h2",
+"section": "eyebrow",
+"kind": "text",
+"en": "Questions, answered.",
+"span": [
+58235,
+58255
+],
+"t": "Frågor, besvarade."
+},
+{
+"key": "eyebrow.summary[0]",
+"tag": "summary",
+"section": "eyebrow",
+"kind": "text",
+"en": "How do I book and pay?",
+"span": [
+58278,
+58300
+],
+"t": "Hur bokar och betalar jag?"
+},
+{
+"key": "eyebrow.a[10]",
+"tag": "a",
+"section": "eyebrow",
+"kind": "text",
+"en": "what is included and what is not",
+"span": [
+58528,
+58560
+],
+"t": "vad som ingår och vad som inte gör det"
+},
+{
+"key": "eyebrow.a[11]",
+"tag": "a",
+"section": "eyebrow",
+"kind": "text",
+"en": "booking, payment and cancellation policy",
+"span": [
+58655,
+58695
+],
+"t": "boknings-, betalnings- och avbokningsvillkor"
+},
+{
+"key": "eyebrow.summary[1]",
+"tag": "summary",
+"section": "eyebrow",
+"kind": "text",
+"en": "When does the trip start and end?",
+"span": [
+58732,
+58765
+],
+"t": "När börjar och slutar resan?"
+},
+{
+"key": "eyebrow.a[12]",
+"tag": "a",
+"section": "eyebrow",
+"kind": "text",
+"en": "how pickup in Cairo works",
+"span": [
+59043,
+59068
+],
+"t": "hur upphämtningen i Kairo fungerar"
+},
+{
+"key": "eyebrow.a[13]",
+"tag": "a",
+"section": "eyebrow",
+"kind": "text",
+"en": "whether the desert fits your stop",
+"span": [
+59164,
+59197
+],
+"t": "om öknen passar ditt stopp"
+},
+{
+"key": "eyebrow.summary[2]",
+"tag": "summary",
+"section": "eyebrow",
+"kind": "text",
+"en": "Is the trip suitable for solo travelers and women?",
+"span": [
+59234,
+59284
+],
+"t": "Passar resan ensamresenärer och kvinnor?"
+},
+{
+"key": "eyebrow.p[4]",
+"tag": "p",
+"section": "eyebrow",
+"kind": "text",
+"en": "Yes. Trips run in small groups of 1 to 10 people, and many of our guests are women traveling solo from Europe. You are part of a friendly group the whole way.",
+"span": [
+59297,
+59455
+],
+"t": "Ja. Resorna går i små grupper på 1 till 10 personer, och många av våra gäster är kvinnor som reser ensamma från Europa. Du är en del av en vänlig grupp hela vägen."
+},
+{
+"key": "eyebrow.summary[3]",
+"tag": "summary",
+"section": "eyebrow",
+"kind": "text",
+"en": "What should I bring?",
+"span": [
+59487,
+59507
+],
+"t": "Vad ska jag ta med?"
+},
+{
+"key": "eyebrow.p[5]",
+"tag": "p",
+"section": "eyebrow",
+"kind": "text",
+"en": "Warm layers for the desert night, sunscreen, sunglasses and a camera. We handle the driving, the camp and the cooking.",
+"span": [
+59520,
+59638
+],
+"t": "Varma kläder för ökenmatten, solskydd, solglasögon och en kamera. Vi sköter körningen, lägret och matlagningen."
+},
+{
+"key": "eyebrow.summary[4]",
+"tag": "summary",
+"section": "eyebrow",
+"kind": "text",
+"en": "Which languages do you speak?",
+"span": [
+59670,
+59699
+],
+"t": "Vilka språk talar ni?"
+},
+{
+"key": "eyebrow.p[6]",
+"tag": "p",
+"section": "eyebrow",
+"kind": "text",
+"en": "The guides on the trip speak Arabic and English. Our team also answers messages in French, Italian, German, Korean and Spanish.",
+"span": [
+59712,
+59839
+],
+"t": "Guiderna på resan talar arabiska och engelska. Vårt team svarar också på meddelanden på franska, italienska, tyska, koreanska och spanska."
+},
+{
+"key": "eyebrow.summary[5]",
+"tag": "summary",
+"section": "eyebrow",
+"kind": "text",
+"en": "Can we bring alcohol?",
+"span": [
+59871,
+59892
+],
+"t": "Får vi ta med alkohol?"
+},
+{
+"key": "eyebrow.p[7]",
+"tag": "p",
+"section": "eyebrow",
+"kind": "text",
+"en": "Ask us when you book; the answer depends on the group and the camp, and we would rather tell you honestly in the chat than have you guess.",
+"span": [
+59905,
+60043
+],
+"t": "Fråga oss när du bokar; svaret beror på gruppen och lägret, och vi säger det hellre ärligt i chatten än låter dig gissa."
+},
+{
+"key": "eyebrow.summary[6]",
+"tag": "summary",
+"section": "eyebrow",
+"kind": "text",
+"en": "What if the night is cloudy?",
+"span": [
+60075,
+60103
+],
+"t": "Tänk om natten är molnig?"
+},
+{
+"key": "eyebrow.p[8]",
+"tag": "p",
+"section": "eyebrow",
+"kind": "text",
+"en": "Then it is cloudy. The trip does not depend on the stars, and a cloudy night in the desert is still a night in the desert.",
+"span": [
+60116,
+60238
+],
+"t": "Då är det molnigt. Resan hänger inte på stjärnorna, och en molnig natt i öknen är fortfarande en natt i öknen."
+},
+{
+"key": "eyebrow.summary[7]",
+"tag": "summary",
+"section": "eyebrow",
+"kind": "text",
+"en": "Where do I leave my luggage?",
+"span": [
+60270,
+60298
+],
+"t": "Var lämnar jag mitt bagage?"
+},
+{
+"key": "eyebrow.p[9]",
+"tag": "p",
+"section": "eyebrow",
+"kind": "text",
+"en": "At your hotel in Cairo before you set off, or at the guesthouse in Bahariya on the way back. Bring a small bag for the two camping nights; there is no room for a suitcase in the 4x4 with four people in it.",
+"span": [
+60311,
+60516
+],
+"t": "På ditt hotell i Kairo innan du åker, eller i gästhuset i Bahariya på vägen tillbaka. Ta med en liten väska för de två tältnätterna; det finns inte plats för en resväska i jeepen med fyra personer i den."
+},
+{
+"key": "eyebrow.summary[8]",
+"tag": "summary",
+"section": "eyebrow",
+"kind": "text",
+"en": "What if someone gets ill at camp?",
+"span": [
+60548,
+60581
+],
+"t": "Tänk om någon blir sjuk i lägret?"
+},
+{
+"key": "eyebrow.p[10]",
+"tag": "p",
+"section": "eyebrow",
+"kind": "text",
+"en": "Tell your guide. Blankets are at the camp and the car is there; the honest limit is that a doctor is in Bahariya or Cairo, not in the desert, which is why we ask about medical conditions before you book.",
+"span": [
+60594,
+60797
+],
+"t": "Säg till din guide. Filtarna finns i lägret och bilen är där; den ärliga gränsen är att en läkare finns i Bahariya eller Kairo, inte i öknen, och därför frågar vi om sjukdomar innan du bokar."
+},
+{
+"key": "wrap.h2[0]",
+"tag": "h2",
+"section": "wrap",
+"kind": "text",
+"en": "Ready to sleep under the stars?",
+"span": [
+60882,
+60913
+],
+"t": "Vad gästerna säger"
+},
+{
+"key": "wrap.p[3]",
+"tag": "p",
+"section": "wrap",
+"kind": "text",
+"en": "Message us on WhatsApp and we'll send you the price and the next available dates. Winter dates fill up fast.",
+"span": [
+60921,
+61029
+],
+"t": "“Karim and his cousin made our trip of 4 women safe and enjoyable. White desert is so beautiful, no words can describe it. Food under stars and in his home was delicious.”"
+},
+{
+"key": "wrap.a[0]",
+"tag": "a",
+"section": "wrap",
+"kind": "text",
+"en": "Ask us on WhatsApp →",
+"span": [
+62601,
+62626
+],
+"t": "Fråga oss på WhatsApp →"
+},
+{
+"key": "ewd-proof.b[0]",
+"tag": "b",
+"section": "ewd-proof",
+"kind": "text",
+"en": "Why travelers trust us:",
+"span": [
+62817,
+62840
+],
+"t": "Varför resenärer litar på oss:"
+},
+{
+"key": "ewd-proof.a[0]",
+"tag": "a",
+"section": "ewd-proof",
+"kind": "text",
+"en": "read them",
+"span": [
+62944,
+62953
+],
+"t": "läs dem"
+},
+{
+"key": "wrap.a[1]",
+"tag": "a",
+"section": "wrap",
+"kind": "text",
+"en": "Leave a review on Google",
+"span": [
+63211,
+63235
+],
+"t": "Läs alla 15 på TripAdvisor →"
+},
+{
+"key": "wrap.div[4]",
+"tag": "div",
+"section": "wrap",
+"kind": "text",
+"en": "Find us",
+"span": [
+63388,
+63395
+],
+"t": "Hitta oss"
+},
+{
+"key": "eyebrow.h2[4]",
+"tag": "h2",
+"section": "eyebrow",
+"kind": "text",
+"en": "Where else to find us",
+"span": [
+63405,
+63426
+],
+"t": "Var du mer hittar oss"
+},
+{
+"key": "eyebrow.p[11]",
+"tag": "p",
+"section": "eyebrow",
+"kind": "text",
+"en": "Our accounts on the platforms you already use, and the listings you can check before you book.",
+"span": [
+63447,
+63541
+],
+"t": "Våra konton på plattformar du redan använder, och de listningar du kan kontrollera innan du bokar."
+},
+{
+"key": "wrap.h2[1]",
+"tag": "h2",
+"section": "wrap",
+"kind": "text",
+"en": "Where this trip goes next",
+"span": [
+70133,
+70158
+],
+"t": "Vad priset omfattar"
+},
+{
+"key": "wrap.a[2]",
+"tag": "a",
+"section": "wrap",
+"kind": "text",
+"en": "The White Desert, the place",
+"span": [
+70215,
+70242
+],
+"t": "Vita öknen, platsen"
+},
+{
+"key": "wrap.a[3]",
+"tag": "a",
+"section": "wrap",
+"kind": "text",
+"en": "Is the White Desert worth it?",
+"span": [
+70347,
+70376
+],
+"t": "Är Vita öknen värt det?"
+},
+{
+"key": "wrap.a[4]",
+"tag": "a",
+"section": "wrap",
+"kind": "text",
+"en": "Overnight camping in the White Desert from Cairo",
+"span": [
+70486,
+70534
+],
+"t": "Övernattning i tält i Vita öknen från Kairo"
+},
+{
+"key": "wrap.a[5]",
+"tag": "a",
+"section": "wrap",
+"kind": "text",
+"en": "The best time to visit the White Desert",
+"span": [
+70644,
+70683
+],
+"t": "Bästa tiden att besöka Vita öknen"
+},
+{
+"key": "wrap.a[6]",
+"tag": "a",
+"section": "wrap",
+"kind": "text",
+"en": "What to pack for a night in the White Desert",
+"span": [
+70804,
+70848
+],
+"t": "Vad du packar för en natt i Vita öknen"
+},
+{
+"key": "wrap.a[7]",
+"tag": "a",
+"section": "wrap",
+"kind": "text",
+"en": "The Black Desert, Egypt",
+"span": [
+70949,
+70972
+],
+"t": "Svarta öknen, Egypten"
+},
+{
+"key": "wrap.a[8]",
+"tag": "a",
+"section": "wrap",
+"kind": "text",
+"en": "White Desert tour price",
+"span": [
+71084,
+71107
+],
+"t": "pris för turen till Vita öknen"
+},
+{
+"key": "wrap.a[9]",
+"tag": "a",
+"section": "wrap",
+"kind": "text",
+"en": "Bahariya White Desert tour",
+"span": [
+71220,
+71246
+],
+"t": "Tur till Bahariya och Vita öknen"
+},
+{
+"key": "wrap.a[10]",
+"tag": "a",
+"section": "wrap",
+"kind": "text",
+"en": "Three-day White Desert safari with Gara Cave",
+"span": [
+71351,
+71395
+],
+"t": "Tredagars safari i Vita öknen med Garagrottan"
+},
+{
+"key": "wrap.a[11]",
+"tag": "a",
+"section": "wrap",
+"kind": "text",
+"en": "Pickup in Cairo",
+"span": [
+71491,
+71506
+],
+"t": "Upphämtning i Kairo"
+},
+{
+"key": "wrap.a[12]",
+"tag": "a",
+"section": "wrap",
+"kind": "text",
+"en": "Stargazing in the White Desert",
+"span": [
+71591,
+71621
+],
+"t": "Stjärnskådning i Vita öknen"
+},
+{
+"key": "wrap.a[13]",
+"tag": "a",
+"section": "wrap",
+"kind": "text",
+"en": "White Desert photography tour",
+"span": [
+71709,
+71738
+],
+"t": "Fototur i Vita öknen"
+},
+{
+"key": "wrap.a[14]",
+"tag": "a",
+"section": "wrap",
+"kind": "text",
+"en": "White Desert travel guides",
+"span": [
+71807,
+71833
+],
+"t": "Guider om Vita öknen"
+},
+{
+"key": "wrap.a[15]",
+"tag": "a",
+"section": "wrap",
+"kind": "text",
+"en": "Reviews from real trips",
+"span": [
+71904,
+71927
+],
+"t": "Omdömen från riktiga resor"
+},
+{
+"key": "wrap.a[16]",
+"tag": "a",
+"section": "wrap",
+"kind": "text",
+"en": "All White Desert questions",
+"span": [
+71989,
+72015
+],
+"t": "Alla frågor om Vita öknen"
+},
+{
+"key": "wrap.a[17]",
+"tag": "a",
+"section": "wrap",
+"kind": "text",
+"en": "New Year in the White Desert",
+"span": [
+72078,
+72106
+],
+"t": "Nyår i Vita öknen"
+},
+{
+"key": "wrap.a[18]",
+"tag": "a",
+"section": "wrap",
+"kind": "text",
+"en": "Valentine's in the White Desert",
+"span": [
+72171,
+72202
+],
+"t": "Alla hjärtans dag i Vita öknen"
+},
+{
+"key": "wrap.a[19]",
+"tag": "a",
+"section": "wrap",
+"kind": "text",
+"en": "Orthodox Christmas in the White Desert",
+"span": [
+72281,
+72319
+],
+"t": "Ortodox jul i Vita öknen"
+},
+{
+"key": "wrap.b[0]",
+"tag": "b",
+"section": "wrap",
+"kind": "text",
+"en": "Explore White Desert",
+"span": [
+72667,
+72687
+],
+"t": "Explore White Desert"
+},
+{
+"key": "footnav.a[0]",
+"tag": "a",
+"section": "footnav",
+"kind": "text",
+"en": "Home",
+"span": [
+72750,
+72754
+],
+"t": "Hem"
+},
+{
+"key": "footnav.a[1]",
+"tag": "a",
+"section": "footnav",
+"kind": "text",
+"en": "Itinerary",
+"span": [
+72797,
+72806
+],
+"t": "Skicka ett WhatsApp, så skickar vi priset och närmaste lediga datum. Vinterdatumen tar snabbt slut."
+},
+{
+"key": "footnav.a[2]",
+"tag": "a",
+"section": "footnav",
+"kind": "text",
+"en": "FAQ",
+"span": [
+72826,
+72829
+],
+"t": "FAQ"
+},
+{
+"key": "footguides.a[0]",
+"tag": "a",
+"section": "footguides",
+"kind": "text",
+"en": "All guides",
+"span": [
+72882,
+72892
+],
+"t": "Alla guider"
+},
+{
+"key": "social.a[0]",
+"tag": "a",
+"section": "social",
+"kind": "text",
+"en": "Instagram",
+"span": [
+72995,
+73004
+],
+"t": "Instagram"
+},
+{
+"key": "social.a[1]",
+"tag": "a",
+"section": "social",
+"kind": "text",
+"en": "Facebook",
+"span": [
+73088,
+73096
+],
+"t": "Facebook"
+},
+{
+"key": "social.a[2]",
+"tag": "a",
+"section": "social",
+"kind": "text",
+"en": "TripAdvisor",
+"span": [
+73254,
+73265
+],
+"t": "TripAdvisor"
+},
+{
+"key": "social.a[3]",
+"tag": "a",
+"section": "social",
+"kind": "text",
+"en": "WhatsApp +20 127 822 0004",
+"span": [
+73671,
+73696
+],
+"t": "WhatsApp +20 127 822 0004"
+},
+{
+"key": "social.a[4]",
+"tag": "a",
+"section": "social",
+"kind": "text",
+"en": "LINE",
+"span": [
+73833,
+73837
+],
+"t": "LINE"
+},
+{
+"key": "social.a[5]",
+"tag": "a",
+"section": "social",
+"kind": "text",
+"en": "KakaoTalk",
+"span": [
+73997,
+74006
+],
+"t": "KakaoTalk"
+},
+{
+"key": "social.a[6]",
+"tag": "a",
+"section": "social",
+"kind": "text",
+"en": "Brownbook",
+"span": [
+74176,
+74185
+],
+"t": "Brownbook"
+},
+{
+"key": "social.a[7]",
+"tag": "a",
+"section": "social",
+"kind": "text",
+"en": "Tradel",
+"span": [
+74304,
+74310
+],
+"t": "Tradel"
+},
+{
+"key": "social.a[8]",
+"tag": "a",
+"section": "social",
+"kind": "text",
+"en": "Linktree",
+"span": [
+74412,
+74420
+],
+"t": "Linktree"
+},
+{
+"key": "social.a[9]",
+"tag": "a",
+"section": "social",
+"kind": "text",
+"en": "Flickr",
+"span": [
+74530,
+74536
+],
+"t": "Flickr"
+},
+{
+"key": "social.a[10]",
+"tag": "a",
+"section": "social",
+"kind": "text",
+"en": "Reddit",
+"span": [
+74649,
+74655
+],
+"t": "Reddit"
+},
+{
+"key": "social.a[11]",
+"tag": "a",
+"section": "social",
+"kind": "text",
+"en": "Atlas Obscura",
+"span": [
+74774,
+74787
+],
+"t": "Atlas Obscura"
+},
+{
+"key": "social.a[12]",
+"tag": "a",
+"section": "social",
+"kind": "text",
+"en": "WorldTourOperators",
+"span": [
+74883,
+74901
+],
+"t": "WorldTourOperators"
+},
+{
+"key": "social.a[13]",
+"tag": "a",
+"section": "social",
+"kind": "text",
+"en": "Storeboard",
+"span": [
+75012,
+75022
+],
+"t": "Storeboard"
+},
+{
+"key": "social.a[14]",
+"tag": "a",
+"section": "social",
+"kind": "text",
+"en": "LinkCentre",
+"span": [
+75139,
+75149
+],
+"t": "LinkCentre"
+},
+{
+"key": "social.a[15]",
+"tag": "a",
+"section": "social",
+"kind": "text",
+"en": "White Desert National Park",
+"span": [
+75348,
+75374
+],
+"t": "Nationalparken Vita öknen"
+},
+{
+"key": "social.a[16]",
+"tag": "a",
+"section": "social",
+"kind": "text",
+"en": "Black and White Desert",
+"span": [
+75454,
+75476
+],
+"t": "Svarta och Vita öknen"
+},
+{
+"key": "social.small[0]",
+"tag": "small",
+"section": "social",
+"kind": "text",
+"en": "© 2026 Explore White Desert · Cairo, Egypt · Office: open 24 hours, every day · All photos from our own trips",
+"span": [
+75493,
+75628
+],
+"t": "© 2026 Explore White Desert · Kairo, Egypten · Alla foton från våra egna turer"
+},
+{
+"key": "foot-meta.a[0]",
+"tag": "a",
+"section": "foot-meta",
+"kind": "text",
+"en": "Explore White Desert",
+"span": [
+75800,
+75820
+],
+"t": "Explore White Desert"
+},
+{
+"key": "foot-meta.a[1]",
+"tag": "a",
+"section": "foot-meta",
+"kind": "text",
+"en": "+20 127 822 0004",
+"span": [
+76315,
+76331
+],
+"t": "+20 127 822 0004"
+},
+{
+"key": "foot-meta.span[0]",
+"tag": "span",
+"section": "foot-meta",
+"kind": "text",
+"en": "We reply on WhatsApp within 10 minutes, 24 hours a day.",
+"span": [
+76364,
+76419
+],
+"t": "Vi svarar på WhatsApp inom 10 minuter, dygnet runt."
+},
+{
+"key": "foot-meta.p[0]",
+"tag": "p",
+"section": "foot-meta",
+"kind": "text",
+"en": "Photographs from Wikimedia Commons, resized and used under their licences: Grand Egyptian Museum facade by Slyronit, CC BY-SA 4.0; Ramses II in the grand hall by Holger Uwe Schmitt, CC BY-SA 4.0; the Pyramids seen from the Grand Egyptian Museum by Caoimheen3, CC BY-SA 4.0; the Step Pyramid at Saqqara by Fora do Eixo, CC BY-SA 2.0.",
+"span": [
+76527,
+76859
+],
+"t": "Foton från Wikimedia Commons, nedskalade och använda enligt sina licenser: fasaden på Grand Egyptian Museum av Slyronit, CC BY-SA 4.0; Ramses II i stora salen av Holger Uwe Schmitt, CC BY-SA 4.0; pyramiderna sedda från Grand Egyptian Museum av Caoimheen3, CC BY-SA 4.0; trappstegspyramiden i Saqqara av Fora do Eixo, CC BY-SA 2.0."
+},
+{
+"key": "foot-meta.a[2]",
+"tag": "a",
+"section": "foot-meta",
+"kind": "text",
+"en": "Privacy",
+"span": [
+76978,
+76985
+],
+"t": "Integritet"
+},
+{
+"key": "foot-meta.a[3]",
+"tag": "a",
+"section": "foot-meta",
+"kind": "text",
+"en": "Terms",
+"span": [
+77039,
+77044
+],
+"t": "Villkor"
+},
+{
+"key": "waCta.span[0]",
+"tag": "span",
+"section": "waCta",
+"kind": "text",
+"en": "★ 5.0 on TripAdvisor · We answer on WhatsApp within 10 minutes, 24 hours a day.",
+"span": [
+77099,
+77191
+],
+"t": "★ 5,0 på TripAdvisor · Vi svarar på WhatsApp inom 10 minuter, 24 timmar om dygnet."
+},
+{
+"key": "waCta.a[0]",
+"tag": "a",
+"section": "waCta",
+"kind": "text",
+"en": "Free guide (PDF)",
+"span": [
+77615,
+77631
+],
+"t": "Gratis guide (PDF)"
+},
+{
+"key": "wrap.a[20]",
+"tag": "a",
+"section": "wrap",
+"kind": "text",
+"en": "All pages",
+"span": [
+77688,
+77697
+],
+"t": "Alla sidor"
+},
+{
+"key": "sticky.a[0]",
+"tag": "a",
+"section": "sticky",
+"kind": "text",
+"en": "Book on WhatsApp",
+"span": [
+79643,
+79659
+],
+"t": "Boka på WhatsApp"
+},
+{
+"key": "ewdNavPanel.button[0]",
+"tag": "button",
+"section": "ewdNavPanel",
+"kind": "text",
+"en": "Close",
+"span": [
+80971,
+80976
+],
+"t": "Stäng"
+},
+{
+"key": "ewd-nav-in.a[0]",
+"tag": "a",
+"section": "ewd-nav-in",
+"kind": "text",
+"en": "2 Days / One Night Camping",
+"span": [
+81061,
+81087
+],
+"t": "2 dagar / en natt i tält"
+},
+{
+"key": "ewd-nav-in.a[1]",
+"tag": "a",
+"section": "ewd-nav-in",
+"kind": "text",
+"en": "Tours",
+"span": [
+81109,
+81114
+],
+"t": "Resor"
+},
+{
+"key": "ewd-nav-in.a[2]",
+"tag": "a",
+"section": "ewd-nav-in",
+"kind": "text",
+"en": "Destinations",
+"span": [
+81142,
+81154
+],
+"t": "Resmål"
+},
+{
+"key": "ewd-nav-in.a[3]",
+"tag": "a",
+"section": "ewd-nav-in",
+"kind": "text",
+"en": "How to book",
+"span": [
+81184,
+81195
+],
+"t": "Hur bokar jag?"
+},
+{
+"key": "ewd-nav-in.a[4]",
+"tag": "a",
+"section": "ewd-nav-in",
+"kind": "text",
+"en": "Hotels and pickup",
+"span": [
+81251,
+81268
+],
+"t": "Upphämtning i Kairo"
+},
+{
+"key": "ewd-nav-in.a[5]",
+"tag": "a",
+"section": "ewd-nav-in",
+"kind": "text",
+"en": "Guides",
+"span": [
+81300,
+81306
+],
+"t": "Guider"
+},
+{
+"key": "ewd-nav-in.a[6]",
+"tag": "a",
+"section": "ewd-nav-in",
+"kind": "text",
+"en": "The desert",
+"span": [
+81358,
+81368
+],
+"t": "Öknen"
+},
+{
+"key": "ewd-nav-in.a[7]",
+"tag": "a",
+"section": "ewd-nav-in",
+"kind": "text",
+"en": "About",
+"span": [
+81399,
+81404
+],
+"t": "Om oss"
+},
+{
+"key": "ewd-nav-in.a[8]",
+"tag": "a",
+"section": "ewd-nav-in",
+"kind": "text",
+"en": "Contact",
+"span": [
+81437,
+81444
+],
+"t": "Kontakt"
+},
+{
+"key": "ewd-langs.a[0]",
+"tag": "a",
+"section": "ewd-langs",
+"kind": "text",
+"en": "English",
+"span": [
+81497,
+81504
+],
+"t": "English"
+},
+{
+"key": "ewd-langs.a[1]",
+"tag": "a",
+"section": "ewd-langs",
+"kind": "text",
+"en": "العربية",
+"span": [
+81537,
+81544
+],
+"t": "العربية"
+},
+{
+"key": "ewd-langs.a[2]",
+"tag": "a",
+"section": "ewd-langs",
+"kind": "text",
+"en": "Deutsch",
+"span": [
+81577,
+81584
+],
+"t": "Deutsch"
+},
+{
+"key": "ewd-langs.a[3]",
+"tag": "a",
+"section": "ewd-langs",
+"kind": "text",
+"en": "Français",
+"span": [
+81617,
+81625
+],
+"t": "Français"
+},
+{
+"key": "ewd-langs.a[4]",
+"tag": "a",
+"section": "ewd-langs",
+"kind": "text",
+"en": "Español",
+"span": [
+81658,
+81665
+],
+"t": "Español"
+},
+{
+"key": "ewd-langs.a[5]",
+"tag": "a",
+"section": "ewd-langs",
+"kind": "text",
+"en": "Italiano",
+"span": [
+81698,
+81706
+],
+"t": "Italiano"
+},
+{
+"key": "ewd-langs.a[6]",
+"tag": "a",
+"section": "ewd-langs",
+"kind": "text",
+"en": "Português",
+"span": [
+81739,
+81748
+],
+"t": "Português"
+},
+{
+"key": "ewd-langs.a[7]",
+"tag": "a",
+"section": "ewd-langs",
+"kind": "text",
+"en": "Nederlands",
+"span": [
+81781,
+81791
+],
+"t": "Nederlands"
+},
+{
+"key": "ewd-langs.a[8]",
+"tag": "a",
+"section": "ewd-langs",
+"kind": "text",
+"en": "Dansk",
+"span": [
+81824,
+81829
+],
+"t": "Dansk"
+},
+{
+"key": "ewd-langs.a[9]",
+"tag": "a",
+"section": "ewd-langs",
+"kind": "text",
+"en": "Svenska",
+"span": [
+81862,
+81869
+],
+"t": "Svenska"
+},
+{
+"key": "ewd-langs.a[10]",
+"tag": "a",
+"section": "ewd-langs",
+"kind": "text",
+"en": "Polski",
+"span": [
+81902,
+81908
+],
+"t": "Polski"
+},
+{
+"key": "ewd-langs.a[11]",
+"tag": "a",
+"section": "ewd-langs",
+"kind": "text",
+"en": "Čeština",
+"span": [
+81941,
+81948
+],
+"t": "Čeština"
+},
+{
+"key": "ewd-langs.a[12]",
+"tag": "a",
+"section": "ewd-langs",
+"kind": "text",
+"en": "Русский",
+"span": [
+81981,
+81988
+],
+"t": "Русский"
+},
+{
+"key": "ewd-langs.a[13]",
+"tag": "a",
+"section": "ewd-langs",
+"kind": "text",
+"en": "Türkçe",
+"span": [
+82021,
+82027
+],
+"t": "Türkçe"
+},
+{
+"key": "ewd-langs.a[14]",
+"tag": "a",
+"section": "ewd-langs",
+"kind": "text",
+"en": "日本語",
+"span": [
+82060,
+82063
+],
+"t": "日本語"
+},
+{
+"key": "ewd-langs.a[15]",
+"tag": "a",
+"section": "ewd-langs",
+"kind": "text",
+"en": "한국어",
+"span": [
+82096,
+82099
+],
+"t": "한국어"
+},
+{
+"key": "ewd-langs.a[16]",
+"tag": "a",
+"section": "ewd-langs",
+"kind": "text",
+"en": "中文",
+"span": [
+82132,
+82134
+],
+"t": "中文"
+},
+{
+"key": "wdCookie.p[0]",
+"tag": "p",
+"section": "wdCookie",
+"kind": "text",
+"en": "We use cookies to see how the site is used.",
+"span": [
+92342,
+92385
+],
+"t": "Vi använder cookies för att se hur sidan används. Inget delas för annonsering."
+},
+{
+"key": "wd-btns.button[0]",
+"tag": "button",
+"section": "wd-btns",
+"kind": "text",
+"en": "Accept",
+"span": [
+92475,
+92481
+],
+"t": "Acceptera"
+},
+{
+"key": "wd-btns.button[1]",
+"tag": "button",
+"section": "wd-btns",
+"kind": "text",
+"en": "Decline",
+"span": [
+92542,
+92549
+],
+"t": "Avböj"
+},
+{
+"key": "nav-right.cta[0].label",
+"tag": "cta",
+"section": "nav-right",
+"kind": "label",
+"en": "Book on WhatsApp",
+"span": [
+39742,
+39758
+],
+"t": "Boka på WhatsApp"
+},
+{
+"key": "ewd-top-price.cta[0].label",
+"tag": "cta",
+"section": "ewd-top-price",
+"kind": "label",
+"en": "Book on WhatsApp",
+"span": [
+52286,
+52302
+],
+"t": "Boka på WhatsApp"
+},
+{
+"key": "wrap.cta[0].label",
+"tag": "cta",
+"section": "wrap",
+"kind": "label",
+"en": "Book on WhatsApp",
+"span": [
+61954,
+61970
+],
+"t": "Boka på WhatsApp"
+}
+],
+"count": 323,
+"filled": 323,
+"missing": 0
+}
