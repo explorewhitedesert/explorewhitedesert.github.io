@@ -2571,7 +2571,7 @@
    "section": "nav-right",
    "kind": "label",
    "en": "Book on WhatsApp",
-   "t": ""
+   "t": "Prenota"
   },
   {
    "key": "ewd-top-price.cta[0].label",
@@ -2579,7 +2579,7 @@
    "section": "ewd-top-price",
    "kind": "label",
    "en": "Book on WhatsApp",
-   "t": ""
+   "t": "Prenota"
   },
   {
    "key": "wrap.cta[0].label",
@@ -2587,7 +2587,7 @@
    "section": "wrap",
    "kind": "label",
    "en": "Book on WhatsApp",
-   "t": ""
+   "t": "Prenota"
   }
  ]
 }

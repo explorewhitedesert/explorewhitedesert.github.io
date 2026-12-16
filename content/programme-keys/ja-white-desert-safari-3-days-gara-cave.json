@@ -2903,7 +2903,7 @@
    "section": "nav-right",
    "kind": "label",
    "en": "Book on WhatsApp",
-   "t": ""
+   "t": "WhatsAppで予約"
   },
   {
    "key": "ewd-top-price.cta[0].label",
@@ -2911,7 +2911,7 @@
    "section": "ewd-top-price",
    "kind": "label",
    "en": "Book on WhatsApp",
-   "t": ""
+   "t": "WhatsAppで予約"
   },
   {
    "key": "sub.cta[0].label",
@@ -2919,7 +2919,7 @@
    "section": "sub",
    "kind": "label",
    "en": "Book on WhatsApp",
-   "t": ""
+   "t": "WhatsAppで予約"
   },
   {
    "key": "eyebrow.cta[0].label",
@@ -2927,7 +2927,7 @@
    "section": "eyebrow",
    "kind": "label",
    "en": "Book on WhatsApp",
-   "t": ""
+   "t": "WhatsAppで予約"
   },
   {
    "key": "wrap.cta[0].label",
@@ -2935,7 +2935,7 @@
    "section": "wrap",
    "kind": "label",
    "en": "Book on WhatsApp",
-   "t": ""
+   "t": "WhatsAppで予約"
   }
  ]
 }

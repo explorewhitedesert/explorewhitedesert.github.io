@@ -3219,7 +3219,7 @@
    "section": "nav-right",
    "kind": "label",
    "en": "Book on WhatsApp",
-   "t": ""
+   "t": "Réserver"
   },
   {
    "key": "crumb.cta[0].label",
@@ -3227,7 +3227,7 @@
    "section": "crumb",
    "kind": "label",
    "en": "Book on WhatsApp",
-   "t": ""
+   "t": "Réserver"
   },
   {
    "key": "flash.cta[0].label",
@@ -3235,7 +3235,7 @@
    "section": "flash",
    "kind": "label",
    "en": "Book on WhatsApp",
-   "t": ""
+   "t": "Réserver"
   },
   {
    "key": "wrap.cta[0].label",
@@ -3243,7 +3243,7 @@
    "section": "wrap",
    "kind": "label",
    "en": "Book on WhatsApp",
-   "t": ""
+   "t": "Réserver"
   }
  ]
 }
