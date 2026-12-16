@@ -1,3 +1,12 @@
+/* NOTE for whoever edits this carousel.
+   The slide and arrow aria-labels are written out in each of the sixteen
+   languages on the home pages (Slide 1..7, Previous/Next slide,
+   Previous/Next photo). They are invisible, so nothing breaks visibly
+   when the arrows move or the slide count changes - the labels just go
+   stale and a screen reader announces a slide that no longer exists.
+   If you add, remove or reorder a slide, update the labels in all sixteen
+   languages in the same commit. They were localised on 16 December 2026;
+   see batch80-aria-labels. */
 /* hero slider: shared by the home page and every language home page */
 
 .hero-carousel{position:absolute;inset:0;overflow:hidden;z-index:0;touch-action:pan-y}
