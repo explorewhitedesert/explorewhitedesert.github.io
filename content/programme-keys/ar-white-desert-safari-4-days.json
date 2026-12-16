@@ -75,7 +75,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The ruined stone walls of English Mountain on the ridge at sunset, the oasis below",
-   "t": "The ruined stone walls of جبل إنجليزي on the ridge at sunset, the oasis below"
+   "t": "أطلال الجدران الحجرية لجبل إنجليزي على الحافة عند الغروب والواحة تحتها"
   },
   {
    "key": "es.img[1].alt",
@@ -83,7 +83,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The black volcanic cone of the Black Desert with the desert floor in front of it",
-   "t": "The black volcanic cone of the Black Desert with the desert floor in front of it"
+   "t": "المخروط البركاني الأسود في الصحراء السوداء وأرض الصحراء أمامه"
   },
   {
    "key": "es.img[2].alt",
@@ -91,7 +91,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The spring pool at El Heiz village in Bahariya Oasis",
-   "t": "The spring pool at El Heiz village in البحرية Oasis"
+   "t": "بركة العين في قرية عين الحيز بالواحات البحرية"
   },
   {
    "key": "es.img[3].alt",
@@ -99,7 +99,7 @@
    "section": "es",
    "kind": "alt",
    "en": "Two guests in the cold spring at Bahariya Oasis",
-   "t": "Two guests in the cold spring at الرئيسية Oasis"
+   "t": "ضيفان في العين الباردة بالواحات البحرية"
   },
   {
    "key": "es.img[4].alt",
@@ -107,7 +107,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The dripped crystal rock at Crystal Mountain",
-   "t": "The dripped crystal rock at Crystal Mountain"
+   "t": "صخرة الكريستال المتدلي في جبل الكريستال"
   },
   {
    "key": "es.img[5].alt",
@@ -115,7 +115,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The Agabat valley with its rock formations, seen from the ridge",
-   "t": "The Agabat valley with its rock formations, seen from the ridge"
+   "t": "وادي الأجابات وتشكيلاته الصخرية من أعلى الحافة"
   },
   {
    "key": "es.img[6].alt",
@@ -123,7 +123,7 @@
    "section": "es",
    "kind": "alt",
    "en": "Chalk formations and dune ripples across the White Desert at sunset",
-   "t": "Chalk formations and dune ripples across the White Desert at sunset"
+   "t": "تشكيلات طباشيرية وتموجات كثبان في الصحراء البيضاء عند الغروب"
   },
   {
    "key": "es.img[7].alt",
@@ -131,7 +131,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The campfire burning between the tents at night",
-   "t": "The campfire burning between the tents at night"
+   "t": "نار المخيم مشتعلة بين الخيام ليلًا"
   },
   {
    "key": "es.img[8].alt",
@@ -139,7 +139,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The Mushroom and the Chicken rock formations side by side under a clear blue sky",
-   "t": "The Mushroom and the Chicken rock formations side by side under a clear blue sky"
+   "t": "صخرتا الفطر والدجاجة جنبًا إلى جنب تحت سماء زرقاء صافية"
   },
   {
    "key": "es.img[9].alt",
@@ -147,7 +147,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The salt lake at Bahariya with a wooden boat and a yellow paddle boat on the water",
-   "t": "The salt lake at الرئيسية with a wooden boat and a yellow paddle boat on the water"
+   "t": "بحيرة الملح في الواحات البحرية وقارب خشبي وقارب تجديف أصفر على الماء"
   },
   {
    "key": "es.img[10].alt",
@@ -155,7 +155,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The palm groves of Bahariya with the escarpment behind them",
-   "t": "The palm groves of الرئيسية with the escarpment behind them"
+   "t": "بساتين نخيل الواحات البحرية والحافة الصخرية خلفها"
   },
   {
    "key": "wrap.img[0].alt",
@@ -187,7 +187,7 @@
    "section": "subhero",
    "kind": "aria-label",
    "en": "Bahariya and the White Desert in pictures",
-   "t": "الرئيسية and the White Desert in pictures"
+   "t": "البحرية والصحراء البيضاء في صور"
   },
   {
    "key": "es.button[0].aria-label",
@@ -627,7 +627,7 @@
    "section": "es",
    "kind": "text",
    "en": "Bahariya",
-   "t": "الرئيسية"
+   "t": "البحرية"
   },
   {
    "key": "es.span[9]",

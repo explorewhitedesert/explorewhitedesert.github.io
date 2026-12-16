@@ -67,7 +67,7 @@
    "section": "pgrid",
    "kind": "alt",
    "en": "A tent lit from inside at night at the desert camp",
-   "t": "A tent lit from inside at night at the desert camp"
+   "t": "خيمة مضاءة من الداخل ليلًا في مخيم الصحراء"
   },
   {
    "key": "pgrid.img[1].alt",
@@ -75,7 +75,7 @@
    "section": "pgrid",
    "kind": "alt",
    "en": "Campfire burning beside the tents at night camp",
-   "t": "Campfire burning beside the tents at night camp"
+   "t": "نار مشتعلة بجانب الخيام في مخيم الليل"
   },
   {
    "key": "pgrid.img[2].alt",
@@ -83,7 +83,7 @@
    "section": "pgrid",
    "kind": "alt",
    "en": "Black volcanic hills of the Black Desert",
-   "t": "Black volcanic hills of the الصحراء السوداء"
+   "t": "تلال بركانية سوداء في الصحراء السوداء"
   },
   {
    "key": "pgrid.img[3].alt",
@@ -91,7 +91,7 @@
    "section": "pgrid",
    "kind": "alt",
    "en": "Camp at dusk: tents, 4x4 and campfire under a deep blue sky",
-   "t": "المخيم عند الغسق: tents, 4x4 and campfire under a deep blue sky"
+   "t": "المخيم عند الغسق: خيام وسيارة دفع رباعي ونار تحت سماء زرقاء داكنة"
   },
   {
    "key": "pgrid.img[4].alt",
@@ -99,7 +99,7 @@
    "section": "pgrid",
    "kind": "alt",
    "en": "The Mushroom and Chicken Rock under a clear blue sky",
-   "t": "The Mushroom and Chicken Rock under a clear blue sky"
+   "t": "صخرة الفطر والدجاجة تحت سماء زرقاء صافية"
   },
   {
    "key": "pgrid.img[5].alt",
@@ -107,7 +107,7 @@
    "section": "pgrid",
    "kind": "alt",
    "en": "Morning at the Bedouin camp in the White Desert",
-   "t": "صباحًا at the Bedouin camp in the White Desert"
+   "t": "الصباح في المخيم البدوي في الصحراء البيضاء"
   },
   {
    "key": "pgrid.img[6].alt",
@@ -115,7 +115,7 @@
    "section": "pgrid",
    "kind": "alt",
    "en": "Kettle heating over a real campfire at night",
-   "t": "Kettle heating over a real campfire at night"
+   "t": "إبريق شاي على نار حقيقية ليلًا"
   },
   {
    "key": "pgrid.img[7].alt",
@@ -123,7 +123,7 @@
    "section": "pgrid",
    "kind": "alt",
    "en": "Black Desert volcanic hills",
-   "t": "الصحراء السوداء volcanic hills"
+   "t": "تلال بركانية في الصحراء السوداء"
   },
   {
    "key": "pgrid.img[8].alt",
@@ -131,7 +131,7 @@
    "section": "pgrid",
    "kind": "alt",
    "en": "Our 4x4 on the chalk plateau in the White Desert",
-   "t": "Our 4x4 on the chalk plateau in the White Desert"
+   "t": "سيارتنا رباعية الدفع على الهضبة الطباشيرية في الصحراء البيضاء"
   },
   {
    "key": "tgal.img[0].alt",
@@ -139,7 +139,7 @@
    "section": "tgal",
    "kind": "alt",
    "en": "Black volcanic hills of the Black Desert",
-   "t": "Black volcanic hills of the الصحراء السوداء"
+   "t": "تلال بركانية سوداء في الصحراء السوداء"
   },
   {
    "key": "tgal.img[1].alt",
@@ -147,7 +147,7 @@
    "section": "tgal",
    "kind": "alt",
    "en": "Golden cliffs of Agabat Valley seen from the ridge",
-   "t": "Golden cliffs of وادي الأجابات seen from the ridge"
+   "t": "جروف وادي الأجابات الذهبية من أعلى الحافة"
   },
   {
    "key": "tgal.img[2].alt",
@@ -155,7 +155,7 @@
    "section": "tgal",
    "kind": "alt",
    "en": "Camp at dusk: tents, 4x4 and campfire under a deep blue sky",
-   "t": "المخيم عند الغسق: tents, 4x4 and campfire under a deep blue sky"
+   "t": "المخيم عند الغسق: خيام وسيارة دفع رباعي ونار تحت سماء زرقاء داكنة"
   },
   {
    "key": "tgal.img[3].alt",
@@ -163,7 +163,7 @@
    "section": "tgal",
    "kind": "alt",
    "en": "The Mushroom and Chicken Rock under a clear blue sky",
-   "t": "The Mushroom and Chicken Rock under a clear blue sky"
+   "t": "صخرة الفطر والدجاجة تحت سماء زرقاء صافية"
   },
   {
    "key": "tgal.img[4].alt",
@@ -171,7 +171,7 @@
    "section": "tgal",
    "kind": "alt",
    "en": "Morning at the Bedouin camp in the White Desert",
-   "t": "صباحًا at the Bedouin camp in the White Desert"
+   "t": "الصباح في المخيم البدوي في الصحراء البيضاء"
   },
   {
    "key": "tgal.img[5].alt",
@@ -179,7 +179,7 @@
    "section": "tgal",
    "kind": "alt",
    "en": "Kettle heating over a real campfire at night",
-   "t": "Kettle heating over a real campfire at night"
+   "t": "إبريق شاي على نار حقيقية ليلًا"
   },
   {
    "key": "photos.img[0].alt",
@@ -195,7 +195,7 @@
    "section": "photos",
    "kind": "alt",
    "en": "Our 4x4 on the chalk plateau in the White Desert",
-   "t": "Our 4x4 on the chalk plateau in the White Desert"
+   "t": "سيارتنا رباعية الدفع على الهضبة الطباشيرية في الصحراء البيضاء"
   },
   {
    "key": "photos.img[2].alt",
@@ -211,7 +211,7 @@
    "section": "photos",
    "kind": "alt",
    "en": "Golden mushroom chalk formation in the White Desert",
-   "t": "Golden mushroom chalk formation in the White Desert"
+   "t": "تشكيل طباشيري ذهبي على شكل فطر في الصحراء البيضاء"
   },
   {
    "key": "photos.img[4].alt",
@@ -219,7 +219,7 @@
    "section": "photos",
    "kind": "alt",
    "en": "Two guests standing inside a natural chalk arch",
-   "t": "Two guests standing inside a natural chalk arch"
+   "t": "ضيفان يقفان داخل قوس طباشيري طبيعي"
   },
   {
    "key": "photos.img[5].alt",
@@ -227,7 +227,7 @@
    "section": "photos",
    "kind": "alt",
    "en": "Campfire burning beside the tents at night camp",
-   "t": "Campfire burning beside the tents at night camp"
+   "t": "نار مشتعلة بجانب الخيام في مخيم الليل"
   },
   {
    "key": "photos.img[6].alt",
@@ -235,7 +235,7 @@
    "section": "photos",
    "kind": "alt",
    "en": "Sunrise at the desert camp",
-   "t": "Sunrise at the desert camp"
+   "t": "الشروق في مخيم الصحراء"
   },
   {
    "key": "photos.img[7].alt",
@@ -243,7 +243,7 @@
    "section": "photos",
    "kind": "alt",
    "en": "Mushroom and Chicken Rock",
-   "t": "Mushroom and Chicken Rock"
+   "t": "صخرة الفطر والدجاجة"
   },
   {
    "key": "photos.img[8].alt",
@@ -251,7 +251,7 @@
    "section": "photos",
    "kind": "alt",
    "en": "Sunset silhouette in the White Desert",
-   "t": "Sunset silhouette in the White Desert"
+   "t": "ظل عند الغروب في الصحراء البيضاء"
   },
   {
    "key": "wrap.img[0].alt",

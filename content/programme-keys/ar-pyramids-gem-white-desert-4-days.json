@@ -75,7 +75,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The Pyramids at Giza with a camel and rider in the foreground",
-   "t": "The Pyramids at Giza with a camel and rider in the foreground"
+   "t": "أهرامات الجيزة وجمل وراكبه في المقدمة"
   },
   {
    "key": "es.img[1].alt",
@@ -83,7 +83,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The alabaster facade of the Grand Egyptian Museum and the obelisk in front of it",
-   "t": "The alabaster facade of the Grand Egyptian Museum and the obelisk in front of it"
+   "t": "واجهة المتحف المصري الكبير من الألباستر والمسلة أمامها"
   },
   {
    "key": "es.img[2].alt",
@@ -91,7 +91,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The colossal statue of Ramses II in the grand hall of the Grand Egyptian Museum",
-   "t": "The colossal statue of Ramses II in the grand hall of the Grand Egyptian Museum"
+   "t": "تمثال رمسيس الثاني الضخم في القاعة الكبرى بالمتحف المصري الكبير"
   },
   {
    "key": "es.img[3].alt",
@@ -99,7 +99,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The Pyramids of Giza seen through the great opening of the Grand Egyptian Museum",
-   "t": "The Pyramids of الجيزة seen through the great opening of the Grand Egyptian Museum"
+   "t": "أهرامات الجيزة من خلال الفتحة الكبرى للمتحف المصري الكبير"
   },
   {
    "key": "es.img[4].alt",
@@ -107,7 +107,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The Step Pyramid of Djoser at Saqqara in low sun",
-   "t": "The Step Pyramid of Djoser at سقارة in low sun"
+   "t": "هرم زوسر المدرج في سقارة عند غروب الشمس"
   },
   {
    "key": "es.img[5].alt",
@@ -115,7 +115,7 @@
    "section": "es",
    "kind": "alt",
    "en": "A black volcanic mountain in the Black Desert near Bahariya",
-   "t": "A black volcanic mountain in the Black Desert near البحرية"
+   "t": "جبل بركاني أسود في الصحراء السوداء قرب الواحات البحرية"
   },
   {
    "key": "es.img[6].alt",
@@ -123,7 +123,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The whole rounded rock of Crystal Mountain with its fluted face and the sand at its foot",
-   "t": "The whole rounded rock of Crystal Mountain with its fluted face and the sand at its foot"
+   "t": "صخرة جبل الكريستال المستديرة كاملة بوجهها المضلع والرمل عند قدمها"
   },
   {
    "key": "es.img[7].alt",
@@ -131,7 +131,7 @@
    "section": "es",
    "kind": "alt",
    "en": "Chalk formations in the White Desert under a red sunset",
-   "t": "Chalk formations in the White Desert under a red sunset"
+   "t": "تشكيلات طباشيرية في الصحراء البيضاء تحت غروب أحمر"
   },
   {
    "key": "es.img[8].alt",
@@ -139,7 +139,7 @@
    "section": "es",
    "kind": "alt",
    "en": "A guest standing on a chalk formation in the White Desert",
-   "t": "A guest standing on a chalk formation in the White Desert"
+   "t": "ضيف يقف على تشكيل طباشيري في الصحراء البيضاء"
   },
   {
    "key": "es.img[9].alt",
@@ -147,7 +147,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The Chicken rock and the Mushroom rock side by side in the White Desert at golden hour",
-   "t": "The Chicken rock and the Mushroom rock side by side in the White Desert at golden hour"
+   "t": "صخرة الدجاجة وصخرة الفطر جنبًا إلى جنب في الصحراء البيضاء وقت الساعة الذهبية"
   },
   {
    "key": "es.img[10].alt",
@@ -155,7 +155,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The Milky Way over the White Desert with a guest standing under it",
-   "t": "The Milky Way over the White Desert with a guest standing under it"
+   "t": "درب التبانة فوق الصحراء البيضاء وضيف واقف تحته"
   },
   {
    "key": "wrap.img[0].alt",
@@ -659,7 +659,7 @@
    "section": "es",
    "kind": "text",
    "en": "Bahariya",
-   "t": "الرئيسية"
+   "t": "البحرية"
   },
   {
    "key": "es.span[13]",
