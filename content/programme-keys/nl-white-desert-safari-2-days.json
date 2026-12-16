@@ -2,12 +2,7 @@
  "page": "white-desert-safari-2-days",
  "reference": "en",
  "locale": "nl",
- "source": "content/programme-keys/en-white-desert-safari-2-days.json",
- "captured_from": "https://explorewhitedesert.com/nl/witte-woestijn-safari-2-dagen/",
- "chrome": "chrome-nl.json",
- "count": 615,
- "filled": 129,
- "missing": 482,
+ "count": 616,
  "keys": [
   {
    "key": "head.title[0]",
@@ -886,7 +881,7 @@
    "tag": "li",
    "section": "when",
    "kind": "text",
-   "en": "Enjoy a relaxing stop at a natural hot spring.",
+   "en": "Enjoy a relaxing stop at a natural cold spring.",
    "t": "Een ontspannen stop bij een natuurlijke koude bron."
   },
   {
@@ -1408,6 +1403,14 @@
    "kind": "text",
    "en": "whitedesert813@gmail.com",
    "t": "whitedesert813@gmail.com"
+  },
+  {
+   "key": "wrap.h2[0]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Choose your date",
+   "t": "Kies je datum"
   },
   {
    "key": "wrap.div[0]",
@@ -3818,7 +3821,7 @@
    "t": "Een rustige nacht met maanlicht in de Witte Woestijn, thee bij het vuur: een fijne gids, een ontspannen tempo, echte aanrader."
   },
   {
-   "key": "wrap.h2[0]",
+   "key": "wrap.h2[1]",
    "tag": "h2",
    "section": "wrap",
    "kind": "text",
@@ -4162,7 +4165,7 @@
    "t": "Download de tweedaagse reis als pdf"
   },
   {
-   "key": "wrap.h2[1]",
+   "key": "wrap.h2[2]",
    "tag": "h2",
    "section": "wrap",
    "kind": "text",
@@ -4234,7 +4237,7 @@
    "t": "Onze accounts op de platforms die je al gebruikt, en de vermeldingen die je kan controleren voor je boekt."
   },
   {
-   "key": "wrap.h2[2]",
+   "key": "wrap.h2[3]",
    "tag": "h2",
    "section": "wrap",
    "kind": "text",
@@ -4250,7 +4253,7 @@
    "t": "Vier vrouwen voelden zich veilig en hadden het naar hun zin: prachtige woestijn, heerlijk eten onder de sterren en bij de gids thuis."
   },
   {
-   "key": "wrap.h2[3]",
+   "key": "wrap.h2[4]",
    "tag": "h2",
    "section": "wrap",
    "kind": "text",

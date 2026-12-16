@@ -2,12 +2,7 @@
  "page": "white-desert-safari-2-days",
  "reference": "en",
  "locale": "tr",
- "source": "content/programme-keys/en-white-desert-safari-2-days.json",
- "captured_from": "https://explorewhitedesert.com/tr/2-gunluk-beyaz-col-safari/",
- "chrome": "chrome-tr.json",
- "count": 615,
- "filled": 114,
- "missing": 497,
+ "count": 616,
  "keys": [
   {
    "key": "head.title[0]",
@@ -886,7 +881,7 @@
    "tag": "li",
    "section": "when",
    "kind": "text",
-   "en": "Enjoy a relaxing stop at a natural hot spring.",
+   "en": "Enjoy a relaxing stop at a natural cold spring.",
    "t": "Doğal soğuk bir pınarda dinlendirici bir mola verin."
   },
   {
@@ -1408,6 +1403,14 @@
    "kind": "text",
    "en": "whitedesert813@gmail.com",
    "t": "whitedesert813@gmail.com"
+  },
+  {
+   "key": "wrap.h2[0]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Choose your date",
+   "t": "Tarihinizi seçin"
   },
   {
    "key": "wrap.div[0]",
@@ -3818,7 +3821,7 @@
    "t": "“Dinner was incredible: wood-fired meat, soup, vegetables and rice. An outstanding meal, worthy of a five-star restaurant! The tent was very comfortable, and we slept really well.”"
   },
   {
-   "key": "wrap.h2[0]",
+   "key": "wrap.h2[1]",
    "tag": "h2",
    "section": "wrap",
    "kind": "text",
@@ -4162,7 +4165,7 @@
    "t": "2 günlük turu PDF olarak indirin"
   },
   {
-   "key": "wrap.h2[1]",
+   "key": "wrap.h2[2]",
    "tag": "h2",
    "section": "wrap",
    "kind": "text",
@@ -4234,7 +4237,7 @@
    "t": "Zaten kullandığınız platformlardaki hesaplarımız ve rezervasyondan önce kontrol edebileceğiniz listeler."
   },
   {
-   "key": "wrap.h2[2]",
+   "key": "wrap.h2[3]",
    "tag": "h2",
    "section": "wrap",
    "kind": "text",
@@ -4250,7 +4253,7 @@
    "t": "Tarihinizi yazın; müsaitliği ve fiyatı WhatsApp'ta söyleyelim."
   },
   {
-   "key": "wrap.h2[3]",
+   "key": "wrap.h2[4]",
    "tag": "h2",
    "section": "wrap",
    "kind": "text",

@@ -2,8 +2,7 @@
  "page": "white-desert-safari-2-days",
  "reference": "en",
  "locale": "ar",
- "source": "ar/safari-al-sahra-al-bayda-yawman/index.html",
- "count": 615,
+ "count": 616,
  "keys": [
   {
    "key": "head.title[0]",
@@ -882,7 +881,7 @@
    "tag": "li",
    "section": "when",
    "kind": "text",
-   "en": "Enjoy a relaxing stop at a natural hot spring.",
+   "en": "Enjoy a relaxing stop at a natural cold spring.",
    "t": "التوقف للاسترخاء عند عين باردة طبيعية."
   },
   {
@@ -1404,6 +1403,14 @@
    "kind": "text",
    "en": "whitedesert813@gmail.com",
    "t": "whitedesert813@gmail.com"
+  },
+  {
+   "key": "wrap.h2[0]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Choose your date",
+   "t": "اختر تاريخك"
   },
   {
    "key": "wrap.div[0]",
@@ -3814,7 +3821,7 @@
    "t": "ثلاثة من 15 تقييمًا، منقولة كما كُتبت على Tripadvisor."
   },
   {
-   "key": "wrap.h2[0]",
+   "key": "wrap.h2[1]",
    "tag": "h2",
    "section": "wrap",
    "kind": "text",
@@ -4158,7 +4165,7 @@
    "t": "نزّل رحلة اليومين كملف PDF"
   },
   {
-   "key": "wrap.h2[1]",
+   "key": "wrap.h2[2]",
    "tag": "h2",
    "section": "wrap",
    "kind": "text",
@@ -4230,7 +4237,7 @@
    "t": "حساباتنا على المنصات التي تستخدمها بالفعل، والقوائم التي يمكنك مراجعتها قبل أن تحجز."
   },
   {
-   "key": "wrap.h2[2]",
+   "key": "wrap.h2[3]",
    "tag": "h2",
    "section": "wrap",
    "kind": "text",
@@ -4246,7 +4253,7 @@
    "t": "راسلنا على واتساب وسنرسل لك السعر وأقرب المواعيد المتاحة. مواعيد الشتاء تمتلئ بسرعة."
   },
   {
-   "key": "wrap.h2[3]",
+   "key": "wrap.h2[4]",
    "tag": "h2",
    "section": "wrap",
    "kind": "text",

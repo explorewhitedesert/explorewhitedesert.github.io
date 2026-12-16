@@ -2,12 +2,7 @@
  "page": "white-desert-safari-2-days",
  "reference": "en",
  "locale": "ja",
- "source": "content/programme-keys/en-white-desert-safari-2-days.json",
- "captured_from": "https://explorewhitedesert.com/ja/hakusabaku-safari-2nichi/",
- "chrome": "chrome-ja.json",
- "count": 615,
- "filled": 141,
- "missing": 470,
+ "count": 616,
  "keys": [
   {
    "key": "head.title[0]",
@@ -886,7 +881,7 @@
    "tag": "li",
    "section": "when",
    "kind": "text",
-   "en": "Enjoy a relaxing stop at a natural hot spring.",
+   "en": "Enjoy a relaxing stop at a natural cold spring.",
    "t": "天然の冷たい泉でゆっくり休憩します。"
   },
   {
@@ -1408,6 +1403,14 @@
    "kind": "text",
    "en": "whitedesert813@gmail.com",
    "t": "whitedesert813@gmail.com"
+  },
+  {
+   "key": "wrap.h2[0]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Choose your date",
+   "t": "ご希望の日付を選ぶ"
   },
   {
    "key": "wrap.div[0]",
@@ -3818,7 +3821,7 @@
    "t": "白砂漠で月明かりの静かな夜、焚き火でお茶。ガイドも良く、ゆったりした時間でおすすめだそうです。"
   },
   {
-   "key": "wrap.h2[0]",
+   "key": "wrap.h2[1]",
    "tag": "h2",
    "section": "wrap",
    "kind": "text",
@@ -4162,7 +4165,7 @@
    "t": "2日間のツアーをPDFでダウンロード"
   },
   {
-   "key": "wrap.h2[1]",
+   "key": "wrap.h2[2]",
    "tag": "h2",
    "section": "wrap",
    "kind": "text",
@@ -4234,7 +4237,7 @@
    "t": "すでにお使いのプラットフォームのアカウントと、予約前に確認できる掲載情報。"
   },
   {
-   "key": "wrap.h2[2]",
+   "key": "wrap.h2[3]",
    "tag": "h2",
    "section": "wrap",
    "kind": "text",
@@ -4250,7 +4253,7 @@
    "t": "女性4人でも安心して楽しめたという感想です。砂漠は言葉にできないほど美しく、星の下でもガイドの家でも食事がおいしかったそうです。"
   },
   {
-   "key": "wrap.h2[3]",
+   "key": "wrap.h2[4]",
    "tag": "h2",
    "section": "wrap",
    "kind": "text",

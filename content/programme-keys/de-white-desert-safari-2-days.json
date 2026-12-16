@@ -2,12 +2,7 @@
  "page": "white-desert-safari-2-days",
  "reference": "en",
  "locale": "de",
- "source": "content/programme-keys/en-white-desert-safari-2-days.json",
- "captured_from": "https://explorewhitedesert.com/de/weisse-wueste-safari-2-tage/",
- "chrome": "chrome-de.json",
- "count": 615,
- "filled": 386,
- "missing": 225,
+ "count": 616,
  "keys": [
   {
    "key": "head.title[0]",
@@ -886,7 +881,7 @@
    "tag": "li",
    "section": "when",
    "kind": "text",
-   "en": "Enjoy a relaxing stop at a natural hot spring.",
+   "en": "Enjoy a relaxing stop at a natural cold spring.",
    "t": "Entspannter Halt an einer natürlichen kalten Quelle."
   },
   {
@@ -1408,6 +1403,14 @@
    "kind": "text",
    "en": "whitedesert813@gmail.com",
    "t": "whitedesert813@gmail.com"
+  },
+  {
+   "key": "wrap.h2[0]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Choose your date",
+   "t": "Wählen Sie Ihr Datum"
   },
   {
    "key": "wrap.div[0]",
@@ -3818,7 +3821,7 @@
    "t": "Video"
   },
   {
-   "key": "wrap.h2[0]",
+   "key": "wrap.h2[1]",
    "tag": "h2",
    "section": "wrap",
    "kind": "text",
@@ -4162,7 +4165,7 @@
    "t": "Die 2-Tage-Reise als PDF herunterladen"
   },
   {
-   "key": "wrap.h2[1]",
+   "key": "wrap.h2[2]",
    "tag": "h2",
    "section": "wrap",
    "kind": "text",
@@ -4234,7 +4237,7 @@
    "t": "Unsere Konten auf den Plattformen, die Sie ohnehin nutzen, und die Einträge, die Sie vor der Buchung prüfen können."
   },
   {
-   "key": "wrap.h2[2]",
+   "key": "wrap.h2[3]",
    "tag": "h2",
    "section": "wrap",
    "kind": "text",
@@ -4250,7 +4253,7 @@
    "t": "Gäste vergangener Reisen, in ihren eigenen Fotos."
   },
   {
-   "key": "wrap.h2[3]",
+   "key": "wrap.h2[4]",
    "tag": "h2",
    "section": "wrap",
    "kind": "text",
