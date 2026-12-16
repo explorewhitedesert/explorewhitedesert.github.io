@@ -85,6 +85,13 @@ def main(path, out, slug):
         if text:
             add(section_at(m.start()), 'cta', text, 'label', m.span(1))
 
+    # a span inside <script> or <style> is code, not copy; splicing a translation into it
+    # corrupts the page, so those regions are excluded from the key set entirely
+    code_spans = [m.span() for m in re.finditer(r'<script\b[^>]*>[\s\S]*?</script>|<style\b[^>]*>[\s\S]*?</style>', src)]
+    def in_code(span):
+        return any(a <= span[0] < b for a, b in code_spans)
+    entries = [e for e in entries if not (e.get('span') and in_code(e['span']))]
+
     seen, uniq = set(), []
     for e in entries:
         if e['key'] in seen: continue
