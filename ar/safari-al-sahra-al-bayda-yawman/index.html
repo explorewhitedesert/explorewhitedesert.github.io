@@ -498,5 +498,9 @@ html body #wdCookie p{flex:1 1 auto!important;min-width:0!important;margin:0!imp
 html body #wdCookie .wd-btns{display:flex!important;flex-wrap:nowrap!important;gap:5px!important;margin-inline-start:auto!important;margin-left:auto!important;flex:0 0 auto!important;align-items:center!important}
 html body #wdCookie .wd-btns button{font:700 .68rem/1 system-ui,-apple-system,sans-serif!important;border-radius:7px!important;padding:5px 9px!important;min-height:30px!important;height:auto!important;width:auto!important;max-width:none!important;min-width:0!important;flex:0 0 auto!important;border:1px solid rgba(255,255,255,.35)!important;background:transparent!important;color:#f4ece0!important;box-shadow:none!important;transform:none!important;white-space:nowrap!important;display:inline-block!important;line-height:1!important}
 html body #wdCookie .wd-btns button.wd-ok{background:#158443!important;border-color:#158443!important;color:#fff!important}
+
+/* the two blocks that sit outside the article column: put them on the page's own 18px column */
+html body>p.past-cta,html body>aside.bookcard{margin-left:calc(max(0px,(100% - 1280px)/2) + var(--pad))!important;margin-right:calc(max(0px,(100% - 1280px)/2) + var(--pad))!important;width:auto!important;max-width:none!important}
+html body>aside.bookcard{padding:24px 22px!important}
 </style>
 </body></html>
