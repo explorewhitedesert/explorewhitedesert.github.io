@@ -15,7 +15,7 @@
    "section": "head",
    "kind": "text",
    "en": "White Desert Tour 3 Days with the Gara Cave",
-   "t": "白砂漠（ホワイトデザート）2泊3日 ガラ洞窟付き カイロ発サファリ"
+   "t": "ガラ洞窟付き白砂漠ツアー 3日間"
   },
   {
    "key": "head.meta-description[0]",
@@ -23,7 +23,7 @@
    "section": "head",
    "kind": "text",
    "en": "3 days and 2 nights from Cairo: the Black Desert, Agabat, camping in the White Desert and the Gara Cave. Bedouin guide, camp and meals, paid after the trip.",
-   "t": "カイロ発の白砂漠サファリ2泊3日、ガラ洞窟付き。行程、お支払いは旅行のあと。ご予約はWhatsAppで。"
+   "t": "カイロ発3日間・2泊。黒砂漠、アガバト、白砂漠でのキャンプ、そしてガラ洞窟。ベドウィンのガイド、キャンプ、食事込みで、お支払いはツアー後です。"
   },
   {
    "key": "head.meta-og-title[0]",
@@ -31,7 +31,7 @@
    "section": "head",
    "kind": "text",
    "en": "White Desert Tour 3 Days with the Gara Cave",
-   "t": "白砂漠2泊3日 ガラ洞窟付き カイロ発サファリ"
+   "t": "ガラ洞窟付き白砂漠ツアー 3日間"
   },
   {
    "key": "head.meta-og-description[0]",
@@ -39,7 +39,7 @@
    "section": "head",
    "kind": "text",
    "en": "3 days and 2 nights from Cairo: the Black Desert, Agabat, camping in the White Desert and the Gara Cave. Bedouin guide, camp and meals, paid after the trip.",
-   "t": "カイロ発の白砂漠サファリ2泊3日、ガラ洞窟付き。行程、お支払いは旅行のあと。ご予約はWhatsAppで。"
+   "t": "カイロ発3日間・2泊。黒砂漠、アガバト、白砂漠でのキャンプ、そしてガラ洞窟。ベドウィンのガイド、キャンプ、食事込みで、お支払いはツアー後です。"
   },
   {
    "key": "head.meta-twitter-title[0]",
@@ -47,7 +47,7 @@
    "section": "head",
    "kind": "text",
    "en": "White Desert Safari 3 Days 2 Nights with Gara Cave: Program",
-   "t": "白砂漠2泊3日 ガラ洞窟付き カイロ発サファリ"
+   "t": "ガラ洞窟付き白砂漠サファリ 3日間／2泊：プログラム"
   },
   {
    "key": "head.meta-twitter-description[0]",
@@ -55,7 +55,7 @@
    "section": "head",
    "kind": "text",
    "en": "3 days and 2 nights from Cairo: the Black Desert, Agabat, camping in the White Desert and the Gara Cave. Bedouin guide, camp and meals, paid after the trip.",
-   "t": "カイロ発の白砂漠サファリ2泊3日、ガラ洞窟付き。行程、お支払いは旅行のあと。ご予約はWhatsAppで。"
+   "t": "カイロ発3日間・2泊。黒砂漠、アガバト、白砂漠でのキャンプ、そしてガラ洞窟。ベドウィンのガイド、キャンプ、食事込みで、お支払いはツアー後です。"
   },
   {
    "key": "head.meta-og-image-alt[0]",
@@ -63,7 +63,7 @@
    "section": "head",
    "kind": "text",
    "en": "Guests below the dark peaks of the Black Desert",
-   "t": null
+   "t": "黒砂漠の黒い山並みの下のゲスト"
   },
   {
    "key": "es.img[0].alt",
@@ -71,7 +71,7 @@
    "section": "es",
    "kind": "alt",
    "en": "A guest standing with arms out in the middle of the Gara Cave chamber, the lit ceiling above him",
-   "t": null
+   "t": "ガラ洞窟の広間の真ん中で両手を広げて立つゲスト、頭上の天井が照らされています"
   },
   {
    "key": "es.img[1].alt",
@@ -79,7 +79,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The lit stalactite ceiling of the Gara Cave chamber",
-   "t": null
+   "t": "ガラ洞窟の広間、照らされた鍾乳石の天井"
   },
   {
    "key": "es.img[2].alt",
@@ -87,7 +87,7 @@
    "section": "es",
    "kind": "alt",
    "en": "A lit column of flowstone rising from the floor of the Gara Cave",
-   "t": null
+   "t": "ガラ洞窟の床から立ち上がる、照らされた石筍の柱"
   },
   {
    "key": "es.img[3].alt",
@@ -95,7 +95,7 @@
    "section": "es",
    "kind": "alt",
    "en": "A curtain of stalactites hanging from the ceiling of the Gara Cave",
-   "t": null
+   "t": "ガラ洞窟の天井から垂れ下がる鍾乳石のカーテン"
   },
   {
    "key": "subhero.section[0].aria-label",
@@ -103,7 +103,7 @@
    "section": "subhero",
    "kind": "aria-label",
    "en": "The Gara Cave trip in pictures",
-   "t": null
+   "t": "ガラ洞窟のツアーを写真で"
   },
   {
    "key": "es.button[0].aria-label",
@@ -111,7 +111,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 1",
-   "t": null
+   "t": "画像1"
   },
   {
    "key": "es.button[1].aria-label",
@@ -119,7 +119,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 2",
-   "t": null
+   "t": "画像2"
   },
   {
    "key": "es.button[2].aria-label",
@@ -127,7 +127,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 3",
-   "t": null
+   "t": "画像3"
   },
   {
    "key": "es.button[3].aria-label",
@@ -135,7 +135,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 4",
-   "t": null
+   "t": "画像4"
   },
   {
    "key": "es.button[4].aria-label",
@@ -143,7 +143,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Previous image",
-   "t": null
+   "t": "前の画像"
   },
   {
    "key": "es.button[5].aria-label",
@@ -151,7 +151,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Next image",
-   "t": null
+   "t": "次の画像"
   },
   {
    "key": "es.button[6].aria-label",
@@ -159,7 +159,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 1",
-   "t": null
+   "t": "画像1"
   },
   {
    "key": "es.button[7].aria-label",
@@ -167,7 +167,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 2",
-   "t": null
+   "t": "画像2"
   },
   {
    "key": "es.button[8].aria-label",
@@ -175,7 +175,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 3",
-   "t": null
+   "t": "画像3"
   },
   {
    "key": "es.button[9].aria-label",
@@ -183,7 +183,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 4",
-   "t": null
+   "t": "画像4"
   },
   {
    "key": "es.section[0].aria-label",
@@ -191,7 +191,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Trip photos",
-   "t": null
+   "t": "ツアーの写真"
   },
   {
    "key": "wrap.aside[0].aria-label",
@@ -199,7 +199,7 @@
    "section": "wrap",
    "kind": "aria-label",
    "en": "Book this trip",
-   "t": null
+   "t": "このツアーを予約"
   },
   {
    "key": "eyebrow.a[0].aria-label",
@@ -207,7 +207,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "Instagram",
-   "t": null
+   "t": "Instagram"
   },
   {
    "key": "eyebrow.a[1].aria-label",
@@ -215,7 +215,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "Facebook",
-   "t": null
+   "t": "Facebook"
   },
   {
    "key": "eyebrow.a[2].aria-label",
@@ -223,7 +223,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "Google Business Profile",
-   "t": null
+   "t": "Googleビジネスプロフィール"
   },
   {
    "key": "eyebrow.a[3].aria-label",
@@ -231,7 +231,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "Pinterest",
-   "t": null
+   "t": "Pinterest"
   },
   {
    "key": "eyebrow.a[4].aria-label",
@@ -239,7 +239,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "TripAdvisor",
-   "t": null
+   "t": "TripAdvisor"
   },
   {
    "key": "eyebrow.a[5].aria-label",
@@ -247,7 +247,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "YouTube",
-   "t": null
+   "t": "YouTube"
   },
   {
    "key": "waCta.div[0].aria-label",
@@ -255,7 +255,7 @@
    "section": "waCta",
    "kind": "aria-label",
    "en": "Cookies",
-   "t": null
+   "t": "Cookie"
   },
   {
    "key": "ewd-nav.div[0].aria-label",
@@ -271,7 +271,7 @@
    "section": "ewd-top",
    "kind": "text",
    "en": "★ 5.0 on TripAdvisor (15)",
-   "t": "★ TripAdvisorで5.0（15件のレビュー）"
+   "t": "★ TripAdvisor 5.0（15件）"
   },
   {
    "key": "ewd-top.a[0]",
@@ -287,7 +287,7 @@
    "section": "nav-in",
    "kind": "text",
    "en": "Menu",
-   "t": null
+   "t": "メニュー"
   },
   {
    "key": "nav-in.span[0]",
@@ -295,7 +295,7 @@
    "section": "nav-in",
    "kind": "text",
    "en": "Explore White Desert",
-   "t": null
+   "t": "Explore White Desert"
   },
   {
    "key": "nav-links.a[0]",
@@ -303,7 +303,7 @@
    "section": "nav-links",
    "kind": "text",
    "en": "Tours",
-   "t": null
+   "t": "ツアー"
   },
   {
    "key": "nav-links.a[1]",
@@ -311,7 +311,7 @@
    "section": "nav-links",
    "kind": "text",
    "en": "The journey",
-   "t": null
+   "t": "旅の流れ"
   },
   {
    "key": "nav-links.a[2]",
@@ -319,7 +319,7 @@
    "section": "nav-links",
    "kind": "text",
    "en": "The night",
-   "t": null
+   "t": "夜"
   },
   {
    "key": "nav-links.a[3]",
@@ -327,7 +327,7 @@
    "section": "nav-links",
    "kind": "text",
    "en": "Program",
-   "t": null
+   "t": "プログラム"
   },
   {
    "key": "nav-links.a[4]",
@@ -335,7 +335,7 @@
    "section": "nav-links",
    "kind": "text",
    "en": "Photos",
-   "t": null
+   "t": "写真"
   },
   {
    "key": "nav-links.a[5]",
@@ -343,7 +343,7 @@
    "section": "nav-links",
    "kind": "text",
    "en": "Blog",
-   "t": null
+   "t": "ブログ"
   },
   {
    "key": "nav-links.a[6]",
@@ -351,7 +351,7 @@
    "section": "nav-links",
    "kind": "text",
    "en": "FAQ",
-   "t": null
+   "t": "よくある質問"
   },
   {
    "key": "nav-right.a[0]",
@@ -359,7 +359,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "EN",
-   "t": null
+   "t": "EN"
   },
   {
    "key": "nav-right.a[1]",
@@ -367,7 +367,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "DE",
-   "t": null
+   "t": "DE"
   },
   {
    "key": "nav-right.a[2]",
@@ -375,7 +375,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "FR",
-   "t": null
+   "t": "FR"
   },
   {
    "key": "nav-right.a[3]",
@@ -383,7 +383,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "ES",
-   "t": null
+   "t": "ES"
   },
   {
    "key": "nav-right.a[4]",
@@ -391,7 +391,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "IT",
-   "t": null
+   "t": "IT"
   },
   {
    "key": "nav-right.a[5]",
@@ -399,7 +399,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "PT",
-   "t": null
+   "t": "PT"
   },
   {
    "key": "nav-right.a[6]",
@@ -407,7 +407,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "NL",
-   "t": null
+   "t": "NL"
   },
   {
    "key": "nav-right.a[7]",
@@ -415,7 +415,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "AR",
-   "t": null
+   "t": "AR"
   },
   {
    "key": "nav-right.a[8]",
@@ -423,7 +423,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "RU",
-   "t": null
+   "t": "RU"
   },
   {
    "key": "nav-right.a[9]",
@@ -431,7 +431,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "PL",
-   "t": null
+   "t": "PL"
   },
   {
    "key": "nav-right.a[10]",
@@ -439,7 +439,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "SV",
-   "t": null
+   "t": "SV"
   },
   {
    "key": "nav-right.a[11]",
@@ -447,7 +447,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "DA",
-   "t": null
+   "t": "DA"
   },
   {
    "key": "nav-right.a[12]",
@@ -455,7 +455,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "CS",
-   "t": null
+   "t": "CS"
   },
   {
    "key": "nav-right.a[13]",
@@ -463,7 +463,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "JA",
-   "t": null
+   "t": "JA"
   },
   {
    "key": "nav-right.a[14]",
@@ -471,7 +471,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "KO",
-   "t": null
+   "t": "KO"
   },
   {
    "key": "nav-right.a[15]",
@@ -479,7 +479,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "ZH",
-   "t": null
+   "t": "ZH"
   },
   {
    "key": "nav-right.a[16]",
@@ -487,7 +487,7 @@
    "section": "nav-right",
    "kind": "text",
    "en": "TR",
-   "t": null
+   "t": "TR"
   },
   {
    "key": "es.span[0]",
@@ -495,7 +495,7 @@
    "section": "es",
    "kind": "text",
    "en": "The Gara Cave",
-   "t": null
+   "t": "ガラ洞窟"
   },
   {
    "key": "es.span[1]",
@@ -503,7 +503,7 @@
    "section": "es",
    "kind": "text",
    "en": "Inside the chamber",
-   "t": null
+   "t": "広間の中"
   },
   {
    "key": "es.span[2]",
@@ -511,7 +511,7 @@
    "section": "es",
    "kind": "text",
    "en": "The Gara Cave",
-   "t": null
+   "t": "ガラ洞窟"
   },
   {
    "key": "es.span[3]",
@@ -519,7 +519,7 @@
    "section": "es",
    "kind": "text",
    "en": "The lit ceiling",
-   "t": null
+   "t": "照らされた天井"
   },
   {
    "key": "es.span[4]",
@@ -527,7 +527,7 @@
    "section": "es",
    "kind": "text",
    "en": "The Gara Cave",
-   "t": null
+   "t": "ガラ洞窟"
   },
   {
    "key": "es.span[5]",
@@ -535,7 +535,7 @@
    "section": "es",
    "kind": "text",
    "en": "The lit column",
-   "t": null
+   "t": "照らされた柱"
   },
   {
    "key": "es.span[6]",
@@ -543,7 +543,7 @@
    "section": "es",
    "kind": "text",
    "en": "The Gara Cave",
-   "t": null
+   "t": "ガラ洞窟"
   },
   {
    "key": "es.span[7]",
@@ -551,7 +551,7 @@
    "section": "es",
    "kind": "text",
    "en": "The stalactite curtain",
-   "t": null
+   "t": "鍾乳石のカーテン"
   },
   {
    "key": "wrap.div[0]",
@@ -575,7 +575,7 @@
    "section": "fact",
    "kind": "text",
    "en": "Duration",
-   "t": "日程"
+   "t": "期間"
   },
   {
    "key": "fact.span[0]",
@@ -583,7 +583,7 @@
    "section": "fact",
    "kind": "text",
    "en": "3 days / 2 nights",
-   "t": "2泊3日"
+   "t": "3日間／2泊"
   },
   {
    "key": "fact.b[1]",
@@ -591,7 +591,7 @@
    "section": "fact",
    "kind": "text",
    "en": "Start & end",
-   "t": "出発・解散"
+   "t": "開始と終了"
   },
   {
    "key": "fact.span[1]",
@@ -599,7 +599,7 @@
    "section": "fact",
    "kind": "text",
    "en": "anywhere in Cairo you choose",
-   "t": "カイロ市内のご希望の場所"
+   "t": "カイロ市内のご指定の場所"
   },
   {
    "key": "fact.b[2]",
@@ -615,7 +615,7 @@
    "section": "fact",
    "kind": "text",
    "en": "About 500 km to the White Desert, 370 km of it to Bahariya Oasis",
-   "t": "カイロの南西約370km"
+   "t": "白砂漠まで約500km、うちバハリヤ・オアシスまで370km"
   },
   {
    "key": "fact.b[3]",
@@ -631,7 +631,7 @@
    "section": "fact",
    "kind": "text",
    "en": "Private, 1 to 10",
-   "t": "貸切または乗り合い、1〜10名"
+   "t": "貸切、1名から10名まで"
   },
   {
    "key": "fact.b[4]",
@@ -647,7 +647,7 @@
    "section": "fact",
    "kind": "text",
    "en": "October to May (summer on request)",
-   "t": "10月〜5月（夏季はご相談ください）"
+   "t": "10月〜5月（夏はご相談）"
   },
   {
    "key": "fact.b[5]",
@@ -655,7 +655,7 @@
    "section": "fact",
    "kind": "text",
    "en": "Languages",
-   "t": "ご予約"
+   "t": "言語"
   },
   {
    "key": "fact.span[5]",
@@ -663,7 +663,7 @@
    "section": "fact",
    "kind": "text",
    "en": "Arabic & English",
-   "t": "WhatsApp +20 127 822 0004"
+   "t": "アラビア語 & 英語"
   },
   {
    "key": "fact.b[6]",
@@ -671,7 +671,7 @@
    "section": "fact",
    "kind": "text",
    "en": "Booking",
-   "t": null
+   "t": "予約"
   },
   {
    "key": "fact.span[6]",
@@ -679,7 +679,7 @@
    "section": "fact",
    "kind": "text",
    "en": "WhatsApp +20 127 822 0004",
-   "t": null
+   "t": "WhatsApp +20 127 822 0004"
   },
   {
    "key": "ewd-ask.span[0]",
@@ -687,7 +687,7 @@
    "section": "ewd-ask",
    "kind": "text",
    "en": "Questions? Ask us anything on WhatsApp",
-   "t": "ご質問はWhatsAppでお気軽にどうぞ"
+   "t": "ご質問は？WhatsAppで何でもお聞きください"
   },
   {
    "key": "ewd-ask.a[0]",
@@ -695,7 +695,7 @@
    "section": "ewd-ask",
    "kind": "text",
    "en": "Ask us on WhatsApp →",
-   "t": "WhatsAppで質問する →"
+   "t": "WhatsAppでお問い合わせ →"
   },
   {
    "key": "ewd-ask.span[1]",
@@ -711,7 +711,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Highlights",
-   "t": "ご参加の前に"
+   "t": "ハイライト"
   },
   {
    "key": "eyebrow.h2[1]",
@@ -719,7 +719,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The moments you will talk about.",
-   "t": "出発前に知っておきたいこと。"
+   "t": "あとで話したくなる瞬間。"
   },
   {
    "key": "eyebrow.li[0]",
@@ -727,7 +727,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Crystal Mountain, a ridge of natural quartz in the sand",
-   "t": null
+   "t": "砂の中の天然石英の尾根、クリスタルマウンテン"
   },
   {
    "key": "eyebrow.li[1]",
@@ -735,7 +735,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The golden cliffs of Agabat Valley",
-   "t": null
+   "t": "アガバット渓谷の金色の崖"
   },
   {
    "key": "eyebrow.li[2]",
@@ -743,7 +743,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The Black Desert's volcanic hills, then a swim in a cold natural spring",
-   "t": null
+   "t": "黒砂漠の火山丘、そして天然の冷たい泉で泳ぐ"
   },
   {
    "key": "eyebrow.li[3]",
@@ -751,7 +751,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Gara Cave on day 2",
-   "t": null
+   "t": "2日目のガラ洞窟"
   },
   {
    "key": "eyebrow.li[4]",
@@ -759,7 +759,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Sunset between the white chalk formations",
-   "t": null
+   "t": "チョークの奇岩のあいだの夕日"
   },
   {
    "key": "eyebrow.li[5]",
@@ -767,7 +767,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Campfire evening at the Bedouin camp",
-   "t": null
+   "t": "ベドウィンのキャンプでの焚き火の夜"
   },
   {
    "key": "eyebrow.li[6]",
@@ -775,7 +775,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "A sky full of stars over your tent, no town lights",
-   "t": null
+   "t": "テントの上は星をいっぱいに散りばめた空、街の明かりはありません"
   },
   {
    "key": "eyebrow.li[7]",
@@ -783,7 +783,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Sunrise between the white rocks",
-   "t": null
+   "t": "白い岩のあいだの日の出"
   },
   {
    "key": "eyebrow.li[8]",
@@ -791,7 +791,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The Mushroom and Chicken Rock, plus sandboarding on the dunes",
-   "t": null
+   "t": "マッシュルームロックとチキンロック、そして砂丘でのサンドボード"
   },
   {
    "key": "daynum.h3[0]",
@@ -807,7 +807,7 @@
    "section": "tl-stop",
    "kind": "text",
    "en": "Morning",
-   "t": "午前"
+   "t": "朝"
   },
   {
    "key": "when.p[0]",
@@ -815,7 +815,7 @@
    "section": "when",
    "kind": "text",
    "en": "We pick you up at any address in Cairo you choose around 7:00 and drive south toward Bahariya Oasis (about four hours with a short stop). At the oasis we switch to the 4x4 and head into the desert.",
-   "t": "朝7:00ごろにカイロ市内のご希望の場所へお迎えに上がり、バハリヤ・オアシスへ南下します（休憩を含め約4時間）。オアシスで4WDに乗り換え、昼食をとります。"
+   "t": "7:00ごろ、カイロ市内のご指定の住所へお迎えにあがり、南のバハリヤ・オアシスへ向かいます（短い休憩をはさんで約4時間）。オアシスで4WD車に乗り換え、砂漠へ入ります。"
   },
   {
    "key": "tl-stop.div[1]",
@@ -823,7 +823,7 @@
    "section": "tl-stop",
    "kind": "text",
    "en": "Midday",
-   "t": "午後"
+   "t": "昼"
   },
   {
    "key": "when.p[1]",
@@ -831,7 +831,7 @@
    "section": "when",
    "kind": "text",
    "en": "Into the desert: the Black Desert's volcanic hills, then a swim in a cold natural spring hidden in the dunes.",
-   "t": "いよいよ砂漠へ。黒砂漠の火山の丘を越え、砂丘の中に隠れた冷たい天然の泉で泳ぎます。"
+   "t": "砂漠へ。黒砂漠の火山丘、そして砂丘に隠れた天然の冷たい泉で泳ぎます。"
   },
   {
    "key": "tl-stop.div[2]",
@@ -839,7 +839,7 @@
    "section": "tl-stop",
    "kind": "text",
    "en": "Afternoon",
-   "t": "夕方"
+   "t": "午後"
   },
   {
    "key": "when.p[2]",
@@ -847,7 +847,7 @@
    "section": "when",
    "kind": "text",
    "en": "Crystal Mountain and the golden cliffs of Agabat Valley, before the landscape turns white.",
-   "t": "クリスタルマウンテンとアガバット渓谷の黄金色の崖を巡り、やがて景色が白く変わっていきます。"
+   "t": "クリスタルマウンテンとアガバット渓谷の金色の崖。その先で景色が白に変わります。"
   },
   {
    "key": "tl-stop.div[3]",
@@ -855,7 +855,7 @@
    "section": "tl-stop",
    "kind": "text",
    "en": "Evening",
-   "t": "2日目"
+   "t": "夕方"
   },
   {
    "key": "when.p[3]",
@@ -863,7 +863,7 @@
    "section": "when",
    "kind": "text",
    "en": "Sunset between the chalk formations. Our Bedouin team sets up camp, and the fire is lit in the evening. Then stargazing: no town lights, just the stars over your tent.",
-   "t": "白亜の奇岩の間で夕日を眺めます。ベドウィンのチームがキャンプを設営し、焚き火で夕食を調理。その後は星空観察。光害のほとんどない空に、テントの上に満天の星が広がります。"
+   "t": "チョークの奇岩のあいだで夕日を。ベドウィンのチームがキャンプを設営し、夜には火を灯します。そのあとは星を見ます。街の明かりはなく、テントの上には星だけです。"
   },
   {
    "key": "daynum.h3[1]",
@@ -871,7 +871,7 @@
    "section": "daynum",
    "kind": "text",
    "en": "Day 2: White Desert → Gara Cave",
-   "t": "2日目：ガラ洞窟"
+   "t": "2日目：白砂漠 → ガラ洞窟"
   },
   {
    "key": "tl-stop.div[4]",
@@ -879,7 +879,7 @@
    "section": "tl-stop",
    "kind": "text",
    "en": "Morning",
-   "t": "キャンプ"
+   "t": "朝"
   },
   {
    "key": "when.p[4]",
@@ -887,7 +887,7 @@
    "section": "when",
    "kind": "text",
    "en": "Breakfast at the campsite, then we leave for the Gara Cave area.",
-   "t": "ガラ洞窟は、2泊3日プランの2日目に加わります。1日の流れ、時間、移動方法は、ご予約時にWhatsAppで確認します。"
+   "t": "キャンプで朝食をとり、ガラ洞窟のエリアへ向かいます。"
   },
   {
    "key": "tl-stop.div[5]",
@@ -895,7 +895,7 @@
    "section": "tl-stop",
    "kind": "text",
    "en": "Midday",
-   "t": "夕方"
+   "t": "昼"
   },
   {
    "key": "when.p[5]",
@@ -903,7 +903,7 @@
    "section": "when",
    "kind": "text",
    "en": "Gara Cave and its limestone formations, then the surrounding desert landscapes with scenic photography stops.",
-   "t": "目安：2泊目も砂漠で過ごします。キャンプ地は出発前に確定してお伝えします。"
+   "t": "ガラ洞窟とその石灰岩の造形、そして周囲の砂漠の景色。写真を撮るための停車もします。"
   },
   {
    "key": "tl-stop.div[6]",
@@ -911,7 +911,7 @@
    "section": "tl-stop",
    "kind": "text",
    "en": "Afternoon",
-   "t": null
+   "t": "午後"
   },
   {
    "key": "when.p[6]",
@@ -919,7 +919,7 @@
    "section": "when",
    "kind": "text",
    "en": "Lunch during the expedition, then back to the designated camping area.",
-   "t": "目安：白い岩の間で日の出を眺め、キャンプで朝のひとときを過ごします。"
+   "t": "探検の途中で昼食、そのあと指定のキャンプ地へ戻ります。"
   },
   {
    "key": "tl-stop.div[7]",
@@ -927,7 +927,7 @@
    "section": "tl-stop",
    "kind": "text",
    "en": "Evening",
-   "t": null
+   "t": "夕方"
   },
   {
    "key": "when.p[7]",
@@ -935,7 +935,7 @@
    "section": "when",
    "kind": "text",
    "en": "A traditional Bedouin dinner and the second night camping under the stars.",
-   "t": "目安：マッシュルームロックとチキンロック、砂丘でのサンドボード、その後バハリヤ方面からカイロへ戻ります。"
+   "t": "ベドウィンの伝統的な夕食、そして星空の下での2泊目です。"
   },
   {
    "key": "when.b[0]",
@@ -943,7 +943,7 @@
    "section": "when",
    "kind": "text",
    "en": "Gara Cave access",
-   "t": null
+   "t": "ガラ洞窟へのアクセス"
   },
   {
    "key": "daynum.h3[2]",
@@ -951,7 +951,7 @@
    "section": "daynum",
    "kind": "text",
    "en": "Day 3: White Desert → Bahariya Oasis → Cairo",
-   "t": "3日目：カイロへ戻ります(目安)"
+   "t": "3日目：白砂漠 → バハリヤ・オアシス → カイロ"
   },
   {
    "key": "tl-stop.div[8]",
@@ -959,7 +959,7 @@
    "section": "tl-stop",
    "kind": "text",
    "en": "Early morning",
-   "t": null
+   "t": "早朝"
   },
   {
    "key": "when.p[8]",
@@ -967,7 +967,7 @@
    "section": "when",
    "kind": "text",
    "en": "Sunrise between the white rocks and breakfast at camp.",
-   "t": "夕方にカイロ市内のご希望の場所へお送りします。正確な時間はその日の状況によって変わるため、事前にお知らせします。"
+   "t": "白い岩のあいだの日の出、そしてキャンプでの朝食。"
   },
   {
    "key": "tl-stop.div[9]",
@@ -975,7 +975,7 @@
    "section": "tl-stop",
    "kind": "text",
    "en": "Morning",
-   "t": null
+   "t": "朝"
   },
   {
    "key": "when.p[9]",
@@ -983,7 +983,7 @@
    "section": "when",
    "kind": "text",
    "en": "Return to Bahariya Oasis.",
-   "t": null
+   "t": "バハリヤ・オアシスへ戻ります。"
   },
   {
    "key": "tl-stop.div[10]",
@@ -991,7 +991,7 @@
    "section": "tl-stop",
    "kind": "text",
    "en": "Afternoon",
-   "t": null
+   "t": "午後"
   },
   {
    "key": "when.p[10]",
@@ -999,7 +999,7 @@
    "section": "when",
    "kind": "text",
    "en": "Transfer back to Cairo and drop-off at the same place in Cairo.",
-   "t": null
+   "t": "カイロへお送りし、同じ場所でお見送りします。"
   },
   {
    "key": "photos.a[0]",
@@ -1007,7 +1007,7 @@
    "section": "photos",
    "kind": "text",
    "en": "Ask us on WhatsApp →",
-   "t": "WhatsAppで質問する →"
+   "t": "WhatsAppでお問い合わせ →"
   },
   {
    "key": "ewd-top-price.span[0]",
@@ -1015,7 +1015,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "from $245",
-   "t": null
+   "t": "$245〜"
   },
   {
    "key": "ewd-top-price.span[1]",
@@ -1023,7 +1023,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "per person, and you pay after the trip",
-   "t": null
+   "t": "お一人あたり、お支払いはツアー後です"
   },
   {
    "key": "ewd-top-price.p[0]",
@@ -1031,7 +1031,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Or send the form below and we reply within 10 minutes.",
-   "t": null
+   "t": "または下のフォームをお送りください。10分以内にご返信します。"
   },
   {
    "key": "ewd-top-price.h2[0]",
@@ -1039,7 +1039,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Tell us your date",
-   "t": null
+   "t": "ご希望の日付をお知らせください"
   },
   {
    "key": "ewd-top-price.span[2]",
@@ -1047,7 +1047,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Your name",
-   "t": null
+   "t": "お名前"
   },
   {
    "key": "ewd-top-price.span[3]",
@@ -1055,7 +1055,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Your date",
-   "t": null
+   "t": "ご希望の日付"
   },
   {
    "key": "ewd-top-price.span[4]",
@@ -1063,7 +1063,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "People",
-   "t": null
+   "t": "人数"
   },
   {
    "key": "ewd-top-price.span[5]",
@@ -1071,7 +1071,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "WhatsApp number",
-   "t": null
+   "t": "WhatsApp番号"
   },
   {
    "key": "ewd-top-price.span[6]",
@@ -1079,7 +1079,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Email (optional)",
-   "t": null
+   "t": "メール（任意）"
   },
   {
    "key": "ewd-top-price.span[7]",
@@ -1087,7 +1087,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Pickup area in Cairo",
-   "t": null
+   "t": "カイロの送迎エリア"
   },
   {
    "key": "ewd-top-price.span[8]",
@@ -1095,7 +1095,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Anything we should know (optional)",
-   "t": null
+   "t": "事前にお知らせいただきたいこと（任意）"
   },
   {
    "key": "enq-actions.button[0]",
@@ -1103,7 +1103,7 @@
    "section": "enq-actions",
    "kind": "text",
    "en": "Send enquiry",
-   "t": "問い合わせを送信"
+   "t": "問い合わせを送る"
   },
   {
    "key": "wrap.p[0]",
@@ -1111,7 +1111,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Three days and two nights in the White Desert, driven from Cairo. The 4x4, your Bedouin guide, the camp and all meals are included. You choose the date, and you pay after the trip.",
-   "t": "日付はお客様が決めてください。カイロ市内でお迎えする場所（ホテル、空港、その他の住所）をお知らせいただければ、車をお送りします。"
+   "t": "カイロから車で向かう、白砂漠での3日間・2泊。4WD車、ベドウィンのガイド、キャンプ、食事はすべて込みです。日程はあなたが決め、お支払いはツアー後です。"
   },
   {
    "key": "wrap.a[0]",
@@ -1119,7 +1119,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Hurghada",
-   "t": "whitedesert813@gmail.com"
+   "t": "フルガダ"
   },
   {
    "key": "wrap.a[1]",
@@ -1127,7 +1127,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Sharm el-Sheikh",
-   "t": "WhatsAppで質問する →"
+   "t": "シャルム・エル・シェイク"
   },
   {
    "key": "wrap.a[2]",
@@ -1135,7 +1135,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Luxor",
-   "t": null
+   "t": "ルクソール"
   },
   {
    "key": "wrap.a[3]",
@@ -1143,7 +1143,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Alexandria",
-   "t": null
+   "t": "アレクサンドリア"
   },
   {
    "key": "wrap.a[4]",
@@ -1151,7 +1151,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Cairo",
-   "t": null
+   "t": "カイロ"
   },
   {
    "key": "wrap.p[1]",
@@ -1159,7 +1159,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The white marker is the White Desert, about 500 km southwest of Cairo - we drive you there and back.",
-   "t": "WhatsAppでメッセージをいただければ、料金と直近の空き日程をお送りします。冬の日程は早く埋まります。"
+   "t": "白い印が白砂漠で、カイロの南西およそ500kmです。私たちが車でお連れして、お戻りまでお送りします。"
   },
   {
    "key": "bookcard.h3[0]",
@@ -1167,7 +1167,7 @@
    "section": "bookcard",
    "kind": "text",
    "en": "3-Day / 2-Night White Desert Safari with Gara Cave",
-   "t": null
+   "t": "ガラ洞窟付き白砂漠サファリ 3日間／2泊"
   },
   {
    "key": "bookcard.div[0]",
@@ -1175,7 +1175,7 @@
    "section": "bookcard",
    "kind": "text",
    "en": "from anywhere in Cairo - your hotel, the airport, or any address you choose and back",
-   "t": null
+   "t": "カイロ市内のどこからでも — ホテル、空港、ご指定の住所から往復"
   },
   {
    "key": "sub.li[0]",
@@ -1183,7 +1183,7 @@
    "section": "sub",
    "kind": "text",
    "en": "Private trip, 1 to 10 people",
-   "t": null
+   "t": "プライベートツアー、1名から10名まで"
   },
   {
    "key": "sub.a[0]",
@@ -1191,7 +1191,7 @@
    "section": "sub",
    "kind": "text",
    "en": "whitedesert813@gmail.com",
-   "t": null
+   "t": "whitedesert813@gmail.com"
   },
   {
    "key": "sub.div[0]",
@@ -1199,7 +1199,7 @@
    "section": "sub",
    "kind": "text",
    "en": "Bedouin-run",
-   "t": null
+   "t": "ベドウィンが運営"
   },
   {
    "key": "wrap.div[2]",
@@ -1207,7 +1207,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "What’s included",
-   "t": null
+   "t": "含まれるもの"
   },
   {
    "key": "eyebrow.h2[2]",
@@ -1215,7 +1215,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Everything on this trip, in the price.",
-   "t": null
+   "t": "このツアーのすべてが料金に含まれています。"
   },
   {
    "key": "eyebrow.li[9]",
@@ -1223,7 +1223,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Round-trip transportation from Cairo to Bahariya Oasis",
-   "t": null
+   "t": "カイロとバハリヤ・オアシスの往復送迎"
   },
   {
    "key": "eyebrow.li[10]",
@@ -1231,7 +1231,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "4x4 jeep safari throughout the desert",
-   "t": null
+   "t": "砂漠をめぐる4WD車サファリ"
   },
   {
    "key": "eyebrow.li[11]",
@@ -1239,7 +1239,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Professional English-speaking desert guide",
-   "t": null
+   "t": "英語を話すプロの砂漠ガイド"
   },
   {
    "key": "eyebrow.li[12]",
@@ -1247,7 +1247,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Two nights camping during the expedition",
-   "t": null
+   "t": "探検中の2泊のキャンプ"
   },
   {
    "key": "eyebrow.li[13]",
@@ -1255,7 +1255,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Camping equipment: tents, plus a mattress, a sleeping bag and a blanket for each guest",
-   "t": null
+   "t": "キャンプ装備：テント、そしてお一人ずつにマットレス、寝袋、毛布"
   },
   {
    "key": "eyebrow.li[14]",
@@ -1263,7 +1263,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Meals during the tour: 2 breakfasts, 3 lunches and 2 dinners",
-   "t": null
+   "t": "ツアー中の食事：朝食2回、昼食3回、夕食2回"
   },
   {
    "key": "eyebrow.li[15]",
@@ -1271,7 +1271,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Bottled drinking water during the safari",
-   "t": null
+   "t": "サファリ中の飲料水（ペットボトル）"
   },
   {
    "key": "eyebrow.li[16]",
@@ -1279,7 +1279,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Bedouin tea and traditional hospitality",
-   "t": null
+   "t": "ベドウィンのお茶と伝統的なおもてなし"
   },
   {
    "key": "eyebrow.li[17]",
@@ -1287,7 +1287,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Visits to the Black Desert, Crystal Mountain and Agabat Valley",
-   "t": null
+   "t": "黒砂漠、クリスタルマウンテン、アガバット渓谷の見学"
   },
   {
    "key": "eyebrow.li[18]",
@@ -1295,7 +1295,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Gara Cave expedition, subject to permits and access arrangements",
-   "t": null
+   "t": "ガラ洞窟への探検（許可とアクセス状況によります）"
   },
   {
    "key": "eyebrow.li[19]",
@@ -1303,7 +1303,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Applicable national park and camping permits",
-   "t": null
+   "t": "該当する国立公園とキャンプの許可"
   },
   {
    "key": "eyebrow.h3[0]",
@@ -1311,7 +1311,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Not in the price",
-   "t": "経験は不要です"
+   "t": "料金に含まれないもの"
   },
   {
    "key": "eyebrow.li[20]",
@@ -1319,7 +1319,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Your hotel in Cairo before or after the trip",
-   "t": null
+   "t": "ツアー前後のカイロのホテル"
   },
   {
    "key": "eyebrow.li[21]",
@@ -1327,7 +1327,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Personal extras and souvenirs",
-   "t": null
+   "t": "個人的な買い物やお土産"
   },
   {
    "key": "eyebrow.li[22]",
@@ -1335,7 +1335,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Tips for the team",
-   "t": null
+   "t": "チームへのチップ"
   },
   {
    "key": "eyebrow.li[23]",
@@ -1343,7 +1343,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Travel insurance",
-   "t": null
+   "t": "海外旅行保険"
   },
   {
    "key": "note-price.a[0]",
@@ -1351,7 +1351,7 @@
    "section": "note-price",
    "kind": "text",
    "en": "booking and cancellation policy",
-   "t": null
+   "t": "予約・キャンセル規定"
   },
   {
    "key": "note-price.a[1]",
@@ -1359,7 +1359,7 @@
    "section": "note-price",
    "kind": "text",
    "en": "Ask us on WhatsApp →",
-   "t": null
+   "t": "WhatsAppでお問い合わせ →"
   },
   {
    "key": "wrap.div[3]",
@@ -1367,7 +1367,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "All four programs",
-   "t": null
+   "t": "4つのプログラム"
   },
   {
    "key": "eyebrow.h2[3]",
@@ -1375,7 +1375,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Other ways to do this trip.",
-   "t": null
+   "t": "このツアーの他の形。"
   },
   {
    "key": "eyebrow.p[0]",
@@ -1383,7 +1383,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Every program starts and ends at any address in Cairo you choose, with the same Bedouin team and the same 4x4.",
-   "t": "運転、キャンプの設営、調理はベドウィンのガイドがすべて行います。夜用の暖かい上着、日焼け止め、サングラス、カメラをお持ちください。"
+   "t": "どのプログラムも、カイロ市内のご指定の住所から始まり、同じ住所で終わります。ベドウィンの同じチーム、同じ4WD車です。"
   },
   {
    "key": "eyebrow.a[6]",
@@ -1391,7 +1391,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "01 · White Desert Safari",
-   "t": null
+   "t": "01 · 白砂漠サファリ"
   },
   {
    "key": "eyebrow.a[7]",
@@ -1399,7 +1399,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "02 · White Desert Explorer",
-   "t": null
+   "t": "02 · ホワイトデザート・エクスプローラー"
   },
   {
    "key": "eyebrow.a[8]",
@@ -1407,7 +1407,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "03 · White Desert & Bahariya Adventure",
-   "t": null
+   "t": "03 · 白砂漠とバハリヤのアドベンチャー"
   },
   {
    "key": "eyebrow.b[0]",
@@ -1415,7 +1415,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "04 · White Desert, Bahariya & Gara Cave",
-   "t": null
+   "t": "04 · 白砂漠、バハリヤ、ガラ洞窟"
   },
   {
    "key": "eyebrow.span[0]",
@@ -1423,7 +1423,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "you are here",
-   "t": null
+   "t": "現在のページ"
   },
   {
    "key": "wrap.p[2]",
@@ -1431,7 +1431,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Video",
-   "t": "5.0 ★ · 15 reviews"
+   "t": "動画"
   },
   {
    "key": "wrap.h2[0]",
@@ -1439,7 +1439,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "See the trip before you book.",
-   "t": "3日間の流れ"
+   "t": "予約の前にツアーを見てください。"
   },
   {
    "key": "wrap.p[3]",
@@ -1447,7 +1447,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Ten seconds from a real Gara Cave trip, filmed from the 4x4.",
-   "t": null
+   "t": "実際のガラ洞窟ツアーから10秒、4WD車から撮影しました。"
   },
   {
    "key": "wrap.a[5]",
@@ -1455,7 +1455,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Download it here",
-   "t": null
+   "t": "ここからダウンロード"
   },
   {
    "key": "wrap.p[4]",
@@ -1463,7 +1463,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Ten seconds, filmed on one of our trips from the 4x4. Tap to play; the sound is the engine.",
-   "t": null
+   "t": "私たちのツアーのひとつで4WD車から撮った10秒間。タップで再生できます。音はエンジンの音です。"
   },
   {
    "key": "wrap.div[4]",
@@ -1471,7 +1471,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Reviews",
-   "t": null
+   "t": "レビュー"
   },
   {
    "key": "eyebrow.h2[4]",
@@ -1479,7 +1479,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What travelers say.",
-   "t": null
+   "t": "旅行者の声。"
   },
   {
    "key": "score.div[0]",
@@ -1487,7 +1487,7 @@
    "section": "score",
    "kind": "text",
    "en": "★★★★★",
-   "t": null
+   "t": "★★★★★"
   },
   {
    "key": "stars.b[0]",
@@ -1495,7 +1495,7 @@
    "section": "stars",
    "kind": "text",
    "en": "5.0 out of 5 from 15 reviews on TripAdvisor.",
-   "t": null
+   "t": "TripAdvisorの15件のレビューで5.0／5。"
   },
   {
    "key": "stars.b[1]",
@@ -1503,7 +1503,7 @@
    "section": "stars",
    "kind": "text",
    "en": "Explore White Desert Bawiti",
-   "t": null
+   "t": "Explore White Desert Bawiti"
   },
   {
    "key": "stars.a[0]",
@@ -1511,7 +1511,7 @@
    "section": "stars",
    "kind": "text",
    "en": "Read the reviews on TripAdvisor →",
-   "t": null
+   "t": "TripAdvisorでレビューを読む →"
   },
   {
    "key": "wrap.div[5]",
@@ -1519,7 +1519,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Reading the program",
-   "t": null
+   "t": "プログラムを読む"
   },
   {
    "key": "eyebrow.h2[5]",
@@ -1527,7 +1527,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The three days, at a glance",
-   "t": null
+   "t": "3日間の概要"
   },
   {
    "key": "eyebrow.p[1]",
@@ -1535,7 +1535,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "This is the only program of the four with a cave in the middle of it. Here is how the three days sit together.",
-   "t": "ツアーは少人数制です。ヨーロッパからの女性一人旅のゲストも多く、最初から最後まで和やかなグループの一員として過ごせます。"
+   "t": "4つのプログラムのうち、真ん中に洞窟が入るのはこれだけです。3日間がどう組み合わさるかをまとめました。"
   },
   {
    "key": "gara-depth.th[0]",
@@ -1543,7 +1543,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "Day",
-   "t": null
+   "t": "日"
   },
   {
    "key": "gara-depth.th[1]",
@@ -1551,7 +1551,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "What happens",
-   "t": null
+   "t": "内容"
   },
   {
    "key": "gara-depth.th[2]",
@@ -1559,7 +1559,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "Where you sleep or end",
-   "t": null
+   "t": "泊まる場所・終わる場所"
   },
   {
    "key": "gara-depth.td[0]",
@@ -1567,7 +1567,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "Day 1",
-   "t": null
+   "t": "1日目"
   },
   {
    "key": "gara-depth.td[1]",
@@ -1575,7 +1575,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "Cairo to Bahariya, then the Black Desert, the cold spring, Crystal Mountain and Agabat Valley",
-   "t": null
+   "t": "カイロからバハリヤへ、そして黒砂漠、冷たい泉、クリスタルマウンテン、アガバット渓谷"
   },
   {
    "key": "gara-depth.td[2]",
@@ -1583,7 +1583,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "The camp",
-   "t": null
+   "t": "キャンプ"
   },
   {
    "key": "gara-depth.td[3]",
@@ -1591,7 +1591,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "Day 2",
-   "t": null
+   "t": "2日目"
   },
   {
    "key": "gara-depth.td[4]",
@@ -1599,7 +1599,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "Breakfast, then the drive to the Gara Cave area, the cave and the surrounding desert",
-   "t": null
+   "t": "朝食のあと、ガラ洞窟のエリアへ。洞窟とその周りの砂漠"
   },
   {
    "key": "gara-depth.td[5]",
@@ -1607,7 +1607,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "The camp",
-   "t": null
+   "t": "キャンプ"
   },
   {
    "key": "gara-depth.td[6]",
@@ -1615,7 +1615,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "Day 3",
-   "t": null
+   "t": "3日目"
   },
   {
    "key": "gara-depth.td[7]",
@@ -1623,7 +1623,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "Sunrise, breakfast, Bahariya, the road back to Cairo",
-   "t": null
+   "t": "日の出、朝食、バハリヤ、カイロへの帰り道"
   },
   {
    "key": "gara-depth.td[8]",
@@ -1631,7 +1631,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "Cairo, 17:00-18:00",
-   "t": null
+   "t": "カイロ、17:00〜18:00"
   },
   {
    "key": "gara-depth.h2[0]",
@@ -1639,7 +1639,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "What the Gara Cave day actually is",
-   "t": null
+   "t": "ガラ洞窟の日は実際どんな日か"
   },
   {
    "key": "gara-depth.a[0]",
@@ -1647,7 +1647,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "the Gara Cave",
-   "t": null
+   "t": "ガラ洞窟"
   },
   {
    "key": "gara-depth.p[0]",
@@ -1655,7 +1655,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "It is worth being straight about one thing: the cave is the part of the trip that depends on conditions outside our control. Access is subject to road conditions, permits and local regulations, and we confirm the route and the timing with you before you book rather than on the morning. If the cave cannot be reached on your dates we will tell you, not drive you at it and hope.",
-   "t": null
+   "t": "はっきりお伝えしておきたいことがひとつあります。洞窟は、私たちには動かせない条件に左右される部分です。アクセスは道路の状況、許可、地元の規則によります。ルートと時間は、当日の朝ではなく、ご予約の前にご相談して決めます。ご希望の日程で洞窟に行けない場合は、そのことをお伝えします。たどり着けることを願って車を走らせるようなことはしません。"
   },
   {
    "key": "gara-depth.p[1]",
@@ -1663,7 +1663,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "The rest of the day is not filler. The desert around the cave is the same landscape you came for, seen from a different road, and the light in the late afternoon on the way back to camp is the light photographers wait for.",
-   "t": null
+   "t": "その日の残りは、間を埋めるためのものではありません。洞窟の周りの砂漠は、あなたが会いに来たのと同じ景色です。ただ、別の道から見ることになります。キャンプへ戻る夕方の光は、写真を撮る人が待っている光です。"
   },
   {
    "key": "gara-depth.h2[1]",
@@ -1671,7 +1671,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "Who this trip suits",
-   "t": null
+   "t": "どんな人に向いているか"
   },
   {
    "key": "gara-depth.p[2]",
@@ -1679,7 +1679,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "It suits anyone who has already decided on three days and wants the extra day to be something specific rather than more of the same. Two nights in the desert, one of them after a day underground, is a different trip from two nights spent entirely among the chalk.",
-   "t": null
+   "t": "3日間と決めていて、増えた1日を「同じことの続き」ではなく「何か具体的なもの」にしたい人に向いています。砂漠での2泊のうち1泊が、地下で過ごした日のあとの夜になる。それは、チョークのあいだで2泊するツアーとは別のツアーです。"
   },
   {
    "key": "gara-depth.p[3]",
@@ -1687,7 +1687,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "It suits photographers, walkers and people who like the idea of a cave more than they like the idea of a fourth viewpoint. It suits families with older children who can handle a longer day out.",
-   "t": null
+   "t": "写真を撮る人、歩くのが好きな人、4つ目の展望台よりも洞窟という響きが好きな人に向いています。長めの一日をこなせる、少し大きいお子さんのいるご家族にも。"
   },
   {
    "key": "gara-depth.p[4]",
@@ -1695,7 +1695,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "It does not suit anyone on a tight schedule, and it is not the right first choice if this is your only desert trip and you want the classic route: for that, the 2-day program is shorter, cheaper to arrange and does the thing people actually come for.",
-   "t": null
+   "t": "予定が詰まっている人には向きません。砂漠がこのツアーだけの一度きりで、定番のルートがいいなら、最初に選ぶものではありません。その場合は2日間のプログラムのほうが短く、手配も簡単で、人が本当に来たがっているものを見られます。"
   },
   {
    "key": "gara-depth.h2[2]",
@@ -1703,7 +1703,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "What is in the price, and what is not",
-   "t": null
+   "t": "料金に含まれるもの、含まれないもの"
   },
   {
    "key": "gara-depth.p[5]",
@@ -1711,7 +1711,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "Included: the round trip from Cairo to Bahariya and back to your address, the 4x4 through the desert, an English-speaking guide, two nights camping, tents, and each guest gets a mattress, a sleeping bag and a blanket, two breakfasts, three lunches and two dinners, bottled water, Bedouin tea, the Black Desert, Crystal Mountain and Agabat Valley, the Gara Cave expedition subject to permits and access, and the national park and camping permits.",
-   "t": null
+   "t": "含まれるもの：カイロからバハリヤ、そしてご指定の住所までの往復、砂漠での4WD車、英語を話すガイド、2泊のキャンプ、テント、お一人ずつにマットレス・寝袋・毛布、朝食2回・昼食3回・夕食2回、ペットボトルの水、ベドウィンのお茶、黒砂漠・クリスタルマウンテン・アガバット渓谷、許可とアクセス状況によるガラ洞窟への探検、国立公園とキャンプの許可。"
   },
   {
    "key": "gara-depth.p[6]",
@@ -1719,7 +1719,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "Not included: your hotel in Cairo before or after, personal extras and souvenirs, tips for the team, and travel insurance. You pay after the trip, nothing is paid in advance, and if you cancel you owe nothing.",
-   "t": null
+   "t": "含まれないもの：旅の前後のカイロのホテル、個人的な買い物やお土産、チームへのチップ、旅行保険。お支払いはツアー後で、前払いはありません。キャンセルされた場合は何も請求しません。"
   },
   {
    "key": "gara-depth.h2[3]",
@@ -1727,7 +1727,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "What to bring for two nights and a cave",
-   "t": null
+   "t": "2泊と洞窟のための持ち物"
   },
   {
    "key": "gara-depth.p[7]",
@@ -1735,7 +1735,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "A warm layer, because desert nights are cold even in the warm months and the middle of the season is properly cold after midnight. Shoes that can take sand and a little walking, since the cave day involves more time on your feet than the camp does. A torch, which is useful at camp and more useful underground. A power bank, because there is nothing to plug into.",
-   "t": null
+   "t": "暖かい重ね着。砂漠の夜は暖かい月でも冷え、シーズンの真ん中は日付が変わるとしっかり寒くなります。砂に強く、少し歩ける靴。洞窟の日はキャンプの日より立ち歩く時間が長くなります。懐中電灯。キャンプでも役に立ち、地下ではもっと役に立ちます。モバイルバッテリー。コンセントはありません。"
   },
   {
    "key": "gara-depth.p[8]",
@@ -1743,7 +1743,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "Leave the suitcase in Cairo. The 4x4 carries what you bring, and one small bag is the right amount for three days.",
-   "t": null
+   "t": "スーツケースはカイロに置いてください。4WD車に載るのはお持ちになった分だけです。3日間なら小さなバッグひとつがちょうどです。"
   },
   {
    "key": "gara-depth.h2[4]",
@@ -1751,7 +1751,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "Dates, group size and paying",
-   "t": null
+   "t": "日程、人数、お支払い"
   },
   {
    "key": "gara-depth.p[9]",
@@ -1759,7 +1759,7 @@
    "section": "gara-depth",
    "kind": "text",
    "en": "The trip runs from October to May, for one to ten people, as a private trip on the dates you choose. The 3-day program is quoted on WhatsApp rather than printed here, because the date and the group size are what change it. Send us the date you have in mind and we will tell you whether it is free. Pickup is at any address in Cairo you choose, around 07:00.",
-   "t": null
+   "t": "ツアーは10月から5月まで、1名から10名まで、ご希望の日程での貸切です。3日間のプログラムの料金は、ここには書かずWhatsAppでお伝えします。日程と人数で変わるからです。ご希望の日をお送りいただければ、空いているかお答えします。お迎えはカイロ市内のご指定の住所へ、7:00ごろです。"
   },
   {
    "key": "wrap.h2[1]",
@@ -1767,7 +1767,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The two three-day programs, side by side",
-   "t": "星空の下で眠りませんか？"
+   "t": "2つの3日間プログラムを並べて"
   },
   {
    "key": "wrap.p[5]",
@@ -1775,7 +1775,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "We run two trips of three days and two nights, and people often ask which one to take. The difference is what the middle day is for.",
-   "t": null
+   "t": "3日間・2泊のツアーは2つあり、どちらにすべきかよく聞かれます。違いは真ん中の日の使い方です。"
   },
   {
    "key": "gara-compare.th[0]",
@@ -1783,7 +1783,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "This trip (Gara Cave)",
-   "t": null
+   "t": "このツアー（ガラ洞窟）"
   },
   {
    "key": "gara-compare.th[1]",
@@ -1791,7 +1791,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "White Desert Explorer",
-   "t": null
+   "t": "ホワイトデザート・エクスプローラー"
   },
   {
    "key": "gara-compare.td[0]",
@@ -1799,7 +1799,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "Middle day",
-   "t": null
+   "t": "真ん中の日"
   },
   {
    "key": "gara-compare.td[1]",
@@ -1807,7 +1807,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "The Gara Cave area, the cave and the desert around it",
-   "t": null
+   "t": "ガラ洞窟のエリア、洞窟とその周りの砂漠"
   },
   {
    "key": "gara-compare.td[2]",
@@ -1815,7 +1815,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "A full day in the White Desert, lunch in the desert",
-   "t": null
+   "t": "白砂漠で丸一日、昼食も砂漠で"
   },
   {
    "key": "gara-compare.td[3]",
@@ -1823,7 +1823,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "Last morning",
-   "t": null
+   "t": "最後の朝"
   },
   {
    "key": "gara-compare.td[4]",
@@ -1831,7 +1831,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "Sunrise, then straight back through Bahariya",
-   "t": null
+   "t": "日の出のあと、バハリヤを通ってそのまま戻ります"
   },
   {
    "key": "gara-compare.td[5]",
@@ -1839,7 +1839,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "Sunrise, then the oasis: Palm Grove, Old Oasis, Salt Lake, English Mountain",
-   "t": null
+   "t": "日の出のあと、オアシスへ。ヤシ林、旧オアシス、塩の湖、English Mountain"
   },
   {
    "key": "gara-compare.td[6]",
@@ -1847,7 +1847,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "Best for",
-   "t": null
+   "t": "向いている人"
   },
   {
    "key": "gara-compare.td[7]",
@@ -1855,7 +1855,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "Anyone who wants the extra day to be something specific",
-   "t": null
+   "t": "増えた1日を何か具体的なものにしたい人"
   },
   {
    "key": "gara-compare.td[8]",
@@ -1863,7 +1863,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "Anyone who wants the desert itself to be the whole trip",
-   "t": null
+   "t": "砂漠そのものをツアーのすべてにしたい人"
   },
   {
    "key": "gara-compare.td[9]",
@@ -1871,7 +1871,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "Depends on",
-   "t": null
+   "t": "左右されるもの"
   },
   {
    "key": "gara-compare.td[10]",
@@ -1879,7 +1879,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "Road conditions, permits and local regulations for the cave",
-   "t": null
+   "t": "洞窟への道路状況、許可、地元の規則"
   },
   {
    "key": "gara-compare.td[11]",
@@ -1887,7 +1887,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "Nothing beyond the normal park permits",
-   "t": null
+   "t": "通常の公園の許可以外はありません"
   },
   {
    "key": "gara-compare.p[0]",
@@ -1895,7 +1895,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "If the cave is the reason you are looking at this page, take this one. If you are choosing between them for no particular reason, the Explorer is the simpler trip: one less thing that depends on permits, and a last morning in the oasis instead of a straight drive.",
-   "t": null
+   "t": "洞窟がこのページを見ている理由なら、こちらを選んでください。特に理由もなく2つで迷っているなら、エクスプローラーのほうがシンプルです。許可に左右される要素がひとつ少なく、最後の朝は真っすぐ帰るかわりにオアシスで過ごせます。"
   },
   {
    "key": "gara-compare.h2[0]",
@@ -1903,7 +1903,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "The desert around the cave",
-   "t": null
+   "t": "洞窟の周りの砂漠"
   },
   {
    "key": "gara-compare.p[1]",
@@ -1911,7 +1911,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "The cave is one part of the day, not the whole of it. The road to it crosses the same country you came through on day one, seen from a different line: more open ground, fewer formations, and long stretches where the only thing to look at is the colour of the sand and the shape of the horizon.",
-   "t": null
+   "t": "洞窟は一日の一部で、すべてではありません。洞窟へ向かう道は、1日目に通ってきたのと同じ土地を、別の線から横切ります。開けた場所が増え、奇岩は減り、長い区間では砂の色と地平線の形だけを見ていることになります。"
   },
   {
    "key": "gara-compare.p[2]",
@@ -1919,7 +1919,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "The stops on the way are for photographs, and they are worth taking because the light in the middle of the day flattens the desert in a way that is hard to describe and easy to see. On the way back to camp in the late afternoon the same ground looks like a different place.",
-   "t": null
+   "t": "道中の停車は写真のためです。真ん中の時間の光は、説明するのは難しいけれど見ればわかる形で砂漠を平らにします。だから止まる価値があります。夕方にキャンプへ戻るとき、同じ地面が別の場所に見えます。"
   },
   {
    "key": "gara-compare.h2[1]",
@@ -1927,7 +1927,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "What the cave day asks of you",
-   "t": null
+   "t": "洞窟の日に求められること"
   },
   {
    "key": "gara-compare.p[3]",
@@ -1935,7 +1935,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "It is a longer day on your feet than the camp days. You will be in and out of the 4x4, walking to the cave, and walking again at the stops, and lunch happens out on the expedition rather than back at the car.",
-   "t": null
+   "t": "キャンプの日より、立って歩く時間が長い一日です。4WD車を何度も降りて、洞窟まで歩き、停車のたびにまた歩きます。昼食は車に戻ってではなく、探検の途中でとります。"
   },
   {
    "key": "gara-compare.p[4]",
@@ -1943,7 +1943,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "That is not difficult walking, but it is more than sitting by a fire. If anyone in your group has a knee, a back or a heart condition that limits a day out, tell us when you book and we will plan the day honestly with you rather than discover the problem at the cave.",
-   "t": null
+   "t": "難しい歩き方ではありませんが、焚き火のそばに座っているよりは動きます。グループの中に、膝や腰、心臓の具合で一日外に出るのが難しい方がいる場合は、ご予約のときにお知らせください。洞窟で問題に気づくのではなく、事前に正直に一日を組み立てます。"
   },
   {
    "key": "gara-compare.h2[2]",
@@ -1951,7 +1951,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "What we confirm before you book",
-   "t": null
+   "t": "ご予約の前に確認すること"
   },
   {
    "key": "gara-compare.p[5]",
@@ -1959,7 +1959,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "Because the cave depends on conditions we do not control, we confirm the route and the timing with you before you book rather than on the morning of the trip. That means: whether the cave is reachable on your dates, how the day will be ordered, and what happens if it is not.",
-   "t": null
+   "t": "洞窟は私たちに動かせない条件に左右されるため、ルートと時間はツアー当日の朝ではなく、ご予約の前にご相談して決めます。確認するのは、ご希望の日程で洞窟に行けるか、その日をどう組み立てるか、行けない場合にどうするか、の3つです。"
   },
   {
    "key": "gara-compare.p[6]",
@@ -1967,7 +1967,7 @@
    "section": "gara-compare",
    "kind": "text",
    "en": "If the cave cannot be reached, we tell you before you commit, not after you have paid for a flight. The rest of the trip still runs, and the desert around the cave is not a consolation prize.",
-   "t": null
+   "t": "洞窟に行けない場合は、航空券を買ったあとではなく、決める前にそのことをお伝えします。ツアーの残りはそのまま催行しますし、洞窟の周りの砂漠は「残念賞」ではありません。"
   },
   {
    "key": "wrap.div[6]",
@@ -1975,7 +1975,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Good to know",
-   "t": null
+   "t": "知っておくと便利"
   },
   {
    "key": "eyebrow.h2[6]",
@@ -1983,7 +1983,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Before you come.",
-   "t": null
+   "t": "来る前に。"
   },
   {
    "key": "eyebrow.h3[1]",
@@ -1991,7 +1991,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "No experience needed",
-   "t": "一人旅・女性も歓迎"
+   "t": "経験はいりません"
   },
   {
    "key": "eyebrow.p[2]",
@@ -1999,7 +1999,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Our Bedouin guides handle the driving, the camp and the cooking. Bring warm layers for the night, sunscreen, sunglasses and a camera.",
-   "t": "WhatsApp +20 127 822 0004 にメッセージをください。料金、空き日程、必要な情報をお送りします。"
+   "t": "運転、キャンプ、料理はベドウィンのガイドが担当します。夜のための暖かい重ね着、日焼け止め、サングラス、カメラをお持ちください。"
   },
   {
    "key": "eyebrow.h3[2]",
@@ -2007,7 +2007,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Solo travelers and women welcome",
-   "t": "ご予約方法"
+   "t": "一人旅の方も女性も歓迎です"
   },
   {
    "key": "eyebrow.p[3]",
@@ -2015,7 +2015,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Trips run in small groups. Many of our guests are women traveling solo from Europe, and you are part of a friendly group the whole way.",
-   "t": "白砂漠はカイロの南西およそ500km、ファラフラ・オアシスに近い保護区です。カイロのご希望の場所までお迎えし、4WDで往復します。"
+   "t": "ツアーは少人数で催行します。ゲストの多くはヨーロッパから一人で来られる女性です。最初から最後まで、打ち解けたグループの一員として過ごせます。"
   },
   {
    "key": "eyebrow.h3[3]",
@@ -2023,7 +2023,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "How to book",
-   "t": null
+   "t": "予約のしかた"
   },
   {
    "key": "eyebrow.p[4]",
@@ -2031,7 +2031,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Message us on WhatsApp at +20 127 822 0004. We reply with the price, open dates and everything you need.",
-   "t": "3日2泊で、カイロのご希望の場所で始まり、同じ場所で終わります。少人数で、1名から10名までです。"
+   "t": "WhatsApp（+20 127 822 0004）でご連絡ください。料金、空いている日程、必要なことをお送りします。"
   },
   {
    "key": "eyebrow.a[9]",
@@ -2039,7 +2039,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Ask us on WhatsApp →",
-   "t": null
+   "t": "WhatsAppでお問い合わせ →"
   },
   {
    "key": "wrap.div[7]",
@@ -2047,7 +2047,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "FAQ",
-   "t": null
+   "t": "よくある質問"
   },
   {
    "key": "eyebrow.h2[7]",
@@ -2055,7 +2055,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Questions, answered.",
-   "t": null
+   "t": "よくある質問にお答えします。"
   },
   {
    "key": "eyebrow.summary[0]",
@@ -2063,7 +2063,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "How do I book and pay?",
-   "t": "白砂漠はどこにあり、カイロからどのくらいですか？"
+   "t": "予約と支払いはどうすればいいですか？"
   },
   {
    "key": "eyebrow.a[10]",
@@ -2071,7 +2071,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "booking, payment and cancellation policy",
-   "t": null
+   "t": "予約・支払い・キャンセル規定"
   },
   {
    "key": "eyebrow.summary[1]",
@@ -2079,7 +2079,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "When does the trip start and end?",
-   "t": "ツアーは何日で、グループは何人くらいですか？"
+   "t": "ツアーはいつ始まり、いつ終わりますか？"
   },
   {
    "key": "eyebrow.p[5]",
@@ -2087,7 +2087,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "We pick you up at any address in Cairo you choose around 7:00 on day 1 and drop you back there around 17:00-18:00 on day 3.",
-   "t": "10月から5月です。日中は穏やかで晴れ、夜は冷えて空気が澄みます。"
+   "t": "1日目の7:00ごろ、カイロ市内のご指定の住所へお迎えにあがります。3日目の17:00〜18:00ごろ、同じ場所へお送りします。"
   },
   {
    "key": "eyebrow.summary[2]",
@@ -2095,7 +2095,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Is the trip suitable for solo travelers and women?",
-   "t": "いちばん良い時期はいつですか？"
+   "t": "一人旅や女性にも向いていますか？"
   },
   {
    "key": "eyebrow.p[6]",
@@ -2103,7 +2103,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Yes. Trips run in small groups of 1 to 10 people, and many of our guests are women traveling solo from Europe. You are part of a friendly group the whole way.",
-   "t": "いいえ。運転、キャンプの設営、料理はベドウィンのガイドが担当します。夜用の暖かい服、日焼け止め、サングラス、カメラをお持ちください。"
+   "t": "はい。ツアーは1名から10名までの少人数で催行します。ゲストの多くはヨーロッパから一人で来られる女性です。最初から最後まで、打ち解けたグループの一員として過ごせます。"
   },
   {
    "key": "eyebrow.summary[3]",
@@ -2111,7 +2111,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "What should I bring?",
-   "t": "キャンプやサファリの経験は必要ですか？"
+   "t": "何を持っていけばいいですか？"
   },
   {
    "key": "eyebrow.p[7]",
@@ -2119,7 +2119,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Warm layers for the desert night, sunscreen, sunglasses and a camera. We handle the driving, the camp and the cooking.",
-   "t": "はい。少人数のグループなので、お一人で参加されても最後まで和やかなグループの一員でいられます。"
+   "t": "砂漠の夜のための暖かい重ね着、日焼け止め、サングラス、カメラ。運転、キャンプ、料理は私たちが担当します。"
   },
   {
    "key": "eyebrow.summary[4]",
@@ -2127,7 +2127,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Which languages do you speak?",
-   "t": "一人でも参加できますか？"
+   "t": "どんな言語で対応できますか？"
   },
   {
    "key": "eyebrow.p[8]",
@@ -2135,7 +2135,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Our team speaks Arabic, English, French, Italian, German, Korean and Spanish.",
-   "t": "当サイトは17言語でご覧いただけます。予約はWhatsAppで、お使いの言語のままでどうぞ。"
+   "t": "チームはアラビア語、英語、フランス語、イタリア語、ドイツ語、韓国語、スペイン語に対応します。"
   },
   {
    "key": "eyebrow.a[11]",
@@ -2143,7 +2143,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Download the 2-day trip as a PDF",
-   "t": null
+   "t": "2日間のツアーをPDFでダウンロード"
   },
   {
    "key": "wrap.h2[2]",
@@ -2151,7 +2151,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Ready to sleep under the stars?",
-   "t": "ゲストの声"
+   "t": "星空の下で眠る準備はできましたか？"
   },
   {
    "key": "wrap.p[6]",
@@ -2159,7 +2159,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Message us on WhatsApp and we'll send you the price and the next available dates. Winter dates fill up fast.",
-   "t": null
+   "t": "WhatsAppでご連絡ください。料金と次に空いている日程をお送りします。冬の日程は早く埋まります。"
   },
   {
    "key": "wrap.a[6]",
@@ -2167,7 +2167,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Ask us on WhatsApp →",
-   "t": null
+   "t": "WhatsAppでお問い合わせ →"
   },
   {
    "key": "ewd-proof.b[0]",
@@ -2175,7 +2175,7 @@
    "section": "ewd-proof",
    "kind": "text",
    "en": "Why travelers trust us:",
-   "t": null
+   "t": "旅行者が私たちを信頼する理由："
   },
   {
    "key": "ewd-proof.a[0]",
@@ -2183,7 +2183,7 @@
    "section": "ewd-proof",
    "kind": "text",
    "en": "read them",
-   "t": null
+   "t": "読む"
   },
   {
    "key": "wrap.a[7]",
@@ -2191,7 +2191,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Leave a review on Google",
-   "t": null
+   "t": "Googleに口コミを書く"
   },
   {
    "key": "wrap.div[8]",
@@ -2199,7 +2199,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Find us",
-   "t": null
+   "t": "見つける"
   },
   {
    "key": "eyebrow.h2[8]",
@@ -2207,7 +2207,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Where else to find us",
-   "t": null
+   "t": "ほかで見つける"
   },
   {
    "key": "eyebrow.p[9]",
@@ -2215,7 +2215,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Our accounts on the platforms you already use, and the listings you can check before you book.",
-   "t": "WhatsApp（+20 127 822 0004）にメッセージをお送りください。料金、空いている日程、そのほか必要なことをすべてお伝えします。実際にツアーを行うチームと直接やり取りできます。"
+   "t": "すでにお使いのプラットフォームのアカウントと、予約前に確認できる掲載情報。"
   },
   {
    "key": "wrap.div[9]",
@@ -2223,7 +2223,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Departure dates",
-   "t": null
+   "t": "出発日"
   },
   {
    "key": "eyebrow.h2[9]",
@@ -2231,7 +2231,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Dates you can join",
-   "t": null
+   "t": "参加できる日程"
   },
   {
    "key": "eyebrow.p[10]",
@@ -2239,7 +2239,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Confirmed departures for this programme. Message us to hold a place.",
-   "t": null
+   "t": "このプログラムの確定した出発日です。席を押さえるにはご連絡ください。"
   },
   {
    "key": "sticky.p[0]",
@@ -2247,7 +2247,7 @@
    "section": "sticky",
    "kind": "text",
    "en": "We answer within one working day.",
-   "t": "1営業日以内にご返信します。"
+   "t": "1営業日以内に返信します。"
   },
   {
    "key": "sticky.a[0]",
@@ -2255,7 +2255,7 @@
    "section": "sticky",
    "kind": "text",
    "en": "Send enquiry",
-   "t": "問い合わせを送信"
+   "t": "問い合わせを送る"
   },
   {
    "key": "waCta.span[0]",
@@ -2263,7 +2263,7 @@
    "section": "waCta",
    "kind": "text",
    "en": "★ 5.0 on TripAdvisor · We answer on WhatsApp within 10 minutes, 24 hours a day.",
-   "t": "★ TripAdvisorで5.0 · WhatsAppなら10分以内に返信します。24時間いつでも。"
+   "t": "★ TripAdvisor 5.0 · WhatsAppなら10分以内に返信します。24時間いつでも。"
   },
   {
    "key": "waCta.a[0]",
@@ -2271,7 +2271,7 @@
    "section": "waCta",
    "kind": "text",
    "en": "Free guide (PDF)",
-   "t": "無料ガイド (PDF)"
+   "t": "無料ガイド（PDF）"
   },
   {
    "key": "wdCookie.p[0]",
@@ -2279,7 +2279,7 @@
    "section": "wdCookie",
    "kind": "text",
    "en": "We use cookies to see how the site is used. Nothing is shared for advertising.",
-   "t": "サイトの利用状況を把握するためにCookieを使用します。広告目的での共有はありません。"
+   "t": "サイトがどう使われているかを見るためにCookieを使います。広告のために共有することはありません。"
   },
   {
    "key": "wd-btns.button[0]",
@@ -2295,7 +2295,7 @@
    "section": "wd-btns",
    "kind": "text",
    "en": "Decline",
-   "t": "拒否する"
+   "t": "同意しない"
   },
   {
    "key": "wrap.h2[3]",
@@ -2303,7 +2303,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Where this trip goes next",
-   "t": null
+   "t": "このツアーの次のページ"
   },
   {
    "key": "wrap.a[8]",
@@ -2311,7 +2311,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The White Desert, the place",
-   "t": null
+   "t": "白砂漠という場所"
   },
   {
    "key": "wrap.a[9]",
@@ -2319,7 +2319,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Is the White Desert worth it?",
-   "t": null
+   "t": "白砂漠は行く価値がありますか？"
   },
   {
    "key": "wrap.a[10]",
@@ -2327,7 +2327,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Overnight camping in the White Desert from Cairo",
-   "t": null
+   "t": "カイロ発・白砂漠でのテント泊"
   },
   {
    "key": "wrap.a[11]",
@@ -2335,7 +2335,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The best time to visit the White Desert",
-   "t": null
+   "t": "白砂漠を訪れる最適な時期"
   },
   {
    "key": "wrap.a[12]",
@@ -2343,7 +2343,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "What to pack for a night in the White Desert",
-   "t": null
+   "t": "白砂漠の1泊に持っていくもの"
   },
   {
    "key": "wrap.a[13]",
@@ -2351,7 +2351,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The Black Desert, Egypt",
-   "t": null
+   "t": "黒砂漠、エジプト"
   },
   {
    "key": "wrap.a[14]",
@@ -2359,7 +2359,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "White Desert tour price",
-   "t": null
+   "t": "白砂漠ツアーの料金"
   },
   {
    "key": "wrap.a[15]",
@@ -2367,7 +2367,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Bahariya White Desert tour",
-   "t": null
+   "t": "バハリヤと白砂漠のツアー"
   },
   {
    "key": "wrap.a[16]",
@@ -2375,7 +2375,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Pickup in Cairo",
-   "t": null
+   "t": "カイロでの送迎"
   },
   {
    "key": "wrap.a[17]",
@@ -2383,7 +2383,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Stargazing in the White Desert",
-   "t": null
+   "t": "白砂漠での星空観察"
   },
   {
    "key": "wrap.a[18]",
@@ -2391,7 +2391,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "White Desert photography tour",
-   "t": null
+   "t": "白砂漠フォトツアー"
   },
   {
    "key": "wrap.a[19]",
@@ -2399,7 +2399,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "White Desert travel guides",
-   "t": null
+   "t": "白砂漠の旅行ガイド"
   },
   {
    "key": "wrap.a[20]",
@@ -2407,7 +2407,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Reviews from real trips",
-   "t": null
+   "t": "実際のツアーのレビュー"
   },
   {
    "key": "wrap.a[21]",
@@ -2415,7 +2415,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "All White Desert questions",
-   "t": null
+   "t": "白砂漠のすべての質問"
   },
   {
    "key": "wrap.a[22]",
@@ -2423,7 +2423,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "New Year in the White Desert",
-   "t": null
+   "t": "白砂漠で年越し"
   },
   {
    "key": "wrap.a[23]",
@@ -2431,7 +2431,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Valentine's in the White Desert",
-   "t": null
+   "t": "白砂漠でバレンタイン"
   },
   {
    "key": "wrap.a[24]",
@@ -2439,7 +2439,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Orthodox Christmas in the White Desert",
-   "t": null
+   "t": "白砂漠で東方正教のクリスマス"
   },
   {
    "key": "wrap.b[0]",
@@ -2463,7 +2463,7 @@
    "section": "footnav",
    "kind": "text",
    "en": "Itinerary",
-   "t": "行程"
+   "t": "スケジュール"
   },
   {
    "key": "footnav.a[2]",
@@ -2471,7 +2471,7 @@
    "section": "footnav",
    "kind": "text",
    "en": "Full program",
-   "t": "FAQ"
+   "t": "プログラム全文"
   },
   {
    "key": "footnav.a[3]",
@@ -2479,7 +2479,7 @@
    "section": "footnav",
    "kind": "text",
    "en": "FAQ",
-   "t": "予約・キャンセル"
+   "t": "よくある質問"
   },
   {
    "key": "footguides.a[0]",
@@ -2487,7 +2487,7 @@
    "section": "footguides",
    "kind": "text",
    "en": "All guides",
-   "t": "ガイド"
+   "t": "すべてのガイド"
   },
   {
    "key": "social.a[0]",
@@ -2527,7 +2527,7 @@
    "section": "social",
    "kind": "text",
    "en": "LINE",
-   "t": "LINEで相談"
+   "t": "LINE"
   },
   {
    "key": "social.a[5]",
@@ -2543,7 +2543,7 @@
    "section": "social",
    "kind": "text",
    "en": "Web Story",
-   "t": "Brownbook"
+   "t": "Webストーリー"
   },
   {
    "key": "social.a[7]",
@@ -2551,7 +2551,7 @@
    "section": "social",
    "kind": "text",
    "en": "Brownbook",
-   "t": "Tradel"
+   "t": "Brownbook"
   },
   {
    "key": "social.a[8]",
@@ -2559,7 +2559,7 @@
    "section": "social",
    "kind": "text",
    "en": "Tradel",
-   "t": "Linktree"
+   "t": "Tradel"
   },
   {
    "key": "social.a[9]",
@@ -2567,7 +2567,7 @@
    "section": "social",
    "kind": "text",
    "en": "Linktree",
-   "t": "Flickr"
+   "t": "Linktree"
   },
   {
    "key": "social.a[10]",
@@ -2575,7 +2575,7 @@
    "section": "social",
    "kind": "text",
    "en": "Flickr",
-   "t": "Reddit"
+   "t": "Flickr"
   },
   {
    "key": "social.a[11]",
@@ -2583,7 +2583,7 @@
    "section": "social",
    "kind": "text",
    "en": "Reddit",
-   "t": "Atlas Obscura"
+   "t": "Reddit"
   },
   {
    "key": "social.a[12]",
@@ -2591,7 +2591,7 @@
    "section": "social",
    "kind": "text",
    "en": "Atlas Obscura",
-   "t": "WorldTourOperators"
+   "t": "Atlas Obscura"
   },
   {
    "key": "social.a[13]",
@@ -2599,7 +2599,7 @@
    "section": "social",
    "kind": "text",
    "en": "WorldTourOperators",
-   "t": "Storeboard"
+   "t": "WorldTourOperators"
   },
   {
    "key": "social.a[14]",
@@ -2607,7 +2607,7 @@
    "section": "social",
    "kind": "text",
    "en": "Storeboard",
-   "t": "LinkCentre"
+   "t": "Storeboard"
   },
   {
    "key": "social.a[15]",
@@ -2615,7 +2615,7 @@
    "section": "social",
    "kind": "text",
    "en": "LinkCentre",
-   "t": null
+   "t": "LinkCentre"
   },
   {
    "key": "social.a[16]",
@@ -2623,7 +2623,7 @@
    "section": "social",
    "kind": "text",
    "en": "Booking & payment",
-   "t": null
+   "t": "予約とお支払い"
   },
   {
    "key": "social.small[0]",
@@ -2631,7 +2631,7 @@
    "section": "social",
    "kind": "text",
    "en": "© 2026 Explore White Desert · Cairo, Egypt · Office: open 24 hours, every day · All photos from our own trips",
-   "t": "© 2026 Explore White Desert · エジプト・カイロ · 写真はすべて自社ツアーで撮影"
+   "t": "© 2026 Explore White Desert · エジプト・カイロ · オフィス：24時間営業、毎日 · 写真はすべて私たちのツアーのものです"
   },
   {
    "key": "foot-meta.a[0]",
@@ -2655,7 +2655,7 @@
    "section": "foot-meta",
    "kind": "text",
    "en": "We reply on WhatsApp within 10 minutes, 24 hours a day.",
-   "t": "WhatsAppには10分以内に返信します（24時間対応）。"
+   "t": "WhatsAppなら10分以内に返信します。24時間いつでも。"
   },
   {
    "key": "foot-meta.a[2]",
@@ -2679,7 +2679,7 @@
    "section": "foot-meta",
    "kind": "text",
    "en": "All pages",
-   "t": null
+   "t": "すべてのページ"
   },
   {
    "key": "ewdNavPanel.button[0]",
@@ -2695,7 +2695,7 @@
    "section": "ewd-nav-in",
    "kind": "text",
    "en": "2 Days / One Night Camping",
-   "t": "1泊2日"
+   "t": "2日間／1泊キャンプ"
   },
   {
    "key": "ewd-nav-in.a[1]",
@@ -2719,7 +2719,7 @@
    "section": "ewd-nav-in",
    "kind": "text",
    "en": "How to book",
-   "t": "予約の方法"
+   "t": "予約のしかた"
   },
   {
    "key": "ewd-nav-in.a[4]",
@@ -2727,7 +2727,7 @@
    "section": "ewd-nav-in",
    "kind": "text",
    "en": "Hotels and pickup",
-   "t": "カイロでの送迎"
+   "t": "ホテルとお迎え"
   },
   {
    "key": "ewd-nav-in.a[5]",

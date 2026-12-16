@@ -90,6 +90,18 @@ def render(en_path, keyfile, out_path, chrome_from=None, locale=None):
         import render_locale
         page_slug = os.path.basename(os.path.dirname(os.path.abspath(en_path)))
         src, _, _ = render_locale.rewrite_urls(src, page_slug, locale)
+    # the price bar's button is static markup with an English label; use the page's own
+    # WhatsApp label so the same action is worded the same way everywhere on the page
+    label = None
+    if chrome_from:
+        m = re.search(r'<a[^>]*btn-wa[^>]*>(?:[\s\S]*?)</a>', a_head + a_foot)
+        if m:
+            label = re.sub(r'<[^>]+>', '', m.group(0)).strip()
+    if not label:
+        cta = next((k for k in keys if k['en'].strip() == 'Book on WhatsApp' and vals.get(k['key'])), None)
+        label = vals[cta['key']] if cta else None
+    if label:
+        src = src.replace('Book on WhatsApp', label)
     open(out_path, 'w', encoding='utf-8').write(src)
     return {'used': used, 'same_as_english': same, 'missing': missing, 'keys': len(keys)}
 

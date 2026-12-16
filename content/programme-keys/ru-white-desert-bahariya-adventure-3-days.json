@@ -1,0 +1,2817 @@
+{
+ "page": "white-desert-bahariya-adventure-3-days",
+ "reference": "en",
+ "locale": "ru",
+ "source": "english template",
+ "count": 351,
+ "keys": [
+  {
+   "key": "head.title[0]",
+   "tag": "title",
+   "section": "head",
+   "kind": "text",
+   "en": "Bahariya Oasis and White Desert: 3 days, 2 nights",
+   "t": "Оазис Бахария и Белая пустыня: 3 дня, 2 ночи"
+  },
+  {
+   "key": "head.meta-description[0]",
+   "tag": "meta-description",
+   "section": "head",
+   "kind": "text",
+   "en": "Three days from Cairo: two nights camping in the White Desert, then a Bahariya Oasis day on the way back - the palm grove and the salt lake.",
+   "t": "Три дня из Каира: две ночи в лагере в Белой пустыне, затем день в оазисе Бахария на обратном пути — пальмовая роща и солёное озеро."
+  },
+  {
+   "key": "head.meta-og-title[0]",
+   "tag": "meta-og-title",
+   "section": "head",
+   "kind": "text",
+   "en": "White Desert and Bahariya Oasis: 3 Days, 2 Nights from Cairo",
+   "t": "Белая пустыня и оазис Бахария: 3 дня, 2 ночи из Каира"
+  },
+  {
+   "key": "head.meta-og-description[0]",
+   "tag": "meta-og-description",
+   "section": "head",
+   "kind": "text",
+   "en": "Three days from Cairo: two nights camping in the White Desert, then a Bahariya Oasis day on the way back - the palm grove and the salt lake.",
+   "t": "Три дня из Каира: две ночи в лагере в Белой пустыне, затем день в оазисе Бахария на обратном пути — пальмовая роща и солёное озеро."
+  },
+  {
+   "key": "head.meta-twitter-title[0]",
+   "tag": "meta-twitter-title",
+   "section": "head",
+   "kind": "text",
+   "en": "White Desert and Bahariya Oasis: 3 Days, 2 Nights from Cairo",
+   "t": "Белая пустыня и оазис Бахария: 3 дня, 2 ночи из Каира"
+  },
+  {
+   "key": "head.meta-twitter-description[0]",
+   "tag": "meta-twitter-description",
+   "section": "head",
+   "kind": "text",
+   "en": "Three days from Cairo: two nights camping in the White Desert, then a Bahariya Oasis day on the way back - the palm grove, the old oasis, the salt lake and English Mountain.",
+   "t": "Три дня из Каира: две ночи в лагере в Белой пустыне, затем день в оазисе Бахария на обратном пути — пальмовая роща, старый оазис, солёное озеро и Английская гора."
+  },
+  {
+   "key": "es.img[0].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "The black volcanic cone of the Black Desert under a deep blue sky",
+   "t": "Чёрный вулканический конус Чёрной пустыни под глубоким синим небом"
+  },
+  {
+   "key": "es.img[1].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "Two palms standing in the oasis at Bahariya",
+   "t": "Две пальмы в оазисе Бахария"
+  },
+  {
+   "key": "es.img[2].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "Guests at the cold spring at El Heiz",
+   "t": "Гости у холодного источника в Эль-Хейзе"
+  },
+  {
+   "key": "es.img[3].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "Guests walking the black volcanic hills",
+   "t": "Гости идут по чёрным вулканическим холмам"
+  },
+  {
+   "key": "subhero.section[0].aria-label",
+   "tag": "section",
+   "section": "subhero",
+   "kind": "aria-label",
+   "en": "Bahariya and the White Desert in pictures",
+   "t": "Бахария и Белая пустыня в фотографиях"
+  },
+  {
+   "key": "es.button[0].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Previous image",
+   "t": "Предыдущее фото"
+  },
+  {
+   "key": "es.button[1].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Next image",
+   "t": "Следующее фото"
+  },
+  {
+   "key": "es.button[2].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 1",
+   "t": "Слайд 1"
+  },
+  {
+   "key": "es.button[3].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 2",
+   "t": "Слайд 2"
+  },
+  {
+   "key": "es.button[4].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 3",
+   "t": "Слайд 3"
+  },
+  {
+   "key": "es.button[5].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 4",
+   "t": "Слайд 4"
+  },
+  {
+   "key": "wrap.aside[0].aria-label",
+   "tag": "aside",
+   "section": "wrap",
+   "kind": "aria-label",
+   "en": "Book this trip",
+   "t": "Забронировать эту поездку"
+  },
+  {
+   "key": "eyebrow.a[0].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Instagram",
+   "t": "Instagram"
+  },
+  {
+   "key": "eyebrow.a[1].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Facebook",
+   "t": "Facebook"
+  },
+  {
+   "key": "eyebrow.a[2].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Google Business Profile",
+   "t": "Профиль в Google"
+  },
+  {
+   "key": "eyebrow.a[3].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Pinterest",
+   "t": "Pinterest"
+  },
+  {
+   "key": "eyebrow.a[4].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "TripAdvisor",
+   "t": "TripAdvisor"
+  },
+  {
+   "key": "eyebrow.a[5].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "YouTube",
+   "t": "YouTube"
+  },
+  {
+   "key": "waCta.div[0].aria-label",
+   "tag": "div",
+   "section": "waCta",
+   "kind": "aria-label",
+   "en": "Cookies",
+   "t": "Cookie"
+  },
+  {
+   "key": "ewd-nav.div[0].aria-label",
+   "tag": "div",
+   "section": "ewd-nav",
+   "kind": "aria-label",
+   "en": "Menu",
+   "t": "Меню"
+  },
+  {
+   "key": "ewd-top.span[0]",
+   "tag": "span",
+   "section": "ewd-top",
+   "kind": "text",
+   "en": "★ 5.0 on TripAdvisor (15)",
+   "t": "★ 5.0 на TripAdvisor (15)"
+  },
+  {
+   "key": "ewd-top.a[0]",
+   "tag": "a",
+   "section": "ewd-top",
+   "kind": "text",
+   "en": "WhatsApp",
+   "t": "WhatsApp"
+  },
+  {
+   "key": "nav-in.button[0]",
+   "tag": "button",
+   "section": "nav-in",
+   "kind": "text",
+   "en": "Menu",
+   "t": "Меню"
+  },
+  {
+   "key": "nav-in.span[0]",
+   "tag": "span",
+   "section": "nav-in",
+   "kind": "text",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "nav-links.a[0]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "Tours",
+   "t": "Туры"
+  },
+  {
+   "key": "nav-links.a[1]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "The journey",
+   "t": "Дорога"
+  },
+  {
+   "key": "nav-links.a[2]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "The night",
+   "t": "Ночь"
+  },
+  {
+   "key": "nav-links.a[3]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "Program",
+   "t": "Программа"
+  },
+  {
+   "key": "nav-links.a[4]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "Photos",
+   "t": "Фотографии"
+  },
+  {
+   "key": "nav-links.a[5]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "Blog",
+   "t": "Блог"
+  },
+  {
+   "key": "nav-links.a[6]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "FAQ",
+   "t": "Вопросы"
+  },
+  {
+   "key": "nav-right.a[0]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "EN",
+   "t": "EN"
+  },
+  {
+   "key": "nav-right.a[1]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "DE",
+   "t": "DE"
+  },
+  {
+   "key": "nav-right.a[2]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "FR",
+   "t": "FR"
+  },
+  {
+   "key": "nav-right.a[3]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "ES",
+   "t": "ES"
+  },
+  {
+   "key": "nav-right.a[4]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "IT",
+   "t": "IT"
+  },
+  {
+   "key": "nav-right.a[5]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "PT",
+   "t": "PT"
+  },
+  {
+   "key": "nav-right.a[6]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "NL",
+   "t": "NL"
+  },
+  {
+   "key": "nav-right.a[7]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "AR",
+   "t": "AR"
+  },
+  {
+   "key": "nav-right.a[8]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "RU",
+   "t": "RU"
+  },
+  {
+   "key": "nav-right.a[9]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "PL",
+   "t": "PL"
+  },
+  {
+   "key": "nav-right.a[10]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "SV",
+   "t": "SV"
+  },
+  {
+   "key": "nav-right.a[11]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "DA",
+   "t": "DA"
+  },
+  {
+   "key": "nav-right.a[12]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "CS",
+   "t": "CS"
+  },
+  {
+   "key": "nav-right.a[13]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "JA",
+   "t": "JA"
+  },
+  {
+   "key": "nav-right.a[14]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "KO",
+   "t": "KO"
+  },
+  {
+   "key": "nav-right.a[15]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "ZH",
+   "t": "ZH"
+  },
+  {
+   "key": "nav-right.a[16]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "TR",
+   "t": "TR"
+  },
+  {
+   "key": "es.span[0]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The Black Desert",
+   "t": "Чёрная пустыня"
+  },
+  {
+   "key": "es.span[1]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The black volcano",
+   "t": "Чёрный вулкан"
+  },
+  {
+   "key": "es.span[2]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "Bahariya",
+   "t": "Бахария"
+  },
+  {
+   "key": "es.span[3]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The palms in the oasis",
+   "t": "Пальмы в оазисе"
+  },
+  {
+   "key": "es.span[4]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "El Heiz",
+   "t": "Эль-Хейз"
+  },
+  {
+   "key": "es.span[5]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The cold spring",
+   "t": "Холодный источник"
+  },
+  {
+   "key": "es.span[6]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The Black Desert",
+   "t": "Чёрная пустыня"
+  },
+  {
+   "key": "es.span[7]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "On the black hills",
+   "t": "На чёрных холмах"
+  },
+  {
+   "key": "wrap.a[0]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "5.0 on TripAdvisor (15 reviews)",
+   "t": "5.0 на TripAdvisor (15 отзывов)"
+  },
+  {
+   "key": "wrap.div[0]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Overview",
+   "t": "Обзор"
+  },
+  {
+   "key": "eyebrow.h2[0]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The trip at a glance.",
+   "t": "Поездка с одного взгляда."
+  },
+  {
+   "key": "fact.b[0]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Duration",
+   "t": "Длительность"
+  },
+  {
+   "key": "fact.span[0]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "3 days / 2 nights",
+   "t": "3 дня / 2 ночи"
+  },
+  {
+   "key": "fact.b[1]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Start & end",
+   "t": "Начало и конец"
+  },
+  {
+   "key": "fact.span[1]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "anywhere in Cairo you choose",
+   "t": "в любом месте Каира на ваш выбор"
+  },
+  {
+   "key": "fact.b[2]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Distance",
+   "t": "Расстояние"
+  },
+  {
+   "key": "fact.span[2]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "About 500 km to the White Desert, 370 km of it to Bahariya Oasis",
+   "t": "Около 500 км до Белой пустыни, из них 370 км до оазиса Бахария"
+  },
+  {
+   "key": "fact.b[3]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Group size",
+   "t": "Размер группы"
+  },
+  {
+   "key": "fact.span[3]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "Private, 1 to 10",
+   "t": "Индивидуально, от 1 до 10"
+  },
+  {
+   "key": "fact.b[4]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Season",
+   "t": "Сезон"
+  },
+  {
+   "key": "fact.span[4]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "October to May (summer on request)",
+   "t": "С октября по май (летом по запросу)"
+  },
+  {
+   "key": "fact.b[5]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Languages",
+   "t": "Языки"
+  },
+  {
+   "key": "fact.span[5]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "Arabic & English",
+   "t": "Арабский и английский"
+  },
+  {
+   "key": "fact.b[6]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Booking",
+   "t": "Бронирование"
+  },
+  {
+   "key": "fact.span[6]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "WhatsApp +20 127 822 0004",
+   "t": "WhatsApp +20 127 822 0004"
+  },
+  {
+   "key": "wrap.b[0]",
+   "tag": "b",
+   "section": "wrap",
+   "kind": "text",
+   "en": "You pay after the trip.",
+   "t": "Вы платите после поездки."
+  },
+  {
+   "key": "wrap.a[1]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "booking and cancellation policy",
+   "t": "правила бронирования и отмены"
+  },
+  {
+   "key": "ewd-ask.span[0]",
+   "tag": "span",
+   "section": "ewd-ask",
+   "kind": "text",
+   "en": "Questions? Ask us anything on WhatsApp",
+   "t": "Есть вопросы? Спросите нас о чём угодно в WhatsApp"
+  },
+  {
+   "key": "ewd-ask.a[0]",
+   "tag": "a",
+   "section": "ewd-ask",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "Спросите нас в WhatsApp →"
+  },
+  {
+   "key": "ewd-ask.span[1]",
+   "tag": "span",
+   "section": "ewd-ask",
+   "kind": "text",
+   "en": "+20 127 822 0004",
+   "t": "+20 127 822 0004"
+  },
+  {
+   "key": "wrap.div[1]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Highlights",
+   "t": "Главное"
+  },
+  {
+   "key": "eyebrow.h2[1]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The moments you will talk about.",
+   "t": "Моменты, о которых вы будете рассказывать."
+  },
+  {
+   "key": "eyebrow.li[0]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Two nights camping in the White Desert",
+   "t": "Две ночи в лагере в Белой пустыне"
+  },
+  {
+   "key": "eyebrow.li[1]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The Black Desert's volcanic hills and Crystal Mountain",
+   "t": "Вулканические холмы Чёрной пустыни и Хрустальная гора"
+  },
+  {
+   "key": "eyebrow.li[2]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The golden cliffs of Agabat Valley",
+   "t": "Золотые скалы долины Агабат"
+  },
+  {
+   "key": "eyebrow.li[3]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Sunset, Bedouin dinner and the campfire in the desert",
+   "t": "Закат, бедуинский ужин и костёр в пустыне"
+  },
+  {
+   "key": "eyebrow.li[4]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "A full day of the White Desert on day 2, with lunch in the desert",
+   "t": "Полный день в Белой пустыне во второй день, с обедом в пустыне"
+  },
+  {
+   "key": "eyebrow.li[5]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Bahariya Oasis on day 3: the palm grove, the old oasis, the salt lake and English Mountain",
+   "t": "Оазис Бахария в третий день: пальмовая роща, старый оазис, солёное озеро и Английская гора"
+  },
+  {
+   "key": "eyebrow.li[6]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Free time in Bahariya before the drive back to Cairo",
+   "t": "Свободное время в Бахарии перед дорогой назад в Каир"
+  },
+  {
+   "key": "daynum.h3[0]",
+   "tag": "h3",
+   "section": "daynum",
+   "kind": "text",
+   "en": "Day 1: Cairo → Bahariya Oasis → the White Desert",
+   "t": "День 1: Каир → оазис Бахария → Белая пустыня"
+  },
+  {
+   "key": "tl-stop.div[0]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Morning",
+   "t": "Утро"
+  },
+  {
+   "key": "when.p[0]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Early departure from Cairo and the drive south to Bahariya Oasis, then transfer to the 4x4 desert vehicles.",
+   "t": "Ранний выезд из Каира и дорога на юг к оазису Бахария, затем пересадка в пустынные машины 4x4."
+  },
+  {
+   "key": "tl-stop.div[1]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Midday",
+   "t": "Полдень"
+  },
+  {
+   "key": "when.p[1]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "The Black Desert and its volcanic hills, then Crystal Mountain and its natural crystal formations.",
+   "t": "Чёрная пустыня и её вулканические холмы, затем Хрустальная гора с её природными кристаллами."
+  },
+  {
+   "key": "tl-stop.div[2]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Afternoon",
+   "t": "После обеда"
+  },
+  {
+   "key": "when.p[2]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Agabat Valley, then on into the White Desert National Park and its natural formations.",
+   "t": "Долина Агабат, затем въезд в национальный парк Белая пустыня и его природные фигуры."
+  },
+  {
+   "key": "tl-stop.div[3]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Evening",
+   "t": "Вечер"
+  },
+  {
+   "key": "when.p[3]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Sunset, a traditional Bedouin dinner and the first night camping under the stars.",
+   "t": "Закат, традиционный бедуинский ужин и первая ночь в лагере под звёздами."
+  },
+  {
+   "key": "daynum.h3[1]",
+   "tag": "h3",
+   "section": "daynum",
+   "kind": "text",
+   "en": "Day 2: White Desert exploration",
+   "t": "День 2: исследуем Белую пустыню"
+  },
+  {
+   "key": "tl-stop.div[4]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Morning",
+   "t": "Утро"
+  },
+  {
+   "key": "when.p[4]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Breakfast at the campsite, then the beautiful areas of the White Desert and its unique rock formations.",
+   "t": "Завтрак в лагере, затем красивые места Белой пустыни и её необычные скалы."
+  },
+  {
+   "key": "tl-stop.div[5]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Midday",
+   "t": "Полдень"
+  },
+  {
+   "key": "when.p[5]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Photography stops and time to walk in the desert, with lunch in the desert.",
+   "t": "Остановки для фотографий и время походить по пустыне, обед в пустыне."
+  },
+  {
+   "key": "tl-stop.div[6]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Evening",
+   "t": "Вечер"
+  },
+  {
+   "key": "when.p[6]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Sunset and a traditional Bedouin dinner, then the second night camping in the White Desert.",
+   "t": "Закат и традиционный бедуинский ужин, затем вторая ночь в лагере в Белой пустыне."
+  },
+  {
+   "key": "daynum.h3[2]",
+   "tag": "h3",
+   "section": "daynum",
+   "kind": "text",
+   "en": "Day 3: White Desert → Bahariya Oasis → Cairo",
+   "t": "День 3: Белая пустыня → оазис Бахария → Каир"
+  },
+  {
+   "key": "tl-stop.div[7]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Early morning",
+   "t": "Раннее утро"
+  },
+  {
+   "key": "when.p[7]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Sunrise and breakfast at camp, then the return to Bahariya Oasis.",
+   "t": "Рассвет и завтрак в лагере, затем возвращение в оазис Бахария."
+  },
+  {
+   "key": "tl-stop.div[8]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Morning",
+   "t": "Утро"
+  },
+  {
+   "key": "when.p[8]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "The Palm Grove and the Old Oasis, then the Salt Lake and English Mountain.",
+   "t": "Пальмовая роща и старый оазис, затем солёное озеро и Английская гора."
+  },
+  {
+   "key": "tl-stop.div[9]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Midday",
+   "t": "Полдень"
+  },
+  {
+   "key": "when.p[9]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Free time in Bahariya Oasis, then the transfer back to Cairo and drop-off at the same place in Cairo.",
+   "t": "Свободное время в оазисе Бахария, затем переезд обратно в Каир и высадка в том же месте в Каире."
+  },
+  {
+   "key": "photos.a[0]",
+   "tag": "a",
+   "section": "photos",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "Спросите нас в WhatsApp →"
+  },
+  {
+   "key": "ewd-top-price.span[0]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "from $135",
+   "t": "от $135"
+  },
+  {
+   "key": "ewd-top-price.span[1]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "per person, and you pay after the trip",
+   "t": "с человека, оплата после поездки"
+  },
+  {
+   "key": "ewd-top-price.p[0]",
+   "tag": "p",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Or send the form below and we reply within 10 minutes.",
+   "t": "Или отправьте форму ниже, и мы ответим в течение 10 минут."
+  },
+  {
+   "key": "ewd-top-price.h2[0]",
+   "tag": "h2",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Tell us your date",
+   "t": "Назовите вашу дату"
+  },
+  {
+   "key": "ewd-top-price.span[2]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Your name",
+   "t": "Ваше имя"
+  },
+  {
+   "key": "ewd-top-price.span[3]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Your date",
+   "t": "Ваша дата"
+  },
+  {
+   "key": "ewd-top-price.span[4]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "People",
+   "t": "Человек"
+  },
+  {
+   "key": "ewd-top-price.span[5]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "WhatsApp number",
+   "t": "Номер WhatsApp"
+  },
+  {
+   "key": "ewd-top-price.span[6]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Email (optional)",
+   "t": "Email (необязательно)"
+  },
+  {
+   "key": "ewd-top-price.span[7]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Pickup area in Cairo",
+   "t": "Район Каира для встречи"
+  },
+  {
+   "key": "ewd-top-price.span[8]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Anything we should know (optional)",
+   "t": "Что нам стоит знать (необязательно)"
+  },
+  {
+   "key": "enq-actions.button[0]",
+   "tag": "button",
+   "section": "enq-actions",
+   "kind": "text",
+   "en": "Send enquiry",
+   "t": "Отправить запрос"
+  },
+  {
+   "key": "wrap.p[0]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The white marker is the White Desert, about 500 km southwest of Cairo - we drive you there and back.",
+   "t": "Белая метка — это Белая пустыня, около 500 км к юго-западу от Каира; мы везём вас туда и обратно."
+  },
+  {
+   "key": "bookcard.h3[0]",
+   "tag": "h3",
+   "section": "bookcard",
+   "kind": "text",
+   "en": "3-Day White Desert & Bahariya Adventure",
+   "t": "Приключение: Белая пустыня и Бахария, 3 дня"
+  },
+  {
+   "key": "bookcard.div[0]",
+   "tag": "div",
+   "section": "bookcard",
+   "kind": "text",
+   "en": "from anywhere in Cairo - your hotel, the airport, or any address you choose and back",
+   "t": "из любого места в Каире: ваш отель, аэропорт или любой адрес, который вы назовёте, и обратно"
+  },
+  {
+   "key": "sub.li[0]",
+   "tag": "li",
+   "section": "sub",
+   "kind": "text",
+   "en": "Two nights camping in the White Desert",
+   "t": "Две ночи в лагере в Белой пустыне"
+  },
+  {
+   "key": "sub.li[1]",
+   "tag": "li",
+   "section": "sub",
+   "kind": "text",
+   "en": "Bahariya Oasis sights on day 3",
+   "t": "Достопримечательности оазиса Бахария в третий день"
+  },
+  {
+   "key": "sub.li[2]",
+   "tag": "li",
+   "section": "sub",
+   "kind": "text",
+   "en": "Private trip, 1 to 10 people",
+   "t": "Индивидуальная поездка, от 1 до 10 человек"
+  },
+  {
+   "key": "flash.b[0]",
+   "tag": "b",
+   "section": "flash",
+   "kind": "text",
+   "en": "Paid after the trip.",
+   "t": "Оплата после поездки."
+  },
+  {
+   "key": "flash.a[0]",
+   "tag": "a",
+   "section": "flash",
+   "kind": "text",
+   "en": "whitedesert813@gmail.com",
+   "t": "whitedesert813@gmail.com"
+  },
+  {
+   "key": "flash.div[0]",
+   "tag": "div",
+   "section": "flash",
+   "kind": "text",
+   "en": "Bedouin-run",
+   "t": "Ведёт бедуинская семья"
+  },
+  {
+   "key": "wrap.div[2]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "What’s included",
+   "t": "Что входит в цену"
+  },
+  {
+   "key": "eyebrow.h2[2]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Everything on this trip, in the price.",
+   "t": "Всё в этой поездке входит в цену."
+  },
+  {
+   "key": "eyebrow.li[7]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Round-trip transportation from Cairo to Bahariya Oasis",
+   "t": "Транспорт из Каира в оазис Бахария и обратно"
+  },
+  {
+   "key": "eyebrow.li[8]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "4x4 jeep safari throughout the desert",
+   "t": "Джип 4x4 на всём маршруте по пустыне"
+  },
+  {
+   "key": "eyebrow.li[9]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Professional English-speaking desert guide",
+   "t": "Гид по пустыне, говорящий по-английски"
+  },
+  {
+   "key": "eyebrow.li[10]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Two nights camping in the White Desert",
+   "t": "Две ночи в лагере в Белой пустыне"
+  },
+  {
+   "key": "eyebrow.li[11]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Camping equipment: tents, plus a mattress, a sleeping bag and a blanket for each guest",
+   "t": "Лагерное снаряжение: палатки, а также матрас, спальник и одеяло каждому гостю"
+  },
+  {
+   "key": "eyebrow.li[12]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Meals during the tour: 2 breakfasts, 3 lunches and 2 dinners",
+   "t": "Питание в туре: 2 завтрака, 3 обеда и 2 ужина"
+  },
+  {
+   "key": "eyebrow.li[13]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Bottled drinking water during the safari",
+   "t": "Бутилированная питьевая вода на сафари"
+  },
+  {
+   "key": "eyebrow.li[14]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Bedouin tea and traditional hospitality",
+   "t": "Бедуинский чай и традиционное гостеприимство"
+  },
+  {
+   "key": "eyebrow.li[15]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Visits to the Black Desert, Crystal Mountain and Agabat Valley",
+   "t": "Посещение Чёрной пустыни, Хрустальной горы и долины Агабат"
+  },
+  {
+   "key": "eyebrow.li[16]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Visits to the Palm Grove, Old Oasis, Salt Lake and English Mountain",
+   "t": "Посещение пальмовой рощи, старого оазиса, солёного озера и Английской горы"
+  },
+  {
+   "key": "eyebrow.li[17]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Applicable national park and camping permits",
+   "t": "Необходимые разрешения на национальный парк и на стоянку"
+  },
+  {
+   "key": "eyebrow.h3[0]",
+   "tag": "h3",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Not in the price",
+   "t": "Не входит в цену"
+  },
+  {
+   "key": "eyebrow.li[18]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Your hotel in Cairo before or after the trip",
+   "t": "Отель в Каире до или после поездки"
+  },
+  {
+   "key": "eyebrow.li[19]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Personal extras and souvenirs",
+   "t": "Личные расходы и сувениры"
+  },
+  {
+   "key": "eyebrow.li[20]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Tips for the team",
+   "t": "Чаевые команде"
+  },
+  {
+   "key": "eyebrow.li[21]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Travel insurance",
+   "t": "Страховка для путешествия"
+  },
+  {
+   "key": "note-price.a[0]",
+   "tag": "a",
+   "section": "note-price",
+   "kind": "text",
+   "en": "booking and cancellation policy",
+   "t": "правила бронирования и отмены"
+  },
+  {
+   "key": "note-price.a[1]",
+   "tag": "a",
+   "section": "note-price",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "Спросите нас в WhatsApp →"
+  },
+  {
+   "key": "wrap.p[1]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Video",
+   "t": "Видео"
+  },
+  {
+   "key": "wrap.h2[0]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "See the trip before you book.",
+   "t": "Посмотрите поездку до бронирования."
+  },
+  {
+   "key": "wrap.p[2]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Ten seconds from a real Bahariya and White Desert trip, filmed from the 4x4.",
+   "t": "Десять секунд из настоящей поездки в Бахарию и Белую пустыню, снятые из 4x4."
+  },
+  {
+   "key": "wrap.a[2]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Download it here",
+   "t": "Скачать здесь"
+  },
+  {
+   "key": "wrap.p[3]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Ten seconds, filmed on one of our trips from the 4x4. Tap to play; the sound is the engine.",
+   "t": "Десять секунд, снятых в одной из наших поездок из 4x4. Нажмите, чтобы включить; звук — это двигатель."
+  },
+  {
+   "key": "wrap.div[3]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Reading the program",
+   "t": "Читая программу"
+  },
+  {
+   "key": "eyebrow.h2[3]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The three days, at a glance",
+   "t": "Три дня с одного взгляда"
+  },
+  {
+   "key": "eyebrow.p[0]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Two nights in the White Desert and a morning in the oasis on the way home. This is how the three days fit together.",
+   "t": "Две ночи в Белой пустыне и утро в оазисе на обратном пути. Вот как складываются эти три дня."
+  },
+  {
+   "key": "bahariya-depth.th[0]",
+   "tag": "th",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "Day",
+   "t": "День"
+  },
+  {
+   "key": "bahariya-depth.th[1]",
+   "tag": "th",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "What happens",
+   "t": "Что происходит"
+  },
+  {
+   "key": "bahariya-depth.th[2]",
+   "tag": "th",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "Where you sleep or end",
+   "t": "Где вы спите или заканчиваете"
+  },
+  {
+   "key": "bahariya-depth.td[0]",
+   "tag": "td",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "Day 1",
+   "t": "День 1"
+  },
+  {
+   "key": "bahariya-depth.td[1]",
+   "tag": "td",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "Cairo to Bahariya, the Black Desert, Crystal Mountain, Agabat Valley, into the park at sunset",
+   "t": "Из Каира в Бахарию, Чёрная пустыня, Хрустальная гора, долина Агабат, въезд в парк на закате"
+  },
+  {
+   "key": "bahariya-depth.td[2]",
+   "tag": "td",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "The camp in the White Desert",
+   "t": "Лагерь в Белой пустыне"
+  },
+  {
+   "key": "bahariya-depth.td[3]",
+   "tag": "td",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "Day 2",
+   "t": "День 2"
+  },
+  {
+   "key": "bahariya-depth.td[4]",
+   "tag": "td",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "A full day in the park: the formations, photography stops, lunch in the desert, sunset, second night",
+   "t": "Полный день в парке: фигуры, остановки для фотографий, обед в пустыне, закат, вторая ночь"
+  },
+  {
+   "key": "bahariya-depth.td[5]",
+   "tag": "td",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "The camp in the White Desert",
+   "t": "Лагерь в Белой пустыне"
+  },
+  {
+   "key": "bahariya-depth.td[6]",
+   "tag": "td",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "Day 3",
+   "t": "День 3"
+  },
+  {
+   "key": "bahariya-depth.td[7]",
+   "tag": "td",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "Sunrise, then Bahariya: Palm Grove, Old Oasis, Salt Lake, English Mountain, free time, back to Cairo",
+   "t": "Рассвет, затем Бахария: пальмовая роща, старый оазис, солёное озеро, Английская гора, свободное время, назад в Каир"
+  },
+  {
+   "key": "bahariya-depth.td[8]",
+   "tag": "td",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "Cairo, 17:00-18:00",
+   "t": "Каир, 17:00-18:00"
+  },
+  {
+   "key": "bahariya-depth.h2[0]",
+   "tag": "h2",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "What the oasis day adds",
+   "t": "Что добавляет день в оазисе"
+  },
+  {
+   "key": "bahariya-depth.p[0]",
+   "tag": "p",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "The other three-day program spends its middle day inside the reserve. This one spends the middle day there too, and then uses the drive home for the oasis instead of treating Bahariya as a place you pass through twice.",
+   "t": "Другая трёхдневная программа проводит средний день внутри заповедника. Эта тоже проводит его там, а потом использует дорогу домой для оазиса, вместо того чтобы считать Бахарию местом, которое проезжают дважды."
+  },
+  {
+   "key": "bahariya-depth.p[1]",
+   "tag": "p",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "On day 3, after sunrise and breakfast at camp, you come back to Bahariya and see the parts of it that most desert trips drive straight past: the palm grove, the old oasis, the salt lake and English Mountain. Then there is free time in the oasis before the road back to Cairo.",
+   "t": "В третий день, после рассвета и завтрака в лагере, вы возвращаетесь в Бахарию и видите те её части, мимо которых большинство пустынных поездок проезжает: пальмовую рощу, старый оазис, солёное озеро и Английскую гору. Потом свободное время в оазисе перед дорогой в Каир."
+  },
+  {
+   "key": "bahariya-depth.p[2]",
+   "tag": "p",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "It is a different kind of day from the two before it. After a night in a landscape with nothing in it, a working oasis with palms, water and streets is a good way to come back to the world, and it means the last morning is not just a long drive.",
+   "t": "Это другой день, чем два предыдущих. После ночи в ландшафте, где ничего нет, живой оазис с пальмами, водой и улицами — хороший способ вернуться в мир, и благодаря ему последнее утро — не просто долгая дорога."
+  },
+  {
+   "key": "bahariya-depth.h2[1]",
+   "tag": "h2",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "Who this trip suits",
+   "t": "Кому подходит эта поездка"
+  },
+  {
+   "key": "bahariya-depth.p[3]",
+   "tag": "p",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "It suits people who want the desert to be the centre of the trip but would rather not end it in a car. It suits anyone curious about how people actually live out here, since Bahariya is a real place with farms and families, not a staged stop.",
+   "t": "Она подходит тем, кто хочет, чтобы пустыня была центром поездки, но не хочет заканчивать её в машине. Она подходит всем, кому интересно, как здесь на самом деле живут люди: Бахария — настоящее место с фермами и семьями, а не постановочная остановка."
+  },
+  {
+   "key": "bahariya-depth.p[4]",
+   "tag": "p",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "It suits families, because the middle day is spent on foot and in the 4x4 rather than covering distance, and the last day has things to look at rather than a road.",
+   "t": "Она подходит семьям, потому что средний день проходит пешком и в 4x4, а не в переездах, и в последний день есть на что смотреть, а не только дорога."
+  },
+  {
+   "key": "bahariya-depth.p[5]",
+   "tag": "p",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "It does not suit a short trip. Three days and two nights is the longest of our programs, and if you have less time than that the 2-day trip gives you the same landscape with one night instead of two.",
+   "t": "Она не подходит для короткой поездки. Три дня и две ночи — самая длинная из наших программ, и если времени меньше, двухдневная поездка даёт тот же ландшафт с одной ночью вместо двух."
+  },
+  {
+   "key": "bahariya-depth.h2[2]",
+   "tag": "h2",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "What is in the price, and what is not",
+   "t": "Что входит в цену, а что нет"
+  },
+  {
+   "key": "bahariya-depth.p[6]",
+   "tag": "p",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "Included: the round trip from Cairo to Bahariya and back to your address, the 4x4 through the desert, an English-speaking guide, two nights camping in the White Desert, tents, and each guest gets a mattress, a sleeping bag and a blanket, two breakfasts, three lunches and two dinners, bottled water, Bedouin tea, the Black Desert, Crystal Mountain and Agabat Valley, the Palm Grove, Old Oasis, Salt Lake and English Mountain, and the national park and camping permits.",
+   "t": "Входит: дорога из Каира в Бахарию и обратно по вашему адресу, 4x4 по пустыне, англоговорящий гид, две ночи в лагере в Белой пустыне, палатки, и каждый гость получает матрас, спальник и одеяло, два завтрака, три обеда и два ужина, бутилированная вода, бедуинский чай, Чёрная пустыня, Хрустальная гора и долина Агабат, пальмовая роща, старый оазис, солёное озеро и Английская гора, а также разрешения на национальный парк и на стоянку."
+  },
+  {
+   "key": "bahariya-depth.p[7]",
+   "tag": "p",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "Not included: your hotel in Cairo before or after, personal extras and souvenirs, tips for the team, and travel insurance. You pay after the trip. No deposit, no card, no payment link: nothing is paid before the trip, you pay after.",
+   "t": "Не входит: отель в Каире до или после, личные расходы и сувениры, чаевые команде и страховка для путешествия. Вы платите после поездки. Ни предоплаты, ни карты, ни ссылки на оплату: до поездки ничего не платится, вы платите после."
+  },
+  {
+   "key": "bahariya-depth.h2[3]",
+   "tag": "h2",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "What to bring",
+   "t": "Что взять"
+  },
+  {
+   "key": "bahariya-depth.p[8]",
+   "tag": "p",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "A warm layer for the nights, shoes that cope with sand, a torch for the walk back to the tents, a power bank because there is nothing to plug into at camp, and a small bag rather than a suitcase. The 4x4 carries what you bring into the desert; the rest stays at your hotel in Cairo.",
+   "t": "Тёплую вещь на ночи, обувь, которая терпит песок, фонарик, чтобы дойти обратно до палаток, пауэрбанк, потому что в лагере включить нечего, и небольшую сумку вместо чемодана. 4x4 везёт в пустыню то, что вы берёте; остальное остаётся в вашем отеле в Каире."
+  },
+  {
+   "key": "bahariya-depth.h2[4]",
+   "tag": "h2",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "Dates, group size and paying",
+   "t": "Даты, размер группы и оплата"
+  },
+  {
+   "key": "bahariya-depth.p[9]",
+   "tag": "p",
+   "section": "bahariya-depth",
+   "kind": "text",
+   "en": "The trip runs from October to May, for one to ten people, privately on the dates you choose. The price is quoted on WhatsApp rather than printed here, because the date and the group size are what change it. Send us the date and we will tell you whether it is free. Pickup is at any address in Cairo you choose, around 07:00.",
+   "t": "Поездка идёт с октября по май, для одного-десяти человек, индивидуально в выбранные вами даты. Цена называется в WhatsApp, а не печатается здесь, потому что её меняют дата и размер группы. Пришлите нам дату, и мы скажем, свободна ли она. Встреча по любому адресу в Каире, около 07:00."
+  },
+  {
+   "key": "wrap.h2[1]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Bahariya, the morning you drive through it",
+   "t": "Бахария: утро, которое вы проезжаете через неё"
+  },
+  {
+   "key": "wrap.p[4]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Most desert trips pass through Bahariya twice without stopping: once on the way in, once on the way out. On this trip the last morning belongs to the oasis.",
+   "t": "Большинство пустынных поездок проходит через Бахарию дважды без остановки: один раз по дороге туда, один раз обратно. В этой поездке последнее утро принадлежит оазису."
+  },
+  {
+   "key": "wrap.p[5]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The palm grove and the old oasis are the part that shows you how the place works: water underground, palms in rows, and a town that has been here long enough that nobody treats it as remarkable. The salt lake and English Mountain are the other side of it, and they are the two places people photograph.",
+   "t": "Пальмовая роща и старый оазис — та часть, которая показывает, как это место устроено: вода под землёй, пальмы рядами и город, который стоит здесь так давно, что никто не считает его чем-то особенным. Солёное озеро и Английская гора — другая его сторона, и это два места, которые фотографируют."
+  },
+  {
+   "key": "wrap.p[6]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Then there is free time before the road. That is deliberate: an hour to sit, buy something, or walk a street is what turns a stop into a place. It also means the last day is not a five-hour drive with nothing in it.",
+   "t": "Потом есть свободное время перед дорогой. Это намеренно: час, чтобы посидеть, что-то купить или пройти по улице, и превращает остановку в место. Ещё это значит, что последний день — не пятичасовая дорога, в которой ничего нет."
+  },
+  {
+   "key": "wrap.h2[2]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "How the second day is spent",
+   "t": "Как проходит второй день"
+  },
+  {
+   "key": "wrap.p[7]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The middle day is the one with no driving in it. Breakfast at camp, then the formations, with stops wherever the light is worth stopping for. Lunch happens out in the desert rather than back at the vehicles. The afternoon is still yours, and the sunset comes to you rather than the other way round.",
+   "t": "Средний день — тот, в котором нет переездов. Завтрак в лагере, потом фигуры, с остановками везде, где свет стоит того, чтобы остановиться. Обед проходит в пустыне, а не у машин. Вторая половина дня всё ещё ваша, и закат приходит к вам, а не наоборот."
+  },
+  {
+   "key": "wrap.p[8]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "That day is what separates the three-day trip from the two-day one. On the shorter trip you see the White Desert at the end of one day and the start of the next, with a drive in between. Here you get a whole day in it, which is when people stop taking photographs and start just sitting.",
+   "t": "Этот день и отличает трёхдневную поездку от двухдневной. В короткой вы видите Белую пустыню в конце одного дня и в начале следующего, с дорогой между ними. Здесь вам достаётся целый день в ней, и именно тогда люди перестают снимать и просто сидят."
+  },
+  {
+   "key": "wrap.h2[3]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Two nights at camp: what changes",
+   "t": "Две ночи в лагере: что меняется"
+  },
+  {
+   "key": "wrap.p[9]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The first night you arrive from the road, the camp is new and you are tired. The second night you know where the toilet tent is, you have found the spot you want to sit in, and the fire is a familiar thing. Most guests say the second night is the better one, and it is the reason to take three days rather than two if your schedule allows it.",
+   "t": "В первую ночь вы приезжаете с дороги, лагерь новый, и вы устали. Во вторую вы уже знаете, где палатка-туалет, нашли место, где хотите сидеть, и костёр стал привычным. Большинство гостей говорят, что вторая ночь лучше, и это причина брать три дня вместо двух, если расписание позволяет."
+  },
+  {
+   "key": "wrap.p[10]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Both nights are in tents with a mattress, a sleeping bag and a blanket for each guest, dinner cooked on the fire, water and tea through the evening, and a sky with nothing in the way of it. There is no shower and no electricity at camp.",
+   "t": "Обе ночи в палатках с матрасом, спальником и одеялом каждому гостю, ужин готовят на огне, вода и чай весь вечер, и небо, которому ничего не мешает. В лагере нет душа и нет электричества."
+  },
+  {
+   "key": "wrap.h2[4]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "What to expect from the 4x4",
+   "t": "Чего ждать от 4x4"
+  },
+  {
+   "key": "wrap.p[11]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The 4x4 is not a jeep ride for its own sake. It is how you get to the parts of the reserve a car cannot reach, and the driving is part of the day rather than an attraction in itself. Some of it is on track, some of it is over open ground, and the bumpiest sections are short.",
+   "t": "4x4 — это не поездка на джипе ради самой поездки. Это способ добраться до тех частей заповедника, куда машина не доедет, и езда — часть дня, а не отдечный аттракцион. Часть пути идёт по колее, часть по открытой земле, а самые тряские участки короткие."
+  },
+  {
+   "key": "wrap.p[12]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "If anyone in your group has a bad back, tell us when you book. Sitting in the front rather than the back makes a difference, and we would rather plan it than find out at the oasis.",
+   "t": "Если у кого-то в вашей группе больная спина, скажите нам при бронировании. Сидеть впереди, а не сзади, имеет значение, и нам лучше это спланировать, чем узнать в оазисе."
+  },
+  {
+   "key": "wrap.h2[5]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Two days or three, for this trip",
+   "t": "Два дня или три — для этой поездки"
+  },
+  {
+   "key": "wrap.p[13]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Most people choosing between our programs are really choosing between two days and three. Here is the honest comparison for this one.",
+   "t": "Большинство, выбирая между нашими программами, на самом деле выбирает между двумя днями и тремя. Вот честное сравнение для этой."
+  },
+  {
+   "key": "bahariya-compare.th[0]",
+   "tag": "th",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "2-day trip",
+   "t": "2-дневная поездка"
+  },
+  {
+   "key": "bahariya-compare.th[1]",
+   "tag": "th",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "This trip",
+   "t": "Эта поездка"
+  },
+  {
+   "key": "bahariya-compare.td[0]",
+   "tag": "td",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "Length",
+   "t": "Длительность"
+  },
+  {
+   "key": "bahariya-compare.td[1]",
+   "tag": "td",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "2 Days / One Night Camping",
+   "t": "2 дня / одна ночь в лагере"
+  },
+  {
+   "key": "bahariya-compare.td[2]",
+   "tag": "td",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "3 days, 2 nights",
+   "t": "3 дня, 2 ночи"
+  },
+  {
+   "key": "bahariya-compare.td[3]",
+   "tag": "td",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "Time inside the park",
+   "t": "Время внутри парка"
+  },
+  {
+   "key": "bahariya-compare.td[4]",
+   "tag": "td",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "One afternoon and one morning",
+   "t": "Один день после обеда и одно утро"
+  },
+  {
+   "key": "bahariya-compare.td[5]",
+   "tag": "td",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "A full day in the middle, plus both ends",
+   "t": "Полный день в середине плюс оба конца"
+  },
+  {
+   "key": "bahariya-compare.td[6]",
+   "tag": "td",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "Bahariya oasis",
+   "t": "Оазис Бахария"
+  },
+  {
+   "key": "bahariya-compare.td[7]",
+   "tag": "td",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "Drive through, twice",
+   "t": "Проездом, дважды"
+  },
+  {
+   "key": "bahariya-compare.td[8]",
+   "tag": "td",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "A morning in it: Palm Grove, Old Oasis, Salt Lake, English Mountain",
+   "t": "Утро в нём: пальмовая роща, старый оазис, солёное озеро, Английская гора"
+  },
+  {
+   "key": "bahariya-compare.td[9]",
+   "tag": "td",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "Best if",
+   "t": "Лучше, если"
+  },
+  {
+   "key": "bahariya-compare.td[10]",
+   "tag": "td",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "You have two clear days in Cairo",
+   "t": "У вас два свободных дня в Каире"
+  },
+  {
+   "key": "bahariya-compare.td[11]",
+   "tag": "td",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "You have three days and want the desert to be the trip",
+   "t": "У вас три дня и вы хотите, чтобы поездкой была пустыня"
+  },
+  {
+   "key": "bahariya-compare.td[12]",
+   "tag": "td",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "Price",
+   "t": "Цена"
+  },
+  {
+   "key": "bahariya-compare.td[13]",
+   "tag": "td",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "Confirmed on WhatsApp",
+   "t": "Подтверждается в WhatsApp"
+  },
+  {
+   "key": "bahariya-compare.td[14]",
+   "tag": "td",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "Quoted for your group on WhatsApp",
+   "t": "Называется для вашей группы в WhatsApp"
+  },
+  {
+   "key": "bahariya-compare.h2[0]",
+   "tag": "h2",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "What the three days ask of you",
+   "t": "Что эти три дня требуют от вас"
+  },
+  {
+   "key": "bahariya-compare.p[0]",
+   "tag": "p",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "Nothing heroic. The walking is short and mostly flat: from the 4x4 to a formation, around it, back. The cave-free version of the three-day trip has no climbing and no long hikes, and the oasis morning is on your feet in a town rather than in sand.",
+   "t": "Ничего героического. Ходьба короткая и в основном по ровному: от 4x4 до фигуры, вокруг неё, обратно. Версия трёхдневной поездки без пещеры обходится без подъёмов и долгих переходов, а утро в оазисе проходит на ногах в городе, а не в песке."
+  },
+  {
+   "key": "bahariya-compare.p[1]",
+   "tag": "p",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "The part that takes something out of you is the driving, not the walking. About four hours from Cairo on the first day, and the same back on the last, with the bumpy off-road sections in between. If someone in your group has a bad back, say so when you book and we will put them in the front and plan the track accordingly.",
+   "t": "Силы забирает дорога, а не ходьба. Около четырёх часов от Каира в первый день и столько же обратно в последний, а между ними тряские участки без дороги. Если у кого-то в вашей группе больная спина, скажите при бронировании, и мы посадим его впереди и спланируем маршрут соответственно."
+  },
+  {
+   "key": "bahariya-compare.h2[1]",
+   "tag": "h2",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "Questions people ask about this trip",
+   "t": "Вопросы, которые задают об этой поездке"
+  },
+  {
+   "key": "bahariya-compare.b[0]",
+   "tag": "b",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "Is the oasis a tourist site?",
+   "t": "Оазис — это туристическое место?"
+  },
+  {
+   "key": "bahariya-compare.b[1]",
+   "tag": "b",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "Do we need to bring food?",
+   "t": "Нужно ли брать еду?"
+  },
+  {
+   "key": "bahariya-compare.b[2]",
+   "tag": "b",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "Can we swim in the salt lake?",
+   "t": "Можно ли купаться в солёном озере?"
+  },
+  {
+   "key": "bahariya-compare.b[3]",
+   "tag": "b",
+   "section": "bahariya-compare",
+   "kind": "text",
+   "en": "Is three days too long for children?",
+   "t": "Не слишком ли три дня для детей?"
+  },
+  {
+   "key": "wrap.div[4]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Questions",
+   "t": "Вопросы"
+  },
+  {
+   "key": "eyebrow.h2[4]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Before you book.",
+   "t": "Перед бронированием."
+  },
+  {
+   "key": "eyebrow.summary[0]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "How is this different from the White Desert Explorer?",
+   "t": "Чем это отличается от «Белая пустыня: исследование»?"
+  },
+  {
+   "key": "eyebrow.p[1]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The two desert days are the same. This program adds Bahariya Oasis on day 3: the palm grove, the old oasis, the salt lake and English Mountain, plus free time in the oasis before the drive to Cairo.",
+   "t": "Два дня в пустыне те же. Эта программа добавляет оазис Бахария в третий день: пальмовую рощу, старый оазис, солёное озеро и Английскую гору, а также свободное время в оазисе перед дорогой в Каир."
+  },
+  {
+   "key": "eyebrow.summary[1]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "How much does it cost?",
+   "t": "Сколько это стоит?"
+  },
+  {
+   "key": "eyebrow.p[2]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "For the 3-day trips we send the exact price on WhatsApp once we have your date and group size. The 2-day trip starts from $135 per person, and you pay after the trip. The date is yours to choose: send us the date and group size on WhatsApp and we confirm availability. The trip runs privately on the dates you choose. Nothing is paid in advance, and if you cancel you owe nothing.",
+   "t": "Для трёхдневных поездок мы присылаем точную цену в WhatsApp, когда у нас есть ваша дата и размер группы. Двухдневная поездка начинается от $135 с человека, и вы платите после поездки. Дату выбираете вы: пришлите дату и размер группы в WhatsApp, и мы подтвердим наличие мест. Поездка идёт индивидуально в выбранные вами даты. Вперёд ничего не платится, и при отмене вы ничего не должны."
+  },
+  {
+   "key": "eyebrow.summary[2]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "When does the trip run?",
+   "t": "Когда проходит поездка?"
+  },
+  {
+   "key": "eyebrow.p[3]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "October to May, with mild sunny days and cold, clear nights. Summer trips run on request.",
+   "t": "С октября по май, с мягкими солнечными днями и холодными ясными ночами. Летом поездки идут по запросу."
+  },
+  {
+   "key": "eyebrow.summary[3]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Do I need camping or safari experience?",
+   "t": "Нужен ли опыт походов или сафари?"
+  },
+  {
+   "key": "eyebrow.p[4]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "None. Our Bedouin guides handle the driving, the camp and the cooking. Bring warm layers for the night, sunscreen, sunglasses and a camera.",
+   "t": "Нет. Наши бедуинские гиды берут на себя вождение, лагерь и готовку. Возьмите тёплую одежду на ночь, солнцезащитный крем, очки и фотоаппарат."
+  },
+  {
+   "key": "eyebrow.summary[4]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "How do I book?",
+   "t": "Как забронировать?"
+  },
+  {
+   "key": "eyebrow.p[5]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Message us on WhatsApp at +20 127 822 0004 with your date and group size. You talk directly with the team that runs the trips.",
+   "t": "Напишите нам в WhatsApp по номеру +20 127 822 0004 с вашей датой и размером группы. Вы говорите напрямую с командой, которая ведёт поездки."
+  },
+  {
+   "key": "eyebrow.a[6]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "Спросите нас в WhatsApp →"
+  },
+  {
+   "key": "wrap.div[5]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "All four programs",
+   "t": "Все четыре программы"
+  },
+  {
+   "key": "eyebrow.h2[5]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Other ways to do this trip.",
+   "t": "Другие способы пройти эту поездку."
+  },
+  {
+   "key": "eyebrow.p[6]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Every program starts and ends at any address in Cairo you choose, with the same Bedouin team and the same 4x4.",
+   "t": "Каждая программа начинается и заканчивается по любому адресу в Каире, который вы выберете, с той же бедуинской командой и тем же 4x4."
+  },
+  {
+   "key": "eyebrow.a[7]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "01 · White Desert Safari",
+   "t": "01 · Сафари в Белой пустыне"
+  },
+  {
+   "key": "eyebrow.a[8]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "02 · White Desert Explorer",
+   "t": "02 · Белая пустыня: исследование"
+  },
+  {
+   "key": "eyebrow.b[0]",
+   "tag": "b",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "03 · White Desert & Bahariya Adventure",
+   "t": "03 · Приключение: Белая пустыня и Бахария"
+  },
+  {
+   "key": "eyebrow.span[0]",
+   "tag": "span",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "you are here",
+   "t": "вы здесь"
+  },
+  {
+   "key": "eyebrow.a[9]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "04 · White Desert, Bahariya & Gara Cave",
+   "t": "04 · Белая пустыня, Бахария и пещера Гара"
+  },
+  {
+   "key": "wrap.h2[6]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Ready to sleep under the stars?",
+   "t": "Готовы спать под звёздами?"
+  },
+  {
+   "key": "wrap.p[14]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Send us your date on WhatsApp. We answer with the price, the open dates and everything you need to know.",
+   "t": "Пришлите нам дату в WhatsApp. Мы ответим с ценой, свободными датами и всем, что нужно знать."
+  },
+  {
+   "key": "wrap.a[3]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Leave a review on Google",
+   "t": "Оставить отзыв в Google"
+  },
+  {
+   "key": "wrap.div[6]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Find us",
+   "t": "Найти нас"
+  },
+  {
+   "key": "eyebrow.h2[6]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Where else to find us",
+   "t": "Где нас ещё найти"
+  },
+  {
+   "key": "eyebrow.p[7]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Our accounts on the platforms you already use, and the listings you can check before you book.",
+   "t": "Наши аккаунты на платформах, которыми вы уже пользуетесь, и профили, которые можно проверить до бронирования."
+  },
+  {
+   "key": "wrap.div[7]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Departure dates",
+   "t": "Даты выездов"
+  },
+  {
+   "key": "eyebrow.h2[7]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Dates you can join",
+   "t": "Даты, к которым можно присоединиться"
+  },
+  {
+   "key": "eyebrow.p[8]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Confirmed departures for this programme. Message us to hold a place.",
+   "t": "Подтверждённые выезды по этой программе. Напишите нам, чтобы занять место."
+  },
+  {
+   "key": "wrap.h2[7]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "What guests say",
+   "t": "Что говорят гости"
+  },
+  {
+   "key": "wrap.p[15]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "5.0 ★ · 15 reviews",
+   "t": "5.0 ★ · 15 отзывов"
+  },
+  {
+   "key": "trate.p[0]",
+   "tag": "p",
+   "section": "trate",
+   "kind": "text",
+   "en": "★★★★★",
+   "t": "★★★★★"
+  },
+  {
+   "key": "trate.span[0]",
+   "tag": "span",
+   "section": "trate",
+   "kind": "text",
+   "en": "Tripadvisor",
+   "t": "Tripadvisor"
+  },
+  {
+   "key": "trate.a[0]",
+   "tag": "a",
+   "section": "trate",
+   "kind": "text",
+   "en": "All 15 reviews on TripAdvisor →",
+   "t": "Все 15 отзывов на TripAdvisor →"
+  },
+  {
+   "key": "sticky.p[0]",
+   "tag": "p",
+   "section": "sticky",
+   "kind": "text",
+   "en": "We answer within one working day.",
+   "t": "Мы отвечаем в течение одного рабочего дня."
+  },
+  {
+   "key": "sticky.a[0]",
+   "tag": "a",
+   "section": "sticky",
+   "kind": "text",
+   "en": "Send enquiry",
+   "t": "Отправить запрос"
+  },
+  {
+   "key": "waCta.span[0]",
+   "tag": "span",
+   "section": "waCta",
+   "kind": "text",
+   "en": "★ 5.0 on TripAdvisor · We answer on WhatsApp within 10 minutes, 24 hours a day.",
+   "t": "★ 5.0 на TripAdvisor · Отвечаем в WhatsApp в течение 10 минут, круглосуточно."
+  },
+  {
+   "key": "waCta.a[0]",
+   "tag": "a",
+   "section": "waCta",
+   "kind": "text",
+   "en": "Free guide (PDF)",
+   "t": "Бесплатный гид (PDF)"
+  },
+  {
+   "key": "wdCookie.p[0]",
+   "tag": "p",
+   "section": "wdCookie",
+   "kind": "text",
+   "en": "We use cookies to see how the site is used. Nothing is shared for advertising.",
+   "t": "Мы используем cookie, чтобы понимать, как используется сайт. Ничего не передаётся для рекламы."
+  },
+  {
+   "key": "wd-btns.button[0]",
+   "tag": "button",
+   "section": "wd-btns",
+   "kind": "text",
+   "en": "Accept",
+   "t": "Принять"
+  },
+  {
+   "key": "wd-btns.button[1]",
+   "tag": "button",
+   "section": "wd-btns",
+   "kind": "text",
+   "en": "Decline",
+   "t": "Отклонить"
+  },
+  {
+   "key": "wrap.h2[8]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Where this trip goes next",
+   "t": "Куда ведёт эта поездка"
+  },
+  {
+   "key": "wrap.a[4]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The White Desert, the place",
+   "t": "Белая пустыня: само место"
+  },
+  {
+   "key": "wrap.a[5]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Is the White Desert worth it?",
+   "t": "Стоит ли ехать в Белую пустыню?"
+  },
+  {
+   "key": "wrap.a[6]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Overnight camping in the White Desert from Cairo",
+   "t": "Ночёвка в Белой пустыне из Каира"
+  },
+  {
+   "key": "wrap.a[7]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The best time to visit the White Desert",
+   "t": "Лучшее время для поездки в Белую пустыню"
+  },
+  {
+   "key": "wrap.a[8]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "What to pack for a night in the White Desert",
+   "t": "Что взять на ночь в Белой пустыне"
+  },
+  {
+   "key": "wrap.a[9]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The Black Desert, Egypt",
+   "t": "Чёрная пустыня, Египет"
+  },
+  {
+   "key": "wrap.a[10]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "White Desert tour price",
+   "t": "Цена тура в Белую пустыню"
+  },
+  {
+   "key": "wrap.a[11]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Bahariya White Desert tour",
+   "t": "Тур в Белую пустыню из Бахарии"
+  },
+  {
+   "key": "wrap.a[12]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Three-day White Desert safari with Gara Cave",
+   "t": "Трёхдневное сафари в Белой пустыне с пещерой Гара"
+  },
+  {
+   "key": "wrap.a[13]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Pickup in Cairo",
+   "t": "Встреча в Каире"
+  },
+  {
+   "key": "wrap.a[14]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Stargazing in the White Desert",
+   "t": "Звёздное небо в Белой пустыне"
+  },
+  {
+   "key": "wrap.a[15]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "White Desert photography tour",
+   "t": "Фототур в Белую пустыню"
+  },
+  {
+   "key": "wrap.a[16]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "White Desert travel guides",
+   "t": "Путеводители по Белой пустыне"
+  },
+  {
+   "key": "wrap.a[17]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Reviews from real trips",
+   "t": "Отзывы из настоящих поездок"
+  },
+  {
+   "key": "wrap.a[18]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "All White Desert questions",
+   "t": "Все вопросы о Белой пустыне"
+  },
+  {
+   "key": "wrap.a[19]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "New Year in the White Desert",
+   "t": "Новый год в Белой пустыне"
+  },
+  {
+   "key": "wrap.a[20]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Valentine's in the White Desert",
+   "t": "День святого Валентина в Белой пустыне"
+  },
+  {
+   "key": "wrap.a[21]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Orthodox Christmas in the White Desert",
+   "t": "Православное Рождество в Белой пустыне"
+  },
+  {
+   "key": "wrap.b[1]",
+   "tag": "b",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "footnav.a[0]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "Home",
+   "t": "Главная"
+  },
+  {
+   "key": "footnav.a[1]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "Itinerary",
+   "t": "Программа"
+  },
+  {
+   "key": "footnav.a[2]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "Full program",
+   "t": "Полная программа"
+  },
+  {
+   "key": "footnav.a[3]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "FAQ",
+   "t": "Вопросы"
+  },
+  {
+   "key": "footguides.a[0]",
+   "tag": "a",
+   "section": "footguides",
+   "kind": "text",
+   "en": "All guides",
+   "t": "Все гиды"
+  },
+  {
+   "key": "social.a[0]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Instagram",
+   "t": "Instagram"
+  },
+  {
+   "key": "social.a[1]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Facebook",
+   "t": "Facebook"
+  },
+  {
+   "key": "social.a[2]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "TripAdvisor",
+   "t": "TripAdvisor"
+  },
+  {
+   "key": "social.a[3]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "WhatsApp +20 127 822 0004",
+   "t": "WhatsApp +20 127 822 0004"
+  },
+  {
+   "key": "social.a[4]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "LINE",
+   "t": "LINE"
+  },
+  {
+   "key": "social.a[5]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "KakaoTalk",
+   "t": "KakaoTalk"
+  },
+  {
+   "key": "social.a[6]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Web Story",
+   "t": "Web Story"
+  },
+  {
+   "key": "social.a[7]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Brownbook",
+   "t": "Brownbook"
+  },
+  {
+   "key": "social.a[8]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Tradel",
+   "t": "Tradel"
+  },
+  {
+   "key": "social.a[9]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Linktree",
+   "t": "Linktree"
+  },
+  {
+   "key": "social.a[10]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Flickr",
+   "t": "Flickr"
+  },
+  {
+   "key": "social.a[11]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Reddit",
+   "t": "Reddit"
+  },
+  {
+   "key": "social.a[12]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Atlas Obscura",
+   "t": "Atlas Obscura"
+  },
+  {
+   "key": "social.a[13]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "WorldTourOperators",
+   "t": "WorldTourOperators"
+  },
+  {
+   "key": "social.a[14]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Storeboard",
+   "t": "Storeboard"
+  },
+  {
+   "key": "social.a[15]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "LinkCentre",
+   "t": "LinkCentre"
+  },
+  {
+   "key": "social.a[16]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Booking & payment",
+   "t": "Бронирование и оплата"
+  },
+  {
+   "key": "social.small[0]",
+   "tag": "small",
+   "section": "social",
+   "kind": "text",
+   "en": "© 2026 Explore White Desert · Cairo, Egypt · Office: open 24 hours, every day · All photos from our own trips",
+   "t": "© 2026 Explore White Desert · Каир, Египет · Офис: открыт круглосуточно, каждый день · Все фотографии из наших собственных поездок"
+  },
+  {
+   "key": "foot-meta.a[0]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "foot-meta.a[1]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "+20 127 822 0004",
+   "t": "+20 127 822 0004"
+  },
+  {
+   "key": "foot-meta.span[0]",
+   "tag": "span",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "We reply on WhatsApp within 10 minutes, 24 hours a day.",
+   "t": "Мы отвечаем в WhatsApp в течение 10 минут, круглосуточно."
+  },
+  {
+   "key": "foot-meta.a[2]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "Privacy",
+   "t": "Конфиденциальность"
+  },
+  {
+   "key": "foot-meta.a[3]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "Terms",
+   "t": "Условия"
+  },
+  {
+   "key": "foot-meta.a[4]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "All pages",
+   "t": "Все страницы"
+  },
+  {
+   "key": "ewdNavPanel.button[0]",
+   "tag": "button",
+   "section": "ewdNavPanel",
+   "kind": "text",
+   "en": "Close",
+   "t": "Закрыть"
+  },
+  {
+   "key": "ewd-nav-in.a[0]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "2 Days / One Night Camping",
+   "t": "2 дня / одна ночь в лагере"
+  },
+  {
+   "key": "ewd-nav-in.a[1]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Tours",
+   "t": "Туры"
+  },
+  {
+   "key": "ewd-nav-in.a[2]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Destinations",
+   "t": "Направления"
+  },
+  {
+   "key": "ewd-nav-in.a[3]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "How to book",
+   "t": "Как забронировать"
+  },
+  {
+   "key": "ewd-nav-in.a[4]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Hotels and pickup",
+   "t": "Отели и встреча"
+  },
+  {
+   "key": "ewd-nav-in.a[5]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Guides",
+   "t": "Гиды"
+  },
+  {
+   "key": "ewd-nav-in.a[6]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "The desert",
+   "t": "Пустыня"
+  },
+  {
+   "key": "ewd-nav-in.a[7]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "About",
+   "t": "О нас"
+  },
+  {
+   "key": "ewd-nav-in.a[8]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Contact",
+   "t": "Контакты"
+  },
+  {
+   "key": "ewd-langs.a[0]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "English",
+   "t": "English"
+  },
+  {
+   "key": "ewd-langs.a[1]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "العربية",
+   "t": "العربية"
+  },
+  {
+   "key": "ewd-langs.a[2]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Deutsch",
+   "t": "Deutsch"
+  },
+  {
+   "key": "ewd-langs.a[3]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Français",
+   "t": "Français"
+  },
+  {
+   "key": "ewd-langs.a[4]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Español",
+   "t": "Español"
+  },
+  {
+   "key": "ewd-langs.a[5]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Italiano",
+   "t": "Italiano"
+  },
+  {
+   "key": "ewd-langs.a[6]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Português",
+   "t": "Português"
+  },
+  {
+   "key": "ewd-langs.a[7]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Nederlands",
+   "t": "Nederlands"
+  },
+  {
+   "key": "ewd-langs.a[8]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Dansk",
+   "t": "Dansk"
+  },
+  {
+   "key": "ewd-langs.a[9]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Svenska",
+   "t": "Svenska"
+  },
+  {
+   "key": "ewd-langs.a[10]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Polski",
+   "t": "Polski"
+  },
+  {
+   "key": "ewd-langs.a[11]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Čeština",
+   "t": "Čeština"
+  },
+  {
+   "key": "ewd-langs.a[12]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Русский",
+   "t": "Русский"
+  },
+  {
+   "key": "ewd-langs.a[13]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Türkçe",
+   "t": "Türkçe"
+  },
+  {
+   "key": "ewd-langs.a[14]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "日本語",
+   "t": "日本語"
+  },
+  {
+   "key": "ewd-langs.a[15]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "한국어",
+   "t": "한국어"
+  },
+  {
+   "key": "ewd-langs.a[16]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "中文",
+   "t": "中文"
+  }
+ ]
+}
