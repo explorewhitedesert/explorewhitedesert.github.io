@@ -42,7 +42,7 @@
    },
    "ja": {
     "url": "https://explorewhitedesert.com/ja/hakusabaku-safari-2nichi/",
-    "status": "200"
+    "status": "new"
    },
    "ko": {
     "url": "https://explorewhitedesert.com/ko/hayan-sagmak-safari-2il/",
@@ -129,6 +129,10 @@
    "ru": {
     "url": "https://explorewhitedesert.com/ru/safari-belaya-pustynya-3-dnya/",
     "status": "new"
+   },
+   "ja": {
+    "url": "https://explorewhitedesert.com/ja/hakusabaku-safari-3nichi/",
+    "status": "new"
    }
   },
   "white-desert-bahariya-adventure-3-days": {
@@ -171,6 +175,10 @@
    "ru": {
     "url": "https://explorewhitedesert.com/ru/safari-belaya-pustynya-bahariya-3-dnya/",
     "status": "new"
+   },
+   "ja": {
+    "url": "https://explorewhitedesert.com/ja/hakusabaku-safari-bahariya-3nichi/",
+    "status": "new"
    }
   },
   "white-desert-safari-3-days-gara-cave": {
@@ -204,7 +212,7 @@
    },
    "ja": {
     "url": "https://explorewhitedesert.com/ja/hakusabaku-safari-3nichi-gara/",
-    "status": "200"
+    "status": "new"
    },
    "pt": {
     "url": "https://explorewhitedesert.com/pt/safari-deserto-branco-3-dias-gruta-gara/",
@@ -267,6 +275,10 @@
    "ru": {
     "url": "https://explorewhitedesert.com/ru/safari-belaya-pustynya-4-dnya/",
     "status": "new"
+   },
+   "ja": {
+    "url": "https://explorewhitedesert.com/ja/hakusabaku-safari-4nichi/",
+    "status": "new"
    }
   },
   "pyramids-gem-white-desert-4-days": {
@@ -308,6 +320,10 @@
    },
    "ru": {
     "url": "https://explorewhitedesert.com/ru/piramidy-gem-belaya-pustynya-4-dnya/",
+    "status": "new"
+   },
+   "ja": {
+    "url": "https://explorewhitedesert.com/ja/piramiddo-dai-ejiputo-hakubutsukan-4nichi/",
     "status": "new"
    }
   }
