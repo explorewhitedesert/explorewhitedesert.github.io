@@ -162,3 +162,11 @@ html body .hero.hero-home{align-items:start!important}
    At 50% height the left arrow sat on the promise line under the headline at 1280
    (QA, 16 Dec). The bottom band is where the dots already are and it carries no text
    at any width, so nothing they do can land on a sentence. Phones already drop them. */
+
+/* The pair sits inside .hc-bar, immediately left of the dots, in the same bottom
+   band over the photograph. Absolutely positioned at the far left it landed on
+   the WhatsApp response line on the longest home pages (Polish at 1280). Inside
+   the bar it can never collide with the hero text in any language. The dot-only
+   carousels keep the absolute .hc-prev/.hc-next rules above. */
+.hc-bar .hc-arrow{position:static;top:auto;bottom:auto;left:auto;right:auto;flex:0 0 auto}
+.hc-bar .hc-arrow + .hc-arrow{margin-left:-2px}
