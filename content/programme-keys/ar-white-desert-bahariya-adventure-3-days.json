@@ -59,7 +59,7 @@
    "section": "es",
    "kind": "alt",
    "en": "The black volcanic cone of the Black Desert under a deep blue sky",
-   "t": ""
+   "t": "المخروط البركاني الأسود للصحراء السوداء تحت سماء زرقاء عميقة"
   },
   {
    "key": "es.img[1].alt",
@@ -67,7 +67,7 @@
    "section": "es",
    "kind": "alt",
    "en": "Two palms standing in the oasis at Bahariya",
-   "t": ""
+   "t": "نخلتان قائمتان في واحة البحرية"
   },
   {
    "key": "es.img[2].alt",
@@ -75,7 +75,7 @@
    "section": "es",
    "kind": "alt",
    "en": "Guests at the cold spring at El Heiz",
-   "t": ""
+   "t": "ضيوف عند العين الباردة في قرية الحيز"
   },
   {
    "key": "es.img[3].alt",
@@ -83,7 +83,7 @@
    "section": "es",
    "kind": "alt",
    "en": "Guests walking the black volcanic hills",
-   "t": ""
+   "t": "ضيوف يسيرون على التلال البركانية السوداء"
   },
   {
    "key": "subhero.section[0].aria-label",
@@ -91,7 +91,7 @@
    "section": "subhero",
    "kind": "aria-label",
    "en": "Bahariya and the White Desert in pictures",
-   "t": ""
+   "t": "البحرية والصحراء البيضاء في صور"
   },
   {
    "key": "es.button[0].aria-label",
@@ -99,7 +99,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Previous image",
-   "t": ""
+   "t": "الصورة السابقة"
   },
   {
    "key": "es.button[1].aria-label",
@@ -107,7 +107,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Next image",
-   "t": ""
+   "t": "الصورة التالية"
   },
   {
    "key": "es.button[2].aria-label",
@@ -115,7 +115,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 1",
-   "t": ""
+   "t": "الشريحة 1"
   },
   {
    "key": "es.button[3].aria-label",
@@ -123,7 +123,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 2",
-   "t": ""
+   "t": "الشريحة 2"
   },
   {
    "key": "es.button[4].aria-label",
@@ -131,7 +131,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 3",
-   "t": ""
+   "t": "الشريحة 3"
   },
   {
    "key": "es.button[5].aria-label",
@@ -139,7 +139,7 @@
    "section": "es",
    "kind": "aria-label",
    "en": "Slide 4",
-   "t": ""
+   "t": "الشريحة 4"
   },
   {
    "key": "wrap.aside[0].aria-label",
@@ -155,7 +155,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "Instagram",
-   "t": ""
+   "t": "إنستغرام"
   },
   {
    "key": "eyebrow.a[1].aria-label",
@@ -163,7 +163,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "Facebook",
-   "t": ""
+   "t": "فيسبوك"
   },
   {
    "key": "eyebrow.a[2].aria-label",
@@ -171,7 +171,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "Google Business Profile",
-   "t": ""
+   "t": "ملف Google Business"
   },
   {
    "key": "eyebrow.a[3].aria-label",
@@ -179,7 +179,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "Pinterest",
-   "t": ""
+   "t": "Pinterest"
   },
   {
    "key": "eyebrow.a[4].aria-label",
@@ -187,7 +187,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "TripAdvisor",
-   "t": ""
+   "t": "TripAdvisor"
   },
   {
    "key": "eyebrow.a[5].aria-label",
@@ -195,7 +195,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "YouTube",
-   "t": ""
+   "t": "YouTube"
   },
   {
    "key": "waCta.div[0].aria-label",
@@ -443,7 +443,7 @@
    "section": "es",
    "kind": "text",
    "en": "The Black Desert",
-   "t": ""
+   "t": "الصحراء السوداء"
   },
   {
    "key": "es.span[1]",
@@ -451,7 +451,7 @@
    "section": "es",
    "kind": "text",
    "en": "The black volcano",
-   "t": ""
+   "t": "البركان الأسود"
   },
   {
    "key": "es.span[2]",
@@ -459,7 +459,7 @@
    "section": "es",
    "kind": "text",
    "en": "Bahariya",
-   "t": ""
+   "t": "البحرية"
   },
   {
    "key": "es.span[3]",
@@ -467,7 +467,7 @@
    "section": "es",
    "kind": "text",
    "en": "The palms in the oasis",
-   "t": ""
+   "t": "النخيل في الواحة"
   },
   {
    "key": "es.span[4]",
@@ -475,7 +475,7 @@
    "section": "es",
    "kind": "text",
    "en": "El Heiz",
-   "t": ""
+   "t": "الحيز"
   },
   {
    "key": "es.span[5]",
@@ -483,7 +483,7 @@
    "section": "es",
    "kind": "text",
    "en": "The cold spring",
-   "t": ""
+   "t": "العين الباردة"
   },
   {
    "key": "es.span[6]",
@@ -491,7 +491,7 @@
    "section": "es",
    "kind": "text",
    "en": "The Black Desert",
-   "t": ""
+   "t": "الصحراء السوداء"
   },
   {
    "key": "es.span[7]",
@@ -499,7 +499,7 @@
    "section": "es",
    "kind": "text",
    "en": "On the black hills",
-   "t": ""
+   "t": "على التلال السوداء"
   },
   {
    "key": "wrap.a[0]",
@@ -947,7 +947,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "from $135",
-   "t": ""
+   "t": "من 135 دولارًا"
   },
   {
    "key": "ewd-top-price.span[1]",
@@ -955,7 +955,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "per person, and you pay after the trip",
-   "t": ""
+   "t": "للشخص، والدفع بعد الرحلة"
   },
   {
    "key": "ewd-top-price.p[0]",
@@ -963,7 +963,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Or send the form below and we reply within 10 minutes.",
-   "t": ""
+   "t": "أو أرسل النموذج أدناه ونرد عليك خلال 10 دقائق."
   },
   {
    "key": "ewd-top-price.h2[0]",
@@ -971,7 +971,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Tell us your date",
-   "t": ""
+   "t": "قل لنا تاريخك"
   },
   {
    "key": "ewd-top-price.span[2]",
@@ -979,7 +979,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Your name",
-   "t": ""
+   "t": "اسمك"
   },
   {
    "key": "ewd-top-price.span[3]",
@@ -987,7 +987,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Your date",
-   "t": ""
+   "t": "تاريخك"
   },
   {
    "key": "ewd-top-price.span[4]",
@@ -995,7 +995,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "People",
-   "t": ""
+   "t": "عدد الأشخاص"
   },
   {
    "key": "ewd-top-price.span[5]",
@@ -1003,7 +1003,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "WhatsApp number",
-   "t": ""
+   "t": "رقم واتساب"
   },
   {
    "key": "ewd-top-price.span[6]",
@@ -1011,7 +1011,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Email (optional)",
-   "t": ""
+   "t": "البريد الإلكتروني (اختياري)"
   },
   {
    "key": "ewd-top-price.span[7]",
@@ -1019,7 +1019,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Pickup area in Cairo",
-   "t": ""
+   "t": "منطقة الاستلام في القاهرة"
   },
   {
    "key": "ewd-top-price.span[8]",
@@ -1027,7 +1027,7 @@
    "section": "ewd-top-price",
    "kind": "text",
    "en": "Anything we should know (optional)",
-   "t": ""
+   "t": "أي شيء يجب أن نعرفه (اختياري)"
   },
   {
    "key": "enq-actions.button[0]",
@@ -1611,7 +1611,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Two nights at camp: what changes",
-   "t": "ليلتان في المخيم: ما يتغيّر"
+   "t": "مستعد للنوم تحت النجوم؟"
   },
   {
    "key": "wrap.p[9]",
@@ -1659,7 +1659,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Two days or three, for this trip",
-   "t": "يومان أم ثلاثة، لهذه الرحلة"
+   "t": "إلى أين تمضي هذه الرحلة بعدها"
   },
   {
    "key": "wrap.p[13]",
@@ -1971,7 +1971,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Ask us on WhatsApp →",
-   "t": ""
+   "t": "اسألنا على واتساب ←"
   },
   {
    "key": "wrap.div[5]",
@@ -2003,7 +2003,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "01 · White Desert Safari",
-   "t": ""
+   "t": "01 · سفاري الصحراء البيضاء"
   },
   {
    "key": "eyebrow.a[8]",
@@ -2011,7 +2011,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "02 · White Desert Explorer",
-   "t": ""
+   "t": "03 · مغامرة الصحراء البيضاء والبحرية"
   },
   {
    "key": "eyebrow.b[0]",
@@ -2035,7 +2035,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "04 · White Desert, Bahariya & Gara Cave",
-   "t": ""
+   "t": "04 · الصحراء البيضاء والبحرية وكهف الجارة"
   },
   {
    "key": "wrap.h2[6]",
@@ -2211,7 +2211,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Where this trip goes next",
-   "t": ""
+   "t": "إلى أين تمضي هذه الرحلة بعدها"
   },
   {
    "key": "wrap.a[4]",
@@ -2219,7 +2219,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The White Desert, the place",
-   "t": ""
+   "t": "الصحراء البيضاء، المكان"
   },
   {
    "key": "wrap.a[5]",
@@ -2227,7 +2227,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Is the White Desert worth it?",
-   "t": ""
+   "t": "هل تستحق الصحراء البيضاء؟"
   },
   {
    "key": "wrap.a[6]",
@@ -2235,7 +2235,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Overnight camping in the White Desert from Cairo",
-   "t": ""
+   "t": "التخييم ليلة في الصحراء البيضاء من القاهرة"
   },
   {
    "key": "wrap.a[7]",
@@ -2243,7 +2243,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The best time to visit the White Desert",
-   "t": ""
+   "t": "أفضل وقت لزيارة الصحراء البيضاء"
   },
   {
    "key": "wrap.a[8]",
@@ -2251,7 +2251,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "What to pack for a night in the White Desert",
-   "t": ""
+   "t": "ماذا تحمل لليلة في الصحراء البيضاء"
   },
   {
    "key": "wrap.a[9]",
@@ -2259,7 +2259,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The Black Desert, Egypt",
-   "t": ""
+   "t": "الصحراء السوداء، مصر"
   },
   {
    "key": "wrap.a[10]",
@@ -2267,7 +2267,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "White Desert tour price",
-   "t": ""
+   "t": "سعر رحلة الصحراء البيضاء"
   },
   {
    "key": "wrap.a[11]",
@@ -2275,7 +2275,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Bahariya White Desert tour",
-   "t": ""
+   "t": "رحلة البحرية والصحراء البيضاء"
   },
   {
    "key": "wrap.a[12]",
@@ -2283,7 +2283,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Three-day White Desert safari with Gara Cave",
-   "t": ""
+   "t": "سفاري ثلاثة أيام في الصحراء البيضاء مع كهف الجارة"
   },
   {
    "key": "wrap.a[13]",
@@ -2291,7 +2291,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Pickup in Cairo",
-   "t": ""
+   "t": "الاستلام في القاهرة"
   },
   {
    "key": "wrap.a[14]",
@@ -2299,7 +2299,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Stargazing in the White Desert",
-   "t": ""
+   "t": "رصد النجوم في الصحراء البيضاء"
   },
   {
    "key": "wrap.a[15]",
@@ -2307,7 +2307,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "White Desert photography tour",
-   "t": ""
+   "t": "رحلة تصوير في الصحراء البيضاء"
   },
   {
    "key": "wrap.a[16]",
@@ -2315,7 +2315,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "White Desert travel guides",
-   "t": ""
+   "t": "أدلة السفر إلى الصحراء البيضاء"
   },
   {
    "key": "wrap.a[17]",
@@ -2323,7 +2323,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Reviews from real trips",
-   "t": ""
+   "t": "تقييمات من رحلات حقيقية"
   },
   {
    "key": "wrap.a[18]",
@@ -2331,7 +2331,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "All White Desert questions",
-   "t": ""
+   "t": "كل أسئلة الصحراء البيضاء"
   },
   {
    "key": "wrap.a[19]",
@@ -2339,7 +2339,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "New Year in the White Desert",
-   "t": ""
+   "t": "رأس السنة في الصحراء البيضاء"
   },
   {
    "key": "wrap.a[20]",
@@ -2347,7 +2347,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Valentine's in the White Desert",
-   "t": ""
+   "t": "عيد الحب في الصحراء البيضاء"
   },
   {
    "key": "wrap.a[21]",
@@ -2355,7 +2355,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Orthodox Christmas in the White Desert",
-   "t": ""
+   "t": "عيد الميلاد الأرثوذكسي في الصحراء البيضاء"
   },
   {
    "key": "wrap.b[1]",

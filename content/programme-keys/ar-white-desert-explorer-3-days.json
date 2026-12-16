@@ -59,7 +59,7 @@
    "section": "head",
    "kind": "text",
    "en": "The white dome rock on the chalk plain in the White Desert",
-   "t": "The white dome rock on the chalk plain in the White Desert"
+   "t": "صخرة القبة البيضاء على السهل الطباشيري في الصحراء البيضاء"
   },
   {
    "key": "pgrid.img[0].alt",
@@ -283,7 +283,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "Instagram",
-   "t": ""
+   "t": "إنستغرام"
   },
   {
    "key": "eyebrow.a[1].aria-label",
@@ -291,7 +291,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "Facebook",
-   "t": ""
+   "t": "فيسبوك"
   },
   {
    "key": "eyebrow.a[2].aria-label",
@@ -299,7 +299,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "Google Business Profile",
-   "t": ""
+   "t": "ملف Google Business"
   },
   {
    "key": "eyebrow.a[3].aria-label",
@@ -307,7 +307,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "Pinterest",
-   "t": ""
+   "t": "Pinterest"
   },
   {
    "key": "eyebrow.a[4].aria-label",
@@ -315,7 +315,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "TripAdvisor",
-   "t": ""
+   "t": "TripAdvisor"
   },
   {
    "key": "eyebrow.a[5].aria-label",
@@ -323,7 +323,7 @@
    "section": "eyebrow",
    "kind": "aria-label",
    "en": "YouTube",
-   "t": ""
+   "t": "YouTube"
   },
   {
    "key": "waCta.div[0].aria-label",
@@ -2315,7 +2315,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Ask us on WhatsApp →",
-   "t": ""
+   "t": "اسألنا على واتساب ←"
   },
   {
    "key": "wrap.div[6]",
@@ -2347,7 +2347,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "01 · White Desert Safari",
-   "t": ""
+   "t": "01 · سفاري الصحراء البيضاء"
   },
   {
    "key": "eyebrow.b[2]",
@@ -2355,7 +2355,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "02 · White Desert Explorer",
-   "t": "02 · White Desert Explorer"
+   "t": "02 · مستكشف الصحراء البيضاء"
   },
   {
    "key": "eyebrow.span[1]",
@@ -2363,7 +2363,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "you are here",
-   "t": "you are here"
+   "t": "أنت هنا"
   },
   {
    "key": "eyebrow.a[8]",
@@ -2371,7 +2371,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "03 · White Desert & Bahariya Adventure",
-   "t": ""
+   "t": "03 · مغامرة الصحراء البيضاء والبحرية"
   },
   {
    "key": "eyebrow.a[9]",
@@ -2379,7 +2379,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "04 · White Desert, Bahariya & Gara Cave",
-   "t": ""
+   "t": "04 · الصحراء البيضاء والبحرية وكهف الجارة"
   },
   {
    "key": "wrap.h2[3]",
@@ -2387,7 +2387,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Ready to sleep under the stars?",
-   "t": "Ready to sleep under the stars?"
+   "t": "مستعد للنوم تحت النجوم؟"
   },
   {
    "key": "wrap.p[6]",
@@ -2403,7 +2403,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Leave a review on Google",
-   "t": "Leave a review on Google"
+   "t": "اكتب تقييمًا على Google"
   },
   {
    "key": "wrap.div[7]",
@@ -2419,7 +2419,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Where else to find us",
-   "t": "Where else to find us"
+   "t": "أين تجدنا أيضًا"
   },
   {
    "key": "eyebrow.p[19]",
@@ -2427,7 +2427,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Our accounts on the platforms you already use, and the listings you can check before you book.",
-   "t": "Listings and profiles you can check before you book."
+   "t": "قوائم وحسابات يمكنك مراجعتها قبل أن تحجز."
   },
   {
    "key": "wrap.div[8]",
@@ -2611,7 +2611,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Where this trip goes next",
-   "t": ""
+   "t": "إلى أين تمضي هذه الرحلة بعدها"
   },
   {
    "key": "wrap.a[4]",
@@ -2619,7 +2619,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The White Desert, the place",
-   "t": ""
+   "t": "الصحراء البيضاء، المكان"
   },
   {
    "key": "wrap.a[5]",
@@ -2627,7 +2627,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Is the White Desert worth it?",
-   "t": ""
+   "t": "هل تستحق الصحراء البيضاء؟"
   },
   {
    "key": "wrap.a[6]",
@@ -2635,7 +2635,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Overnight camping in the White Desert from Cairo",
-   "t": ""
+   "t": "التخييم ليلة في الصحراء البيضاء من القاهرة"
   },
   {
    "key": "wrap.a[7]",
@@ -2643,7 +2643,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The best time to visit the White Desert",
-   "t": ""
+   "t": "أفضل وقت لزيارة الصحراء البيضاء"
   },
   {
    "key": "wrap.a[8]",
@@ -2651,7 +2651,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "What to pack for a night in the White Desert",
-   "t": ""
+   "t": "ماذا تحمل لليلة في الصحراء البيضاء"
   },
   {
    "key": "wrap.a[9]",
@@ -2659,7 +2659,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "The Black Desert, Egypt",
-   "t": ""
+   "t": "الصحراء السوداء، مصر"
   },
   {
    "key": "wrap.a[10]",
@@ -2667,7 +2667,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "White Desert tour price",
-   "t": ""
+   "t": "سعر رحلة الصحراء البيضاء"
   },
   {
    "key": "wrap.a[11]",
@@ -2675,7 +2675,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Bahariya White Desert tour",
-   "t": ""
+   "t": "رحلة البحرية والصحراء البيضاء"
   },
   {
    "key": "wrap.a[12]",
@@ -2683,7 +2683,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Three-day White Desert safari with Gara Cave",
-   "t": ""
+   "t": "سفاري ثلاثة أيام في الصحراء البيضاء مع كهف الجارة"
   },
   {
    "key": "wrap.a[13]",
@@ -2691,7 +2691,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Pickup in Cairo",
-   "t": ""
+   "t": "الاستلام في القاهرة"
   },
   {
    "key": "wrap.a[14]",
@@ -2699,7 +2699,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Stargazing in the White Desert",
-   "t": ""
+   "t": "رصد النجوم في الصحراء البيضاء"
   },
   {
    "key": "wrap.a[15]",
@@ -2707,7 +2707,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "White Desert photography tour",
-   "t": ""
+   "t": "رحلة تصوير في الصحراء البيضاء"
   },
   {
    "key": "wrap.a[16]",
@@ -2715,7 +2715,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "White Desert travel guides",
-   "t": ""
+   "t": "أدلة السفر إلى الصحراء البيضاء"
   },
   {
    "key": "wrap.a[17]",
@@ -2723,7 +2723,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Reviews from real trips",
-   "t": ""
+   "t": "تقييمات من رحلات حقيقية"
   },
   {
    "key": "wrap.a[18]",
@@ -2731,7 +2731,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "All White Desert questions",
-   "t": ""
+   "t": "كل أسئلة الصحراء البيضاء"
   },
   {
    "key": "wrap.a[19]",
@@ -2739,7 +2739,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "New Year in the White Desert",
-   "t": ""
+   "t": "رأس السنة في الصحراء البيضاء"
   },
   {
    "key": "wrap.a[20]",
@@ -2747,7 +2747,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Valentine's in the White Desert",
-   "t": ""
+   "t": "عيد الحب في الصحراء البيضاء"
   },
   {
    "key": "wrap.a[21]",
@@ -2755,7 +2755,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Orthodox Christmas in the White Desert",
-   "t": ""
+   "t": "عيد الميلاد الأرثوذكسي في الصحراء البيضاء"
   },
   {
    "key": "wrap.b[1]",
