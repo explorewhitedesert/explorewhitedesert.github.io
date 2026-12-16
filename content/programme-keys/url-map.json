@@ -66,7 +66,7 @@
    },
    "ru": {
     "url": "https://explorewhitedesert.com/ru/safari-belaya-pustynya-2-dnya/",
-    "status": "new"
+    "status": "200"
    },
    "sv": {
     "url": "https://explorewhitedesert.com/sv/vita-oknen-safari-2-dagar/",
@@ -125,10 +125,6 @@
    "it": {
     "url": "https://explorewhitedesert.com/it/safari-deserto-bianco-3-giorni/",
     "status": "new"
-   },
-   "ru": {
-    "url": "https://explorewhitedesert.com/ru/safari-belaya-pustynya-3-dnya/",
-    "status": "new"
    }
   },
   "white-desert-bahariya-adventure-3-days": {
@@ -166,10 +162,6 @@
    },
    "it": {
     "url": "https://explorewhitedesert.com/it/safari-deserto-bianco-bahariya-3-giorni/",
-    "status": "new"
-   },
-   "ru": {
-    "url": "https://explorewhitedesert.com/ru/safari-belaya-pustynya-bahariya-3-dnya/",
     "status": "new"
    }
   },
@@ -216,7 +208,7 @@
    },
    "ru": {
     "url": "https://explorewhitedesert.com/ru/safari-belaya-pustynya-3-dnya-peshchera-gara/",
-    "status": "new"
+    "status": "200"
    },
    "x-default": {
     "url": "https://explorewhitedesert.com/white-desert-safari-3-days-gara-cave/",
@@ -263,10 +255,6 @@
    "it": {
     "url": "https://explorewhitedesert.com/it/safari-deserto-bianco-4-giorni/",
     "status": "new"
-   },
-   "ru": {
-    "url": "https://explorewhitedesert.com/ru/safari-belaya-pustynya-4-dnya/",
-    "status": "new"
    }
   },
   "pyramids-gem-white-desert-4-days": {
@@ -304,10 +292,6 @@
    },
    "it": {
     "url": "https://explorewhitedesert.com/it/piramidi-gem-deserto-bianco-4-giorni/",
-    "status": "new"
-   },
-   "ru": {
-    "url": "https://explorewhitedesert.com/ru/piramidy-gem-belaya-pustynya-4-dnya/",
     "status": "new"
    }
   }
