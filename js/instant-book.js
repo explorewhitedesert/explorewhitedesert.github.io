@@ -8,6 +8,9 @@
   var WA = '201278220004';
   var host = document.querySelector('[data-cal]');
   if (!host) return;
+  /* true when the closed-date lookup could not be trusted: a date must then be confirmed on
+     WhatsApp, never presented as open (main, 2026-12-17 00:07) */
+  var availUnknown = false;
   var L = (document.documentElement.lang || 'en').slice(0, 2);
   var T = {
     en: {cta:'Hold this date', name:'Your name', phone:'WhatsApp number', group:'People',
@@ -83,16 +86,36 @@
 
   /* mark the dates Kareem has closed, in every month the guest pages to: hand the list to the
      calendar so its own render applies it, and mark whatever is on screen right now */
+  /* A failed or stale-empty lookup is not "everything is open": it means we do not know, so no day
+     is offered as bookable and the guest is sent to WhatsApp to confirm. */
+  function markUnknown() {
+    availUnknown = true;
+    var st = host.querySelector('[data-cal-status]');
+    if (st) st.textContent = t.bad;
+    [].slice.call(host.querySelectorAll('.cal-day')).forEach(function (b) {
+      if (b.classList.contains('cal-free')) {
+        b.disabled = true;
+        b.classList.remove('cal-free');
+        b.classList.add('cal-unknown');
+        b.setAttribute('aria-label', (b.textContent || '') + ' - ' + t.ask);
+      }
+    });
+    var send = host.querySelector('[data-cal-send]');
+    if (send) { send.textContent = t.ask; send.style.display = 'block'; }
+    var open = host.querySelector('.ewd-book-open');
+    if (open) { open.disabled = true; open.style.opacity = '.55'; }
+  }
   fetch(API + '/booked?from=' + new Date().toISOString().slice(0,10) + '&to=' + new Date(Date.now()+400*864e5).toISOString().slice(0,10), {cache:'no-store'})
-    .then(function (r) { return r.json(); })
+    .then(function (r) { if (!r.ok) throw new Error('booked ' + r.status); return r.json(); })
     .then(function (j) {
-      var list = j.dates || [];
+      var list = (j && j.dates) || [];
+      if (!j || j.unavailable === true || (j.stale === true && list.length === 0)) { markUnknown(); return; }
       if (window.ewdCalBlock) { window.ewdCalBlock(list); return; }
       list.forEach(function (d) {
         var b = host.querySelector('.cal-day[data-date="' + d + '"]');
         if (b) { b.disabled = true; b.classList.remove('cal-free'); b.className += ' cal-taken'; }
       });
-    }).catch(function () {});
+    }).catch(function () { markUnknown(); });
 
   var statusEl = host.querySelector('[data-cal-status]');
   var chosen = null;
@@ -145,6 +168,8 @@
   });
   wrap.querySelector('.ewd-b-go').addEventListener('click', function () {
     if (!chosen) { msg.textContent = t.pick; return; }
+    /* never write a booking while the closed-date list is unknown */
+    if (availUnknown) { msg.textContent = t.bad; return; }
     var name = wrap.querySelector('.ewd-b-name').value.trim();
     var phone = wrap.querySelector('.ewd-b-phone').value.trim();
     var group = parseInt(wrap.querySelector('.ewd-b-group').value, 10) || 1;
