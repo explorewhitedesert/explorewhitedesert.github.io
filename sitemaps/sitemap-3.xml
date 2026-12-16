@@ -493,6 +493,7 @@
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/piramides-gem-desierto-blanco-4-dias/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/pyramides-gem-desert-blanc-4-jours/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/piramidi-gem-deserto-bianco-4-giorni/"/>
+  <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.com/ja/piramiddo-gem-hakusabaku-4nichi/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.com/ko/piramideu-gem-hayan-sagmak-4il/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.com/nl/piramiden-gem-witte-woestijn-4-dagen/"/>
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.com/pl/piramidy-gem-biala-pustynia-4-dni/"/>
@@ -585,6 +586,7 @@
   <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.com/ja/hakusabaku-safari-3nichi-gara/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.com/ko/hayan-sagmak-safari-3il-gara/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.com/nl/witte-woestijn-safari-3-dagen-gara-grot/"/>
+  <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.com/pl/biala-pustynia-safari-3-dni-jaskinia-gara/"/>
   <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.com/pt/safari-deserto-branco-3-dias-gruta-gara/"/>
   <xhtml:link rel="alternate" hreflang="pt-BR" href="https://explorewhitedesert.com/pt/safari-deserto-branco-3-dias-gruta-gara/"/>
   <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.com/ru/safari-belaya-pustynya-3-dnya-peshchera-gara/"/>
@@ -1360,6 +1362,7 @@
   <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.com/ja/hakusabaku-safari-3nichi-gara/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.com/ko/hayan-sagmak-safari-3il-gara/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.com/nl/witte-woestijn-safari-3-dagen-gara-grot/"/>
+  <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.com/pl/biala-pustynia-safari-3-dni-jaskinia-gara/"/>
   <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.com/pt/safari-deserto-branco-3-dias-gruta-gara/"/>
   <xhtml:link rel="alternate" hreflang="pt-BR" href="https://explorewhitedesert.com/pt/safari-deserto-branco-3-dias-gruta-gara/"/>
   <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.com/ru/safari-belaya-pustynya-3-dnya-peshchera-gara/"/>
@@ -1493,6 +1496,25 @@
   <xhtml:link rel="alternate" hreflang="pt-BR" href="https://explorewhitedesert.com/pt/nye/"/>
   <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.com/ru/nye/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/nye/"/>
+ </url>
+<url>
+  <loc>https://explorewhitedesert.com/ja/piramiddo-gem-hakusabaku-4nichi/</loc>
+  <lastmod>2026-12-16</lastmod>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/ahramat-wa-al-mathaf-al-misri-al-kabir-wa-al-sahra-al-bayda-arbaat-ayyam/"/>
+  <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/pyramidy-gem-bila-poust-4-dny/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/pyramiden-gem-weisse-wueste-4-tage/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/pyramids-gem-white-desert-4-days/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/piramides-gem-desierto-blanco-4-dias/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/pyramides-gem-desert-blanc-4-jours/"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/piramidi-gem-deserto-bianco-4-giorni/"/>
+  <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.com/ja/piramiddo-gem-hakusabaku-4nichi/"/>
+  <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.com/ko/piramideu-gem-hayan-sagmak-4il/"/>
+  <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.com/nl/piramiden-gem-witte-woestijn-4-dagen/"/>
+  <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.com/pl/piramidy-gem-biala-pustynia-4-dni/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.com/pt/piramides-gem-deserto-branco-4-dias/"/>
+  <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.com/ru/piramidy-gem-belaya-pustynya-4-dnya/"/>
+  <xhtml:link rel="alternate" hreflang="zh" href="https://explorewhitedesert.com/zh/jinzita-gem-baishamo-4tian/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/pyramids-gem-white-desert-4-days/"/>
  </url>
 <url>
   <loc>https://explorewhitedesert.com/ja/press/</loc>
@@ -2295,6 +2317,7 @@
   <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.com/ja/hakusabaku-safari-3nichi-gara/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.com/ko/hayan-sagmak-safari-3il-gara/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.com/nl/witte-woestijn-safari-3-dagen-gara-grot/"/>
+  <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.com/pl/biala-pustynia-safari-3-dni-jaskinia-gara/"/>
   <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.com/pt/safari-deserto-branco-3-dias-gruta-gara/"/>
   <xhtml:link rel="alternate" hreflang="pt-BR" href="https://explorewhitedesert.com/pt/safari-deserto-branco-3-dias-gruta-gara/"/>
   <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.com/ru/safari-belaya-pustynya-3-dnya-peshchera-gara/"/>
@@ -2409,6 +2432,7 @@
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/piramides-gem-desierto-blanco-4-dias/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/pyramides-gem-desert-blanc-4-jours/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/piramidi-gem-deserto-bianco-4-giorni/"/>
+  <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.com/ja/piramiddo-gem-hakusabaku-4nichi/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.com/ko/piramideu-gem-hayan-sagmak-4il/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.com/nl/piramiden-gem-witte-woestijn-4-dagen/"/>
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.com/pl/piramidy-gem-biala-pustynia-4-dni/"/>
@@ -2893,6 +2917,7 @@
   <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/piramides-gem-desierto-blanco-4-dias/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/pyramides-gem-desert-blanc-4-jours/"/>
   <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/piramidi-gem-deserto-bianco-4-giorni/"/>
+  <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.com/ja/piramiddo-gem-hakusabaku-4nichi/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.com/ko/piramideu-gem-hayan-sagmak-4il/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.com/nl/piramiden-gem-witte-woestijn-4-dagen/"/>
   <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.com/pl/piramidy-gem-biala-pustynia-4-dni/"/>
@@ -3154,6 +3179,7 @@
   <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.com/ja/hakusabaku-safari-3nichi-gara/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.com/ko/hayan-sagmak-safari-3il-gara/"/>
   <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.com/nl/witte-woestijn-safari-3-dagen-gara-grot/"/>
+  <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.com/pl/biala-pustynia-safari-3-dni-jaskinia-gara/"/>
   <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.com/pt/safari-deserto-branco-3-dias-gruta-gara/"/>
   <xhtml:link rel="alternate" hreflang="pt-BR" href="https://explorewhitedesert.com/pt/safari-deserto-branco-3-dias-gruta-gara/"/>
   <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.com/ru/safari-belaya-pustynya-3-dnya-peshchera-gara/"/>
@@ -3350,6 +3376,27 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/white-desert-safari-2-days/"/>
  </url>
 <url>
+  <loc>https://explorewhitedesert.com/pl/biala-pustynia-safari-3-dni-jaskinia-gara/</loc>
+  <lastmod>2026-12-16</lastmod>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/safari-al-sahra-al-bayda-thalatha-ayyam-kahf-gara/"/>
+  <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/bila-poust-safari-3-dny-jeskyne-gara/"/>
+  <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weisse-wueste-safari-3-tage-gara-hoehle/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-safari-3-days-gara-cave/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/safari-desierto-blanco-3-dias-cueva-gara/"/>
+  <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/safari-desierto-blanco-3-dias-cueva-gara/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/safari-desert-blanc-3-jours-grotte-gara/"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/safari-deserto-bianco-3-giorni-grotta-gara/"/>
+  <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.com/ja/hakusabaku-safari-3nichi-gara/"/>
+  <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.com/ko/hayan-sagmak-safari-3il-gara/"/>
+  <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.com/nl/witte-woestijn-safari-3-dagen-gara-grot/"/>
+  <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.com/pl/biala-pustynia-safari-3-dni-jaskinia-gara/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.com/pt/safari-deserto-branco-3-dias-gruta-gara/"/>
+  <xhtml:link rel="alternate" hreflang="pt-BR" href="https://explorewhitedesert.com/pt/safari-deserto-branco-3-dias-gruta-gara/"/>
+  <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.com/ru/safari-belaya-pustynya-3-dnya-peshchera-gara/"/>
+  <xhtml:link rel="alternate" hreflang="zh" href="https://explorewhitedesert.com/zh/baishamo-3tian-gara-dong/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/white-desert-safari-3-days-gara-cave/"/>
+ </url>
+<url>
   <loc>https://explorewhitedesert.com/pl/biala-pustynia-safari-3-dni/</loc>
   <lastmod>2026-12-16</lastmod>
   <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/safari-al-sahra-al-bayda-thalatha-ayyam/"/>
@@ -3438,44 +3485,5 @@
   <xhtml:link rel="alternate" hreflang="zh" href="https://explorewhitedesert.com/zh/yuding-yu-zhifu/"/>
   <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://explorewhitedesert.com/zh/yuding-yu-zhifu/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/booking-policy/"/>
- </url>
-<url>
-  <loc>https://explorewhitedesert.com/pl/boze-narodzenie-sylwester-biala-pustynia/</loc>
-  <lastmod>2026-12-16</lastmod>
-  <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.com/pl/boze-narodzenie-sylwester-biala-pustynia/"/>
-  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/christmas-new-year-white-desert/"/>
-  <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/vanoce-novy-rok-bila-poust/"/>
-  <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/jul-nytaar-hvide-orken/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/weihnachten-silvester-weisse-wueste/"/>
-  <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/navidad-ano-nuevo-desierto-blanco/"/>
-  <xhtml:link rel="alternate" hreflang="es-MX" href="https://explorewhitedesert.com/es/navidad-ano-nuevo-desierto-blanco/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/noel-nouvel-an-desert-blanc/"/>
-  <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/natale-capodanno-deserto-bianco/"/>
-  <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.com/ja/kurisumasu-shinnen-hakusabaku/"/>
-  <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.com/nl/kerst-oudjaar-witte-woestijn/"/>
-  <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.com/sv/jul-nyar-vita-oknen/"/>
-  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/christmas-new-year-white-desert/"/>
- </url>
-<url>
-  <loc>https://explorewhitedesert.com/pl/destination/</loc>
-  <lastmod>2026-12-16</lastmod>
-  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/destination/"/>
-  <xhtml:link rel="alternate" hreflang="de" href="https://explorewhitedesert.com/de/destination/"/>
-  <xhtml:link rel="alternate" hreflang="fr" href="https://explorewhitedesert.com/fr/destination/"/>
-  <xhtml:link rel="alternate" hreflang="es" href="https://explorewhitedesert.com/es/destination/"/>
-  <xhtml:link rel="alternate" hreflang="it" href="https://explorewhitedesert.com/it/destination/"/>
-  <xhtml:link rel="alternate" hreflang="pt" href="https://explorewhitedesert.com/pt/destination/"/>
-  <xhtml:link rel="alternate" hreflang="nl" href="https://explorewhitedesert.com/nl/destination/"/>
-  <xhtml:link rel="alternate" hreflang="ar" href="https://explorewhitedesert.com/ar/destination/"/>
-  <xhtml:link rel="alternate" hreflang="ru" href="https://explorewhitedesert.com/ru/destination/"/>
-  <xhtml:link rel="alternate" hreflang="pl" href="https://explorewhitedesert.com/pl/destination/"/>
-  <xhtml:link rel="alternate" hreflang="sv" href="https://explorewhitedesert.com/sv/destination/"/>
-  <xhtml:link rel="alternate" hreflang="da" href="https://explorewhitedesert.com/da/destination/"/>
-  <xhtml:link rel="alternate" hreflang="cs" href="https://explorewhitedesert.com/cs/destination/"/>
-  <xhtml:link rel="alternate" hreflang="tr" href="https://explorewhitedesert.com/tr/destination/"/>
-  <xhtml:link rel="alternate" hreflang="ja" href="https://explorewhitedesert.com/ja/destination/"/>
-  <xhtml:link rel="alternate" hreflang="ko" href="https://explorewhitedesert.com/ko/destination/"/>
-  <xhtml:link rel="alternate" hreflang="zh" href="https://explorewhitedesert.com/zh/destination/"/>
-  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/destination/"/>
  </url>
 </urlset>
