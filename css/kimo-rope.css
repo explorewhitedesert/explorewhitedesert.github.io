@@ -237,5 +237,9 @@ html body.home:has(#kimoPop) .ewd-pb.kimo-price-clear{
    occupies. inline-end so RTL, where the avatar moves to the left edge, gets the same clearance. */
 @media (max-width:1200px){
   .ig-carousel .ig-cap{padding-inline-end:84px!important}
-  .ig-carousel .ig-num{padding-inline-end:84px!important}
+  /* 20261216fp: the counter is a block, so its box filled the card even though the digits sit at
+     the start of it - QA reading boxes saw it "under" the avatar at 390 KO while the digits were
+     at x37-72 and the avatar at x326-378. max-content makes the box hug its own text, so a box
+     measurement agrees with what is on screen. No visual change: the digits do not move. */
+  .ig-carousel .ig-num{padding-inline-end:84px!important;width:max-content!important;max-width:100%!important}
 }
