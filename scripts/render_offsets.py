@@ -114,6 +114,23 @@ def render(en_path, keyfile, out_path, chrome_from=None, locale=None):
         if not k.get('span'):
             missing.append(k['key'] + ' (no span)'); continue
         a, b = k['span']
+        if k.get('kind') == 'mixed':
+            # a mixed block carries {tag}..{/tag} placeholders; expand them with the real inline
+            # tags from the English block, in order, and refuse the block if the translation's
+            # placeholders do not match the English ones - never print braces on a live page
+            real_tags = re.findall(r'<(?:/)?(?:a|b|strong|em|i|span|small)\b[^>]*>|<br\s*/?>', src[a:b], re.S)
+            en_tokens = re.findall(r'\{[^}]+\}', k['en'] or '')
+            tr_tokens = re.findall(r'\{[^}]+\}', t)
+            if en_tokens != tr_tokens or len(real_tags) != len(en_tokens):
+                missing.append(k['key'] + ' (placeholder mismatch, left in English)')
+                continue
+            out, i = [], 0
+            for tok in re.finditer(r'\{[^}]+\}', t):
+                out.append(t[i:tok.start()])
+                out.append(real_tags.pop(0))
+                i = tok.end()
+            out.append(t[i:])
+            t = ''.join(out)
         edits.append((a, b, t))
     for a, b, t in sorted(edits, reverse=True):
         src = src[:a] + t + src[b:]
