@@ -32,7 +32,11 @@ def render(en_path, keyfile, out_path, chrome_from=None, locale=None):
         _, pre, e_head, e_body, e_foot = chrome_regions(src)
         _, _, a_head, _, a_foot = chrome_regions(open(chrome_from, encoding="utf-8").read())
         a_src = open(chrome_from, encoding='utf-8').read()
-        src = pre + a_head + e_body + a_foot
+        # the locale footer carries its own markup but not the English page's behaviour scripts,
+        # so keep the English scripts or the hero carousel and the reveals never run
+        en_scripts = [t for t in re.findall(r'<script\b[^>]*>.*?</script>', src, re.S) if t not in a_foot]
+        body_with_scripts = e_body + ''.join(en_scripts)
+        src = pre + a_head + body_with_scripts + a_foot
         src = re.sub(r'<html[^>]*>', re.search(r'<html[^>]*>', a_src).group(0), src, count=1)
 
     # keys must be measured on the composed document, because chrome replacement moves every offset
@@ -53,6 +57,10 @@ def render(en_path, keyfile, out_path, chrome_from=None, locale=None):
     for a, b, t in sorted(edits, reverse=True):
         src = src[:a] + t + src[b:]
         used += 1
+    if locale:
+        import render_locale
+        page_slug = os.path.basename(os.path.dirname(os.path.abspath(en_path)))
+        src, _, _ = render_locale.rewrite_urls(src, page_slug, locale)
     open(out_path, 'w', encoding='utf-8').write(src)
     return {'used': used, 'same_as_english': same, 'missing': missing, 'keys': len(keys)}
 
