@@ -1311,7 +1311,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Not in the price",
-   "t": "Nessuna esperienza richiesta"
+   "t": "Not in the price"
   },
   {
    "key": "eyebrow.li[20]",
@@ -1375,7 +1375,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Other ways to do this trip.",
-   "t": "Other ways to do this trip."
+   "t": "Altri modi per fare questo viaggio."
   },
   {
    "key": "eyebrow.p[0]",
@@ -1991,7 +1991,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "No experience needed",
-   "t": "No experience needed"
+   "t": "Nessuna esperienza richiesta"
   },
   {
    "key": "eyebrow.p[2]",
