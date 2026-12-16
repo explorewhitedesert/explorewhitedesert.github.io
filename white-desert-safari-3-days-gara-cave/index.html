@@ -293,6 +293,14 @@ html body .ewd-pb .ewd-pb-b{flex:0 0 auto!important;display:inline-flex!importan
 html body .ewd-pb .ewd-pb-b svg{width:16px!important;height:16px!important;fill:#fff!important;flex:0 0 auto!important}
 @media (min-width:901px){html body .ewd-pb{display:flex!important;position:fixed!important;left:0!important;right:0!important;bottom:var(--pbB,0px)!important;margin:0 auto!important;max-width:1280px!important;border-radius:16px 16px 0 0!important}}
 html body>section{padding-top:44px!important;padding-bottom:44px!important}
+/* the page shape of the 2-day page: hero, programme, price, button, form, then the rest */
+html body header.subhero.photo-band{height:auto!important;padding:0!important;overflow:visible!important;background:transparent!important}
+html body .es{height:clamp(380px,54vh,470px)!important;margin:0!important}
+html body>div.price{display:none!important}
+html body>section.ewd-mos{display:none!important}
+html body>section.ewd-trips{display:none!important}
+html body section[id^="&utm_source"]{display:none!important}
+html body .ewd-pb-price{font-weight:800!important;color:#9a5b00!important}
 </style><script>(function(){
 var root=document.querySelector('[data-es]');if(!root)return;
 var slides=[].slice.call(root.querySelectorAll('.es-slide'));
