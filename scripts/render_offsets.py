@@ -23,6 +23,42 @@ def chrome_regions(s):
     f = s.rfind('<footer')
     return (b, m.start(), f), s[:b], s[b:m.start()], s[m.start():f], s[f:]
 
+def dedupe_ids(src):
+    """Keep the first of any duplicated id for the block types chrome and body both carry."""
+    for tag in ('style', 'script', 'form', 'div', 'section'):
+        seen = set()
+        out, i = [], 0
+        pat = re.compile(r'<%s\b[^>]*\bid="([^"]+)"[^>]*>' % tag, re.I)
+        while True:
+            m = pat.search(src, i)
+            if not m:
+                out.append(src[i:]); break
+            out.append(src[i:m.start()])
+            eid = m.group(1)
+            if eid in seen:
+                # skip this whole element
+                depth, j = 0, m.start()
+                open_re = re.compile(r'<%s\b' % tag, re.I)
+                close_re = re.compile(r'</%s>' % tag, re.I)
+                while True:
+                    o = open_re.search(src, j)
+                    c = close_re.search(src, j)
+                    if not c:
+                        j = len(src); break
+                    if o and o.start() < c.start():
+                        depth += 1; j = o.end()
+                    else:
+                        depth -= 1; j = c.end()
+                        if depth <= 0:
+                            break
+                i = j
+            else:
+                seen.add(eid)
+                out.append(src[m.start():m.end()])
+                i = m.end()
+        src = ''.join(out)
+    return src
+
 def render(en_path, keyfile, out_path, chrome_from=None, locale=None):
     src = open(en_path, encoding='utf-8').read()
     kf = json.load(open(keyfile, encoding='utf-8'))
@@ -132,6 +168,8 @@ def render(en_path, keyfile, out_path, chrome_from=None, locale=None):
                '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.3-1.3A10 10 0 1 0 12 2z"/></svg>'
                '<span>' + cta_lbl + '</span></a></div>')
         src = src.replace('</body>', bar + '\n</body>', 1)
+    if chrome_from:
+        src = dedupe_ids(src)
     if quoted_on_whatsapp:
         # also drop the attribute, so nothing else can put a figure back on the page
         src = re.sub(r'\sdata-pb-price="[^"]*"', '', src)
