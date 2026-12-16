@@ -2,7 +2,7 @@
  "page": "white-desert-explorer-3-days",
  "reference": "en",
  "source": "white-desert-explorer-3-days/index.html",
- "count": 405,
+ "count": 406,
  "keys": [
   {
    "key": "head.title[0]",
@@ -121,8 +121,8 @@
    "kind": "alt",
    "en": "Camp at dusk: tents, 4x4 and campfire under a deep blue sky",
    "span": [
-    34021,
-    34080
+    34023,
+    34082
    ]
   },
   {
@@ -132,8 +132,8 @@
    "kind": "alt",
    "en": "The Mushroom and Chicken Rock under a clear blue sky",
    "span": [
-    34214,
-    34266
+    34216,
+    34268
    ]
   },
   {
@@ -143,8 +143,8 @@
    "kind": "alt",
    "en": "Morning at the Bedouin camp in the White Desert",
    "span": [
-    34396,
-    34443
+    34398,
+    34445
    ]
   },
   {
@@ -154,8 +154,8 @@
    "kind": "alt",
    "en": "Kettle heating over a real campfire at night",
    "span": [
-    34557,
-    34601
+    34559,
+    34603
    ]
   },
   {
@@ -165,8 +165,8 @@
    "kind": "alt",
    "en": "Black Desert volcanic hills",
    "span": [
-    34711,
-    34738
+    34713,
+    34740
    ]
   },
   {
@@ -176,8 +176,8 @@
    "kind": "alt",
    "en": "Our 4x4 on the chalk plateau in the White Desert",
    "span": [
-    34868,
-    34916
+    34870,
+    34918
    ]
   },
   {
@@ -187,8 +187,8 @@
    "kind": "alt",
    "en": "Black volcanic hills of the Black Desert",
    "span": [
-    39246,
-    39286
+    39248,
+    39288
    ]
   },
   {
@@ -198,8 +198,8 @@
    "kind": "alt",
    "en": "Golden cliffs of Agabat Valley seen from the ridge",
    "span": [
-    39478,
-    39528
+    39480,
+    39530
    ]
   },
   {
@@ -209,8 +209,8 @@
    "kind": "alt",
    "en": "Camp at dusk: tents, 4x4 and campfire under a deep blue sky",
    "span": [
-    39720,
-    39779
+    39722,
+    39781
    ]
   },
   {
@@ -220,8 +220,8 @@
    "kind": "alt",
    "en": "The Mushroom and Chicken Rock under a clear blue sky",
    "span": [
-    39979,
-    40031
+    39981,
+    40033
    ]
   },
   {
@@ -231,8 +231,8 @@
    "kind": "alt",
    "en": "Morning at the Bedouin camp in the White Desert",
    "span": [
-    40228,
-    40275
+    40230,
+    40277
    ]
   },
   {
@@ -242,8 +242,8 @@
    "kind": "alt",
    "en": "Kettle heating over a real campfire at night",
    "span": [
-    40456,
-    40500
+    40458,
+    40502
    ]
   },
   {
@@ -253,8 +253,8 @@
    "kind": "alt",
    "en": "Black Desert volcanic hills",
    "span": [
-    44895,
-    44922
+    44897,
+    44924
    ]
   },
   {
@@ -264,8 +264,8 @@
    "kind": "alt",
    "en": "Our 4x4 on the chalk plateau in the White Desert",
    "span": [
-    45121,
-    45169
+    45123,
+    45171
    ]
   },
   {
@@ -275,8 +275,8 @@
    "kind": "alt",
    "en": "Two guests watching the sunset from a white chalk ledge",
    "span": [
-    45483,
-    45538
+    45485,
+    45540
    ]
   },
   {
@@ -286,8 +286,8 @@
    "kind": "alt",
    "en": "Golden mushroom chalk formation in the White Desert",
    "span": [
-    46639,
-    46690
+    46641,
+    46692
    ]
   },
   {
@@ -297,8 +297,8 @@
    "kind": "alt",
    "en": "Two guests standing inside a natural chalk arch",
    "span": [
-    46978,
-    47025
+    46980,
+    47027
    ]
   },
   {
@@ -308,8 +308,8 @@
    "kind": "alt",
    "en": "Campfire burning beside the tents at night camp",
    "span": [
-    47349,
-    47396
+    47351,
+    47398
    ]
   },
   {
@@ -319,8 +319,8 @@
    "kind": "alt",
    "en": "Sunrise at the desert camp",
    "span": [
-    48421,
-    48447
+    48423,
+    48449
    ]
   },
   {
@@ -330,8 +330,8 @@
    "kind": "alt",
    "en": "Mushroom and Chicken Rock",
    "span": [
-    48750,
-    48775
+    48752,
+    48777
    ]
   },
   {
@@ -341,8 +341,8 @@
    "kind": "alt",
    "en": "Sunset silhouette in the White Desert",
    "span": [
-    49083,
-    49120
+    49085,
+    49122
    ]
   },
   {
@@ -352,8 +352,8 @@
    "kind": "alt",
    "en": "Explore White Desert",
    "span": [
-    96164,
-    96184
+    96166,
+    96186
    ]
   },
   {
@@ -363,8 +363,8 @@
    "kind": "alt",
    "en": "Tourist.com partner since 2026",
    "span": [
-    99143,
-    99173
+    99145,
+    99175
    ]
   },
   {
@@ -374,8 +374,8 @@
    "kind": "aria-label",
    "en": "Book this trip",
    "span": [
-    50491,
-    50505
+    50493,
+    50507
    ]
   },
   {
@@ -385,8 +385,8 @@
    "kind": "aria-label",
    "en": "Instagram",
    "span": [
-    79201,
-    79210
+    79203,
+    79212
    ]
   },
   {
@@ -396,8 +396,8 @@
    "kind": "aria-label",
    "en": "Facebook",
    "span": [
-    81468,
-    81476
+    81470,
+    81478
    ]
   },
   {
@@ -407,8 +407,8 @@
    "kind": "aria-label",
    "en": "Google Business Profile",
    "span": [
-    82194,
-    82217
+    82196,
+    82219
    ]
   },
   {
@@ -418,8 +418,8 @@
    "kind": "aria-label",
    "en": "Pinterest",
    "span": [
-    82844,
-    82853
+    82846,
+    82855
    ]
   },
   {
@@ -429,8 +429,8 @@
    "kind": "aria-label",
    "en": "TripAdvisor",
    "span": [
-    83993,
-    84004
+    83995,
+    84006
    ]
   },
   {
@@ -440,8 +440,8 @@
    "kind": "aria-label",
    "en": "YouTube",
    "span": [
-    84916,
-    84923
+    84918,
+    84925
    ]
   },
   {
@@ -451,8 +451,8 @@
    "kind": "aria-label",
    "en": "Cookies",
    "span": [
-    92866,
-    92873
+    92868,
+    92875
    ]
   },
   {
@@ -462,8 +462,8 @@
    "kind": "aria-label",
    "en": "Menu",
    "span": [
-    100618,
-    100622
+    100620,
+    100624
    ]
   },
   {
@@ -775,14 +775,25 @@
    ]
   },
   {
+   "key": "pgrid.b[0]",
+   "tag": "b",
+   "section": "pgrid",
+   "kind": "text",
+   "en": "(10)",
+   "span": [
+    33903,
+    33907
+   ]
+  },
+  {
    "key": "crumb.a[0]",
    "tag": "a",
    "section": "crumb",
    "kind": "text",
    "en": "Home",
    "span": [
-    35003,
-    35007
+    35005,
+    35009
    ]
   },
   {
@@ -792,8 +803,8 @@
    "kind": "text",
    "en": "Programs",
    "span": [
-    35039,
-    35047
+    35041,
+    35049
    ]
   },
   {
@@ -803,8 +814,8 @@
    "kind": "text",
    "en": "Three days in the White Desert, two nights camping in it.",
    "span": [
-    35094,
-    35151
+    35096,
+    35153
    ]
   },
   {
@@ -814,8 +825,8 @@
    "kind": "text",
    "en": "Two nights in the desert with a whole day in the middle among the chalk formations. You wake up in the White Desert on day 2 and stay there: no long drive, no packing up early.",
    "span": [
-    35277,
-    35453
+    35279,
+    35455
    ]
   },
   {
@@ -825,8 +836,8 @@
    "kind": "text",
    "en": "★★★★★",
    "span": [
-    35521,
-    35556
+    35523,
+    35558
    ]
   },
   {
@@ -836,8 +847,8 @@
    "kind": "text",
    "en": "5.0 · 15 reviews on TripAdvisor",
    "span": [
-    35734,
-    35765
+    35736,
+    35767
    ]
   },
   {
@@ -847,8 +858,8 @@
    "kind": "text",
    "en": "Ask us on WhatsApp →",
    "span": [
-    36408,
-    36433
+    36410,
+    36435
    ]
   },
   {
@@ -858,8 +869,8 @@
    "kind": "text",
    "en": "All four trip prices, what each one includes and what changes it →",
    "span": [
-    36570,
-    36641
+    36572,
+    36643
    ]
   },
   {
@@ -869,8 +880,8 @@
    "kind": "text",
    "en": "LINE",
    "span": [
-    37672,
-    37676
+    37674,
+    37678
    ]
   },
   {
@@ -880,8 +891,8 @@
    "kind": "text",
    "en": "KakaoTalk",
    "span": [
-    37795,
-    37804
+    37797,
+    37806
    ]
   },
   {
@@ -891,8 +902,8 @@
    "kind": "text",
    "en": "You pay after the trip.",
    "span": [
-    37884,
-    37907
+    37886,
+    37909
    ]
   },
   {
@@ -902,8 +913,8 @@
    "kind": "text",
    "en": "booking and cancellation policy",
    "span": [
-    38183,
-    38214
+    38185,
+    38216
    ]
   },
   {
@@ -913,8 +924,8 @@
    "kind": "text",
    "en": "5.0 on TripAdvisor (15 reviews)",
    "span": [
-    38822,
-    38853
+    38824,
+    38855
    ]
   },
   {
@@ -924,8 +935,8 @@
    "kind": "text",
    "en": "Black Desert",
    "span": [
-    39335,
-    39347
+    39337,
+    39349
    ]
   },
   {
@@ -935,8 +946,8 @@
    "kind": "text",
    "en": "Agabat Valley",
    "span": [
-    39577,
-    39590
+    39579,
+    39592
    ]
   },
   {
@@ -946,8 +957,8 @@
    "kind": "text",
    "en": "Camp at dusk",
    "span": [
-    39828,
-    39840
+    39830,
+    39842
    ]
   },
   {
@@ -957,8 +968,8 @@
    "kind": "text",
    "en": "Mushroom Rock",
    "span": [
-    40080,
-    40093
+    40082,
+    40095
    ]
   },
   {
@@ -968,8 +979,8 @@
    "kind": "text",
    "en": "Morning at camp",
    "span": [
-    40324,
-    40339
+    40326,
+    40341
    ]
   },
   {
@@ -979,8 +990,8 @@
    "kind": "text",
    "en": "Campfire at night",
    "span": [
-    40549,
-    40566
+    40551,
+    40568
    ]
   },
   {
@@ -990,8 +1001,8 @@
    "kind": "text",
    "en": "Overview",
    "span": [
-    40773,
-    40781
+    40775,
+    40783
    ]
   },
   {
@@ -1001,8 +1012,8 @@
    "kind": "text",
    "en": "The trip at a glance.",
    "span": [
-    40806,
-    40827
+    40808,
+    40829
    ]
   },
   {
@@ -1012,8 +1023,8 @@
    "kind": "text",
    "en": "Duration",
    "span": [
-    41025,
-    41033
+    41027,
+    41035
    ]
   },
   {
@@ -1023,8 +1034,8 @@
    "kind": "text",
    "en": "3 days / 2 nights",
    "span": [
-    41073,
-    41090
+    41075,
+    41092
    ]
   },
   {
@@ -1034,8 +1045,8 @@
    "kind": "text",
    "en": "Start & end",
    "span": [
-    41156,
-    41171
+    41158,
+    41173
    ]
   },
   {
@@ -1045,8 +1056,8 @@
    "kind": "text",
    "en": "anywhere in Cairo you choose",
    "span": [
-    41211,
-    41239
+    41213,
+    41241
    ]
   },
   {
@@ -1056,8 +1067,8 @@
    "kind": "text",
    "en": "Distance",
    "span": [
-    41305,
-    41313
+    41307,
+    41315
    ]
   },
   {
@@ -1067,8 +1078,8 @@
    "kind": "text",
    "en": "About 500 km to the White Desert, 370 km of it to Bahariya Oasis",
    "span": [
-    41353,
-    41417
+    41355,
+    41419
    ]
   },
   {
@@ -1078,8 +1089,8 @@
    "kind": "text",
    "en": "Group size",
    "span": [
-    41483,
-    41493
+    41485,
+    41495
    ]
   },
   {
@@ -1089,8 +1100,8 @@
    "kind": "text",
    "en": "Private, 1 to 10",
    "span": [
-    41533,
-    41549
+    41535,
+    41551
    ]
   },
   {
@@ -1100,8 +1111,8 @@
    "kind": "text",
    "en": "Season",
    "span": [
-    41615,
-    41621
+    41617,
+    41623
    ]
   },
   {
@@ -1111,8 +1122,8 @@
    "kind": "text",
    "en": "October to May (summer on request)",
    "span": [
-    41661,
-    41695
+    41663,
+    41697
    ]
   },
   {
@@ -1122,8 +1133,8 @@
    "kind": "text",
    "en": "Languages",
    "span": [
-    41761,
-    41770
+    41763,
+    41772
    ]
   },
   {
@@ -1133,8 +1144,8 @@
    "kind": "text",
    "en": "Arabic & English",
    "span": [
-    41810,
-    41830
+    41812,
+    41832
    ]
   },
   {
@@ -1144,8 +1155,8 @@
    "kind": "text",
    "en": "Booking",
    "span": [
-    41896,
-    41903
+    41898,
+    41905
    ]
   },
   {
@@ -1155,8 +1166,8 @@
    "kind": "text",
    "en": "WhatsApp +20 127 822 0004",
    "span": [
-    41943,
-    41968
+    41945,
+    41970
    ]
   },
   {
@@ -1166,8 +1177,8 @@
    "kind": "text",
    "en": "Questions? Ask us anything on WhatsApp",
    "span": [
-    42208,
-    42246
+    42210,
+    42248
    ]
   },
   {
@@ -1177,8 +1188,8 @@
    "kind": "text",
    "en": "Ask us on WhatsApp →",
    "span": [
-    42688,
-    42713
+    42690,
+    42715
    ]
   },
   {
@@ -1188,8 +1199,8 @@
    "kind": "text",
    "en": "+20 127 822 0004",
    "span": [
-    42950,
-    42966
+    42952,
+    42968
    ]
   },
   {
@@ -1199,8 +1210,8 @@
    "kind": "text",
    "en": "Highlights",
    "span": [
-    43041,
-    43051
+    43043,
+    43053
    ]
   },
   {
@@ -1210,8 +1221,8 @@
    "kind": "text",
    "en": "The moments you will talk about.",
    "span": [
-    43061,
-    43093
+    43063,
+    43095
    ]
   },
   {
@@ -1221,8 +1232,8 @@
    "kind": "text",
    "en": "Two nights camping in the White Desert instead of one",
    "span": [
-    43119,
-    43172
+    43121,
+    43174
    ]
   },
   {
@@ -1232,8 +1243,8 @@
    "kind": "text",
    "en": "The Black Desert's volcanic hills",
    "span": [
-    43181,
-    43214
+    43183,
+    43216
    ]
   },
   {
@@ -1243,8 +1254,8 @@
    "kind": "text",
    "en": "Crystal Mountain, a ridge of natural quartz in the sand",
    "span": [
-    43223,
-    43278
+    43225,
+    43280
    ]
   },
   {
@@ -1254,8 +1265,8 @@
    "kind": "text",
    "en": "The golden cliffs of Agabat Valley",
    "span": [
-    43287,
-    43321
+    43289,
+    43323
    ]
   },
   {
@@ -1265,8 +1276,8 @@
    "kind": "text",
    "en": "A full day inside the White Desert on day 2, with photography stops and lunch in the desert",
    "span": [
-    43330,
-    43421
+    43332,
+    43423
    ]
   },
   {
@@ -1276,8 +1287,8 @@
    "kind": "text",
    "en": "Sunset, Bedouin dinner and the campfire on both nights",
    "span": [
-    43430,
-    43484
+    43432,
+    43486
    ]
   },
   {
@@ -1287,8 +1298,8 @@
    "kind": "text",
    "en": "A sky full of stars over your tent, no town lights",
    "span": [
-    43493,
-    43543
+    43495,
+    43545
    ]
   },
   {
@@ -1298,8 +1309,8 @@
    "kind": "text",
    "en": "Sunrise between the white rocks on day 3",
    "span": [
-    43552,
-    43592
+    43554,
+    43594
    ]
   },
   {
@@ -1309,8 +1320,8 @@
    "kind": "text",
    "en": "Day 1: Cairo → Bahariya Oasis → the White Desert",
    "span": [
-    43743,
-    43801
+    43745,
+    43803
    ]
   },
   {
@@ -1320,8 +1331,8 @@
    "kind": "text",
    "en": "Morning",
    "span": [
-    43911,
-    43918
+    43913,
+    43920
    ]
   },
   {
@@ -1331,8 +1342,8 @@
    "kind": "text",
    "en": "Early departure from Cairo and the drive south to Bahariya Oasis. At the oasis we transfer to the 4x4 desert vehicles and head into the desert.",
    "span": [
-    43927,
-    44070
+    43929,
+    44072
    ]
   },
   {
@@ -1342,8 +1353,8 @@
    "kind": "text",
    "en": "Midday",
    "span": [
-    44126,
-    44132
+    44128,
+    44134
    ]
   },
   {
@@ -1353,8 +1364,8 @@
    "kind": "text",
    "en": "The Black Desert and its volcanic hills, then Crystal Mountain and its natural crystal formations.",
    "span": [
-    44141,
-    44239
+    44143,
+    44241
    ]
   },
   {
@@ -1364,8 +1375,8 @@
    "kind": "text",
    "en": "Afternoon",
    "span": [
-    44295,
-    44304
+    44297,
+    44306
    ]
   },
   {
@@ -1375,8 +1386,8 @@
    "kind": "text",
    "en": "Agabat Valley, then on into the White Desert National Park and its white chalk formations.",
    "span": [
-    44313,
-    44403
+    44315,
+    44405
    ]
   },
   {
@@ -1386,8 +1397,8 @@
    "kind": "text",
    "en": "Evening",
    "span": [
-    44459,
-    44466
+    44461,
+    44468
    ]
   },
   {
@@ -1397,8 +1408,8 @@
    "kind": "text",
    "en": "Sunset in the White Desert, a traditional Bedouin dinner, and the first night camping under the stars.",
    "span": [
-    44475,
-    44577
+    44477,
+    44579
    ]
   },
   {
@@ -1408,8 +1419,8 @@
    "kind": "text",
    "en": "Day 2: A full day in the White Desert",
    "span": [
-    45748,
-    45785
+    45750,
+    45787
    ]
   },
   {
@@ -1419,8 +1430,8 @@
    "kind": "text",
    "en": "Morning",
    "span": [
-    45895,
-    45902
+    45897,
+    45904
    ]
   },
   {
@@ -1430,8 +1441,8 @@
    "kind": "text",
    "en": "Breakfast at the campsite, then more of the White Desert's landscapes and natural rock formations.",
    "span": [
-    45911,
-    46009
+    45913,
+    46011
    ]
   },
   {
@@ -1441,8 +1452,8 @@
    "kind": "text",
    "en": "Midday",
    "span": [
-    46065,
-    46071
+    46067,
+    46073
    ]
   },
   {
@@ -1452,8 +1463,8 @@
    "kind": "text",
    "en": "Photography stops and time to walk among the formations, with lunch in the desert.",
    "span": [
-    46080,
-    46162
+    46082,
+    46164
    ]
   },
   {
@@ -1463,8 +1474,8 @@
    "kind": "text",
    "en": "Evening",
    "span": [
-    46218,
-    46225
+    46220,
+    46227
    ]
   },
   {
@@ -1474,8 +1485,8 @@
    "kind": "text",
    "en": "A second sunset, a traditional Bedouin dinner and a second night camping under the stars.",
    "span": [
-    46234,
-    46323
+    46236,
+    46325
    ]
   },
   {
@@ -1485,8 +1496,8 @@
    "kind": "text",
    "en": "Day 3: White Desert → Bahariya Oasis → Cairo",
    "span": [
-    47606,
-    47660
+    47608,
+    47662
    ]
   },
   {
@@ -1496,8 +1507,8 @@
    "kind": "text",
    "en": "Early morning",
    "span": [
-    47770,
-    47783
+    47772,
+    47785
    ]
   },
   {
@@ -1507,8 +1518,8 @@
    "kind": "text",
    "en": "Sunrise between the white rocks, then breakfast at camp.",
    "span": [
-    47792,
-    47848
+    47794,
+    47850
    ]
   },
   {
@@ -1518,8 +1529,8 @@
    "kind": "text",
    "en": "Morning",
    "span": [
-    47904,
-    47911
+    47906,
+    47913
    ]
   },
   {
@@ -1529,8 +1540,8 @@
    "kind": "text",
    "en": "The last desert views, then the return to Bahariya Oasis.",
    "span": [
-    47920,
-    47977
+    47922,
+    47979
    ]
   },
   {
@@ -1540,8 +1551,8 @@
    "kind": "text",
    "en": "Afternoon",
    "span": [
-    48033,
-    48042
+    48035,
+    48044
    ]
   },
   {
@@ -1551,8 +1562,8 @@
    "kind": "text",
    "en": "Transfer back to Cairo and drop-off at the same place in Cairo.",
    "span": [
-    48051,
-    48114
+    48053,
+    48116
    ]
   },
   {
@@ -1562,8 +1573,8 @@
    "kind": "text",
    "en": "Ask us on WhatsApp →",
    "span": [
-    49843,
-    49868
+    49845,
+    49870
    ]
   },
   {
@@ -1573,8 +1584,8 @@
    "kind": "text",
    "en": "The white marker is the White Desert, about 500 km southwest of Cairo - we drive you there and back.",
    "span": [
-    50339,
-    50439
+    50341,
+    50441
    ]
   },
   {
@@ -1584,8 +1595,8 @@
    "kind": "text",
    "en": "3-Day / 2-Night White Desert Explorer",
    "span": [
-    50511,
-    50548
+    50513,
+    50550
    ]
   },
   {
@@ -1595,8 +1606,8 @@
    "kind": "text",
    "en": "from anywhere in Cairo - your hotel, the airport, or any address you choose and back",
    "span": [
-    50570,
-    50654
+    50572,
+    50656
    ]
   },
   {
@@ -1606,8 +1617,8 @@
    "kind": "text",
    "en": "Two nights camping in the White Desert",
    "span": [
-    50668,
-    50706
+    50670,
+    50708
    ]
   },
   {
@@ -1617,8 +1628,8 @@
    "kind": "text",
    "en": "A full day among the formations on day 2",
    "span": [
-    50715,
-    50755
+    50717,
+    50757
    ]
   },
   {
@@ -1628,8 +1639,8 @@
    "kind": "text",
    "en": "Private trip, 1 to 10 people",
    "span": [
-    50764,
-    50792
+    50766,
+    50794
    ]
   },
   {
@@ -1639,8 +1650,8 @@
    "kind": "text",
    "en": "Paid after the trip.",
    "span": [
-    50824,
-    50844
+    50826,
+    50846
    ]
   },
   {
@@ -1650,8 +1661,8 @@
    "kind": "text",
    "en": "whitedesert813@gmail.com",
    "span": [
-    52034,
-    52058
+    52036,
+    52060
    ]
   },
   {
@@ -1661,8 +1672,8 @@
    "kind": "text",
    "en": "Bedouin-run",
    "span": [
-    52085,
-    52096
+    52087,
+    52098
    ]
   },
   {
@@ -1672,8 +1683,8 @@
    "kind": "text",
    "en": "What’s included",
    "span": [
-    52208,
-    52229
+    52210,
+    52231
    ]
   },
   {
@@ -1683,8 +1694,8 @@
    "kind": "text",
    "en": "Everything on this trip, in the price.",
    "span": [
-    52254,
-    52292
+    52256,
+    52294
    ]
   },
   {
@@ -1694,8 +1705,8 @@
    "kind": "text",
    "en": "Round-trip transportation from Cairo to Bahariya Oasis",
    "span": [
-    52329,
-    52383
+    52331,
+    52385
    ]
   },
   {
@@ -1705,8 +1716,8 @@
    "kind": "text",
    "en": "4x4 jeep safari throughout the desert",
    "span": [
-    52392,
-    52429
+    52394,
+    52431
    ]
   },
   {
@@ -1716,8 +1727,8 @@
    "kind": "text",
    "en": "Professional English-speaking desert guide",
    "span": [
-    52438,
-    52480
+    52440,
+    52482
    ]
   },
   {
@@ -1727,8 +1738,8 @@
    "kind": "text",
    "en": "Two nights camping in the White Desert",
    "span": [
-    52489,
-    52527
+    52491,
+    52529
    ]
   },
   {
@@ -1738,8 +1749,8 @@
    "kind": "text",
    "en": "Camping equipment: tents, plus a mattress, a sleeping bag and a blanket for each guest",
    "span": [
-    52536,
-    52622
+    52538,
+    52624
    ]
   },
   {
@@ -1749,8 +1760,8 @@
    "kind": "text",
    "en": "Meals during the tour: 2 breakfasts, 3 lunches and 2 dinners",
    "span": [
-    52631,
-    52691
+    52633,
+    52693
    ]
   },
   {
@@ -1760,8 +1771,8 @@
    "kind": "text",
    "en": "Bottled drinking water during the safari",
    "span": [
-    52700,
-    52740
+    52702,
+    52742
    ]
   },
   {
@@ -1771,8 +1782,8 @@
    "kind": "text",
    "en": "Bedouin tea and traditional hospitality",
    "span": [
-    52749,
-    52788
+    52751,
+    52790
    ]
   },
   {
@@ -1782,8 +1793,8 @@
    "kind": "text",
    "en": "Applicable national park and camping permits",
    "span": [
-    52797,
-    52841
+    52799,
+    52843
    ]
   },
   {
@@ -1793,8 +1804,8 @@
    "kind": "text",
    "en": "Not in the price",
    "span": [
-    52914,
-    52930
+    52916,
+    52932
    ]
   },
   {
@@ -1804,8 +1815,8 @@
    "kind": "text",
    "en": "Your hotel in Cairo before or after the trip",
    "span": [
-    52967,
-    53011
+    52969,
+    53013
    ]
   },
   {
@@ -1815,8 +1826,8 @@
    "kind": "text",
    "en": "Personal extras and souvenirs",
    "span": [
-    53020,
-    53049
+    53022,
+    53051
    ]
   },
   {
@@ -1826,8 +1837,8 @@
    "kind": "text",
    "en": "Tips for the team",
    "span": [
-    53058,
-    53075
+    53060,
+    53077
    ]
   },
   {
@@ -1837,8 +1848,8 @@
    "kind": "text",
    "en": "Travel insurance",
    "span": [
-    53084,
-    53100
+    53086,
+    53102
    ]
   },
   {
@@ -1848,8 +1859,8 @@
    "kind": "text",
    "en": "booking and cancellation policy",
    "span": [
-    53451,
-    53482
+    53453,
+    53484
    ]
   },
   {
@@ -1859,8 +1870,8 @@
    "kind": "text",
    "en": "Ask us on WhatsApp →",
    "span": [
-    54095,
-    54120
+    54097,
+    54122
    ]
   },
   {
@@ -1870,8 +1881,8 @@
    "kind": "text",
    "en": "Booking request",
    "span": [
-    54244,
-    54259
+    54246,
+    54261
    ]
   },
   {
@@ -1881,8 +1892,8 @@
    "kind": "text",
    "en": "Ask for your date.",
    "span": [
-    54270,
-    54288
+    54272,
+    54290
    ]
   },
   {
@@ -1892,8 +1903,8 @@
    "kind": "text",
    "en": "Tell us your date, group size and where to collect you in Cairo. This opens WhatsApp with your details already filled in, and we reply with the exact price and availability.",
    "span": [
-    54310,
-    54483
+    54312,
+    54485
    ]
   },
   {
@@ -1903,8 +1914,8 @@
    "kind": "text",
    "en": "Choose your date",
    "span": [
-    54872,
-    54888
+    54874,
+    54890
    ]
   },
   {
@@ -1914,8 +1925,8 @@
    "kind": "text",
    "en": "Get my date on WhatsApp",
    "span": [
-    55759,
-    55782
+    55761,
+    55784
    ]
   },
   {
@@ -1925,8 +1936,8 @@
    "kind": "text",
    "en": "Video",
    "span": [
-    57325,
-    57330
+    57327,
+    57332
    ]
   },
   {
@@ -1936,8 +1947,8 @@
    "kind": "text",
    "en": "See the trip before you book.",
    "span": [
-    57338,
-    57367
+    57340,
+    57369
    ]
   },
   {
@@ -1947,8 +1958,8 @@
    "kind": "text",
    "en": "Ten seconds from a real 3-day Explorer trip, filmed from the 4x4.",
    "span": [
-    57388,
-    57453
+    57390,
+    57455
    ]
   },
   {
@@ -1958,8 +1969,8 @@
    "kind": "text",
    "en": "Download it here",
    "span": [
-    57907,
-    57923
+    57909,
+    57925
    ]
   },
   {
@@ -1969,8 +1980,8 @@
    "kind": "text",
    "en": "Ten seconds, filmed on one of our trips from the 4x4. Tap to play; the sound is the engine.",
    "span": [
-    58000,
-    58091
+    58002,
+    58093
    ]
   },
   {
@@ -1980,8 +1991,8 @@
    "kind": "text",
    "en": "Reading the program",
    "span": [
-    58183,
-    58202
+    58185,
+    58204
    ]
   },
   {
@@ -1991,8 +2002,8 @@
    "kind": "text",
    "en": "What the middle day changes",
    "span": [
-    58213,
-    58240
+    58215,
+    58242
    ]
   },
   {
@@ -2002,8 +2013,8 @@
    "kind": "text",
    "en": "The 3-day trip is not the 2-day trip with an extra night bolted on. The extra day is spent inside the desert, and it changes the shape of the whole thing.",
    "span": [
-    58262,
-    58416
+    58264,
+    58418
    ]
   },
   {
@@ -2013,8 +2024,8 @@
    "kind": "text",
    "en": "On the 2-day program, day 2 is a sunrise, a walk among the formations and then the road home. You see the White Desert twice, at the end of one day and the start of the next, with a drive in between. On this program there is a whole day in the middle that has no drive in it at all.",
    "span": [
-    58424,
-    58706
+    58426,
+    58708
    ]
   },
   {
@@ -2024,8 +2035,8 @@
    "kind": "text",
    "en": "That day is the difference. Breakfast at the camp, then more of the formations, photography stops wherever the light is doing something worth stopping for, lunch out in the desert rather than back at the car, and the afternoon still ahead of you. By the time the second sunset comes you have seen the same landscape in morning light, in midday light and in evening light, which is three different places as far as the eye is concerned.",
    "span": [
-    58714,
-    59149
+    58716,
+    59151
    ]
   },
   {
@@ -2035,8 +2046,8 @@
    "kind": "text",
    "en": "It also means the second night is not a repeat of the first. The first night you arrive tired from the road and the camp is new. The second night you know where everything is, you have already found the spot you want to sit in, and the fire is a familiar thing rather than a novelty. Most people say the second night is the better one.",
    "span": [
-    59157,
-    59492
+    59159,
+    59494
    ]
   },
   {
@@ -2046,8 +2057,8 @@
    "kind": "text",
    "en": "How the two nights differ",
    "span": [
-    59501,
-    59526
+    59503,
+    59528
    ]
   },
   {
@@ -2057,8 +2068,8 @@
    "kind": "text",
    "en": "Night one",
    "span": [
-    59538,
-    59547
+    59540,
+    59549
    ]
   },
   {
@@ -2068,8 +2079,8 @@
    "kind": "text",
    "en": "Night two",
    "span": [
-    59913,
-    59922
+    59915,
+    59924
    ]
   },
   {
@@ -2079,8 +2090,8 @@
    "kind": "text",
    "en": "Both nights are at the same camp in the White Desert, in tents with a mattress, a sleeping bag and a blanket for each guest, with dinner cooked on the fire and the same team looking after you. What changes is how much of the day belongs to you.",
    "span": [
-    60161,
-    60405
+    60163,
+    60407
    ]
   },
   {
@@ -2090,8 +2101,8 @@
    "kind": "text",
    "en": "Who the three days suit",
    "span": [
-    60414,
-    60437
+    60416,
+    60439
    ]
   },
   {
@@ -2101,8 +2112,8 @@
    "kind": "text",
    "en": "It suits photographers, because the middle day is the one that gives you the light you came for at both ends of it. It suits families, because a day with no long drive is a day nobody has to sit still in a car. It suits anyone who has come a long way to be here and would rather not spend the second morning packing up.",
    "span": [
-    60446,
-    60765
+    60448,
+    60767
    ]
   },
   {
@@ -2112,8 +2123,8 @@
    "kind": "text",
    "en": "It does not suit a tight itinerary. Three days and two nights is three days of your trip, and if you are in Egypt for a week with Cairo, Luxor and Aswan already in it, the 2-day version is the honest choice. The 3-day trip is for people who have the time and want the desert to be the part they remember, not the part they squeezed in.",
    "span": [
-    60773,
-    61108
+    60775,
+    61110
    ]
   },
   {
@@ -2123,8 +2134,8 @@
    "kind": "text",
    "en": "What to bring for three days",
    "span": [
-    61117,
-    61145
+    61119,
+    61147
    ]
   },
   {
@@ -2134,8 +2145,8 @@
    "kind": "text",
    "en": "Two nights at camp, one bag. There are no shops inside the reserve and nothing to buy at the camp, so what you bring is what you have. Water, tea and all meals come with the trip; the rest is yours.",
    "span": [
-    61154,
-    61352
+    61156,
+    61354
    ]
   },
   {
@@ -2145,8 +2156,8 @@
    "kind": "text",
    "en": "A warm layer is the item people leave behind and regret, and on this trip it earns its place twice. Shoes that cope with sand matter more than shoes that look right in a photograph. A torch for the walk back to the tents, a power bank because there is nothing to plug into, and whatever you sleep in. Leave the suitcase in Cairo: the 4x4 carries what you bring, and a small bag is the right amount for two nights.",
    "span": [
-    61360,
-    61773
+    61362,
+    61775
    ]
   },
   {
@@ -2156,8 +2167,8 @@
    "kind": "text",
    "en": "Dates, group size and paying",
    "span": [
-    61782,
-    61810
+    61784,
+    61812
    ]
   },
   {
@@ -2167,8 +2178,8 @@
    "kind": "text",
    "en": "The trip runs from October to May. Group size is one to ten people, and the trip runs privately on the dates you choose.",
    "span": [
-    61819,
-    61939
+    61821,
+    61941
    ]
   },
   {
@@ -2178,8 +2189,8 @@
    "kind": "text",
    "en": "The 3-day program is quoted on WhatsApp rather than printed here, because the date and the size of the group are what change it. Nothing is paid in advance, you pay after the trip, and if you cancel you owe nothing: the booking and cancellation policy sets that out in full.",
    "span": [
-    61947,
-    62221
+    61949,
+    62223
    ]
   },
   {
@@ -2189,8 +2200,8 @@
    "kind": "text",
    "en": "Send us the date you have in mind and we will tell you whether it is free. Pickup is at any address in Cairo you choose, around 07:00.",
    "span": [
-    62229,
-    62363
+    62231,
+    62365
    ]
   },
   {
@@ -2200,8 +2211,8 @@
    "kind": "text",
    "en": "Three days, hour by hour",
    "span": [
-    62438,
-    62462
+    62440,
+    62464
    ]
   },
   {
@@ -2211,8 +2222,8 @@
    "kind": "text",
    "en": "The itinerary tells you what happens. This is the same trip laid out as a timeline, so you can see where the driving sits and where the free time does.",
    "span": [
-    62471,
-    62622
+    62473,
+    62624
    ]
   },
   {
@@ -2222,8 +2233,8 @@
    "kind": "text",
    "en": "When",
    "span": [
-    62962,
-    62966
+    62964,
+    62968
    ]
   },
   {
@@ -2233,8 +2244,8 @@
    "kind": "text",
    "en": "What happens",
    "span": [
-    63123,
-    63135
+    63125,
+    63137
    ]
   },
   {
@@ -2244,8 +2255,8 @@
    "kind": "text",
    "en": "Where you are",
    "span": [
-    63292,
-    63305
+    63294,
+    63307
    ]
   },
   {
@@ -2255,8 +2266,8 @@
    "kind": "text",
    "en": "Day 1, around 07:00",
    "span": [
-    63441,
-    63460
+    63443,
+    63462
    ]
   },
   {
@@ -2266,8 +2277,8 @@
    "kind": "text",
    "en": "Collection at your address in Cairo",
    "span": [
-    63580,
-    63615
+    63582,
+    63617
    ]
   },
   {
@@ -2277,8 +2288,8 @@
    "kind": "text",
    "en": "Cairo",
    "span": [
-    63720,
-    63725
+    63722,
+    63727
    ]
   },
   {
@@ -2288,8 +2299,8 @@
    "kind": "text",
    "en": "Day 1, midday",
    "span": [
-    63846,
-    63859
+    63848,
+    63861
    ]
   },
   {
@@ -2299,8 +2310,8 @@
    "kind": "text",
    "en": "Bahariya Oasis, lunch, change to the 4x4",
    "span": [
-    63979,
-    64019
+    63981,
+    64021
    ]
   },
   {
@@ -2310,8 +2321,8 @@
    "kind": "text",
    "en": "Bahariya",
    "span": [
-    64124,
-    64132
+    64126,
+    64134
    ]
   },
   {
@@ -2321,8 +2332,8 @@
    "kind": "text",
    "en": "Day 1, afternoon",
    "span": [
-    64253,
-    64269
+    64255,
+    64271
    ]
   },
   {
@@ -2332,8 +2343,8 @@
    "kind": "text",
    "en": "Black Desert, Crystal Mountain, Agabat Valley",
    "span": [
-    64389,
-    64434
+    64391,
+    64436
    ]
   },
   {
@@ -2343,8 +2354,8 @@
    "kind": "text",
    "en": "The reserve",
    "span": [
-    64539,
-    64550
+    64541,
+    64552
    ]
   },
   {
@@ -2354,8 +2365,8 @@
    "kind": "text",
    "en": "Day 1, sunset",
    "span": [
-    64671,
-    64684
+    64673,
+    64686
    ]
   },
   {
@@ -2365,8 +2376,8 @@
    "kind": "text",
    "en": "Camp set up, dinner on the fire, first night",
    "span": [
-    64804,
-    64848
+    64806,
+    64850
    ]
   },
   {
@@ -2376,8 +2387,8 @@
    "kind": "text",
    "en": "The camp",
    "span": [
-    64953,
-    64961
+    64955,
+    64963
    ]
   },
   {
@@ -2387,8 +2398,8 @@
    "kind": "text",
    "en": "Day 2, morning",
    "span": [
-    65082,
-    65096
+    65084,
+    65098
    ]
   },
   {
@@ -2398,8 +2409,8 @@
    "kind": "text",
    "en": "Breakfast, then the formations in morning light",
    "span": [
-    65216,
-    65263
+    65218,
+    65265
    ]
   },
   {
@@ -2409,8 +2420,8 @@
    "kind": "text",
    "en": "The reserve",
    "span": [
-    65368,
-    65379
+    65370,
+    65381
    ]
   },
   {
@@ -2420,8 +2431,8 @@
    "kind": "text",
    "en": "Day 2, midday",
    "span": [
-    65500,
-    65513
+    65502,
+    65515
    ]
   },
   {
@@ -2431,8 +2442,8 @@
    "kind": "text",
    "en": "Lunch out in the desert, photography stops",
    "span": [
-    65633,
-    65675
+    65635,
+    65677
    ]
   },
   {
@@ -2442,8 +2453,8 @@
    "kind": "text",
    "en": "The reserve",
    "span": [
-    65780,
-    65791
+    65782,
+    65793
    ]
   },
   {
@@ -2453,8 +2464,8 @@
    "kind": "text",
    "en": "Day 2, afternoon",
    "span": [
-    65912,
-    65928
+    65914,
+    65930
    ]
   },
   {
@@ -2464,8 +2475,8 @@
    "kind": "text",
    "en": "More of the park at your own pace, no driving",
    "span": [
-    66048,
-    66093
+    66050,
+    66095
    ]
   },
   {
@@ -2475,8 +2486,8 @@
    "kind": "text",
    "en": "The reserve",
    "span": [
-    66198,
-    66209
+    66200,
+    66211
    ]
   },
   {
@@ -2486,8 +2497,8 @@
    "kind": "text",
    "en": "Day 2, sunset",
    "span": [
-    66330,
-    66343
+    66332,
+    66345
    ]
   },
   {
@@ -2497,8 +2508,8 @@
    "kind": "text",
    "en": "Second sunset, dinner, the fire, the sky",
    "span": [
-    66463,
-    66503
+    66465,
+    66505
    ]
   },
   {
@@ -2508,8 +2519,8 @@
    "kind": "text",
    "en": "The camp",
    "span": [
-    66608,
-    66616
+    66610,
+    66618
    ]
   },
   {
@@ -2519,8 +2530,8 @@
    "kind": "text",
    "en": "Day 3, sunrise",
    "span": [
-    66737,
-    66751
+    66739,
+    66753
    ]
   },
   {
@@ -2530,8 +2541,8 @@
    "kind": "text",
    "en": "Sunrise between the white rocks, breakfast",
    "span": [
-    66871,
-    66913
+    66873,
+    66915
    ]
   },
   {
@@ -2541,8 +2552,8 @@
    "kind": "text",
    "en": "The camp",
    "span": [
-    67018,
-    67026
+    67020,
+    67028
    ]
   },
   {
@@ -2552,8 +2563,8 @@
    "kind": "text",
    "en": "Day 3, 17:00-18:00",
    "span": [
-    67147,
-    67165
+    67149,
+    67167
    ]
   },
   {
@@ -2563,8 +2574,8 @@
    "kind": "text",
    "en": "Back at the same address in Cairo",
    "span": [
-    67285,
-    67318
+    67287,
+    67320
    ]
   },
   {
@@ -2574,8 +2585,8 @@
    "kind": "text",
    "en": "Cairo",
    "span": [
-    67423,
-    67428
+    67425,
+    67430
    ]
   },
   {
@@ -2585,8 +2596,8 @@
    "kind": "text",
    "en": "The camp, and what the night is like",
    "span": [
-    67465,
-    67501
+    67467,
+    67503
    ]
   },
   {
@@ -2596,8 +2607,8 @@
    "kind": "text",
    "en": "The camp is set up by the team before you arrive, inside the reserve among the formations. Tents with a mattress, a sleeping bag and a blanket for each guest, a fire, dinner cooked on it, water and tea through the evening. There is a private toilet tent a short walk from the tents.",
    "span": [
-    67510,
-    67792
+    67512,
+    67794
    ]
   },
   {
@@ -2607,8 +2618,8 @@
    "kind": "text",
    "en": "What there is not: electricity, a shower, or a town anywhere near. That is the trade, and most people stop noticing it about an hour after sunset. The sky is the reason the night works. With no town lights, the stars come out in a way that people who live in cities have usually never seen, and the temperature drops enough that the fire is welcome rather than decorative.",
    "span": [
-    67800,
-    68172
+    67802,
+    68174
    ]
   },
   {
@@ -2618,8 +2629,8 @@
    "kind": "text",
    "en": "Mornings at camp are quick and cold. Sunrise between the white rocks is a short walk from the tents, breakfast is at the camp, and then the day starts.",
    "span": [
-    68180,
-    68331
+    68182,
+    68333
    ]
   },
   {
@@ -2629,8 +2640,8 @@
    "kind": "text",
    "en": "What the trip includes, and what it does not",
    "span": [
-    68340,
-    68384
+    68342,
+    68386
    ]
   },
   {
@@ -2640,8 +2651,8 @@
    "kind": "text",
    "en": "Included: the round trip from Cairo to Bahariya and back to your address, the 4x4 through the reserve, a guide from Bahariya, the camp with tents, and each guest gets a mattress, a sleeping bag and a blanket, all meals on the trip, drinking water and tea, and the national park and camping permits.",
    "span": [
-    68393,
-    68691
+    68395,
+    68693
    ]
   },
   {
@@ -2651,8 +2662,8 @@
    "kind": "text",
    "en": "Not included: your hotel in Cairo before or after the trip, personal extras and souvenirs, and tips for the team. Nothing is paid in advance and you settle the trip after it ends.",
    "span": [
-    68699,
-    68878
+    68701,
+    68880
    ]
   },
   {
@@ -2662,8 +2673,8 @@
    "kind": "text",
    "en": "Small practical questions",
    "span": [
-    68887,
-    68912
+    68889,
+    68914
    ]
   },
   {
@@ -2673,8 +2684,8 @@
    "kind": "text",
    "en": "Can we charge a phone?",
    "span": [
-    68924,
-    68946
+    68926,
+    68948
    ]
   },
   {
@@ -2684,8 +2695,8 @@
    "kind": "text",
    "en": "Is there a phone signal?",
    "span": [
-    69010,
-    69034
+    69012,
+    69036
    ]
   },
   {
@@ -2695,8 +2706,8 @@
    "kind": "text",
    "en": "Where do we wash?",
    "span": [
-    69214,
-    69231
+    69216,
+    69233
    ]
   },
   {
@@ -2706,8 +2717,8 @@
    "kind": "text",
    "en": "What about luggage?",
    "span": [
-    69361,
-    69380
+    69363,
+    69382
    ]
   },
   {
@@ -2717,8 +2728,8 @@
    "kind": "text",
    "en": "Can the dates be changed?",
    "span": [
-    69514,
-    69539
+    69516,
+    69541
    ]
   },
   {
@@ -2728,8 +2739,8 @@
    "kind": "text",
    "en": "Two days or three, for this trip",
    "span": [
-    69749,
-    69781
+    69751,
+    69783
    ]
   },
   {
@@ -2739,8 +2750,8 @@
    "kind": "text",
    "en": "Almost everyone choosing this program is really choosing between two days and three. Here is the comparison, without the sales language.",
    "span": [
-    69790,
-    69926
+    69792,
+    69928
    ]
   },
   {
@@ -2750,8 +2761,8 @@
    "kind": "text",
    "en": "2-day trip",
    "span": [
-    70423,
-    70433
+    70425,
+    70435
    ]
   },
   {
@@ -2761,8 +2772,8 @@
    "kind": "text",
    "en": "This trip",
    "span": [
-    70590,
-    70599
+    70592,
+    70601
    ]
   },
   {
@@ -2772,8 +2783,8 @@
    "kind": "text",
    "en": "Length",
    "span": [
-    70717,
-    70723
+    70719,
+    70725
    ]
   },
   {
@@ -2783,8 +2794,8 @@
    "kind": "text",
    "en": "2 Days / One Night Camping",
    "span": [
-    70825,
-    70851
+    70827,
+    70853
    ]
   },
   {
@@ -2794,8 +2805,8 @@
    "kind": "text",
    "en": "3 days, 2 nights",
    "span": [
-    70952,
-    70968
+    70954,
+    70970
    ]
   },
   {
@@ -2805,8 +2816,8 @@
    "kind": "text",
    "en": "Time in the desert",
    "span": [
-    71071,
-    71089
+    71073,
+    71091
    ]
   },
   {
@@ -2816,8 +2827,8 @@
    "kind": "text",
    "en": "One afternoon and one morning",
    "span": [
-    71191,
-    71220
+    71193,
+    71222
    ]
   },
   {
@@ -2827,8 +2838,8 @@
    "kind": "text",
    "en": "Two afternoons, two mornings and a full day between them",
    "span": [
-    71321,
-    71377
+    71323,
+    71379
    ]
   },
   {
@@ -2838,8 +2849,8 @@
    "kind": "text",
    "en": "Nights at camp",
    "span": [
-    71480,
-    71494
+    71482,
+    71496
    ]
   },
   {
@@ -2849,8 +2860,8 @@
    "kind": "text",
    "en": "One",
    "span": [
-    71596,
-    71599
+    71598,
+    71601
    ]
   },
   {
@@ -2860,8 +2871,8 @@
    "kind": "text",
    "en": "Two",
    "span": [
-    71700,
-    71703
+    71702,
+    71705
    ]
   },
   {
@@ -2871,8 +2882,8 @@
    "kind": "text",
    "en": "Driving",
    "span": [
-    71806,
-    71813
+    71808,
+    71815
    ]
   },
   {
@@ -2882,8 +2893,8 @@
    "kind": "text",
    "en": "Cairo, the reserve, back the next day",
    "span": [
-    71915,
-    71952
+    71917,
+    71954
    ]
   },
   {
@@ -2893,8 +2904,8 @@
    "kind": "text",
    "en": "Cairo, the reserve, and a day with no driving in the middle",
    "span": [
-    72053,
-    72112
+    72055,
+    72114
    ]
   },
   {
@@ -2904,8 +2915,8 @@
    "kind": "text",
    "en": "Best if",
    "span": [
-    72215,
-    72222
+    72217,
+    72224
    ]
   },
   {
@@ -2915,8 +2926,8 @@
    "kind": "text",
    "en": "You have two clear days in Cairo",
    "span": [
-    72324,
-    72356
+    72326,
+    72358
    ]
   },
   {
@@ -2926,8 +2937,8 @@
    "kind": "text",
    "en": "You have three days and want the desert to be the trip",
    "span": [
-    72457,
-    72511
+    72459,
+    72513
    ]
   },
   {
@@ -2937,8 +2948,8 @@
    "kind": "text",
    "en": "Price",
    "span": [
-    72614,
-    72619
+    72616,
+    72621
    ]
   },
   {
@@ -2948,8 +2959,8 @@
    "kind": "text",
    "en": "Confirmed on WhatsApp",
    "span": [
-    72721,
-    72742
+    72723,
+    72744
    ]
   },
   {
@@ -2959,8 +2970,8 @@
    "kind": "text",
    "en": "Quoted for your group on WhatsApp",
    "span": [
-    72843,
-    72876
+    72845,
+    72878
    ]
   },
   {
@@ -2970,8 +2981,8 @@
    "kind": "text",
    "en": "The week before you travel",
    "span": [
-    72913,
-    72939
+    72915,
+    72941
    ]
   },
   {
@@ -2981,8 +2992,8 @@
    "kind": "text",
    "en": "There is not much to do, which is the point. Confirm the pickup address in the chat if anything has changed, tell your hotel you will be out for two nights, and pack a small bag rather than a suitcase.",
    "span": [
-    72948,
-    73149
+    72950,
+    73151
    ]
   },
   {
@@ -2992,8 +3003,8 @@
    "kind": "text",
    "en": "If you are coming from outside Egypt, check your entry requirements at the source rather than with us, since those rules are not ours to interpret. Bring your passport on the trip. Travel insurance is yours to arrange and is not part of the price.",
    "span": [
-    73157,
-    73404
+    73159,
+    73406
    ]
   },
   {
@@ -3003,8 +3014,8 @@
    "kind": "text",
    "en": "If the weather turns unusually cold or unusually hot, we will tell you what to bring; desert nights in the middle of the season are cold enough that a warm layer is not optional.",
    "span": [
-    73412,
-    73590
+    73414,
+    73592
    ]
   },
   {
@@ -3014,8 +3025,8 @@
    "kind": "text",
    "en": "What people say afterwards",
    "span": [
-    73599,
-    73625
+    73601,
+    73627
    ]
   },
   {
@@ -3025,8 +3036,8 @@
    "kind": "text",
    "en": "The thing guests mention most is not a formation. It is the second night: sitting by the fire with nothing to do and nowhere to be, after a day that had no driving in it. That is what the third day buys, and it is the reason this program exists.",
    "span": [
-    73634,
-    73879
+    73636,
+    73881
    ]
   },
   {
@@ -3036,8 +3047,8 @@
    "kind": "text",
    "en": "If you are weighing it up and cannot decide, tell us what your trip looks like and how many days you have. We would rather point you at the two-day trip than sell you three days you do not have room for.",
    "span": [
-    73887,
-    74090
+    73889,
+    74092
    ]
   },
   {
@@ -3047,8 +3058,8 @@
    "kind": "text",
    "en": "Questions",
    "span": [
-    74200,
-    74209
+    74202,
+    74211
    ]
   },
   {
@@ -3058,8 +3069,8 @@
    "kind": "text",
    "en": "Before you book.",
    "span": [
-    74219,
-    74235
+    74221,
+    74237
    ]
   },
   {
@@ -3069,8 +3080,8 @@
    "kind": "text",
    "en": "How much does the White Desert Explorer cost?",
    "span": [
-    74287,
-    74332
+    74289,
+    74334
    ]
   },
   {
@@ -3080,8 +3091,8 @@
    "kind": "text",
    "en": "For the 3-day trips we send the exact price on WhatsApp once we have your date and group size. The 2-day trip starts from $135 per person, and you pay after the trip. The date is yours to choose: send us the date and group size on WhatsApp and we confirm availability. The trip runs privately on the dates you choose. Nothing is paid in advance, and if you cancel you owe nothing.",
    "span": [
-    74345,
-    74725
+    74347,
+    74727
    ]
   },
   {
@@ -3091,8 +3102,8 @@
    "kind": "text",
    "en": "What is the difference between this and the 2-day trip?",
    "span": [
-    74757,
-    74812
+    74759,
+    74814
    ]
   },
   {
@@ -3102,8 +3113,8 @@
    "kind": "text",
    "en": "This is the same route with a second night in the desert and a full day in the middle of it. On the 2-day trip you drive back to Cairo the morning after the first night.",
    "span": [
-    74825,
-    74994
+    74827,
+    74996
    ]
   },
   {
@@ -3113,8 +3124,8 @@
    "kind": "text",
    "en": "When does the trip run?",
    "span": [
-    75026,
-    75049
+    75028,
+    75051
    ]
   },
   {
@@ -3124,8 +3135,8 @@
    "kind": "text",
    "en": "October to May, with mild sunny days and cold, clear nights. Summer trips run on request.",
    "span": [
-    75062,
-    75151
+    75064,
+    75153
    ]
   },
   {
@@ -3135,8 +3146,8 @@
    "kind": "text",
    "en": "Do I need camping or safari experience?",
    "span": [
-    75183,
-    75222
+    75185,
+    75224
    ]
   },
   {
@@ -3146,8 +3157,8 @@
    "kind": "text",
    "en": "None. Our Bedouin guides handle the driving, the camp and the cooking. Bring warm layers for the night, sunscreen, sunglasses and a camera.",
    "span": [
-    75235,
-    75374
+    75237,
+    75376
    ]
   },
   {
@@ -3157,8 +3168,8 @@
    "kind": "text",
    "en": "How do I book?",
    "span": [
-    75406,
-    75420
+    75408,
+    75422
    ]
   },
   {
@@ -3168,8 +3179,8 @@
    "kind": "text",
    "en": "Message us on WhatsApp at +20 127 822 0004 with your date and group size. You talk directly with the team that runs the trips.",
    "span": [
-    75433,
-    75559
+    75435,
+    75561
    ]
   },
   {
@@ -3179,8 +3190,8 @@
    "kind": "text",
    "en": "Ask us on WhatsApp →",
    "span": [
-    76177,
-    76202
+    76179,
+    76204
    ]
   },
   {
@@ -3190,8 +3201,8 @@
    "kind": "text",
    "en": "All four programs",
    "span": [
-    76345,
-    76362
+    76347,
+    76364
    ]
   },
   {
@@ -3201,8 +3212,8 @@
    "kind": "text",
    "en": "Other ways to do this trip.",
    "span": [
-    76372,
-    76399
+    76374,
+    76401
    ]
   },
   {
@@ -3212,8 +3223,8 @@
    "kind": "text",
    "en": "Every program starts and ends at any address in Cairo you choose, with the same Bedouin team and the same 4x4.",
    "span": [
-    76420,
-    76530
+    76422,
+    76532
    ]
   },
   {
@@ -3223,8 +3234,8 @@
    "kind": "text",
    "en": "01 · White Desert Safari",
    "span": [
-    76701,
-    76732
+    76703,
+    76734
    ]
   },
   {
@@ -3234,8 +3245,8 @@
    "kind": "text",
    "en": "02 · White Desert Explorer",
    "span": [
-    76811,
-    76844
+    76813,
+    76846
    ]
   },
   {
@@ -3245,8 +3256,8 @@
    "kind": "text",
    "en": "you are here",
    "span": [
-    76920,
-    76932
+    76922,
+    76934
    ]
   },
   {
@@ -3256,8 +3267,8 @@
    "kind": "text",
    "en": "03 · White Desert & Bahariya Adventure",
    "span": [
-    77069,
-    77118
+    77071,
+    77120
    ]
   },
   {
@@ -3267,8 +3278,8 @@
    "kind": "text",
    "en": "04 · White Desert, Bahariya & Gara Cave",
    "span": [
-    77277,
-    77327
+    77279,
+    77329
    ]
   },
   {
@@ -3278,8 +3289,8 @@
    "kind": "text",
    "en": "Ready to sleep under the stars?",
    "span": [
-    77439,
-    77470
+    77441,
+    77472
    ]
   },
   {
@@ -3289,8 +3300,8 @@
    "kind": "text",
    "en": "Send us your date on WhatsApp. We answer with the price, the open dates and everything you need to know.",
    "span": [
-    77478,
-    77582
+    77480,
+    77584
    ]
   },
   {
@@ -3300,8 +3311,8 @@
    "kind": "text",
    "en": "Leave a review on Google",
    "span": [
-    78738,
-    78762
+    78740,
+    78764
    ]
   },
   {
@@ -3311,8 +3322,8 @@
    "kind": "text",
    "en": "Find us",
    "span": [
-    78915,
-    78922
+    78917,
+    78924
    ]
   },
   {
@@ -3322,8 +3333,8 @@
    "kind": "text",
    "en": "Where else to find us",
    "span": [
-    78932,
-    78953
+    78934,
+    78955
    ]
   },
   {
@@ -3333,8 +3344,8 @@
    "kind": "text",
    "en": "Our accounts on the platforms you already use, and the listings you can check before you book.",
    "span": [
-    78974,
-    79068
+    78976,
+    79070
    ]
   },
   {
@@ -3344,8 +3355,8 @@
    "kind": "text",
    "en": "Departure dates",
    "span": [
-    85755,
-    85770
+    85757,
+    85772
    ]
   },
   {
@@ -3355,8 +3366,8 @@
    "kind": "text",
    "en": "Dates you can join",
    "span": [
-    85780,
-    85798
+    85782,
+    85800
    ]
   },
   {
@@ -3366,8 +3377,8 @@
    "kind": "text",
    "en": "Confirmed departures for this programme. Message us to hold a place.",
    "span": [
-    85819,
-    85887
+    85821,
+    85889
    ]
   },
   {
@@ -3377,8 +3388,8 @@
    "kind": "text",
    "en": "What guests say",
    "span": [
-    86088,
-    86103
+    86090,
+    86105
    ]
   },
   {
@@ -3388,8 +3399,8 @@
    "kind": "text",
    "en": "5.0 ★ · 15 reviews",
    "span": [
-    86131,
-    86160
+    86133,
+    86162
    ]
   },
   {
@@ -3399,8 +3410,8 @@
    "kind": "text",
    "en": "★★★★★",
    "span": [
-    86225,
-    86260
+    86227,
+    86262
    ]
   },
   {
@@ -3410,8 +3421,8 @@
    "kind": "text",
    "en": "Tripadvisor",
    "span": [
-    86324,
-    86335
+    86326,
+    86337
    ]
   },
   {
@@ -3421,8 +3432,8 @@
    "kind": "text",
    "en": "All 15 reviews on TripAdvisor →",
    "span": [
-    86546,
-    86582
+    86548,
+    86584
    ]
   },
   {
@@ -3432,8 +3443,8 @@
    "kind": "text",
    "en": "Tell us your date",
    "span": [
-    88466,
-    88483
+    88468,
+    88485
    ]
   },
   {
@@ -3443,8 +3454,8 @@
    "kind": "text",
    "en": "Your name",
    "span": [
-    88566,
-    88575
+    88568,
+    88577
    ]
   },
   {
@@ -3454,8 +3465,8 @@
    "kind": "text",
    "en": "Your date",
    "span": [
-    88680,
-    88689
+    88682,
+    88691
    ]
   },
   {
@@ -3465,8 +3476,8 @@
    "kind": "text",
    "en": "People",
    "span": [
-    88767,
-    88773
+    88769,
+    88775
    ]
   },
   {
@@ -3476,8 +3487,8 @@
    "kind": "text",
    "en": "Phone",
    "span": [
-    89040,
-    89045
+    89042,
+    89047
    ]
   },
   {
@@ -3487,8 +3498,8 @@
    "kind": "text",
    "en": "Send enquiry",
    "span": [
-    89300,
-    89312
+    89302,
+    89314
    ]
   },
   {
@@ -3498,8 +3509,8 @@
    "kind": "text",
    "en": "We answer within one working day.",
    "span": [
-    89499,
-    89532
+    89501,
+    89534
    ]
   },
   {
@@ -3509,8 +3520,8 @@
    "kind": "text",
    "en": "Send enquiry",
    "span": [
-    89614,
-    89626
+    89616,
+    89628
    ]
   },
   {
@@ -3520,8 +3531,8 @@
    "kind": "text",
    "en": "★ 5.0 on TripAdvisor · We answer on WhatsApp within 10 minutes, 24 hours a day.",
    "span": [
-    92289,
-    92381
+    92291,
+    92383
    ]
   },
   {
@@ -3531,8 +3542,8 @@
    "kind": "text",
    "en": "Free guide (PDF)",
    "span": [
-    92776,
-    92792
+    92778,
+    92794
    ]
   },
   {
@@ -3542,8 +3553,8 @@
    "kind": "text",
    "en": "We use cookies to see how the site is used. Nothing is shared for advertising.",
    "span": [
-    92885,
-    92963
+    92887,
+    92965
    ]
   },
   {
@@ -3553,8 +3564,8 @@
    "kind": "text",
    "en": "Accept",
    "span": [
-    93053,
-    93059
+    93055,
+    93061
    ]
   },
   {
@@ -3564,8 +3575,8 @@
    "kind": "text",
    "en": "Decline",
    "span": [
-    93120,
-    93127
+    93122,
+    93129
    ]
   },
   {
@@ -3575,8 +3586,8 @@
    "kind": "text",
    "en": "how to choose",
    "span": [
-    93649,
-    93662
+    93651,
+    93664
    ]
   },
   {
@@ -3586,8 +3597,8 @@
    "kind": "text",
    "en": "Where this trip goes next",
    "span": [
-    93713,
-    93738
+    93715,
+    93740
    ]
   },
   {
@@ -3597,8 +3608,8 @@
    "kind": "text",
    "en": "The White Desert, the place",
    "span": [
-    93795,
-    93822
+    93797,
+    93824
    ]
   },
   {
@@ -3608,8 +3619,8 @@
    "kind": "text",
    "en": "Is the White Desert worth it?",
    "span": [
-    93927,
-    93956
+    93929,
+    93958
    ]
   },
   {
@@ -3619,8 +3630,8 @@
    "kind": "text",
    "en": "Overnight camping in the White Desert from Cairo",
    "span": [
-    94066,
-    94114
+    94068,
+    94116
    ]
   },
   {
@@ -3630,8 +3641,8 @@
    "kind": "text",
    "en": "The best time to visit the White Desert",
    "span": [
-    94224,
-    94263
+    94226,
+    94265
    ]
   },
   {
@@ -3641,8 +3652,8 @@
    "kind": "text",
    "en": "What to pack for a night in the White Desert",
    "span": [
-    94384,
-    94428
+    94386,
+    94430
    ]
   },
   {
@@ -3652,8 +3663,8 @@
    "kind": "text",
    "en": "The Black Desert, Egypt",
    "span": [
-    94529,
-    94552
+    94531,
+    94554
    ]
   },
   {
@@ -3663,8 +3674,8 @@
    "kind": "text",
    "en": "White Desert tour price",
    "span": [
-    94664,
-    94687
+    94666,
+    94689
    ]
   },
   {
@@ -3674,8 +3685,8 @@
    "kind": "text",
    "en": "Bahariya White Desert tour",
    "span": [
-    94800,
-    94826
+    94802,
+    94828
    ]
   },
   {
@@ -3685,8 +3696,8 @@
    "kind": "text",
    "en": "Three-day White Desert safari with Gara Cave",
    "span": [
-    94931,
-    94975
+    94933,
+    94977
    ]
   },
   {
@@ -3696,8 +3707,8 @@
    "kind": "text",
    "en": "Pickup in Cairo",
    "span": [
-    95071,
-    95086
+    95073,
+    95088
    ]
   },
   {
@@ -3707,8 +3718,8 @@
    "kind": "text",
    "en": "Stargazing in the White Desert",
    "span": [
-    95171,
-    95201
+    95173,
+    95203
    ]
   },
   {
@@ -3718,8 +3729,8 @@
    "kind": "text",
    "en": "White Desert photography tour",
    "span": [
-    95289,
-    95318
+    95291,
+    95320
    ]
   },
   {
@@ -3729,8 +3740,8 @@
    "kind": "text",
    "en": "White Desert travel guides",
    "span": [
-    95387,
-    95413
+    95389,
+    95415
    ]
   },
   {
@@ -3740,8 +3751,8 @@
    "kind": "text",
    "en": "Reviews from real trips",
    "span": [
-    95484,
-    95507
+    95486,
+    95509
    ]
   },
   {
@@ -3751,8 +3762,8 @@
    "kind": "text",
    "en": "All White Desert questions",
    "span": [
-    95569,
-    95595
+    95571,
+    95597
    ]
   },
   {
@@ -3762,8 +3773,8 @@
    "kind": "text",
    "en": "New Year in the White Desert",
    "span": [
-    95658,
-    95686
+    95660,
+    95688
    ]
   },
   {
@@ -3773,8 +3784,8 @@
    "kind": "text",
    "en": "Valentine's in the White Desert",
    "span": [
-    95751,
-    95782
+    95753,
+    95784
    ]
   },
   {
@@ -3784,8 +3795,8 @@
    "kind": "text",
    "en": "Orthodox Christmas in the White Desert",
    "span": [
-    95861,
-    95899
+    95863,
+    95901
    ]
   },
   {
@@ -3795,8 +3806,8 @@
    "kind": "text",
    "en": "Explore White Desert",
    "span": [
-    96230,
-    96250
+    96232,
+    96252
    ]
   },
   {
@@ -3806,8 +3817,8 @@
    "kind": "text",
    "en": "Home",
    "span": [
-    96318,
-    96322
+    96320,
+    96324
    ]
   },
   {
@@ -3817,8 +3828,8 @@
    "kind": "text",
    "en": "Itinerary",
    "span": [
-    96365,
-    96374
+    96367,
+    96376
    ]
   },
   {
@@ -3828,8 +3839,8 @@
    "kind": "text",
    "en": "Full program",
    "span": [
-    96417,
-    96429
+    96419,
+    96431
    ]
   },
   {
@@ -3839,8 +3850,8 @@
    "kind": "text",
    "en": "FAQ",
    "span": [
-    96449,
-    96452
+    96451,
+    96454
    ]
   },
   {
@@ -3850,8 +3861,8 @@
    "kind": "text",
    "en": "All guides",
    "span": [
-    96505,
-    96515
+    96507,
+    96517
    ]
   },
   {
@@ -3861,8 +3872,8 @@
    "kind": "text",
    "en": "Instagram",
    "span": [
-    96630,
-    96639
+    96632,
+    96641
    ]
   },
   {
@@ -3872,8 +3883,8 @@
    "kind": "text",
    "en": "Facebook",
    "span": [
-    96730,
-    96738
+    96732,
+    96740
    ]
   },
   {
@@ -3883,8 +3894,8 @@
    "kind": "text",
    "en": "TripAdvisor",
    "span": [
-    96903,
-    96914
+    96905,
+    96916
    ]
   },
   {
@@ -3894,8 +3905,8 @@
    "kind": "text",
    "en": "WhatsApp +20 127 822 0004",
    "span": [
-    97298,
-    97323
+    97300,
+    97325
    ]
   },
   {
@@ -3905,8 +3916,8 @@
    "kind": "text",
    "en": "LINE",
    "span": [
-    97460,
-    97464
+    97462,
+    97466
    ]
   },
   {
@@ -3916,8 +3927,8 @@
    "kind": "text",
    "en": "KakaoTalk",
    "span": [
-    97624,
-    97633
+    97626,
+    97635
    ]
   },
   {
@@ -3927,8 +3938,8 @@
    "kind": "text",
    "en": "Web Story",
    "span": [
-    97750,
-    97759
+    97752,
+    97761
    ]
   },
   {
@@ -3938,8 +3949,8 @@
    "kind": "text",
    "en": "Brownbook",
    "span": [
-    97939,
-    97948
+    97941,
+    97950
    ]
   },
   {
@@ -3949,8 +3960,8 @@
    "kind": "text",
    "en": "Tradel",
    "span": [
-    98067,
-    98073
+    98069,
+    98075
    ]
   },
   {
@@ -3960,8 +3971,8 @@
    "kind": "text",
    "en": "Linktree",
    "span": [
-    98175,
-    98183
+    98177,
+    98185
    ]
   },
   {
@@ -3971,8 +3982,8 @@
    "kind": "text",
    "en": "Flickr",
    "span": [
-    98293,
-    98299
+    98295,
+    98301
    ]
   },
   {
@@ -3982,8 +3993,8 @@
    "kind": "text",
    "en": "Reddit",
    "span": [
-    98412,
-    98418
+    98414,
+    98420
    ]
   },
   {
@@ -3993,8 +4004,8 @@
    "kind": "text",
    "en": "Atlas Obscura",
    "span": [
-    98537,
-    98550
+    98539,
+    98552
    ]
   },
   {
@@ -4004,8 +4015,8 @@
    "kind": "text",
    "en": "WorldTourOperators",
    "span": [
-    98646,
-    98664
+    98648,
+    98666
    ]
   },
   {
@@ -4015,8 +4026,8 @@
    "kind": "text",
    "en": "Storeboard",
    "span": [
-    98775,
-    98785
+    98777,
+    98787
    ]
   },
   {
@@ -4026,8 +4037,8 @@
    "kind": "text",
    "en": "LinkCentre",
    "span": [
-    98902,
-    98912
+    98904,
+    98914
    ]
   },
   {
@@ -4037,8 +4048,8 @@
    "kind": "text",
    "en": "Booking & payment",
    "span": [
-    99312,
-    99333
+    99314,
+    99335
    ]
   },
   {
@@ -4048,8 +4059,8 @@
    "kind": "text",
    "en": "© 2026 Explore White Desert · Cairo, Egypt · Office: open 24 hours, every day · All photos from our own trips",
    "span": [
-    99355,
-    99490
+    99357,
+    99492
    ]
   },
   {
@@ -4059,8 +4070,8 @@
    "kind": "text",
    "en": "Explore White Desert",
    "span": [
-    99665,
-    99685
+    99667,
+    99687
    ]
   },
   {
@@ -4070,8 +4081,8 @@
    "kind": "text",
    "en": "+20 127 822 0004",
    "span": [
-    100151,
-    100167
+    100153,
+    100169
    ]
   },
   {
@@ -4081,8 +4092,8 @@
    "kind": "text",
    "en": "We reply on WhatsApp within 10 minutes, 24 hours a day.",
    "span": [
-    100200,
-    100255
+    100202,
+    100257
    ]
   },
   {
@@ -4092,8 +4103,8 @@
    "kind": "text",
    "en": "Privacy",
    "span": [
-    100387,
-    100394
+    100389,
+    100396
    ]
   },
   {
@@ -4103,8 +4114,8 @@
    "kind": "text",
    "en": "Terms",
    "span": [
-    100448,
-    100453
+    100450,
+    100455
    ]
   },
   {
@@ -4114,8 +4125,8 @@
    "kind": "text",
    "en": "All pages",
    "span": [
-    100497,
-    100506
+    100499,
+    100508
    ]
   },
   {
@@ -4125,8 +4136,8 @@
    "kind": "text",
    "en": "Close",
    "span": [
-    100668,
-    100673
+    100670,
+    100675
    ]
   },
   {
@@ -4136,8 +4147,8 @@
    "kind": "text",
    "en": "2 Days / One Night Camping",
    "span": [
-    100758,
-    100784
+    100760,
+    100786
    ]
   },
   {
@@ -4147,8 +4158,8 @@
    "kind": "text",
    "en": "Tours",
    "span": [
-    100806,
-    100811
+    100808,
+    100813
    ]
   },
   {
@@ -4158,8 +4169,8 @@
    "kind": "text",
    "en": "Destinations",
    "span": [
-    100839,
-    100851
+    100841,
+    100853
    ]
   },
   {
@@ -4169,8 +4180,8 @@
    "kind": "text",
    "en": "How to book",
    "span": [
-    100881,
-    100892
+    100883,
+    100894
    ]
   },
   {
@@ -4180,8 +4191,8 @@
    "kind": "text",
    "en": "Hotels and pickup",
    "span": [
-    100948,
-    100965
+    100950,
+    100967
    ]
   },
   {
@@ -4191,8 +4202,8 @@
    "kind": "text",
    "en": "Guides",
    "span": [
-    100997,
-    101003
+    100999,
+    101005
    ]
   },
   {
@@ -4202,8 +4213,8 @@
    "kind": "text",
    "en": "The desert",
    "span": [
-    101055,
-    101065
+    101057,
+    101067
    ]
   },
   {
@@ -4213,8 +4224,8 @@
    "kind": "text",
    "en": "About",
    "span": [
-    101096,
-    101101
+    101098,
+    101103
    ]
   },
   {
@@ -4224,8 +4235,8 @@
    "kind": "text",
    "en": "Contact",
    "span": [
-    101134,
-    101141
+    101136,
+    101143
    ]
   },
   {
@@ -4235,8 +4246,8 @@
    "kind": "text",
    "en": "English",
    "span": [
-    101194,
-    101201
+    101196,
+    101203
    ]
   },
   {
@@ -4246,8 +4257,8 @@
    "kind": "text",
    "en": "العربية",
    "span": [
-    101234,
-    101241
+    101236,
+    101243
    ]
   },
   {
@@ -4257,8 +4268,8 @@
    "kind": "text",
    "en": "Deutsch",
    "span": [
-    101274,
-    101281
+    101276,
+    101283
    ]
   },
   {
@@ -4268,8 +4279,8 @@
    "kind": "text",
    "en": "Français",
    "span": [
-    101314,
-    101322
+    101316,
+    101324
    ]
   },
   {
@@ -4279,8 +4290,8 @@
    "kind": "text",
    "en": "Español",
    "span": [
-    101355,
-    101362
+    101357,
+    101364
    ]
   },
   {
@@ -4290,8 +4301,8 @@
    "kind": "text",
    "en": "Italiano",
    "span": [
-    101395,
-    101403
+    101397,
+    101405
    ]
   },
   {
@@ -4301,8 +4312,8 @@
    "kind": "text",
    "en": "Português",
    "span": [
-    101436,
-    101445
+    101438,
+    101447
    ]
   },
   {
@@ -4312,8 +4323,8 @@
    "kind": "text",
    "en": "Nederlands",
    "span": [
-    101478,
-    101488
+    101480,
+    101490
    ]
   },
   {
@@ -4323,8 +4334,8 @@
    "kind": "text",
    "en": "Dansk",
    "span": [
-    101521,
-    101526
+    101523,
+    101528
    ]
   },
   {
@@ -4334,8 +4345,8 @@
    "kind": "text",
    "en": "Svenska",
    "span": [
-    101559,
-    101566
+    101561,
+    101568
    ]
   },
   {
@@ -4345,8 +4356,8 @@
    "kind": "text",
    "en": "Polski",
    "span": [
-    101599,
-    101605
+    101601,
+    101607
    ]
   },
   {
@@ -4356,8 +4367,8 @@
    "kind": "text",
    "en": "Čeština",
    "span": [
-    101638,
-    101645
+    101640,
+    101647
    ]
   },
   {
@@ -4367,8 +4378,8 @@
    "kind": "text",
    "en": "Русский",
    "span": [
-    101678,
-    101685
+    101680,
+    101687
    ]
   },
   {
@@ -4378,8 +4389,8 @@
    "kind": "text",
    "en": "Türkçe",
    "span": [
-    101718,
-    101724
+    101720,
+    101726
    ]
   },
   {
@@ -4389,8 +4400,8 @@
    "kind": "text",
    "en": "日本語",
    "span": [
-    101757,
-    101760
+    101759,
+    101762
    ]
   },
   {
@@ -4400,8 +4411,8 @@
    "kind": "text",
    "en": "한국어",
    "span": [
-    101793,
-    101796
+    101795,
+    101798
    ]
   },
   {
@@ -4411,8 +4422,8 @@
    "kind": "text",
    "en": "中文",
    "span": [
-    101829,
-    101831
+    101831,
+    101833
    ]
   },
   {
@@ -4433,8 +4444,8 @@
    "kind": "label",
    "en": "Book on WhatsApp",
    "span": [
-    37560,
-    37577
+    37562,
+    37579
    ]
   },
   {
@@ -4444,8 +4455,8 @@
    "kind": "label",
    "en": "Book on WhatsApp",
    "span": [
-    51851,
-    51868
+    51853,
+    51870
    ]
   },
   {
@@ -4455,8 +4466,8 @@
    "kind": "label",
    "en": "Book on WhatsApp",
    "span": [
-    78497,
-    78514
+    78499,
+    78516
    ]
   }
  ]
