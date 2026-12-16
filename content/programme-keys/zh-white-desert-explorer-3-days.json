@@ -1,0 +1,3257 @@
+{
+ "page": "white-desert-explorer-3-days",
+ "reference": "en",
+ "locale": "zh",
+ "source": "english template",
+ "count": 406,
+ "keys": [
+  {
+   "key": "head.title[0]",
+   "tag": "title",
+   "section": "head",
+   "kind": "text",
+   "en": "White Desert Explorer: 3 Days, 2 Nights from Cairo",
+   "t": "白沙漠探索者：开罗出发3天2晚"
+  },
+  {
+   "key": "head.meta-description[0]",
+   "tag": "meta-description",
+   "section": "head",
+   "kind": "text",
+   "en": "Three days and two nights in the White Desert from Cairo: Black Desert, Crystal Mountain, Agabat Valley and a full day among the chalk formations.",
+   "t": "开罗出发，白沙漠三天两晚：黑沙漠、水晶山、阿加巴特谷，以及在白垩岩之间的一整天。"
+  },
+  {
+   "key": "head.meta-og-title[0]",
+   "tag": "meta-og-title",
+   "section": "head",
+   "kind": "text",
+   "en": "White Desert Explorer: 3 Days, 2 Nights from Cairo",
+   "t": "白沙漠探索者：开罗出发3天2晚"
+  },
+  {
+   "key": "head.meta-og-description[0]",
+   "tag": "meta-og-description",
+   "section": "head",
+   "kind": "text",
+   "en": "Three days and two nights in the White Desert from Cairo: Black Desert, Crystal Mountain, Agabat Valley and a full day among the chalk formations.",
+   "t": "开罗出发，白沙漠三天两晚：黑沙漠、水晶山、阿加巴特谷，以及在白垩岩之间的一整天。"
+  },
+  {
+   "key": "head.meta-twitter-title[0]",
+   "tag": "meta-twitter-title",
+   "section": "head",
+   "kind": "text",
+   "en": "White Desert Explorer: 3 Days, 2 Nights from Cairo",
+   "t": "白沙漠探索者：开罗出发3天2晚"
+  },
+  {
+   "key": "head.meta-twitter-description[0]",
+   "tag": "meta-twitter-description",
+   "section": "head",
+   "kind": "text",
+   "en": "Three days and two nights in the White Desert from Cairo: Black Desert, Crystal Mountain, Agabat Valley, a full day among the chalk formations, two nights camping and the drive back through Bahariya Oasis.",
+   "t": "开罗出发，白沙漠三天两晚：黑沙漠、水晶山、阿加巴特谷、在白垩岩之间的一整天、两晚露营，以及经巴哈里亚绿洲的回程。"
+  },
+  {
+   "key": "head.meta-og-image-alt[0]",
+   "tag": "meta-og-image-alt",
+   "section": "head",
+   "kind": "text",
+   "en": "The white dome rock on the chalk plain in the White Desert",
+   "t": "白沙漠白垩平原上的白色穹顶岩"
+  },
+  {
+   "key": "pgrid.img[0].alt",
+   "tag": "img",
+   "section": "pgrid",
+   "kind": "alt",
+   "en": "A tent lit from inside at night at the desert camp",
+   "t": "夜里沙漠营地中从里面亮着的一顶帐篷"
+  },
+  {
+   "key": "pgrid.img[1].alt",
+   "tag": "img",
+   "section": "pgrid",
+   "kind": "alt",
+   "en": "Campfire burning beside the tents at night camp",
+   "t": "夜营中帐篷旁烧着的篝火"
+  },
+  {
+   "key": "pgrid.img[2].alt",
+   "tag": "img",
+   "section": "pgrid",
+   "kind": "alt",
+   "en": "Black volcanic hills of the Black Desert",
+   "t": "黑沙漠的黑色火山丘陵"
+  },
+  {
+   "key": "pgrid.img[3].alt",
+   "tag": "img",
+   "section": "pgrid",
+   "kind": "alt",
+   "en": "Camp at dusk: tents, 4x4 and campfire under a deep blue sky",
+   "t": "黄昏的营地：深蓝天空下的帐篷、四驱车和篝火"
+  },
+  {
+   "key": "pgrid.img[4].alt",
+   "tag": "img",
+   "section": "pgrid",
+   "kind": "alt",
+   "en": "The Mushroom and Chicken Rock under a clear blue sky",
+   "t": "晴朗蓝天下的蘑菇岩和鸡岩"
+  },
+  {
+   "key": "pgrid.img[5].alt",
+   "tag": "img",
+   "section": "pgrid",
+   "kind": "alt",
+   "en": "Morning at the Bedouin camp in the White Desert",
+   "t": "白沙漠贝都因营地的早晨"
+  },
+  {
+   "key": "pgrid.img[6].alt",
+   "tag": "img",
+   "section": "pgrid",
+   "kind": "alt",
+   "en": "Kettle heating over a real campfire at night",
+   "t": "夜里在真篝火上烧着的水壶"
+  },
+  {
+   "key": "pgrid.img[7].alt",
+   "tag": "img",
+   "section": "pgrid",
+   "kind": "alt",
+   "en": "Black Desert volcanic hills",
+   "t": "黑沙漠的火山丘陵"
+  },
+  {
+   "key": "pgrid.img[8].alt",
+   "tag": "img",
+   "section": "pgrid",
+   "kind": "alt",
+   "en": "Our 4x4 on the chalk plateau in the White Desert",
+   "t": "我们的四驱车停在白沙漠的白垩台上"
+  },
+  {
+   "key": "tgal.img[0].alt",
+   "tag": "img",
+   "section": "tgal",
+   "kind": "alt",
+   "en": "Black volcanic hills of the Black Desert",
+   "t": "黑沙漠的黑色火山丘陵"
+  },
+  {
+   "key": "tgal.img[1].alt",
+   "tag": "img",
+   "section": "tgal",
+   "kind": "alt",
+   "en": "Golden cliffs of Agabat Valley seen from the ridge",
+   "t": "从山脊上看阿加巴特谷的金色岩壁"
+  },
+  {
+   "key": "tgal.img[2].alt",
+   "tag": "img",
+   "section": "tgal",
+   "kind": "alt",
+   "en": "Camp at dusk: tents, 4x4 and campfire under a deep blue sky",
+   "t": "黄昏的营地：深蓝天空下的帐篷、四驱车和篝火"
+  },
+  {
+   "key": "tgal.img[3].alt",
+   "tag": "img",
+   "section": "tgal",
+   "kind": "alt",
+   "en": "The Mushroom and Chicken Rock under a clear blue sky",
+   "t": "晴朗蓝天下的蘑菇岩和鸡岩"
+  },
+  {
+   "key": "tgal.img[4].alt",
+   "tag": "img",
+   "section": "tgal",
+   "kind": "alt",
+   "en": "Morning at the Bedouin camp in the White Desert",
+   "t": "白沙漠贝都因营地的早晨"
+  },
+  {
+   "key": "tgal.img[5].alt",
+   "tag": "img",
+   "section": "tgal",
+   "kind": "alt",
+   "en": "Kettle heating over a real campfire at night",
+   "t": "夜里在真篝火上烧着的水壶"
+  },
+  {
+   "key": "photos.img[0].alt",
+   "tag": "img",
+   "section": "photos",
+   "kind": "alt",
+   "en": "Black Desert volcanic hills",
+   "t": "黑沙漠的火山丘陵"
+  },
+  {
+   "key": "photos.img[1].alt",
+   "tag": "img",
+   "section": "photos",
+   "kind": "alt",
+   "en": "Our 4x4 on the chalk plateau in the White Desert",
+   "t": "我们的四驱车停在白沙漠的白垩台上"
+  },
+  {
+   "key": "photos.img[2].alt",
+   "tag": "img",
+   "section": "photos",
+   "kind": "alt",
+   "en": "Two guests watching the sunset from a white chalk ledge",
+   "t": "两位客人在白色白垩岩台上看日落"
+  },
+  {
+   "key": "photos.img[3].alt",
+   "tag": "img",
+   "section": "photos",
+   "kind": "alt",
+   "en": "Golden mushroom chalk formation in the White Desert",
+   "t": "白沙漠里金色的蘑菇状白垩岩"
+  },
+  {
+   "key": "photos.img[4].alt",
+   "tag": "img",
+   "section": "photos",
+   "kind": "alt",
+   "en": "Two guests standing inside a natural chalk arch",
+   "t": "两位客人站在天然白垩拱洞里"
+  },
+  {
+   "key": "photos.img[5].alt",
+   "tag": "img",
+   "section": "photos",
+   "kind": "alt",
+   "en": "Campfire burning beside the tents at night camp",
+   "t": "夜营中帐篷旁烧着的篝火"
+  },
+  {
+   "key": "photos.img[6].alt",
+   "tag": "img",
+   "section": "photos",
+   "kind": "alt",
+   "en": "Sunrise at the desert camp",
+   "t": "沙漠营地的日出"
+  },
+  {
+   "key": "photos.img[7].alt",
+   "tag": "img",
+   "section": "photos",
+   "kind": "alt",
+   "en": "Mushroom and Chicken Rock",
+   "t": "蘑菇岩和鸡岩"
+  },
+  {
+   "key": "photos.img[8].alt",
+   "tag": "img",
+   "section": "photos",
+   "kind": "alt",
+   "en": "Sunset silhouette in the White Desert",
+   "t": "白沙漠的日落剪影"
+  },
+  {
+   "key": "wrap.img[0].alt",
+   "tag": "img",
+   "section": "wrap",
+   "kind": "alt",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "social.img[0].alt",
+   "tag": "img",
+   "section": "social",
+   "kind": "alt",
+   "en": "Tourist.com partner since 2026",
+   "t": "2026年起成为 Tourist.com 合作伙伴"
+  },
+  {
+   "key": "wrap.aside[0].aria-label",
+   "tag": "aside",
+   "section": "wrap",
+   "kind": "aria-label",
+   "en": "Book this trip",
+   "t": "预订这个行程"
+  },
+  {
+   "key": "eyebrow.a[0].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Instagram",
+   "t": "Instagram"
+  },
+  {
+   "key": "eyebrow.a[1].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Facebook",
+   "t": "Facebook"
+  },
+  {
+   "key": "eyebrow.a[2].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Google Business Profile",
+   "t": "Google Business Profile"
+  },
+  {
+   "key": "eyebrow.a[3].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Pinterest",
+   "t": "Pinterest"
+  },
+  {
+   "key": "eyebrow.a[4].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "TripAdvisor",
+   "t": "TripAdvisor"
+  },
+  {
+   "key": "eyebrow.a[5].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "YouTube",
+   "t": "YouTube"
+  },
+  {
+   "key": "waCta.div[0].aria-label",
+   "tag": "div",
+   "section": "waCta",
+   "kind": "aria-label",
+   "en": "Cookies",
+   "t": "Cookie"
+  },
+  {
+   "key": "ewd-nav.div[0].aria-label",
+   "tag": "div",
+   "section": "ewd-nav",
+   "kind": "aria-label",
+   "en": "Menu",
+   "t": "菜单"
+  },
+  {
+   "key": "ewd-top.span[0]",
+   "tag": "span",
+   "section": "ewd-top",
+   "kind": "text",
+   "en": "★ 5.0 on TripAdvisor (15)",
+   "t": "★ TripAdvisor 5.0（15条）"
+  },
+  {
+   "key": "ewd-top.a[0]",
+   "tag": "a",
+   "section": "ewd-top",
+   "kind": "text",
+   "en": "WhatsApp",
+   "t": "WhatsApp"
+  },
+  {
+   "key": "nav-in.button[0]",
+   "tag": "button",
+   "section": "nav-in",
+   "kind": "text",
+   "en": "Menu",
+   "t": "菜单"
+  },
+  {
+   "key": "nav-in.span[0]",
+   "tag": "span",
+   "section": "nav-in",
+   "kind": "text",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "nav-links.a[0]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "Tours",
+   "t": "行程"
+  },
+  {
+   "key": "nav-links.a[1]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "The journey",
+   "t": "路线"
+  },
+  {
+   "key": "nav-links.a[2]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "The night",
+   "t": "夜晚"
+  },
+  {
+   "key": "nav-links.a[3]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "Program",
+   "t": "行程安排"
+  },
+  {
+   "key": "nav-links.a[4]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "Photos",
+   "t": "照片"
+  },
+  {
+   "key": "nav-links.a[5]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "Blog",
+   "t": "博客"
+  },
+  {
+   "key": "nav-links.a[6]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "FAQ",
+   "t": "常见问题"
+  },
+  {
+   "key": "nav-right.a[0]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "EN",
+   "t": "EN"
+  },
+  {
+   "key": "nav-right.a[1]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "DE",
+   "t": "DE"
+  },
+  {
+   "key": "nav-right.a[2]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "FR",
+   "t": "FR"
+  },
+  {
+   "key": "nav-right.a[3]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "ES",
+   "t": "ES"
+  },
+  {
+   "key": "nav-right.a[4]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "IT",
+   "t": "IT"
+  },
+  {
+   "key": "nav-right.a[5]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "PT",
+   "t": "PT"
+  },
+  {
+   "key": "nav-right.a[6]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "NL",
+   "t": "NL"
+  },
+  {
+   "key": "nav-right.a[7]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "AR",
+   "t": "AR"
+  },
+  {
+   "key": "nav-right.a[8]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "RU",
+   "t": "RU"
+  },
+  {
+   "key": "nav-right.a[9]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "PL",
+   "t": "PL"
+  },
+  {
+   "key": "nav-right.a[10]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "SV",
+   "t": "SV"
+  },
+  {
+   "key": "nav-right.a[11]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "DA",
+   "t": "DA"
+  },
+  {
+   "key": "nav-right.a[12]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "CS",
+   "t": "CS"
+  },
+  {
+   "key": "nav-right.a[13]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "JA",
+   "t": "JA"
+  },
+  {
+   "key": "nav-right.a[14]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "KO",
+   "t": "KO"
+  },
+  {
+   "key": "nav-right.a[15]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "ZH",
+   "t": "ZH"
+  },
+  {
+   "key": "nav-right.a[16]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "TR",
+   "t": "TR"
+  },
+  {
+   "key": "pgrid.b[0]",
+   "tag": "b",
+   "section": "pgrid",
+   "kind": "text",
+   "en": "(10)",
+   "t": ""
+  },
+  {
+   "key": "crumb.a[0]",
+   "tag": "a",
+   "section": "crumb",
+   "kind": "text",
+   "en": "Home",
+   "t": "首页"
+  },
+  {
+   "key": "crumb.a[1]",
+   "tag": "a",
+   "section": "crumb",
+   "kind": "text",
+   "en": "Programs",
+   "t": "行程"
+  },
+  {
+   "key": "crumb.h1[0]",
+   "tag": "h1",
+   "section": "crumb",
+   "kind": "text",
+   "en": "Three days in the White Desert, two nights camping in it.",
+   "t": "白沙漠三天，其中两晚在里面露营。"
+  },
+  {
+   "key": "crumb.p[0]",
+   "tag": "p",
+   "section": "crumb",
+   "kind": "text",
+   "en": "Two nights in the desert with a whole day in the middle among the chalk formations. You wake up in the White Desert on day 2 and stay there: no long drive, no packing up early.",
+   "t": "沙漠里两晚，中间一整天在白垩岩之间。第2天你在白沙漠里醒来，然后就待在那儿：没有长途车，也不用早早收拾。"
+  },
+  {
+   "key": "crumb.span[0]",
+   "tag": "span",
+   "section": "crumb",
+   "kind": "text",
+   "en": "★★★★★",
+   "t": "★★★★★"
+  },
+  {
+   "key": "crumb.a[2]",
+   "tag": "a",
+   "section": "crumb",
+   "kind": "text",
+   "en": "5.0 · 15 reviews on TripAdvisor",
+   "t": "TripAdvisor 5.0 · 15条评价"
+  },
+  {
+   "key": "crumb.a[3]",
+   "tag": "a",
+   "section": "crumb",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "在 WhatsApp 上问我们 →"
+  },
+  {
+   "key": "crumb.a[4]",
+   "tag": "a",
+   "section": "crumb",
+   "kind": "text",
+   "en": "All four trip prices, what each one includes and what changes it →",
+   "t": "四个行程的价格、各自包含什么、什么会改变价格 →"
+  },
+  {
+   "key": "crumb.a[5]",
+   "tag": "a",
+   "section": "crumb",
+   "kind": "text",
+   "en": "LINE",
+   "t": "LINE"
+  },
+  {
+   "key": "crumb.a[6]",
+   "tag": "a",
+   "section": "crumb",
+   "kind": "text",
+   "en": "KakaoTalk",
+   "t": "KakaoTalk"
+  },
+  {
+   "key": "wrap.b[0]",
+   "tag": "b",
+   "section": "wrap",
+   "kind": "text",
+   "en": "You pay after the trip.",
+   "t": "行程结束后付款。"
+  },
+  {
+   "key": "wrap.a[0]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "booking and cancellation policy",
+   "t": "预订和取消规则"
+  },
+  {
+   "key": "wrap.a[1]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "5.0 on TripAdvisor (15 reviews)",
+   "t": "TripAdvisor 5.0（15条评价）"
+  },
+  {
+   "key": "tgal.figcaption[0]",
+   "tag": "figcaption",
+   "section": "tgal",
+   "kind": "text",
+   "en": "Black Desert",
+   "t": "黑沙漠"
+  },
+  {
+   "key": "tgal.figcaption[1]",
+   "tag": "figcaption",
+   "section": "tgal",
+   "kind": "text",
+   "en": "Agabat Valley",
+   "t": "阿加巴特谷"
+  },
+  {
+   "key": "tgal.figcaption[2]",
+   "tag": "figcaption",
+   "section": "tgal",
+   "kind": "text",
+   "en": "Camp at dusk",
+   "t": "黄昏的营地"
+  },
+  {
+   "key": "tgal.figcaption[3]",
+   "tag": "figcaption",
+   "section": "tgal",
+   "kind": "text",
+   "en": "Mushroom Rock",
+   "t": "蘑菇岩"
+  },
+  {
+   "key": "tgal.figcaption[4]",
+   "tag": "figcaption",
+   "section": "tgal",
+   "kind": "text",
+   "en": "Morning at camp",
+   "t": "营地的早晨"
+  },
+  {
+   "key": "tgal.figcaption[5]",
+   "tag": "figcaption",
+   "section": "tgal",
+   "kind": "text",
+   "en": "Campfire at night",
+   "t": "夜里的篝火"
+  },
+  {
+   "key": "wrap.div[0]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Overview",
+   "t": "概览"
+  },
+  {
+   "key": "eyebrow.h2[0]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The trip at a glance.",
+   "t": "一眼看这个行程。"
+  },
+  {
+   "key": "fact.b[0]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Duration",
+   "t": "时长"
+  },
+  {
+   "key": "fact.span[0]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "3 days / 2 nights",
+   "t": "3天 / 2晚"
+  },
+  {
+   "key": "fact.b[1]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Start & end",
+   "t": "起点和终点"
+  },
+  {
+   "key": "fact.span[1]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "anywhere in Cairo you choose",
+   "t": "你指定的开罗任何地点"
+  },
+  {
+   "key": "fact.b[2]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Distance",
+   "t": "距离"
+  },
+  {
+   "key": "fact.span[2]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "About 500 km to the White Desert, 370 km of it to Bahariya Oasis",
+   "t": "到白沙漠约500公里，其中370公里到巴哈里亚绿洲"
+  },
+  {
+   "key": "fact.b[3]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Group size",
+   "t": "团队人数"
+  },
+  {
+   "key": "fact.span[3]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "Private, 1 to 10",
+   "t": "私人，1至10人"
+  },
+  {
+   "key": "fact.b[4]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Season",
+   "t": "季节"
+  },
+  {
+   "key": "fact.span[4]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "October to May (summer on request)",
+   "t": "10月至5月（夏季另议）"
+  },
+  {
+   "key": "fact.b[5]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Languages",
+   "t": "语言"
+  },
+  {
+   "key": "fact.span[5]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "Arabic & English",
+   "t": "阿拉伯语 & 英语"
+  },
+  {
+   "key": "fact.b[6]",
+   "tag": "b",
+   "section": "fact",
+   "kind": "text",
+   "en": "Booking",
+   "t": "预订"
+  },
+  {
+   "key": "fact.span[6]",
+   "tag": "span",
+   "section": "fact",
+   "kind": "text",
+   "en": "WhatsApp +20 127 822 0004",
+   "t": "WhatsApp +20 127 822 0004"
+  },
+  {
+   "key": "ewd-ask.span[0]",
+   "tag": "span",
+   "section": "ewd-ask",
+   "kind": "text",
+   "en": "Questions? Ask us anything on WhatsApp",
+   "t": "有问题？在 WhatsApp 上什么都可以问"
+  },
+  {
+   "key": "ewd-ask.a[0]",
+   "tag": "a",
+   "section": "ewd-ask",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "在 WhatsApp 上问我们 →"
+  },
+  {
+   "key": "ewd-ask.span[1]",
+   "tag": "span",
+   "section": "ewd-ask",
+   "kind": "text",
+   "en": "+20 127 822 0004",
+   "t": "+20 127 822 0004"
+  },
+  {
+   "key": "wrap.div[1]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Highlights",
+   "t": "亮点"
+  },
+  {
+   "key": "eyebrow.h2[1]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The moments you will talk about.",
+   "t": "你回去会讲的那些时刻。"
+  },
+  {
+   "key": "eyebrow.li[0]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Two nights camping in the White Desert instead of one",
+   "t": "白沙漠露营两晚而不是一晚"
+  },
+  {
+   "key": "eyebrow.li[1]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The Black Desert's volcanic hills",
+   "t": "黑沙漠的火山丘陵"
+  },
+  {
+   "key": "eyebrow.li[2]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Crystal Mountain, a ridge of natural quartz in the sand",
+   "t": "水晶山，沙里的一道天然石英岩脊"
+  },
+  {
+   "key": "eyebrow.li[3]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The golden cliffs of Agabat Valley",
+   "t": "阿加巴特谷的金色岩壁"
+  },
+  {
+   "key": "eyebrow.li[4]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "A full day inside the White Desert on day 2, with photography stops and lunch in the desert",
+   "t": "第2天在白沙漠里一整天，有拍照停靠，在沙漠里吃午饭"
+  },
+  {
+   "key": "eyebrow.li[5]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Sunset, Bedouin dinner and the campfire on both nights",
+   "t": "两晚都有日落、贝都因晚餐和篝火"
+  },
+  {
+   "key": "eyebrow.li[6]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "A sky full of stars over your tent, no town lights",
+   "t": "帐篷上方满是星星的天，没有城镇灯光"
+  },
+  {
+   "key": "eyebrow.li[7]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Sunrise between the white rocks on day 3",
+   "t": "第3天白色岩石之间的日出"
+  },
+  {
+   "key": "daynum.h3[0]",
+   "tag": "h3",
+   "section": "daynum",
+   "kind": "text",
+   "en": "Day 1: Cairo → Bahariya Oasis → the White Desert",
+   "t": "第1天：开罗 → 巴哈里亚绿洲 → 白沙漠"
+  },
+  {
+   "key": "tl-stop.div[0]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Morning",
+   "t": "上午"
+  },
+  {
+   "key": "when.p[0]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Early departure from Cairo and the drive south to Bahariya Oasis. At the oasis we transfer to the 4x4 desert vehicles and head into the desert.",
+   "t": "清早从开罗出发，往南开到巴哈里亚绿洲。到绿洲换乘四驱车进沙漠。"
+  },
+  {
+   "key": "tl-stop.div[1]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Midday",
+   "t": "中午"
+  },
+  {
+   "key": "when.p[1]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "The Black Desert and its volcanic hills, then Crystal Mountain and its natural crystal formations.",
+   "t": "黑沙漠和它的火山丘陵，然后是水晶山和天然结晶。"
+  },
+  {
+   "key": "tl-stop.div[2]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Afternoon",
+   "t": "下午"
+  },
+  {
+   "key": "when.p[2]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Agabat Valley, then on into the White Desert National Park and its white chalk formations.",
+   "t": "阿加巴特谷，然后进入白沙漠国家公园，看白色白垩岩。"
+  },
+  {
+   "key": "tl-stop.div[3]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Evening",
+   "t": "傍晚"
+  },
+  {
+   "key": "when.p[3]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Sunset in the White Desert, a traditional Bedouin dinner, and the first night camping under the stars.",
+   "t": "白沙漠的日落，传统贝都因晚餐，第一晚在星空下露营。"
+  },
+  {
+   "key": "daynum.h3[1]",
+   "tag": "h3",
+   "section": "daynum",
+   "kind": "text",
+   "en": "Day 2: A full day in the White Desert",
+   "t": "第2天：在白沙漠里一整天"
+  },
+  {
+   "key": "tl-stop.div[4]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Morning",
+   "t": "上午"
+  },
+  {
+   "key": "when.p[4]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Breakfast at the campsite, then more of the White Desert's landscapes and natural rock formations.",
+   "t": "营地吃早饭，然后继续看白沙漠的风景和天然岩石。"
+  },
+  {
+   "key": "tl-stop.div[5]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Midday",
+   "t": "中午"
+  },
+  {
+   "key": "when.p[5]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Photography stops and time to walk among the formations, with lunch in the desert.",
+   "t": "拍照停靠，有在岩石之间走路的时间，午饭在沙漠里吃。"
+  },
+  {
+   "key": "tl-stop.div[6]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Evening",
+   "t": "傍晚"
+  },
+  {
+   "key": "when.p[6]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "A second sunset, a traditional Bedouin dinner and a second night camping under the stars.",
+   "t": "第二次日落，传统贝都因晚餐，第二晚在星空下露营。"
+  },
+  {
+   "key": "daynum.h3[2]",
+   "tag": "h3",
+   "section": "daynum",
+   "kind": "text",
+   "en": "Day 3: White Desert → Bahariya Oasis → Cairo",
+   "t": "第3天：白沙漠 → 巴哈里亚绿洲 → 开罗"
+  },
+  {
+   "key": "tl-stop.div[7]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Early morning",
+   "t": "清晨"
+  },
+  {
+   "key": "when.p[7]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Sunrise between the white rocks, then breakfast at camp.",
+   "t": "白色岩石之间的日出，然后营地吃早饭。"
+  },
+  {
+   "key": "tl-stop.div[8]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Morning",
+   "t": "上午"
+  },
+  {
+   "key": "when.p[8]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "The last desert views, then the return to Bahariya Oasis.",
+   "t": "最后几眼沙漠，然后返回巴哈里亚绿洲。"
+  },
+  {
+   "key": "tl-stop.div[9]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Afternoon",
+   "t": "下午"
+  },
+  {
+   "key": "when.p[9]",
+   "tag": "p",
+   "section": "when",
+   "kind": "text",
+   "en": "Transfer back to Cairo and drop-off at the same place in Cairo.",
+   "t": "转回开罗，送到开罗同一个地点。"
+  },
+  {
+   "key": "photos.a[0]",
+   "tag": "a",
+   "section": "photos",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "在 WhatsApp 上问我们 →"
+  },
+  {
+   "key": "wrap.p[0]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The white marker is the White Desert, about 500 km southwest of Cairo - we drive you there and back.",
+   "t": "白色的标记是白沙漠，在开罗西南约500公里处 - 我们送你过去，再接你回来。"
+  },
+  {
+   "key": "bookcard.h3[0]",
+   "tag": "h3",
+   "section": "bookcard",
+   "kind": "text",
+   "en": "3-Day / 2-Night White Desert Explorer",
+   "t": "白沙漠探索者3天2晚"
+  },
+  {
+   "key": "bookcard.div[0]",
+   "tag": "div",
+   "section": "bookcard",
+   "kind": "text",
+   "en": "from anywhere in Cairo - your hotel, the airport, or any address you choose and back",
+   "t": "开罗任何地点接送 - 你的酒店、机场，或你指定的任何地址，往返都送"
+  },
+  {
+   "key": "sub.li[0]",
+   "tag": "li",
+   "section": "sub",
+   "kind": "text",
+   "en": "Two nights camping in the White Desert",
+   "t": "白沙漠露营两晚"
+  },
+  {
+   "key": "sub.li[1]",
+   "tag": "li",
+   "section": "sub",
+   "kind": "text",
+   "en": "A full day among the formations on day 2",
+   "t": "第2天在岩石之间一整天"
+  },
+  {
+   "key": "sub.li[2]",
+   "tag": "li",
+   "section": "sub",
+   "kind": "text",
+   "en": "Private trip, 1 to 10 people",
+   "t": "私人行程，1至10人"
+  },
+  {
+   "key": "flash.b[0]",
+   "tag": "b",
+   "section": "flash",
+   "kind": "text",
+   "en": "Paid after the trip.",
+   "t": "行程结束后付款。"
+  },
+  {
+   "key": "flash.a[0]",
+   "tag": "a",
+   "section": "flash",
+   "kind": "text",
+   "en": "whitedesert813@gmail.com",
+   "t": "whitedesert813@gmail.com"
+  },
+  {
+   "key": "flash.div[0]",
+   "tag": "div",
+   "section": "flash",
+   "kind": "text",
+   "en": "Bedouin-run",
+   "t": "贝都因家庭经营"
+  },
+  {
+   "key": "wrap.div[2]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "What’s included",
+   "t": "包含什么"
+  },
+  {
+   "key": "eyebrow.h2[2]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Everything on this trip, in the price.",
+   "t": "这趟行程的所有东西，都在价格里。"
+  },
+  {
+   "key": "eyebrow.li[8]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Round-trip transportation from Cairo to Bahariya Oasis",
+   "t": "开罗到巴哈里亚绿洲的往返交通"
+  },
+  {
+   "key": "eyebrow.li[9]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "4x4 jeep safari throughout the desert",
+   "t": "全程四驱车走沙漠"
+  },
+  {
+   "key": "eyebrow.li[10]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Professional English-speaking desert guide",
+   "t": "专业英语沙漠向导"
+  },
+  {
+   "key": "eyebrow.li[11]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Two nights camping in the White Desert",
+   "t": "白沙漠露营两晚"
+  },
+  {
+   "key": "eyebrow.li[12]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Camping equipment: tents, plus a mattress, a sleeping bag and a blanket for each guest",
+   "t": "露营装备：帐篷，以及每位客人一张睡垫、一个睡袋和一条毯子"
+  },
+  {
+   "key": "eyebrow.li[13]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Meals during the tour: 2 breakfasts, 3 lunches and 2 dinners",
+   "t": "行程中的餐食：2顿早餐、3顿午餐和2顿晚餐"
+  },
+  {
+   "key": "eyebrow.li[14]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Bottled drinking water during the safari",
+   "t": "沙漠行程中的瓶装饮用水"
+  },
+  {
+   "key": "eyebrow.li[15]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Bedouin tea and traditional hospitality",
+   "t": "贝都因茶和传统待客"
+  },
+  {
+   "key": "eyebrow.li[16]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Applicable national park and camping permits",
+   "t": "适用的国家公园和露营许可"
+  },
+  {
+   "key": "eyebrow.h3[0]",
+   "tag": "h3",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Not in the price",
+   "t": "价格不含"
+  },
+  {
+   "key": "eyebrow.li[17]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Your hotel in Cairo before or after the trip",
+   "t": "行程前后你在开罗的酒店"
+  },
+  {
+   "key": "eyebrow.li[18]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Personal extras and souvenirs",
+   "t": "个人消费和纪念品"
+  },
+  {
+   "key": "eyebrow.li[19]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Tips for the team",
+   "t": "给团队的消费"
+  },
+  {
+   "key": "eyebrow.li[20]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Travel insurance",
+   "t": "旅行保险"
+  },
+  {
+   "key": "note-price.a[0]",
+   "tag": "a",
+   "section": "note-price",
+   "kind": "text",
+   "en": "booking and cancellation policy",
+   "t": "预订和取消规则"
+  },
+  {
+   "key": "note-price.a[1]",
+   "tag": "a",
+   "section": "note-price",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "在 WhatsApp 上问我们 →"
+  },
+  {
+   "key": "wrap.div[3]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Booking request",
+   "t": "预订询问"
+  },
+  {
+   "key": "eyebrow.h2[3]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Ask for your date.",
+   "t": "问你的日期。"
+  },
+  {
+   "key": "eyebrow.p[0]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Tell us your date, group size and where to collect you in Cairo. This opens WhatsApp with your details already filled in, and we reply with the exact price and availability.",
+   "t": "把日期、人数和开罗接你的地点告诉我们。这会打开 WhatsApp，你的信息已经填好，我们回你准确的价格和空位。"
+  },
+  {
+   "key": "eyebrow.span[0]",
+   "tag": "span",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Choose your date",
+   "t": "选你的日期"
+  },
+  {
+   "key": "eyebrow.button[0]",
+   "tag": "button",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Get my date on WhatsApp",
+   "t": "在 WhatsApp 上问我的日期"
+  },
+  {
+   "key": "wrap.p[1]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Video",
+   "t": "视频"
+  },
+  {
+   "key": "wrap.h2[0]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "See the trip before you book.",
+   "t": "预订前先看看这趟行程。"
+  },
+  {
+   "key": "wrap.p[2]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Ten seconds from a real 3-day Explorer trip, filmed from the 4x4.",
+   "t": "真实探索者三天行程的十秒钟，在四驱车里拍的。"
+  },
+  {
+   "key": "wrap.a[2]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Download it here",
+   "t": "在这里下载"
+  },
+  {
+   "key": "wrap.p[3]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Ten seconds, filmed on one of our trips from the 4x4. Tap to play; the sound is the engine.",
+   "t": "十秒钟，在我们其中一趟行程里从四驱车拍的。点一下播放；声音是发动机。"
+  },
+  {
+   "key": "wrap.div[4]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Reading the program",
+   "t": "读懂这个安排"
+  },
+  {
+   "key": "eyebrow.h2[4]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "What the middle day changes",
+   "t": "中间那天改变了什么"
+  },
+  {
+   "key": "eyebrow.p[1]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The 3-day trip is not the 2-day trip with an extra night bolted on. The extra day is spent inside the desert, and it changes the shape of the whole thing.",
+   "t": "三天行程不是两天行程后面硬加一晚。多出来的那天是在沙漠里面过的，它改变了整趟行程的形状。"
+  },
+  {
+   "key": "eyebrow.p[2]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "On the 2-day program, day 2 is a sunrise, a walk among the formations and then the road home. You see the White Desert twice, at the end of one day and the start of the next, with a drive in between. On this program there is a whole day in the middle that has no drive in it at all.",
+   "t": "两天行程里，第2天是看日出、在岩石之间走一走，然后上路回家。白沙漠你看到两次，一天结束时和第二天开始时，中间隔着一趟车。这个行程中间有一整天，完全不坐车。"
+  },
+  {
+   "key": "eyebrow.p[3]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "That day is the difference. Breakfast at the camp, then more of the formations, photography stops wherever the light is doing something worth stopping for, lunch out in the desert rather than back at the car, and the afternoon still ahead of you. By the time the second sunset comes you have seen the same landscape in morning light, in midday light and in evening light, which is three different places as far as the eye is concerned.",
+   "t": "差别就在那一天。营地吃早饭，然后接着看岩石，光在做什么值得停的事就停，午饭在外面吃而不是回到车边，下午还在你前面。等第二次日落来的时候，同一片风景你已经看过晨光、正午的光和傍晚的光，对眼睛来说那是三个不同的地方。"
+  },
+  {
+   "key": "eyebrow.p[4]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "It also means the second night is not a repeat of the first. The first night you arrive tired from the road and the camp is new. The second night you know where everything is, you have already found the spot you want to sit in, and the fire is a familiar thing rather than a novelty. Most people say the second night is the better one.",
+   "t": "这也意味着第二晚不是第一晚的重复。第一晚你从路上来，累了，营地是新的。第二晚你知道东西都在哪儿，想坐的位置你已经找到了，火不是新鲜事而是熟悉的东西。多数人说第二晚更好。"
+  },
+  {
+   "key": "eyebrow.h2[5]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "How the two nights differ",
+   "t": "两晚有什么不一样"
+  },
+  {
+   "key": "eyebrow.b[0]",
+   "tag": "b",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Night one",
+   "t": "第一晚"
+  },
+  {
+   "key": "eyebrow.b[1]",
+   "tag": "b",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Night two",
+   "t": "第二晚"
+  },
+  {
+   "key": "eyebrow.p[5]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Both nights are at the same camp in the White Desert, in tents with a mattress, a sleeping bag and a blanket for each guest, with dinner cooked on the fire and the same team looking after you. What changes is how much of the day belongs to you.",
+   "t": "两晚都在白沙漠同一个营地，帐篷里每位客人一张睡垫、一个睡袋和一条毯子，晚饭在火上做，照顾你的是同一个团队。变的是这一天有多少时间属于你。"
+  },
+  {
+   "key": "eyebrow.h2[6]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Who the three days suit",
+   "t": "三天适合谁"
+  },
+  {
+   "key": "eyebrow.p[6]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "It suits photographers, because the middle day is the one that gives you the light you came for at both ends of it. It suits families, because a day with no long drive is a day nobody has to sit still in a car. It suits anyone who has come a long way to be here and would rather not spend the second morning packing up.",
+   "t": "适合拍照的人，因为中间那天把你要的光给了你，前后两头都有。适合家庭，因为没有长途车的一天，谁都不用坐在车里不动。适合大老远来一趟、不想把第二天上午用来收拾行李的人。"
+  },
+  {
+   "key": "eyebrow.p[7]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "It does not suit a tight itinerary. Three days and two nights is three days of your trip, and if you are in Egypt for a week with Cairo, Luxor and Aswan already in it, the 2-day version is the honest choice. The 3-day trip is for people who have the time and want the desert to be the part they remember, not the part they squeezed in.",
+   "t": "不适合排得很紧的行程。三天两晚就是你行程里的三天，如果你在埃及只有一周，开罗、卢克索、阿斯旺都已经排进去了，那老实的选法是两天。三天是给有时间、并且希望沙漠成为自己记得的那一段、而不是挤出来的那一段的人。"
+  },
+  {
+   "key": "eyebrow.h2[7]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "What to bring for three days",
+   "t": "三天要带什么"
+  },
+  {
+   "key": "eyebrow.p[8]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Two nights at camp, one bag. There are no shops inside the reserve and nothing to buy at the camp, so what you bring is what you have. Water, tea and all meals come with the trip; the rest is yours.",
+   "t": "营地两晚，一个包。保护区里没有商店，营地也没有东西可买，所以你带来的就是你有的。水、茶和全部餐食都随行程；其余是你自己的事。"
+  },
+  {
+   "key": "eyebrow.p[9]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "A warm layer is the item people leave behind and regret, and on this trip it earns its place twice. Shoes that cope with sand matter more than shoes that look right in a photograph. A torch for the walk back to the tents, a power bank because there is nothing to plug into, and whatever you sleep in. Leave the suitcase in Cairo: the 4x4 carries what you bring, and a small bag is the right amount for two nights.",
+   "t": "人们最容易落下、然后后悔的就是一件保暖层，这趟行程里它要用两次。能进沙的鞋比照片里好看的鞋要紧。回帐篷路上用的手电，没有地方插电所以要带的充电宝，还有你睡觉穿的东西。行李箱留在开罗：四驱车装你带来的东西，两晚一个小的包正好。"
+  },
+  {
+   "key": "eyebrow.h2[8]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Dates, group size and paying",
+   "t": "日期、人数和付款"
+  },
+  {
+   "key": "eyebrow.p[10]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The trip runs from October to May. Group size is one to ten people, and the trip runs privately on the dates you choose.",
+   "t": "行程从10月走到5月。团队一至十人，按你选的日期私人出行。"
+  },
+  {
+   "key": "eyebrow.p[11]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The 3-day program is quoted on WhatsApp rather than printed here, because the date and the size of the group are what change it. Nothing is paid in advance, you pay after the trip, and if you cancel you owe nothing: the booking and cancellation policy sets that out in full.",
+   "t": "三天这个价格不在页面上写，在 WhatsApp 上报，因为改价格的是日期和人数。不提前收钱，行程结束后付款，取消也不用付钱：预订和取消规则把这些全写清了。"
+  },
+  {
+   "key": "eyebrow.p[12]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Send us the date you have in mind and we will tell you whether it is free. Pickup is at any address in Cairo you choose, around 07:00.",
+   "t": "把你想的那天发我们，我们告诉你有没有空。接人在你指定的开罗任何地点，7:00左右。"
+  },
+  {
+   "key": "wrap.h2[1]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Three days, hour by hour",
+   "t": "三天，逐小时"
+  },
+  {
+   "key": "wrap.p[4]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The itinerary tells you what happens. This is the same trip laid out as a timeline, so you can see where the driving sits and where the free time does.",
+   "t": "行程说做什么。这一段把同一趟行程排成时间线，你能看出车在哪儿、空闲在哪儿。"
+  },
+  {
+   "key": "middle-day-table.th[0]",
+   "tag": "th",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "When",
+   "t": "时间"
+  },
+  {
+   "key": "middle-day-table.th[1]",
+   "tag": "th",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "What happens",
+   "t": "做什么"
+  },
+  {
+   "key": "middle-day-table.th[2]",
+   "tag": "th",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Where you are",
+   "t": "你在哪里"
+  },
+  {
+   "key": "middle-day-table.td[0]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Day 1, around 07:00",
+   "t": "第1天，7:00左右"
+  },
+  {
+   "key": "middle-day-table.td[1]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Collection at your address in Cairo",
+   "t": "在你开罗的地址接你"
+  },
+  {
+   "key": "middle-day-table.td[2]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Cairo",
+   "t": "开罗"
+  },
+  {
+   "key": "middle-day-table.td[3]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Day 1, midday",
+   "t": "第1天，中午"
+  },
+  {
+   "key": "middle-day-table.td[4]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Bahariya Oasis, lunch, change to the 4x4",
+   "t": "巴哈里亚绿洲，午饭，换四驱车"
+  },
+  {
+   "key": "middle-day-table.td[5]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Bahariya",
+   "t": "巴哈里亚"
+  },
+  {
+   "key": "middle-day-table.td[6]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Day 1, afternoon",
+   "t": "第1天，下午"
+  },
+  {
+   "key": "middle-day-table.td[7]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Black Desert, Crystal Mountain, Agabat Valley",
+   "t": "黑沙漠、水晶山、阿加巴特谷"
+  },
+  {
+   "key": "middle-day-table.td[8]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "The reserve",
+   "t": "保护区"
+  },
+  {
+   "key": "middle-day-table.td[9]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Day 1, sunset",
+   "t": "第1天，日落"
+  },
+  {
+   "key": "middle-day-table.td[10]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Camp set up, dinner on the fire, first night",
+   "t": "营地扎好，晚饭在火上，第一晚"
+  },
+  {
+   "key": "middle-day-table.td[11]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "The camp",
+   "t": "营地"
+  },
+  {
+   "key": "middle-day-table.td[12]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Day 2, morning",
+   "t": "第2天，上午"
+  },
+  {
+   "key": "middle-day-table.td[13]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Breakfast, then the formations in morning light",
+   "t": "早饭，然后看晨光里的岩石"
+  },
+  {
+   "key": "middle-day-table.td[14]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "The reserve",
+   "t": "保护区"
+  },
+  {
+   "key": "middle-day-table.td[15]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Day 2, midday",
+   "t": "第2天，中午"
+  },
+  {
+   "key": "middle-day-table.td[16]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Lunch out in the desert, photography stops",
+   "t": "在沙漠里吃午饭，拍照停靠"
+  },
+  {
+   "key": "middle-day-table.td[17]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "The reserve",
+   "t": "保护区"
+  },
+  {
+   "key": "middle-day-table.td[18]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Day 2, afternoon",
+   "t": "第2天，下午"
+  },
+  {
+   "key": "middle-day-table.td[19]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "More of the park at your own pace, no driving",
+   "t": "按自己的速度继续逛公园，不坐车"
+  },
+  {
+   "key": "middle-day-table.td[20]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "The reserve",
+   "t": "保护区"
+  },
+  {
+   "key": "middle-day-table.td[21]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Day 2, sunset",
+   "t": "第2天，日落"
+  },
+  {
+   "key": "middle-day-table.td[22]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Second sunset, dinner, the fire, the sky",
+   "t": "第二次日落、晚饭、火、天空"
+  },
+  {
+   "key": "middle-day-table.td[23]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "The camp",
+   "t": "营地"
+  },
+  {
+   "key": "middle-day-table.td[24]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Day 3, sunrise",
+   "t": "第3天，日出"
+  },
+  {
+   "key": "middle-day-table.td[25]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Sunrise between the white rocks, breakfast",
+   "t": "白色岩石之间的日出，早饭"
+  },
+  {
+   "key": "middle-day-table.td[26]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "The camp",
+   "t": "营地"
+  },
+  {
+   "key": "middle-day-table.td[27]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Day 3, 17:00-18:00",
+   "t": "第3天，17:00-18:00"
+  },
+  {
+   "key": "middle-day-table.td[28]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Back at the same address in Cairo",
+   "t": "回到开罗同一个地址"
+  },
+  {
+   "key": "middle-day-table.td[29]",
+   "tag": "td",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Cairo",
+   "t": "开罗"
+  },
+  {
+   "key": "middle-day-table.h2[0]",
+   "tag": "h2",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "The camp, and what the night is like",
+   "t": "营地，以及夜晚是什么样"
+  },
+  {
+   "key": "middle-day-table.p[0]",
+   "tag": "p",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "The camp is set up by the team before you arrive, inside the reserve among the formations. Tents with a mattress, a sleeping bag and a blanket for each guest, a fire, dinner cooked on it, water and tea through the evening. There is a private toilet tent a short walk from the tents.",
+   "t": "营地是团队在你到之前扎好的，在保护区里面，岩石之间。帐篷里每位客人一张睡垫、一个睡袋和一条毯子，有火，晚饭在火上做，一晚上都有水和茶。离帐篷几步远有一个单独的厕所帐篷。"
+  },
+  {
+   "key": "middle-day-table.p[1]",
+   "tag": "p",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "What there is not: electricity, a shower, or a town anywhere near. That is the trade, and most people stop noticing it about an hour after sunset. The sky is the reason the night works. With no town lights, the stars come out in a way that people who live in cities have usually never seen, and the temperature drops enough that the fire is welcome rather than decorative.",
+   "t": "没有的是：电、淋浴，和附近任何镇子。这是交换，多数人日落后一小时就不在意了。这个夜晚成立的理由是天空。没有城镇灯光，星星出来的样子，住在城里的人通常从没见过，气温也降到火不只是好看而是受欢迎的程度。"
+  },
+  {
+   "key": "middle-day-table.p[2]",
+   "tag": "p",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Mornings at camp are quick and cold. Sunrise between the white rocks is a short walk from the tents, breakfast is at the camp, and then the day starts.",
+   "t": "营地的早晨又快又冷。白色岩石之间的日出离帐篷几步路，早饭在营地吃，然后一天开始。"
+  },
+  {
+   "key": "middle-day-table.h2[1]",
+   "tag": "h2",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "What the trip includes, and what it does not",
+   "t": "行程包含什么，不包含什么"
+  },
+  {
+   "key": "middle-day-table.p[3]",
+   "tag": "p",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Included: the round trip from Cairo to Bahariya and back to your address, the 4x4 through the reserve, a guide from Bahariya, the camp with tents, and each guest gets a mattress, a sleeping bag and a blanket, all meals on the trip, drinking water and tea, and the national park and camping permits.",
+   "t": "包含：开罗到巴哈里亚并送回你地址的往返、保护区里的四驱车、巴哈里亚的向导、带帐篷的营地，每位客人一张睡垫、一个睡袋和一条毯子，行程中的全部餐食，饮用水和茶，以及国家公园和露营许可。"
+  },
+  {
+   "key": "middle-day-table.p[4]",
+   "tag": "p",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Not included: your hotel in Cairo before or after the trip, personal extras and souvenirs, and tips for the team. Nothing is paid in advance and you settle the trip after it ends.",
+   "t": "不包含：行程前后你在开罗的酒店、个人消费和纪念品、给团队的小费。不提前收钱，行程结束后结账。"
+  },
+  {
+   "key": "middle-day-table.h2[2]",
+   "tag": "h2",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Small practical questions",
+   "t": "几个实际的小问题"
+  },
+  {
+   "key": "middle-day-table.b[0]",
+   "tag": "b",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Can we charge a phone?",
+   "t": "手机能充电吗？"
+  },
+  {
+   "key": "middle-day-table.b[1]",
+   "tag": "b",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Is there a phone signal?",
+   "t": "有手机信号吗？"
+  },
+  {
+   "key": "middle-day-table.b[2]",
+   "tag": "b",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Where do we wash?",
+   "t": "在哪里洗漱？"
+  },
+  {
+   "key": "middle-day-table.b[3]",
+   "tag": "b",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "What about luggage?",
+   "t": "行李怎么办？"
+  },
+  {
+   "key": "middle-day-table.b[4]",
+   "tag": "b",
+   "section": "middle-day-table",
+   "kind": "text",
+   "en": "Can the dates be changed?",
+   "t": "日期能改吗？"
+  },
+  {
+   "key": "wrap.h2[2]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Two days or three, for this trip",
+   "t": "这趟行程，两天还是三天"
+  },
+  {
+   "key": "wrap.p[5]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Almost everyone choosing this program is really choosing between two days and three. Here is the comparison, without the sales language.",
+   "t": "选这个行程的人，其实几乎都在两天和三天之间挑。比较放在这儿，不带推销话。"
+  },
+  {
+   "key": "explorer-compare.th[0]",
+   "tag": "th",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "2-day trip",
+   "t": "两天行程"
+  },
+  {
+   "key": "explorer-compare.th[1]",
+   "tag": "th",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "This trip",
+   "t": "这个行程"
+  },
+  {
+   "key": "explorer-compare.td[0]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "Length",
+   "t": "时长"
+  },
+  {
+   "key": "explorer-compare.td[1]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "2 Days / One Night Camping",
+   "t": "2天 / 露营1晚"
+  },
+  {
+   "key": "explorer-compare.td[2]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "3 days, 2 nights",
+   "t": "3天2晚"
+  },
+  {
+   "key": "explorer-compare.td[3]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "Time in the desert",
+   "t": "在沙漠里的时间"
+  },
+  {
+   "key": "explorer-compare.td[4]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "One afternoon and one morning",
+   "t": "一个下午和一个上午"
+  },
+  {
+   "key": "explorer-compare.td[5]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "Two afternoons, two mornings and a full day between them",
+   "t": "两个下午、两个上午，中间还有一整天"
+  },
+  {
+   "key": "explorer-compare.td[6]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "Nights at camp",
+   "t": "营地过夜"
+  },
+  {
+   "key": "explorer-compare.td[7]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "One",
+   "t": "一晚"
+  },
+  {
+   "key": "explorer-compare.td[8]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "Two",
+   "t": "两晚"
+  },
+  {
+   "key": "explorer-compare.td[9]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "Driving",
+   "t": "坐车"
+  },
+  {
+   "key": "explorer-compare.td[10]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "Cairo, the reserve, back the next day",
+   "t": "开罗、保护区，第二天回去"
+  },
+  {
+   "key": "explorer-compare.td[11]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "Cairo, the reserve, and a day with no driving in the middle",
+   "t": "开罗、保护区，中间有一天不坐车"
+  },
+  {
+   "key": "explorer-compare.td[12]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "Best if",
+   "t": "最好是当"
+  },
+  {
+   "key": "explorer-compare.td[13]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "You have two clear days in Cairo",
+   "t": "你在开罗有两个空出来的日子"
+  },
+  {
+   "key": "explorer-compare.td[14]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "You have three days and want the desert to be the trip",
+   "t": "你有三天，并且希望沙漠就是这趟行程"
+  },
+  {
+   "key": "explorer-compare.td[15]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "Price",
+   "t": "价格"
+  },
+  {
+   "key": "explorer-compare.td[16]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "Confirmed on WhatsApp",
+   "t": "在 WhatsApp 上确认"
+  },
+  {
+   "key": "explorer-compare.td[17]",
+   "tag": "td",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "Quoted for your group on WhatsApp",
+   "t": "按你的团队在 WhatsApp 上报价"
+  },
+  {
+   "key": "explorer-compare.h2[0]",
+   "tag": "h2",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "The week before you travel",
+   "t": "出发前那一周"
+  },
+  {
+   "key": "explorer-compare.p[0]",
+   "tag": "p",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "There is not much to do, which is the point. Confirm the pickup address in the chat if anything has changed, tell your hotel you will be out for two nights, and pack a small bag rather than a suitcase.",
+   "t": "没什么要做的，这正是重点。有变化就在聊天里确认一下接人地址，告诉酒店你两晚不在，然后打一个小包，别带行李箱。"
+  },
+  {
+   "key": "explorer-compare.p[1]",
+   "tag": "p",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "If you are coming from outside Egypt, check your entry requirements at the source rather than with us, since those rules are not ours to interpret. Bring your passport on the trip. Travel insurance is yours to arrange and is not part of the price.",
+   "t": "从埃及以外来的话，入境要求请到官方来源查，别问我们，那些规定不归我们解释。行程带上护照。旅行保险你自己办，不包含在价格里。"
+  },
+  {
+   "key": "explorer-compare.p[2]",
+   "tag": "p",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "If the weather turns unusually cold or unusually hot, we will tell you what to bring; desert nights in the middle of the season are cold enough that a warm layer is not optional.",
+   "t": "天气变得特别冷或特别热，我们会告诉你带什么；季节中间沙漠的夜里冷到保暖层不是可选项。"
+  },
+  {
+   "key": "explorer-compare.h2[1]",
+   "tag": "h2",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "What people say afterwards",
+   "t": "人回来以后怎么说"
+  },
+  {
+   "key": "explorer-compare.p[3]",
+   "tag": "p",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "The thing guests mention most is not a formation. It is the second night: sitting by the fire with nothing to do and nowhere to be, after a day that had no driving in it. That is what the third day buys, and it is the reason this program exists.",
+   "t": "客人提得最多的不是某块岩石。是第二晚：在一个不坐车的日子之后，坐在火边，没事可做，没地方要去。第三天买的就是这个，这个行程存在也是因为这个。"
+  },
+  {
+   "key": "explorer-compare.p[4]",
+   "tag": "p",
+   "section": "explorer-compare",
+   "kind": "text",
+   "en": "If you are weighing it up and cannot decide, tell us what your trip looks like and how many days you have. We would rather point you at the two-day trip than sell you three days you do not have room for.",
+   "t": "如果还在掂量、定不下来，把你整趟行程的样子和天数告诉我们。我们宁愿把你指向两天，也不愿卖给你三天而你没有那个时间。"
+  },
+  {
+   "key": "wrap.div[5]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Questions",
+   "t": "问题"
+  },
+  {
+   "key": "eyebrow.h2[9]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Before you book.",
+   "t": "预订之前。"
+  },
+  {
+   "key": "eyebrow.summary[0]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "How much does the White Desert Explorer cost?",
+   "t": "白沙漠探索者多少钱？"
+  },
+  {
+   "key": "eyebrow.p[13]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "For the 3-day trips we send the exact price on WhatsApp once we have your date and group size. The 2-day trip starts from $135 per person, and you pay after the trip. The date is yours to choose: send us the date and group size on WhatsApp and we confirm availability. The trip runs privately on the dates you choose. Nothing is paid in advance, and if you cancel you owe nothing.",
+   "t": "三天的行程，等我们有了你的日期和人数，就在 WhatsApp 上把准确价格发你。两天行程每人135美元起，行程结束后付款。日期你定：把日期和人数发到 WhatsApp，我们确认有没有空位。行程按你选的日期私人出行。不提前收钱，取消也不用付钱。"
+  },
+  {
+   "key": "eyebrow.summary[1]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "What is the difference between this and the 2-day trip?",
+   "t": "这个和两天行程有什么区别？"
+  },
+  {
+   "key": "eyebrow.p[14]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "This is the same route with a second night in the desert and a full day in the middle of it. On the 2-day trip you drive back to Cairo the morning after the first night.",
+   "t": "同一条路线，多了沙漠里的第二晚和中间的一整天。两天行程是第一晚之后的那个上午就开回开罗。"
+  },
+  {
+   "key": "eyebrow.summary[2]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "When does the trip run?",
+   "t": "行程什么时候走？"
+  },
+  {
+   "key": "eyebrow.p[15]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "October to May, with mild sunny days and cold, clear nights. Summer trips run on request.",
+   "t": "10月到5月，白天温和有太阳，夜里冷而通透。夏天的行程按需安排。"
+  },
+  {
+   "key": "eyebrow.summary[3]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Do I need camping or safari experience?",
+   "t": "需要有露营或沙漠经验吗？"
+  },
+  {
+   "key": "eyebrow.p[16]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "None. Our Bedouin guides handle the driving, the camp and the cooking. Bring warm layers for the night, sunscreen, sunglasses and a camera.",
+   "t": "不需要。开车、营地和做饭都是我们的贝都因向导来。你带夜里的保暖层、防晒、太阳镜和相机。"
+  },
+  {
+   "key": "eyebrow.summary[4]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "How do I book?",
+   "t": "怎么预订？"
+  },
+  {
+   "key": "eyebrow.p[17]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Message us on WhatsApp at +20 127 822 0004 with your date and group size. You talk directly with the team that runs the trips.",
+   "t": "把日期和人数发到 WhatsApp +20 127 822 0004。你直接跟跑行程的团队谈。"
+  },
+  {
+   "key": "eyebrow.a[6]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "在 WhatsApp 上问我们 →"
+  },
+  {
+   "key": "wrap.div[6]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "All four programs",
+   "t": "四个行程"
+  },
+  {
+   "key": "eyebrow.h2[10]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Other ways to do this trip.",
+   "t": "这趟行程的其他走法。"
+  },
+  {
+   "key": "eyebrow.p[18]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Every program starts and ends at any address in Cairo you choose, with the same Bedouin team and the same 4x4.",
+   "t": "每个行程都在你指定的开罗任何地点开始和结束，同一个贝都因团队，同一辆四驱车。"
+  },
+  {
+   "key": "eyebrow.a[7]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "01 · White Desert Safari",
+   "t": "01 · 白沙漠行程"
+  },
+  {
+   "key": "eyebrow.b[2]",
+   "tag": "b",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "02 · White Desert Explorer",
+   "t": "02 · 白沙漠探索者"
+  },
+  {
+   "key": "eyebrow.span[1]",
+   "tag": "span",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "you are here",
+   "t": "你在这里"
+  },
+  {
+   "key": "eyebrow.a[8]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "03 · White Desert & Bahariya Adventure",
+   "t": "03 · 白沙漠 & 巴哈里亚探索"
+  },
+  {
+   "key": "eyebrow.a[9]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "04 · White Desert, Bahariya & Gara Cave",
+   "t": "04 · 白沙漠、巴哈里亚 & 加拉洞"
+  },
+  {
+   "key": "wrap.h2[3]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Ready to sleep under the stars?",
+   "t": "准备好在星空下睡一晚了吗？"
+  },
+  {
+   "key": "wrap.p[6]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Send us your date on WhatsApp. We answer with the price, the open dates and everything you need to know.",
+   "t": "把日期发到 WhatsApp。我们回你价格、可走的日期和你要知道的一切。"
+  },
+  {
+   "key": "wrap.a[3]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Leave a review on Google",
+   "t": "在 Google 上留个评价"
+  },
+  {
+   "key": "wrap.div[7]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Find us",
+   "t": "找到我们"
+  },
+  {
+   "key": "eyebrow.h2[11]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Where else to find us",
+   "t": "还能在哪里找到我们"
+  },
+  {
+   "key": "eyebrow.p[19]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Our accounts on the platforms you already use, and the listings you can check before you book.",
+   "t": "我们在你已经在用的那些平台上的账号，以及你预订前可以核对的收录页。"
+  },
+  {
+   "key": "wrap.div[8]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Departure dates",
+   "t": "出发日期"
+  },
+  {
+   "key": "eyebrow.h2[12]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Dates you can join",
+   "t": "可以加入的日期"
+  },
+  {
+   "key": "eyebrow.p[20]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Confirmed departures for this programme. Message us to hold a place.",
+   "t": "这个行程已确认的出发日期。想留位子给我们发消息。"
+  },
+  {
+   "key": "wrap.h2[4]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "What guests say",
+   "t": "客人怎么说"
+  },
+  {
+   "key": "wrap.p[7]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "5.0 ★ · 15 reviews",
+   "t": "5.0 ★ · 15条评价"
+  },
+  {
+   "key": "trate.p[0]",
+   "tag": "p",
+   "section": "trate",
+   "kind": "text",
+   "en": "★★★★★",
+   "t": "★★★★★"
+  },
+  {
+   "key": "trate.span[0]",
+   "tag": "span",
+   "section": "trate",
+   "kind": "text",
+   "en": "Tripadvisor",
+   "t": "Tripadvisor"
+  },
+  {
+   "key": "trate.a[0]",
+   "tag": "a",
+   "section": "trate",
+   "kind": "text",
+   "en": "All 15 reviews on TripAdvisor →",
+   "t": "TripAdvisor 上全部15条评价 →"
+  },
+  {
+   "key": "enq.h2[0]",
+   "tag": "h2",
+   "section": "enq",
+   "kind": "text",
+   "en": "Tell us your date",
+   "t": "告诉我们你的日期"
+  },
+  {
+   "key": "enq.span[0]",
+   "tag": "span",
+   "section": "enq",
+   "kind": "text",
+   "en": "Your name",
+   "t": "你的名字"
+  },
+  {
+   "key": "enq.span[1]",
+   "tag": "span",
+   "section": "enq",
+   "kind": "text",
+   "en": "Your date",
+   "t": "你的日期"
+  },
+  {
+   "key": "enq.span[2]",
+   "tag": "span",
+   "section": "enq",
+   "kind": "text",
+   "en": "People",
+   "t": "人数"
+  },
+  {
+   "key": "enq.span[3]",
+   "tag": "span",
+   "section": "enq",
+   "kind": "text",
+   "en": "Phone",
+   "t": "电话"
+  },
+  {
+   "key": "enq-actions.button[0]",
+   "tag": "button",
+   "section": "enq-actions",
+   "kind": "text",
+   "en": "Send enquiry",
+   "t": "发送询问"
+  },
+  {
+   "key": "sticky.p[0]",
+   "tag": "p",
+   "section": "sticky",
+   "kind": "text",
+   "en": "We answer within one working day.",
+   "t": "我们一个工作日内回复。"
+  },
+  {
+   "key": "sticky.a[0]",
+   "tag": "a",
+   "section": "sticky",
+   "kind": "text",
+   "en": "Send enquiry",
+   "t": "发送询问"
+  },
+  {
+   "key": "waCta.span[0]",
+   "tag": "span",
+   "section": "waCta",
+   "kind": "text",
+   "en": "★ 5.0 on TripAdvisor · We answer on WhatsApp within 10 minutes, 24 hours a day.",
+   "t": "★ TripAdvisor 5.0 · 我们在 WhatsApp 上全天24小时、10分钟内回复。"
+  },
+  {
+   "key": "waCta.a[0]",
+   "tag": "a",
+   "section": "waCta",
+   "kind": "text",
+   "en": "Free guide (PDF)",
+   "t": "免费指南（PDF）"
+  },
+  {
+   "key": "wdCookie.p[0]",
+   "tag": "p",
+   "section": "wdCookie",
+   "kind": "text",
+   "en": "We use cookies to see how the site is used. Nothing is shared for advertising.",
+   "t": "我们用 Cookie 看网站被怎么使用。不会为广告分享任何东西。"
+  },
+  {
+   "key": "wd-btns.button[0]",
+   "tag": "button",
+   "section": "wd-btns",
+   "kind": "text",
+   "en": "Accept",
+   "t": "接受"
+  },
+  {
+   "key": "wd-btns.button[1]",
+   "tag": "button",
+   "section": "wd-btns",
+   "kind": "text",
+   "en": "Decline",
+   "t": "拒绝"
+  },
+  {
+   "key": "wd-btns.a[0]",
+   "tag": "a",
+   "section": "wd-btns",
+   "kind": "text",
+   "en": "how to choose",
+   "t": "怎么挑"
+  },
+  {
+   "key": "wrap.h2[5]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Where this trip goes next",
+   "t": "这趟行程接下来去哪"
+  },
+  {
+   "key": "wrap.a[4]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The White Desert, the place",
+   "t": "白沙漠，这个地方"
+  },
+  {
+   "key": "wrap.a[5]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Is the White Desert worth it?",
+   "t": "白沙漠值得去吗？"
+  },
+  {
+   "key": "wrap.a[6]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Overnight camping in the White Desert from Cairo",
+   "t": "从开罗去白沙漠露营过夜"
+  },
+  {
+   "key": "wrap.a[7]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The best time to visit the White Desert",
+   "t": "去白沙漠最好的时间"
+  },
+  {
+   "key": "wrap.a[8]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "What to pack for a night in the White Desert",
+   "t": "白沙漠过一夜要带什么"
+  },
+  {
+   "key": "wrap.a[9]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The Black Desert, Egypt",
+   "t": "埃及黑沙漠"
+  },
+  {
+   "key": "wrap.a[10]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "White Desert tour price",
+   "t": "白沙漠行程价格"
+  },
+  {
+   "key": "wrap.a[11]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Bahariya White Desert tour",
+   "t": "巴哈里亚白沙漠行程"
+  },
+  {
+   "key": "wrap.a[12]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Three-day White Desert safari with Gara Cave",
+   "t": "带加拉洞的白沙漠三天行程"
+  },
+  {
+   "key": "wrap.a[13]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Pickup in Cairo",
+   "t": "开罗接送"
+  },
+  {
+   "key": "wrap.a[14]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Stargazing in the White Desert",
+   "t": "白沙漠观星"
+  },
+  {
+   "key": "wrap.a[15]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "White Desert photography tour",
+   "t": "白沙漠摄影行程"
+  },
+  {
+   "key": "wrap.a[16]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "White Desert travel guides",
+   "t": "白沙漠旅行指南"
+  },
+  {
+   "key": "wrap.a[17]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Reviews from real trips",
+   "t": "真实行程的评价"
+  },
+  {
+   "key": "wrap.a[18]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "All White Desert questions",
+   "t": "白沙漠的所有问题"
+  },
+  {
+   "key": "wrap.a[19]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "New Year in the White Desert",
+   "t": "白沙漠跨年"
+  },
+  {
+   "key": "wrap.a[20]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Valentine's in the White Desert",
+   "t": "白沙漠情人节"
+  },
+  {
+   "key": "wrap.a[21]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Orthodox Christmas in the White Desert",
+   "t": "白沙漠东正教圣诞节"
+  },
+  {
+   "key": "wrap.b[1]",
+   "tag": "b",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "footnav.a[0]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "Home",
+   "t": "首页"
+  },
+  {
+   "key": "footnav.a[1]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "Itinerary",
+   "t": "路线"
+  },
+  {
+   "key": "footnav.a[2]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "Full program",
+   "t": "完整安排"
+  },
+  {
+   "key": "footnav.a[3]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "FAQ",
+   "t": "常见问题"
+  },
+  {
+   "key": "footguides.a[0]",
+   "tag": "a",
+   "section": "footguides",
+   "kind": "text",
+   "en": "All guides",
+   "t": "全部指南"
+  },
+  {
+   "key": "social.a[0]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Instagram",
+   "t": "Instagram"
+  },
+  {
+   "key": "social.a[1]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Facebook",
+   "t": "Facebook"
+  },
+  {
+   "key": "social.a[2]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "TripAdvisor",
+   "t": "TripAdvisor"
+  },
+  {
+   "key": "social.a[3]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "WhatsApp +20 127 822 0004",
+   "t": "WhatsApp +20 127 822 0004"
+  },
+  {
+   "key": "social.a[4]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "LINE",
+   "t": "LINE"
+  },
+  {
+   "key": "social.a[5]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "KakaoTalk",
+   "t": "KakaoTalk"
+  },
+  {
+   "key": "social.a[6]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Web Story",
+   "t": "Web Story"
+  },
+  {
+   "key": "social.a[7]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Brownbook",
+   "t": "Brownbook"
+  },
+  {
+   "key": "social.a[8]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Tradel",
+   "t": "Tradel"
+  },
+  {
+   "key": "social.a[9]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Linktree",
+   "t": "Linktree"
+  },
+  {
+   "key": "social.a[10]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Flickr",
+   "t": "Flickr"
+  },
+  {
+   "key": "social.a[11]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Reddit",
+   "t": "Reddit"
+  },
+  {
+   "key": "social.a[12]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Atlas Obscura",
+   "t": "Atlas Obscura"
+  },
+  {
+   "key": "social.a[13]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "WorldTourOperators",
+   "t": "WorldTourOperators"
+  },
+  {
+   "key": "social.a[14]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Storeboard",
+   "t": "Storeboard"
+  },
+  {
+   "key": "social.a[15]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "LinkCentre",
+   "t": "LinkCentre"
+  },
+  {
+   "key": "social.a[16]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Booking & payment",
+   "t": "预订与付款"
+  },
+  {
+   "key": "social.small[0]",
+   "tag": "small",
+   "section": "social",
+   "kind": "text",
+   "en": "© 2026 Explore White Desert · Cairo, Egypt · Office: open 24 hours, every day · All photos from our own trips",
+   "t": "© 2026 Explore White Desert · 埃及开罗 · 办公室：每天24小时开放 · 所有照片都来自我们自己的行程"
+  },
+  {
+   "key": "foot-meta.a[0]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "foot-meta.a[1]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "+20 127 822 0004",
+   "t": "+20 127 822 0004"
+  },
+  {
+   "key": "foot-meta.span[0]",
+   "tag": "span",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "We reply on WhatsApp within 10 minutes, 24 hours a day.",
+   "t": "我们在 WhatsApp 上全天24小时、10分钟内回复。"
+  },
+  {
+   "key": "foot-meta.a[2]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "Privacy",
+   "t": "隐私"
+  },
+  {
+   "key": "foot-meta.a[3]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "Terms",
+   "t": "条款"
+  },
+  {
+   "key": "foot-meta.a[4]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "All pages",
+   "t": "所有页面"
+  },
+  {
+   "key": "ewdNavPanel.button[0]",
+   "tag": "button",
+   "section": "ewdNavPanel",
+   "kind": "text",
+   "en": "Close",
+   "t": "关闭"
+  },
+  {
+   "key": "ewd-nav-in.a[0]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "2 Days / One Night Camping",
+   "t": "2天 / 露营1晚"
+  },
+  {
+   "key": "ewd-nav-in.a[1]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Tours",
+   "t": "行程"
+  },
+  {
+   "key": "ewd-nav-in.a[2]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Destinations",
+   "t": "目的地"
+  },
+  {
+   "key": "ewd-nav-in.a[3]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "How to book",
+   "t": "怎么预订"
+  },
+  {
+   "key": "ewd-nav-in.a[4]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Hotels and pickup",
+   "t": "酒店与接送"
+  },
+  {
+   "key": "ewd-nav-in.a[5]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Guides",
+   "t": "指南"
+  },
+  {
+   "key": "ewd-nav-in.a[6]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "The desert",
+   "t": "沙漠"
+  },
+  {
+   "key": "ewd-nav-in.a[7]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "About",
+   "t": "关于我们"
+  },
+  {
+   "key": "ewd-nav-in.a[8]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Contact",
+   "t": "联系我们"
+  },
+  {
+   "key": "ewd-langs.a[0]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "English",
+   "t": "English"
+  },
+  {
+   "key": "ewd-langs.a[1]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "العربية",
+   "t": "العربية"
+  },
+  {
+   "key": "ewd-langs.a[2]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Deutsch",
+   "t": "Deutsch"
+  },
+  {
+   "key": "ewd-langs.a[3]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Français",
+   "t": "Français"
+  },
+  {
+   "key": "ewd-langs.a[4]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Español",
+   "t": "Español"
+  },
+  {
+   "key": "ewd-langs.a[5]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Italiano",
+   "t": "Italiano"
+  },
+  {
+   "key": "ewd-langs.a[6]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Português",
+   "t": "Português"
+  },
+  {
+   "key": "ewd-langs.a[7]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Nederlands",
+   "t": "Nederlands"
+  },
+  {
+   "key": "ewd-langs.a[8]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Dansk",
+   "t": "Dansk"
+  },
+  {
+   "key": "ewd-langs.a[9]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Svenska",
+   "t": "Svenska"
+  },
+  {
+   "key": "ewd-langs.a[10]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Polski",
+   "t": "Polski"
+  },
+  {
+   "key": "ewd-langs.a[11]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Čeština",
+   "t": "Čeština"
+  },
+  {
+   "key": "ewd-langs.a[12]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Русский",
+   "t": "Русский"
+  },
+  {
+   "key": "ewd-langs.a[13]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Türkçe",
+   "t": "Türkçe"
+  },
+  {
+   "key": "ewd-langs.a[14]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "日本語",
+   "t": "日本語"
+  },
+  {
+   "key": "ewd-langs.a[15]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "한국어",
+   "t": "한국어"
+  },
+  {
+   "key": "ewd-langs.a[16]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "中文",
+   "t": "中文"
+  },
+  {
+   "key": "nav-right.cta[0].label",
+   "tag": "cta",
+   "section": "nav-right",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "t": ""
+  },
+  {
+   "key": "crumb.cta[0].label",
+   "tag": "cta",
+   "section": "crumb",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "t": ""
+  },
+  {
+   "key": "flash.cta[0].label",
+   "tag": "cta",
+   "section": "flash",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "t": ""
+  },
+  {
+   "key": "wrap.cta[0].label",
+   "tag": "cta",
+   "section": "wrap",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "t": ""
+  }
+ ]
+}
