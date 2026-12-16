@@ -2,7 +2,7 @@
  "page": "white-desert-safari-2-days",
  "reference": "en",
  "locale": "ar",
- "count": 684,
+ "count": 716,
  "keys": [
   {
    "key": "head.title[0]",
@@ -4914,7 +4914,7 @@
    "section": "es",
    "kind": "mixed",
    "en": "{span}The White Desert{/span}{span}Two guests at sunset{/span}",
-   "t": "{span}الجيزة{/span}{span}الأهرامات والجمل{/span}"
+   "t": "{span}الصحراء البيضاء{/span}{span}ضيفان عند الغروب{/span}"
   },
   {
    "key": "es.li[1].mixed",
@@ -4922,7 +4922,7 @@
    "section": "es",
    "kind": "mixed",
    "en": "{span}The Black Desert{/span}{span}The black volcano{/span}",
-   "t": "{span}الجيزة{/span}{span}المتحف المصري الكبير{/span}"
+   "t": "{span}الصحراء السوداء{/span}{span}البركان الأسود{/span}"
   },
   {
    "key": "es.li[2].mixed",
@@ -4930,7 +4930,7 @@
    "section": "es",
    "kind": "mixed",
    "en": "{span}The White Desert{/span}{span}The dune and the feather cloud{/span}",
-   "t": "{span}الجيزة{/span}{span}رمسيس الثاني في القاعة الكبرى{/span}"
+   "t": "{span}الصحراء البيضاء{/span}{span}الكثيب وسحابة الريش{/span}"
   },
   {
    "key": "es.li[3].mixed",
@@ -4938,7 +4938,7 @@
    "section": "es",
    "kind": "mixed",
    "en": "{span}Crystal Mountain{/span}{span}The dripped stone{/span}",
-   "t": "{span}الجيزة{/span}{span}الأهرامات عبر المتحف{/span}"
+   "t": "{span}جبل الكريستال{/span}{span}الحجر المتدلي{/span}"
   },
   {
    "key": "es.li[4].mixed",
@@ -4946,7 +4946,7 @@
    "section": "es",
    "kind": "mixed",
    "en": "{span}The White Desert{/span}{span}The spire and the storm{/span}",
-   "t": "{span}سقارة{/span}{span}الهرم المدرّج{/span}"
+   "t": "{span}الصحراء البيضاء{/span}{span}القمة والعاصفة{/span}"
   },
   {
    "key": "es.li[5].mixed",
@@ -4954,7 +4954,7 @@
    "section": "es",
    "kind": "mixed",
    "en": "{span}The Moon Cave{/span}{span}The arch from inside{/span}",
-   "t": "{span}البحرية{/span}{span}الصحراء السوداء{/span}"
+   "t": "{span}كهف القمر{/span}{span}القوس من الداخل{/span}"
   },
   {
    "key": "es.li[6].mixed",
@@ -4962,7 +4962,7 @@
    "section": "es",
    "kind": "mixed",
    "en": "{span}The White Desert{/span}{span}The mushroom at sunset{/span}",
-   "t": "{span}البحرية{/span}{span}جبل الكريستال{/span}"
+   "t": "{span}الصحراء البيضاء{/span}{span}الفطر عند الغروب{/span}"
   },
   {
    "key": "es.li[7].mixed",
@@ -4970,7 +4970,7 @@
    "section": "es",
    "kind": "mixed",
    "en": "{span}The camp{/span}{span}The tent at sunset{/span}",
-   "t": "{span}الصحراء البيضاء{/span}{span}الصحراء البيضاء عند الغروب{/span}"
+   "t": "{span}المخيم{/span}{span}الخيمة عند الغروب{/span}"
   },
   {
    "key": "es.li[8].mixed",
@@ -5475,6 +5475,262 @@
    "kind": "label",
    "en": "Book on WhatsApp",
    "t": "احجز عبر واتساب"
+  },
+  {
+   "key": "sub.run[0].run",
+   "tag": "run",
+   "section": "sub",
+   "kind": "run",
+   "en": "Prefer email?",
+   "t": "تفضل البريد الإلكتروني؟"
+  },
+  {
+   "key": "wmo-body.run[0].run",
+   "tag": "run",
+   "section": "wmo-body",
+   "kind": "run",
+   "en": "Dozens of small hills and mesas capped with dark volcanic rock and iron-rich stone, scattered over orange sand, roughly 50 km along the desert road toward Farafra. From a distance the whole landscape looks dusted black. You can climb one of the smaller hills for a panorama over the dark cones.",
+   "t": "عشرات التلال والهضاب الصغيرة المغطاة بصخور بركانية داكنة وحجر غني بالحديد، متناثرة على رمل برتقالي، نحو 50 كم على طريق الصحراء باتجاه الفرافرة. من بعيد يبدو المشهد كله مغطى بالغبار الأسود. يمكنك الصعود إلى أحد التلال الصغيرة لمشهد بانورامي على المخاريط الداكنة."
+  },
+  {
+   "key": "wmo-body.run[1].run",
+   "tag": "run",
+   "section": "wmo-body",
+   "kind": "run",
+   "en": "A natural spring between the dunes, a cold swim or a stretch of the legs in the middle of the drive.",
+   "t": "عين طبيعية بين الكثبان، وسباحة باردة أو فرصة لتحريك الساقين في منتصف الطريق."
+  },
+  {
+   "key": "wmo-body.run[2].run",
+   "tag": "run",
+   "section": "wmo-body",
+   "kind": "run",
+   "en": "A ridge of natural quartz in the sand, and the point where the light starts to behave differently.",
+   "t": "حرف من الكوارتز الطبيعي في الرمل، والنقطة التي يبدأ فيها الضوء بالتغير."
+  },
+  {
+   "key": "wmo-body.run[3].run",
+   "tag": "run",
+   "section": "wmo-body",
+   "kind": "run",
+   "en": "The golden cliffs, and the last stop before the ground turns white.",
+   "t": "الجروف الذهبية، وآخر وقفة قبل أن يبيضّ الأرض."
+  },
+  {
+   "key": "wmo-body.run[4].run",
+   "tag": "run",
+   "section": "wmo-body",
+   "kind": "run",
+   "en": "From Cairo it is",
+   "t": "من القاهرة هي"
+  },
+  {
+   "key": "wmo-body.run[5].run",
+   "tag": "run",
+   "section": "wmo-body",
+   "kind": "run",
+   "en": "in a week that is otherwise pyramids and museums: leave in the morning, sleep in the desert, and be back the next evening with a day and a half to spare. From Luxor or Hurghada the logistics are longer, and we run separate pages for those routes because the pickup and the driving time are different. From Alexandria it is a long day before the trip even starts.",
+   "t": "في أسبوع هو غير ذلك أهرامات ومتاحف: اخرج في الصباح، ونم في الصحراء، وعد في مساء اليوم التالي بيوم ونصف في يدك. من الأقصر أو الغردقة تكون الترتيبات أطول، ولدينا صفحات منفصلة لتلك الطرق لأن الاستقبال ووقت القيادة مختلفان. ومن الإسكندرية يكون يومًا طويلًا قبل أن تبدأ الرحلة أصلًا."
+  },
+  {
+   "key": "wrap.run[0].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "Your browser cannot play this video.",
+   "t": "متصفحك لا يستطيع تشغيل هذا الفيديو."
+  },
+  {
+   "key": "stars.run[0].run",
+   "tag": "run",
+   "section": "stars",
+   "kind": "run",
+   "en": "We are listed on TripAdvisor as",
+   "t": "نحن مدرجون على TripAdvisor باسم"
+  },
+  {
+   "key": "stars.run[1].run",
+   "tag": "run",
+   "section": "stars",
+   "kind": "run",
+   "en": "in Bahariya Oasis. Every review is from travelers who did this trip with us.",
+   "t": "في واحة البحرية. كل تقييم من مسافرين قاموا بهذه الرحلة معنا."
+  },
+  {
+   "key": "wrap.run[1].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "Travelled with us?",
+   "t": "سافرت معنا؟"
+  },
+  {
+   "key": "wrap.run[2].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": ". It helps other travellers find us.",
+   "t": ". يساعد مسافرين آخرين على الوصول إلينا."
+  },
+  {
+   "key": "wrap.run[3].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": ": what it is, where it is and how a visit works",
+   "t": ": ما هي، وأين تقع، وكيف تسير الزيارة"
+  },
+  {
+   "key": "wrap.run[4].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the honest answer, including who should skip it.",
+   "t": "- الإجابة الصادقة، بمن فيهم من الأفضل ألا يقوم بها."
+  },
+  {
+   "key": "wrap.run[5].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the night section on its own, hour by hour.",
+   "t": "- قسم الليل وحده، ساعة بساعة."
+  },
+  {
+   "key": "wrap.run[6].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- month by month, and what the khamsin does to a date.",
+   "t": "- شهرًا بشهر، وما يفعله الخماسين بالموعد."
+  },
+  {
+   "key": "wrap.run[7].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the short list, and what to leave at the hotel.",
+   "t": "- القائمة القصيرة، وما تتركه في الفندق."
+  },
+  {
+   "key": "wrap.run[8].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the volcanic hills and the cold spring on the way in.",
+   "t": "- التلال البركانية والعين الباردة في الطريق."
+  },
+  {
+   "key": "wrap.run[9].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- what changes the cost, and what each program includes.",
+   "t": "- ما يغيّر السعر، وما يشمله كل برنامج."
+  },
+  {
+   "key": "wrap.run[10].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the camp and the chalk rocks around it.",
+   "t": "- المخيم وصخور الطباشير حوله."
+  },
+  {
+   "key": "wrap.run[11].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- two nights, one of them at the cave.",
+   "t": "- ليلتان، إحداهما في الكهف."
+  },
+  {
+   "key": "wrap.run[12].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- where we can meet you, and when.",
+   "t": "- أين يمكن أن نلتقي بك، ومتى."
+  },
+  {
+   "key": "wrap.run[13].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- what the sky does after dark.",
+   "t": "- ما تفعله السماء بعد الغروب."
+  },
+  {
+   "key": "wrap.run[14].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- for travellers carrying a camera.",
+   "t": "- للمسافرين الذين يحملون كاميرا."
+  },
+  {
+   "key": "wrap.run[15].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- practical answers before you book.",
+   "t": "- إجابات عملية قبل الحجز."
+  },
+  {
+   "key": "wrap.run[16].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- what guests wrote afterwards.",
+   "t": "- ما كتبه الضيوف بعد الرحلة."
+  },
+  {
+   "key": "wrap.run[17].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- weather, roads, luggage, dates.",
+   "t": "- الطقس والطرق والأمتعة والمواعيد."
+  },
+  {
+   "key": "wrap.run[18].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the 31 December departure.",
+   "t": "- رحلة 31 ديسمبر."
+  },
+  {
+   "key": "wrap.run[19].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- February nights under the stars.",
+   "t": "- ليالي فبراير تحت النجوم."
+  },
+  {
+   "key": "wrap.run[20].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the 7 January dates.",
+   "t": "- مواعيد 7 يناير."
+  },
+  {
+   "key": "foot-meta.run[0].run",
+   "tag": "run",
+   "section": "foot-meta",
+   "kind": "run",
+   "en": "9 Othman El Aref Street, Bawiti, Bahariya Oasis, Giza Governorate, Egypt",
+   "t": "9 شارع عثمان العارف، الباويطي، واحة البحرية، محافظة الجيزة، مصر"
+  },
+  {
+   "key": "foot-meta.run[1].run",
+   "tag": "run",
+   "section": "foot-meta",
+   "kind": "run",
+   "en": "WhatsApp",
+   "t": "WhatsApp"
   }
  ]
 }

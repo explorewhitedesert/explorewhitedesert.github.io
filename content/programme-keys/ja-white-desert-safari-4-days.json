@@ -3,7 +3,7 @@
  "reference": "en",
  "locale": "ja",
  "source": "english template",
- "count": 300,
+ "count": 358,
  "keys": [
   {
    "key": "head.title[0]",
@@ -2404,6 +2404,470 @@
    "kind": "label",
    "en": "Book on WhatsApp",
    "t": "WhatsAppで予約"
+  },
+  {
+   "key": "page.div[0].mixed",
+   "tag": "div",
+   "section": "page",
+   "kind": "mixed",
+   "en": "{span}★ 5.0 on TripAdvisor (15){/span}{span}{a}WhatsApp{/a}{/span}",
+   "t": "{span}★ TripAdvisorで5.0（15件）{/span}{span}{a}WhatsApp{/a}{/span}"
+  },
+  {
+   "key": "es.li[0].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}Bahariya{/span}{span}English Mountain{/span}",
+   "t": "{span}バハリヤ{/span}{span}イングリッシュ・マウンテン{/span}"
+  },
+  {
+   "key": "es.li[1].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}Bahariya{/span}{span}The Black Desert{/span}",
+   "t": "{span}バハリヤ{/span}{span}黒砂漠{/span}"
+  },
+  {
+   "key": "es.li[2].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}Bahariya{/span}{span}El Heiz{/span}",
+   "t": "{span}バハリヤ{/span}{span}エル・ヘイズ{/span}"
+  },
+  {
+   "key": "es.li[3].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}Bahariya{/span}{span}The Cold Spring{/span}",
+   "t": "{span}バハリヤ{/span}{span}冷たい泉{/span}"
+  },
+  {
+   "key": "es.li[4].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}Bahariya{/span}{span}Crystal Mountain{/span}",
+   "t": "{span}バハリヤ{/span}{span}クリスタルマウンテン{/span}"
+  },
+  {
+   "key": "es.li[5].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The White Desert{/span}{span}Agabat Valley{/span}",
+   "t": "{span}白砂漠{/span}{span}アガバット渓谷{/span}"
+  },
+  {
+   "key": "es.li[6].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The White Desert{/span}{span}The White Desert at sunset{/span}",
+   "t": "{span}白砂漠{/span}{span}夕暮れの白砂漠{/span}"
+  },
+  {
+   "key": "es.li[7].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The White Desert{/span}{span}The camp at night{/span}",
+   "t": "{span}白砂漠{/span}{span}夜のキャンプ{/span}"
+  },
+  {
+   "key": "es.li[8].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The White Desert{/span}{span}The Mushroom and the Chicken{/span}",
+   "t": "{span}白砂漠{/span}{span}マッシュルームとチキン{/span}"
+  },
+  {
+   "key": "es.li[9].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}Bahariya{/span}{span}Salt Lake{/span}",
+   "t": "{span}バハリヤ{/span}{span}塩湖{/span}"
+  },
+  {
+   "key": "es.li[10].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}Bahariya{/span}{span}Palm Groves{/span}",
+   "t": "{span}バハリヤ{/span}{span}ヤシの木立{/span}"
+  },
+  {
+   "key": "eyebrow.summary[9].mixed",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{span}1{/span}{span}Day 1 - Cairo to Bahariya Oasis & White Desert{/span}",
+   "t": "{span}1{/span}{span}1日目 - カイロからバハリヤ・オアシスと白砂漠へ{/span}"
+  },
+  {
+   "key": "eyebrow.summary[10].mixed",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{span}2{/span}{span}Day 2 - Exploring the White Desert{/span}",
+   "t": "{span}2{/span}{span}2日目 - 白砂漠を巡る{/span}"
+  },
+  {
+   "key": "eyebrow.summary[11].mixed",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{span}3{/span}{span}Day 3 - White Desert to Bahariya Oasis{/span}",
+   "t": "{span}3{/span}{span}3日目 - 白砂漠からバハリヤ・オアシスへ{/span}"
+  },
+  {
+   "key": "eyebrow.summary[12].mixed",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{span}4{/span}{span}Day 4 - Bahariya Oasis to Cairo{/span}",
+   "t": "{span}4{/span}{span}4日目 - バハリヤ・オアシスからカイロへ{/span}"
+  },
+  {
+   "key": "eyebrow.li[48].mixed",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}01 · White Desert Safari{/a} · 2 Days / One Night Camping",
+   "t": "{a}01 · 白砂漠サファリ{/a} · 2日間 / 1泊キャンプ"
+  },
+  {
+   "key": "eyebrow.li[49].mixed",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}02 · White Desert Explorer{/a} · 3 days / 2 nights",
+   "t": "{a}02 · 白砂漠エクスプローラー{/a} · 3日間 / 2泊"
+  },
+  {
+   "key": "eyebrow.li[50].mixed",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}03 · White Desert & Bahariya Adventure{/a} · 3 days / 2 nights",
+   "t": "{a}03 · 白砂漠とバハリヤの冒険{/a} · 3日間 / 2泊"
+  },
+  {
+   "key": "eyebrow.li[51].mixed",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}04 · White Desert, Bahariya & Gara Cave{/a} · 3 days / 2 nights",
+   "t": "{a}04 · 白砂漠・バハリヤ・ガラ洞窟{/a} · 3日間 / 2泊"
+  },
+  {
+   "key": "stars.p[3].mixed",
+   "tag": "p",
+   "section": "stars",
+   "kind": "mixed",
+   "en": "{b}Anaëlle O{/b} · TripAdvisor, November 2026",
+   "t": "{b}Anaëlle O{/b} · TripAdvisor、2026年11月"
+  },
+  {
+   "key": "stars.p[4].mixed",
+   "tag": "p",
+   "section": "stars",
+   "kind": "mixed",
+   "en": "{b}Flo K{/b} · TripAdvisor, November 2026",
+   "t": "{b}Flo K{/b} · TripAdvisor、2026年11月"
+  },
+  {
+   "key": "stars.p[5].mixed",
+   "tag": "p",
+   "section": "stars",
+   "kind": "mixed",
+   "en": "{b}Mehmetcan K{/b} · TripAdvisor, October 2026",
+   "t": "{b}Mehmetcan K{/b} · TripAdvisor、2026年10月"
+  },
+  {
+   "key": "eyebrow.p[11].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "Message us on WhatsApp at +20 127 822 0004 and we reply with the price, open dates and everything you need. See {a}what is included and what is not{/a}, and the full {a}booking, payment and cancellation policy{/a}.",
+   "t": "WhatsApp（+20 127 822 0004）でご連絡ください。料金、空いている日程、必要なことはすべてお返事します。{a}含まれるもの・含まれないもの{/a}と、{a}予約・支払い・キャンセルの規定{/a}もご覧ください。"
+  },
+  {
+   "key": "eyebrow.p[12].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "We pick you up at any address in Cairo you choose in the early morning of day 1 and drop you back there at the end of day 4. If you want the pickup spelled out, including addresses outside the centre and the airport, read {a}how pickup in Cairo works{/a}. If you are arriving on a layover, read {a}whether the desert fits your stop{/a}.",
+   "t": "1日目の早朝、カイロでお選びの住所へお迎えに上がり、4日目の終わりに同じ場所へお送りします。お迎えの詳細（中心部以外の住所や空港を含む）は{a}カイロでのお迎えの仕組み{/a}をお読みください。乗り継ぎで到着する方は、{a}砂漠が乗り継ぎ時間に合うか{/a}をご覧ください。"
+  },
+  {
+   "key": "wrap.p[3].mixed",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "mixed",
+   "en": "{a}Ask us on WhatsApp →{/a}",
+   "t": "{a}WhatsAppでお問い合わせ →{/a}"
+  },
+  {
+   "key": "wrap.div[5].mixed",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "mixed",
+   "en": "{b}Why travelers trust us:{/b} · Bedouin-run, local White Desert guides · 5.0 from 15 reviews, {a}read them{/a} · Based at Al Bawiti, Bahariya Oasis",
+   "t": "{b}旅行者が私たちを信頼する理由：{/b} · ベドウィンが運営、白砂漠の地元ガイド · 15件のレビューで5.0、{a}読む{/a} · 拠点はバハリヤ・オアシスのアル・バウィーティ"
+  },
+  {
+   "key": "footnav.div[0].mixed",
+   "tag": "div",
+   "section": "footnav",
+   "kind": "mixed",
+   "en": "{a}All guides{/a}",
+   "t": "{a}すべてのガイド{/a}"
+  },
+  {
+   "key": "footguides.div[0].mixed",
+   "tag": "div",
+   "section": "footguides",
+   "kind": "mixed",
+   "en": "{a}Instagram{/a}{a}Facebook{/a}{a}TripAdvisor{/a}{a}WhatsApp +20 127 822 0004{/a} {span}·{/span} {a}LINE{/a} {span}·{/span} {a}KakaoTalk{/a}",
+   "t": "{a}Instagram{/a}{a}Facebook{/a}{a}TripAdvisor{/a}{a}WhatsApp +20 127 822 0004{/a} {span}·{/span} {a}LINE{/a} {span}·{/span} {a}KakaoTalk{/a}"
+  },
+  {
+   "key": "social.div[0].mixed",
+   "tag": "div",
+   "section": "social",
+   "kind": "mixed",
+   "en": "Find us on: {a}Brownbook{/a} {span}·{/span} {a}Tradel{/a} {span}·{/span} {a}Linktree{/a} {span}·{/span} {a}Flickr{/a} {span}·{/span} {a}Reddit{/a} {span}·{/span} {a}Atlas Obscura{/a} {span}·{/span} {a}WorldTourOperators{/a} {span}·{/span} {a}Storeboard{/a} {span}·{/span} {a}LinkCentre{/a}",
+   "t": "掲載サイト：{a}Brownbook{/a} {span}·{/span} {a}Tradel{/a} {span}·{/span} {a}Linktree{/a} {span}·{/span} {a}Flickr{/a} {span}·{/span} {a}Reddit{/a} {span}·{/span} {a}Atlas Obscura{/a} {span}·{/span} {a}WorldTourOperators{/a} {span}·{/span} {a}Storeboard{/a} {span}·{/span} {a}LinkCentre{/a}"
+  },
+  {
+   "key": "social.div[1].mixed",
+   "tag": "div",
+   "section": "social",
+   "kind": "mixed",
+   "en": "{a}{/a} {span}·{/span} {a}White Desert National Park{/a} {span}·{/span} {a}Black and White Desert{/a}",
+   "t": "{a}{/a} {span}·{/span} {a}白砂漠国立公園{/a} {span}·{/span} {a}黒砂漠と白砂漠{/a}"
+  },
+  {
+   "key": "foot-meta.div[0].mixed",
+   "tag": "div",
+   "section": "foot-meta",
+   "kind": "mixed",
+   "en": "{span}★ 5.0 on TripAdvisor · We answer on WhatsApp within 10 minutes, 24 hours a day.{/span}{a}Free guide (PDF){/a}",
+   "t": "{span}★ TripAdvisorで5.0 · WhatsAppは24時間、10分以内にお返事します。{/span}{a}無料ガイド（PDF）{/a}"
+  },
+  {
+   "key": "waCta.div[0].mixed",
+   "tag": "div",
+   "section": "waCta",
+   "kind": "mixed",
+   "en": "{a}All pages{/a}",
+   "t": "{a}すべてのページ{/a}"
+  },
+  {
+   "key": "wrap.div[6].mixed",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "mixed",
+   "en": "{a}Book on WhatsApp{/a}",
+   "t": "{a}WhatsAppで予約{/a}"
+  },
+  {
+   "key": "stars.run[0].run",
+   "tag": "run",
+   "section": "stars",
+   "kind": "run",
+   "en": "We are listed on TripAdvisor as",
+   "t": "TripAdvisorには"
+  },
+  {
+   "key": "stars.run[1].run",
+   "tag": "run",
+   "section": "stars",
+   "kind": "run",
+   "en": "in Bahariya Oasis. Every review is from travelers who did this trip with us.",
+   "t": "バハリヤ・オアシスにあります。レビューはすべて、私たちとこのツアーに参加した旅行者のものです。"
+  },
+  {
+   "key": "wrap.run[0].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "Travelled with us?",
+   "t": "私たちと旅しましたか？"
+  },
+  {
+   "key": "wrap.run[1].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": ". It helps other travellers find us.",
+   "t": ". ほかの旅行者が私たちを見つけやすくなります。"
+  },
+  {
+   "key": "wrap.run[2].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": ": what it is, where it is and how a visit works",
+   "t": "：それが何か、どこにあるか、見学はどう進むか"
+  },
+  {
+   "key": "wrap.run[3].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the honest answer, including who should skip it.",
+   "t": "- 正直な答え。向いていない方も含めて。"
+  },
+  {
+   "key": "wrap.run[4].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the night section on its own, hour by hour.",
+   "t": "- 夜のパートだけを、一時間ごとに。"
+  },
+  {
+   "key": "wrap.run[5].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- month by month, and what the khamsin does to a date.",
+   "t": "- 月ごとの違いと、ハムシーンが日程に与える影響。"
+  },
+  {
+   "key": "wrap.run[6].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the short list, and what to leave at the hotel.",
+   "t": "- 短い持ち物リストと、ホテルに置いていくもの。"
+  },
+  {
+   "key": "wrap.run[7].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the volcanic hills and the cold spring on the way in.",
+   "t": "- 途中で通る火山の丘と冷たい泉。"
+  },
+  {
+   "key": "wrap.run[8].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- what changes the cost, and what each program includes.",
+   "t": "- 料金が変わる理由と、各プログラムに含まれるもの。"
+  },
+  {
+   "key": "wrap.run[9].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the camp and the chalk rocks around it.",
+   "t": "- キャンプとその周りの白亜の岩。"
+  },
+  {
+   "key": "wrap.run[10].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- two nights, one of them at the cave.",
+   "t": "- 2泊、そのうち1泊は洞窟で。"
+  },
+  {
+   "key": "wrap.run[11].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- where we can meet you, and when.",
+   "t": "- どこで、いつお迎えできるか。"
+  },
+  {
+   "key": "wrap.run[12].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- what the sky does after dark.",
+   "t": "- 日が落ちたあとの空。"
+  },
+  {
+   "key": "wrap.run[13].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- for travellers carrying a camera.",
+   "t": "- カメラを持って旅する方へ。"
+  },
+  {
+   "key": "wrap.run[14].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- practical answers before you book.",
+   "t": "- 予約前に知っておきたい実用的な答え。"
+  },
+  {
+   "key": "wrap.run[15].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- what guests wrote afterwards.",
+   "t": "- ゲストが旅の後に書いたこと。"
+  },
+  {
+   "key": "wrap.run[16].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- weather, roads, luggage, dates.",
+   "t": "- 天気、道路、荷物、日程。"
+  },
+  {
+   "key": "wrap.run[17].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the 31 December departure.",
+   "t": "- 12月31日出発の便。"
+  },
+  {
+   "key": "wrap.run[18].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- February nights under the stars.",
+   "t": "- 星の下で過ごす2月の夜。"
+  },
+  {
+   "key": "wrap.run[19].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the 7 January dates.",
+   "t": "- 1月7日の日程。"
+  },
+  {
+   "key": "foot-meta.run[0].run",
+   "tag": "run",
+   "section": "foot-meta",
+   "kind": "run",
+   "en": "9 Othman El Aref Street, Bawiti, Bahariya Oasis, Giza Governorate, Egypt",
+   "t": "エジプト・ギザ県バハリヤ・オアシス、バウィーティ、オスマン・エル・アレフ通り9番地"
+  },
+  {
+   "key": "foot-meta.run[1].run",
+   "tag": "run",
+   "section": "foot-meta",
+   "kind": "run",
+   "en": "WhatsApp",
+   "t": "WhatsApp"
   }
  ]
 }

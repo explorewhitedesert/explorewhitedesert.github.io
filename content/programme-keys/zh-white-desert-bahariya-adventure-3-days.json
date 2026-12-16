@@ -3,7 +3,7 @@
  "reference": "en",
  "locale": "zh",
  "source": "english template",
- "count": 355,
+ "count": 415,
  "keys": [
   {
    "key": "head.title[0]",
@@ -2844,6 +2844,486 @@
    "kind": "label",
    "en": "Book on WhatsApp",
    "t": "WhatsApp 预订"
+  },
+  {
+   "key": "page.div[0].mixed",
+   "tag": "div",
+   "section": "page",
+   "kind": "mixed",
+   "en": "{span}★ 5.0 on TripAdvisor (15){/span}{span}{a}WhatsApp{/a}{/span}",
+   "t": "{span}★ TripAdvisor 5.0（15）{/span}{span}{a}WhatsApp{/a}{/span}"
+  },
+  {
+   "key": "es.li[0].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The Black Desert{/span}{span}The black volcano{/span}",
+   "t": "{span}黑沙漠{/span}{span}黑色火山{/span}"
+  },
+  {
+   "key": "es.li[1].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}Bahariya{/span}{span}The palms in the oasis{/span}",
+   "t": "{span}巴哈里亚{/span}{span}绿洲里的棕榈{/span}"
+  },
+  {
+   "key": "es.li[2].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}El Heiz{/span}{span}The cold spring{/span}",
+   "t": "{span}埃尔海兹{/span}{span}冷泉{/span}"
+  },
+  {
+   "key": "es.li[3].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The Black Desert{/span}{span}On the black hills{/span}",
+   "t": "{span}黑沙漠{/span}{span}在黑色丘陵上{/span}"
+  },
+  {
+   "key": "fact.div[0].mixed",
+   "tag": "div",
+   "section": "fact",
+   "kind": "mixed",
+   "en": "{b}Start & end{/b}{span}anywhere in Cairo you choose{/span}",
+   "t": "{b}开始与结束{/b}{span}您在开罗选定的任何地点{/span}"
+  },
+  {
+   "key": "fact.div[1].mixed",
+   "tag": "div",
+   "section": "fact",
+   "kind": "mixed",
+   "en": "{b}Distance{/b}{span}About 500 km to the White Desert, 370 km of it to Bahariya Oasis{/span}",
+   "t": "{b}距离{/b}{span}到白沙漠约 500 公里，其中到巴哈里亚绿洲 370 公里{/span}"
+  },
+  {
+   "key": "fact.div[2].mixed",
+   "tag": "div",
+   "section": "fact",
+   "kind": "mixed",
+   "en": "{b}Group size{/b}{span}Private, 1 to 10{/span}",
+   "t": "{b}团队人数{/b}{span}私人，1 到 10 人{/span}"
+  },
+  {
+   "key": "fact.div[3].mixed",
+   "tag": "div",
+   "section": "fact",
+   "kind": "mixed",
+   "en": "{b}Season{/b}{span}October to May (summer on request){/span}",
+   "t": "{b}季节{/b}{span}十月到五月（夏季可按要求安排）{/span}"
+  },
+  {
+   "key": "fact.div[4].mixed",
+   "tag": "div",
+   "section": "fact",
+   "kind": "mixed",
+   "en": "{b}Languages{/b}{span}Arabic & English{/span}",
+   "t": "{b}语言{/b}{span}阿拉伯语和英语{/span}"
+  },
+  {
+   "key": "fact.div[5].mixed",
+   "tag": "div",
+   "section": "fact",
+   "kind": "mixed",
+   "en": "{b}Booking{/b}{span}WhatsApp +20 127 822 0004{/span}",
+   "t": "{b}预订{/b}{span}WhatsApp +20 127 822 0004{/span}"
+  },
+  {
+   "key": "wrap.div[8].mixed",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "mixed",
+   "en": "{span}Questions? Ask us anything on WhatsApp{/span}{a}Ask us on WhatsApp →{/a}{span}We reply on WhatsApp within 10 minutes, 24 hours a day. +20 127 822 0004{/span}",
+   "t": "{span}有问题？在 WhatsApp 上问我们任何事{/span}{a}在 WhatsApp 上问我们 →{/a}{span}我们在 WhatsApp 上 24 小时在线，10 分钟内回复。+20 127 822 0004{/span}"
+  },
+  {
+   "key": "photos.p[0].mixed",
+   "tag": "p",
+   "section": "photos",
+   "kind": "mixed",
+   "en": "{a}Ask us on WhatsApp →{/a}",
+   "t": "{a}在 WhatsApp 上问我们 →{/a}"
+  },
+  {
+   "key": "sub.div[0].mixed",
+   "tag": "div",
+   "section": "sub",
+   "kind": "mixed",
+   "en": "{b}Paid after the trip.{/b} No deposit, no card, no payment link: nothing is paid before the trip, you pay after.",
+   "t": "{b}行程结束后付款。{/b} 无需订金、无需银行卡、没有付款链接：出发前不付任何费用，结束后再付。"
+  },
+  {
+   "key": "flash.div[1].mixed",
+   "tag": "div",
+   "section": "flash",
+   "kind": "mixed",
+   "en": "Prefer email? {a}whitedesert813@gmail.com{/a}",
+   "t": "更喜欢邮件？{a}whitedesert813@gmail.com{/a}"
+  },
+  {
+   "key": "eyebrow.div[0].mixed",
+   "tag": "div",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{b}You pay after the trip. The date is yours to choose: send us the date and we confirm availability on WhatsApp. The trip runs privately on the dates you choose. Nothing is paid in advance, and if you cancel you owe nothing: see our {a}booking and cancellation policy{/a}.{/b}",
+   "t": "{b}行程结束后付款。日期由您选择：把日期发给我们，我们通过 WhatsApp 确认是否有位。行程按您选择的日期私人进行。不预先付款，取消也不欠任何费用：请看{a}预订与取消政策{/a}。{/b}"
+  },
+  {
+   "key": "note-price.p[0].mixed",
+   "tag": "p",
+   "section": "note-price",
+   "kind": "mixed",
+   "en": "{a}Ask us on WhatsApp →{/a}",
+   "t": "{a}在 WhatsApp 上问我们 →{/a}"
+  },
+  {
+   "key": "bahariya-compare.p[2].mixed",
+   "tag": "p",
+   "section": "bahariya-compare",
+   "kind": "mixed",
+   "en": "{b}Is the oasis a tourist site?{/b} No. Bahariya is a working oasis with farms, streets and families in it. The Palm Grove and the Old Oasis are places in a town that exists for its own reasons, not for visitors.",
+   "t": "{b}绿洲是旅游景点吗？{/b} 不是。巴哈里亚是一个仍在生活的绿洲，里面有农田、街道和家庭。棕榈园和旧绿洲是一座为自己而不是为游客而存在的城镇里的地方。"
+  },
+  {
+   "key": "bahariya-compare.p[3].mixed",
+   "tag": "p",
+   "section": "bahariya-compare",
+   "kind": "mixed",
+   "en": "{b}Do we need to bring food?{/b} No. All meals on the trip are included: two breakfasts, three lunches and two dinners, plus water and tea.",
+   "t": "{b}需要自己带食物吗？{/b} 不用。行程中的餐食全部包含：两顿早餐、三顿午餐和两顿晚餐，还有水和茶。"
+  },
+  {
+   "key": "bahariya-compare.p[4].mixed",
+   "tag": "p",
+   "section": "bahariya-compare",
+   "kind": "mixed",
+   "en": "{b}Can we swim in the salt lake?{/b} Ask us when you book and we will tell you honestly what is possible on your dates. We would rather answer that in the chat than have you find out at the water.",
+   "t": "{b}可以在盐湖里游泳吗？{/b} 预订时问我们，我们会诚实地告诉您您的日期上哪些可行。我们宁愿在对话里回答，也不想让您到了水边才发现。"
+  },
+  {
+   "key": "bahariya-compare.p[5].mixed",
+   "tag": "p",
+   "section": "bahariya-compare",
+   "kind": "mixed",
+   "en": "{b}Is three days too long for children?{/b} It is easier than two days in one respect: the middle day has no long drive in it. Read the family guide for the practical side.",
+   "t": "{b}三天对孩子来说太长吗？{/b} 在一点上比两天更轻松：中间那天没有长途车程。实际的部分请看家庭指南。"
+  },
+  {
+   "key": "eyebrow.p[9].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}Ask us on WhatsApp →{/a}",
+   "t": "{a}在 WhatsApp 上问我们 →{/a}"
+  },
+  {
+   "key": "eyebrow.li[22].mixed",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}01 · White Desert Safari{/a} · 2 Days / One Night Camping",
+   "t": "{a}01 · 白沙漠之旅{/a} · 2 天 / 露营 1 晚"
+  },
+  {
+   "key": "eyebrow.li[23].mixed",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}02 · White Desert Explorer{/a} · 3 days / 2 nights",
+   "t": "{a}02 · 白沙漠探索者{/a} · 3 天 / 2 晚"
+  },
+  {
+   "key": "eyebrow.li[24].mixed",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{b}03 · White Desert & Bahariya Adventure{/b} · 3 days / 2 nights — {span}you are here{/span}",
+   "t": "{b}03 · 白沙漠与巴哈里亚探险{/b} · 3 天 / 2 晚 — {span}您在这里{/span}"
+  },
+  {
+   "key": "eyebrow.li[25].mixed",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}04 · White Desert, Bahariya & Gara Cave{/a} · 3 days / 2 nights",
+   "t": "{a}04 · 白沙漠、巴哈里亚与加拉洞窟{/a} · 3 天 / 2 晚"
+  },
+  {
+   "key": "trate.p[1].mixed",
+   "tag": "p",
+   "section": "trate",
+   "kind": "mixed",
+   "en": "{a}All 15 reviews on TripAdvisor →{/a}",
+   "t": "{a}在 TripAdvisor 上看全部 15 条评价 →{/a}"
+  },
+  {
+   "key": "sticky.div[0].mixed",
+   "tag": "div",
+   "section": "sticky",
+   "kind": "mixed",
+   "en": "{span}★ 5.0 on TripAdvisor · We answer on WhatsApp within 10 minutes, 24 hours a day.{/span}{a}Free guide (PDF){/a}",
+   "t": "{span}★ TripAdvisor 5.0 · 我们在 WhatsApp 上 24 小时在线，10 分钟内回复。{/span}{a}免费指南（PDF）{/a}"
+  },
+  {
+   "key": "footnav.div[0].mixed",
+   "tag": "div",
+   "section": "footnav",
+   "kind": "mixed",
+   "en": "{a}All guides{/a}",
+   "t": "{a}全部指南{/a}"
+  },
+  {
+   "key": "footguides.div[0].mixed",
+   "tag": "div",
+   "section": "footguides",
+   "kind": "mixed",
+   "en": "{a}Instagram{/a} {a}Facebook{/a} {a}TripAdvisor{/a} {a}WhatsApp +20 127 822 0004{/a} {span}·{/span} {a}LINE{/a} {span}·{/span} {a}KakaoTalk{/a} {span}·{/span} {a}Web Story{/a}",
+   "t": "{a}Instagram{/a} {a}Facebook{/a} {a}TripAdvisor{/a} {a}WhatsApp +20 127 822 0004{/a} {span}·{/span} {a}LINE{/a} {span}·{/span} {a}KakaoTalk{/a} {span}·{/span} {a}Web Story{/a}"
+  },
+  {
+   "key": "social.div[0].mixed",
+   "tag": "div",
+   "section": "social",
+   "kind": "mixed",
+   "en": "Find us on: {a}Brownbook{/a} {span}·{/span} {a}Tradel{/a} {span}·{/span} {a}Linktree{/a} {span}·{/span} {a}Flickr{/a} {span}·{/span} {a}Reddit{/a} {span}·{/span} {a}Atlas Obscura{/a} {span}·{/span} {a}WorldTourOperators{/a} {span}·{/span} {a}Storeboard{/a} {span}·{/span} {a}LinkCentre{/a}",
+   "t": "在这些平台找到我们：{a}Brownbook{/a} {span}·{/span} {a}Tradel{/a} {span}·{/span} {a}Linktree{/a} {span}·{/span} {a}Flickr{/a} {span}·{/span} {a}Reddit{/a} {span}·{/span} {a}Atlas Obscura{/a} {span}·{/span} {a}WorldTourOperators{/a} {span}·{/span} {a}Storeboard{/a} {span}·{/span} {a}LinkCentre{/a}"
+  },
+  {
+   "key": "social.div[1].mixed",
+   "tag": "div",
+   "section": "social",
+   "kind": "mixed",
+   "en": "{a}{/a} {span}·{/span} {a}Booking & payment{/a}",
+   "t": "{a}{/a} {span}·{/span} {a}预订与付款{/a}"
+  },
+  {
+   "key": "wrap.run[0].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "Bedouin-run, local White Desert guides",
+   "t": "由贝都因人经营，白沙漠本地向导"
+  },
+  {
+   "key": "wrap.run[1].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "All photos from our own trips",
+   "t": "所有照片都来自我们自己的行程"
+  },
+  {
+   "key": "wrap.run[2].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "You talk directly with the team on WhatsApp",
+   "t": "您可以直接在 WhatsApp 上和团队沟通"
+  },
+  {
+   "key": "wrap.run[3].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "Private trips, 1 to 10 people",
+   "t": "私人行程，1 到 10 人"
+  },
+  {
+   "key": "wrap.run[4].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "The date is yours to choose: send us the date and we confirm availability. The trip runs privately on the dates you choose. Nothing is paid in advance, and if you cancel you owe nothing: see our",
+   "t": "日期由您选择：把日期发给我们，我们确认是否有位。行程按您选择的日期私人进行。不预先支付任何费用，取消也不欠任何费用：请看我们的"
+  },
+  {
+   "key": "wrap.run[5].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "Your browser cannot play this video.",
+   "t": "您的浏览器无法播放这段视频。"
+  },
+  {
+   "key": "wrap.run[6].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "Travelled with us?",
+   "t": "和我们一起旅行过？"
+  },
+  {
+   "key": "wrap.run[7].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": ". It helps other travellers find us.",
+   "t": ". 这能帮助其他旅行者找到我们。"
+  },
+  {
+   "key": "wrap.run[8].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": ": what it is, where it is and how a visit works",
+   "t": "：它是什么、在哪里、参观如何进行"
+  },
+  {
+   "key": "wrap.run[9].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the honest answer, including who should skip it.",
+   "t": "- 诚实的回答，包括哪些人最好别来。"
+  },
+  {
+   "key": "wrap.run[10].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the night section on its own, hour by hour.",
+   "t": "- 只讲夜晚这一段，一小时一小时地讲。"
+  },
+  {
+   "key": "wrap.run[11].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- month by month, and what the khamsin does to a date.",
+   "t": "- 逐月说明，以及喀新风对日期的影响。"
+  },
+  {
+   "key": "wrap.run[12].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the short list, and what to leave at the hotel.",
+   "t": "- 简短清单，以及哪些东西留在酒店。"
+  },
+  {
+   "key": "wrap.run[13].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the volcanic hills and the cold spring on the way in.",
+   "t": "- 路上的火山丘陵和冷泉。"
+  },
+  {
+   "key": "wrap.run[14].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- what changes the cost, and what each program includes.",
+   "t": "- 什么会改变价格，每个行程包含什么。"
+  },
+  {
+   "key": "wrap.run[15].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the camp and the chalk rocks around it.",
+   "t": "- 营地，以及周围的白垩岩。"
+  },
+  {
+   "key": "wrap.run[16].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- two nights, one of them at the cave.",
+   "t": "- 两晚，其中一晚在洞窟里。"
+  },
+  {
+   "key": "wrap.run[17].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- where we can meet you, and when.",
+   "t": "- 在哪里、什么时候接您。"
+  },
+  {
+   "key": "wrap.run[18].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- what the sky does after dark.",
+   "t": "- 天黑之后的天空。"
+  },
+  {
+   "key": "wrap.run[19].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- for travellers carrying a camera.",
+   "t": "- 给带着相机旅行的人。"
+  },
+  {
+   "key": "wrap.run[20].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- practical answers before you book.",
+   "t": "- 预订前的实用回答。"
+  },
+  {
+   "key": "wrap.run[21].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- what guests wrote afterwards.",
+   "t": "- 客人回去后写下的评价。"
+  },
+  {
+   "key": "wrap.run[22].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- weather, roads, luggage, dates.",
+   "t": "- 天气、道路、行李、日期。"
+  },
+  {
+   "key": "wrap.run[23].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the 31 December departure.",
+   "t": "- 12月31日的出发班次。"
+  },
+  {
+   "key": "wrap.run[24].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- February nights under the stars.",
+   "t": "- 星空下的二月夜晚。"
+  },
+  {
+   "key": "wrap.run[25].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the 7 January dates.",
+   "t": "- 1月7日的日期。"
+  },
+  {
+   "key": "foot-meta.run[0].run",
+   "tag": "run",
+   "section": "foot-meta",
+   "kind": "run",
+   "en": "9 Othman El Aref Street, Bawiti, Bahariya Oasis, Giza Governorate, Egypt",
+   "t": "埃及吉萨省巴哈里亚绿洲巴维提，奥斯曼·埃勒阿雷夫街 9 号"
+  },
+  {
+   "key": "foot-meta.run[1].run",
+   "tag": "run",
+   "section": "foot-meta",
+   "kind": "run",
+   "en": "WhatsApp",
+   "t": "WhatsApp"
   }
  ]
 }

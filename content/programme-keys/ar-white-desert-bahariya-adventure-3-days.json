@@ -3,7 +3,7 @@
  "reference": "en",
  "locale": "ar",
  "source": "ar/safari-al-sahra-al-bayda-wa-al-bahariya-thalatha-ayyam/index.html",
- "count": 355,
+ "count": 415,
  "keys": [
   {
    "key": "head.title[0]",
@@ -147,7 +147,7 @@
    "section": "wrap",
    "kind": "aria-label",
    "en": "Book this trip",
-   "t": "Book this trip"
+   "t": "احجز هذه الرحلة"
   },
   {
    "key": "eyebrow.a[0].aria-label",
@@ -2844,6 +2844,486 @@
    "kind": "label",
    "en": "Book on WhatsApp",
    "t": "احجز عبر واتساب"
+  },
+  {
+   "key": "page.div[0].mixed",
+   "tag": "div",
+   "section": "page",
+   "kind": "mixed",
+   "en": "{span}★ 5.0 on TripAdvisor (15){/span}{span}{a}WhatsApp{/a}{/span}",
+   "t": "{span}★ 5.0 على TripAdvisor (15){/span}{span}{a}WhatsApp{/a}{/span}"
+  },
+  {
+   "key": "es.li[0].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The Black Desert{/span}{span}The black volcano{/span}",
+   "t": "{span}الصحراء السوداء{/span}{span}البركان الأسود{/span}"
+  },
+  {
+   "key": "es.li[1].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}Bahariya{/span}{span}The palms in the oasis{/span}",
+   "t": "{span}البحرية{/span}{span}النخيل في الواحة{/span}"
+  },
+  {
+   "key": "es.li[2].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}El Heiz{/span}{span}The cold spring{/span}",
+   "t": "{span}عين الحيز{/span}{span}العين الباردة{/span}"
+  },
+  {
+   "key": "es.li[3].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The Black Desert{/span}{span}On the black hills{/span}",
+   "t": "{span}الصحراء السوداء{/span}{span}على التلال السوداء{/span}"
+  },
+  {
+   "key": "fact.div[0].mixed",
+   "tag": "div",
+   "section": "fact",
+   "kind": "mixed",
+   "en": "{b}Start & end{/b}{span}anywhere in Cairo you choose{/span}",
+   "t": "{b}البداية والنهاية{/b}{span}أي مكان تختاره في القاهرة{/span}"
+  },
+  {
+   "key": "fact.div[1].mixed",
+   "tag": "div",
+   "section": "fact",
+   "kind": "mixed",
+   "en": "{b}Distance{/b}{span}About 500 km to the White Desert, 370 km of it to Bahariya Oasis{/span}",
+   "t": "{b}المسافة{/b}{span}نحو 500 كم إلى الصحراء البيضاء، منها 370 كم إلى واحة البحرية{/span}"
+  },
+  {
+   "key": "fact.div[2].mixed",
+   "tag": "div",
+   "section": "fact",
+   "kind": "mixed",
+   "en": "{b}Group size{/b}{span}Private, 1 to 10{/span}",
+   "t": "{b}حجم المجموعة{/b}{span}خاصة، من 1 إلى 10{/span}"
+  },
+  {
+   "key": "fact.div[3].mixed",
+   "tag": "div",
+   "section": "fact",
+   "kind": "mixed",
+   "en": "{b}Season{/b}{span}October to May (summer on request){/span}",
+   "t": "{b}الموسم{/b}{span}من أكتوبر إلى مايو (الصيف عند الطلب){/span}"
+  },
+  {
+   "key": "fact.div[4].mixed",
+   "tag": "div",
+   "section": "fact",
+   "kind": "mixed",
+   "en": "{b}Languages{/b}{span}Arabic & English{/span}",
+   "t": "{b}اللغات{/b}{span}العربية والإنجليزية{/span}"
+  },
+  {
+   "key": "fact.div[5].mixed",
+   "tag": "div",
+   "section": "fact",
+   "kind": "mixed",
+   "en": "{b}Booking{/b}{span}WhatsApp +20 127 822 0004{/span}",
+   "t": "{b}الحجز{/b}{span}WhatsApp +20 127 822 0004{/span}"
+  },
+  {
+   "key": "wrap.div[8].mixed",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "mixed",
+   "en": "{span}Questions? Ask us anything on WhatsApp{/span}{a}Ask us on WhatsApp →{/a}{span}We reply on WhatsApp within 10 minutes, 24 hours a day. +20 127 822 0004{/span}",
+   "t": "{span}أسئلة؟ اسألنا أي شيء على واتساب{/span}{a}اسألنا على واتساب ←{/a}{span}نرد على واتساب في غضون 10 دقائق، على مدار 24 ساعة. +20 127 822 0004{/span}"
+  },
+  {
+   "key": "photos.p[0].mixed",
+   "tag": "p",
+   "section": "photos",
+   "kind": "mixed",
+   "en": "{a}Ask us on WhatsApp →{/a}",
+   "t": "{a}اسألنا على واتساب ←{/a}"
+  },
+  {
+   "key": "sub.div[0].mixed",
+   "tag": "div",
+   "section": "sub",
+   "kind": "mixed",
+   "en": "{b}Paid after the trip.{/b} No deposit, no card, no payment link: nothing is paid before the trip, you pay after.",
+   "t": "{b}الدفع بعد الرحلة.{/b} بلا مقدم، بلا بطاقة، بلا رابط دفع: لا يُدفع شيء قبل الرحلة، تدفع بعدها."
+  },
+  {
+   "key": "flash.div[1].mixed",
+   "tag": "div",
+   "section": "flash",
+   "kind": "mixed",
+   "en": "Prefer email? {a}whitedesert813@gmail.com{/a}",
+   "t": "تفضل البريد الإلكتروني؟ {a}whitedesert813@gmail.com{/a}"
+  },
+  {
+   "key": "eyebrow.div[0].mixed",
+   "tag": "div",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{b}You pay after the trip. The date is yours to choose: send us the date and we confirm availability on WhatsApp. The trip runs privately on the dates you choose. Nothing is paid in advance, and if you cancel you owe nothing: see our {a}booking and cancellation policy{/a}.{/b}",
+   "t": "{b}تدفع بعد الرحلة. التاريخ تختاره أنت: أرسل لنا التاريخ ونؤكد التوفر على واتساب. تُنفَّذ الرحلة بشكل خاص في التواريخ التي تختارها. لا يُدفع أي شيء مقدمًا، وإذا ألغيت فلا عليك شيء: اطّلع على {a}سياسة الحجز والإلغاء{/a}.{/b}"
+  },
+  {
+   "key": "note-price.p[0].mixed",
+   "tag": "p",
+   "section": "note-price",
+   "kind": "mixed",
+   "en": "{a}Ask us on WhatsApp →{/a}",
+   "t": "{a}اسألنا على واتساب ←{/a}"
+  },
+  {
+   "key": "bahariya-compare.p[2].mixed",
+   "tag": "p",
+   "section": "bahariya-compare",
+   "kind": "mixed",
+   "en": "{b}Is the oasis a tourist site?{/b} No. Bahariya is a working oasis with farms, streets and families in it. The Palm Grove and the Old Oasis are places in a town that exists for its own reasons, not for visitors.",
+   "t": "{b}هل الواحة موقع سياحي؟{/b} لا. البحرية واحة عاملة فيها مزارع وشوارع وعائلات. البستان والواحة القديمة مكانان في بلدة موجودة لأسبابها الخاصة، لا للزوار."
+  },
+  {
+   "key": "bahariya-compare.p[3].mixed",
+   "tag": "p",
+   "section": "bahariya-compare",
+   "kind": "mixed",
+   "en": "{b}Do we need to bring food?{/b} No. All meals on the trip are included: two breakfasts, three lunches and two dinners, plus water and tea.",
+   "t": "{b}هل نحتاج إحضار طعام؟{/b} لا. كل الوجبات في الرحلة مشمولة: إفطاران وثلاثة غداءات وعشاءان، مع الماء والشاي."
+  },
+  {
+   "key": "bahariya-compare.p[4].mixed",
+   "tag": "p",
+   "section": "bahariya-compare",
+   "kind": "mixed",
+   "en": "{b}Can we swim in the salt lake?{/b} Ask us when you book and we will tell you honestly what is possible on your dates. We would rather answer that in the chat than have you find out at the water.",
+   "t": "{b}هل يمكن السباحة في بحيرة الملح؟{/b} اسألنا عند الحجز وسنخبرك بصدق بما هو ممكن في تواريخك. نفضل أن نجيب في المحادثة على أن تكتشف ذلك عند الماء."
+  },
+  {
+   "key": "bahariya-compare.p[5].mixed",
+   "tag": "p",
+   "section": "bahariya-compare",
+   "kind": "mixed",
+   "en": "{b}Is three days too long for children?{/b} It is easier than two days in one respect: the middle day has no long drive in it. Read the family guide for the practical side.",
+   "t": "{b}هل ثلاثة أيام طويلة جدًا للأطفال؟{/b} هي أسهل من اليومين من جهة: اليوم الأوسط بلا قيادة طويلة. اقرأ دليل العائلات للجانب العملي."
+  },
+  {
+   "key": "eyebrow.p[9].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}Ask us on WhatsApp →{/a}",
+   "t": "{a}اسألنا على واتساب ←{/a}"
+  },
+  {
+   "key": "eyebrow.li[22].mixed",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}01 · White Desert Safari{/a} · 2 Days / One Night Camping",
+   "t": "{a}01 · سفاري الصحراء البيضاء{/a} · يومان / ليلة تخييم واحدة"
+  },
+  {
+   "key": "eyebrow.li[23].mixed",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}02 · White Desert Explorer{/a} · 3 days / 2 nights",
+   "t": "{a}02 · مستكشف الصحراء البيضاء{/a} · 3 أيام / ليلتان"
+  },
+  {
+   "key": "eyebrow.li[24].mixed",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{b}03 · White Desert & Bahariya Adventure{/b} · 3 days / 2 nights — {span}you are here{/span}",
+   "t": "{b}03 · الصحراء البيضاء ومغامرة البحرية{/b} · 3 أيام / ليلتان — {span}أنت هنا{/span}"
+  },
+  {
+   "key": "eyebrow.li[25].mixed",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}04 · White Desert, Bahariya & Gara Cave{/a} · 3 days / 2 nights",
+   "t": "{a}04 · الصحراء البيضاء والبحرية وكهف قارة{/a} · 3 أيام / ليلتان"
+  },
+  {
+   "key": "trate.p[1].mixed",
+   "tag": "p",
+   "section": "trate",
+   "kind": "mixed",
+   "en": "{a}All 15 reviews on TripAdvisor →{/a}",
+   "t": "{a}كل التقييمات الـ15 على TripAdvisor ←{/a}"
+  },
+  {
+   "key": "sticky.div[0].mixed",
+   "tag": "div",
+   "section": "sticky",
+   "kind": "mixed",
+   "en": "{span}★ 5.0 on TripAdvisor · We answer on WhatsApp within 10 minutes, 24 hours a day.{/span}{a}Free guide (PDF){/a}",
+   "t": "{span}★ 5.0 على TripAdvisor · نرد على واتساب في غضون 10 دقائق، على مدار 24 ساعة.{/span}{a}دليل مجاني (PDF){/a}"
+  },
+  {
+   "key": "footnav.div[0].mixed",
+   "tag": "div",
+   "section": "footnav",
+   "kind": "mixed",
+   "en": "{a}All guides{/a}",
+   "t": "{a}كل الأدلة{/a}"
+  },
+  {
+   "key": "footguides.div[0].mixed",
+   "tag": "div",
+   "section": "footguides",
+   "kind": "mixed",
+   "en": "{a}Instagram{/a} {a}Facebook{/a} {a}TripAdvisor{/a} {a}WhatsApp +20 127 822 0004{/a} {span}·{/span} {a}LINE{/a} {span}·{/span} {a}KakaoTalk{/a} {span}·{/span} {a}Web Story{/a}",
+   "t": "{a}Instagram{/a} {a}Facebook{/a} {a}TripAdvisor{/a} {a}WhatsApp +20 127 822 0004{/a} {span}·{/span} {a}LINE{/a} {span}·{/span} {a}KakaoTalk{/a} {span}·{/span} {a}Web Story{/a}"
+  },
+  {
+   "key": "social.div[0].mixed",
+   "tag": "div",
+   "section": "social",
+   "kind": "mixed",
+   "en": "Find us on: {a}Brownbook{/a} {span}·{/span} {a}Tradel{/a} {span}·{/span} {a}Linktree{/a} {span}·{/span} {a}Flickr{/a} {span}·{/span} {a}Reddit{/a} {span}·{/span} {a}Atlas Obscura{/a} {span}·{/span} {a}WorldTourOperators{/a} {span}·{/span} {a}Storeboard{/a} {span}·{/span} {a}LinkCentre{/a}",
+   "t": "تجدنا على: {a}Brownbook{/a} {span}·{/span} {a}Tradel{/a} {span}·{/span} {a}Linktree{/a} {span}·{/span} {a}Flickr{/a} {span}·{/span} {a}Reddit{/a} {span}·{/span} {a}Atlas Obscura{/a} {span}·{/span} {a}WorldTourOperators{/a} {span}·{/span} {a}Storeboard{/a} {span}·{/span} {a}LinkCentre{/a}"
+  },
+  {
+   "key": "social.div[1].mixed",
+   "tag": "div",
+   "section": "social",
+   "kind": "mixed",
+   "en": "{a}{/a} {span}·{/span} {a}Booking & payment{/a}",
+   "t": "{a}{/a} {span}·{/span} {a}الحجز والدفع{/a}"
+  },
+  {
+   "key": "wrap.run[0].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "Bedouin-run, local White Desert guides",
+   "t": "يديرها بدو، مرشدون محليون من الصحراء البيضاء"
+  },
+  {
+   "key": "wrap.run[1].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "All photos from our own trips",
+   "t": "كل الصور من رحلاتنا"
+  },
+  {
+   "key": "wrap.run[2].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "You talk directly with the team on WhatsApp",
+   "t": "تتحدث مباشرة مع الفريق على واتساب"
+  },
+  {
+   "key": "wrap.run[3].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "Private trips, 1 to 10 people",
+   "t": "رحلات خاصة، من شخص إلى 10 أشخاص"
+  },
+  {
+   "key": "wrap.run[4].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "The date is yours to choose: send us the date and we confirm availability. The trip runs privately on the dates you choose. Nothing is paid in advance, and if you cancel you owe nothing: see our",
+   "t": "التاريخ تختاره أنت: أرسل لنا التاريخ ونؤكد التوفر. تُنفَّذ الرحلة بشكل خاص في التواريخ التي تختارها. لا يُدفع أي شيء مقدمًا، وإذا ألغيت فلا عليك شيء: اطّلع على"
+  },
+  {
+   "key": "wrap.run[5].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "Your browser cannot play this video.",
+   "t": "متصفحك لا يستطيع تشغيل هذا الفيديو."
+  },
+  {
+   "key": "wrap.run[6].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "Travelled with us?",
+   "t": "سافرت معنا؟"
+  },
+  {
+   "key": "wrap.run[7].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": ". It helps other travellers find us.",
+   "t": ". يساعد مسافرين آخرين على الوصول إلينا."
+  },
+  {
+   "key": "wrap.run[8].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": ": what it is, where it is and how a visit works",
+   "t": ": ما هي، وأين تقع، وكيف تسير الزيارة"
+  },
+  {
+   "key": "wrap.run[9].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the honest answer, including who should skip it.",
+   "t": "- الإجابة الصادقة، بمن فيهم من الأفضل ألا يقوم بها."
+  },
+  {
+   "key": "wrap.run[10].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the night section on its own, hour by hour.",
+   "t": "- قسم الليل وحده، ساعة بساعة."
+  },
+  {
+   "key": "wrap.run[11].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- month by month, and what the khamsin does to a date.",
+   "t": "- شهرًا بشهر، وما يفعله الخماسين بالموعد."
+  },
+  {
+   "key": "wrap.run[12].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the short list, and what to leave at the hotel.",
+   "t": "- القائمة القصيرة، وما تتركه في الفندق."
+  },
+  {
+   "key": "wrap.run[13].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the volcanic hills and the cold spring on the way in.",
+   "t": "- التلال البركانية والعين الباردة في الطريق."
+  },
+  {
+   "key": "wrap.run[14].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- what changes the cost, and what each program includes.",
+   "t": "- ما يغيّر السعر، وما يشمله كل برنامج."
+  },
+  {
+   "key": "wrap.run[15].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the camp and the chalk rocks around it.",
+   "t": "- المخيم وصخور الطباشير حوله."
+  },
+  {
+   "key": "wrap.run[16].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- two nights, one of them at the cave.",
+   "t": "- ليلتان، إحداهما في الكهف."
+  },
+  {
+   "key": "wrap.run[17].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- where we can meet you, and when.",
+   "t": "- أين يمكن أن نلتقي بك، ومتى."
+  },
+  {
+   "key": "wrap.run[18].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- what the sky does after dark.",
+   "t": "- ما تفعله السماء بعد الغروب."
+  },
+  {
+   "key": "wrap.run[19].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- for travellers carrying a camera.",
+   "t": "- للمسافرين الذين يحملون كاميرا."
+  },
+  {
+   "key": "wrap.run[20].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- practical answers before you book.",
+   "t": "- إجابات عملية قبل الحجز."
+  },
+  {
+   "key": "wrap.run[21].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- what guests wrote afterwards.",
+   "t": "- ما كتبه الضيوف بعد الرحلة."
+  },
+  {
+   "key": "wrap.run[22].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- weather, roads, luggage, dates.",
+   "t": "- الطقس والطرق والأمتعة والمواعيد."
+  },
+  {
+   "key": "wrap.run[23].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the 31 December departure.",
+   "t": "- رحلة 31 ديسمبر."
+  },
+  {
+   "key": "wrap.run[24].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- February nights under the stars.",
+   "t": "- ليالي فبراير تحت النجوم."
+  },
+  {
+   "key": "wrap.run[25].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the 7 January dates.",
+   "t": "- مواعيد 7 يناير."
+  },
+  {
+   "key": "foot-meta.run[0].run",
+   "tag": "run",
+   "section": "foot-meta",
+   "kind": "run",
+   "en": "9 Othman El Aref Street, Bawiti, Bahariya Oasis, Giza Governorate, Egypt",
+   "t": "9 شارع عثمان العارف، الباويطي، واحة البحرية، محافظة الجيزة، مصر"
+  },
+  {
+   "key": "foot-meta.run[1].run",
+   "tag": "run",
+   "section": "foot-meta",
+   "kind": "run",
+   "en": "WhatsApp",
+   "t": "WhatsApp"
   }
  ]
 }

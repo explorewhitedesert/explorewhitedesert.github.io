@@ -3,7 +3,7 @@
  "reference": "en",
  "locale": "ko",
  "source": "english template",
- "count": 300,
+ "count": 358,
  "keys": [
   {
    "key": "head.title[0]",
@@ -2404,6 +2404,470 @@
    "kind": "label",
    "en": "Book on WhatsApp",
    "t": "WhatsApp 예약"
+  },
+  {
+   "key": "page.div[0].mixed",
+   "tag": "div",
+   "section": "page",
+   "kind": "mixed",
+   "en": "{span}★ 5.0 on TripAdvisor (15){/span}{span}{a}WhatsApp{/a}{/span}",
+   "t": "{span}★ TripAdvisor 5.0 (15){/span}{span}{a}WhatsApp{/a}{/span}"
+  },
+  {
+   "key": "es.li[0].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}Bahariya{/span}{span}English Mountain{/span}",
+   "t": "{span}바하리야{/span}{span}잉글리시 마운틴{/span}"
+  },
+  {
+   "key": "es.li[1].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}Bahariya{/span}{span}The Black Desert{/span}",
+   "t": "{span}바하리야{/span}{span}흑사막{/span}"
+  },
+  {
+   "key": "es.li[2].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}Bahariya{/span}{span}El Heiz{/span}",
+   "t": "{span}바하리야{/span}{span}엘 헤이즈{/span}"
+  },
+  {
+   "key": "es.li[3].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}Bahariya{/span}{span}The Cold Spring{/span}",
+   "t": "{span}바하리야{/span}{span}차가운 샘{/span}"
+  },
+  {
+   "key": "es.li[4].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}Bahariya{/span}{span}Crystal Mountain{/span}",
+   "t": "{span}바하리야{/span}{span}크리스털 마운틴{/span}"
+  },
+  {
+   "key": "es.li[5].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The White Desert{/span}{span}Agabat Valley{/span}",
+   "t": "{span}화이트 데저트{/span}{span}아가바트 계곡{/span}"
+  },
+  {
+   "key": "es.li[6].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The White Desert{/span}{span}The White Desert at sunset{/span}",
+   "t": "{span}화이트 데저트{/span}{span}해질 무렵의 화이트 데저트{/span}"
+  },
+  {
+   "key": "es.li[7].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The White Desert{/span}{span}The camp at night{/span}",
+   "t": "{span}화이트 데저트{/span}{span}밤의 캠프{/span}"
+  },
+  {
+   "key": "es.li[8].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The White Desert{/span}{span}The Mushroom and the Chicken{/span}",
+   "t": "{span}화이트 데저트{/span}{span}머시룸과 치킨{/span}"
+  },
+  {
+   "key": "es.li[9].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}Bahariya{/span}{span}Salt Lake{/span}",
+   "t": "{span}바하리야{/span}{span}소금 호수{/span}"
+  },
+  {
+   "key": "es.li[10].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}Bahariya{/span}{span}Palm Groves{/span}",
+   "t": "{span}바하리야{/span}{span}야자수 숲{/span}"
+  },
+  {
+   "key": "eyebrow.summary[9].mixed",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{span}1{/span}{span}Day 1 - Cairo to Bahariya Oasis & White Desert{/span}",
+   "t": "{span}1{/span}{span}1일차 - 카이로에서 바하리야 오아시스와 화이트 데저트로{/span}"
+  },
+  {
+   "key": "eyebrow.summary[10].mixed",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{span}2{/span}{span}Day 2 - Exploring the White Desert{/span}",
+   "t": "{span}2{/span}{span}2일차 - 화이트 데저트 둘러보기{/span}"
+  },
+  {
+   "key": "eyebrow.summary[11].mixed",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{span}3{/span}{span}Day 3 - White Desert to Bahariya Oasis{/span}",
+   "t": "{span}3{/span}{span}3일차 - 화이트 데저트에서 바하리야 오아시스로{/span}"
+  },
+  {
+   "key": "eyebrow.summary[12].mixed",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{span}4{/span}{span}Day 4 - Bahariya Oasis to Cairo{/span}",
+   "t": "{span}4{/span}{span}4일차 - 바하리야 오아시스에서 카이로로{/span}"
+  },
+  {
+   "key": "eyebrow.li[48].mixed",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}01 · White Desert Safari{/a} · 2 Days / One Night Camping",
+   "t": "{a}01 · 화이트 데저트 사파리{/a} · 2일 / 1박 캠핑"
+  },
+  {
+   "key": "eyebrow.li[49].mixed",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}02 · White Desert Explorer{/a} · 3 days / 2 nights",
+   "t": "{a}02 · 화이트 데저트 익스플로러{/a} · 3일 / 2박"
+  },
+  {
+   "key": "eyebrow.li[50].mixed",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}03 · White Desert & Bahariya Adventure{/a} · 3 days / 2 nights",
+   "t": "{a}03 · 화이트 데저트와 바하리야 어드벤처{/a} · 3일 / 2박"
+  },
+  {
+   "key": "eyebrow.li[51].mixed",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}04 · White Desert, Bahariya & Gara Cave{/a} · 3 days / 2 nights",
+   "t": "{a}04 · 화이트 데저트, 바하리야, 가라 동굴{/a} · 3일 / 2박"
+  },
+  {
+   "key": "stars.p[3].mixed",
+   "tag": "p",
+   "section": "stars",
+   "kind": "mixed",
+   "en": "{b}Anaëlle O{/b} · TripAdvisor, November 2026",
+   "t": "{b}Anaëlle O{/b} · TripAdvisor, 2026년 11월"
+  },
+  {
+   "key": "stars.p[4].mixed",
+   "tag": "p",
+   "section": "stars",
+   "kind": "mixed",
+   "en": "{b}Flo K{/b} · TripAdvisor, November 2026",
+   "t": "{b}Flo K{/b} · TripAdvisor, 2026년 11월"
+  },
+  {
+   "key": "stars.p[5].mixed",
+   "tag": "p",
+   "section": "stars",
+   "kind": "mixed",
+   "en": "{b}Mehmetcan K{/b} · TripAdvisor, October 2026",
+   "t": "{b}Mehmetcan K{/b} · TripAdvisor, 2026년 10월"
+  },
+  {
+   "key": "eyebrow.p[11].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "Message us on WhatsApp at +20 127 822 0004 and we reply with the price, open dates and everything you need. See {a}what is included and what is not{/a}, and the full {a}booking, payment and cancellation policy{/a}.",
+   "t": "WhatsApp(+20 127 822 0004)으로 연락 주세요. 가격, 가능한 날짜, 필요한 것을 모두 답해 드립니다. {a}포함되는 것과 포함되지 않는 것{/a}, 그리고 {a}예약·결제·취소 규정{/a}도 확인해 보세요."
+  },
+  {
+   "key": "eyebrow.p[12].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "We pick you up at any address in Cairo you choose in the early morning of day 1 and drop you back there at the end of day 4. If you want the pickup spelled out, including addresses outside the centre and the airport, read {a}how pickup in Cairo works{/a}. If you are arriving on a layover, read {a}whether the desert fits your stop{/a}.",
+   "t": "1일차 이른 아침 카이로에서 고르신 주소로 모시러 가고, 4일차 끝에 같은 곳으로 모셔다 드립니다. 픽업에 대한 자세한 내용(중심가 밖 주소와 공항 포함)은 {a}카이로 픽업은 어떻게 진행되는지{/a}를 읽어 주세요. 경유로 도착하신다면 {a}사막이 경유 시간에 맞는지{/a}를 보세요."
+  },
+  {
+   "key": "wrap.p[3].mixed",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "mixed",
+   "en": "{a}Ask us on WhatsApp →{/a}",
+   "t": "{a}WhatsApp으로 문의 →{/a}"
+  },
+  {
+   "key": "wrap.div[5].mixed",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "mixed",
+   "en": "{b}Why travelers trust us:{/b} · Bedouin-run, local White Desert guides · 5.0 from 15 reviews, {a}read them{/a} · Based at Al Bawiti, Bahariya Oasis",
+   "t": "{b}여행자가 저희를 신뢰하는 이유:{/b} · 베두인이 운영, 화이트 데저트 현지 가이드 · 후기 15개에 5.0, {a}읽어 보기{/a} · 바하리야 오아시스 알 바위티에 기반"
+  },
+  {
+   "key": "footnav.div[0].mixed",
+   "tag": "div",
+   "section": "footnav",
+   "kind": "mixed",
+   "en": "{a}All guides{/a}",
+   "t": "{a}모든 안내{/a}"
+  },
+  {
+   "key": "footguides.div[0].mixed",
+   "tag": "div",
+   "section": "footguides",
+   "kind": "mixed",
+   "en": "{a}Instagram{/a}{a}Facebook{/a}{a}TripAdvisor{/a}{a}WhatsApp +20 127 822 0004{/a} {span}·{/span} {a}LINE{/a} {span}·{/span} {a}KakaoTalk{/a}",
+   "t": "{a}Instagram{/a}{a}Facebook{/a}{a}TripAdvisor{/a}{a}WhatsApp +20 127 822 0004{/a} {span}·{/span} {a}LINE{/a} {span}·{/span} {a}KakaoTalk{/a}"
+  },
+  {
+   "key": "social.div[0].mixed",
+   "tag": "div",
+   "section": "social",
+   "kind": "mixed",
+   "en": "Find us on: {a}Brownbook{/a} {span}·{/span} {a}Tradel{/a} {span}·{/span} {a}Linktree{/a} {span}·{/span} {a}Flickr{/a} {span}·{/span} {a}Reddit{/a} {span}·{/span} {a}Atlas Obscura{/a} {span}·{/span} {a}WorldTourOperators{/a} {span}·{/span} {a}Storeboard{/a} {span}·{/span} {a}LinkCentre{/a}",
+   "t": "이곳에서 찾아보세요: {a}Brownbook{/a} {span}·{/span} {a}Tradel{/a} {span}·{/span} {a}Linktree{/a} {span}·{/span} {a}Flickr{/a} {span}·{/span} {a}Reddit{/a} {span}·{/span} {a}Atlas Obscura{/a} {span}·{/span} {a}WorldTourOperators{/a} {span}·{/span} {a}Storeboard{/a} {span}·{/span} {a}LinkCentre{/a}"
+  },
+  {
+   "key": "social.div[1].mixed",
+   "tag": "div",
+   "section": "social",
+   "kind": "mixed",
+   "en": "{a}{/a} {span}·{/span} {a}White Desert National Park{/a} {span}·{/span} {a}Black and White Desert{/a}",
+   "t": "{a}{/a} {span}·{/span} {a}화이트 데저트 국립공원{/a} {span}·{/span} {a}흑사막과 화이트 데저트{/a}"
+  },
+  {
+   "key": "foot-meta.div[0].mixed",
+   "tag": "div",
+   "section": "foot-meta",
+   "kind": "mixed",
+   "en": "{span}★ 5.0 on TripAdvisor · We answer on WhatsApp within 10 minutes, 24 hours a day.{/span}{a}Free guide (PDF){/a}",
+   "t": "{span}★ TripAdvisor 5.0 · WhatsApp은 24시간, 10분 안에 답합니다.{/span}{a}무료 안내서 (PDF){/a}"
+  },
+  {
+   "key": "waCta.div[0].mixed",
+   "tag": "div",
+   "section": "waCta",
+   "kind": "mixed",
+   "en": "{a}All pages{/a}",
+   "t": "{a}모든 페이지{/a}"
+  },
+  {
+   "key": "wrap.div[6].mixed",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "mixed",
+   "en": "{a}Book on WhatsApp{/a}",
+   "t": "{a}WhatsApp으로 예약{/a}"
+  },
+  {
+   "key": "stars.run[0].run",
+   "tag": "run",
+   "section": "stars",
+   "kind": "run",
+   "en": "We are listed on TripAdvisor as",
+   "t": "TripAdvisor에는"
+  },
+  {
+   "key": "stars.run[1].run",
+   "tag": "run",
+   "section": "stars",
+   "kind": "run",
+   "en": "in Bahariya Oasis. Every review is from travelers who did this trip with us.",
+   "t": "바하리야 오아시스에 있습니다. 후기는 모두 저희와 이 여행을 함께한 여행자들이 남긴 것입니다."
+  },
+  {
+   "key": "wrap.run[0].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "Travelled with us?",
+   "t": "저희와 여행하셨나요?"
+  },
+  {
+   "key": "wrap.run[1].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": ". It helps other travellers find us.",
+   "t": ". 다른 여행자가 우리를 더 쉽게 찾을 수 있습니다."
+  },
+  {
+   "key": "wrap.run[2].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": ": what it is, where it is and how a visit works",
+   "t": ": 무엇인지, 어디에 있는지, 방문은 어떻게 진행되는지"
+  },
+  {
+   "key": "wrap.run[3].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the honest answer, including who should skip it.",
+   "t": "- 솔직한 답. 이 여행이 맞지 않는 사람까지 포함해."
+  },
+  {
+   "key": "wrap.run[4].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the night section on its own, hour by hour.",
+   "t": "- 밤 부분만, 한 시간 단위로."
+  },
+  {
+   "key": "wrap.run[5].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- month by month, and what the khamsin does to a date.",
+   "t": "- 달마다 다른 점과 함신이 일정에 미치는 영향."
+  },
+  {
+   "key": "wrap.run[6].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the short list, and what to leave at the hotel.",
+   "t": "- 짧은 준비물 목록과 호텔에 두고 갈 것."
+  },
+  {
+   "key": "wrap.run[7].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the volcanic hills and the cold spring on the way in.",
+   "t": "- 가는 길에 지나는 화산 언덕과 차가운 샘."
+  },
+  {
+   "key": "wrap.run[8].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- what changes the cost, and what each program includes.",
+   "t": "- 가격이 달라지는 이유와 각 프로그램에 포함된 것."
+  },
+  {
+   "key": "wrap.run[9].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the camp and the chalk rocks around it.",
+   "t": "- 캠프와 그 주변의 백악 바위."
+  },
+  {
+   "key": "wrap.run[10].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- two nights, one of them at the cave.",
+   "t": "- 2박, 그중 하룻밤은 동굴에서."
+  },
+  {
+   "key": "wrap.run[11].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- where we can meet you, and when.",
+   "t": "- 어디서, 언제 만날 수 있는지."
+  },
+  {
+   "key": "wrap.run[12].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- what the sky does after dark.",
+   "t": "- 해가 진 뒤의 하늘."
+  },
+  {
+   "key": "wrap.run[13].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- for travellers carrying a camera.",
+   "t": "- 카메라를 들고 여행하는 분께."
+  },
+  {
+   "key": "wrap.run[14].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- practical answers before you book.",
+   "t": "- 예약 전에 알아두면 좋은 실용적인 답."
+  },
+  {
+   "key": "wrap.run[15].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- what guests wrote afterwards.",
+   "t": "- 여행 후 게스트들이 남긴 글."
+  },
+  {
+   "key": "wrap.run[16].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- weather, roads, luggage, dates.",
+   "t": "- 날씨, 도로, 짐, 일정."
+  },
+  {
+   "key": "wrap.run[17].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the 31 December departure.",
+   "t": "- 12월 31일 출발편."
+  },
+  {
+   "key": "wrap.run[18].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- February nights under the stars.",
+   "t": "- 별 아래에서 보내는 2월의 밤."
+  },
+  {
+   "key": "wrap.run[19].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the 7 January dates.",
+   "t": "- 1월 7일 일정."
+  },
+  {
+   "key": "foot-meta.run[0].run",
+   "tag": "run",
+   "section": "foot-meta",
+   "kind": "run",
+   "en": "9 Othman El Aref Street, Bawiti, Bahariya Oasis, Giza Governorate, Egypt",
+   "t": "이집트 기자주 바하리야 오아시스 바위티, 오스만 엘 아레프 거리 9"
+  },
+  {
+   "key": "foot-meta.run[1].run",
+   "tag": "run",
+   "section": "foot-meta",
+   "kind": "run",
+   "en": "WhatsApp",
+   "t": "WhatsApp"
   }
  ]
 }

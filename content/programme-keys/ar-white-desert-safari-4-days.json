@@ -3,7 +3,7 @@
  "reference": "en",
  "locale": "ar",
  "source": "ar/safari-al-sahra-al-bayda-arbaat-ayyam/index.html",
- "count": 300,
+ "count": 358,
  "keys": [
   {
    "key": "head.title[0]",
@@ -59,7 +59,7 @@
    "section": "head",
    "kind": "text",
    "en": "The chalk walls of Agabat valley with a guest walking across the sand",
-   "t": "The chalk walls of Agabat valley with a guest walking across the sand"
+   "t": "جروف الطباشير في وادي عجبات وضيف يسير على الرمل"
   },
   {
    "key": "nav-in.img[0].alt",
@@ -771,7 +771,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Day 1 - Cairo to Bahariya Oasis & White Desert",
-   "t": "Day 1 - Cairo to Bahariya Oasis & White Desert"
+   "t": "اليوم 1 - القاهرة إلى واحة البحرية والصحراء البيضاء"
   },
   {
    "key": "eyebrow.li[0]",
@@ -1203,7 +1203,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Explore White Desert — Discover the Magic of Egypt’s Western Desert.",
-   "t": "Explore White Desert — Discover the Magic of Egypt’s Western Desert."
+   "t": "Explore White Desert — اكتشف سحر الصحراء الغربية في مصر."
   },
   {
    "key": "ewd-top-price.span[0]",
@@ -1339,7 +1339,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "01 · White Desert Safari",
-   "t": "01 · White Desert Safari"
+   "t": "01 · سفاري الصحراء البيضاء"
   },
   {
    "key": "eyebrow.a[7]",
@@ -1347,7 +1347,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "02 · White Desert Explorer",
-   "t": "02 · White Desert Explorer"
+   "t": "02 · مستكشف الصحراء البيضاء"
   },
   {
    "key": "eyebrow.a[8]",
@@ -1355,7 +1355,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "03 · White Desert & Bahariya Adventure",
-   "t": "03 · White Desert & Bahariya Adventure"
+   "t": "03 · الصحراء البيضاء ومغامرة البحرية"
   },
   {
    "key": "eyebrow.a[9]",
@@ -1363,7 +1363,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "04 · White Desert, Bahariya & Gara Cave",
-   "t": "04 · White Desert, Bahariya & Gara Cave"
+   "t": "04 · الصحراء البيضاء والبحرية وكهف قارة"
   },
   {
    "key": "wrap.div[2]",
@@ -1411,7 +1411,7 @@
    "section": "stars",
    "kind": "text",
    "en": "Read the reviews on TripAdvisor →",
-   "t": "Read the reviews on TripAdvisor →"
+   "t": "اقرأ التقييمات على TripAdvisor ←"
   },
   {
    "key": "stars.div[0]",
@@ -2067,7 +2067,7 @@
    "section": "social",
    "kind": "text",
    "en": "© 2026 Explore White Desert · Cairo, Egypt · Office: open 24 hours, every day · All photos from our own trips",
-   "t": "© 2026 Explore White Desert · Cairo, Egypt · Office: open 24 hours, every day · All photos from our own trips"
+   "t": "© 2026 Explore White Desert · القاهرة، مصر · المكتب: مفتوح 24 ساعة، كل يوم · كل الصور من رحلاتنا"
   },
   {
    "key": "foot-meta.a[0]",
@@ -2115,7 +2115,7 @@
    "section": "waCta",
    "kind": "text",
    "en": "★ 5.0 on TripAdvisor · We answer on WhatsApp within 10 minutes, 24 hours a day.",
-   "t": "★ 5.0 on TripAdvisor · We answer on WhatsApp within 10 minutes, 24 hours a day."
+   "t": "★ 5.0 على TripAdvisor · نرد على واتساب في غضون 10 دقائق، على مدار 24 ساعة."
   },
   {
    "key": "waCta.a[0]",
@@ -2404,6 +2404,470 @@
    "kind": "label",
    "en": "Book on WhatsApp",
    "t": "احجز عبر واتساب"
+  },
+  {
+   "key": "page.div[0].mixed",
+   "tag": "div",
+   "section": "page",
+   "kind": "mixed",
+   "en": "{span}★ 5.0 on TripAdvisor (15){/span}{span}{a}WhatsApp{/a}{/span}",
+   "t": "{span}★ 5.0 على TripAdvisor (15){/span}{span}{a}WhatsApp{/a}{/span}"
+  },
+  {
+   "key": "es.li[0].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}Bahariya{/span}{span}English Mountain{/span}",
+   "t": "{span}البحرية{/span}{span}جبل إنجليزي{/span}"
+  },
+  {
+   "key": "es.li[1].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}Bahariya{/span}{span}The Black Desert{/span}",
+   "t": "{span}البحرية{/span}{span}الصحراء السوداء{/span}"
+  },
+  {
+   "key": "es.li[2].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}Bahariya{/span}{span}El Heiz{/span}",
+   "t": "{span}البحرية{/span}{span}عين الحيز{/span}"
+  },
+  {
+   "key": "es.li[3].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}Bahariya{/span}{span}The Cold Spring{/span}",
+   "t": "{span}البحرية{/span}{span}العين الباردة{/span}"
+  },
+  {
+   "key": "es.li[4].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}Bahariya{/span}{span}Crystal Mountain{/span}",
+   "t": "{span}البحرية{/span}{span}جبل الكريستال{/span}"
+  },
+  {
+   "key": "es.li[5].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The White Desert{/span}{span}Agabat Valley{/span}",
+   "t": "{span}الصحراء البيضاء{/span}{span}وادي عجبات{/span}"
+  },
+  {
+   "key": "es.li[6].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The White Desert{/span}{span}The White Desert at sunset{/span}",
+   "t": "{span}الصحراء البيضاء{/span}{span}الصحراء البيضاء عند الغروب{/span}"
+  },
+  {
+   "key": "es.li[7].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The White Desert{/span}{span}The camp at night{/span}",
+   "t": "{span}الصحراء البيضاء{/span}{span}المخيم ليلًا{/span}"
+  },
+  {
+   "key": "es.li[8].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The White Desert{/span}{span}The Mushroom and the Chicken{/span}",
+   "t": "{span}الصحراء البيضاء{/span}{span}الفطر والدجاجة{/span}"
+  },
+  {
+   "key": "es.li[9].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}Bahariya{/span}{span}Salt Lake{/span}",
+   "t": "{span}البحرية{/span}{span}بحيرة الملح{/span}"
+  },
+  {
+   "key": "es.li[10].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}Bahariya{/span}{span}Palm Groves{/span}",
+   "t": "{span}البحرية{/span}{span}بساتين النخيل{/span}"
+  },
+  {
+   "key": "eyebrow.summary[9].mixed",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{span}1{/span}{span}Day 1 - Cairo to Bahariya Oasis & White Desert{/span}",
+   "t": "{span}1{/span}{span}اليوم 1 - القاهرة إلى واحة البحرية والصحراء البيضاء{/span}"
+  },
+  {
+   "key": "eyebrow.summary[10].mixed",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{span}2{/span}{span}Day 2 - Exploring the White Desert{/span}",
+   "t": "{span}2{/span}{span}اليوم 2 - استكشاف الصحراء البيضاء{/span}"
+  },
+  {
+   "key": "eyebrow.summary[11].mixed",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{span}3{/span}{span}Day 3 - White Desert to Bahariya Oasis{/span}",
+   "t": "{span}3{/span}{span}اليوم 3 - من الصحراء البيضاء إلى واحة البحرية{/span}"
+  },
+  {
+   "key": "eyebrow.summary[12].mixed",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{span}4{/span}{span}Day 4 - Bahariya Oasis to Cairo{/span}",
+   "t": "{span}4{/span}{span}اليوم 4 - من واحة البحرية إلى القاهرة{/span}"
+  },
+  {
+   "key": "eyebrow.li[48].mixed",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}01 · White Desert Safari{/a} · 2 Days / One Night Camping",
+   "t": "{a}01 · سفاري الصحراء البيضاء{/a} · يومان / ليلة تخييم واحدة"
+  },
+  {
+   "key": "eyebrow.li[49].mixed",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}02 · White Desert Explorer{/a} · 3 days / 2 nights",
+   "t": "{a}02 · مستكشف الصحراء البيضاء{/a} · 3 أيام / ليلتان"
+  },
+  {
+   "key": "eyebrow.li[50].mixed",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}03 · White Desert & Bahariya Adventure{/a} · 3 days / 2 nights",
+   "t": "{a}03 · الصحراء البيضاء ومغامرة البحرية{/a} · 3 أيام / ليلتان"
+  },
+  {
+   "key": "eyebrow.li[51].mixed",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}04 · White Desert, Bahariya & Gara Cave{/a} · 3 days / 2 nights",
+   "t": "{a}04 · الصحراء البيضاء والبحرية وكهف قارة{/a} · 3 أيام / ليلتان"
+  },
+  {
+   "key": "stars.p[3].mixed",
+   "tag": "p",
+   "section": "stars",
+   "kind": "mixed",
+   "en": "{b}Anaëlle O{/b} · TripAdvisor, November 2026",
+   "t": "{b}Anaëlle O{/b} · TripAdvisor، نوفمبر 2026"
+  },
+  {
+   "key": "stars.p[4].mixed",
+   "tag": "p",
+   "section": "stars",
+   "kind": "mixed",
+   "en": "{b}Flo K{/b} · TripAdvisor, November 2026",
+   "t": "{b}Flo K{/b} · TripAdvisor، نوفمبر 2026"
+  },
+  {
+   "key": "stars.p[5].mixed",
+   "tag": "p",
+   "section": "stars",
+   "kind": "mixed",
+   "en": "{b}Mehmetcan K{/b} · TripAdvisor, October 2026",
+   "t": "{b}Mehmetcan K{/b} · TripAdvisor، أكتوبر 2026"
+  },
+  {
+   "key": "eyebrow.p[11].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "Message us on WhatsApp at +20 127 822 0004 and we reply with the price, open dates and everything you need. See {a}what is included and what is not{/a}, and the full {a}booking, payment and cancellation policy{/a}.",
+   "t": "راسلنا على واتساب على +20 127 822 0004 ونرد بالسعر والمواعيد المتاحة وكل ما تحتاجه. اطّلع على {a}ما يشمله السعر وما لا يشمله{/a}، وعلى {a}سياسة الحجز والدفع والإلغاء{/a} كاملة."
+  },
+  {
+   "key": "eyebrow.p[12].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "We pick you up at any address in Cairo you choose in the early morning of day 1 and drop you back there at the end of day 4. If you want the pickup spelled out, including addresses outside the centre and the airport, read {a}how pickup in Cairo works{/a}. If you are arriving on a layover, read {a}whether the desert fits your stop{/a}.",
+   "t": "نستقبلك من أي عنوان تختاره في القاهرة في الصباح الباكر من اليوم الأول ونعيدك إليه في نهاية اليوم الرابع. وإذا أردت تفاصيل الاستقبال، بما في ذلك العناوين خارج الوسط والمطار، اقرأ {a}كيف يعمل الاستقبال في القاهرة{/a}. وإذا كنت قادمًا في ترانزيت، اقرأ {a}هل تناسب الصحراء توقفك{/a}."
+  },
+  {
+   "key": "wrap.p[3].mixed",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "mixed",
+   "en": "{a}Ask us on WhatsApp →{/a}",
+   "t": "{a}اسألنا على واتساب ←{/a}"
+  },
+  {
+   "key": "wrap.div[5].mixed",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "mixed",
+   "en": "{b}Why travelers trust us:{/b} · Bedouin-run, local White Desert guides · 5.0 from 15 reviews, {a}read them{/a} · Based at Al Bawiti, Bahariya Oasis",
+   "t": "{b}لماذا يثق بنا المسافرون:{/b} · يديرها بدو، مرشدون محليون من الصحراء البيضاء · 5.0 من 15 تقييمًا، {a}اقرأها{/a} · مقرنا الباويطي، واحة البحرية"
+  },
+  {
+   "key": "footnav.div[0].mixed",
+   "tag": "div",
+   "section": "footnav",
+   "kind": "mixed",
+   "en": "{a}All guides{/a}",
+   "t": "{a}كل الأدلة{/a}"
+  },
+  {
+   "key": "footguides.div[0].mixed",
+   "tag": "div",
+   "section": "footguides",
+   "kind": "mixed",
+   "en": "{a}Instagram{/a}{a}Facebook{/a}{a}TripAdvisor{/a}{a}WhatsApp +20 127 822 0004{/a} {span}·{/span} {a}LINE{/a} {span}·{/span} {a}KakaoTalk{/a}",
+   "t": "{a}Instagram{/a}{a}Facebook{/a}{a}TripAdvisor{/a}{a}WhatsApp +20 127 822 0004{/a} {span}·{/span} {a}LINE{/a} {span}·{/span} {a}KakaoTalk{/a}"
+  },
+  {
+   "key": "social.div[0].mixed",
+   "tag": "div",
+   "section": "social",
+   "kind": "mixed",
+   "en": "Find us on: {a}Brownbook{/a} {span}·{/span} {a}Tradel{/a} {span}·{/span} {a}Linktree{/a} {span}·{/span} {a}Flickr{/a} {span}·{/span} {a}Reddit{/a} {span}·{/span} {a}Atlas Obscura{/a} {span}·{/span} {a}WorldTourOperators{/a} {span}·{/span} {a}Storeboard{/a} {span}·{/span} {a}LinkCentre{/a}",
+   "t": "تجدنا على: {a}Brownbook{/a} {span}·{/span} {a}Tradel{/a} {span}·{/span} {a}Linktree{/a} {span}·{/span} {a}Flickr{/a} {span}·{/span} {a}Reddit{/a} {span}·{/span} {a}Atlas Obscura{/a} {span}·{/span} {a}WorldTourOperators{/a} {span}·{/span} {a}Storeboard{/a} {span}·{/span} {a}LinkCentre{/a}"
+  },
+  {
+   "key": "social.div[1].mixed",
+   "tag": "div",
+   "section": "social",
+   "kind": "mixed",
+   "en": "{a}{/a} {span}·{/span} {a}White Desert National Park{/a} {span}·{/span} {a}Black and White Desert{/a}",
+   "t": "{a}{/a} {span}·{/span} {a}محمية الصحراء البيضاء{/a} {span}·{/span} {a}الصحراء السوداء والبيضاء{/a}"
+  },
+  {
+   "key": "foot-meta.div[0].mixed",
+   "tag": "div",
+   "section": "foot-meta",
+   "kind": "mixed",
+   "en": "{span}★ 5.0 on TripAdvisor · We answer on WhatsApp within 10 minutes, 24 hours a day.{/span}{a}Free guide (PDF){/a}",
+   "t": "{span}★ 5.0 على TripAdvisor · نرد على واتساب في غضون 10 دقائق، على مدار 24 ساعة.{/span}{a}دليل مجاني (PDF){/a}"
+  },
+  {
+   "key": "waCta.div[0].mixed",
+   "tag": "div",
+   "section": "waCta",
+   "kind": "mixed",
+   "en": "{a}All pages{/a}",
+   "t": "{a}كل الصفحات{/a}"
+  },
+  {
+   "key": "wrap.div[6].mixed",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "mixed",
+   "en": "{a}Book on WhatsApp{/a}",
+   "t": "{a}احجز عبر واتساب{/a}"
+  },
+  {
+   "key": "stars.run[0].run",
+   "tag": "run",
+   "section": "stars",
+   "kind": "run",
+   "en": "We are listed on TripAdvisor as",
+   "t": "نحن مدرجون على TripAdvisor باسم"
+  },
+  {
+   "key": "stars.run[1].run",
+   "tag": "run",
+   "section": "stars",
+   "kind": "run",
+   "en": "in Bahariya Oasis. Every review is from travelers who did this trip with us.",
+   "t": "في واحة البحرية. كل تقييم من مسافرين قاموا بهذه الرحلة معنا."
+  },
+  {
+   "key": "wrap.run[0].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "Travelled with us?",
+   "t": "سافرت معنا؟"
+  },
+  {
+   "key": "wrap.run[1].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": ". It helps other travellers find us.",
+   "t": ". يساعد مسافرين آخرين على الوصول إلينا."
+  },
+  {
+   "key": "wrap.run[2].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": ": what it is, where it is and how a visit works",
+   "t": ": ما هي، وأين تقع، وكيف تسير الزيارة"
+  },
+  {
+   "key": "wrap.run[3].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the honest answer, including who should skip it.",
+   "t": "- الإجابة الصادقة، بمن فيهم من الأفضل ألا يقوم بها."
+  },
+  {
+   "key": "wrap.run[4].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the night section on its own, hour by hour.",
+   "t": "- قسم الليل وحده، ساعة بساعة."
+  },
+  {
+   "key": "wrap.run[5].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- month by month, and what the khamsin does to a date.",
+   "t": "- شهرًا بشهر، وما يفعله الخماسين بالموعد."
+  },
+  {
+   "key": "wrap.run[6].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the short list, and what to leave at the hotel.",
+   "t": "- القائمة القصيرة، وما تتركه في الفندق."
+  },
+  {
+   "key": "wrap.run[7].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the volcanic hills and the cold spring on the way in.",
+   "t": "- التلال البركانية والعين الباردة في الطريق."
+  },
+  {
+   "key": "wrap.run[8].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- what changes the cost, and what each program includes.",
+   "t": "- ما يغيّر السعر، وما يشمله كل برنامج."
+  },
+  {
+   "key": "wrap.run[9].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the camp and the chalk rocks around it.",
+   "t": "- المخيم وصخور الطباشير حوله."
+  },
+  {
+   "key": "wrap.run[10].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- two nights, one of them at the cave.",
+   "t": "- ليلتان، إحداهما في الكهف."
+  },
+  {
+   "key": "wrap.run[11].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- where we can meet you, and when.",
+   "t": "- أين يمكن أن نلتقي بك، ومتى."
+  },
+  {
+   "key": "wrap.run[12].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- what the sky does after dark.",
+   "t": "- ما تفعله السماء بعد الغروب."
+  },
+  {
+   "key": "wrap.run[13].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- for travellers carrying a camera.",
+   "t": "- للمسافرين الذين يحملون كاميرا."
+  },
+  {
+   "key": "wrap.run[14].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- practical answers before you book.",
+   "t": "- إجابات عملية قبل الحجز."
+  },
+  {
+   "key": "wrap.run[15].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- what guests wrote afterwards.",
+   "t": "- ما كتبه الضيوف بعد الرحلة."
+  },
+  {
+   "key": "wrap.run[16].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- weather, roads, luggage, dates.",
+   "t": "- الطقس والطرق والأمتعة والمواعيد."
+  },
+  {
+   "key": "wrap.run[17].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the 31 December departure.",
+   "t": "- رحلة 31 ديسمبر."
+  },
+  {
+   "key": "wrap.run[18].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- February nights under the stars.",
+   "t": "- ليالي فبراير تحت النجوم."
+  },
+  {
+   "key": "wrap.run[19].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the 7 January dates.",
+   "t": "- مواعيد 7 يناير."
+  },
+  {
+   "key": "foot-meta.run[0].run",
+   "tag": "run",
+   "section": "foot-meta",
+   "kind": "run",
+   "en": "9 Othman El Aref Street, Bawiti, Bahariya Oasis, Giza Governorate, Egypt",
+   "t": "9 شارع عثمان العارف، الباويطي، واحة البحرية، محافظة الجيزة، مصر"
+  },
+  {
+   "key": "foot-meta.run[1].run",
+   "tag": "run",
+   "section": "foot-meta",
+   "kind": "run",
+   "en": "WhatsApp",
+   "t": "WhatsApp"
   }
  ]
 }
