@@ -12,6 +12,7 @@ import glob
 import os
 import re
 import sys
+from html.parser import HTMLParser
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = 'https://explorewhitedesert.com'
@@ -49,7 +50,49 @@ def file_of(url):
         return p.rstrip('/') + '/index.html'
     return None
 
+VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta',
+        'source', 'track', 'wbr'}
+IMPLIED = {'p', 'li', 'dt', 'dd', 'option', 'tr', 'td', 'th'}
+INLINE = {'span', 'a', 'b', 'i', 'em', 'strong', 'svg', 'path'}
+
+class _Stack(HTMLParser):
+    """Collect the open-element stack up to a character offset."""
+    def __init__(self, stop):
+        super().__init__(convert_charrefs=True)
+        self.stop = stop
+        self.stack = []
+    def _done(self):
+        return self.getpos()[0] and self.rawdata is not None and False
+    def handle_starttag(self, tag, attrs):
+        if tag in VOID:
+            return
+        if self.stack and self.stack[-1] in IMPLIED and tag not in INLINE:
+            self.stack.pop()
+        self.stack.append(tag)
+    def handle_endtag(self, tag):
+        if tag in VOID:
+            return
+        for k in range(len(self.stack) - 1, -1, -1):
+            if self.stack[k] == tag:
+                del self.stack[k:]
+                return
+
+def open_stack(s, stop):
+    """The elements still open just before offset `stop` in `s`."""
+    part = s[:stop]
+    p = _Stack(stop)
+    p.feed(part)
+    p.close()
+    return p.stack
+
+BASELINE_FILE = os.path.join(ROOT, 'scripts', 'open_block_baseline.txt')
+KNOWN_OPEN = set()
+if os.path.exists(BASELINE_FILE):
+    with open(BASELINE_FILE, encoding='utf-8') as fh:
+        KNOWN_OPEN = {line.strip() for line in fh if line.strip() and not line.startswith('#')}
+
 problems = collections.defaultdict(list)
+known = collections.defaultdict(list)
 
 for page in PAGES:
     s = open(os.path.join(ROOT, page), encoding='utf-8', errors='ignore').read()
@@ -68,6 +111,24 @@ for page in PAGES:
     for dup, n in collections.Counter(ids).items():
         if n > 1:
             problems['duplicate id'].append(f'{page}: id="{dup}" x{n}')
+
+    # 2b. the document closes, and nothing is left open where the footer starts.
+    #     A page that stops early, or one whose article or nav is never closed,
+    #     renders today and breaks the day someone adds a section - that is how
+    #     /ar/safari-al-sahra-al-bayda-yawman/ went blank on 16 December 2026.
+    if '</html>' not in s:
+        problems['page does not close </html>'].append(page)
+    else:
+        foot = s.find('<footer')
+        if foot != -1:
+            st = open_stack(s, foot)
+            if st != ['html', 'body']:
+                bucket = known if page in KNOWN_OPEN else problems
+                bucket['block left open at the footer'].append(
+                    f'{page}: {" > ".join(st) or "nothing open"}')
+        st = open_stack(s, s.rfind('</html>'))
+        if st != ['html']:
+            problems['block left open at the end'].append(f'{page}: {" > ".join(st)}')
 
     # 3. head essentials, except the redirect stubs which are noindex by design
     if 'name="robots" content="noindex' not in s:
@@ -125,8 +186,10 @@ for url in sorted(indexable - sitemap_urls):
     problems['in the tree, not in the sitemap'].append(url)
 
 total = sum(len(v) for v in problems.values())
+known_total = sum(len(v) for v in known.values())
 if not total:
-    print(f'clean: {len(PAGES)} pages, {len(sitemap_urls)} sitemap urls, nothing to fix')
+    tail = f', {known_total} known open-block pages (scripts/open_block_baseline.txt)' if known_total else ''
+    print(f'clean: {len(PAGES)} pages, {len(sitemap_urls)} sitemap urls, nothing to fix{tail}')
     sys.exit(0)
 
 for kind in sorted(problems):
