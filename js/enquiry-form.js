@@ -96,6 +96,9 @@
         'Date': date ? dateText(date, L) : 'not decided',
         'People': people || 'not given',
         'Phone': phone,
+        'Email': val(f, 'email') || 'not given',
+        'Pickup area': val(f, 'pickup') || 'not given',
+        'Notes': val(f, 'notes') || '',
         'Page': location.pathname,
         'Sent (Cairo)': cairoTime()
       };
