@@ -104,12 +104,37 @@
     if (send) { send.textContent = t.ask; send.style.display = 'block'; }
     var open = host.querySelector('.ewd-book-open');
     if (open) { open.disabled = true; open.style.opacity = '.55'; }
+    try { closedNotice(); } catch (e) {}
+  }
+  /* 20261217c: one honest end state for "you cannot book online right now": the form goes away and
+     the WhatsApp door takes its place, with the words the page already carries in this language. */
+  var closedShown = false;
+  function closedNotice() {
+    if (closedShown || !wrap) return;
+    closedShown = true;
+    form.hidden = true;
+    openBtn.style.display = 'none';
+    var cs = wrap.querySelector('.cal-send');
+    if (cs) cs.style.display = 'none';
+    var box = document.createElement('div');
+    box.setAttribute('role', 'status');
+    box.style.cssText = 'margin-top:12px;padding:16px;border:1px solid rgba(43,28,16,.18);border-radius:12px;background:#fffdf9';
+    box.innerHTML = '<b style="display:block;font-size:1.02rem;line-height:1.45;margin-bottom:10px">' + t.bad + '</b>' +
+      '<a target="_blank" rel="noopener" style="display:block;padding:13px 16px;border-radius:999px;background:#1faa55!important;background-image:none!important;color:#fff!important;font-weight:800;font-size:1rem;text-decoration:none;text-align:center;box-shadow:0 6px 18px rgba(31,170,85,.32)" href="https://wa.me/' + WA + '">' + t.wa2 + '</a>';
+    wrap.appendChild(box);
   }
   fetch(API + '/booked?from=' + new Date().toISOString().slice(0,10) + '&to=' + new Date(Date.now()+400*864e5).toISOString().slice(0,10), {cache:'no-store'})
     .then(function (r) { if (!r.ok) throw new Error('booked ' + r.status); return r.json(); })
     .then(function (j) {
       var list = (j && j.dates) || [];
-      if (!j || j.unavailable === true || (j.stale === true && list.length === 0)) { markUnknown(); return; }
+      /* 20261217c: the calendar is closed by a data flag, not by our code. An empty list used to
+         disable nothing, so every day stayed bookable, the guest filled the form and only the last
+         click returned 409. Any signal that online booking is not open - open:false, closed, not
+         bookable, an empty list that comes with a reason, or a stale empty list - now closes the
+         form up front and offers WhatsApp instead. */
+      var closed = !j || j.unavailable === true || j.open === false || j.closed === true ||
+                   j.bookable === false || (list.length === 0 && (j.reason || j.stale === true));
+      if (closed) { markUnknown(); return; }
       if (window.ewdCalBlock) { window.ewdCalBlock(list); return; }
       list.forEach(function (d) {
         var b = host.querySelector('.cal-day[data-date="' + d + '"]');
@@ -217,10 +242,14 @@
                                  : ('Hi, is ' + lab + ' available for the 2-day White Desert trip?');
           msg.innerHTML = '<b>' + t.na + '</b><br><a href="https://wa.me/' + WA + '?text=' + encodeURIComponent(txt) + '" target="_blank" rel="noopener" style="color:#1faa55;font-weight:700">' + t.ask + '</a>';
           chosen = null;
+          closedNotice();
           return;
         }
+        /* 20261217c: anything other than a held date means the online door is not open. Do not leave
+           a form the guest can fill again and lose the lead at the same click. */
         msg.textContent = t.bad;
+        closedNotice();
       })
-      .catch(function () { msg.textContent = t.bad; });
+      .catch(function () { msg.textContent = t.bad; closedNotice(); });
   });
 })();
