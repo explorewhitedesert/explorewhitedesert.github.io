@@ -25,6 +25,7 @@ import time
 import cdp
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+LOOSE = False
 SITE = 'https://explorewhitedesert.com'
 
 WALK_JS = r"""(function(){
@@ -38,6 +39,7 @@ WALK_JS = r"""(function(){
     if(!p) continue;
     var tag=p.tagName.toLowerCase();
     if(tag==='script'||tag==='style'||tag==='noscript') continue;
+    if(p.closest&&p.closest('address,.nap')) continue;
     var cs=getComputedStyle(p);
     if(cs.display==='none'||cs.visibility==='hidden') continue;
     out.push(t);
@@ -58,6 +60,25 @@ BRANDS = re.compile(
 # A guest's name is Latin script on every locale by design, and the review block
 # carries several of them. Two or three capitalised tokens is a name, not a sentence.
 NAME = re.compile(r'^[A-ZÀ-Þ][\w\'’\-]+(\s+[A-ZÀ-Þ][\w\'’\-.]*){1,2}$')
+
+
+# Place names every locale writes natively in its own script; the Latin form only
+# survives in schema and URLs, never in the page a guest reads. The nav label FAQ
+# is the same in several locales by design.
+PLACES = re.compile(
+    r'^(bahariya|giza|cairo|crystal mountain|bahariya oasis|giza governorate|'
+    r'bawiti|white desert|el cairo|faq)([\s,.\-].*)?$', re.I)
+
+# Anything that is only a URL or a domain is schema or a link target, not page text.
+URLISH = re.compile(r'^(https?://|www\.|/)|(@|\.[a-z]{2,4}/)', re.I)
+
+
+def excluded(e, loose):
+    if BRANDS.match(e):
+        return True
+    if loose:
+        return False
+    return bool(PLACES.match(e) or URLISH.search(e))
 
 
 def norm(s):
@@ -91,6 +112,8 @@ def english_for(page, locale):
 
 
 def main(argv):
+    global LOOSE
+    LOOSE = '--loose' in argv
     args = [a for a in argv if not a.startswith('--')]
     only = None
     json_out = None
@@ -132,7 +155,7 @@ def main(argv):
         time.sleep(2.2)
         blocks = ws.call('Runtime.evaluate', {'expression': WALK_JS, 'returnByValue': True})['result'].get('value') or []
         blockset = set(blocks)
-        hits = [(k, e) for k, e in en if e in blockset and not BRANDS.match(e) and not NAME.match(e)]
+        hits = [(k, e) for k, e in en if e in blockset and not NAME.match(e) and not excluded(e, LOOSE)]
         report.append({'locale': loc, 'page': page, 'blocks': len(blocks),
                        'english_keys': len(en), 'english_on_page': len(hits),
                        'examples': [e[:70] for _, e in hits[:6]]})

@@ -1,0 +1,821 @@
+[
+ {
+  "locale": "ar",
+  "page": "ar/safari-al-sahra-al-bayda-yawman",
+  "blocks": 777,
+  "english_keys": 614,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "cs",
+  "page": "cs/bila-poust-safari-2-dny",
+  "blocks": 781,
+  "english_keys": 579,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "da",
+  "page": "da/hvide-orken-safari-2-dage",
+  "blocks": 775,
+  "english_keys": 506,
+  "english_on_page": 2,
+  "examples": [
+   "3. Crystal Mountain",
+   "Guides"
+  ]
+ },
+ {
+  "locale": "de",
+  "page": "de/weisse-wueste-safari-2-tage",
+  "blocks": 804,
+  "english_keys": 556,
+  "english_on_page": 1,
+  "examples": [
+   "Fayoum"
+  ]
+ },
+ {
+  "locale": "ar",
+  "page": "ar/safari-al-sahra-al-bayda-thalatha-ayyam",
+  "blocks": 441,
+  "english_keys": 372,
+  "english_on_page": 1,
+  "examples": [
+   "· 3-day explorer program"
+  ]
+ },
+ {
+  "locale": "cs",
+  "page": "cs/bila-poust-safari-3-dny",
+  "blocks": 501,
+  "english_keys": 300,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "de",
+  "page": "de/weisse-wueste-safari-3-tage",
+  "blocks": 441,
+  "english_keys": 302,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "ar",
+  "page": "ar/safari-al-sahra-al-bayda-wa-al-bahariya-thalatha-ayyam",
+  "blocks": 404,
+  "english_keys": 340,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "cs",
+  "page": "cs/bila-poust-bahariya-3-dny",
+  "blocks": 462,
+  "english_keys": 268,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "de",
+  "page": "de/weisse-wueste-bahariya-oase-3-tage",
+  "blocks": 401,
+  "english_keys": 269,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "ar",
+  "page": "ar/safari-al-sahra-al-bayda-thalatha-ayyam-kahf-gara",
+  "blocks": 421,
+  "english_keys": 359,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "cs",
+  "page": "cs/bila-poust-safari-3-dny-jeskyne-gara",
+  "blocks": 471,
+  "english_keys": 275,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "da",
+  "page": "da/hvide-orken-safari-3-dage-gara-hulen",
+  "blocks": 419,
+  "english_keys": 267,
+  "english_on_page": 4,
+  "examples": [
+   "Book on WhatsApp",
+   "Book on WhatsApp",
+   "Book on WhatsApp",
+   "Book on WhatsApp"
+  ]
+ },
+ {
+  "locale": "de",
+  "page": "de/weisse-wueste-safari-3-tage-gara-hoehle",
+  "blocks": 417,
+  "english_keys": 273,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "ar",
+  "page": "ar/safari-al-sahra-al-bayda-arbaat-ayyam",
+  "blocks": 318,
+  "english_keys": 262,
+  "english_on_page": 9,
+  "examples": [
+   "Explore White Desert — Discover the Magic of Egypt’s Western Desert.",
+   "01 · White Desert Safari",
+   "02 · White Desert Explorer",
+   "03 · White Desert & Bahariya Adventure",
+   "04 · White Desert, Bahariya & Gara Cave",
+   "Read the reviews on TripAdvisor →"
+  ]
+ },
+ {
+  "locale": "cs",
+  "page": "cs/bila-poust-safari-4-dny",
+  "blocks": 380,
+  "english_keys": 189,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "de",
+  "page": "de/weisse-wueste-safari-4-tage",
+  "blocks": 331,
+  "english_keys": 186,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "ar",
+  "page": "ar/ahramat-wa-al-mathaf-al-misri-al-kabir-wa-al-sahra-al-bayda-arbaat-ayyam",
+  "blocks": 342,
+  "english_keys": 288,
+  "english_on_page": 9,
+  "examples": [
+   "Depart for Saqqara, one of Egypt’s most important archaeological sites",
+   "01 · White Desert Safari",
+   "02 · White Desert Explorer",
+   "03 · White Desert & Bahariya Adventure",
+   "04 · White Desert, Bahariya & Gara Cave",
+   "Read the reviews on TripAdvisor →"
+  ]
+ },
+ {
+  "locale": "cs",
+  "page": "cs/pyramidy-gem-bila-poust-4-dny",
+  "blocks": 402,
+  "english_keys": 217,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "de",
+  "page": "de/pyramiden-gem-weisse-wueste-4-tage",
+  "blocks": 354,
+  "english_keys": 214,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "es",
+  "page": "es/safari-desierto-blanco-2-dias",
+  "blocks": 781,
+  "english_keys": 588,
+  "english_on_page": 1,
+  "examples": [
+   "Fayoum"
+  ]
+ },
+ {
+  "locale": "fr",
+  "page": "fr/safari-desert-blanc-2-jours",
+  "blocks": 781,
+  "english_keys": 565,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "it",
+  "page": "it/safari-deserto-bianco-2-giorni",
+  "blocks": 777,
+  "english_keys": 559,
+  "english_on_page": 2,
+  "examples": [
+   "03 · White Desert & Bahariya Adventure",
+   "04 · White Desert, Bahariya & Gara Cave"
+  ]
+ },
+ {
+  "locale": "ja",
+  "page": "ja/hakusabaku-safari-2nichi",
+  "blocks": 777,
+  "english_keys": 604,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "es",
+  "page": "es/safari-desierto-blanco-3-dias",
+  "blocks": 441,
+  "english_keys": 305,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "fr",
+  "page": "fr/safari-desert-blanc-3-jours",
+  "blocks": 441,
+  "english_keys": 296,
+  "english_on_page": 1,
+  "examples": [
+   "We reply on WhatsApp within 10 minutes, 24 hours a day."
+  ]
+ },
+ {
+  "locale": "it",
+  "page": "it/safari-deserto-bianco-3-giorni",
+  "blocks": 442,
+  "english_keys": 297,
+  "english_on_page": 1,
+  "examples": [
+   "We reply on WhatsApp within 10 minutes, 24 hours a day."
+  ]
+ },
+ {
+  "locale": "ja",
+  "page": "ja/hakusabaku-safari-3nichi",
+  "blocks": 490,
+  "english_keys": 374,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "es",
+  "page": "es/safari-desierto-blanco-bahariya-3-dias",
+  "blocks": 401,
+  "english_keys": 272,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "fr",
+  "page": "fr/safari-desert-blanc-bahariya-3-jours",
+  "blocks": 401,
+  "english_keys": 263,
+  "english_on_page": 1,
+  "examples": [
+   "We reply on WhatsApp within 10 minutes, 24 hours a day."
+  ]
+ },
+ {
+  "locale": "it",
+  "page": "it/safari-deserto-bianco-bahariya-3-giorni",
+  "blocks": 402,
+  "english_keys": 265,
+  "english_on_page": 1,
+  "examples": [
+   "We reply on WhatsApp within 10 minutes, 24 hours a day."
+  ]
+ },
+ {
+  "locale": "ja",
+  "page": "ja/hakusabaku-safari-bahariya-3nichi",
+  "blocks": 452,
+  "english_keys": 334,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "es",
+  "page": "es/safari-desierto-blanco-3-dias-cueva-gara",
+  "blocks": 417,
+  "english_keys": 279,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "fr",
+  "page": "fr/safari-desert-blanc-3-jours-grotte-gara",
+  "blocks": 417,
+  "english_keys": 273,
+  "english_on_page": 1,
+  "examples": [
+   "We reply on WhatsApp within 10 minutes, 24 hours a day."
+  ]
+ },
+ {
+  "locale": "it",
+  "page": "it/safari-deserto-bianco-3-giorni-grotta-gara",
+  "blocks": 421,
+  "english_keys": 270,
+  "english_on_page": 1,
+  "examples": [
+   "We reply on WhatsApp within 10 minutes, 24 hours a day."
+  ]
+ },
+ {
+  "locale": "ja",
+  "page": "ja/hakusabaku-safari-3nichi-gara",
+  "blocks": 462,
+  "english_keys": 341,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "es",
+  "page": "es/safari-desierto-blanco-4-dias",
+  "blocks": 331,
+  "english_keys": 190,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "fr",
+  "page": "fr/safari-desert-blanc-4-jours",
+  "blocks": 331,
+  "english_keys": 182,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "it",
+  "page": "it/safari-deserto-bianco-4-giorni",
+  "blocks": 332,
+  "english_keys": 183,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "ja",
+  "page": "ja/hakusabaku-safari-4nichi",
+  "blocks": 367,
+  "english_keys": 253,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "es",
+  "page": "es/piramides-gem-desierto-blanco-4-dias",
+  "blocks": 354,
+  "english_keys": 217,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "fr",
+  "page": "fr/pyramides-gem-desert-blanc-4-jours",
+  "blocks": 354,
+  "english_keys": 210,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "it",
+  "page": "it/piramidi-gem-deserto-bianco-4-giorni",
+  "blocks": 355,
+  "english_keys": 207,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "ja",
+  "page": "ja/piramiddo-gem-hakusabaku-4nichi",
+  "blocks": 395,
+  "english_keys": 277,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "ko",
+  "page": "ko/hayan-sagmak-safari-2il",
+  "blocks": 781,
+  "english_keys": 599,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "nl",
+  "page": "nl/witte-woestijn-safari-2-dagen",
+  "blocks": 781,
+  "english_keys": 570,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "pl",
+  "page": "pl/biala-pustynia-safari-2-dni",
+  "blocks": 781,
+  "english_keys": 564,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "pt",
+  "page": "pt/safari-deserto-branco-2-dias",
+  "blocks": 781,
+  "english_keys": 572,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "ko",
+  "page": "ko/hayan-sagmak-safari-3il",
+  "blocks": 492,
+  "english_keys": 374,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "nl",
+  "page": "nl/witte-woestijn-safari-3-dagen",
+  "blocks": 441,
+  "english_keys": 297,
+  "english_on_page": 1,
+  "examples": [
+   "We reply on WhatsApp within 10 minutes, 24 hours a day."
+  ]
+ },
+ {
+  "locale": "pl",
+  "page": "pl/biala-pustynia-safari-3-dni",
+  "blocks": 506,
+  "english_keys": 301,
+  "english_on_page": 1,
+  "examples": [
+   "We reply on WhatsApp within 10 minutes, 24 hours a day."
+  ]
+ },
+ {
+  "locale": "pt",
+  "page": "pt/safari-deserto-branco-3-dias",
+  "blocks": 442,
+  "english_keys": 300,
+  "english_on_page": 1,
+  "examples": [
+   "We reply on WhatsApp within 10 minutes, 24 hours a day."
+  ]
+ },
+ {
+  "locale": "ko",
+  "page": "ko/hayan-sagmak-bahariya-3il",
+  "blocks": 453,
+  "english_keys": 334,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "nl",
+  "page": "nl/witte-woestijn-bahariya-3-dagen",
+  "blocks": 401,
+  "english_keys": 265,
+  "english_on_page": 1,
+  "examples": [
+   "We reply on WhatsApp within 10 minutes, 24 hours a day."
+  ]
+ },
+ {
+  "locale": "pl",
+  "page": "pl/biala-pustynia-bahariya-3-dni",
+  "blocks": 467,
+  "english_keys": 268,
+  "english_on_page": 1,
+  "examples": [
+   "We reply on WhatsApp within 10 minutes, 24 hours a day."
+  ]
+ },
+ {
+  "locale": "pt",
+  "page": "pt/safari-deserto-branco-bahariya-3-dias",
+  "blocks": 402,
+  "english_keys": 268,
+  "english_on_page": 1,
+  "examples": [
+   "We reply on WhatsApp within 10 minutes, 24 hours a day."
+  ]
+ },
+ {
+  "locale": "ko",
+  "page": "ko/hayan-sagmak-safari-3il-gara",
+  "blocks": 462,
+  "english_keys": 341,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "nl",
+  "page": "nl/witte-woestijn-safari-3-dagen-gara-grot",
+  "blocks": 417,
+  "english_keys": 269,
+  "english_on_page": 1,
+  "examples": [
+   "We reply on WhatsApp within 10 minutes, 24 hours a day."
+  ]
+ },
+ {
+  "locale": "pl",
+  "page": "pl/biala-pustynia-safari-3-dni-jaskinia-gara",
+  "blocks": 477,
+  "english_keys": 271,
+  "english_on_page": 1,
+  "examples": [
+   "We reply on WhatsApp within 10 minutes, 24 hours a day."
+  ]
+ },
+ {
+  "locale": "pt",
+  "page": "pt/safari-deserto-branco-3-dias-gruta-gara",
+  "blocks": 418,
+  "english_keys": 270,
+  "english_on_page": 1,
+  "examples": [
+   "We reply on WhatsApp within 10 minutes, 24 hours a day."
+  ]
+ },
+ {
+  "locale": "ko",
+  "page": "ko/hayan-sagmak-safari-4il",
+  "blocks": 372,
+  "english_keys": 253,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "nl",
+  "page": "nl/witte-woestijn-safari-4-dagen",
+  "blocks": 331,
+  "english_keys": 182,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "pl",
+  "page": "pl/biala-pustynia-safari-4-dni",
+  "blocks": 385,
+  "english_keys": 183,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "pt",
+  "page": "pt/safari-deserto-branco-4-dias",
+  "blocks": 332,
+  "english_keys": 185,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "ko",
+  "page": "ko/piramideu-gem-hayan-sagmak-4il",
+  "blocks": 394,
+  "english_keys": 277,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "nl",
+  "page": "nl/piramiden-gem-witte-woestijn-4-dagen",
+  "blocks": 354,
+  "english_keys": 210,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "pl",
+  "page": "pl/piramidy-gem-biala-pustynia-4-dni",
+  "blocks": 407,
+  "english_keys": 208,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "pt",
+  "page": "pt/piramides-gem-deserto-branco-4-dias",
+  "blocks": 355,
+  "english_keys": 213,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "ru",
+  "page": "ru/safari-belaya-pustynya-2-dnya",
+  "blocks": 781,
+  "english_keys": 569,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "sv",
+  "page": "sv/vita-oknen-safari-2-dagar",
+  "blocks": 777,
+  "english_keys": 562,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "tr",
+  "page": "tr/2-gunluk-beyaz-col-safari",
+  "blocks": 780,
+  "english_keys": 569,
+  "english_on_page": 1,
+  "examples": [
+   "02 · White Desert Explorer"
+  ]
+ },
+ {
+  "locale": "zh",
+  "page": "zh/baishamo-2tian-safari",
+  "blocks": 781,
+  "english_keys": 599,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "ru",
+  "page": "ru/safari-belaya-pustynya-3-dnya",
+  "blocks": 491,
+  "english_keys": 307,
+  "english_on_page": 1,
+  "examples": [
+   "We reply on WhatsApp within 10 minutes, 24 hours a day."
+  ]
+ },
+ {
+  "locale": "sv",
+  "page": "sv/vita-oknen-safari-3-dagar",
+  "blocks": 497,
+  "english_keys": 302,
+  "english_on_page": 1,
+  "examples": [
+   "We reply on WhatsApp within 10 minutes, 24 hours a day."
+  ]
+ },
+ {
+  "locale": "tr",
+  "page": "tr/3-gunluk-beyaz-col-safari",
+  "blocks": 496,
+  "english_keys": 303,
+  "english_on_page": 1,
+  "examples": [
+   "We reply on WhatsApp within 10 minutes, 24 hours a day."
+  ]
+ },
+ {
+  "locale": "zh",
+  "page": "zh/baishamo-3tian",
+  "blocks": 486,
+  "english_keys": 373,
+  "english_on_page": 1,
+  "examples": [
+   "· 3-day explorer program"
+  ]
+ },
+ {
+  "locale": "ru",
+  "page": "ru/safari-belaya-pustynya-bahariya-3-dnya",
+  "blocks": 452,
+  "english_keys": 275,
+  "english_on_page": 1,
+  "examples": [
+   "We reply on WhatsApp within 10 minutes, 24 hours a day."
+  ]
+ },
+ {
+  "locale": "sv",
+  "page": "sv/vita-oknen-bahariya-3-dagar",
+  "blocks": 458,
+  "english_keys": 269,
+  "english_on_page": 1,
+  "examples": [
+   "We reply on WhatsApp within 10 minutes, 24 hours a day."
+  ]
+ },
+ {
+  "locale": "tr",
+  "page": "tr/bahariya-vahasi-3-gunluk-beyaz-col-safari",
+  "blocks": 456,
+  "english_keys": 270,
+  "english_on_page": 1,
+  "examples": [
+   "We reply on WhatsApp within 10 minutes, 24 hours a day."
+  ]
+ },
+ {
+  "locale": "zh",
+  "page": "zh/baishamo-bahaliya-3tian",
+  "blocks": 447,
+  "english_keys": 333,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "ru",
+  "page": "ru/safari-belaya-pustynya-3-dnya-peshchera-gara",
+  "blocks": 462,
+  "english_keys": 290,
+  "english_on_page": 1,
+  "examples": [
+   "We reply on WhatsApp within 10 minutes, 24 hours a day."
+  ]
+ },
+ {
+  "locale": "sv",
+  "page": "sv/vita-oknen-safari-3-dagar-gara-grottan",
+  "blocks": 467,
+  "english_keys": 271,
+  "english_on_page": 1,
+  "examples": [
+   "We reply on WhatsApp within 10 minutes, 24 hours a day."
+  ]
+ },
+ {
+  "locale": "tr",
+  "page": "tr/3-gunluk-beyaz-col-safari-gara-magarasi",
+  "blocks": 479,
+  "english_keys": 278,
+  "english_on_page": 1,
+  "examples": [
+   "We reply on WhatsApp within 10 minutes, 24 hours a day."
+  ]
+ },
+ {
+  "locale": "zh",
+  "page": "zh/baishamo-3tian-gara-dong",
+  "blocks": 470,
+  "english_keys": 340,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "ru",
+  "page": "ru/safari-belaya-pustynya-4-dnya",
+  "blocks": 367,
+  "english_keys": 198,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "sv",
+  "page": "sv/vita-oknen-safari-4-dagar",
+  "blocks": 376,
+  "english_keys": 185,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "tr",
+  "page": "tr/4-gunluk-beyaz-col-safari",
+  "blocks": 375,
+  "english_keys": 189,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "zh",
+  "page": "zh/baishamo-4tian",
+  "blocks": 362,
+  "english_keys": 254,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "ru",
+  "page": "ru/piramidy-gem-belaya-pustynya-4-dnya",
+  "blocks": 390,
+  "english_keys": 220,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "sv",
+  "page": "sv/pyramiderna-gem-vita-oknen-4-dagar",
+  "blocks": 399,
+  "english_keys": 209,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "tr",
+  "page": "tr/piramitler-gem-ve-beyaz-col-4-gun",
+  "blocks": 398,
+  "english_keys": 218,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "zh",
+  "page": "zh/jinzita-gem-baishamo-4tian",
+  "blocks": 385,
+  "english_keys": 277,
+  "english_on_page": 0,
+  "examples": []
+ }
+]
