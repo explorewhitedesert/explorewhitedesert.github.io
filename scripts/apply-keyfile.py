@@ -73,6 +73,27 @@ def build(seq):
     return re.compile(''.join(parts), re.S)
 
 
+def build_loose(seq):
+    """Same tag sequence, with each text run as a wildcard that may not cross a tag.
+
+    This is the case the literal build cannot reach: part of the block has
+    already been translated, so the English text between the tags is no longer
+    there, but the tags are. [^<] keeps the match inside the block - an
+    unrestricted wildcard spans other elements and swallows markup.
+    """
+    parts = []
+    for kind, val in seq:
+        if kind == 'text':
+            parts.append(r'[^<]{0,400}?')
+        elif kind.startswith('/'):
+            parts.append(r'(</%s\s*>)' % re.escape(kind[1:]))
+        else:
+            parts.append(r'(<%s\b[^>]*>)' % re.escape(kind))
+    if not any(k != 'text' for k, _ in seq):
+        return None
+    return re.compile(''.join(parts), re.S)
+
+
 def render(seq, tags):
     out, i = [], 0
     for kind, val in seq:
@@ -98,16 +119,33 @@ def apply_file(locale, keyfile, dry):
         return None, 'missing %s' % path
     html = open(path, encoding='utf-8').read()
     before = html
+    # Only the body is translated from the key file. The header, nav, language
+    # chip and footer are chrome: each locale page already carries its own, and
+    # the key file's chrome keys are positional against the English master, so
+    # applying them shifts every language label by one (EN->DE, DE->FR, ...).
+    bstart = html.find('<body')
+    m = re.search(r'<header class="subhero|<section class="es"|<section class="hero', html[bstart:])
+    bend = html.rfind('<footer')
+    if bend < 0:
+        bend = html.rfind('</body>')
+    body_from = bstart + (m.start() if m else 0)
+    body_to = bend if bend > body_from else len(html)
     # Never touch script or style content: JSON-LD and inline CSS carry English
     # strings that are not page text, and rewriting them corrupts structured data.
     protected = [m.span() for m in re.finditer(r'<(script|style)\b.*?</\1>', html, re.S)]
 
     def free(pos):
+        if not (body_from <= pos < body_to):
+            return False
         return not any(a <= pos < b for a, b in protected)
 
     applied = already = missing = 0
+    CHROME = {'nav-right', 'nav-links', 'footnav', 'footguides', 'social', 'head',
+              'foot-meta', 'foot-brand', 'langs', 'sticky'}
     for k in d.get('keys', []):
         if k.get('leave_english'):
+            continue
+        if k.get('section') in CHROME:
             continue
         en, t = k.get('en'), k.get('t')
         if not en or not t or en == t:
@@ -126,12 +164,22 @@ def apply_file(locale, keyfile, dry):
                 if free(cand.start()):
                     m = cand
                     break
+            if not m and '--loose-mixed' in sys.argv:
+                rxl = build_loose(t_seq)
+                if rxl:
+                    for cand in rxl.finditer(html):
+                        if free(cand.start()):
+                            m = cand
+                            break
             if not m:
                 missing += 1
                 continue
             tags = [g for g in m.groups() if g is not None]
-            html = html[:m.start()] + render(t_seq, tags) + html[m.end():]
-            applied += 1
+            seg = html[m.start():m.end()]
+            newseg = render(t_seq, tags)
+            if seg != newseg:
+                applied += 1
+            html = html[:m.start()] + newseg + html[m.end():]
             continue
         # plain key: whole text node only
         # the page stores & as &amp; and the key does not: match either form
@@ -143,8 +191,11 @@ def apply_file(locale, keyfile, dry):
                 m = cand
                 break
         if m:
-            html = html[:m.start()] + '>' + m.group(2) + t + m.group(3) + '<' + html[m.end():]
-            applied += 1
+            seg = html[m.start():m.end()]
+            newseg = '>' + m.group(2) + t + m.group(3) + '<'
+            if seg != newseg:
+                applied += 1
+            html = html[:m.start()] + newseg + html[m.end():]
         elif t in html:
             already += 1
         else:
