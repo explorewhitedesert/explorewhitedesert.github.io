@@ -1,0 +1,217 @@
+[
+ {
+  "locale": "ar",
+  "page": "ar/safari-al-sahra-al-bayda-yawman",
+  "blocks": 782,
+  "english_keys": 614,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "ar",
+  "page": "ar/safari-al-sahra-al-bayda-thalatha-ayyam",
+  "blocks": 446,
+  "english_keys": 369,
+  "english_on_page": 2,
+  "examples": [
+   "The reserve",
+   "· 3-day explorer program"
+  ]
+ },
+ {
+  "locale": "ar",
+  "page": "ar/safari-al-sahra-al-bayda-wa-al-bahariya-thalatha-ayyam",
+  "blocks": 409,
+  "english_keys": 340,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "ar",
+  "page": "ar/safari-al-sahra-al-bayda-thalatha-ayyam-kahf-gara",
+  "blocks": 426,
+  "english_keys": 359,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "ar",
+  "page": "ar/safari-al-sahra-al-bayda-arbaat-ayyam",
+  "blocks": 323,
+  "english_keys": 262,
+  "english_on_page": 12,
+  "examples": [
+   "Bahariya",
+   "Bahariya",
+   "Day 1 - Cairo to Bahariya Oasis & White Desert",
+   "Explore White Desert — Discover the Magic of Egypt’s Western Desert.",
+   "01 · White Desert Safari",
+   "02 · White Desert Explorer"
+  ]
+ },
+ {
+  "locale": "ar",
+  "page": "ar/ahramat-wa-al-mathaf-al-misri-al-kabir-wa-al-sahra-al-bayda-arbaat-ayyam",
+  "blocks": 347,
+  "english_keys": 288,
+  "english_on_page": 16,
+  "examples": [
+   "Giza",
+   "Giza",
+   "Bahariya",
+   "Egypt Discovery & White Desert Safari",
+   "4 Days / 3 Nights - Cairo & White Desert",
+   "Day 1 - Arrival in Cairo | Giza Pyramids & Egyptian Museum"
+  ]
+ },
+ {
+  "locale": "ja",
+  "page": "ja/hakusabaku-safari-2nichi",
+  "blocks": 782,
+  "english_keys": 604,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "ko",
+  "page": "ko/hayan-sagmak-safari-2il",
+  "blocks": 786,
+  "english_keys": 599,
+  "english_on_page": 3,
+  "examples": [
+   "All guides",
+   "All guides",
+   "- the volcanic hills and the cold spring on the way in."
+  ]
+ },
+ {
+  "locale": "zh",
+  "page": "zh/baishamo-2tian-safari",
+  "blocks": 786,
+  "english_keys": 599,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "ja",
+  "page": "ja/hakusabaku-safari-3nichi",
+  "blocks": 495,
+  "english_keys": 374,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "ko",
+  "page": "ko/hayan-sagmak-safari-3il",
+  "blocks": 497,
+  "english_keys": 374,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "zh",
+  "page": "zh/baishamo-3tian",
+  "blocks": 491,
+  "english_keys": 373,
+  "english_on_page": 1,
+  "examples": [
+   "· 3-day explorer program"
+  ]
+ },
+ {
+  "locale": "ja",
+  "page": "ja/hakusabaku-safari-bahariya-3nichi",
+  "blocks": 457,
+  "english_keys": 334,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "ko",
+  "page": "ko/hayan-sagmak-bahariya-3il",
+  "blocks": 458,
+  "english_keys": 334,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "zh",
+  "page": "zh/baishamo-bahaliya-3tian",
+  "blocks": 452,
+  "english_keys": 333,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "ja",
+  "page": "ja/hakusabaku-safari-3nichi-gara",
+  "blocks": 467,
+  "english_keys": 341,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "ko",
+  "page": "ko/hayan-sagmak-safari-3il-gara",
+  "blocks": 467,
+  "english_keys": 341,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "zh",
+  "page": "zh/baishamo-3tian-gara-dong",
+  "blocks": 475,
+  "english_keys": 340,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "ja",
+  "page": "ja/hakusabaku-safari-4nichi",
+  "blocks": 372,
+  "english_keys": 253,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "ko",
+  "page": "ko/hayan-sagmak-safari-4il",
+  "blocks": 377,
+  "english_keys": 253,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "zh",
+  "page": "zh/baishamo-4tian",
+  "blocks": 367,
+  "english_keys": 254,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "ja",
+  "page": "ja/piramiddo-gem-hakusabaku-4nichi",
+  "blocks": 400,
+  "english_keys": 277,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "ko",
+  "page": "ko/piramideu-gem-hayan-sagmak-4il",
+  "blocks": 399,
+  "english_keys": 277,
+  "english_on_page": 0,
+  "examples": []
+ },
+ {
+  "locale": "zh",
+  "page": "zh/jinzita-gem-baishamo-4tian",
+  "blocks": 390,
+  "english_keys": 277,
+  "english_on_page": 0,
+  "examples": []
+ }
+]
