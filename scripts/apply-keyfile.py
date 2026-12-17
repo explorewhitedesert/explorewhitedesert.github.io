@@ -130,7 +130,7 @@ def apply_file(locale, keyfile, dry):
                 missing += 1
                 continue
             tags = [g for g in m.groups() if g is not None]
-            html = html[:m.start()] + render(en_seq, tags) + html[m.end():]
+            html = html[:m.start()] + render(t_seq, tags) + html[m.end():]
             applied += 1
             continue
         # plain key: whole text node only
