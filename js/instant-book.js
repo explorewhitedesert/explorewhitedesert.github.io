@@ -113,9 +113,12 @@
     if (closedShown || !wrap) return;
     closedShown = true;
     form.hidden = true;
-    openBtn.style.display = 'none';
+    /* the button carries display:inline-flex from a stylesheet, so hiding it needs !important */
+    openBtn.style.setProperty('display', 'none', 'important');
     var cs = wrap.querySelector('.cal-send');
-    if (cs) cs.style.display = 'none';
+    if (cs) cs.style.setProperty('display', 'none', 'important');
+    var ds = wrap.querySelector('[data-cal-send]');
+    if (ds) ds.style.setProperty('display', 'none', 'important');
     var box = document.createElement('div');
     box.setAttribute('role', 'status');
     box.style.cssText = 'margin-top:12px;padding:16px;border:1px solid rgba(43,28,16,.18);border-radius:12px;background:#fffdf9';
