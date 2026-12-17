@@ -4442,7 +4442,7 @@
    "section": "footguides",
    "kind": "text",
    "en": "All guides",
-   "t": "Tüm rehberler"
+   "t": "Rehberler"
   },
   {
    "key": "social.a[0]",
@@ -5402,7 +5402,7 @@
    "section": "footnav",
    "kind": "mixed",
    "en": "{a}All guides{/a}",
-   "t": "{a}Tüm rehberler{/a}"
+   "t": "{a}Rehberler{/a}"
   },
   {
    "key": "footguides.div[0].mixed",

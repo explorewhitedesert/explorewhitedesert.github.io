@@ -2483,7 +2483,7 @@
    "section": "footguides",
    "kind": "text",
    "en": "All guides",
-   "t": "全部指南"
+   "t": "指南"
   },
   {
    "key": "social.a[0]",
@@ -3171,7 +3171,7 @@
    "section": "footnav",
    "kind": "mixed",
    "en": "{a}All guides{/a}",
-   "t": "{a}全部指南{/a}"
+   "t": "{a}指南{/a}"
   },
   {
    "key": "footguides.div[0].mixed",

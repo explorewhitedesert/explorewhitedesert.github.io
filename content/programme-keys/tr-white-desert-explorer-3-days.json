@@ -2811,7 +2811,7 @@
    "section": "footguides",
    "kind": "text",
    "en": "All guides",
-   "t": "Tüm rehberler"
+   "t": "Rehberler"
   },
   {
    "key": "social.a[0]",
@@ -2947,7 +2947,7 @@
    "section": "social",
    "kind": "text",
    "en": "Booking & payment",
-   "t": "Rezervasyon & ödeme"
+   "t": "Rezervasyon ve ödeme"
   },
   {
    "key": "social.small[0]",
