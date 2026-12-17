@@ -5402,7 +5402,7 @@
    "section": "footnav",
    "kind": "mixed",
    "en": "{a}All guides{/a}",
-   "t": "{a}모든 안내{/a}"
+   "t": "{a}모든 가이드{/a}"
   },
   {
    "key": "footguides.div[0].mixed",

@@ -134,7 +134,9 @@ def apply_file(locale, keyfile, dry):
             applied += 1
             continue
         # plain key: whole text node only
-        pat = re.compile(r'(>)(\s*)' + re.escape(en) + r'(\s*)(<)')
+        # the page stores & as &amp; and the key does not: match either form
+        esc = '(?:&|&amp;)'.join(re.escape(part) for part in en.split('&'))
+        pat = re.compile(r'(>)(\s*)' + esc + r'(\s*)(<)')
         m = None
         for cand in pat.finditer(html):
             if free(cand.start()):
