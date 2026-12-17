@@ -29,3 +29,20 @@ html.kimo-pop-hidden #kimoPop{display:none!important}
    through --kimo-pop-bottom, so the two never meet and nothing has to be hidden.
    After the hero CTA is gone this element is never hidden on scroll again; it only moves.
    (layout.css used to fade it out with body.hero-out as well; that rule is gone too.) */
+
+/* 4. 20261217a: the bubble sits above Kimo's head in every language, not beside his mouth.
+   Same geometry as data-say="above", except the gap comes from --kp-above so the script can lift
+   the bubble into the first band that is actually clear, and the tail points down at him. This file
+   loads after layout.css, so these rules win on equal specificity. The photo keeps its size, its
+   anchor and its own bottom offset; only the bubble moves. */
+html body #kimoPop[data-say="above"] .kp-say{
+  right:0!important;left:auto!important;top:auto!important;
+  bottom:calc(100% + var(--kp-above,10px))!important;
+  transform:none!important;max-width:170px!important;text-align:end!important}
+html[dir="rtl"] body #kimoPop[data-say="above"] .kp-say{
+  right:auto!important;left:0!important;text-align:start!important}
+html body #kimoPop[data-say="above"] .kp-say::after{
+  left:auto!important;right:14px!important;top:100%!important;transform:none!important;
+  border:6px solid transparent!important;border-top-color:#f7f1e4!important;border-left-color:transparent!important}
+html[dir="rtl"] body #kimoPop[data-say="above"] .kp-say::after{
+  left:14px!important;right:auto!important}
