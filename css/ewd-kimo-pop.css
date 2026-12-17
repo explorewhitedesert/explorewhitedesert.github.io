@@ -38,9 +38,9 @@ html.kimo-pop-hidden #kimoPop{display:none!important}
 html body #kimoPop[data-say="above"] .kp-say{
   right:0!important;left:auto!important;top:auto!important;
   bottom:calc(100% + var(--kp-above,10px))!important;
-  transform:none!important;max-width:170px!important;text-align:end!important}
+  transform:none!important;translate:none!important;max-width:170px!important;text-align:end!important}
 html[dir="rtl"] body #kimoPop[data-say="above"] .kp-say{
-  right:auto!important;left:0!important;text-align:start!important}
+  right:auto!important;left:0!important;translate:none!important;text-align:start!important}
 html body #kimoPop[data-say="above"] .kp-say::after{
   left:auto!important;right:14px!important;top:100%!important;transform:none!important;
   border:6px solid transparent!important;border-top-color:#f7f1e4!important;border-left-color:transparent!important}
