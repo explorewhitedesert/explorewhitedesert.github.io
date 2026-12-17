@@ -641,27 +641,13 @@
       pop.style.setProperty('bottom',Math.round(window.innerHeight-CEIL)+'px','important');
     }
     var pr=pop.getBoundingClientRect();
-    /* 20261217a: the bubble belongs above Kimo's head, not beside his mouth, in every language.
-       So the band above the photo is tried first and lifted in 6px steps until it is clear of the
-       words around it; the tail then points down at him. The other positions stay as a fallback for
-       a viewport where the band above is genuinely full, and "none" stays the last resort. */
+    /* 20261217b: the bubble sits above Kimo's head, always, in every language. The position comes
+       from the portrait's own box - the bubble is part of the fixed portrait - and page content no
+       longer moves it or hides it: a bubble that disappears when a card slides under it is worse
+       than a bubble in the wrong place, and Kareem asked for it to move, not to vanish. */
     pop.setAttribute('data-say','above');
-    for(var off=10;off<=320&&!ok;off+=6){
-      pop.style.setProperty('--kp-above',off+'px');
-      void say.offsetHeight;
-      if(!covered()){ok='above';break;}
-    }
-    if(!ok) pop.style.removeProperty('--kp-above');
-    if(!ok){ pop.setAttribute('data-say','above2'); void say.offsetHeight; if(!covered()) ok='above2'; }
-    if(!ok) pop.setAttribute('data-say','up');
-    for(var off2=-18;off2<=340&&!ok;off2+=6){
-      pop.style.setProperty('--kp-up',off2+'px');
-      void say.offsetHeight;
-      if(!covered()){ok='up';break;}
-    }
-    if(!ok) pop.style.removeProperty('--kp-up');
-    if(!ok){ pop.setAttribute('data-say','left'); void say.offsetHeight; if(!covered()) ok='left'; }
-    pop.setAttribute('data-say',ok||'none');
+    pop.style.setProperty('--kp-above','10px');
+
     collide();
     busy=false;
   }
@@ -716,7 +702,7 @@
   }
   function collide(){
     bubbleWidth();
-    var hit=wordsHit(pop.getBoundingClientRect())||wordsHit(say.getBoundingClientRect());
+    var hit=wordsHit(pop.getBoundingClientRect());
     pop.style.setProperty('visibility',hit?'hidden':'visible','important');
   }
   try{collide();}catch(e){}
