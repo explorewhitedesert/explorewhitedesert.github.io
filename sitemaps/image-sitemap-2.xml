@@ -1,6 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url>
+ <loc>https://explorewhitedesert.com/es/guides/de-el-cairo-al-desierto-blanco-como-llegar/</loc>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/black-desert-camp.webp</image:loc>
+   <image:caption>Campamento en el Desierto Negro: tiendas y 4x4 bajo las colinas oscuras</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/camp-sunrise.webp</image:loc>
+   <image:caption>El sol saliendo sobre las tiendas de nuestro campamento, ondulaciones en la arena delante</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/tent-sunset.webp</image:loc>
+   <image:caption>Nuestra tienda y la hoguera contra un atardecer naranja</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/black-desert.webp</image:loc>
+   <image:caption>El oasis de Bahariya para principiantes: la puerta del Desierto Blanco</image:caption>
+  </image:image>
+</url>
+<url>
  <loc>https://explorewhitedesert.com/es/guides/desierto-blanco-en-diciembre/</loc>
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/campfire-night.webp</image:loc>
@@ -5579,25 +5598,6 @@
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/camp-sunrise.webp</image:loc>
    <image:caption>Desert camp at sunrise</image:caption>
-  </image:image>
-</url>
-<url>
- <loc>https://explorewhitedesert.com/it/nye/</loc>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/campfire-night.webp</image:loc>
-   <image:caption>Fuoco da campo di notte nel Deserto Bianco egiziano, con i nostri ospiti intorno</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/mushroom-rock-sunset-pano.webp</image:loc>
-   <image:caption>La Roccia Fungo sola sull'altopiano bianco al tramonto, il cielo rosa e arancione</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/chalk-vista.webp</image:loc>
-   <image:caption>Chiazze di gesso bianco e sabbia increspata nel deserto aperto, rocce a fungo all'orizzonte</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/agabat-valley-panorama-tiny-people.webp</image:loc>
-   <image:caption>La valle di Agabat dall'alto, roccia e sabbia dorate, due figure minuscole su un dosso</image:caption>
   </image:image>
 </url>
 </urlset>

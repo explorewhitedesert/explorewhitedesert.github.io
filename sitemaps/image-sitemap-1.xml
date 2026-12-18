@@ -1123,6 +1123,37 @@
   </image:image>
 </url>
 <url>
+ <loc>https://explorewhitedesert.com/bahariya-oasis-photos/</loc>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/bahariya/palm-groves.webp</image:loc>
+   <image:caption>Palm groves filling the floor of the oasis, the desert escarpment behind them</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/bahariya/salt-lake.webp</image:loc>
+   <image:caption>A wooden boat and a yellow pedal boat moored on the salt lake at dusk</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/bahariya/english-mountain.webp</image:loc>
+   <image:caption>The stone ruins on top of the English Mountain at sunset, cloud across the sky</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/bahariya-temple-alexander.webp</image:loc>
+   <image:caption>The mudbrick walls of the Temple of Alexander, the palm groves of the oasis behind them</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/bahariya-gebel-dist.webp</image:loc>
+   <image:caption>Gebel Dist in the late afternoon, its layered flanks half in shadow</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/bahariya-qarat-qasr-salim.webp</image:loc>
+   <image:caption>Painted figures and hieroglyphs on the wall of a tomb at Qarat Qasr Salim</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/bahariya-golden-mummies.webp</image:loc>
+   <image:caption>A gilded mummy mask from the Golden Mummies found at Bahariya</image:caption>
+  </image:image>
+</url>
+<url>
  <loc>https://explorewhitedesert.com/bahariya-oasis-tour/</loc>
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/cold-spring.webp</image:loc>
@@ -5783,25 +5814,6 @@
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/camp-sunrise.webp</image:loc>
    <image:caption>El sol saliendo sobre las tiendas de nuestro campamento, ondulaciones en la arena delante</image:caption>
-  </image:image>
-</url>
-<url>
- <loc>https://explorewhitedesert.com/es/guides/de-el-cairo-al-desierto-blanco-como-llegar/</loc>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/black-desert-camp.webp</image:loc>
-   <image:caption>Campamento en el Desierto Negro: tiendas y 4x4 bajo las colinas oscuras</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/camp-sunrise.webp</image:loc>
-   <image:caption>El sol saliendo sobre las tiendas de nuestro campamento, ondulaciones en la arena delante</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/tent-sunset.webp</image:loc>
-   <image:caption>Nuestra tienda y la hoguera contra un atardecer naranja</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/black-desert.webp</image:loc>
-   <image:caption>El oasis de Bahariya para principiantes: la puerta del Desierto Blanco</image:caption>
   </image:image>
 </url>
 </urlset>

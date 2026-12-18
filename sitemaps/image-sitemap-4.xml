@@ -1,6 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url>
+ <loc>https://explorewhitedesert.com/pt/safari-deserto-branco-4-dias/</loc>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/bahariya/english-mountain.webp</image:loc>
+   <image:caption>As paredes de pedra em ruínas de English Mountain na crista ao pôr do sol, o oásis em baixo</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/black-desert-mountain.webp</image:loc>
+   <image:caption>O cone vulcânico negro do Deserto Negro com o chão do deserto à frente</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/slides/eh-pool-1170.webp</image:loc>
+   <image:caption>O tanque da nascente na aldeia de El Heiz, no oásis de Bahariya</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/cold-spring-pool-couple.webp</image:loc>
+   <image:caption>Dois hóspedes na nascente fria do oásis de Bahariya</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/crystal/cm-crystal-960.webp</image:loc>
+   <image:caption>A rocha de cristal derretida no Monte de Cristal</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/agabat-valley-from-ridge.webp</image:loc>
+   <image:caption>O vale de Agabat e as suas formações rochosas, vistos da crista</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/chalk-sunset-wide-1200-lift.webp</image:loc>
+   <image:caption>Formações de giz e ondulações de dunas no Deserto Branco ao pôr do sol</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/campfire-colorful-tents.webp</image:loc>
+   <image:caption>A fogueira a arder entre as tendas à noite</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/mushroom-chicken-rock-clean.webp</image:loc>
+   <image:caption>As formações da rocha Cogumelo e Galinha lado a lado sob um céu azul limpo</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/bahariya/salt-lake.webp</image:loc>
+   <image:caption>O lago salgado de Bahariya com um barco de madeira e um pedalinho amarelo na água</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/bahariya/palm-groves.webp</image:loc>
+   <image:caption>Os palmeirais de Bahariya com a escarpa atrás deles</image:caption>
+  </image:image>
+</url>
+<url>
  <loc>https://explorewhitedesert.com/pt/safari-deserto-branco-bahariya-3-dias/</loc>
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/black-desert-mountain.webp</image:loc>

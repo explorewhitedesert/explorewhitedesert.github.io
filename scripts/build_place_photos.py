@@ -70,6 +70,44 @@ PLACES = {
                     '%20explorewhitedesert.com%20and%20I%20would%20like%20to%20ask'
                     '%20about%20dates%20and%20the%20price.'),
     },
+    'bahariya': {
+        'dir': 'bahariya-oasis-photos',
+        'url': 'https://explorewhitedesert.com/bahariya-oasis-photos/',
+        'title': 'Bahariya Oasis in photographs: palms, the salt lake and the ruins',
+        'desc': ('Photographs of Bahariya Oasis, Egypt: the palm groves, the salt lake, the '
+                 'English Mountain, the Temple of Alexander, Gebel Dist and the painted tombs, '
+                 'taken on our own trips between Cairo and the White Desert.'),
+        'h1': 'Bahariya Oasis in photographs',
+        'intro': ('Every trip south from Cairo comes through Bahariya. The oasis floor is palm '
+                  'grove for as far as you can see, the escarpment stands behind it, and the '
+                  'ruins and tombs around Bawiti are older than almost anything else on the '
+                  'route. These are the places we stop at on the way in.'),
+        'photos': [
+            ('/img/bahariya/palm-groves.webp', 674, 485,
+             'Palm groves filling the floor of the oasis, the desert escarpment behind them'),
+            ('/img/bahariya/salt-lake.webp', 480, 640,
+             'A wooden boat and a yellow pedal boat moored on the salt lake at dusk'),
+            ('/img/bahariya/english-mountain.webp', 687, 446,
+             'The stone ruins on top of the English Mountain at sunset, cloud across the sky'),
+            ('/img/bahariya-temple-alexander.webp', 1200, 900,
+             'The mudbrick walls of the Temple of Alexander, the palm groves of the oasis behind them'),
+            ('/img/bahariya-gebel-dist.webp', 1200, 900,
+             'Gebel Dist in the late afternoon, its layered flanks half in shadow'),
+            ('/img/bahariya-qarat-qasr-salim.webp', 1200, 900,
+             'Painted figures and hieroglyphs on the wall of a tomb at Qarat Qasr Salim'),
+            ('/img/bahariya-golden-mummies.webp', 1200, 900,
+             'A gilded mummy mask from the Golden Mummies found at Bahariya'),
+        ],
+        'where': ('Bahariya is about four hours south-west of Cairo by road, and the last town '
+                  'before the desert. The White Desert starts an hour past it: more on '
+                  '<a href="/white-desert/">the White Desert</a>, '
+                  '<a href="/crystal-mountain/">Crystal Mountain</a>, and '
+                  '<a href="/white-desert-photos/">photographs of the desert itself</a>.'),
+        'wa_campaign': 'bahariya-oasis',
+        'wa_text': ('Hello%21%20I%20saw%20the%20photos%20of%20Bahariya%20Oasis%20on'
+                    '%20explorewhitedesert.com%20and%20I%20would%20like%20to%20ask'
+                    '%20about%20dates%20and%20the%20price.'),
+    },
 }
 
 
