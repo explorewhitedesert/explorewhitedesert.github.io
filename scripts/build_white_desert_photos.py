@@ -141,6 +141,14 @@ show(0); start();
 """
 
 
+def real_dim(path, fallback):
+    """The file's true pixel size, so the img attrs and the JSON-LD are exact."""
+    try:
+        from PIL import Image
+        return Image.open('.' + path).size
+    except Exception:
+        return fallback
+
 def main():
     src = open(SRC, encoding='utf-8').read()
     cut = src.index('<div class="wrap">')
@@ -196,6 +204,7 @@ def main():
 
     slides = []
     for n, (src_, w, h, cap) in enumerate(PHOTOS):
+        w, h = real_dim(src_, (w, h))
         on = ' is-on' if n == 0 else ''
         loading = 'eager' if n == 0 else 'lazy'
         slides.append(

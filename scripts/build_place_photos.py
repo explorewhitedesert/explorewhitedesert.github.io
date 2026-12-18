@@ -73,6 +73,14 @@ PLACES = {
 }
 
 
+def real_dim(path, fallback):
+    try:
+        from PIL import Image
+        return Image.open('.' + path).size
+    except Exception:
+        return fallback
+
+
 def build(slug):
     p = PLACES[slug]
     src = open(TEMPLATE, encoding='utf-8').read()
@@ -126,6 +134,7 @@ def build(slug):
 
     slides = []
     for n, (src_, w, h, cap) in enumerate(p['photos']):
+        w, h = real_dim(src_, (w, h))
         slides.append(
             '<figure class="ph-slide%s" data-cap="%s"><img src="%s" width="%d" height="%d" alt="%s" loading="%s"></figure>'
             % (' is-on' if n == 0 else '', html.escape(cap, quote=True), src_, w, h,
