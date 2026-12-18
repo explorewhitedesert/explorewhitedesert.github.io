@@ -639,3 +639,9 @@ html{scroll-padding-top:112px}
 @media (min-width:901px) {
   body nav.nav details.langdd { overflow: visible; }
 }
+
+/* Space desktop language labels without changing the mobile menu. */
+@media (min-width:901px) {
+  body nav.nav details.langdd .langs { min-width: 420px; gap: 4px 10px; }
+  body nav.nav details.langdd .langs a { padding: 6px 5px; }
+}
