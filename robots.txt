@@ -54,3 +54,4 @@ Disallow: /content/
 Disallow: /vid/reels/
 
 Sitemap: https://explorewhitedesert.com/sitemap.xml
+Sitemap: https://explorewhitedesert.com/sitemap-images.xml
