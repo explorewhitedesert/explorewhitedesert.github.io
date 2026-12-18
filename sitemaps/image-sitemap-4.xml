@@ -1,6 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url>
+ <loc>https://explorewhitedesert.com/pt/safari-deserto-branco-bahariya-3-dias/</loc>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/black-desert-mountain.webp</image:loc>
+   <image:caption>O cone vulcânico negro do Deserto Negro sob um céu azul profundo</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/guest-two-palms-oasis.webp</image:loc>
+   <image:caption>Duas palmeiras de pé no oásis de Bahariya</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/el-heiz/eh-guests-960.webp</image:loc>
+   <image:caption>Hóspedes na nascente fria de El Heiz</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/black-desert/bd-guests-960.webp</image:loc>
+   <image:caption>Hóspedes a caminhar nas colinas vulcânicas negras</image:caption>
+  </image:image>
+</url>
+<url>
  <loc>https://explorewhitedesert.com/pt/sobre-nos/</loc>
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/guide-standing-pinnacle.webp</image:loc>
