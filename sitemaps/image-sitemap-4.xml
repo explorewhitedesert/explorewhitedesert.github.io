@@ -4104,44 +4104,76 @@
 <url>
  <loc>https://explorewhitedesert.com/white-desert-photos/</loc>
   <image:image>
-   <image:loc>https://explorewhitedesert.com/img/hero2026/guest-milkyway-1600.webp</image:loc>
-   <image:caption>A guest standing with her arms open under the Milky Way, chalk ridges behind her</image:caption>
+   <image:loc>https://explorewhitedesert.com/img/white-desert/wd-chalk-domes-960.webp</image:loc>
+   <image:caption>White chalk domes scattered across the sand in the White Desert</image:caption>
   </image:image>
   <image:image>
-   <image:loc>https://explorewhitedesert.com/img/hero2026/dunes-tent-night-1600.webp</image:loc>
-   <image:caption>The Milky Way over the dunes with our tents in front</image:caption>
+   <image:loc>https://explorewhitedesert.com/img/white-desert/wd-formations-sky-960.webp</image:loc>
+   <image:caption>The mushroom rock up close against a deep blue sky</image:caption>
   </image:image>
   <image:image>
-   <image:loc>https://explorewhitedesert.com/img/hero2026/campfire-rugs-dusk-1600.webp</image:loc>
-   <image:caption>The campfire burning on the sand in front of our tents and rugs at dusk</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/camp-sunrise.webp</image:loc>
-   <image:caption>Tents at sunrise in the White Desert</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/tent-sunset.webp</image:loc>
-   <image:caption>Our white tent at sunset beside the mushroom rock in the White Desert</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/sunset-panorama-formations.webp</image:loc>
-   <image:caption>Sunset panorama over the chalk formations</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/couple-giant-mushroom-formation.webp</image:loc>
-   <image:caption>Two guests standing under a giant mushroom-shaped chalk formation in the White Desert</image:caption>
+   <image:loc>https://explorewhitedesert.com/img/white-desert/wd-window-rock-960.webp</image:loc>
+   <image:caption>A natural window through the rock wall, the desert and a deep blue sky beyond</image:caption>
   </image:image>
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/k29-chalk-golden-hour-clouds.webp</image:loc>
    <image:caption>A mushroom-shaped chalk formation against a blue sky with clouds in the White Desert</image:caption>
   </image:image>
   <image:image>
+   <image:loc>https://explorewhitedesert.com/img/couple-giant-mushroom-formation.webp</image:loc>
+   <image:caption>Two guests standing under a giant mushroom-shaped chalk formation in the White Desert</image:caption>
+  </image:image>
+  <image:image>
    <image:loc>https://explorewhitedesert.com/img/k15-white-chalk-ridge.webp</image:loc>
    <image:caption>A white chalk ridge above the sand in the White Desert, blue sky above</image:caption>
   </image:image>
   <image:image>
+   <image:loc>https://explorewhitedesert.com/img/white-desert/wd-dusk-wide-960.webp</image:loc>
+   <image:caption>Chalk and sand at golden hour, the formations lined up on the skyline</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/sunset-panorama-formations.webp</image:loc>
+   <image:caption>Sunset panorama over the chalk formations</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/tent-sunset.webp</image:loc>
+   <image:caption>Our white tent at sunset beside the mushroom rock in the White Desert</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/white-desert/wd-mushroom-sunset-960.webp</image:loc>
+   <image:caption>The mushroom and chicken rocks silhouetted against the sunset</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/white-desert/wd-sun-silhouette-960.webp</image:loc>
+   <image:caption>The sun setting beside the mushroom rock, the whole sky orange behind it</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/white-desert/wd-sunrays-960.webp</image:loc>
+   <image:caption>Hazy sun behind the mushroom rock, rippled sand in the foreground</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/white-desert/wd-dusk-clouds-960.webp</image:loc>
+   <image:caption>Rock silhouettes under a burning orange and pink sunset sky</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/camp-sunrise.webp</image:loc>
+   <image:caption>Tents at sunrise in the White Desert</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/hero2026/campfire-rugs-dusk-1600.webp</image:loc>
+   <image:caption>The campfire burning on the sand in front of our tents and rugs at dusk</image:caption>
+  </image:image>
+  <image:image>
    <image:loc>https://explorewhitedesert.com/img/camp-night-fire.webp</image:loc>
    <image:caption>Guests sitting around the campfire among the tents under a starry sky in the White Desert</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/hero2026/dunes-tent-night-1600.webp</image:loc>
+   <image:caption>The Milky Way over the dunes with our tents in front</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/hero2026/guest-milkyway-1600.webp</image:loc>
+   <image:caption>A guest standing with her arms open under the Milky Way, chalk ridges behind her</image:caption>
   </image:image>
 </url>
 <url>
