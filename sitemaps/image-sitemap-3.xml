@@ -1,6 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url>
+ <loc>https://explorewhitedesert.com/it/luna-di-miele-deserto-bianco/</loc>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/couple-arch.webp</image:loc>
+   <image:caption>Coppia davanti a un arco roccioso nel Deserto Bianco all'ora dorata</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/mushroom-rock-sunset-pano.webp</image:loc>
+   <image:caption>La Roccia Fungo sola sull'altopiano bianco al tramonto, il cielo rosa e arancione</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/chalk-vista.webp</image:loc>
+   <image:caption>Chiazze di gesso bianco e sabbia increspata nel deserto aperto, rocce a fungo all'orizzonte</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/agabat-valley-panorama-tiny-people.webp</image:loc>
+   <image:caption>La valle di Agabat dall'alto, roccia e sabbia dorate, due figure minuscole su un dosso</image:caption>
+  </image:image>
+</url>
+<url>
+ <loc>https://explorewhitedesert.com/it/natale-capodanno-deserto-bianco/</loc>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/campfire-night.webp</image:loc>
+   <image:caption>Bollitore su un falò di notte nel campo del Deserto Bianco</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/campfire-tents.webp</image:loc>
+   <image:caption>Fuoco e tende di notte nel Deserto Bianco</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/tent-sunset.webp</image:loc>
+   <image:caption>Tenda sotto un tramonto arancione intenso nel deserto</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/k17-camp-night-candles.webp</image:loc>
+   <image:caption>Fuoco e tende di notte nel Deserto Bianco</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/k2-tent-campfire-sunset.webp</image:loc>
+   <image:caption>Tenda sotto un tramonto arancione intenso nel deserto</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/camp-sunrise.webp</image:loc>
+   <image:caption>Desert camp at sunrise</image:caption>
+  </image:image>
+</url>
+<url>
  <loc>https://explorewhitedesert.com/it/nye/</loc>
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/campfire-night.webp</image:loc>
@@ -6848,112 +6894,6 @@
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/slides/camp-dinner-780.webp</image:loc>
    <image:caption>A tenda iluminada no acampamento à noite</image:caption>
-  </image:image>
-</url>
-<url>
- <loc>https://explorewhitedesert.com/pt/safari-deserto-branco-3-dias-gruta-gara/</loc>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/gara/djara-arms-out.webp</image:loc>
-   <image:caption>Um hóspede de pé, de braços abertos, no meio da sala da Caverna de Gara, o teto iluminado acima dele</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/gara/djara-ceiling-1080.webp</image:loc>
-   <image:caption>O teto de estalactites iluminado da sala da Caverna de Gara</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/gara/djara-column.webp</image:loc>
-   <image:caption>Uma coluna de concreções iluminada a subir do chão da Caverna de Gara</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/gara/gara-stalactite-wall-1600.webp</image:loc>
-   <image:caption>Uma cortina de estalactites pendurada no teto da Caverna de Gara</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/gallery/11-classic-vista-chalk-ripples-960.webp</image:loc>
-   <image:caption>Formações de giz no Deserto Branco</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/crystal/cm-crystal-960.webp</image:loc>
-   <image:caption>A rocha arredondada de quartzo do Monte de Cristal</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/gallery/01-agabat-valley-from-ridge-960.webp</image:loc>
-   <image:caption>As falésias brancas de giz do vale de Agabat</image:caption>
-  </image:image>
-</url>
-<url>
- <loc>https://explorewhitedesert.com/pt/safari-deserto-branco-3-dias/</loc>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/prog-explorer-tent.webp</image:loc>
-   <image:caption>Uma tenda iluminada por dentro à noite no acampamento do deserto</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/campfire-tents.webp</image:loc>
-   <image:caption>Fogueira a arder ao lado das tendas no acampamento à noite</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/black-desert-volcano-wide.webp</image:loc>
-   <image:caption>Colinas vulcânicas negras do Deserto Negro</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/camp-dusk-bluehour.webp</image:loc>
-   <image:caption>Acampamento ao crepúsculo: tendas, 4x4 e fogueira sob um céu azul profundo</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/mushroom-chicken-bluesky.webp</image:loc>
-   <image:caption>A rocha Cogumelo e Galinha sob um céu azul limpo</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/fruit-breakfast-spread.webp</image:loc>
-   <image:caption>Manhã no acampamento beduíno do Deserto Branco</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/campfire-night.webp</image:loc>
-   <image:caption>Bule a aquecer sobre uma fogueira a sério, à noite</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/black-desert.webp</image:loc>
-   <image:caption>Colinas vulcânicas do Deserto Negro</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/chalk-plateau-jeep-900.webp</image:loc>
-   <image:caption>O nosso 4x4 no planalto de giz do Deserto Branco</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/stories/white-desert-safari/img/p2-black.jpg</image:loc>
-   <image:caption>Colinas vulcânicas do Deserto Negro</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/k24-golden-rocks-tire-tracks-480.webp</image:loc>
-   <image:caption>O nosso 4x4 no planalto de giz do Deserto Branco</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/sunset-ledge-couple.webp</image:loc>
-   <image:caption>Dois hóspedes a ver o pôr do sol de uma saliência de giz branco</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/golden-mushroom.webp</image:loc>
-   <image:caption>Formação de giz em cogumelo dourada no Deserto Branco</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/couple-arch.webp</image:loc>
-   <image:caption>Dois hóspedes de pé dentro de um arco natural de giz</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/k17-camp-night-candles-480.webp</image:loc>
-   <image:caption>Fogueira a arder ao lado das tendas no acampamento à noite</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/camp-sunrise.webp</image:loc>
-   <image:caption>Nascer do sol no acampamento do deserto</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/mushroom-chicken.webp</image:loc>
-   <image:caption>Rocha Cogumelo e Galinha</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/sunset-silhouette.webp</image:loc>
-   <image:caption>Silhueta ao pôr do sol no Deserto Branco</image:caption>
   </image:image>
 </url>
 </urlset>

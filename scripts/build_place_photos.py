@@ -28,6 +28,11 @@ import build_white_desert_photos as base  # noqa: E402  (CSS, JS, sub1 helper)
 
 TEMPLATE = 'white-desert/index.html'
 
+DEFAULT_BOX = ('<span style="font-weight:700">See it yourself.</span> Two days and one '
+               'night in the White Desert from Cairo, with the mushroom and chicken rocks '
+               'on the way in: 4x4, Bedouin guide, camp and all meals included. You pay '
+               'after the trip, and cancelling costs nothing.')
+
 PLACES = {
     'mushroom-rock': {
         'dir': 'mushroom-rock-white-desert',
@@ -105,6 +110,115 @@ PLACES = {
                   '<a href="/white-desert-photos/">photographs of the desert itself</a>.'),
         'wa_campaign': 'bahariya-oasis',
         'wa_text': ('Hello%21%20I%20saw%20the%20photos%20of%20Bahariya%20Oasis%20on'
+                    '%20explorewhitedesert.com%20and%20I%20would%20like%20to%20ask'
+                    '%20about%20dates%20and%20the%20price.'),
+    },
+    'crystal-mountain': {
+        'dir': 'crystal-mountain-photos',
+        'url': 'https://explorewhitedesert.com/crystal-mountain-photos/',
+        'title': 'Crystal Mountain, White Desert: photographs of the quartz ridge',
+        'desc': ('Photographs of Crystal Mountain (Gebel al-Kristal) beside the road between '
+                 'Bahariya and the White Desert: the dripped quartz rock, the ridge and the '
+                 'sand around it, taken on our own trips.'),
+        'h1': 'Crystal Mountain in photographs',
+        'intro': ('Crystal Mountain is a low ridge of quartz beside the road between Bahariya '
+                  'and the White Desert. It is not a mountain in any real sense and it takes '
+                  'ten minutes, but it is the one stop where you can put your hand on the '
+                  'crystal: the face of the rock has dripped into columns of it.'),
+        'photos': [
+            ('/img/crystal/cm-crystal-960.webp', 928, 1238,
+             'The dripped crystal rock, its face hung with columns of crystal'),
+            ('/img/bahariya-crystal-mountain.webp', 1200, 354,
+             'The whole crystal ridge in a wide panorama, a lone visitor on the sand'),
+            ('/img/crystal/cm-rock-960.webp', 960, 432,
+             'A guest standing on top of the crystal ridge, the desert open behind'),
+            ('/img/crystal/cm-top-960.webp', 923, 1245,
+             'A guest on the crystal ridge under a heavy sky, the plain behind'),
+        ],
+        'where': ('Crystal Mountain stands on the tarmac between Bahariya and the White '
+                  'Desert, about forty minutes out of Bawiti, so every trip passes it. More on '
+                  '<a href="/crystal-mountain/">Crystal Mountain</a>, '
+                  '<a href="/bahariya-oasis-photos/">Bahariya Oasis in photographs</a> and '
+                  '<a href="/white-desert/">the White Desert</a>.'),
+        'wa_campaign': 'crystal-mountain',
+        'wa_text': ('Hello%21%20I%20saw%20the%20photos%20of%20Crystal%20Mountain%20on'
+                    '%20explorewhitedesert.com%20and%20I%20would%20like%20to%20ask'
+                    '%20about%20dates%20and%20the%20price.'),
+    },
+    'gara-cave': {
+        'dir': 'gara-cave-photos',
+        'url': 'https://explorewhitedesert.com/gara-cave-photos/',
+        'title': 'The Gara Cave (Djara) in photographs',
+        'desc': ('Photographs inside the Gara Cave, also called Djara: the stalactite ceiling, '
+                 'the flowstone columns, the lit chambers and the dry pool floor, from our '
+                 'three-day trips from Cairo.'),
+        'h1': 'The Gara Cave in photographs',
+        'intro': ('The Gara Cave, which most people here call Djara, is the one day of the '
+                  'three-day trip that has nothing to do with sand. You walk down into a '
+                  'chamber of stalactites and flowstone that runs a long way back, lit so you '
+                  'can see it. These are photographs from inside it.'),
+        'photos': [
+            ('/img/gara/djara-arms-out.webp', 720, 540,
+             'Arms out in the lit chamber, stalactites hanging above and lights along the floor'),
+            ('/img/gara/djara-ceiling-1080.webp', 1080, 811,
+             'The cave ceiling: white crystal stalactites with an orange-lit wall behind'),
+            ('/img/gara/djara-column.webp', 720, 900,
+             'A column of flowstone lit from the floor, curtains of stalactites behind it'),
+            ('/img/gara/djara-curtain.webp', 720, 960,
+             'A white folded column against the orange drapery of the cave wall'),
+            ('/img/gara/gara-pool-corridor-1600.webp', 1237, 929,
+             'A corridor of stalactites over the rippled floor of the dry pool'),
+            ('/img/gara/gara-stalactite-wall-1600.webp', 1238, 928,
+             'The wall of stalactites in the main chamber, lit orange'),
+        ],
+        'where': ('The cave is the extra day on the three-day trip, reached from the White '
+                  'Desert side. More on <a href="/gara-cave/">the Gara Cave</a>, '
+                  '<a href="/white-desert-safari-3-days-gara-cave/">the three-day programme</a> '
+                  'and <a href="/white-desert/">the White Desert</a>.'),
+        'box_text': ('<span style="font-weight:700">See it yourself.</span> Three days and two '
+                     'nights from Cairo with the cave day: 4x4, Bedouin guide, camp and all '
+                     'meals included. You pay after the trip, and cancelling costs nothing.'),
+        'box_link': '/white-desert-safari-3-days-gara-cave/',
+        'box_label': 'See the three-day programme',
+        'wa_campaign': 'gara-cave',
+        'wa_text': ('Hello%21%20I%20saw%20the%20photos%20of%20the%20Gara%20Cave%20on'
+                    '%20explorewhitedesert.com%20and%20I%20would%20like%20to%20ask'
+                    '%20about%20dates%20and%20the%20price.'),
+    },
+    'camp': {
+        'dir': 'white-desert-camp-photos',
+        'url': 'https://explorewhitedesert.com/white-desert-camp-photos/',
+        'title': 'A night in the White Desert camp, in photographs',
+        'desc': ('Photographs of a night at our camp in the White Desert: the fires at dusk, '
+                 'guests round the fire, the tents lit up, and the Milky Way over the chalk '
+                 'after the lights go out.'),
+        'h1': 'The camp at night, in photographs',
+        'intro': ('The camp goes up in the chalk before sunset and comes down after breakfast. '
+                  'Between those two, there is the fire, dinner, and then the sky, which is the '
+                  'reason most people remember the night more than the day. These are '
+                  'photographs from our own camps.'),
+        'photos': [
+            ('/img/camp/camp-dusk-fires-960.webp', 959, 1198,
+             'The fire baskets lit at dusk, chairs set round them, chalk formations behind'),
+            ('/img/camp/camp-fire-guests-960.webp', 928, 1238,
+             'Guests sitting round the fire after sunset, a bright planet overhead'),
+            ('/img/camp-tent-lit-night-960.webp', 928, 1238,
+             'The big tent lit up at night, the moon rising over the fire beyond it'),
+            ('/img/camp/camp-dinner-960.webp', 960, 720,
+             'The kitchen tent lit from inside after dark, its door propped open'),
+            ('/img/campfire-colorful-tents-780.webp', 780, 781,
+             'The fire lit in front of the row of dome tents, the chalk wall behind'),
+            ('/img/camp/camp-tents-bluehour-960.webp', 959, 1198,
+             'The tents under a sky full of stars, the fire still going'),
+            ('/img/camp/milkyway-tent-960.webp', 960, 1025,
+             'A lit tent under the Milky Way, chalk rocks standing round it'),
+        ],
+        'where': ('The camp is wherever the day ends, somewhere in the chalk south of the '
+                  'road. More on <a href="/white-desert/">the White Desert</a>, '
+                  '<a href="/white-desert-photos/">the desert in photographs</a> and '
+                  '<a href="/white-desert-safari-2-days/">the two-day programme</a>.'),
+        'wa_campaign': 'white-desert-camp',
+        'wa_text': ('Hello%21%20I%20saw%20the%20photos%20of%20the%20camp%20at%20night%20on'
                     '%20explorewhitedesert.com%20and%20I%20would%20like%20to%20ask'
                     '%20about%20dates%20and%20the%20price.'),
     },
@@ -196,13 +310,16 @@ def build(slug):
             + '<span class="ph-count" id="phCount" aria-hidden="true">1 / ' + str(len(p['photos'])) + '</span>\n'
             + '</div>\n</div>\n\n'
             + '<div style="max-width:780px;margin:26px auto;padding:16px 20px;background:#fff;border:1px solid rgba(43,28,16,.12);border-radius:14px;text-align:center">\n'
-            + '<p style="margin:0 0 10px"><span style="font-weight:700">See it yourself.</span> Two days and one night in the White Desert from Cairo, with the mushroom and chicken rocks on the way in: 4x4, Bedouin guide, camp and all meals included. You pay after the trip, and cancelling costs nothing.</p>\n'
-            + '<p style="margin:0"><a data-placement="in-text" href="__WA__" rel="noopener" style="color:#158443;font-weight:700">Ask about dates on WhatsApp</a> &middot; <a href="/white-desert-safari-2-days/">See the two-day programme</a></p>\n'
+            + '<p style="margin:0 0 10px">__BOXTEXT__</p>\n'
+            + '<p style="margin:0"><a data-placement="in-text" href="__WA__" rel="noopener" style="color:#158443;font-weight:700">Ask about dates on WhatsApp</a> &middot; <a href="__BOXLINK__">__BOXLABEL__</a></p>\n'
             + '</div>\n\n<h2>Where they are</h2>\n<p>__WHERE__</p>\n</div>\n')
     body = (body.replace('__H1A__', html.escape(p['h1']))
                 .replace('__H1__', html.escape(p['h1']))
                 .replace('__INTRO__', html.escape(p['intro']))
                 .replace('__WA__', wa)
+                .replace('__BOXTEXT__', p.get('box_text', DEFAULT_BOX))
+                .replace('__BOXLINK__', p.get('box_link', '/white-desert-safari-2-days/'))
+                .replace('__BOXLABEL__', p.get('box_label', 'See the two-day programme'))
                 .replace('__WHERE__', p['where']))
 
     page = head + body + tail

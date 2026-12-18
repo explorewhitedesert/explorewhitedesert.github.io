@@ -1533,6 +1533,25 @@
   </image:image>
 </url>
 <url>
+ <loc>https://explorewhitedesert.com/crystal-mountain-photos/</loc>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/crystal/cm-crystal-960.webp</image:loc>
+   <image:caption>The dripped crystal rock, its face hung with columns of crystal</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/bahariya-crystal-mountain.webp</image:loc>
+   <image:caption>The whole crystal ridge in a wide panorama, a lone visitor on the sand</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/crystal/cm-rock-960.webp</image:loc>
+   <image:caption>A guest standing on top of the crystal ridge, the desert open behind</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/crystal/cm-top-960.webp</image:loc>
+   <image:caption>A guest on the crystal ridge under a heavy sky, the plain behind</image:caption>
+  </image:image>
+</url>
+<url>
  <loc>https://explorewhitedesert.com/crystal-mountain/</loc>
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/cold-spring-480.webp</image:loc>
@@ -5807,13 +5826,6 @@
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/black-desert.webp</image:loc>
    <image:caption>El oasis de Bahariya para principiantes: la puerta del Desierto Blanco</image:caption>
-  </image:image>
-</url>
-<url>
- <loc>https://explorewhitedesert.com/es/guides/clima-desierto-blanco-por-mes/</loc>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/camp-sunrise.webp</image:loc>
-   <image:caption>El sol saliendo sobre las tiendas de nuestro campamento, ondulaciones en la arena delante</image:caption>
   </image:image>
 </url>
 </urlset>

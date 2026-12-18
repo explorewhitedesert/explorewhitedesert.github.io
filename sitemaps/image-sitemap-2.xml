@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url>
+ <loc>https://explorewhitedesert.com/es/guides/clima-desierto-blanco-por-mes/</loc>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/camp-sunrise.webp</image:loc>
+   <image:caption>El sol saliendo sobre las tiendas de nuestro campamento, ondulaciones en la arena delante</image:caption>
+  </image:image>
+</url>
+<url>
  <loc>https://explorewhitedesert.com/es/guides/de-el-cairo-al-desierto-blanco-como-llegar/</loc>
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/black-desert-camp.webp</image:loc>
@@ -3292,6 +3299,33 @@
   </image:image>
 </url>
 <url>
+ <loc>https://explorewhitedesert.com/gara-cave-photos/</loc>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/gara/djara-arms-out.webp</image:loc>
+   <image:caption>Arms out in the lit chamber, stalactites hanging above and lights along the floor</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/gara/djara-ceiling-1080.webp</image:loc>
+   <image:caption>The cave ceiling: white crystal stalactites with an orange-lit wall behind</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/gara/djara-column.webp</image:loc>
+   <image:caption>A column of flowstone lit from the floor, curtains of stalactites behind it</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/gara/djara-curtain.webp</image:loc>
+   <image:caption>A white folded column against the orange drapery of the cave wall</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/gara/gara-pool-corridor-1600.webp</image:loc>
+   <image:caption>A corridor of stalactites over the rippled floor of the dry pool</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/gara/gara-stalactite-wall-1600.webp</image:loc>
+   <image:caption>The wall of stalactites in the main chamber, lit orange</image:caption>
+  </image:image>
+</url>
+<url>
  <loc>https://explorewhitedesert.com/gara-cave/</loc>
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/slides/gara-column-720.webp</image:loc>
@@ -5552,52 +5586,6 @@
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/kimo-pop-2x.png</image:loc>
    <image:caption>Kareem, la tua guida nel Deserto Bianco</image:caption>
-  </image:image>
-</url>
-<url>
- <loc>https://explorewhitedesert.com/it/luna-di-miele-deserto-bianco/</loc>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/couple-arch.webp</image:loc>
-   <image:caption>Coppia davanti a un arco roccioso nel Deserto Bianco all'ora dorata</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/mushroom-rock-sunset-pano.webp</image:loc>
-   <image:caption>La Roccia Fungo sola sull'altopiano bianco al tramonto, il cielo rosa e arancione</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/chalk-vista.webp</image:loc>
-   <image:caption>Chiazze di gesso bianco e sabbia increspata nel deserto aperto, rocce a fungo all'orizzonte</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/agabat-valley-panorama-tiny-people.webp</image:loc>
-   <image:caption>La valle di Agabat dall'alto, roccia e sabbia dorate, due figure minuscole su un dosso</image:caption>
-  </image:image>
-</url>
-<url>
- <loc>https://explorewhitedesert.com/it/natale-capodanno-deserto-bianco/</loc>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/campfire-night.webp</image:loc>
-   <image:caption>Bollitore su un falò di notte nel campo del Deserto Bianco</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/campfire-tents.webp</image:loc>
-   <image:caption>Fuoco e tende di notte nel Deserto Bianco</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/tent-sunset.webp</image:loc>
-   <image:caption>Tenda sotto un tramonto arancione intenso nel deserto</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/k17-camp-night-candles.webp</image:loc>
-   <image:caption>Fuoco e tende di notte nel Deserto Bianco</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/k2-tent-campfire-sunset.webp</image:loc>
-   <image:caption>Tenda sotto un tramonto arancione intenso nel deserto</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/camp-sunrise.webp</image:loc>
-   <image:caption>Desert camp at sunrise</image:caption>
   </image:image>
 </url>
 </urlset>
