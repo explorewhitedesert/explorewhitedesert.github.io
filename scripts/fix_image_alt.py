@@ -34,6 +34,8 @@ SRC = re.compile(r'\bsrc\s*=\s*(["\'])(.*?)\1', re.S)
 ALT = re.compile(r'\balt\s*=\s*(["\'])(.*?)\1', re.S)
 TITLE = re.compile(r'<title[^>]*>(.*?)</title>', re.S)
 TAGS = re.compile(r'<[^>]+>', re.S)
+CARD = re.compile(r'<a\b[^>]*class="[^"]*\bcard\b[^"]*"[^>]*>(.*?)</a>', re.S | re.I)
+H3 = re.compile(r'<h3[^>]*>(.*?)</h3>', re.S)
 
 # Descriptions checked against the image itself where the site had none that
 # was both clean and true. Key: image path without query, then language.
@@ -102,6 +104,7 @@ CANON = {
         'fr': 'Une formation de craie en forme de champignon sur un ciel bleu nuageux dans le Désert Blanc',
         'pt': 'Uma formação de giz em forma de cogumelo contra um céu azul com nuvens no Deserto Branco',
         'ru': 'Меловая формация в форме гриба на фоне синего неба с облаками в Белой пустыне',
+        'ar': 'تكوين طباشيري بشكل الفطر أمام سماء زرقاء بها سحب في الصحراء البيضاء',
     },
     'img/k29-chalk-golden-hour-clouds-480.webp': {
         'en': 'A mushroom-shaped chalk formation against a blue sky with clouds in the White Desert',
@@ -125,6 +128,63 @@ CANON = {
         'es': 'Nuestro campamento al amanecer: tiendas amarillas y mesas de desayuno sobre arena ondulada',
         'pt': 'O nosso acampamento ao nascer do sol: tendas amarelas e mesas de pequeno-almoço sobre areia ondulada',
         'ru': 'Наш лагерь на рассвете: жёлтые палатки и столы для завтрака на волнистом песке',
+    },
+    # The four homepage program cards were built from the English template and
+    # kept English alt text on every localized homepage.
+    'img/cards/card-2days-524.webp': {
+        'zh': '两位客人坐在白沙漠的白垩岩上，面向落日',
+        'ko': '하얀 사막의 백악 바위에 앉아 석양을 바라보는 두 게스트',
+        'ja': '白砂漠の白亜の岩に座って夕日を眺める二人のゲスト',
+        'ru': 'Двое гостей сидят на меловой скале и смотрят на закат в Белой пустыне',
+        'tr': 'Beyaz Çöl\'de tebeşir kayanın üzerinde gün batımına bakan iki konuk',
+    },
+    'img/cards/card-gara-524.webp': {
+        'zh': '加拉洞内被暖光照亮的钟乳石和石柱',
+        'ko': '가라 동굴 안에서 따뜻한 빛을 받은 종유석과 석순',
+        'ja': 'ガラ洞窟の中、暖かい光に照らされた鍾乳石と石柱',
+        'ru': 'Сталактиты и колонны в пещере Гара в тёплом свете',
+        'tr': 'Gara Mağarası\'nın içinde sıcak ışıkla aydınlanan sarkıtlar ve sütunlar',
+    },
+    'img/cards/card-bahariya-524.webp': {
+        'zh': '一匹骆驼朝巴哈里亚附近的落日走去，身后是一小队驼队',
+        'ko': '바하리야 근처에서 지는 해를 향해 걷는 낙타와 뒤따르는 작은 대상',
+        'ja': 'バハリヤ近く、沈む夕日へ向かって歩くラクダと、後ろに続く小さなキャラバン',
+        'ru': 'Верблюд идёт к заходящему солнцу под Бахарией, позади небольшой караван',
+        'tr': 'Bahariya yakınlarında batan güneşe doğru yürüyen bir deve ve arkasında küçük bir kervan',
+    },
+    'img/cards/card-gem-524.webp': {
+        'zh': '一位客人的背影，前方是吉萨三座金字塔',
+        'ko': '기자 피라미드 세 개를 앞에 두고 선 게스트의 뒷모습',
+        'ja': 'ギザの三つのピラミッドを前にしたゲストの後ろ姿',
+        'ru': 'Гостья со спины, впереди три пирамиды Гизы',
+        'tr': 'Önünde Giza\'nın üç piramidiyle arkadan görünen bir konuk',
+    },
+    'img/chalk-sunset-portrait-800.webp': {
+        'ar': 'تكوينات الصحراء البيضاء الطباشيرية تحت سماء حمراء عند الغروب',
+    },
+    'img/camp-tents-starry-night.webp': {
+        'ar': 'المخيم تحت النجوم في الصحراء البيضاء',
+    },
+    'img/chicken-mushroom-daylight.webp': {
+        'ar': 'صخرتا الدجاجة والفطر في وضح النهار',
+    },
+    'img/guest-portrait-agabat-ridge.webp': {
+        'ar': 'ضيف على الحافة فوق وادي عجبات',
+    },
+    'img/camp-tent-4x4-sunset-960.webp': {
+        'ar': 'خيمتنا والسيارة الرباعية عند الغروب',
+    },
+    'img/guest-milkyway.webp': {
+        'ar': 'درب التبانة فوق المخيم',
+    },
+    'img/guest-ridge-agabat-contemplative-480.webp': {
+        'tr': 'Agabat yakınlarında bir sırtın üzerinde oturup çölü seyreden bir konuk',
+    },
+    'img/guest-resting-under-formation-480.webp': {
+        'tr': 'Derin mavi bir gökyüzü altında tebeşir kaya oluşumunun yanında dinlenen bir konuk',
+    },
+    'img/guest-two-palms-oasis-480.webp': {
+        'tr': 'Vahada iki uzun hurma ağacının arasında duran bir konuk',
     },
     'img/k8-cave-stalactites.webp': {
         'en': 'Stalactites on the ceiling of the Gara cave',
@@ -180,8 +240,23 @@ def main():
         titles.add(re.sub(r'\s*[|–-]\s*Explore White Desert.*$', '', ti).strip())
     titles = {x for x in titles if len(x) > 12}
 
-    def is_title(alt):
-        return alt in titles or (len(alt) > 25 and any(alt in ti for ti in titles))
+    # A link card's photo is also labelled with the heading of the page it
+    # links to, in every language. That label belongs to the link, not to the
+    # photo, so it counts as a title here too.
+    card_labels = collections.defaultdict(set)
+    for h in pages:
+        t = open(h, encoding='utf-8', errors='ignore').read()
+        for m in CARD.finditer(t):
+            h3 = H3.search(m.group(1))
+            if h3:
+                label = TAGS.sub('', h3.group(1)).strip()
+                if len(label) > 8:
+                    card_labels[h].add(label)
+
+    def is_title(alt, page=None):
+        if alt in titles or (len(alt) > 25 and any(alt in ti for ti in titles)):
+            return True
+        return bool(page) and alt in card_labels.get(page, ())
 
     # 2. What each image is already called, per language, ignoring titles.
     pool = collections.defaultdict(lambda: collections.defaultdict(collections.Counter))
@@ -193,7 +268,7 @@ def main():
             if not s or not a:
                 continue
             alt = a.group(2).strip()
-            if alt in CHROME or is_title(alt):
+            if alt in CHROME or is_title(alt, h):
                 continue
             pool[norm_img(s.group(2))][lang][alt] += 1
 
@@ -229,7 +304,11 @@ def main():
             if not a or not s:
                 continue
             alt = a.group(2).strip()
-            if alt in CHROME or not is_title(alt):
+            if alt in CHROME:
+                continue
+            img = norm_img(s.group(2))
+            forced = img in CANON and lang in CANON[img]
+            if not forced and not is_title(alt, h):
                 continue
             new = canonical(s.group(2), lang)
             if not new or new == alt:
