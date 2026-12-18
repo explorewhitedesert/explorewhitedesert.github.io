@@ -60,9 +60,8 @@ CSS = """
 .ph-slide{position:absolute;inset:0;margin:0;opacity:0;transition:opacity .6s ease;pointer-events:none}
 .ph-slide.is-on{opacity:1;pointer-events:auto}
 .ph-slide img{display:block;width:100%;height:100%;object-fit:contain;background:#0b0908}
-.ph-cap{position:absolute;left:0;right:0;bottom:0;margin:0;padding:44px 18px 16px;color:#fff;
- background:linear-gradient(to top,rgba(6,5,4,.86) 0%,rgba(6,5,4,.55) 55%,rgba(6,5,4,0) 100%);
- font-size:.95rem;line-height:1.4}
+.ph-cap{margin:0;padding:14px 18px 16px;color:#2b1c10;background:#f6f1e7;font-size:.95rem;line-height:1.45;
+ border-top:1px solid rgba(43,28,16,.12)}
 .ph-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;background:#0b0908}
 .ph-arrow{width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.45);
  background:rgba(255,255,255,.06);color:#fff;font-size:22px;line-height:1;cursor:pointer;
@@ -72,7 +71,7 @@ CSS = """
 .ph-dots button{width:9px;height:9px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.38);cursor:pointer}
 .ph-dots button[aria-current="true"]{background:#fff;transform:scale(1.25)}
 .ph-count{color:rgba(255,255,255,.8);font-size:.8rem;letter-spacing:.04em;min-width:3.4em;text-align:right}
-@media (max-width:560px){.ph-cap{font-size:.9rem;padding:38px 14px 12px}.ph-arrow{width:36px;height:36px;font-size:19px}}
+@media (max-width:560px){.ph-cap{font-size:.9rem;padding:12px 14px 14px}.ph-arrow{width:36px;height:36px;font-size:19px}}
 </style>
 """
 
@@ -90,9 +89,11 @@ function fit(){ var im=slides[i].querySelector('img'); if(!im) return;
   var maxH=Math.round(window.innerHeight*0.82);
   var height=Math.min(Math.round(stage.clientWidth*h/w), maxH);
   stage.style.height=height+'px'; }
+var cap=document.getElementById('phCap');
 function show(n){
   i=(n+slides.length)%slides.length;
   slides.forEach(function(sl,k){ sl.classList.toggle('is-on',k===i); });
+  if(cap){ cap.textContent=slides[i].getAttribute('data-cap')||''; }
   dots.forEach(function(d,k){ if(k===i){ d.setAttribute('aria-current','true'); } else { d.removeAttribute('aria-current'); } });
   if(count){ count.textContent=(i+1)+' / '+slides.length; }
   fit();
@@ -183,9 +184,8 @@ def main():
         on = ' is-on' if n == 0 else ''
         loading = 'eager' if n == 0 else 'lazy'
         slides.append(
-            '<figure class="ph-slide%s"><img src="%s" width="%d" height="%d" alt="%s" loading="%s">'
-            '<figcaption class="ph-cap">%s</figcaption></figure>'
-            % (on, src_, w, h, html.escape(cap, quote=True), loading, html.escape(cap)))
+            '<figure class="ph-slide%s" data-cap="%s"><img src="%s" width="%d" height="%d" alt="%s" loading="%s"></figure>'
+            % (on, html.escape(cap, quote=True), src_, w, h, html.escape(cap, quote=True), loading))
 
     dots = ''.join('<button type="button" aria-label="Photo %d"%s></button>'
                    % (n + 1, ' aria-current="true"' if n == 0 else '') for n in range(len(PHOTOS)))
@@ -204,6 +204,7 @@ def main():
 <div class="ph-stage" id="phStage">
 """ + '\n'.join(slides) + """
 </div>
+<p class="ph-cap" id="phCap"></p>
 <div class="ph-bar">
 <button type="button" class="ph-arrow" id="phPrev" aria-label="Previous photo">&#8249;</button>
 <div class="ph-dots" id="phDots">""" + dots + """</div>
