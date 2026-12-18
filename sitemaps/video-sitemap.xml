@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+ <url>
+  <loc>https://explorewhitedesert.com/watch/two-day-film/</loc>
+  <video:video>
+   <video:thumbnail_loc>https://i.ytimg.com/vi/Z434CJtCIkI/maxresdefault.jpg</video:thumbnail_loc>
+   <video:title>White Desert Egypt Tour: 2 Days, 1 Night Camping from Cairo</video:title>
+   <video:description>Two days and one night camping in the White Desert of Egypt, filmed on a real trip from Cairo: chalk formations at golden hour, dinner at camp, a night under the stars, and first light over the mushroom rock.</video:description>
+   <video:player_loc>https://www.youtube-nocookie.com/embed/Z434CJtCIkI</video:player_loc>
+   <video:duration>199</video:duration>
+   <video:publication_date>2026-12-17T21:02:33-08:00</video:publication_date>
+   <video:family_friendly>yes</video:family_friendly>
+   <video:live>no</video:live>
+  </video:video>
+ </url>
+ <url>
+  <loc>https://explorewhitedesert.com/watch/golden-hour-chalk-field/</loc>
+  <video:video>
+   <video:thumbnail_loc>https://explorewhitedesert.com/vid/hero-desktop-1280x720-poster.jpg</video:thumbnail_loc>
+   <video:title>Golden hour on the chalk field, White Desert</video:title>
+   <video:description>Twelve seconds on a chalk ridge in the White Desert at the end of the day: one guest walking the ridge, the white plain below, and the low sun turning the chalk warm.</video:description>
+   <video:content_loc>https://explorewhitedesert.com/vid/hero-desktop-1280x720.mp4</video:content_loc>
+   <video:duration>12</video:duration>
+   <video:publication_date>2026-12-18T19:58:25+02:00</video:publication_date>
+   <video:family_friendly>yes</video:family_friendly>
+   <video:live>no</video:live>
+  </video:video>
+ </url>
+</urlset>

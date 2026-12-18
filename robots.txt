@@ -44,3 +44,4 @@ Disallow: /content/
 
 Sitemap: https://explorewhitedesert.com/sitemap.xml
 Sitemap: https://explorewhitedesert.com/sitemap-images.xml
+Sitemap: https://explorewhitedesert.com/sitemap-video.xml
