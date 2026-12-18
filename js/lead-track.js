@@ -13,8 +13,13 @@
      the netlify copy must never reach the leads sheet or the visit counters. */
   var EWD_HOSTS = ['explorewhitedesert.com', 'www.explorewhitedesert.com', 'explorewhitedesert.github.io'];
   if (EWD_HOSTS.indexOf(location.hostname) === -1) return;
-  var ENDPOINT = 'https://docs.google.com/forms/d/e/1FAIpQLSf-ukbLXpC4UqQMBjHrF0pYpE0o9QTgnPGENGoKSvuEMXvgEA/formResponse';
-  var F_PAGE = 'entry.1115922708', F_SOURCE = 'entry.2127690704', F_COUNTRY = 'entry.587235531', F_DETAILS = 'entry.155425549';
+  /* v9 (2026-12-18): the Google Form behind these rows stopped accepting submissions on
+     2026-12-10 - nothing has landed in the leads sheet since. The lead path is first party now:
+     the same worker that counts visits and taps takes the lead row, so it needs no consent and
+     cannot be switched off by a third party. The kind is 'lead', not 'tap': c.js already records
+     a tap for every wa.me click and the worker does not deduplicate, so a second 'tap' here would
+     double every tap number we report. */
+  var ENDPOINT = 'https://ewd-visits.touroperator256.workers.dev/hit';
 
   /* country: no third-party IP lookup any more (removed 2026-12-05 for privacy); the Country column logs '?' and the visitor's browser language travels in Details (lang=) */
   var cty = '';
@@ -35,15 +40,20 @@
   /* type is the event kind and goes in the Source column as a fixed value:
      'wa-click' (a WhatsApp link tap), 'funnel' (a home -> trip step), 'wa-book' (the #waBook mini-form).
      Acquisition (utm, referrer, direct) and everything else goes in Details, which is free text by design. */
-  function post(type, details) {
+  function deviceId() {
+    try { return localStorage.getItem('ewd_did') || ''; } catch (e) { return ''; }
+  }
+
+  /* first-party lead row: same transport c.js uses, so the worker treats it as one of ours */
+  function post(type, details, place) {
     try {
-      var fd = new FormData();
-      fd.append(F_PAGE, location.pathname);
-      fd.append(F_SOURCE, type);
-      fd.append(F_COUNTRY, cty || '?');
-      fd.append(F_DETAILS, details);
-      if (navigator.sendBeacon && navigator.sendBeacon(ENDPOINT, fd)) return;
-      fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', body: fd });
+      var s = JSON.stringify({
+        k: 'lead', e: type, did: deviceId(), p: location.pathname,
+        c: cty || '?', pl: place || '', lg: navigator.language || '?',
+        src: source(), t: new Date().toISOString(), d: details
+      });
+      if (navigator.sendBeacon && navigator.sendBeacon(ENDPOINT, new Blob([s], { type: 'text/plain;charset=UTF-8' }))) return;
+      fetch(ENDPOINT, { method: 'POST', body: s, keepalive: true, mode: 'no-cors', headers: { 'content-type': 'text/plain' } });
     } catch (e) {}
   }
 
@@ -59,13 +69,13 @@
 
   function send(link) {
     var place = placement(link);
-    post('wa-click', new Date().toISOString() + ' | ' + device() + ' | ' + source() + ' | placement=' + place + ' | lang=' + (navigator.language || '?'));
+    post('wa-click', new Date().toISOString() + ' | ' + device() + ' | ' + source() + ' | placement=' + place + ' | lang=' + (navigator.language || '?'), place);
     /* second counter: GA4 whatsapp_tap, placement says which button was used */
     try { gtag('event','whatsapp_tap',{page:location.pathname,placement:place,device:device()}); } catch (e) {}
   }
 
   function sendFunnel(link) {
-    post('funnel', new Date().toISOString() + ' | ' + device() + ' | ' + source() + ' | home->' + (link.getAttribute('data-funnel') || '?') + ' | lang=' + (navigator.language || '?'));
+    post('funnel', new Date().toISOString() + ' | ' + device() + ' | ' + source() + ' | home->' + (link.getAttribute('data-funnel') || '?') + ' | lang=' + (navigator.language || '?'), 'funnel');
   }
 
   document.addEventListener('click', function (ev) {
@@ -86,7 +96,7 @@
     if (ev.target && ev.target.id === 'waBook') {
       /* one row per booking: site.js writes the row carrying the guest's name, date and number */
       try { var at = +sessionStorage.getItem('ewd_book_at') || 0; if (Date.now() - at < 20000) return; } catch (e) {}
-      post('wa-book', new Date().toISOString() + ' | ' + device() + ' | ' + source() + ' | waBook form submit | lang=' + (navigator.language || '?'));
+      post('wa-book', new Date().toISOString() + ' | ' + device() + ' | ' + source() + ' | waBook form submit | lang=' + (navigator.language || '?'), 'wa-book');
     }
   }, true);
 
