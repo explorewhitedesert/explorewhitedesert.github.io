@@ -1,0 +1,5736 @@
+{
+ "page": "white-desert-safari-2-days",
+ "reference": "en",
+ "locale": "no",
+ "count": 716,
+ "keys": [
+  {
+   "key": "head.title[0]",
+   "tag": "title",
+   "section": "head",
+   "kind": "text",
+   "en": "White Desert Tour from Cairo: the Full 2-Day Programme",
+   "t": "Hvit ørken-tur fra Kairo: hele programmet for to dager"
+  },
+  {
+   "key": "head.meta-description[0]",
+   "tag": "meta-description",
+   "section": "head",
+   "kind": "text",
+   "en": "Two days from Cairo: the Black Desert, Crystal Mountain, the chalk of the White Desert and a night in a Bedouin camp. Pickup anywhere in Cairo, pay after the trip.",
+   "t": "To dager fra Kairo: Den svarte ørkenen, Krystallfjellet, krittet i Den hvite ørkenen og en natt i en beduinsk leir. Henting hvor som helst i Kairo, betaling etter turen."
+  },
+  {
+   "key": "head.meta-og-title[0]",
+   "tag": "meta-og-title",
+   "section": "head",
+   "kind": "text",
+   "en": "White Desert Tour from Cairo: the Full 2-Day Programme",
+   "t": "Hvit ørken-tur fra Kairo: hele programmet for to dager"
+  },
+  {
+   "key": "head.meta-og-description[0]",
+   "tag": "meta-og-description",
+   "section": "head",
+   "kind": "text",
+   "en": "Two days from Cairo: the Black Desert, Crystal Mountain, the chalk of the White Desert and a night in a Bedouin camp. Pickup anywhere in Cairo, pay after the trip.",
+   "t": "To dager fra Kairo: Den svarte ørkenen, Krystallfjellet, krittet i Den hvite ørkenen og en natt i en beduinsk leir. Henting hvor som helst i Kairo, betaling etter turen."
+  },
+  {
+   "key": "head.meta-twitter-title[0]",
+   "tag": "meta-twitter-title",
+   "section": "head",
+   "kind": "text",
+   "en": "White Desert Tour from Cairo: the Full 2-Day Programme",
+   "t": "Hvit ørken-tur fra Kairo: hele programmet for to dager"
+  },
+  {
+   "key": "head.meta-twitter-description[0]",
+   "tag": "meta-twitter-description",
+   "section": "head",
+   "kind": "text",
+   "en": "Two days from Cairo: the Black Desert, Crystal Mountain, the chalk of the White Desert and a night in a Bedouin camp. Pickup anywhere in Cairo, pay after the trip.",
+   "t": "To dager fra Kairo: Den svarte ørkenen, Krystallfjellet, krittet i Den hvite ørkenen og en natt i en beduinsk leir. Henting hvor som helst i Kairo, betaling etter turen."
+  },
+  {
+   "key": "head.meta-og-image-alt[0]",
+   "tag": "meta-og-image-alt",
+   "section": "head",
+   "kind": "text",
+   "en": "The chalk walls of Agabat valley with a guest walking across the sand",
+   "t": "Krittveggene i Agabat-dalen med en gjest som går over sanden"
+  },
+  {
+   "key": "nav-in.img[0].alt",
+   "tag": "img",
+   "section": "nav-in",
+   "kind": "alt",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "es.img[0].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "Two guests sitting on a chalk ledge facing the sunset in the White Desert",
+   "t": "To gjester som sitter på en krittavsats og ser mot solnedgangen i Den hvite ørkenen"
+  },
+  {
+   "key": "es.img[1].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "The black volcanic cone under a deep blue sky",
+   "t": "Den svarte vulkankjeglen under en dypblå himmel"
+  },
+  {
+   "key": "es.img[2].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "A sand dune under a deep blue sky with a single feather cloud above it",
+   "t": "En sanddyne under en dypblå himmel med en enkelt fjærsky over"
+  },
+  {
+   "key": "es.img[3].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "The dripped rock face at Crystal Mountain",
+   "t": "Den dryppende fjellveggen ved Krystallfjellet"
+  },
+  {
+   "key": "es.img[4].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "A white chalk spire standing under dark storm clouds",
+   "t": "En hvit krittspire under mørke stormskyer"
+  },
+  {
+   "key": "es.img[5].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "The arch of the Moon Cave framing the blue sky from inside",
+   "t": "Buen i Månehulen som rammer inn den blå himmelen innenfra"
+  },
+  {
+   "key": "es.img[6].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "The Mushroom and Chicken rock standing in the White Desert",
+   "t": "Soppsteinen og Kyllingsteinen i Den hvite ørkenen"
+  },
+  {
+   "key": "es.img[7].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "A white tent and the mushroom rock under an orange sunset",
+   "t": "Et hvitt telt og soppsteinen under en oransje solnedgang"
+  },
+  {
+   "key": "es.img[8].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "Tents lit by the campfire under a starry night sky",
+   "t": "Telt opplyst av bålet under en stjerneklar natt"
+  },
+  {
+   "key": "es.img[9].alt",
+   "tag": "img",
+   "section": "es",
+   "kind": "alt",
+   "en": "The lit tent at camp at night",
+   "t": "Det opplyste teltet i leiren om natten"
+  },
+  {
+   "key": "wrap.img[0].alt",
+   "tag": "img",
+   "section": "wrap",
+   "kind": "alt",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "nav-right.a[0].aria-label",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "aria-label",
+   "en": "Book on WhatsApp",
+   "t": "Bestill på WhatsApp"
+  },
+  {
+   "key": "nav-right.a[1].aria-label",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "aria-label",
+   "en": "Book on WhatsApp",
+   "t": "Bestill på WhatsApp"
+  },
+  {
+   "key": "subhero.section[0].aria-label",
+   "tag": "section",
+   "section": "subhero",
+   "kind": "aria-label",
+   "en": "The White Desert in pictures",
+   "t": "Den hvite ørkenen i bilder"
+  },
+  {
+   "key": "es.button[0].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Previous image",
+   "t": "Forrige bilde"
+  },
+  {
+   "key": "es.button[1].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Next image",
+   "t": "Neste bilde"
+  },
+  {
+   "key": "es.button[2].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 1",
+   "t": "Lysbilde 1"
+  },
+  {
+   "key": "es.button[3].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 2",
+   "t": "Lysbilde 2"
+  },
+  {
+   "key": "es.button[4].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 3",
+   "t": "Lysbilde 3"
+  },
+  {
+   "key": "es.button[5].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 4",
+   "t": "Lysbilde 4"
+  },
+  {
+   "key": "es.button[6].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 5",
+   "t": "Lysbilde 5"
+  },
+  {
+   "key": "es.button[7].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 6",
+   "t": "Lysbilde 6"
+  },
+  {
+   "key": "es.button[8].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 7",
+   "t": "Lysbilde 7"
+  },
+  {
+   "key": "es.button[9].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 8",
+   "t": "Lysbilde 8"
+  },
+  {
+   "key": "es.button[10].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 9",
+   "t": "Lysbilde 9"
+  },
+  {
+   "key": "es.button[11].aria-label",
+   "tag": "button",
+   "section": "es",
+   "kind": "aria-label",
+   "en": "Slide 10",
+   "t": "Lysbilde 10"
+  },
+  {
+   "key": "wrap.aside[0].aria-label",
+   "tag": "aside",
+   "section": "wrap",
+   "kind": "aria-label",
+   "en": "Book this trip",
+   "t": "Bestill denne turen"
+  },
+  {
+   "key": "eyebrow.a[0].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Instagram",
+   "t": "Instagram"
+  },
+  {
+   "key": "eyebrow.a[1].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Facebook",
+   "t": "Facebook"
+  },
+  {
+   "key": "eyebrow.a[2].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Google Business Profile",
+   "t": "Google-bedriftsprofil"
+  },
+  {
+   "key": "eyebrow.a[3].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "Pinterest",
+   "t": "Pinterest"
+  },
+  {
+   "key": "eyebrow.a[4].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "TripAdvisor",
+   "t": "TripAdvisor"
+  },
+  {
+   "key": "eyebrow.a[5].aria-label",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "aria-label",
+   "en": "YouTube",
+   "t": "YouTube"
+  },
+  {
+   "key": "ewd-nav.div[0].aria-label",
+   "tag": "div",
+   "section": "ewd-nav",
+   "kind": "aria-label",
+   "en": "Menu",
+   "t": "Meny"
+  },
+  {
+   "key": "ewd-langs.div[0].aria-label",
+   "tag": "div",
+   "section": "ewd-langs",
+   "kind": "aria-label",
+   "en": "Cookies",
+   "t": "Informasjonskapsler"
+  },
+  {
+   "key": "ewd-top.span[0]",
+   "tag": "span",
+   "section": "ewd-top",
+   "kind": "text",
+   "en": "★ 5.0 on TripAdvisor (15)",
+   "t": "★ 5,0 på TripAdvisor (15)"
+  },
+  {
+   "key": "ewd-top.a[0]",
+   "tag": "a",
+   "section": "ewd-top",
+   "kind": "text",
+   "en": "WhatsApp",
+   "t": "WhatsApp"
+  },
+  {
+   "key": "nav-in.button[0]",
+   "tag": "button",
+   "section": "nav-in",
+   "kind": "text",
+   "en": "Menu",
+   "t": "Meny"
+  },
+  {
+   "key": "nav-in.span[0]",
+   "tag": "span",
+   "section": "nav-in",
+   "kind": "text",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "nav-links.a[0]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "Tours",
+   "t": "Turer"
+  },
+  {
+   "key": "nav-links.a[1]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "The journey",
+   "t": "Reisen"
+  },
+  {
+   "key": "nav-links.a[2]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "The night",
+   "t": "Natten"
+  },
+  {
+   "key": "nav-links.a[3]",
+   "tag": "a",
+   "section": "nav-links",
+   "kind": "text",
+   "en": "FAQ",
+   "t": "Ofte stilte spørsmål"
+  },
+  {
+   "key": "nav-right.a[2]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "EN",
+   "t": "EN"
+  },
+  {
+   "key": "nav-right.a[3]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "DE",
+   "t": "DE"
+  },
+  {
+   "key": "nav-right.a[4]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "FR",
+   "t": "FR"
+  },
+  {
+   "key": "nav-right.a[5]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "ES",
+   "t": "ES"
+  },
+  {
+   "key": "nav-right.a[6]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "IT",
+   "t": "IT"
+  },
+  {
+   "key": "nav-right.a[7]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "PT",
+   "t": "PT"
+  },
+  {
+   "key": "nav-right.a[8]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "NL",
+   "t": "NL"
+  },
+  {
+   "key": "nav-right.a[9]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "AR",
+   "t": "AR"
+  },
+  {
+   "key": "nav-right.a[10]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "RU",
+   "t": "RU"
+  },
+  {
+   "key": "nav-right.a[11]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "PL",
+   "t": "PL"
+  },
+  {
+   "key": "nav-right.a[12]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "SV",
+   "t": "SV"
+  },
+  {
+   "key": "nav-right.a[13]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "DA",
+   "t": "DA"
+  },
+  {
+   "key": "nav-right.a[14]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "CS",
+   "t": "CS"
+  },
+  {
+   "key": "nav-right.a[15]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "JA",
+   "t": "TR"
+  },
+  {
+   "key": "nav-right.a[16]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "KO",
+   "t": "ZH"
+  },
+  {
+   "key": "nav-right.a[17]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "ZH",
+   "t": "JA"
+  },
+  {
+   "key": "nav-right.a[18]",
+   "tag": "a",
+   "section": "nav-right",
+   "kind": "text",
+   "en": "TR",
+   "t": "KO"
+  },
+  {
+   "key": "es.span[0]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The White Desert",
+   "t": "Den hvite ørkenen"
+  },
+  {
+   "key": "es.span[1]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "Two guests at sunset",
+   "t": "To gjester ved solnedgang"
+  },
+  {
+   "key": "es.span[2]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The Black Desert",
+   "t": "Den svarte ørkenen"
+  },
+  {
+   "key": "es.span[3]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The black volcano",
+   "t": "Den svarte vulkanen"
+  },
+  {
+   "key": "es.span[4]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The White Desert",
+   "t": "Den hvite ørkenen"
+  },
+  {
+   "key": "es.span[5]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The dune and the feather cloud",
+   "t": "Dynen og fjærskyen"
+  },
+  {
+   "key": "es.span[6]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "Crystal Mountain",
+   "t": "Krystallfjellet"
+  },
+  {
+   "key": "es.span[7]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The dripped stone",
+   "t": "Den dryppende steinen"
+  },
+  {
+   "key": "es.span[8]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The White Desert",
+   "t": "Den hvite ørkenen"
+  },
+  {
+   "key": "es.span[9]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The spire and the storm",
+   "t": "Spiren og stormen"
+  },
+  {
+   "key": "es.span[10]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The Moon Cave",
+   "t": "Månehulen"
+  },
+  {
+   "key": "es.span[11]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The arch from inside",
+   "t": "Buen innenfra"
+  },
+  {
+   "key": "es.span[12]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The White Desert",
+   "t": "Den hvite ørkenen"
+  },
+  {
+   "key": "es.span[13]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The mushroom at sunset",
+   "t": "Soppen ved solnedgang"
+  },
+  {
+   "key": "es.span[14]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The camp",
+   "t": "Leiren"
+  },
+  {
+   "key": "es.span[15]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The tent at sunset",
+   "t": "Teltet ved solnedgang"
+  },
+  {
+   "key": "es.span[16]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The camp",
+   "t": "Leiren"
+  },
+  {
+   "key": "es.span[17]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "Under the Milky Way",
+   "t": "Under Melkeveien"
+  },
+  {
+   "key": "es.span[18]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The camp",
+   "t": "Leiren"
+  },
+  {
+   "key": "es.span[19]",
+   "tag": "span",
+   "section": "es",
+   "kind": "text",
+   "en": "The lit tent",
+   "t": "Det opplyste teltet"
+  },
+  {
+   "key": "wrap.h1[0]",
+   "tag": "h1",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The White Desert tour from Cairo: two days, one night under the stars",
+   "t": "Turen til Den hvite ørkenen fra Kairo: to dager, én natt under stjernene"
+  },
+  {
+   "key": "wrap.p[0]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Itinerary",
+   "t": "Reiserute"
+  },
+  {
+   "key": "wrap.p[1]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Starting and ending in Cairo",
+   "t": "Start og slutt i Kairo"
+  },
+  {
+   "key": "daynum.h3[0]",
+   "tag": "h3",
+   "section": "daynum",
+   "kind": "text",
+   "en": "Day 1: Cairo - Bahariya Oasis - Black Desert - White Desert",
+   "t": "Dag 1: Kairo – Bahariya-oasen – Den svarte ørkenen – Den hvite ørkenen"
+  },
+  {
+   "key": "tl-stop.div[0]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Early morning · Departure from Cairo",
+   "t": "Tidlig morgen · Avreise fra Kairo"
+  },
+  {
+   "key": "when.li[0]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Pick-up from your hotel in Cairo by private air-conditioned vehicle.",
+   "t": "Henting på hotellet ditt i Kairo med privat bil med aircondition."
+  },
+  {
+   "key": "when.li[1]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Drive towards Bahariya Oasis through the Western Desert.",
+   "t": "Turen går mot Bahariya-oasen gjennom Den vestlige ørkenen."
+  },
+  {
+   "key": "when.li[2]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Enjoy the scenic desert landscapes along the way.",
+   "t": "Nyt ørkenlandskapet underveis."
+  },
+  {
+   "key": "when.li[3]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Arrival in Bahariya Oasis after approximately 4-5 hours.",
+   "t": "Ankomst Bahariya-oasen."
+  },
+  {
+   "key": "tl-stop.div[1]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Arrival in Bahariya Oasis",
+   "t": "Ankomst Bahariya-oasen"
+  },
+  {
+   "key": "when.li[4]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Welcome at our local guesthouse.",
+   "t": "Velkommen til vårt lokale gjestehus."
+  },
+  {
+   "key": "when.li[5]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Enjoy a freshly prepared Egyptian lunch.",
+   "t": "Nyt en nylaget egyptisk lunsj."
+  },
+  {
+   "key": "when.li[6]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Short break before starting the desert adventure.",
+   "t": "Kort pause før ørken-eventyret begynner."
+  },
+  {
+   "key": "when.li[7]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Meet your professional local Bedouin safari guide and transfer to a 4x4 Jeep.",
+   "t": "Møt din lokale beduinske safariguide og bytt til en 4x4."
+  },
+  {
+   "key": "tl-stop.div[2]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Start the 4x4 desert safari",
+   "t": "Vi starter 4x4-safarien i ørkenen"
+  },
+  {
+   "key": "when.strong[0]",
+   "tag": "strong",
+   "section": "when",
+   "kind": "text",
+   "en": "1. Black Desert",
+   "t": "1. Den svarte ørkenen"
+  },
+  {
+   "key": "when.li[8]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Explore the spectacular volcanic mountains covered with black volcanic rocks.",
+   "t": "Utforsk de spektakulære vulkanske fjellene dekket av svart vulkansk stein."
+  },
+  {
+   "key": "when.li[9]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Stop at panoramic viewpoints for photos.",
+   "t": "Stopp ved panoramautsikt for bilder."
+  },
+  {
+   "key": "when.li[10]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Discover the unique geological landscape of the Black Desert.",
+   "t": "Oppdag det særegne geologiske landskapet i Den svarte ørkenen."
+  },
+  {
+   "key": "when.strong[1]",
+   "tag": "strong",
+   "section": "when",
+   "kind": "text",
+   "en": "2. El Heiz Village",
+   "t": "2. Landsbyen El Heiz"
+  },
+  {
+   "key": "when.li[11]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Visit the beautiful desert village of El Heiz.",
+   "t": "Besøk den vakre ørkenlandsbyen El Heiz."
+  },
+  {
+   "key": "when.li[12]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Enjoy a relaxing stop at a natural cold spring.",
+   "t": "Ta en avslappende pause ved en naturlig kald kilde."
+  },
+  {
+   "key": "when.li[13]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Experience the peaceful atmosphere of the oasis.",
+   "t": "Kjenn den fredelige stemningen i oasen."
+  },
+  {
+   "key": "when.strong[2]",
+   "tag": "strong",
+   "section": "when",
+   "kind": "text",
+   "en": "3. Crystal Mountain",
+   "t": "3. Krystallfjellet"
+  },
+  {
+   "key": "when.li[14]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Visit the famous Crystal Mountain.",
+   "t": "Besøk det berømte Krystallfjellet."
+  },
+  {
+   "key": "when.li[15]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Discover the natural quartz crystal formations.",
+   "t": "Se de naturlige kvartskrystallene."
+  },
+  {
+   "key": "when.li[16]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Enjoy time for photography and exploration.",
+   "t": "Ta deg tid til bilder og utforsking."
+  },
+  {
+   "key": "when.strong[3]",
+   "tag": "strong",
+   "section": "when",
+   "kind": "text",
+   "en": "4. Agabat Valley",
+   "t": "4. Agabat-dalen"
+  },
+  {
+   "key": "when.li[17]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Explore the breathtaking Agabat Valley.",
+   "t": "Utforsk den imponerende Agabat-dalen."
+  },
+  {
+   "key": "when.li[18]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Admire its impressive white limestone formations and golden sand dunes.",
+   "t": "Beundre de hvite kalksteinsformasjonene og de gylne sanddynene."
+  },
+  {
+   "key": "when.li[19]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Enjoy one of the most beautiful landscapes in the Western Desert.",
+   "t": "Opplev et av de vakreste landskapene i Den vestlige ørkenen."
+  },
+  {
+   "key": "when.strong[4]",
+   "tag": "strong",
+   "section": "when",
+   "kind": "text",
+   "en": "5. Old White Desert",
+   "t": "5. Den gamle hvite ørkenen"
+  },
+  {
+   "key": "when.li[20]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Discover the unusual chalk formations shaped by wind and erosion.",
+   "t": "Se de uvanlige krittformasjonene formet av vind og erosjon."
+  },
+  {
+   "key": "when.li[21]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Explore the famous mushroom-shaped and other naturally sculpted rocks.",
+   "t": "Utforsk de berømte soppformede og andre naturlig formede steinene."
+  },
+  {
+   "key": "when.li[22]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Stop at the best photography locations.",
+   "t": "Stopp på de beste fotostedene."
+  },
+  {
+   "key": "when.strong[5]",
+   "tag": "strong",
+   "section": "when",
+   "kind": "text",
+   "en": "6. New White Desert",
+   "t": "6. Den nye hvite ørkenen"
+  },
+  {
+   "key": "when.li[23]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Continue to the heart of the White Desert National Park.",
+   "t": "Vi kjører videre inn i hjertet av det vernede ørkenområdet."
+  },
+  {
+   "key": "when.li[24]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Enjoy the incredible white chalk landscape.",
+   "t": "Nyt det utrolige hvite krittlandskapet."
+  },
+  {
+   "key": "when.li[25]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Watch the sunset over the spectacular desert formations.",
+   "t": "Se solnedgangen over de spektakulære formasjonene."
+  },
+  {
+   "key": "tl-stop.div[3]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Evening · Bedouin camping experience",
+   "t": "Kveld · Overnatting i beduinsk leir"
+  },
+  {
+   "key": "when.li[26]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Arrive at the selected camping location.",
+   "t": "Vi kommer fram til teltplassen."
+  },
+  {
+   "key": "when.li[27]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Set up your Bedouin-style campsite.",
+   "t": "Leiren settes opp i beduinsk stil."
+  },
+  {
+   "key": "when.li[28]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Enjoy a freshly prepared traditional Bedouin dinner.",
+   "t": "Nyt en nylaget, tradisjonell beduinsk middag."
+  },
+  {
+   "key": "when.li[29]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Relax around the campfire.",
+   "t": "Slapp av rundt bålet."
+  },
+  {
+   "key": "when.li[30]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Enjoy Bedouin tea and the peaceful desert atmosphere.",
+   "t": "Nyt beduinsk te og den fredelige ørkenstemningen."
+  },
+  {
+   "key": "when.li[31]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Stargazing under the clear desert sky.",
+   "t": "Stjernekikking under den klare ørkenhimmelen."
+  },
+  {
+   "key": "when.li[32]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Overnight camping in the White Desert.",
+   "t": "Overnatting i telt i Den hvite ørkenen."
+  },
+  {
+   "key": "daynum.h3[1]",
+   "tag": "h3",
+   "section": "daynum",
+   "kind": "text",
+   "en": "Day 2: White Desert - Bahariya Oasis - Cairo",
+   "t": "Dag 2: Den hvite ørkenen – Bahariya-oasen – Kairo"
+  },
+  {
+   "key": "tl-stop.div[4]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Early morning",
+   "t": "Tidlig morgen"
+  },
+  {
+   "key": "when.li[33]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Wake up to the beautiful sunrise over the White Desert.",
+   "t": "Våkn opp til soloppgangen over Den hvite ørkenen."
+  },
+  {
+   "key": "when.li[34]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Enjoy the magical morning views and take unforgettable photos.",
+   "t": "Nyt morgenlyset og ta bilder du ikke glemmer."
+  },
+  {
+   "key": "when.li[35]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Fresh breakfast at the campsite.",
+   "t": "Fersk frokost i leiren."
+  },
+  {
+   "key": "tl-stop.div[5]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Morning desert exploration",
+   "t": "Morgenen i ørkenen"
+  },
+  {
+   "key": "when.li[36]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Enjoy another opportunity to explore the White Desert.",
+   "t": "Få en ny sjanse til å utforske Den hvite ørkenen."
+  },
+  {
+   "key": "when.li[37]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Visit additional chalk formations and unique natural sculptures.",
+   "t": "Se flere krittformasjoner og naturlige skulpturer."
+  },
+  {
+   "key": "when.li[38]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Take photos and enjoy the peaceful atmosphere of the desert.",
+   "t": "Ta bilder og nyt stillheten i ørkenen."
+  },
+  {
+   "key": "tl-stop.div[6]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Return to Bahariya Oasis",
+   "t": "Tilbake til Bahariya-oasen"
+  },
+  {
+   "key": "when.li[39]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Leave the White Desert by 4x4 Jeep.",
+   "t": "Vi forlater Den hvite ørkenen i 4x4."
+  },
+  {
+   "key": "when.li[40]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Enjoy the desert scenery on the way back.",
+   "t": "Nyt ørkenlandskapet på vei tilbake."
+  },
+  {
+   "key": "when.li[41]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Arrive at Bahariya Oasis.",
+   "t": "Vi er framme ved Bahariya-oasen."
+  },
+  {
+   "key": "tl-stop.div[7]",
+   "tag": "div",
+   "section": "tl-stop",
+   "kind": "text",
+   "en": "Return to Cairo",
+   "t": "Tilbake til Kairo"
+  },
+  {
+   "key": "when.li[42]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Transfer to your private air-conditioned vehicle.",
+   "t": "Bytte til privat bil med aircondition."
+  },
+  {
+   "key": "when.li[43]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Drive back to Cairo.",
+   "t": "Turen går tilbake til Kairo."
+  },
+  {
+   "key": "when.li[44]",
+   "tag": "li",
+   "section": "when",
+   "kind": "text",
+   "en": "Drop-off at your hotel or agreed location.",
+   "t": "Avlevering på hotellet ditt eller der vi har avtalt."
+  },
+  {
+   "key": "ewd-top-price.span[0]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "from $135",
+   "t": "fra 135 $"
+  },
+  {
+   "key": "ewd-top-price.span[1]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "per person, and you pay after the trip",
+   "t": "per person, og du betaler etter turen"
+  },
+  {
+   "key": "ewd-top-price.p[0]",
+   "tag": "p",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Or send the form below and we reply within 10 minutes.",
+   "t": "Eller send skjemaet under, så svarer vi innen 10 minutter."
+  },
+  {
+   "key": "ewd-top-price.h2[0]",
+   "tag": "h2",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Tell us your date",
+   "t": "Si oss datoen din"
+  },
+  {
+   "key": "ewd-top-price.span[2]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Your name",
+   "t": "Navnet ditt"
+  },
+  {
+   "key": "ewd-top-price.span[3]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Your date",
+   "t": "Datoen din"
+  },
+  {
+   "key": "ewd-top-price.span[4]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "People",
+   "t": "Personer"
+  },
+  {
+   "key": "ewd-top-price.span[5]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "WhatsApp number",
+   "t": "WhatsApp-nummer"
+  },
+  {
+   "key": "ewd-top-price.span[6]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Email (optional)",
+   "t": "E-post (valgfritt)"
+  },
+  {
+   "key": "ewd-top-price.span[7]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Pickup area in Cairo",
+   "t": "Hentested i Kairo"
+  },
+  {
+   "key": "ewd-top-price.span[8]",
+   "tag": "span",
+   "section": "ewd-top-price",
+   "kind": "text",
+   "en": "Anything we should know (optional)",
+   "t": "Noe vi bør vite (valgfritt)"
+  },
+  {
+   "key": "enq-actions.button[0]",
+   "tag": "button",
+   "section": "enq-actions",
+   "kind": "text",
+   "en": "Send enquiry",
+   "t": "Send forespørsel"
+  },
+  {
+   "key": "enq-actions.a[0]",
+   "tag": "a",
+   "section": "enq-actions",
+   "kind": "text",
+   "en": "Hurghada",
+   "t": "Hurghada"
+  },
+  {
+   "key": "enq-actions.a[1]",
+   "tag": "a",
+   "section": "enq-actions",
+   "kind": "text",
+   "en": "Sharm el-Sheikh",
+   "t": "Sharm el-Sheikh"
+  },
+  {
+   "key": "enq-actions.a[2]",
+   "tag": "a",
+   "section": "enq-actions",
+   "kind": "text",
+   "en": "Luxor",
+   "t": "Luxor"
+  },
+  {
+   "key": "enq-actions.a[3]",
+   "tag": "a",
+   "section": "enq-actions",
+   "kind": "text",
+   "en": "Alexandria",
+   "t": "Alexandria"
+  },
+  {
+   "key": "enq-actions.a[4]",
+   "tag": "a",
+   "section": "enq-actions",
+   "kind": "text",
+   "en": "Cairo",
+   "t": "Kairo"
+  },
+  {
+   "key": "wrap.p[2]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The white marker is the White Desert, about 500 km southwest of Cairo - we drive you there and back.",
+   "t": "Den hvite markøren er Den hvite ørkenen sørvest for Kairo. Vi kjører deg dit og tilbake."
+  },
+  {
+   "key": "bookcard.h3[0]",
+   "tag": "h3",
+   "section": "bookcard",
+   "kind": "text",
+   "en": "2-Day / 1-Night White Desert Safari",
+   "t": "Safari i Den hvite ørkenen: 2 dager, 1 natt"
+  },
+  {
+   "key": "bookcard.div[0]",
+   "tag": "div",
+   "section": "bookcard",
+   "kind": "text",
+   "en": "from anywhere in Cairo - your hotel, the airport, or any address you choose and back",
+   "t": "fra hvor som helst i Kairo – hotellet ditt, flyplassen eller en adresse du velger, og tilbake"
+  },
+  {
+   "key": "sub.li[0]",
+   "tag": "li",
+   "section": "sub",
+   "kind": "text",
+   "en": "Private trip or shared departure, 1 to 10 people",
+   "t": "Privat tur eller fellesavgang, 1 til 10 personer"
+  },
+  {
+   "key": "sub.p[0]",
+   "tag": "p",
+   "section": "sub",
+   "kind": "text",
+   "en": "Write to us and we reply with the price and the open dates; you choose the date, and you pay after the trip.",
+   "t": "Skriv til oss, så svarer vi med prisen og de ledige datoene. Du velger datoen, og du betaler etter turen."
+  },
+  {
+   "key": "sub.a[0]",
+   "tag": "a",
+   "section": "sub",
+   "kind": "text",
+   "en": "whitedesert813@gmail.com",
+   "t": "whitedesert813@gmail.com"
+  },
+  {
+   "key": "wrap.h2[0]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Choose your date",
+   "t": "Se turen før du bestiller."
+  },
+  {
+   "key": "wrap.div[0]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "What’s included",
+   "t": "Dette er inkludert"
+  },
+  {
+   "key": "eyebrow.a[6]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "What is included, and what is not, in full detail →",
+   "t": "Alt som er inkludert, og alt som ikke er det"
+  },
+  {
+   "key": "eyebrow.a[7]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "What the two days actually look like, hour by hour →",
+   "t": "Hvordan de to dagene faktisk ser ut, time for time"
+  },
+  {
+   "key": "eyebrow.h2[0]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Everything on this trip, in the price.",
+   "t": "Alt på denne turen, i prisen."
+  },
+  {
+   "key": "eyebrow.li[0]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Private air-conditioned transportation from Cairo and back.",
+   "t": "Privat transport med aircondition fra Kairo og tilbake."
+  },
+  {
+   "key": "eyebrow.li[1]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Professional local English-speaking safari guide.",
+   "t": "Profesjonell, lokal safariguide som snakker engelsk."
+  },
+  {
+   "key": "eyebrow.li[2]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "4x4 Jeep safari throughout the desert.",
+   "t": "Safari med 4x4 gjennom hele ørkenen."
+  },
+  {
+   "key": "eyebrow.li[3]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "One night camping in the White Desert.",
+   "t": "Én natt i telt i Den hvite ørkenen."
+  },
+  {
+   "key": "eyebrow.li[4]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Camping equipment, including tents and sleeping arrangements.",
+   "t": "Campingutstyr, inkludert telt, madrasser, soveposer og tepper."
+  },
+  {
+   "key": "eyebrow.li[5]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "All meals during the trip: Day 1 lunch, Day 1 dinner, Day 2 breakfast.",
+   "t": "Alle måltider på turen: lunsj og middag dag 1, frokost dag 2."
+  },
+  {
+   "key": "eyebrow.li[6]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Bottled water and soft drinks.",
+   "t": "Vann på flaske og brus."
+  },
+  {
+   "key": "eyebrow.li[7]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Bedouin tea and campfire experience.",
+   "t": "Beduinsk te og kveld ved bålet."
+  },
+  {
+   "key": "eyebrow.li[8]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "National Park entrance fees.",
+   "t": "Avgift til det vernede ørkenområdet."
+  },
+  {
+   "key": "eyebrow.li[9]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "All transfers mentioned in the itinerary.",
+   "t": "Alle transporter som er nevnt i reiseruten."
+  },
+  {
+   "key": "eyebrow.h3[0]",
+   "tag": "h3",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Not in the price",
+   "t": "Ikke inkludert"
+  },
+  {
+   "key": "eyebrow.li[10]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Your hotel in Cairo before or after the trip",
+   "t": "Hotellet ditt i Kairo før eller etter turen"
+  },
+  {
+   "key": "eyebrow.li[11]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Personal extras and souvenirs",
+   "t": "Personlige utgifter og suvenirer"
+  },
+  {
+   "key": "eyebrow.li[12]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Tips for the team",
+   "t": "Tips til teamet"
+  },
+  {
+   "key": "eyebrow.li[13]",
+   "tag": "li",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Travel insurance",
+   "t": "Reiseforsikring"
+  },
+  {
+   "key": "note-price.a[0]",
+   "tag": "a",
+   "section": "note-price",
+   "kind": "text",
+   "en": "booking and cancellation policy",
+   "t": "bestillings- og avbestillingsvilkår"
+  },
+  {
+   "key": "note-price.a[1]",
+   "tag": "a",
+   "section": "note-price",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "Spør oss på WhatsApp"
+  },
+  {
+   "key": "wrap.div[1]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Before you book",
+   "t": "Før du bestiller"
+  },
+  {
+   "key": "eyebrow.h2[1]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Who this trip suits, and who it does not",
+   "t": "Hvem turen passer for, og hvem den ikke passer for"
+  },
+  {
+   "key": "eyebrow.a[8]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "who the White Desert suits and who it does not",
+   "t": "hvem Den hvite ørkenen passer for"
+  },
+  {
+   "key": "eyebrow.p[0]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "A couple who wants privacy should take the private trip rather than a shared departure, because the camp and the evening are shared. If you are bringing children, tell us their ages when you book and the stops get planned around them.",
+   "t": "Et par som vil være for seg selv, bør velge privat tur og ikke fellesavgang, fordi leiren og kvelden deles med andre. Har du med barn, si alderen deres når du bestiller, så planlegger vi stoppene etter det."
+  },
+  {
+   "key": "eyebrow.b[0]",
+   "tag": "b",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "It suits you",
+   "t": "Den passer for deg"
+  },
+  {
+   "key": "eyebrow.b[1]",
+   "tag": "b",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "It does not suit you",
+   "t": "Den passer ikke for deg"
+  },
+  {
+   "key": "eyebrow.p[1]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "It also does not suit a tight itinerary. The trip takes two full days: pickup is around 07:00 on day 1 and drop-off around 17:00-18:00 on day 2, so the day you come back is not a day for a museum. And in the middle of summer the heat changes the trip; October to May is the season, and summer dates are on request.",
+   "t": "Den passer heller ikke inn i et tettpakket program. Turen tar to hele dager: henting rundt 07:00 dag 1 og avlevering rundt 17:00–18:00 dag 2, så dagen du kommer tilbake er ikke en museumsdag. Midt på sommeren endrer varmen turen; sommerdatoer er etter avtale."
+  },
+  {
+   "key": "eyebrow.a[9]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "day trip or overnight",
+   "t": "dagstur eller overnatting"
+  },
+  {
+   "key": "eyebrow.a[10]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "White Desert or Siwa",
+   "t": "Den hvite ørkenen eller Siwa"
+  },
+  {
+   "key": "eyebrow.a[11]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Fayoum",
+   "t": "Fayoum"
+  },
+  {
+   "key": "eyebrow.a[12]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "one page",
+   "t": "én side"
+  },
+  {
+   "key": "eyebrow.a[13]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "how to choose an operator",
+   "t": "hvordan velge operatør"
+  },
+  {
+   "key": "eyebrow.a[14]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "what the cold does to the trip",
+   "t": "hva kulden gjør med turen"
+  },
+  {
+   "key": "wrap.div[2]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Pickup",
+   "t": "Henting"
+  },
+  {
+   "key": "eyebrow.h2[2]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Where we collect you in Cairo",
+   "t": "Hvor vi henter deg i Kairo"
+  },
+  {
+   "key": "eyebrow.p[2]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Any address in Cairo or Giza you choose, and you do not have to come to a meeting point to find us.",
+   "t": "Enhver adresse i Kairo eller Giza du velger; du trenger ikke komme til et møtested for å finne oss."
+  },
+  {
+   "key": "eyebrow.p[3]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "We collect you at the address you give us: a hotel, an apartment, the airport or any address you send. Downtown, Zamalek, the pyramids area, Maadi, New Cairo and the airport hotels are the ones we are asked for most, and they are all the same arrangement: the car comes to you.",
+   "t": "Vi henter deg på adressen du oppgir: hotell, leilighet, flyplass eller en hvilken som helst adresse. Downtown, Zamalek, pyramideområdet, Maadi, New Cairo og flyplasshotellene er de vi får flest spørsmål om, og ordningen er den samme: bilen kommer til deg."
+  },
+  {
+   "key": "eyebrow.p[4]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Pickup is around 07:00 on day 1. Send us the address on WhatsApp the day before, and we confirm the plan with you then. If you are arriving at the airport, send your arrival time and we will confirm whether the pickup fits the departure.",
+   "t": "Henting er rundt 07:00 dag 1. Send adressen på WhatsApp dagen før, så bekrefter vi planen med deg. Kommer du til flyplassen, send ankomsttiden din, så bekrefter vi om hentingen passer med avgangen."
+  },
+  {
+   "key": "eyebrow.a[15]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Cairo to the White Desert",
+   "t": "Fra Kairo til Den hvite ørkenen"
+  },
+  {
+   "key": "eyebrow.a[16]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "how pickup in Cairo works",
+   "t": "hvordan hentingen i Kairo fungerer"
+  },
+  {
+   "key": "wrap.div[3]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The drive",
+   "t": "Kjøreturen"
+  },
+  {
+   "key": "eyebrow.h2[3]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The road down, stage by stage",
+   "t": "Veien sørover, etappe for etappe"
+  },
+  {
+   "key": "eyebrow.a[17]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Bahariya Oasis",
+   "t": "Bahariya-oasen"
+  },
+  {
+   "key": "eyebrow.a[18]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "how to get to the White Desert",
+   "t": "hvordan komme til Den hvite ørkenen"
+  },
+  {
+   "key": "eyebrow.p[5]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Most drivers leave Cairo through Giza and 6th of October, join the desert road toward Fayoum, and then turn north-west across open desert to the oasis. The other way is the Cairo to Alexandria desert road and the Bahariya turnoff: a little longer, and busier with lorries. Either way it is about 370 km of paved highway, about four hours with one stop, and there is a service area with fuel and bathrooms roughly halfway.",
+   "t": "De fleste kjører ut av Kairo gjennom Giza og 6th of October, tar ørkenveien mot Fayoum og svinger nordvestover over åpen ørken til oasen. Den andre veien er ørkenveien Kairo–Alexandria og avkjøringen mot Bahariya: litt lengre, og mer trafikk med lastebiler. Begge veier er asfaltert hele veien, og omtrent halvveis er det et serviceanlegg med drivstoff og toalett."
+  },
+  {
+   "key": "eyebrow.p[6]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "What you see on the way is the point of the drive rather than a gap between two places. The green of the Nile valley gives way to open desert long before you arrive, and then the palm trees of Bahariya come up out of it: olive and date orchards, small villages, and water standing between the palms.",
+   "t": "Det du ser underveis er selve poenget med kjøreturen, ikke et tomrom mellom to steder. Det grønne i Nildalen viker for åpen ørken lenge før du er framme, og så dukker palmetrærne i Bahariya opp av den: oliven- og daddelplantasjer, små landsbyer og vann mellom palmene."
+  },
+  {
+   "key": "eyebrow.a[19]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Black Desert guide",
+   "t": "Guide til Den svarte ørkenen"
+  },
+  {
+   "key": "wrap.div[4]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Packing",
+   "t": "Pakking"
+  },
+  {
+   "key": "eyebrow.h2[4]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "What to bring, and what to leave at the hotel",
+   "t": "Hva du bør ta med, og hva du kan la ligge på hotellet"
+  },
+  {
+   "key": "eyebrow.p[7]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The camp provides more than most people expect, and the desert asks for less than most people pack.",
+   "t": "Leiren har mer enn folk flest forventer, og ørkenen krever mindre enn folk flest pakker."
+  },
+  {
+   "key": "eyebrow.p[8]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "You do not need your own tent, sleeping bag or cooking gear: it is all there at the camp.",
+   "t": "Du trenger ikke eget telt, egen sovepose eller kokekar: alt står i leiren."
+  },
+  {
+   "key": "eyebrow.p[9]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Bring warm layers for the night, sunscreen, sunglasses and a camera. The afternoon is hot and the night is cold, and winter nights drop to 7°C in December and 5°C in January, colder in a cold snap, which is what the thick blankets on your mattress are for. Bring a small torch and a power bank if you need them: there is no electricity at camp and no light except the fire and the stars.",
+   "t": "Ta med varme klær til natten, solkrem, solbriller og kamera. Ettermiddagen er varm og natten kald; vinternettene går ned mot 7 °C i desember og 5 °C i januar, kaldere i kuldeperioder, og det er derfor det ligger tykke tepper på madrassen. Ta med en liten lommelykt og en powerbank hvis du trenger det: det er ingen strøm i leiren og ikke annet lys enn bålet og stjernene."
+  },
+  {
+   "key": "eyebrow.a[20]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "what to pack for White Desert camping",
+   "t": "hva du bør pakke for teltovernatting i Den hvite ørkenen"
+  },
+  {
+   "key": "eyebrow.a[21]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "White Desert tour price",
+   "t": "Prisen for turen til Den hvite ørkenen"
+  },
+  {
+   "key": "wrap.div[5]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Inside the park",
+   "t": "Innenfor det vernede området"
+  },
+  {
+   "key": "eyebrow.a[22]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "the checkpoint",
+   "t": "kontrollposten"
+  },
+  {
+   "key": "eyebrow.p[10]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The White Desert is a protected area, and the paperwork is part of what you booked.",
+   "t": "Den hvite ørkenen er et vernet område, og papirene er en del av det du har bestilt."
+  },
+  {
+   "key": "eyebrow.p[11]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Egypt declared the White Desert a protected area in January 2002, and it is managed as a national park: about 3,010 square kilometres at the northern end of the Farafra depression, with rangers, permits and rules. From the Agabat valley onward on day 1 you are inside it.",
+   "t": "Egypt erklærte Den hvite ørkenen som vernet område i januar 2002, og det forvaltes som et vernet område: omtrent 3 010 kvadratkilometer nord i Farafra-senkningen, med oppsyn, tillatelser og regler. Fra Agabat-dalen og videre på dag 1 er du inne i det."
+  },
+  {
+   "key": "eyebrow.p[12]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "There is a ranger checkpoint on the way in. The national park and camping permits are part of the trip, and you do not apply for anything yourself: nothing is paid at a gate, and you are not asked to produce a permit. The guide who knows the tracks, the permitted camping places and the rangers' instructions is the same guide you spend the two days with.",
+   "t": "Det er en kontrollpost på vei inn. Tillatelsene for området og for telting er en del av turen, og du søker ikke om noe selv: ingenting betales ved en port, og du blir ikke bedt om å vise fram en tillatelse. Guiden som kjenner traseene, de tillatte teltplassene og instruksene fra oppsynet, er den samme guiden du er sammen med i to dager."
+  },
+  {
+   "key": "eyebrow.p[13]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "One rule is worth knowing before you arrive, because it is the one visitors break without realising it exists: nothing leaves the park. No chalk, no crystal, no fossils, no plants. What you take out is a photograph.",
+   "t": "Én regel er verdt å kjenne før du kommer, fordi det er den gjestene bryter uten å vite at den finnes: ingenting skal ut av området. Ikke kritt, ikke krystaller, ikke fossiler, ikke planter. Det du tar med deg ut, er et fotografi."
+  },
+  {
+   "key": "eyebrow.a[23]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "White Desert National Park guide",
+   "t": "Guide til det vernede ørkenområdet"
+  },
+  {
+   "key": "wrap.div[6]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Reading the trip",
+   "t": "Å lese turen"
+  },
+  {
+   "key": "eyebrow.h2[5]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "What the two days feel like",
+   "t": "Hvordan de to dagene føles"
+  },
+  {
+   "key": "eyebrow.p[14]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The itinerary tells you where you are. This is about what it is like to be there.",
+   "t": "Reiseruten forteller hvor du er. Dette handler om hvordan det er å være der."
+  },
+  {
+   "key": "eyebrow.b[2]",
+   "tag": "b",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The first day is movement.",
+   "t": "Den første dagen er bevegelse."
+  },
+  {
+   "key": "eyebrow.b[3]",
+   "tag": "b",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The evening is the point.",
+   "t": "Kvelden er poenget."
+  },
+  {
+   "key": "eyebrow.a[24]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "an evening in the desert",
+   "t": "en kveld i ørkenen"
+  },
+  {
+   "key": "eyebrow.b[4]",
+   "tag": "b",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The second day is short and bright.",
+   "t": "Den andre dagen er kort og lys."
+  },
+  {
+   "key": "eyebrow.h2[6]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "How to make the most of it",
+   "t": "Slik får du mest ut av den"
+  },
+  {
+   "key": "eyebrow.p[15]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Get up for the sunrise even if the night was cold; it is the best forty minutes of the trip and it does not repeat. Bring a warm layer, shoes that cope with sand, a torch and a power bank. Keep the second day free: you are back in the evening, but not at a time that suits a dinner booking you have to hurry for.",
+   "t": "Stå opp til soloppgangen selv om natten var kald; det er de beste førti minuttene på turen, og de kommer ikke igjen. Ta med et varmt plagg, sko som tåler sand, en lommelykt og en powerbank. Hold den andre dagen fri: du er tilbake om kvelden, men ikke på et tidspunkt som passer med en middagsbestilling du må skynde deg til."
+  },
+  {
+   "key": "eyebrow.p[16]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Tell us at the booking stage if anyone in your group has a health need, travels with children, or wants something particular from the trip, such as a night with no other groups or a stop for photographs. We would rather plan it with you than find out at the camp. The price is one number per person, it covers the round trip, the 4x4, the guide, the camp, the meals, water and tea and the park permits, and you pay after the trip.",
+   "t": "Si fra allerede ved bestillingen hvis noen i gruppen har et helsebehov, reiser med barn, eller ønsker noe spesielt på turen, for eksempel en natt uten andre grupper eller et stopp for bilder. Vi planlegger det heller med deg enn å oppdage det i leiren. Prisen er ett tall per person, den dekker tur-retur, 4x4, guide, leir, måltider, vann og te og tillatelsene, og du betaler etter turen."
+  },
+  {
+   "key": "eyebrow.p[17]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "If you are comparing this with other operators, put the same questions to each: where do you sleep, who drives, who guides, what is in the price, and when do I pay. Those five answers tell you more than any photograph.",
+   "t": "Hvis du sammenligner oss med andre operatører, still de samme spørsmålene til alle: hvor sover vi, hvem kjører, hvem guider, hva er inkludert i prisen, og når betaler jeg. De fem svarene sier mer enn noe fotografi."
+  },
+  {
+   "key": "eyebrow.p[18]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "A last practical point: the trip runs from October to May, so if your dates fall in that window, message us on WhatsApp with the day you have in mind and we will tell you whether it is free. There is no deposit, and you pay after the trip, so asking about a date commits you to nothing.",
+   "t": "Et siste praktisk poeng: vi kjører i de kjølige månedene, så skriv til oss på WhatsApp med dagen du tenker på, og vi sier om den er ledig. Det er ingen depositum, og du betaler etter turen, så et spørsmål om en dato binder deg ikke til noe."
+  },
+  {
+   "key": "wrap.div[7]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Practical",
+   "t": "Praktisk"
+  },
+  {
+   "key": "eyebrow.h2[7]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "What the White Desert is made of",
+   "t": "Hva Den hvite ørkenen består av"
+  },
+  {
+   "key": "eyebrow.p[19]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The white shapes are chalk, and the chalk is the floor of a sea that is no longer there. Wind and sand have been carving it for around a million years, and the formations stand on a flat limestone platform covered with fine sand: pinnacles, mounds, ridges, and the shapes everybody names, the mushroom, the chicken, the ice-cream cone.",
+   "t": "De hvite formene er kritt, og krittet er bunnen av et hav som ikke finnes lenger. Vind og sand har formet det i rundt en million år, og formasjonene står på en flat kalksteinsplate dekket av fin sand: spir, hauger, rygger og formene alle navngir – soppen, kyllingen, iskremkjeglen."
+  },
+  {
+   "key": "eyebrow.p[20]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Egypt declared the area a protected area in January 2002, and it is managed as a national park. It covers about 3,010 square kilometres in the Western Desert, at the northern end of the Farafra depression, and it holds more than the white chalk: the cliffs along the northern edge of the depression, dunes reaching in from the Great Sand Sea, the vegetated Wadi Hennis, and two small uninhabited oases.",
+   "t": "Egypt erklærte området som vernet område i januar 2002, og det forvaltes som et vernet område. Det dekker omtrent 3 010 kvadratkilometer i Den vestlige ørkenen, nord i Farafra-senkningen, og det rommer mer enn det hvite krittet: klippene langs nordsiden av senkningen, dyner som kommer inn fra Great Sand Sea, den grønne Wadi Hennis og to små ubebodde oaser."
+  },
+  {
+   "key": "eyebrow.p[21]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "In the southern part of the park the limestone layers carry fossils of invertebrates and prehistoric shark teeth. Chalk is soft. It looks permanent in a photograph and it is not, which is why we ask you not to climb the formations and not to carve anything into them.",
+   "t": "I den sørlige delen av området ligger det fossiler av virvelløse dyr og forhistoriske haitenner i kalksteinslagene. Kritt er mykt. Det ser permanent ut på et bilde, og det er det ikke, og derfor ber vi deg om ikke å klatre på formasjonene og ikke å ripe noe inn i dem."
+  },
+  {
+   "key": "wmo-groups.span[0]",
+   "tag": "span",
+   "section": "wmo-groups",
+   "kind": "text",
+   "en": "The rock, and why it looks like this",
+   "t": "Steinen, og hvorfor den ser slik ut"
+  },
+  {
+   "key": "wmo-groups.span[1]",
+   "tag": "span",
+   "section": "wmo-groups",
+   "kind": "text",
+   "en": "4 sections",
+   "t": "4 avsnitt"
+  },
+  {
+   "key": "wmo-body.h2[0]",
+   "tag": "h2",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Why the desert looks like this",
+   "t": "Hvorfor ørkenen ser slik ut"
+  },
+  {
+   "key": "wmo-body.p[0]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Most people arrive expecting sand and find something closer to a sculpture park, and the reason is geology rather than decoration.",
+   "t": "De fleste kommer hit og venter sand, og finner noe som ligner en skulpturpark. Årsaken er geologi, ikke dekorasjon."
+  },
+  {
+   "key": "wmo-body.p[1]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "The white rock is chalk, laid down as the floor of a shallow sea. When the sea went, the chalk stayed, in layers, some harder than others. Wind carries sand at ankle height, and sand grinds. It eats the soft layers faster than the hard ones, so what is left standing is what happened to be tougher: caps of harder rock on stalks of softer chalk. That is why the shapes read as mushrooms and chickens rather than as random stones. It is the same process that makes a hoodoo anywhere in the world, running on a different rock.",
+   "t": "Den hvite steinen er kritt, avsatt som bunnen av et grunt hav. Da havet forsvant, ble krittet liggende i lag, noen hardere enn andre. Vinden bærer sand i anklehøyde, og sand sliper. Den spiser de myke lagene raskere enn de harde, så det som står igjen, er det som tilfeldigvis var seigere: hetter av hard stein på stengler av mykere kritt. Derfor leses formene som sopper og kyllinger og ikke som tilfeldige steiner. Det er samme prosess som lager hoodoos over hele verden, bare på en annen stein."
+  },
+  {
+   "key": "wmo-body.p[2]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "The black hills north of the reserve are the opposite story. They are volcanic, capped with dark rock and iron-rich stone over orange sand. Between the two, in one afternoon, you drive through two different geological arguments.",
+   "t": "De svarte åsene nord for området er den motsatte historien. De er vulkanske, med mørk stein og jernrik stein over oransje sand. Mellom de to kjører du gjennom to ulike geologiske resonnementer på én ettermiddag."
+  },
+  {
+   "key": "wmo-body.p[3]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Crystal Mountain is quartz, a ridge of it standing out of the sand. Agabat is limestone, golden rather than white. The whole route is a sequence of different rocks in a few hours, which is why people who do not care about geology still notice it.",
+   "t": "Krystallfjellet er kvarts, en rygg av det som stikker opp av sanden. Agabat er kalkstein, gyllen snarere enn hvit. Hele ruten er en sekvens av ulike bergarter på noen få timer, og derfor legger også folk som ikke bryr seg om geologi merke til det."
+  },
+  {
+   "key": "wmo-body.p[4]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "And the chalk is soft. A footprint in it lasts. That is the reason for the rule about not climbing: you are not walking on stone, you are walking on something closer to hardened clay.",
+   "t": "Og krittet er mykt. Et fotavtrykk blir liggende. Det er grunnen til regelen om ikke å klatre: du går ikke på stein, du går på noe som ligner hardnet leire."
+  },
+  {
+   "key": "wmo-body.h2[1]",
+   "tag": "h2",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "The four stops before the white",
+   "t": "De fire stoppene før det hvite"
+  },
+  {
+   "key": "wmo-body.p[5]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "The White Desert is the end of an afternoon, not the whole of it. Between Bahariya and the camp the same route passes four places, in this order.",
+   "t": "Den hvite ørkenen er slutten på en ettermiddag, ikke hele ettermiddagen. Mellom Bahariya og leiren passerer samme rute fire steder, i denne rekkefølgen."
+  },
+  {
+   "key": "wmo-body.b[0]",
+   "tag": "b",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "The Black Desert.",
+   "t": "Den svarte ørkenen."
+  },
+  {
+   "key": "wmo-body.b[1]",
+   "tag": "b",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "El Heiz cold spring.",
+   "t": "Den kalde kilden i El Heiz."
+  },
+  {
+   "key": "wmo-body.b[2]",
+   "tag": "b",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Crystal Mountain.",
+   "t": "Krystallfjellet."
+  },
+  {
+   "key": "wmo-body.b[3]",
+   "tag": "b",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Agabat Valley.",
+   "t": "Agabat-dalen."
+  },
+  {
+   "key": "wmo-body.p[6]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "What the photographs do not carry is the walking between them. You step off the track onto black gravel that shifts underfoot, what you hear is the wind and your own boots, and the hills are close enough to touch and small enough to climb.",
+   "t": "Det bildene ikke fanger, er gåingen mellom dem. Du går av sporet ut på svart grus som glir under fotsålen, du hører vinden og dine egne støvler, og åsene er nære nok til å ta på og små nok til å klatre på."
+  },
+  {
+   "key": "wmo-body.h2[2]",
+   "tag": "h2",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "The reserve in numbers",
+   "t": "Det vernede området i tall"
+  },
+  {
+   "key": "wmo-body.p[7]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "The protected area was declared in January 2002 and covers about 3,010 square kilometres at the northern end of the Farafra depression. The chalk has been shaped by wind and sand for around a million years. The drive from Cairo is roughly 370 kilometres each way, about four hours with one stop. The camp sits inside the reserve, and the whole trip is about 36 hours door to door, of which eight or nine are on the road.",
+   "t": "Området ble vernet i januar 2002 og dekker omtrent 3 010 kvadratkilometer nord i Farafra-senkningen. Krittet er formet av vind og sand i rundt en million år. Leiren ligger inne i området, og hele turen tar omtrent 36 timer fra dør til dør."
+  },
+  {
+   "key": "wmo-body.h2[3]",
+   "tag": "h2",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "The rules inside the reserve",
+   "t": "Reglene inne i det vernede området"
+  },
+  {
+   "key": "wmo-body.p[8]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "The White Desert is a protected area, not open desert. The rules are few and they are not optional.",
+   "t": "Den hvite ørkenen er et vernet område, ikke åpen ørken. Reglene er få, og de er ikke valgfrie."
+  },
+  {
+   "key": "wmo-body.p[9]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Do not climb the formations. Chalk is soft, it looks permanent and it is not, and a foot does damage that will still be there in twenty years. Do not carve or write anything into the rock. Do not take pieces of chalk or fossils home. Take your rubbish back out with you; the camp is packed out the same way it is packed in.",
+   "t": "Ikke klatre på formasjonene. Kritt er mykt, det ser permanent ut og er det ikke, og en fotsåle gjør skade som fortsatt vil være der om tjue år. Ikke riss eller skriv noe i steinen. Ikke ta med krittbiter eller fossiler hjem. Ta søppelet ditt med ut igjen; leiren pakkes ut på samme måte som den pakkes inn."
+  },
+  {
+   "key": "wmo-body.p[10]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "The permits for the park and for camping are arranged for you as part of the trip, and there is a checkpoint on the way in. That is what the paperwork in the car is.",
+   "t": "Tillatelsene for området og for telting ordnes for deg som en del av turen, og det er en kontrollpost på vei inn. Det er det papirene i bilen er."
+  },
+  {
+   "key": "wmo-body.span[0]",
+   "tag": "span",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "The two days, hour by hour",
+   "t": "De to dagene, time for time"
+  },
+  {
+   "key": "wmo-body.span[1]",
+   "tag": "span",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "1 section",
+   "t": "1 avsnitt"
+  },
+  {
+   "key": "wmo-body.h2[4]",
+   "tag": "h2",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "A night at the camp, hour by hour",
+   "t": "En natt i leiren, time for time"
+  },
+  {
+   "key": "wmo-body.p[11]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Nobody plans the evening at camp, and that is why it works. This is the shape it usually takes.",
+   "t": "Ingen planlegger kvelden i leiren, og det er derfor den fungerer. Dette er formen den vanligvis tar."
+  },
+  {
+   "key": "wmo-body.p[12]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "You arrive before sunset, while the light is still doing the thing it does on the chalk. The tents are already up and the mattresses are in them. People walk out among the formations with a phone in one hand and then, after ten minutes, put the phone away, because there is nothing to send it to.",
+   "t": "Du kommer fram før solnedgang, mens lyset fortsatt gjør det det gjør med krittet. Teltene står allerede, og madrassene ligger i dem. Folk går ut mellom formasjonene med telefonen i hånden, og legger den bort etter ti minutter, fordi det ikke er noe å sende den til."
+  },
+  {
+   "key": "wmo-body.p[13]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "The sun goes down quickly in the desert, without the long dusk of a city. The fire is lit, dinner is cooked on it, and the group sits around it because that is where the warmth and the tea are. This is the hour when people who arrived as strangers start talking.",
+   "t": "Solen går fort ned i ørkenen, uten byens lange skumring. Bålet tennes, middagen lages på det, og gruppen sitter rundt det, fordi det er der varmen og teen er. Dette er timen da folk som kom som fremmede, begynner å snakke sammen."
+  },
+  {
+   "key": "wmo-body.p[14]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Then the fire dies down and the sky takes over. With no town lights, the Milky Way is not a photograph, it is a band across the sky. Guests who have never seen it usually go quiet for a while.",
+   "t": "Så falmer bålet, og himmelen overtar. Uten bylys er Melkeveien ikke et fotografi, men et belte over himmelen. Gjester som aldri har sett den, blir som regel stille en stund."
+  },
+  {
+   "key": "wmo-body.p[15]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Sleep comes earlier than people expect. The tent is dark, the blankets are thick, and the desert is silent in a way that takes getting used to. The people who sleep in the open instead of the tent usually say it was the best part.",
+   "t": "Søvnen kommer tidligere enn folk tror. Teltet er mørkt, teppene er tykke, og ørkenen er stille på en måte man må venne seg til. De som sover ute i stedet for i telt, sier som regel at det var det beste."
+  },
+  {
+   "key": "wmo-body.span[2]",
+   "tag": "span",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "The night sky, and the photographs",
+   "t": "Nattehimmelen, og bildene"
+  },
+  {
+   "key": "wmo-body.span[3]",
+   "tag": "span",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "3 sections",
+   "t": "3 avsnitt"
+  },
+  {
+   "key": "wmo-body.h2[5]",
+   "tag": "h2",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Photography, and the sky",
+   "t": "Fotografi, og himmelen"
+  },
+  {
+   "key": "wmo-body.p[16]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "The best hour of the whole trip is the last one before sunset, when the chalk goes from white to pink to grey in under an hour and the light does the work for you. The second best is the first hour after sunrise, for the same reason in reverse.",
+   "t": "Den beste timen på hele turen er den siste før solnedgang, når krittet går fra hvitt til rosa til grått på under en time, og lyset gjør jobben for deg. Den nest beste er den første timen etter soloppgang, av samme grunn, bare motsatt."
+  },
+  {
+   "key": "wmo-body.p[17]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "At night there are no town lights over the camp. If you have never seen the Milky Way with your own eyes, this is the place where most guests do, and it costs nothing but being awake.",
+   "t": "Om natten er det ingen bylys over leiren. Har du aldri sett Melkeveien med egne øyne, er dette stedet der de fleste gjestene gjør det, og det koster ingenting annet enn å være våken."
+  },
+  {
+   "key": "wmo-body.h2[6]",
+   "tag": "h2",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Photographing the two days",
+   "t": "Å fotografere de to dagene"
+  },
+  {
+   "key": "wmo-body.p[18]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "The light does most of the work, so the job is being in the right place when it changes.",
+   "t": "Lyset gjør mesteparten av jobben, så oppgaven er å være på rett sted når det skifter."
+  },
+  {
+   "key": "wmo-body.p[19]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "The last hour before sunset is the best of the trip: the chalk goes from white to pink to grey in under an hour, and the formations turn from flat white shapes into things with sides and shadows. The first hour after sunrise does the same thing in reverse, with fewer people awake to see it.",
+   "t": "Den siste timen før solnedgang er den beste på turen: krittet går fra hvitt til rosa til grått på under en time, og formasjonene går fra flate hvite figurer til ting med sider og skygger. Den første timen etter soloppgang gjør det samme, motsatt vei, med færre våkne til å se det."
+  },
+  {
+   "key": "wmo-body.p[20]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Midday is the hard light, and it is also when you are driving between stops, which is convenient. The Black Desert in the early afternoon is contrast rather than subtlety: dark hills on orange sand, which photographs well in almost any light.",
+   "t": "Midt på dagen er lyset hardt, og det er også da du kjører mellom stoppene, som er praktisk. Den svarte ørkenen tidlig på ettermiddagen er kontrast snarere enn subtilitet: mørke åser på oransje sand, som gjør seg på bilder i nesten all slags lys."
+  },
+  {
+   "key": "wmo-body.p[21]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "At night, a phone will not do the sky justice without a tripod and a long exposure, but the memory does not need one. If you carry a camera, a wide lens and something to rest it on is enough.",
+   "t": "Om natten strekker ikke en telefon til for himmelen uten stativ og lang lukkertid, men minnet trenger det ikke. Har du med kamera, holder det med en vidvinkel og noe å hvile det på."
+  },
+  {
+   "key": "gallery.h2[0]",
+   "tag": "h2",
+   "section": "gallery",
+   "kind": "text",
+   "en": "The trip, in forty-nine photographs.",
+   "t": "Turen, i førtini bilder."
+  },
+  {
+   "key": "gallery.p[0]",
+   "tag": "p",
+   "section": "gallery",
+   "kind": "text",
+   "en": "Every picture below is from our own trips: the valleys, the formations, the camp at blue hour, the fire, the food and the stars. No stock, no other operators.",
+   "t": "Hvert bilde under er fra våre egne turer: dalene, formasjonene, leiren i blåtimen, bålet, maten og stjernene. Ingen arkivbilder, ingen andre operatører."
+  },
+  {
+   "key": "gal.figcaption[0]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "Agabat valley seen from the ridge above, chalk formations and sand as far as the eye reaches.",
+   "t": "Agabat-dalen sett fra ryggen over, med krittformasjoner og sand så langt øyet rekker."
+  },
+  {
+   "key": "gal.figcaption[1]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "The wide Agabat valley, with the shapes of the white desert scattered across the sand.",
+   "t": "Den brede Agabat-dalen, med Den hvite ørkenens former strødd utover sanden."
+  },
+  {
+   "key": "gal.figcaption[2]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "Camp set in the black desert, tents and vehicles sheltered in a hollow between dark hills.",
+   "t": "Leir i den svarte ørkenen, med telt og biler i le i en senkning mellom mørke åser."
+  },
+  {
+   "key": "gal.figcaption[3]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "Moonrise over the black volcano, with the desert cooling into evening.",
+   "t": "Månen stiger over den svarte vulkanen, og ørkenen kjølner mot kveld."
+  },
+  {
+   "key": "gal.figcaption[4]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "Dark volcanic slopes running down into open sand and dunes.",
+   "t": "Mørke vulkanske skråninger som heller ned mot åpen sand og dyner."
+  },
+  {
+   "key": "gal.figcaption[5]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "The track running between canyon walls on the way south.",
+   "t": "Traseen mellom canyonvegger på vei sørover."
+  },
+  {
+   "key": "gal.figcaption[6]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "Looking out through the window of a chalk arch at the desert beyond.",
+   "t": "Utsikt gjennom «vinduet» i en krittbue mot ørkenen bak."
+  },
+  {
+   "key": "gal.figcaption[7]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "Close on a chalk cliff, wind-carved and pale against the sky.",
+   "t": "Nærbilde av en krittklippe, vindformet og blek mot himmelen."
+  },
+  {
+   "key": "gal.figcaption[8]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "A chalk spire standing alone as storm clouds build behind it.",
+   "t": "En krittspire som står alene mens stormskyer bygger seg opp bak den."
+  },
+  {
+   "key": "gal.figcaption[9]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "The mushroom rock in daylight, its stem worn thin by wind.",
+   "t": "Soppsteinen i dagslys, med stengelen slitt tynn av vind."
+  },
+  {
+   "key": "gal.figcaption[10]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "Ripples of chalk and sand spreading out across the open field.",
+   "t": "Bølger av kritt og sand som brer seg utover det åpne feltet."
+  },
+  {
+   "key": "gal.figcaption[11]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "A single dune under a thin feather of cloud.",
+   "t": "En enkelt dyne under en tynn fjærsky."
+  },
+  {
+   "key": "gal.figcaption[12]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "The mushroom rock under a busy sky, chalk glowing warm.",
+   "t": "Soppsteinen under en travel himmel, med krittet som gløder varmt."
+  },
+  {
+   "key": "gal.figcaption[13]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "A formation shaped like a head, carved out of the chalk by wind.",
+   "t": "En formasjon formet som et hode, skåret ut av krittet av vinden."
+  },
+  {
+   "key": "gal.figcaption[14]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "Chalk mounds and the tracks our vehicles leave across the field.",
+   "t": "Kritthauger og sporene bilene våre setter i feltet."
+  },
+  {
+   "key": "gal.figcaption[15]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "The mushroom rock against a clean blue sky.",
+   "t": "Soppsteinen mot en klar blå himmel."
+  },
+  {
+   "key": "gal.figcaption[16]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "The mushroom rock and its neighbour in low golden light.",
+   "t": "Soppsteinen og naboen i lavt, gyllent lys."
+  },
+  {
+   "key": "gal.figcaption[17]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "Tyre tracks leading to the mushroom rock at the end of the day.",
+   "t": "Dekkspor som leder mot soppsteinen på slutten av dagen."
+  },
+  {
+   "key": "gal.figcaption[18]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "A rock tower with two of our guests walking beneath it.",
+   "t": "Et steintårn med to av gjestene våre som går under det."
+  },
+  {
+   "key": "gal.figcaption[19]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "Close on the grain and layering of a weathered formation.",
+   "t": "Nærbilde av kornene og lagene i en forvitret formasjon."
+  },
+  {
+   "key": "gal.figcaption[20]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "The stone circle laid out on the volcanic hill.",
+   "t": "Steinsirkelen som er lagt ut på den vulkanske åsen."
+  },
+  {
+   "key": "gal.figcaption[21]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "Chalk mounds scattered across the white field.",
+   "t": "Kritthauger spredt over det hvite feltet."
+  },
+  {
+   "key": "gal.figcaption[22]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "A white dome formation in the morning light.",
+   "t": "En hvit kuppelformasjon i morgenlyset."
+  },
+  {
+   "key": "gal.figcaption[23]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "The white formations field, the heart of the desert.",
+   "t": "Feltet med hvite formasjoner, hjertet av ørkenen."
+  },
+  {
+   "key": "gal.figcaption[24]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "Camp at blue hour, the last light going out of the sky behind the tents.",
+   "t": "Leiren i blåtimen, med det siste lyset som forsvinner bak teltene."
+  },
+  {
+   "key": "gal.figcaption[25]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "Camp at sunrise, tents and tables set out for breakfast.",
+   "t": "Leiren ved soloppgang, med telt og bord satt fram til frokost."
+  },
+  {
+   "key": "gal.figcaption[26]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "A tent under an orange sky, with the fire already lit.",
+   "t": "Et telt under oransje himmel, med bålet allerede tent."
+  },
+  {
+   "key": "gal.figcaption[27]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "The campfire burning in front of the tents.",
+   "t": "Bålet som brenner foran teltene."
+  },
+  {
+   "key": "gal.figcaption[28]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "The kettle on the fire at night, coals glowing in the stone ring.",
+   "t": "Kjelen på bålet om natten, med glør i steinringen."
+  },
+  {
+   "key": "gal.figcaption[29]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "The campfire at full burn, the heart of the evening.",
+   "t": "Bålet i full fyr, kveldens hjerte."
+  },
+  {
+   "key": "gal.figcaption[30]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "The spread at camp, dishes laid out for everyone at the table.",
+   "t": "Bordet i leiren, med fat satt fram til alle."
+  },
+  {
+   "key": "gal.figcaption[31]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "Camp under the stars, tents lit from inside.",
+   "t": "Leiren under stjernene, med telt opplyst innenfra."
+  },
+  {
+   "key": "gal.figcaption[32]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "The Milky Way over the dune line.",
+   "t": "Melkeveien over dynelinjen."
+  },
+  {
+   "key": "gal.figcaption[33]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "The telescope set up under the Milky Way.",
+   "t": "Teleskopet satt opp under Melkeveien."
+  },
+  {
+   "key": "gal.figcaption[34]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "The Land Cruiser parked on the overlook above the valley.",
+   "t": "Land Cruiseren parkert på utsiktspunktet over dalen."
+  },
+  {
+   "key": "gal.figcaption[35]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "A figure walking the dune ridge, small against the sand.",
+   "t": "En skikkelse som går langs dyreryggen, liten mot sanden."
+  },
+  {
+   "key": "gal.figcaption[36]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "Our guide walking out ahead across the dunes.",
+   "t": "Guiden vår som går foran over dynene."
+  },
+  {
+   "key": "gal.figcaption[37]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "Standing on the ridge with the buttes in the distance.",
+   "t": "På ryggen med buttene i det fjerne."
+  },
+  {
+   "key": "gal.figcaption[38]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "The corridor through the rock, with a figure at the far end.",
+   "t": "Korridoren gjennom fjellet, med en skikkelse i den andre enden."
+  },
+  {
+   "key": "gal.figcaption[39]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "The sky going gold over the oasis view.",
+   "t": "Himmelen som blir gyllen over oasen."
+  },
+  {
+   "key": "gal.figcaption[40]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "The mushroom rock turning to silhouette at dusk.",
+   "t": "Soppsteinen som blir en silhuett i skumringen."
+  },
+  {
+   "key": "gal.figcaption[41]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "Sunset behind the mushroom rock.",
+   "t": "Solnedgang bak soppsteinen."
+  },
+  {
+   "key": "gal.figcaption[42]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "The rabbit rock against a fiery sunset.",
+   "t": "Kaninsteinen mot en brennende solnedgang."
+  },
+  {
+   "key": "gal.figcaption[43]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "The sun dropping behind the mushroom rock.",
+   "t": "Solen som synker bak soppsteinen."
+  },
+  {
+   "key": "gal.figcaption[44]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "Sunset across the formations, the whole field going warm.",
+   "t": "Solnedgang over formasjonene, hele feltet blir varmt."
+  },
+  {
+   "key": "gal.figcaption[45]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "Formations in silhouette as the light goes.",
+   "t": "Formasjoner i silhuett mens lyset forsvinner."
+  },
+  {
+   "key": "gal.figcaption[46]",
+   "tag": "figcaption",
+   "section": "gal",
+   "kind": "text",
+   "en": "The last of the sun over the chalk field.",
+   "t": "Det siste av solen over krittfeltet."
+  },
+  {
+   "key": "gal.span[0]",
+   "tag": "span",
+   "section": "gal",
+   "kind": "text",
+   "en": "Cold, wind, and the month you pick",
+   "t": "Kulde, vind og måneden du velger"
+  },
+  {
+   "key": "gal.span[1]",
+   "tag": "span",
+   "section": "gal",
+   "kind": "text",
+   "en": "4 sections",
+   "t": "4 avsnitt"
+  },
+  {
+   "key": "wmo-body.h2[7]",
+   "tag": "h2",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "How cold the night gets, month by month",
+   "t": "Hvor kald natten blir, måned for måned"
+  },
+  {
+   "key": "wmo-body.p[22]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "This is the question that decides whether people enjoy the night, so here is the honest table. Days are the easy part; the night is what you pack for.",
+   "t": "Dette er spørsmålet som avgjør om folk koser seg om natten, så her er den ærlige tabellen. Dagene er den enkle delen; natten er det du pakker for."
+  },
+  {
+   "key": "wmo-body.th[0]",
+   "tag": "th",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Month",
+   "t": "Måned"
+  },
+  {
+   "key": "wmo-body.th[1]",
+   "tag": "th",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Day",
+   "t": "Dag"
+  },
+  {
+   "key": "wmo-body.th[2]",
+   "tag": "th",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Night",
+   "t": "Natt"
+  },
+  {
+   "key": "wmo-body.th[3]",
+   "tag": "th",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "What it means",
+   "t": "Hva det betyr"
+  },
+  {
+   "key": "wmo-body.td[0]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "October",
+   "t": "Oktober"
+  },
+  {
+   "key": "wmo-body.td[1]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "29°C",
+   "t": "29 °C"
+  },
+  {
+   "key": "wmo-body.td[2]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "around 16°C",
+   "t": "rundt 16 °C"
+  },
+  {
+   "key": "wmo-body.td[3]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Warm and easy, one of the most popular months",
+   "t": "Varmt og enkelt, en av de mest populære månedene"
+  },
+  {
+   "key": "wmo-body.td[4]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "November",
+   "t": "November"
+  },
+  {
+   "key": "wmo-body.td[5]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "25°C",
+   "t": "25 °C"
+  },
+  {
+   "key": "wmo-body.td[6]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "11-13°C",
+   "t": "11–13 °C"
+  },
+  {
+   "key": "wmo-body.td[7]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Perfect hiking weather, many people's favourite",
+   "t": "Perfekt turvær, favoritten til mange"
+  },
+  {
+   "key": "wmo-body.td[8]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "December",
+   "t": "Desember"
+  },
+  {
+   "key": "wmo-body.td[9]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "21°C",
+   "t": "21 °C"
+  },
+  {
+   "key": "wmo-body.td[10]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "7°C",
+   "t": "7 °C"
+  },
+  {
+   "key": "wmo-body.td[11]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Bring a warm jacket for the evening",
+   "t": "Ta med en varm jakke til kvelden"
+  },
+  {
+   "key": "wmo-body.td[12]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "January",
+   "t": "Januar"
+  },
+  {
+   "key": "wmo-body.td[13]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "19°C",
+   "t": "19 °C"
+  },
+  {
+   "key": "wmo-body.td[14]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "5-7°C, colder in a cold snap",
+   "t": "5–7 °C, kaldere i kuldeperioder"
+  },
+  {
+   "key": "wmo-body.td[15]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "The coldest month; thick blankets and the fire do the rest",
+   "t": "Den kaldeste måneden; tykke tepper og bålet gjør resten"
+  },
+  {
+   "key": "wmo-body.td[16]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "February",
+   "t": "Februar"
+  },
+  {
+   "key": "wmo-body.td[17]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "20°C",
+   "t": "20 °C"
+  },
+  {
+   "key": "wmo-body.td[18]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "5-7°C",
+   "t": "5–7 °C"
+  },
+  {
+   "key": "wmo-body.td[19]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Still properly cold after dark",
+   "t": "Fortsatt skikkelig kaldt etter mørkets frambrudd"
+  },
+  {
+   "key": "wmo-body.td[20]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "March",
+   "t": "Mars"
+  },
+  {
+   "key": "wmo-body.td[21]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "24°C",
+   "t": "24 °C"
+  },
+  {
+   "key": "wmo-body.td[22]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "10°C",
+   "t": "10 °C"
+  },
+  {
+   "key": "wmo-body.td[23]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Watch for the khamsin, a hot dusty wind in spring",
+   "t": "Vær obs på khamsin, en varm og støvete vind om våren"
+  },
+  {
+   "key": "wmo-body.td[24]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "April",
+   "t": "April"
+  },
+  {
+   "key": "wmo-body.td[25]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "31°C",
+   "t": "31 °C"
+  },
+  {
+   "key": "wmo-body.td[26]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "14°C",
+   "t": "14 °C"
+  },
+  {
+   "key": "wmo-body.td[27]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "The last easy month before summer",
+   "t": "Den siste enkle måneden før sommeren"
+  },
+  {
+   "key": "wmo-body.td[28]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "May to September",
+   "t": "Mai til september"
+  },
+  {
+   "key": "wmo-body.td[29]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "35-38°C",
+   "t": "35–38 °C"
+  },
+  {
+   "key": "wmo-body.td[30]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "warm",
+   "t": "varmt"
+  },
+  {
+   "key": "wmo-body.td[31]",
+   "tag": "td",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Trips are possible on request, but the heat makes camping hard work",
+   "t": "Turer er mulige etter avtale, men varmen gjør telting til hardt arbeid"
+  },
+  {
+   "key": "wmo-body.p[23]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "A January night around 5°C in a sleeping bag feels very different from a European 5°C in a house, because the desert loses its heat fast after sunset. It is not dangerous, it is simply cold, and the warm layer you bring is the difference between a good night and a long one.",
+   "t": "En januarnatt på rundt 5 °C i sovepose føles helt annerledes enn 5 °C hjemme innendørs, fordi ørkenen mister varmen fort etter solnedgang. Det er ikke farlig, det er bare kaldt, og det varme plagget du tar med, er forskjellen på en god natt og en lang natt."
+  },
+  {
+   "key": "wmo-body.p[24]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "These are the WMO normals for Bahariya station 62420. The camp sits in the open desert, a degree or two below the oasis station, so plan for the lower end.",
+   "t": "Dette er WMO-normalene for Bahariya stasjon 62420. Leiren ligger i åpen ørken, en grad eller to under stasjonen ved oasen, så planlegg for den laveste enden."
+  },
+  {
+   "key": "wmo-body.h2[8]",
+   "tag": "h2",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Weather, wind and the khamsin",
+   "t": "Vær, vind og khamsin"
+  },
+  {
+   "key": "wmo-body.p[25]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Rain in this part of the Western Desert is rare, a few days a year at most. Wind matters more than rain. A breezy evening can make a mild night feel much colder, which is why camps are pitched in sheltered spots among the formations rather than in the open.",
+   "t": "Regn i denne delen av Den vestlige ørkenen er sjelden, noen få dager i året på det meste. Vind betyr mer enn regn. En kveld med bris kan få en mild natt til å føles mye kaldere, og derfor settes leirene i le mellom formasjonene og ikke i det åpne."
+  },
+  {
+   "key": "wmo-body.p[26]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "In spring the khamsin can bring a day or two of hot, dusty wind. If the forecast looks bad for your date we tell you honestly and suggest moving it. That is the whole policy: no trip is worth a night of sand in your eyes.",
+   "t": "Om våren kan khamsin gi en dag eller to med varm, støvete vind. Ser varselet dårlig ut for datoen din, sier vi det ærlig og foreslår å flytte den. Det er hele policyen: ingen tur er verdt en natt med sand i øynene."
+  },
+  {
+   "key": "wmo-body.p[27]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "If you can choose freely, come between October and May. If you want the desert nearly to yourself and do not mind cold nights, come in December or January.",
+   "t": "Kan du velge fritt, kom i de kjølige månedene. Vil du ha ørkenen nesten for deg selv og tåler kalde netter, kom i desember eller januar."
+  },
+  {
+   "key": "wmo-body.h2[9]",
+   "tag": "h2",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "What each month is really like",
+   "t": "Hvordan hver måned egentlig er"
+  },
+  {
+   "key": "wmo-body.p[28]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "October is the month people book first, and for good reason: warm days around 30°C and nights around 16°C, which means one layer at night and no argument about it.",
+   "t": "Oktober er måneden folk bestiller først, og med god grunn: varme dager rundt 30 °C og netter rundt 16 °C, som betyr ett lag om natten og ingen diskusjon om det."
+  },
+  {
+   "key": "wmo-body.p[29]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "November is the one guides pick for themselves. Days around 26°C, nights 11°C, and walking weather that makes the afternoon stops feel longer than they are.",
+   "t": "November er den guidene velger for seg selv. Dager rundt 26 °C, netter 11 °C, og gåvær som får ettermiddagsstoppene til å føles lengre enn de er."
+  },
+  {
+   "key": "wmo-body.p[30]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "December brings days around 21°C and nights around 7°C, and the clearest skies of the year. This is the month for the stars and for a proper jacket.",
+   "t": "Desember gir dager rundt 21 °C og netter rundt 7 °C, og årets klareste himmel. Dette er måneden for stjernene og for en skikkelig jakke."
+  },
+  {
+   "key": "wmo-body.p[31]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "January is the coldest: days 20°C, nights around 5°C and occasionally colder in a cold snap. The blankets are thick and the fire does the rest, but this is not the month to leave the warm layer at the hotel.",
+   "t": "Januar er den kaldeste: dager 20 °C, netter rundt 5 °C og av og til kaldere i kuldeperioder. Teppene er tykke og bålet gjør resten, men dette er ikke måneden for å la det varme plagget ligge på hotellet."
+  },
+  {
+   "key": "wmo-body.p[32]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "February is still properly cold after dark, days 22°C, nights around 7°C, and it is quieter than December.",
+   "t": "Februar er fortsatt skikkelig kald etter mørkets frambrudd, dager 22 °C, netter rundt 7 °C, og det er roligere enn desember."
+  },
+  {
+   "key": "wmo-body.p[33]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "March warms up to 25°C by day and around 10°C at night, with the khamsin as the one thing to watch: a hot, dusty wind that can blow for a day or two in spring.",
+   "t": "Mars varmer opp til 25 °C om dagen og rundt 10 °C om natten, med khamsin som det ene å følge med på: en varm, støvete vind som kan blåse en dag eller to om våren."
+  },
+  {
+   "key": "wmo-body.p[34]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "April is the last easy month before summer, 31°C by day and around 14°C at night.",
+   "t": "April er den siste enkle måneden før sommeren, 31 °C om dagen og rundt 14 °C om natten."
+  },
+  {
+   "key": "wmo-body.a[0]",
+   "tag": "a",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "June to September",
+   "t": "Juni til september"
+  },
+  {
+   "key": "wmo-body.h2[10]",
+   "tag": "h2",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "When to go",
+   "t": "Når du bør dra"
+  },
+  {
+   "key": "wmo-body.a[1]",
+   "tag": "a",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "the best time to visit the White Desert",
+   "t": "den beste tiden å besøke Den hvite ørkenen"
+  },
+  {
+   "key": "wmo-body.span[4]",
+   "tag": "span",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Safety, and what is arranged for you",
+   "t": "Sikkerhet, og hva som er ordnet for deg"
+  },
+  {
+   "key": "wmo-body.span[5]",
+   "tag": "span",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "3 sections",
+   "t": "3 avsnitt"
+  },
+  {
+   "key": "wmo-body.h2[11]",
+   "tag": "h2",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Safety, and what is arranged for you",
+   "t": "Sikkerhet, og hva som er ordnet for deg"
+  },
+  {
+   "key": "wmo-body.p[35]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "You are driven by a guide who grew up in the oasis and knows the route, in a 4x4, on tracks that are not on a public map. The national park and camping permits are arranged for you as part of the trip, and the reserve has a checkpoint on the way in.",
+   "t": "Du kjøres av en guide som er vokst opp i oasen og kjenner ruten, i en 4x4, på traseer som ikke står på noe offentlig kart. Tillatelsene for området og for telting ordnes for deg som en del av turen, og det er en kontrollpost på vei inn."
+  },
+  {
+   "key": "wmo-body.p[36]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "The honest version of the risk is this: the desert is remote, there is no phone signal at camp, and the main things that go wrong on trips like this are the small ones, a cold night, a sunburn, a twisted ankle on gravel. Bring the warm layer, the hat and closed shoes, tell us about any medical condition before you book, and the rest is the ordinary care of travelling with a guide who does this every week.",
+   "t": "Den ærlige versjonen av risikoen er denne: ørkenen er avsides, det er ingen mobildekning i leiren, og det som oftest går galt på slike turer, er de små tingene: en kald natt, solbrenthet, en forstuet ankel på grus. Ta med det varme plagget, lua og lukkede sko, si fra om helsetilstander før du bestiller, og resten er vanlig forsiktighet på reise med en guide som gjør dette hver uke."
+  },
+  {
+   "key": "wmo-body.h2[12]",
+   "tag": "h2",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "When things go wrong",
+   "t": "Når noe går galt"
+  },
+  {
+   "key": "wmo-body.p[37]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Most trips run exactly as described. Occasionally something does not, and it is worth saying what happens then.",
+   "t": "De fleste turer går nøyaktig som beskrevet. Av og til gjør de ikke det, og det er verdt å si hva som skjer da."
+  },
+  {
+   "key": "wmo-body.p[38]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "If the weather turns, we tell you before you leave rather than after, and we move the date if the forecast makes the night unpleasant. If a vehicle breaks down, the guide fixes it or calls the second car from the oasis; this is a family business with more than one 4x4, not a single rented vehicle. If you are unwell at camp, the car is there and Bahariya is the nearest town with a doctor; that is the honest limit of how remote this is, and it is why we ask about medical conditions before you book.",
+   "t": "Blir været dårlig, sier vi fra før du drar og ikke etter, og vi flytter datoen hvis varselet gjør natten ubehagelig. Går en bil i stykker, reparerer guiden den eller tilkaller bil nummer to fra oasen; dette er en familievirksomhet med mer enn én 4x4, ikke én leid bil. Blir du dårlig i leiren, står bilen der, og Bahariya er nærmeste by med lege; det er den ærlige grensen for hvor avsides dette er, og derfor spør vi om helsetilstander før du bestiller."
+  },
+  {
+   "key": "wmo-body.p[39]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "And if you are simply too cold, tell your guide. There are more blankets at the camp than there are guests.",
+   "t": "Og er du rett og slett for kald, si det til guiden. Det er flere tepper i leiren enn det er gjester."
+  },
+  {
+   "key": "wmo-body.h2[13]",
+   "tag": "h2",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "What this page cannot tell you",
+   "t": "Det denne siden ikke kan fortelle deg"
+  },
+  {
+   "key": "wmo-body.p[40]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "A page can give you the times, the temperatures and the rules. It cannot tell you what your particular night will feel like, because that depends on the moon, the wind and the people in the camp with you.",
+   "t": "En side kan gi deg tidene, temperaturene og reglene. Den kan ikke fortelle hvordan nettopp din natt vil føles, for det avhenger av månen, vinden og folkene som er i leiren sammen med deg."
+  },
+  {
+   "key": "wmo-body.p[41]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "So the last thing worth saying is the plain one: if something in this description makes you hesitate, say it in the chat before you book. The team answers within ten minutes, twenty-four hours a day, and the honest answer to a bad fit is worth more to everyone than a booking.",
+   "t": "Så det siste som er verdt å si, er det enkle: hvis noe i denne beskrivelsen får deg til å nøle, si det i chatten før du bestiller. Teamet svarer innen ti minutter, hele døgnet, og et ærlig svar på at dette ikke passer, er verdt mer for alle enn en bestilling."
+  },
+  {
+   "key": "wmo-body.span[6]",
+   "tag": "span",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Money, booking and dates",
+   "t": "Penger, bestilling og datoer"
+  },
+  {
+   "key": "wmo-body.span[7]",
+   "tag": "span",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "1 section",
+   "t": "1 avsnitt"
+  },
+  {
+   "key": "wmo-body.h2[14]",
+   "tag": "h2",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Booking, payment and cancellation, in full",
+   "t": "Bestilling, betaling og avbestilling, i detalj"
+  },
+  {
+   "key": "wmo-body.p[42]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "You message us on WhatsApp with your date and group size, and we reply with the exact price and everything you need. You talk directly to the team that runs the trip: no middlemen, no account, no card.",
+   "t": "Du skriver til oss på WhatsApp med dato og antall personer, og vi svarer med eksakt pris og alt du trenger. Du snakker direkte med teamet som kjører turen: ingen mellommenn, ingen konto, ikke noe kort."
+  },
+  {
+   "key": "wmo-body.p[43]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Everything is agreed in writing on WhatsApp before the trip, so the date, the pickup address and the price are all in one place before you travel. There are shared departures every Thursday; private trips on any date you choose.",
+   "t": "Alt avtales skriftlig på WhatsApp før turen, så dato, henteadresse og pris står på ett sted før du reiser. Det er fellesavganger hver torsdag; private turer på hvilken som helst dato du velger."
+  },
+  {
+   "key": "wmo-body.p[44]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Nothing is paid in advance. No deposit, no card, no payment link: nothing is paid before the trip, you pay after. You pay after the trip ends. You can cancel any time before your date, for any reason, and owe nothing. You can change your date any time, free, subject to availability. If we cancel for any reason, you owe nothing.",
+   "t": "Ingenting betales på forhånd. Ingen depositum, ikke noe kort, ingen betalingslenke: ingenting betales før turen, du betaler etterpå. Du betaler når turen er over. Du kan avbestille når som helst før datoen din, uansett grunn, og skylder ingenting. Du kan endre datoen når som helst, gratis, så lenge det er ledig. Avbestiller vi, uansett grunn, skylder du ingenting."
+  },
+  {
+   "key": "wmo-body.p[45]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "If you cannot come, tell us as early as you can, so the guide is not waiting at your hotel.",
+   "t": "Kan du ikke komme, si fra så tidlig du kan, så guiden ikke står og venter på hotellet ditt."
+  },
+  {
+   "key": "wmo-body.span[8]",
+   "tag": "span",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "The people, and the questions people ask",
+   "t": "Folkene, og spørsmålene folk stiller"
+  },
+  {
+   "key": "wmo-body.span[9]",
+   "tag": "span",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "1 section",
+   "t": "1 avsnitt"
+  },
+  {
+   "key": "wmo-body.h2[15]",
+   "tag": "h2",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "The people who run this trip",
+   "t": "Folkene som kjører denne turen"
+  },
+  {
+   "key": "wmo-body.p[46]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "This is a Bedouin family business from Bahariya Oasis, not a booking platform with a call centre. The guides grew up in the oasis, they drive the same tracks every week, and the person who answers your WhatsApp message is part of the team that runs the trip.",
+   "t": "Dette er en beduinsk familievirksomhet fra Bahariya-oasen, ikke en bestillingsplattform med callsenter. Guidene er vokst opp i oasen, de kjører de samme traseene hver uke, og den som svarer på WhatsApp-meldingen din, er en del av teamet som kjører turen."
+  },
+  {
+   "key": "wmo-body.p[47]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "That has two consequences worth knowing. The first is that you talk to the people who will actually be in the car with you, which is why the price and the date are agreed in writing in a chat rather than through a form. The second is that the trip is small: one car, one guide, one camp, groups of one to ten people.",
+   "t": "Det har to konsekvenser som er verdt å kjenne. Den første er at du snakker med dem som faktisk sitter i bilen med deg, og derfor avtales pris og dato skriftlig i en chat og ikke gjennom et skjema. Den andre er at turen er liten: én bil, én guide, én leir, grupper på én til ti personer."
+  },
+  {
+   "key": "wmo-body.p[48]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "It also means the answer to \"what is it like at the moment\" is a real answer, because they were there last week.",
+   "t": "Det betyr også at svaret på «hvordan er det der akkurat nå» er et ekte svar, fordi de var der i forrige uke."
+  },
+  {
+   "key": "wmo-body.h2[16]",
+   "tag": "h2",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Where this trip fits in a longer Egypt trip",
+   "t": "Hvor turen passer inn i en lengre Egypt-reise"
+  },
+  {
+   "key": "wmo-body.p[49]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "The White Desert is not on the way to anywhere else in Egypt, which is exactly why it feels different from the rest of the trip.",
+   "t": "Den hvite ørkenen ligger ikke på veien til noe annet i Egypt, og nettopp derfor føles den annerledes enn resten av reisen."
+  },
+  {
+   "key": "wmo-body.a[2]",
+   "tag": "a",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "the natural two-day break",
+   "t": "den naturlige to-dagers pausen"
+  },
+  {
+   "key": "wmo-body.p[50]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "The pattern most guests settle on is Cairo first, the desert second, then the Nile. The desert resets you in the middle, and the temples afterwards do not feel like more of the same.",
+   "t": "Mønsteret de fleste gjester lander på, er Kairo først, ørkenen etterpå og så Nilen. Ørkenen nullstiller deg midt i reisen, og templene etterpå føles ikke som mer av det samme."
+  },
+  {
+   "key": "wmo-body.h3[0]",
+   "tag": "h3",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Can children come on the trip?",
+   "t": "Kan barn være med på turen?"
+  },
+  {
+   "key": "wmo-body.p[51]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Yes. The camp is a good place for children: there is space to run, a fire to sit around and nothing to break. The drive is long, about four hours with a stop, so bring something to do in the car, and the winter nights drop to 7°C in December and 5°C in January, colder in a cold snap, so warm layers for them matter more than for you.",
+   "t": "Ja. Leiren er et fint sted for barn: det er plass til å løpe, et bål å sitte rundt og ingenting å ødelegge. Kjøreturen er lang, så ta med noe å gjøre i bilen, og vinternettene går ned mot 7 °C i desember og 5 °C i januar, kaldere i kuldeperioder, så varme klær til dem betyr mer enn for deg."
+  },
+  {
+   "key": "wmo-body.h3[1]",
+   "tag": "h3",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "Can I catch an evening flight after the trip?",
+   "t": "Rekker jeg et kveldsfly etter turen?"
+  },
+  {
+   "key": "wmo-body.p[52]",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "text",
+   "en": "We are back at your Cairo address around 17:00-18:00 on day 2, which is in time for an evening flight home or a night train south. Send us the flight time before you book and we will confirm it fits.",
+   "t": "Vi er tilbake på adressen din i Kairo rundt 17:00–18:00 på dag 2, som rekker til et kveldsfly hjem eller et nattog sørover. Send oss flytiden før du bestiller, så bekrefter vi at det passer."
+  },
+  {
+   "key": "wrap.div[8]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "All four programs",
+   "t": "Alle fire program"
+  },
+  {
+   "key": "eyebrow.h2[8]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Two days or three: what the extra night changes",
+   "t": "To dager eller tre: hva den ekstra natten endrer"
+  },
+  {
+   "key": "eyebrow.p[22]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The two-day trip is the one most guests take, and the honest reason is that it already contains the whole desert: the Black Desert, the cold spring, Crystal Mountain, Agabat Valley, the chalk at sunset, the camp, the stars and the sunrise. What a third day adds is not more desert. It adds a second night and a slower way back.",
+   "t": "To-dagersturen er den de fleste gjester tar, og den ærlige grunnen er at den allerede inneholder hele ørkenen: Den svarte ørkenen, den kalde kilden, Krystallfjellet, Agabat-dalen, krittet ved solnedgang, leiren, stjernene og soloppgangen. En tredje dag gir ikke mer ørken. Den gir en natt til og en roligere vei tilbake."
+  },
+  {
+   "key": "two-or-three.th[0]",
+   "tag": "th",
+   "section": "two-or-three",
+   "kind": "text",
+   "en": "2 Days / One Night Camping",
+   "t": "2 dager / 1 natt i telt"
+  },
+  {
+   "key": "two-or-three.th[1]",
+   "tag": "th",
+   "section": "two-or-three",
+   "kind": "text",
+   "en": "3 days / 2 nights",
+   "t": "3 dager / 2 netter"
+  },
+  {
+   "key": "two-or-three.td[0]",
+   "tag": "td",
+   "section": "two-or-three",
+   "kind": "text",
+   "en": "Nights in the desert",
+   "t": "Netter i ørkenen"
+  },
+  {
+   "key": "two-or-three.td[1]",
+   "tag": "td",
+   "section": "two-or-three",
+   "kind": "text",
+   "en": "One, at the camp among the chalk",
+   "t": "Én, i leiren mellom krittet"
+  },
+  {
+   "key": "two-or-three.td[2]",
+   "tag": "td",
+   "section": "two-or-three",
+   "kind": "text",
+   "en": "Two, the second one at camp or in Bahariya",
+   "t": "To, den andre i leiren eller i Bahariya"
+  },
+  {
+   "key": "two-or-three.td[3]",
+   "tag": "td",
+   "section": "two-or-three",
+   "kind": "text",
+   "en": "What you add",
+   "t": "Det du får i tillegg"
+  },
+  {
+   "key": "two-or-three.td[4]",
+   "tag": "td",
+   "section": "two-or-three",
+   "kind": "text",
+   "en": "The whole first day and the sunrise",
+   "t": "Hele den første dagen og soloppgangen"
+  },
+  {
+   "key": "two-or-three.td[5]",
+   "tag": "td",
+   "section": "two-or-three",
+   "kind": "text",
+   "en": "A full day in Bahariya Oasis, or the Gara Cave on the way back",
+   "t": "En hel dag i Bahariya-oasen, eller Gara-hulen på vei tilbake"
+  },
+  {
+   "key": "two-or-three.td[6]",
+   "tag": "td",
+   "section": "two-or-three",
+   "kind": "text",
+   "en": "Price",
+   "t": "Pris"
+  },
+  {
+   "key": "two-or-three.td[7]",
+   "tag": "td",
+   "section": "two-or-three",
+   "kind": "text",
+   "en": "Confirmed on WhatsApp",
+   "t": "Bekreftes på WhatsApp"
+  },
+  {
+   "key": "two-or-three.td[8]",
+   "tag": "td",
+   "section": "two-or-three",
+   "kind": "text",
+   "en": "Depends on your date and the size of your group, quoted on WhatsApp",
+   "t": "Avhenger av datoen og størrelsen på gruppen, oppgis på WhatsApp"
+  },
+  {
+   "key": "two-or-three.td[9]",
+   "tag": "td",
+   "section": "two-or-three",
+   "kind": "text",
+   "en": "Who it suits",
+   "t": "Hvem den passer for"
+  },
+  {
+   "key": "two-or-three.td[10]",
+   "tag": "td",
+   "section": "two-or-three",
+   "kind": "text",
+   "en": "Anyone with two days, and anyone who wants the desert without a longer trip",
+   "t": "Alle som har to dager, og alle som vil ha ørkenen uten en lengre tur"
+  },
+  {
+   "key": "two-or-three.td[11]",
+   "tag": "td",
+   "section": "two-or-three",
+   "kind": "text",
+   "en": "Guests who want the oasis as well as the desert, or a slower second day",
+   "t": "Gjester som vil ha oasen i tillegg til ørkenen, eller en roligere andre dag"
+  },
+  {
+   "key": "two-or-three.a[0]",
+   "tag": "a",
+   "section": "two-or-three",
+   "kind": "text",
+   "en": "White Desert Explorer",
+   "t": "White Desert Explorer"
+  },
+  {
+   "key": "two-or-three.a[1]",
+   "tag": "a",
+   "section": "two-or-three",
+   "kind": "text",
+   "en": "White Desert and Bahariya",
+   "t": "Den hvite ørkenen og Bahariya"
+  },
+  {
+   "key": "two-or-three.h2[0]",
+   "tag": "h2",
+   "section": "two-or-three",
+   "kind": "text",
+   "en": "Private trip or shared departure",
+   "t": "Privat tur eller fellesavgang"
+  },
+  {
+   "key": "two-or-three.p[0]",
+   "tag": "p",
+   "section": "two-or-three",
+   "kind": "text",
+   "en": "Both run the same road, stop at the same places and sleep at the same camp. The difference is who else is in the car, and how much of the morning is arranged around you.",
+   "t": "Begge kjører samme vei, stopper på de samme stedene og sover i samme leir. Forskjellen er hvem andre som sitter i bilen, og hvor mye av morgenen som er lagt opp rundt deg."
+  },
+  {
+   "key": "private-shared.th[0]",
+   "tag": "th",
+   "section": "private-shared",
+   "kind": "text",
+   "en": "Private trip",
+   "t": "Privat tur"
+  },
+  {
+   "key": "private-shared.th[1]",
+   "tag": "th",
+   "section": "private-shared",
+   "kind": "text",
+   "en": "Shared departure",
+   "t": "Fellesavgang"
+  },
+  {
+   "key": "private-shared.td[0]",
+   "tag": "td",
+   "section": "private-shared",
+   "kind": "text",
+   "en": "Who is in the car",
+   "t": "Hvem som sitter i bilen"
+  },
+  {
+   "key": "private-shared.td[1]",
+   "tag": "td",
+   "section": "private-shared",
+   "kind": "text",
+   "en": "Your group only",
+   "t": "Bare gruppen din"
+  },
+  {
+   "key": "private-shared.td[2]",
+   "tag": "td",
+   "section": "private-shared",
+   "kind": "text",
+   "en": "Your group and other guests, up to 10 in total",
+   "t": "Gruppen din og andre gjester, opptil 10 totalt"
+  },
+  {
+   "key": "private-shared.td[3]",
+   "tag": "td",
+   "section": "private-shared",
+   "kind": "text",
+   "en": "The date",
+   "t": "Datoen"
+  },
+  {
+   "key": "private-shared.td[4]",
+   "tag": "td",
+   "section": "private-shared",
+   "kind": "text",
+   "en": "Yours to choose",
+   "t": "Du velger"
+  },
+  {
+   "key": "private-shared.td[5]",
+   "tag": "td",
+   "section": "private-shared",
+   "kind": "text",
+   "en": "Every Thursday, or another date arranged on WhatsApp",
+   "t": "Hver torsdag, eller en annen dato avtalt på WhatsApp"
+  },
+  {
+   "key": "private-shared.td[6]",
+   "tag": "td",
+   "section": "private-shared",
+   "kind": "text",
+   "en": "The morning",
+   "t": "Morgenen"
+  },
+  {
+   "key": "private-shared.td[7]",
+   "tag": "td",
+   "section": "private-shared",
+   "kind": "text",
+   "en": "The pickup time is arranged around your address",
+   "t": "Hentetiden legges opp etter adressen din"
+  },
+  {
+   "key": "private-shared.td[8]",
+   "tag": "td",
+   "section": "private-shared",
+   "kind": "text",
+   "en": "The pickup time depends on the other pickups that morning",
+   "t": "Hentetiden avhenger av de andre hentingene den morgenen"
+  },
+  {
+   "key": "private-shared.p[0]",
+   "tag": "p",
+   "section": "private-shared",
+   "kind": "text",
+   "en": "A private trip is the one to take if you want the pickup time to fit your flight, if you are travelling with children, or if you would rather not share the day with strangers. A shared departure is the cheaper-feeling way to do the same trip, and it is the one to take if your dates are flexible: the date is arranged on WhatsApp once enough guests are going the same way.",
+   "t": "En privat tur er det du velger hvis hentetiden skal passe flyet ditt, hvis du reiser med barn, eller hvis du helst ikke vil dele dagen med fremmede. En fellesavgang er den rimeligere måten å gjøre samme tur på, og den du velger hvis datoene dine er fleksible: datoen avtales på WhatsApp når nok gjester skal samme vei."
+  },
+  {
+   "key": "private-shared.h2[0]",
+   "tag": "h2",
+   "section": "private-shared",
+   "kind": "text",
+   "en": "Other ways to do this trip.",
+   "t": "Andre måter å gjøre denne turen på."
+  },
+  {
+   "key": "private-shared.a[0]",
+   "tag": "a",
+   "section": "private-shared",
+   "kind": "text",
+   "en": "three-day White Desert and Bahariya programme",
+   "t": "tre-dagers program for Den hvite ørkenen og Bahariya"
+  },
+  {
+   "key": "private-shared.b[0]",
+   "tag": "b",
+   "section": "private-shared",
+   "kind": "text",
+   "en": "01 · White Desert Safari",
+   "t": "01 · Safari i Den hvite ørkenen"
+  },
+  {
+   "key": "private-shared.span[0]",
+   "tag": "span",
+   "section": "private-shared",
+   "kind": "text",
+   "en": "you are here",
+   "t": "du er her"
+  },
+  {
+   "key": "private-shared.a[1]",
+   "tag": "a",
+   "section": "private-shared",
+   "kind": "text",
+   "en": "02 · White Desert Explorer",
+   "t": "02 · White Desert Explorer"
+  },
+  {
+   "key": "private-shared.a[2]",
+   "tag": "a",
+   "section": "private-shared",
+   "kind": "text",
+   "en": "03 · White Desert & Bahariya Adventure",
+   "t": "03 · Den hvite ørkenen og Bahariya"
+  },
+  {
+   "key": "private-shared.a[3]",
+   "tag": "a",
+   "section": "private-shared",
+   "kind": "text",
+   "en": "04 · White Desert, Bahariya & Gara Cave",
+   "t": "04 · Den hvite ørkenen, Bahariya og Gara-hulen"
+  },
+  {
+   "key": "private-shared.a[4]",
+   "tag": "a",
+   "section": "private-shared",
+   "kind": "text",
+   "en": "Both deserts in two days",
+   "t": "Begge ørknene på to dager"
+  },
+  {
+   "key": "private-shared.a[5]",
+   "tag": "a",
+   "section": "private-shared",
+   "kind": "text",
+   "en": "Bahariya Oasis tour",
+   "t": "Tur til Bahariya-oasen"
+  },
+  {
+   "key": "private-shared.a[6]",
+   "tag": "a",
+   "section": "private-shared",
+   "kind": "text",
+   "en": "White Desert Egypt tour",
+   "t": "Tur til Den hvite ørkenen i Egypt"
+  },
+  {
+   "key": "wrap.p[3]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Video",
+   "t": "Video"
+  },
+  {
+   "key": "wrap.h2[1]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "See the trip before you book.",
+   "t": "Klar for å sove under stjernene?"
+  },
+  {
+   "key": "wrap.p[4]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Ten seconds from a real 2-day White Desert trip, filmed from the 4x4.",
+   "t": "Ti sekunder fra en ekte to-dagers tur i Den hvite ørkenen, filmet fra 4x4-en."
+  },
+  {
+   "key": "wrap.a[0]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Download it here",
+   "t": "Last det ned her"
+  },
+  {
+   "key": "wrap.p[5]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Ten seconds, filmed on one of our trips from the 4x4. Tap to play; the sound is the engine.",
+   "t": "Ti sekunder, filmet på en av våre turer fra 4x4-en. Trykk for å spille av; lyden er motoren."
+  },
+  {
+   "key": "wrap.div[9]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Reviews",
+   "t": "Omtaler"
+  },
+  {
+   "key": "eyebrow.h2[9]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "What travelers say.",
+   "t": "Hva gjestene sier."
+  },
+  {
+   "key": "score.div[0]",
+   "tag": "div",
+   "section": "score",
+   "kind": "text",
+   "en": "★★★★★",
+   "t": "★★★★★"
+  },
+  {
+   "key": "stars.b[0]",
+   "tag": "b",
+   "section": "stars",
+   "kind": "text",
+   "en": "5.0 out of 5 from 15 reviews on TripAdvisor.",
+   "t": "5,0 av 5 fra 15 omtaler på TripAdvisor."
+  },
+  {
+   "key": "stars.b[1]",
+   "tag": "b",
+   "section": "stars",
+   "kind": "text",
+   "en": "Explore White Desert Bawiti",
+   "t": "Explore White Desert Bawiti"
+  },
+  {
+   "key": "stars.a[0]",
+   "tag": "a",
+   "section": "stars",
+   "kind": "text",
+   "en": "Read the reviews on TripAdvisor →",
+   "t": "Les omtalene på TripAdvisor"
+  },
+  {
+   "key": "stars.div[0]",
+   "tag": "div",
+   "section": "stars",
+   "kind": "text",
+   "en": "★★★★★",
+   "t": "★★★★★"
+  },
+  {
+   "key": "stars.p[0]",
+   "tag": "p",
+   "section": "stars",
+   "kind": "text",
+   "en": "\"Dinner was incredible: wood-fired meat, soup, vegetables and rice. … We were also lucky enough to see shooting stars!\"",
+   "t": "«Middagen var fantastisk: kjøtt fra vedovn, suppe, grønnsaker og ris. … Vi var også så heldige å se stjerneskudd!»"
+  },
+  {
+   "key": "stars.b[2]",
+   "tag": "b",
+   "section": "stars",
+   "kind": "text",
+   "en": "Anaëlle O",
+   "t": "Anaëlle O"
+  },
+  {
+   "key": "stars.div[1]",
+   "tag": "div",
+   "section": "stars",
+   "kind": "text",
+   "en": "★★★★★",
+   "t": "★★★★★"
+  },
+  {
+   "key": "stars.p[1]",
+   "tag": "p",
+   "section": "stars",
+   "kind": "text",
+   "en": "\"A beautiful, peaceful, moonlit night in the White Desert, with tea by the fire. Karim was a great guide, and I really appreciated the relaxed pace of the experience. Highly recommended!\"",
+   "t": "«En vakker, fredelig, månebelyst natt i Den hvite ørkenen, med te ved bålet. Karim var en flott guide, og jeg satte stor pris på det rolige tempoet. Anbefales på det varmeste!»"
+  },
+  {
+   "key": "stars.b[3]",
+   "tag": "b",
+   "section": "stars",
+   "kind": "text",
+   "en": "Flo K",
+   "t": "Flo K"
+  },
+  {
+   "key": "stars.div[2]",
+   "tag": "div",
+   "section": "stars",
+   "kind": "text",
+   "en": "★★★★★",
+   "t": "★★★★★"
+  },
+  {
+   "key": "stars.p[2]",
+   "tag": "p",
+   "section": "stars",
+   "kind": "text",
+   "en": "\"It was a perfect experience in every way, and the team was very respectful and polite. A hospitable and fun team.\"",
+   "t": "«Det var en perfekt opplevelse på alle måter, og teamet var svært høflig og respektfullt. Et gjestfritt og morsomt team.»"
+  },
+  {
+   "key": "stars.b[4]",
+   "tag": "b",
+   "section": "stars",
+   "kind": "text",
+   "en": "Mehmetcan K",
+   "t": "Mehmetcan K"
+  },
+  {
+   "key": "stars.a[1]",
+   "tag": "a",
+   "section": "stars",
+   "kind": "text",
+   "en": "what a White Desert overnight from Cairo really costs",
+   "t": "hva en overnatting i Den hvite ørkenen fra Kairo egentlig koster"
+  },
+  {
+   "key": "wrap.div[10]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "FAQ",
+   "t": "Ofte stilte spørsmål"
+  },
+  {
+   "key": "eyebrow.h2[10]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Questions, answered.",
+   "t": "Spørsmål, besvart."
+  },
+  {
+   "key": "eyebrow.summary[0]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "How do I book and pay?",
+   "t": "Hvordan bestiller og betaler jeg?"
+  },
+  {
+   "key": "eyebrow.a[25]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "what is included and what is not",
+   "t": "hva som er inkludert og ikke"
+  },
+  {
+   "key": "eyebrow.a[26]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "booking, payment and cancellation policy",
+   "t": "bestillings-, betalings- og avbestillingsvilkår"
+  },
+  {
+   "key": "eyebrow.summary[1]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "When does the trip start and end?",
+   "t": "Når starter og slutter turen?"
+  },
+  {
+   "key": "eyebrow.a[27]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "how pickup in Cairo works",
+   "t": "hvordan hentingen i Kairo fungerer"
+  },
+  {
+   "key": "eyebrow.a[28]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "whether the desert fits your stop",
+   "t": "om ørkenen passer med stoppet ditt"
+  },
+  {
+   "key": "eyebrow.summary[2]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Is the trip suitable for solo travelers and women?",
+   "t": "Passer turen for folk som reiser alene, og for kvinner?"
+  },
+  {
+   "key": "eyebrow.p[23]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Yes. Trips run in small groups of 1 to 10 people, and many of our guests are women traveling solo from Europe. You are part of a friendly group the whole way.",
+   "t": "Ja. Turene går i små grupper på 1 til 10 personer, og mange av gjestene våre er kvinner som reiser alene fra Europa. Du er en del av en hyggelig gruppe hele veien."
+  },
+  {
+   "key": "eyebrow.summary[3]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "What should I bring?",
+   "t": "Hva bør jeg ta med?"
+  },
+  {
+   "key": "eyebrow.p[24]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Warm layers for the desert night, sunscreen, sunglasses and a camera. We handle the driving, the camp and the cooking.",
+   "t": "Varme klær til ørkennatten, solkrem, solbriller og kamera. Vi tar oss av kjøringen, leiren og matlagingen."
+  },
+  {
+   "key": "eyebrow.summary[4]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Which languages do you speak?",
+   "t": "Hvilke språk snakker dere?"
+  },
+  {
+   "key": "eyebrow.p[25]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "The guides on the trip speak Arabic and English. Our team also answers messages in French, Italian, German, Korean and Spanish.",
+   "t": "Guidene på turen snakker arabisk og engelsk. Teamet vårt svarer også på meldinger på fransk, italiensk, tysk, koreansk og spansk."
+  },
+  {
+   "key": "eyebrow.summary[5]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Can we bring alcohol?",
+   "t": "Kan vi ta med alkohol?"
+  },
+  {
+   "key": "eyebrow.p[26]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Ask us when you book; the answer depends on the group and the camp, and we would rather tell you honestly in the chat than have you guess.",
+   "t": "Spør oss når du bestiller; svaret avhenger av gruppen og leiren, og vi forteller det heller ærlig i chatten enn at du skal gjette."
+  },
+  {
+   "key": "eyebrow.summary[6]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "What if the night is cloudy?",
+   "t": "Hva om natten er overskyet?"
+  },
+  {
+   "key": "eyebrow.p[27]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Then it is cloudy. The trip does not depend on the stars, and a cloudy night in the desert is still a night in the desert.",
+   "t": "Da er den overskyet. Turen er ikke avhengig av stjernene, og en overskyet natt i ørkenen er fortsatt en natt i ørkenen."
+  },
+  {
+   "key": "eyebrow.summary[7]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Where do I leave my luggage?",
+   "t": "Hvor setter jeg fra meg bagasjen?"
+  },
+  {
+   "key": "eyebrow.p[28]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "At your hotel in Cairo. Bring a small bag for the night; there is no room for a suitcase in the 4x4 with four people in it.",
+   "t": "På hotellet ditt i Kairo. Ta med en liten bag for natten; det er ikke plass til en koffert i 4x4-en med fire personer i."
+  },
+  {
+   "key": "eyebrow.summary[8]",
+   "tag": "summary",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "What if someone gets ill at camp?",
+   "t": "Hva om noen blir syke i leiren?"
+  },
+  {
+   "key": "eyebrow.p[29]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Tell your guide. Blankets are at the camp and the car is there; the honest limit is that a doctor is in Bahariya or Cairo, not in the desert, which is why we ask about medical conditions before you book.",
+   "t": "Si det til guiden. Tepper er i leiren og bilen står der; den ærlige grensen er at legen er i Bahariya eller Kairo, ikke i ørkenen, og derfor spør vi om helsetilstander før du bestiller."
+  },
+  {
+   "key": "eyebrow.a[29]",
+   "tag": "a",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Download the 2-day trip as a PDF",
+   "t": "Last ned to-dagersturen som PDF"
+  },
+  {
+   "key": "wrap.h2[2]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Ready to sleep under the stars?",
+   "t": "Ekte turer"
+  },
+  {
+   "key": "wrap.p[6]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Message us on WhatsApp and we'll send you the price and the next available dates. Winter dates fill up fast.",
+   "t": "Skriv til oss på WhatsApp, så sender vi prisen og de neste ledige datoene. Vinterdatoene blir fort fulle."
+  },
+  {
+   "key": "wrap.a[1]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Ask us on WhatsApp →",
+   "t": "Spør oss på WhatsApp"
+  },
+  {
+   "key": "ewd-proof.b[0]",
+   "tag": "b",
+   "section": "ewd-proof",
+   "kind": "text",
+   "en": "Why travelers trust us:",
+   "t": "Derfor stoler gjestene på oss:"
+  },
+  {
+   "key": "ewd-proof.a[0]",
+   "tag": "a",
+   "section": "ewd-proof",
+   "kind": "text",
+   "en": "read them",
+   "t": "les dem"
+  },
+  {
+   "key": "wrap.a[2]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Leave a review on Google",
+   "t": "Skriv en omtale på Google"
+  },
+  {
+   "key": "wrap.div[11]",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Find us",
+   "t": "Finn oss"
+  },
+  {
+   "key": "eyebrow.h2[11]",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Where else to find us",
+   "t": "Hvor du ellers finner oss"
+  },
+  {
+   "key": "eyebrow.p[30]",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "text",
+   "en": "Our accounts on the platforms you already use, and the listings you can check before you book.",
+   "t": "Kontoene våre på plattformene du allerede bruker, og oppføringene du kan sjekke før du bestiller."
+  },
+  {
+   "key": "wrap.h2[3]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Real trips",
+   "t": "Hvor turen går videre"
+  },
+  {
+   "key": "wrap.p[7]",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Guests from past trips, in their own photographs.",
+   "t": "Gjester fra tidligere turer, i deres egne bilder."
+  },
+  {
+   "key": "wrap.h2[4]",
+   "tag": "h2",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Where this trip goes next",
+   "t": "Hvor turen går videre"
+  },
+  {
+   "key": "wrap.a[3]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The White Desert, the place",
+   "t": "Den hvite ørkenen, stedet"
+  },
+  {
+   "key": "wrap.a[4]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Is the White Desert worth it?",
+   "t": "Er Den hvite ørkenen verdt det?"
+  },
+  {
+   "key": "wrap.a[5]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Overnight camping in the White Desert from Cairo",
+   "t": "Overnatting i telt i Den hvite ørkenen fra Kairo"
+  },
+  {
+   "key": "wrap.a[6]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The best time to visit the White Desert",
+   "t": "Den beste tiden å besøke Den hvite ørkenen"
+  },
+  {
+   "key": "wrap.a[7]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "What to pack for a night in the White Desert",
+   "t": "Hva du bør pakke for en natt i Den hvite ørkenen"
+  },
+  {
+   "key": "wrap.a[8]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "The Black Desert, Egypt",
+   "t": "Den svarte ørkenen, Egypt"
+  },
+  {
+   "key": "wrap.a[9]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "White Desert tour price",
+   "t": "Prisen for turen til Den hvite ørkenen"
+  },
+  {
+   "key": "wrap.a[10]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Bahariya White Desert tour",
+   "t": "Tur til Den hvite ørkenen og Bahariya"
+  },
+  {
+   "key": "wrap.a[11]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Three-day White Desert safari with Gara Cave",
+   "t": "Tre-dagers safari i Den hvite ørkenen med Gara-hulen"
+  },
+  {
+   "key": "wrap.a[12]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Pickup in Cairo",
+   "t": "Henting i Kairo"
+  },
+  {
+   "key": "wrap.a[13]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Stargazing in the White Desert",
+   "t": "Stjernekikking i Den hvite ørkenen"
+  },
+  {
+   "key": "wrap.a[14]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "White Desert photography tour",
+   "t": "Fototur i Den hvite ørkenen"
+  },
+  {
+   "key": "wrap.a[15]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "White Desert travel guides",
+   "t": "Reiseguider for Den hvite ørkenen"
+  },
+  {
+   "key": "wrap.a[16]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Reviews from real trips",
+   "t": "Omtaler fra ekte turer"
+  },
+  {
+   "key": "wrap.a[17]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "All White Desert questions",
+   "t": "Alle spørsmål om Den hvite ørkenen"
+  },
+  {
+   "key": "wrap.a[18]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "New Year in the White Desert",
+   "t": "Nyttår i Den hvite ørkenen"
+  },
+  {
+   "key": "wrap.a[19]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Valentine's in the White Desert",
+   "t": "Valentine i Den hvite ørkenen"
+  },
+  {
+   "key": "wrap.a[20]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Orthodox Christmas in the White Desert",
+   "t": "Ortodoks jul i Den hvite ørkenen"
+  },
+  {
+   "key": "wrap.b[0]",
+   "tag": "b",
+   "section": "wrap",
+   "kind": "text",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "footnav.a[0]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "Home",
+   "t": "Hjem"
+  },
+  {
+   "key": "footnav.a[1]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "Itinerary",
+   "t": "Reiserute"
+  },
+  {
+   "key": "footnav.a[2]",
+   "tag": "a",
+   "section": "footnav",
+   "kind": "text",
+   "en": "FAQ",
+   "t": "Ofte stilte spørsmål"
+  },
+  {
+   "key": "footguides.a[0]",
+   "tag": "a",
+   "section": "footguides",
+   "kind": "text",
+   "en": "All guides",
+   "t": "Alle guider"
+  },
+  {
+   "key": "social.a[0]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Instagram",
+   "t": "Instagram"
+  },
+  {
+   "key": "social.a[1]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Facebook",
+   "t": "Facebook"
+  },
+  {
+   "key": "social.a[2]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "TripAdvisor",
+   "t": "TripAdvisor"
+  },
+  {
+   "key": "social.a[3]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "WhatsApp +20 127 822 0004",
+   "t": "WhatsApp +20 127 822 0004"
+  },
+  {
+   "key": "social.a[4]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "LINE",
+   "t": "LINE"
+  },
+  {
+   "key": "social.a[5]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "KakaoTalk",
+   "t": "KakaoTalk"
+  },
+  {
+   "key": "social.a[6]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Brownbook",
+   "t": "Brownbook"
+  },
+  {
+   "key": "social.a[7]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Tradel",
+   "t": "Tradel"
+  },
+  {
+   "key": "social.a[8]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Linktree",
+   "t": "Linktree"
+  },
+  {
+   "key": "social.a[9]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Flickr",
+   "t": "Flickr"
+  },
+  {
+   "key": "social.a[10]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Reddit",
+   "t": "Reddit"
+  },
+  {
+   "key": "social.a[11]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Atlas Obscura",
+   "t": "Atlas Obscura"
+  },
+  {
+   "key": "social.a[12]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "WorldTourOperators",
+   "t": "WorldTourOperators"
+  },
+  {
+   "key": "social.a[13]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Storeboard",
+   "t": "Storeboard"
+  },
+  {
+   "key": "social.a[14]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "LinkCentre",
+   "t": "LinkCentre"
+  },
+  {
+   "key": "social.a[15]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "White Desert National Park",
+   "t": "Det vernede området i Den hvite ørkenen"
+  },
+  {
+   "key": "social.a[16]",
+   "tag": "a",
+   "section": "social",
+   "kind": "text",
+   "en": "Black and White Desert",
+   "t": "Den svarte og den hvite ørkenen"
+  },
+  {
+   "key": "social.small[0]",
+   "tag": "small",
+   "section": "social",
+   "kind": "text",
+   "en": "© 2026 Explore White Desert · Cairo, Egypt · Office: open 24 hours, every day · All photos from our own trips",
+   "t": "© 2026 Explore White Desert · Kairo, Egypt · Kontoret er åpent 24 timer i døgnet, alle dager · Alle bilder er fra våre egne turer"
+  },
+  {
+   "key": "foot-meta.a[0]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "Explore White Desert",
+   "t": "Explore White Desert"
+  },
+  {
+   "key": "foot-meta.a[1]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "+20 127 822 0004",
+   "t": "+20 127 822 0004"
+  },
+  {
+   "key": "foot-meta.span[0]",
+   "tag": "span",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "We reply on WhatsApp within 10 minutes, 24 hours a day.",
+   "t": "Vi svarer på WhatsApp innen 10 minutter, hele døgnet."
+  },
+  {
+   "key": "foot-meta.a[2]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "Privacy",
+   "t": "Personvern"
+  },
+  {
+   "key": "foot-meta.a[3]",
+   "tag": "a",
+   "section": "foot-meta",
+   "kind": "text",
+   "en": "Terms",
+   "t": "Vilkår"
+  },
+  {
+   "key": "waCta.span[0]",
+   "tag": "span",
+   "section": "waCta",
+   "kind": "text",
+   "en": "★ 5.0 on TripAdvisor · We answer on WhatsApp within 10 minutes, 24 hours a day.",
+   "t": "★ 5,0 på TripAdvisor · Vi svarer på WhatsApp innen 10 minutter, hele døgnet."
+  },
+  {
+   "key": "waCta.a[0]",
+   "tag": "a",
+   "section": "waCta",
+   "kind": "text",
+   "en": "Free guide (PDF)",
+   "t": "Gratis guide (PDF)"
+  },
+  {
+   "key": "wrap.a[21]",
+   "tag": "a",
+   "section": "wrap",
+   "kind": "text",
+   "en": "All pages",
+   "t": "Alle sider"
+  },
+  {
+   "key": "sticky.a[0]",
+   "tag": "a",
+   "section": "sticky",
+   "kind": "text",
+   "en": "Book on WhatsApp",
+   "t": "Bestill på WhatsApp"
+  },
+  {
+   "key": "ewdNavPanel.button[0]",
+   "tag": "button",
+   "section": "ewdNavPanel",
+   "kind": "text",
+   "en": "Close",
+   "t": "Lukk"
+  },
+  {
+   "key": "ewd-nav-in.a[0]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "2 Days / One Night Camping",
+   "t": "2 dager / 1 natt i telt"
+  },
+  {
+   "key": "ewd-nav-in.a[1]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Tours",
+   "t": "Turer"
+  },
+  {
+   "key": "ewd-nav-in.a[2]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Destinations",
+   "t": "Reisemål"
+  },
+  {
+   "key": "ewd-nav-in.a[3]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "How to book",
+   "t": "Slik bestiller du"
+  },
+  {
+   "key": "ewd-nav-in.a[4]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Hotels and pickup",
+   "t": "Hoteller og henting"
+  },
+  {
+   "key": "ewd-nav-in.a[5]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Guides",
+   "t": "Guider"
+  },
+  {
+   "key": "ewd-nav-in.a[6]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "The desert",
+   "t": "Ørkenen"
+  },
+  {
+   "key": "ewd-nav-in.a[7]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "About",
+   "t": "Om oss"
+  },
+  {
+   "key": "ewd-nav-in.a[8]",
+   "tag": "a",
+   "section": "ewd-nav-in",
+   "kind": "text",
+   "en": "Contact",
+   "t": "Kontakt"
+  },
+  {
+   "key": "ewd-langs.a[0]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "English",
+   "t": "English"
+  },
+  {
+   "key": "ewd-langs.a[1]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "العربية",
+   "t": "العربية"
+  },
+  {
+   "key": "ewd-langs.a[2]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Deutsch",
+   "t": "Deutsch"
+  },
+  {
+   "key": "ewd-langs.a[3]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Français",
+   "t": "Français"
+  },
+  {
+   "key": "ewd-langs.a[4]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Español",
+   "t": "Español"
+  },
+  {
+   "key": "ewd-langs.a[5]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Italiano",
+   "t": "Italiano"
+  },
+  {
+   "key": "ewd-langs.a[6]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Português",
+   "t": "Português"
+  },
+  {
+   "key": "ewd-langs.a[7]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Nederlands",
+   "t": "Nederlands"
+  },
+  {
+   "key": "ewd-langs.a[8]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Dansk",
+   "t": "Dansk"
+  },
+  {
+   "key": "ewd-langs.a[9]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Svenska",
+   "t": "Svenska"
+  },
+  {
+   "key": "ewd-langs.a[10]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Polski",
+   "t": "Polski"
+  },
+  {
+   "key": "ewd-langs.a[11]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Čeština",
+   "t": "Čeština"
+  },
+  {
+   "key": "ewd-langs.a[12]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Русский",
+   "t": "Русский"
+  },
+  {
+   "key": "ewd-langs.a[13]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "Türkçe",
+   "t": "Türkçe"
+  },
+  {
+   "key": "ewd-langs.a[14]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "日本語",
+   "t": "日本語"
+  },
+  {
+   "key": "ewd-langs.a[15]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "한국어",
+   "t": "한국어"
+  },
+  {
+   "key": "ewd-langs.a[16]",
+   "tag": "a",
+   "section": "ewd-langs",
+   "kind": "text",
+   "en": "中文",
+   "t": "中文"
+  },
+  {
+   "key": "wdCookie.p[0]",
+   "tag": "p",
+   "section": "wdCookie",
+   "kind": "text",
+   "en": "We use cookies to see how the site is used.",
+   "t": "Vi bruker informasjonskapsler for å se hvordan nettstedet brukes."
+  },
+  {
+   "key": "wd-btns.button[0]",
+   "tag": "button",
+   "section": "wd-btns",
+   "kind": "text",
+   "en": "Accept",
+   "t": "Godta"
+  },
+  {
+   "key": "wd-btns.button[1]",
+   "tag": "button",
+   "section": "wd-btns",
+   "kind": "text",
+   "en": "Decline",
+   "t": "Avslå"
+  },
+  {
+   "key": "page.div[0].mixed",
+   "tag": "div",
+   "section": "page",
+   "kind": "mixed",
+   "en": "{span}★ 5.0 on TripAdvisor (15){/span}{span}{a}WhatsApp{/a}{/span}",
+   "t": "{span}★ 5,0 på TripAdvisor (15){/span}{span}{a}WhatsApp{/a}{/span}"
+  },
+  {
+   "key": "es.li[0].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The White Desert{/span}{span}Two guests at sunset{/span}",
+   "t": "{span}Den hvite ørkenen{/span}{span}To gjester ved solnedgang{/span}"
+  },
+  {
+   "key": "es.li[1].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The Black Desert{/span}{span}The black volcano{/span}",
+   "t": "{span}Den svarte ørkenen{/span}{span}Den svarte vulkanen{/span}"
+  },
+  {
+   "key": "es.li[2].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The White Desert{/span}{span}The dune and the feather cloud{/span}",
+   "t": "{span}Den hvite ørkenen{/span}{span}Dynen og fjærskyen{/span}"
+  },
+  {
+   "key": "es.li[3].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}Crystal Mountain{/span}{span}The dripped stone{/span}",
+   "t": "{span}Krystallfjellet{/span}{span}Den dryppende steinen{/span}"
+  },
+  {
+   "key": "es.li[4].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The White Desert{/span}{span}The spire and the storm{/span}",
+   "t": "{span}Den hvite ørkenen{/span}{span}Spiren og stormen{/span}"
+  },
+  {
+   "key": "es.li[5].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The Moon Cave{/span}{span}The arch from inside{/span}",
+   "t": "{span}Månehulen{/span}{span}Buen innenfra{/span}"
+  },
+  {
+   "key": "es.li[6].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The White Desert{/span}{span}The mushroom at sunset{/span}",
+   "t": "{span}Den hvite ørkenen{/span}{span}Soppen ved solnedgang{/span}"
+  },
+  {
+   "key": "es.li[7].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The camp{/span}{span}The tent at sunset{/span}",
+   "t": "{span}Leiren{/span}{span}Teltet ved solnedgang{/span}"
+  },
+  {
+   "key": "es.li[8].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The camp{/span}{span}Under the Milky Way{/span}",
+   "t": "{span}Leiren{/span}{span}Under Melkeveien{/span}"
+  },
+  {
+   "key": "es.li[9].mixed",
+   "tag": "li",
+   "section": "es",
+   "kind": "mixed",
+   "en": "{span}The camp{/span}{span}The lit tent{/span}",
+   "t": "{span}Leiren{/span}{span}Det opplyste teltet{/span}"
+  },
+  {
+   "key": "when.p[0].mixed",
+   "tag": "p",
+   "section": "when",
+   "kind": "mixed",
+   "en": "{strong}1. Black Desert{/strong}",
+   "t": "{strong}1. Den svarte ørkenen{/strong}"
+  },
+  {
+   "key": "when.p[1].mixed",
+   "tag": "p",
+   "section": "when",
+   "kind": "mixed",
+   "en": "{strong}2. El Heiz Village{/strong}",
+   "t": "{strong}2. Landsbyen El Heiz{/strong}"
+  },
+  {
+   "key": "when.p[2].mixed",
+   "tag": "p",
+   "section": "when",
+   "kind": "mixed",
+   "en": "{strong}3. Crystal Mountain{/strong}",
+   "t": "{strong}3. Krystallfjellet{/strong}"
+  },
+  {
+   "key": "when.p[3].mixed",
+   "tag": "p",
+   "section": "when",
+   "kind": "mixed",
+   "en": "{strong}4. Agabat Valley{/strong}",
+   "t": "{strong}4. Agabat-dalen{/strong}"
+  },
+  {
+   "key": "when.p[4].mixed",
+   "tag": "p",
+   "section": "when",
+   "kind": "mixed",
+   "en": "{strong}5. Old White Desert{/strong}",
+   "t": "{strong}5. Den gamle hvite ørkenen{/strong}"
+  },
+  {
+   "key": "when.p[5].mixed",
+   "tag": "p",
+   "section": "when",
+   "kind": "mixed",
+   "en": "{strong}6. New White Desert{/strong}",
+   "t": "{strong}6. Den nye hvite ørkenen{/strong}"
+  },
+  {
+   "key": "enq-actions.p[0].mixed",
+   "tag": "p",
+   "section": "enq-actions",
+   "kind": "mixed",
+   "en": "Already in Egypt? See the trip from {a}Hurghada{/a}, {a}Sharm el-Sheikh{/a}, {a}Luxor{/a}, {a}Alexandria{/a} or {a}Cairo{/a}.",
+   "t": "Er du allerede i Egypt? Se turen fra {a}Hurghada{/a}, {a}Sharm el-Sheikh{/a}, {a}Luxor{/a}, {a}Alexandria{/a} eller {a}Kairo{/a}."
+  },
+  {
+   "key": "eyebrow.p[31].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}What is included, and what is not, in full detail →{/a}",
+   "t": "{a}Alt som er inkludert, og alt som ikke er det, i detalj →{/a}"
+  },
+  {
+   "key": "eyebrow.p[32].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}What the two days actually look like, hour by hour →{/a}",
+   "t": "{a}Hvordan de to dagene faktisk ser ut, time for time →{/a}"
+  },
+  {
+   "key": "eyebrow.div[0].mixed",
+   "tag": "div",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{b}You pay after the trip. The date is yours to choose: send us the date and we confirm availability on WhatsApp. A private trip runs on the dates you choose; shared departures run every Thursday, and another shared date can be arranged over WhatsApp. Nothing is paid in advance, and if you cancel you owe nothing: see our {a}booking and cancellation policy{/a}. The total depends on four things: how many of you there are, private or shared, the season, and whether you add a second night.{/b}",
+   "t": "{b}Du betaler etter turen. Datoen velger du selv: send oss datoen, så bekrefter vi ledigheten på WhatsApp. En privat tur går på datoene du velger; fellesavganger går hver torsdag, og en annen fellesdato kan avtales på WhatsApp. Ingenting betales på forhånd, og avbestiller du, skylder du ingenting: se våre {a}bestillings- og avbestillingsvilkår{/a}. Totalen avhenger av fire ting: hvor mange dere er, privat eller felles, sesongen, og om du legger til en natt til.{/b}"
+  },
+  {
+   "key": "note-price.p[0].mixed",
+   "tag": "p",
+   "section": "note-price",
+   "kind": "mixed",
+   "en": "{a}Ask us on WhatsApp →{/a}",
+   "t": "{a}Spør oss på WhatsApp →{/a}"
+  },
+  {
+   "key": "eyebrow.p[33].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "Two days in a 4x4 and a night in a tent is not for everyone, and it is better to know that now than at the camp, which is why we wrote out {a}who the White Desert suits and who it does not{/a}.",
+   "t": "To dager i en 4x4 og en natt i telt passer ikke for alle, og det er bedre å vite det nå enn i leiren. Derfor har vi skrevet ned {a}hvem Den hvite ørkenen passer for, og hvem den ikke passer for{/a}."
+  },
+  {
+   "key": "eyebrow.p[34].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{b}It suits you{/b} if you have two clear days in Cairo and want the desert to be the thing you remember rather than a stop on a bus. It suits couples, friends, photographers and families: the camp is a good place for children, and they tend to remember it. It suits anyone who would rather sit by a fire than watch a show, and anyone content to be without a phone signal for an evening, because the signal fades quickly once you leave Bahariya.",
+   "t": "{b}Den passer for deg{/b} hvis du har to hele dager i Kairo og vil at ørkenen skal være det du husker, ikke et stopp i en buss. Den passer for par, venner, fotografer og familier: leiren er et fint sted for barn, og de husker den som regel. Den passer for alle som heller vil sitte ved et bål enn å se et show, og for alle som greier seg en kveld uten mobildekning, for signalet forsvinner fort når dere har forlatt Bahariya."
+  },
+  {
+   "key": "eyebrow.p[35].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{b}It does not suit you{/b} if what you want at the end of the day is a hotel room. At camp you sleep in a proper tent with a mattress, a sleeping bag and a blanket, and there is a private toilet tent a short walk from the tents; there is no shower and no electricity at camp. That is a camp, not a hotel, and the difference is the whole point of going.",
+   "t": "{b}Den passer ikke for deg{/b} hvis det du vil ha på slutten av dagen, er et hotellrom. I leiren sover du i et skikkelig telt med madrass, sovepose og teppe, og det er et eget toalett-telt et lite stykke fra teltene; det er ingen dusj og ingen strøm i leiren. Det er en leir, ikke et hotell, og forskjellen er hele poenget med å dra."
+  },
+  {
+   "key": "eyebrow.p[36].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "If you are weighing it against a day trip, the difference is the night: sunset, the fire, the stars and the sunrise are what people remember. That comparison is set out in {a}day trip or overnight{/a}. If you are weighing the desert against Siwa instead, the honest comparison is in {a}White Desert or Siwa{/a} or {a}Fayoum{/a} (all five desert trips from Cairo are compared in {a}one page{/a}), and if you are still checking who to book with, start with {a}how to choose an operator{/a}. Travelling between December and February, read {a}what the cold does to the trip{/a} first.",
+   "t": "Vurderer du det mot en dagstur, er forskjellen natten: solnedgangen, bålet, stjernene og soloppgangen er det folk husker. Sammenligningen står i {a}dagstur eller overnatting{/a}. Vurderer du ørkenen mot Siwa i stedet, er den ærlige sammenligningen i {a}Den hvite ørkenen eller Siwa{/a} eller {a}Fayoum{/a} (alle fem ørkenturer fra Kairo er sammenlignet på {a}én side{/a}), og hvis du fortsatt sjekker hvem du skal bestille hos, begynn med {a}hvordan velge operatør{/a}. Reiser du mellom desember og februar, les {a}hva kulden gjør med turen{/a} først."
+  },
+  {
+   "key": "eyebrow.p[37].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "The full explanation of how pickup works, including arriving at the airport rather than a hotel, is on the {a}Cairo to the White Desert{/a} page and in {a}how pickup in Cairo works{/a}.",
+   "t": "Den fulle forklaringen på hvordan hentingen fungerer, også når du kommer til flyplassen i stedet for et hotell, står på siden {a}Fra Kairo til Den hvite ørkenen{/a} og i {a}hvordan hentingen i Kairo fungerer{/a}."
+  },
+  {
+   "key": "eyebrow.p[38].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "370 km to {a}Bahariya Oasis{/a} and 500 km to the White Desert itself, about four hours to the oasis and two more into the park, one stop, and a landscape that changes three times. The whole route, stage by stage, is in {a}how to get to the White Desert{/a}.",
+   "t": "Ut til {a}Bahariya-oasen{/a} og videre til Den hvite ørkenen selv, med ett stopp og et landskap som endrer seg tre ganger. Hele ruten, etappe for etappe, er i {a}hvordan komme til Den hvite ørkenen{/a}."
+  },
+  {
+   "key": "eyebrow.p[39].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "You stop there for lunch, and the 4x4 takes over from the road vehicle. The last part is the part you came for: the dark hills of the Black Desert, the cold spring, Crystal Mountain, the cliffs of Agabat Valley, and then the ground turns white and you are in the White Desert with the light going down. The order of the stops, and what each one looks like, is in the {a}Black Desert guide{/a}.",
+   "t": "Der stopper dere for lunsj, og 4x4-en overtar etter bilen fra Kairo. Den siste delen er den du kom for: de mørke åsene i Den svarte ørkenen, den kalde kilden, Krystallfjellet, klippene i Agabat-dalen, og så blir bakken hvit og du er i Den hvite ørkenen mens lyset går ned. Rekkefølgen på stoppene, og hvordan hvert av dem ser ut, er i {a}guiden til Den svarte ørkenen{/a}."
+  },
+  {
+   "key": "eyebrow.p[40].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "What you do not need is your own tent, sleeping bag or cooking gear, because all of it is there. The detailed list, including what the camp provides and what people forget, is in {a}what to pack for White Desert camping{/a}.",
+   "t": "Det du ikke trenger, er eget telt, egen sovepose eller kokekar, for alt står der. Den detaljerte listen, med hva leiren har og hva folk glemmer, er i {a}hva du bør pakke for teltovernatting i Den hvite ørkenen{/a}."
+  },
+  {
+   "key": "eyebrow.p[41].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "The 2-day trip is one price per person; the 3-day trips depend on your date and the size of your group, and the price is confirmed on WhatsApp before you book; the moving parts are explained on the {a}White Desert tour price{/a} page. You pay after the trip, and nothing is paid in advance.",
+   "t": "To-dagersturen har én pris per person; tre-dagersturene avhenger av datoen og størrelsen på gruppen, og prisen bekreftes på WhatsApp før du bestiller; delene som påvirker prisen, er forklart på siden {a}prisen for turen til Den hvite ørkenen{/a}. Du betaler etter turen, og ingenting betales på forhånd."
+  },
+  {
+   "key": "eyebrow.h2[12].mixed",
+   "tag": "h2",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "The reserve, {a}the checkpoint{/a}, and what is arranged for you",
+   "t": "Det vernede området, {a}kontrollposten{/a}, og hva som er ordnet for deg"
+  },
+  {
+   "key": "eyebrow.p[42].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "The full explanation of the park, what it protects and how the rules work in practice is in the {a}White Desert National Park guide{/a}.",
+   "t": "Den fulle forklaringen på området, hva det beskytter og hvordan reglene virker i praksis, er i {a}guiden til det vernede ørkenområdet{/a}."
+  },
+  {
+   "key": "eyebrow.p[43].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{b}The first day is movement.{/b} You are collected around 07:00 from the address you gave us, and for about four hours the trip is a car, a window and the desert road, with one stop on the way. Nothing happens, and that is part of it: the city thins out, the colour changes, and by the time you reach Bahariya around midday you have already left Cairo behind. Then the 4x4 takes over, and the afternoon becomes the Black Desert, the cold spring, the crystal mountain and the valley of Agabat, one after another, until the chalk appears and the light goes soft.",
+   "t": "{b}Den første dagen er bevegelse.{/b} Du hentes rundt 07:00 på adressen du oppga, og så er turen en bil, et vindu og ørkenveien, med ett stopp underveis. Det skjer ingenting, og det er en del av poenget: byen tynnes ut, fargen endres, og når du er framme ved Bahariya rundt midt på dagen, har du allerede lagt Kairo bak deg. Så overtar 4x4-en, og ettermiddagen blir Den svarte ørkenen, den kalde kilden, Krystallfjellet og Agabat-dalen, det ene etter det andre, til krittet dukker opp og lyset blir mykt."
+  },
+  {
+   "key": "eyebrow.p[44].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{b}The evening is the point.{/b} Dinner is cooked on the fire at camp. After it there is tea, and then very little: no screen, no schedule, a sky with no town under it. Most people talk for an hour and then go quiet without noticing. More on what a camp night is like, and why it is the part people remember, in {a}an evening in the desert{/a}.",
+   "t": "{b}Kvelden er poenget.{/b} Middagen lages på bålet i leiren. Etterpå er det te, og så svært lite: ingen skjerm, ingen plan, en himmel uten by under. De fleste snakker en time og blir så stille uten å merke det. Mer om hvordan en natt i leiren er, og hvorfor det er den folk husker, i {a}en kveld i ørkenen{/a}."
+  },
+  {
+   "key": "eyebrow.p[45].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{b}The second day is short and bright.{/b} Sunrise comes early, the formations are low and long-shadowed, and the guide walks you through the mushrooms and the chicken before breakfast is over. Then it is back through Bahariya and onto the road, and you are at the same address in Cairo between 17:00 and 18:00.",
+   "t": "{b}Den andre dagen er kort og lys.{/b} Soloppgangen kommer tidlig, formasjonene er lave med lange skygger, og guiden går gjennom soppene og kyllingen før frokosten er over. Så går det tilbake gjennom Bahariya og ut på veien, og du er på samme adresse i Kairo mellom 17:00 og 18:00."
+  },
+  {
+   "key": "wmo-body.summary[0].mixed",
+   "tag": "summary",
+   "section": "wmo-body",
+   "kind": "mixed",
+   "en": "{span}02{/span}{span}The two days, hour by hour{/span}{span}1 section{/span}{span}+{/span}",
+   "t": "{span}02{/span}{span}De to dagene, time for time{/span}{span}1 avsnitt{/span}{span}+{/span}"
+  },
+  {
+   "key": "wmo-body.summary[1].mixed",
+   "tag": "summary",
+   "section": "wmo-body",
+   "kind": "mixed",
+   "en": "{span}04{/span}{span}The night sky, and the photographs{/span}{span}3 sections{/span}{span}+{/span}",
+   "t": "{span}04{/span}{span}Nattehimmelen, og bildene{/span}{span}3 avsnitt{/span}{span}+{/span}"
+  },
+  {
+   "key": "gal.summary[0].mixed",
+   "tag": "summary",
+   "section": "gal",
+   "kind": "mixed",
+   "en": "{span}05{/span}{span}Cold, wind, and the month you pick{/span}{span}4 sections{/span}{span}+{/span}",
+   "t": "{span}05{/span}{span}Kulde, vind og måneden du velger{/span}{span}4 avsnitt{/span}{span}+{/span}"
+  },
+  {
+   "key": "wmo-body.p[53].mixed",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "mixed",
+   "en": "May is already hot, and {a}June to September{/a} is regularly 35-38°C by day. Trips are possible on request, but the honest advice is to come in the other half of the year.",
+   "t": "Mai er allerede varm, og {a}juni til september{/a} ligger jevnt på 35–38 °C om dagen. Turer er mulige etter avtale, men det ærlige rådet er å komme i den andre halvdelen av året."
+  },
+  {
+   "key": "wmo-body.p[54].mixed",
+   "tag": "p",
+   "section": "wmo-body",
+   "kind": "mixed",
+   "en": "The season runs from October to May. Summer dates are on request, and the middle of summer changes the shape of the day because the heat moves everything to the early morning and the evening. If you are choosing between months rather than fixing a date, {a}the best time to visit the White Desert{/a} sets out what each season actually feels like.",
+   "t": "Vi kjører i de kjølige månedene. Sommerdatoer er etter avtale, og midt på sommeren endrer formen på dagen seg, fordi varmen flytter alt til tidlig morgen og kveld. Skal du velge mellom måneder i stedet for å feste en dato, beskriver {a}den beste tiden å besøke Den hvite ørkenen{/a} hvordan hver årstid faktisk føles."
+  },
+  {
+   "key": "wmo-body.summary[2].mixed",
+   "tag": "summary",
+   "section": "wmo-body",
+   "kind": "mixed",
+   "en": "{span}06{/span}{span}Safety, and what is arranged for you{/span}{span}3 sections{/span}{span}+{/span}",
+   "t": "{span}06{/span}{span}Sikkerhet, og hva som er ordnet for deg{/span}{span}3 avsnitt{/span}{span}+{/span}"
+  },
+  {
+   "key": "wmo-body.summary[3].mixed",
+   "tag": "summary",
+   "section": "wmo-body",
+   "kind": "mixed",
+   "en": "{span}07{/span}{span}Money, booking and dates{/span}{span}1 section{/span}{span}+{/span}",
+   "t": "{span}07{/span}{span}Penger, bestilling og datoer{/span}{span}1 avsnitt{/span}{span}+{/span}"
+  },
+  {
+   "key": "wmo-body.summary[4].mixed",
+   "tag": "summary",
+   "section": "wmo-body",
+   "kind": "mixed",
+   "en": "{span}09{/span}{span}The people, and the questions people ask{/span}{span}1 section{/span}{span}+{/span}",
+   "t": "{span}09{/span}{span}Folkene, og spørsmålene folk stiller{/span}{span}1 avsnitt{/span}{span}+{/span}"
+  },
+  {
+   "key": "two-or-three.p[1].mixed",
+   "tag": "p",
+   "section": "two-or-three",
+   "kind": "mixed",
+   "en": "If your dates are fixed and short, the two-day trip is the one to take: it leaves Cairo at about 07:00 on day 1 and puts you back at your address around 17:00-18:00 on day 2, which fits a stay of any length. If you have a day to spare and want the oasis as well as the chalk, the three-day programmes are on {a}White Desert Explorer{/a} and {a}White Desert and Bahariya{/a}.",
+   "t": "Er datoene dine faste og korte, er to-dagersturen den du bør ta: den forlater Kairo rundt 07:00 dag 1 og setter deg av på adressen din rundt 17:00–18:00 dag 2, som passer uansett hvor lenge du blir. Har du en dag til overs og vil ha oasen i tillegg til krittet, er tre-dagersprogrammene på {a}White Desert Explorer{/a} og {a}Den hvite ørkenen og Bahariya{/a}."
+  },
+  {
+   "key": "private-shared.p[1].mixed",
+   "tag": "p",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "Every program starts and ends at any address in Cairo you choose, with the same Bedouin team and the same 4x4. If you would rather add a full day in Bahariya Oasis on the way back, that is the {a}three-day White Desert and Bahariya programme{/a}.",
+   "t": "Hvert program starter og slutter på en adresse i Kairo du velger, med samme beduinske team og samme 4x4. Vil du heller legge til en hel dag i Bahariya-oasen på vei tilbake, er det {a}tre-dagersprogrammet for Den hvite ørkenen og Bahariya{/a}."
+  },
+  {
+   "key": "private-shared.li[0].mixed",
+   "tag": "li",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "{b}01 · White Desert Safari{/b} · 2 Days / One Night Camping — {span}you are here{/span}",
+   "t": "{b}01 · Safari i Den hvite ørkenen{/b} · 2 dager / 1 natt i telt — {span}du er her{/span}"
+  },
+  {
+   "key": "private-shared.li[1].mixed",
+   "tag": "li",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "{a}02 · White Desert Explorer{/a} · 3 days / 2 nights",
+   "t": "{a}02 · White Desert Explorer{/a} · 3 dager / 2 netter"
+  },
+  {
+   "key": "private-shared.li[2].mixed",
+   "tag": "li",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "{a}03 · White Desert & Bahariya Adventure{/a} · 3 days / 2 nights",
+   "t": "{a}03 · Den hvite ørkenen og Bahariya{/a} · 3 dager / 2 netter"
+  },
+  {
+   "key": "private-shared.li[3].mixed",
+   "tag": "li",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "{a}04 · White Desert, Bahariya & Gara Cave{/a} · 3 days / 2 nights",
+   "t": "{a}04 · Den hvite ørkenen, Bahariya og Gara-hulen{/a} · 3 dager / 2 netter"
+  },
+  {
+   "key": "private-shared.li[4].mixed",
+   "tag": "li",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "{a}Both deserts in two days{/a} · the Black Desert and the White Desert on one route",
+   "t": "{a}Begge ørknene på to dager{/a} · Den svarte og den hvite ørkenen på én rute"
+  },
+  {
+   "key": "private-shared.li[5].mixed",
+   "tag": "li",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "{a}Bahariya Oasis tour{/a} · the oasis as a place, and how it fits the trip",
+   "t": "{a}Tur til Bahariya-oasen{/a} · oasen som sted, og hvordan den passer inn i turen"
+  },
+  {
+   "key": "private-shared.li[6].mixed",
+   "tag": "li",
+   "section": "private-shared",
+   "kind": "mixed",
+   "en": "{a}White Desert Egypt tour{/a} · the same two days, described as a tour",
+   "t": "{a}Tur til Den hvite ørkenen i Egypt{/a} · de samme to dagene, beskrevet som en tur"
+  },
+  {
+   "key": "stars.p[3].mixed",
+   "tag": "p",
+   "section": "stars",
+   "kind": "mixed",
+   "en": "{b}Anaëlle O{/b} · TripAdvisor, November 2026",
+   "t": "{b}Anaëlle O{/b} · TripAdvisor, november 2026"
+  },
+  {
+   "key": "stars.p[4].mixed",
+   "tag": "p",
+   "section": "stars",
+   "kind": "mixed",
+   "en": "{b}Flo K{/b} · TripAdvisor, November 2026",
+   "t": "{b}Flo K{/b} · TripAdvisor, november 2026"
+  },
+  {
+   "key": "stars.p[5].mixed",
+   "tag": "p",
+   "section": "stars",
+   "kind": "mixed",
+   "en": "{b}Mehmetcan K{/b} · TripAdvisor, October 2026",
+   "t": "{b}Mehmetcan K{/b} · TripAdvisor, oktober 2026"
+  },
+  {
+   "key": "stars.p[6].mixed",
+   "tag": "p",
+   "section": "stars",
+   "kind": "mixed",
+   "en": "Wondering where the money goes? Read {a}what a White Desert overnight from Cairo really costs{/a}, line by line.",
+   "t": "Lurer du på hvor pengene går? Les {a}hva en overnatting i Den hvite ørkenen fra Kairo egentlig koster{/a}, post for post."
+  },
+  {
+   "key": "eyebrow.p[46].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "Message us on WhatsApp at +20 127 822 0004 and we reply with the price, open dates and everything you need. See {a}what is included and what is not{/a}, and the full {a}booking, payment and cancellation policy{/a}.",
+   "t": "Skriv til oss på WhatsApp +20 127 822 0004, så svarer vi med prisen, ledige datoer og alt du trenger. Se {a}hva som er inkludert og ikke{/a}, og de fulle {a}bestillings-, betalings- og avbestillingsvilkårene{/a}."
+  },
+  {
+   "key": "eyebrow.p[47].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "We pick you up at any address in Cairo you choose around 7:00 on day 1 and drop you back there around 17:00-18:00 on day 2. If you want the pickup spelled out, including addresses outside the centre and the airport, read {a}how pickup in Cairo works{/a}. If you are arriving on a layover, read {a}whether the desert fits your stop{/a}.",
+   "t": "Vi henter deg på en adresse i Kairo du velger, rundt 07:00 dag 1, og setter deg av der igjen rundt 17:00–18:00 dag 2. Vil du ha hentingen forklart i detalj, også adresser utenfor sentrum og flyplassen, les {a}hvordan hentingen i Kairo fungerer{/a}. Kommer du på en mellomlanding, les {a}om ørkenen passer med stoppet ditt{/a}."
+  },
+  {
+   "key": "eyebrow.p[48].mixed",
+   "tag": "p",
+   "section": "eyebrow",
+   "kind": "mixed",
+   "en": "{a}Download the 2-day trip as a PDF{/a}",
+   "t": "{a}Last ned to-dagersturen som PDF{/a}"
+  },
+  {
+   "key": "wrap.p[8].mixed",
+   "tag": "p",
+   "section": "wrap",
+   "kind": "mixed",
+   "en": "{a}Ask us on WhatsApp →{/a}",
+   "t": "{a}Spør oss på WhatsApp →{/a}"
+  },
+  {
+   "key": "wrap.div[12].mixed",
+   "tag": "div",
+   "section": "wrap",
+   "kind": "mixed",
+   "en": "{b}Why travelers trust us:{/b} · Bedouin-run, local White Desert guides · 5.0 from 15 reviews, {a}read them{/a} · Based at Al Bawiti, Bahariya Oasis",
+   "t": "{b}Derfor stoler gjestene på oss:{/b} · Beduinske lokale guider i Den hvite ørkenen · 5,0 fra 15 omtaler, {a}les dem{/a} · Basert i Al Bawiti, Bahariya-oasen"
+  },
+  {
+   "key": "footnav.div[0].mixed",
+   "tag": "div",
+   "section": "footnav",
+   "kind": "mixed",
+   "en": "{a}All guides{/a}",
+   "t": "{a}Alle guider{/a}"
+  },
+  {
+   "key": "footguides.div[0].mixed",
+   "tag": "div",
+   "section": "footguides",
+   "kind": "mixed",
+   "en": "{a}Instagram{/a}{a}Facebook{/a}{a}TripAdvisor{/a}{a}WhatsApp +20 127 822 0004{/a} {span}·{/span} {a}LINE{/a} {span}·{/span} {a}KakaoTalk{/a}",
+   "t": "{a}Instagram{/a}{a}Facebook{/a}{a}TripAdvisor{/a}{a}WhatsApp +20 127 822 0004{/a} {span}·{/span} {a}LINE{/a} {span}·{/span} {a}KakaoTalk{/a}"
+  },
+  {
+   "key": "social.div[0].mixed",
+   "tag": "div",
+   "section": "social",
+   "kind": "mixed",
+   "en": "Find us on: {a}Brownbook{/a} {span}·{/span} {a}Tradel{/a} {span}·{/span} {a}Linktree{/a} {span}·{/span} {a}Flickr{/a} {span}·{/span} {a}Reddit{/a} {span}·{/span} {a}Atlas Obscura{/a} {span}·{/span} {a}WorldTourOperators{/a} {span}·{/span} {a}Storeboard{/a} {span}·{/span} {a}LinkCentre{/a}",
+   "t": "Finn oss på: {a}Brownbook{/a} {span}·{/span} {a}Tradel{/a} {span}·{/span} {a}Linktree{/a} {span}·{/span} {a}Flickr{/a} {span}·{/span} {a}Reddit{/a} {span}·{/span} {a}Atlas Obscura{/a} {span}·{/span} {a}WorldTourOperators{/a} {span}·{/span} {a}Storeboard{/a} {span}·{/span} {a}LinkCentre{/a}"
+  },
+  {
+   "key": "social.div[1].mixed",
+   "tag": "div",
+   "section": "social",
+   "kind": "mixed",
+   "en": "{a}{/a} {span}·{/span} {a}White Desert National Park{/a} {span}·{/span} {a}Black and White Desert{/a}",
+   "t": "{a}{/a} {span}·{/span} {a}Det vernede området i Den hvite ørkenen{/a} {span}·{/span} {a}Den svarte og den hvite ørkenen{/a}"
+  },
+  {
+   "key": "foot-meta.div[0].mixed",
+   "tag": "div",
+   "section": "foot-meta",
+   "kind": "mixed",
+   "en": "{span}★ 5.0 on TripAdvisor · We answer on WhatsApp within 10 minutes, 24 hours a day.{/span}{a}Free guide (PDF){/a}",
+   "t": "{span}★ 5,0 på TripAdvisor · Vi svarer på WhatsApp innen 10 minutter, hele døgnet.{/span}{a}Gratis guide (PDF){/a}"
+  },
+  {
+   "key": "waCta.div[0].mixed",
+   "tag": "div",
+   "section": "waCta",
+   "kind": "mixed",
+   "en": "{a}All pages{/a}",
+   "t": "{a}Alle sider{/a}"
+  },
+  {
+   "key": "nav-right.cta[0].label",
+   "tag": "cta",
+   "section": "nav-right",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "t": "Bestill på WhatsApp"
+  },
+  {
+   "key": "ewd-top-price.cta[0].label",
+   "tag": "cta",
+   "section": "ewd-top-price",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "t": "Bestill på WhatsApp"
+  },
+  {
+   "key": "sub.cta[0].label",
+   "tag": "cta",
+   "section": "sub",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "t": "Bestill på WhatsApp"
+  },
+  {
+   "key": "wrap.cta[0].label",
+   "tag": "cta",
+   "section": "wrap",
+   "kind": "label",
+   "en": "Book on WhatsApp",
+   "t": "Bestill på WhatsApp"
+  },
+  {
+   "key": "sub.run[0].run",
+   "tag": "run",
+   "section": "sub",
+   "kind": "run",
+   "en": "Prefer email?",
+   "t": "Foretrekker du e-post?"
+  },
+  {
+   "key": "wmo-body.run[0].run",
+   "tag": "run",
+   "section": "wmo-body",
+   "kind": "run",
+   "en": "Dozens of small hills and mesas capped with dark volcanic rock and iron-rich stone, scattered over orange sand, roughly 50 km along the desert road toward Farafra. From a distance the whole landscape looks dusted black. You can climb one of the smaller hills for a panorama over the dark cones.",
+   "t": "Dusinvis av små åser og mesaer med mørk vulkansk stein og jernrik stein, spredt over oransje sand langs ørkenveien mot Farafra. På avstand ser hele landskapet ut som det er støvet svart. Du kan klatre opp på en av de mindre åsene for panorama over de mørke kjeglene."
+  },
+  {
+   "key": "wmo-body.run[1].run",
+   "tag": "run",
+   "section": "wmo-body",
+   "kind": "run",
+   "en": "A natural spring between the dunes, a cold swim or a stretch of the legs in the middle of the drive.",
+   "t": "En naturlig kilde mellom dynene, et kaldt bad eller en strekk på beina midt i kjøreturen."
+  },
+  {
+   "key": "wmo-body.run[2].run",
+   "tag": "run",
+   "section": "wmo-body",
+   "kind": "run",
+   "en": "A ridge of natural quartz in the sand, and the point where the light starts to behave differently.",
+   "t": "En rygg av naturlig kvarts i sanden, og punktet der lyset begynner å oppføre seg annerledes."
+  },
+  {
+   "key": "wmo-body.run[3].run",
+   "tag": "run",
+   "section": "wmo-body",
+   "kind": "run",
+   "en": "The golden cliffs, and the last stop before the ground turns white.",
+   "t": "De gylne klippene, og siste stopp før bakken blir hvit."
+  },
+  {
+   "key": "wmo-body.run[4].run",
+   "tag": "run",
+   "section": "wmo-body",
+   "kind": "run",
+   "en": "From Cairo it is",
+   "t": "Fra Kairo er det"
+  },
+  {
+   "key": "wmo-body.run[5].run",
+   "tag": "run",
+   "section": "wmo-body",
+   "kind": "run",
+   "en": "in a week that is otherwise pyramids and museums: leave in the morning, sleep in the desert, and be back the next evening with a day and a half to spare. From Luxor or Hurghada the logistics are longer, and we run separate pages for those routes because the pickup and the driving time are different. From Alexandria it is a long day before the trip even starts.",
+   "t": "i en uke som ellers er pyramider og museer: dra om morgenen, sov i ørkenen, og vær tilbake neste kveld med halvannen dag til overs. Fra Luxor eller Hurghada er logistikken lengre, og vi har egne sider for de rutene fordi hentingen og kjøretiden er annerledes. Fra Alexandria er det en lang dag før turen i det hele tatt begynner."
+  },
+  {
+   "key": "wrap.run[0].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "Your browser cannot play this video.",
+   "t": "Nettleseren din kan ikke spille av denne videoen."
+  },
+  {
+   "key": "stars.run[0].run",
+   "tag": "run",
+   "section": "stars",
+   "kind": "run",
+   "en": "We are listed on TripAdvisor as",
+   "t": "Vi står på TripAdvisor som"
+  },
+  {
+   "key": "stars.run[1].run",
+   "tag": "run",
+   "section": "stars",
+   "kind": "run",
+   "en": "in Bahariya Oasis. Every review is from travelers who did this trip with us.",
+   "t": "i Bahariya-oasen. Hver omtale er fra gjester som har gjort denne turen med oss."
+  },
+  {
+   "key": "wrap.run[1].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "Travelled with us?",
+   "t": "Har du reist med oss?"
+  },
+  {
+   "key": "wrap.run[2].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": ". It helps other travellers find us.",
+   "t": ". Det hjelper andre reisende å finne oss."
+  },
+  {
+   "key": "wrap.run[3].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": ": what it is, where it is and how a visit works",
+   "t": ": hva det er, hvor det ligger og hvordan et besøk foregår"
+  },
+  {
+   "key": "wrap.run[4].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the honest answer, including who should skip it.",
+   "t": "– det ærlige svaret, også hvem som bør hoppe over det."
+  },
+  {
+   "key": "wrap.run[5].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the night section on its own, hour by hour.",
+   "t": "– natten for seg, time for time."
+  },
+  {
+   "key": "wrap.run[6].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- month by month, and what the khamsin does to a date.",
+   "t": "– måned for måned, og hva khamsin gjør med en dato."
+  },
+  {
+   "key": "wrap.run[7].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the short list, and what to leave at the hotel.",
+   "t": "– den korte listen, og hva du kan la ligge på hotellet."
+  },
+  {
+   "key": "wrap.run[8].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the volcanic hills and the cold spring on the way in.",
+   "t": "– de vulkanske åsene og den kalde kilden på vei inn."
+  },
+  {
+   "key": "wrap.run[9].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- what changes the cost, and what each program includes.",
+   "t": "– hva som endrer prisen, og hva hvert program inneholder."
+  },
+  {
+   "key": "wrap.run[10].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the camp and the chalk rocks around it.",
+   "t": "– leiren og krittsteinene rundt den."
+  },
+  {
+   "key": "wrap.run[11].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- two nights, one of them at the cave.",
+   "t": "– to netter, én av dem ved hulen."
+  },
+  {
+   "key": "wrap.run[12].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- where we can meet you, and when.",
+   "t": "– hvor vi kan møte deg, og når."
+  },
+  {
+   "key": "wrap.run[13].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- what the sky does after dark.",
+   "t": "– hva himmelen gjør etter mørkets frambrudd."
+  },
+  {
+   "key": "wrap.run[14].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- for travellers carrying a camera.",
+   "t": "– for reisende med kamera."
+  },
+  {
+   "key": "wrap.run[15].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- practical answers before you book.",
+   "t": "– praktiske svar før du bestiller."
+  },
+  {
+   "key": "wrap.run[16].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- what guests wrote afterwards.",
+   "t": "– hva gjestene skrev etterpå."
+  },
+  {
+   "key": "wrap.run[17].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- weather, roads, luggage, dates.",
+   "t": "– vær, veier, bagasje, datoer."
+  },
+  {
+   "key": "wrap.run[18].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the 31 December departure.",
+   "t": "– avgangen 31. desember."
+  },
+  {
+   "key": "wrap.run[19].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- February nights under the stars.",
+   "t": "– februarnetter under stjernene."
+  },
+  {
+   "key": "wrap.run[20].run",
+   "tag": "run",
+   "section": "wrap",
+   "kind": "run",
+   "en": "- the 7 January dates.",
+   "t": "– datoene 7. januar."
+  },
+  {
+   "key": "foot-meta.run[0].run",
+   "tag": "run",
+   "section": "foot-meta",
+   "kind": "run",
+   "en": "9 Othman El Aref Street, Bawiti, Bahariya Oasis, Giza Governorate, Egypt",
+   "t": "Othman El Aref-gaten 9, Bawiti, Bahariya-oasen, Giza, Egypt"
+  },
+  {
+   "key": "foot-meta.run[1].run",
+   "tag": "run",
+   "section": "foot-meta",
+   "kind": "run",
+   "en": "WhatsApp",
+   "t": "WhatsApp"
+  }
+ ]
+}
