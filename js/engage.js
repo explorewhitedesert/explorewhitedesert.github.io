@@ -400,7 +400,8 @@ var iv=0,ticks=0;try{iv=setInterval(function(){ticks++;chk();if(ticks>40)clearIn
 document.addEventListener('toggle',function(){setTimeout(chk,120);},true);})();
 
 /* EWD real-visit counter loader: the counter itself is served from the worker so it can change without a site commit. */
-(function(){try{if(document.getElementById('ewd-vc'))return;var s=document.createElement('script');s.id='ewd-vc';s.defer=true;s.src='https://ewd-visits.touroperator256.workers.dev/c.js';document.head.appendChild(s);}catch(e){}})();
+(function(){function go(){if(document.getElementById('ewd-vc')||document.querySelector('script[src^="https://ewd-visits.touroperator256.workers.dev/c.js"]'))return;var s=document.createElement('script');s.id='ewd-vc';s.defer=true;s.src='https://ewd-visits.touroperator256.workers.dev/c.js';document.head.appendChild(s);}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go,{once:true});else go();})();
+(function(){if(document.getElementById('ewd-wa-bar-lib'))return;var s=document.createElement('script');s.id='ewd-wa-bar-lib';s.defer=true;s.src='/js/wa-bar.js?v=20261218a';document.head.appendChild(s);})();
 
 /* hero button gate: while the hero's own button is on screen the sticky bar stays out of the way,
    so the same call to action is never offered twice at once (Kareem, 16 Dec) */
