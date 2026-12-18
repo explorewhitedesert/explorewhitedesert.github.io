@@ -23,7 +23,8 @@
 "tr": {"h":"Tarihinizi yazın","name":"Adınız","date":"Tarihiniz","people":"Kişi sayısı","phone":"Telefon","send":"Talep gönder","sending":"Gönderiliyor...","ok":"Teşekkürler. Talebiniz bize ulaştı, bir iş günü içinde yanıt veriyoruz.","err":"Gönderilemedi. Tekrar deneyin ya da whitedesert813@gmail.com adresine yazın.","fill":"Adınızı ve telefon numaranızı ekleyin."},
 "ja": {"h":"ご希望日をお知らせください","name":"お名前","date":"ご希望日","people":"人数","phone":"電話番号","send":"問い合わせを送信","sending":"送信中...","ok":"ありがとうございます。お問い合わせを受け付けました。1営業日以内にご返信します。","err":"送信できませんでした。もう一度お試しいただくか、whitedesert813@gmail.com までご連絡ください。","fill":"お名前と電話番号をご記入ください。"},
 "ko": {"h":"날짜를 알려주세요","name":"이름","date":"날짜","people":"인원","phone":"전화번호","send":"문의 보내기","sending":"보내는 중...","ok":"감사합니다. 문의가 접수되었고 영업일 기준 1일 이내에 답변드립니다.","err":"전송되지 않았습니다. 다시 시도하시거나 whitedesert813@gmail.com 으로 연락 주세요.","fill":"이름과 전화번호를 입력해 주세요."},
-"zh": {"h":"告诉我们您的日期","name":"姓名","date":"日期","people":"人数","phone":"电话","send":"发送咨询","sending":"发送中...","ok":"谢谢。您的咨询已收到，我们会在一个工作日内回复。","err":"没有发送成功。请再试一次，或发邮件到 whitedesert813@gmail.com。","fill":"请填写姓名和电话号码。"}
+"zh": {"h":"告诉我们您的日期","name":"姓名","date":"日期","people":"人数","phone":"电话","send":"发送咨询","sending":"发送中...","ok":"谢谢。您的咨询已收到，我们会在一个工作日内回复。","err":"没有发送成功。请再试一次，或发邮件到 whitedesert813@gmail.com。","fill":"请填写姓名和电话号码。"},
+"no": {"h":"Velg en dato","name":"Navnet ditt","date":"Datoen din","people":"Antall personer","phone":"WhatsApp-nummer","send":"Send","sending":"Sender …","ok":"Du får en referanse, og vi bekrefter på WhatsApp.","err":"Det ble ikke sendt. Prøv igjen, eller skriv til oss på whitedesert813@gmail.com.","fill":"Legg inn navn og telefonnummer."}
   };
   var L = (document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
   var T = MSGS[L] || MSGS.en;
