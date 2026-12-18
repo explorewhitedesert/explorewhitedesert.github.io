@@ -48,7 +48,10 @@
   function post(type, details, place) {
     try {
       var s = JSON.stringify({
-        k: 'lead', e: type, did: deviceId(), p: location.pathname,
+        /* interim (2026-12-18 19:35): the worker has no lead branch and answers ok without storing,
+           so the lead rides in as a tap with an unmistakable page marker. Counting rules: any row
+           whose page starts with LEAD: is a lead and is never counted as a tap. */
+        k: 'tap', e: type, did: deviceId(), p: 'LEAD:' + location.pathname,
         c: cty || '?', pl: place || '', lg: navigator.language || '?',
         src: source(), t: new Date().toISOString(), d: details
       });
