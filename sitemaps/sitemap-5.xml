@@ -760,4 +760,10 @@
   <loc>https://explorewhitedesert.com/da/hvide-orken-safari-4-dage/</loc>
   <lastmod>2026-12-19</lastmod>
  </url>
+<url>
+  <loc>https://explorewhitedesert.com/white-desert-photos/</loc>
+  <lastmod>2026-12-19</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://explorewhitedesert.com/white-desert-photos/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/white-desert-photos/"/>
+ </url>
 </urlset>

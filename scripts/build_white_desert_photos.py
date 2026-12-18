@@ -142,8 +142,7 @@ def main():
     head = sub1(r'<link rel="canonical" href="[^"]*">',
                 '<link rel="canonical" href="%s">' % URL, head)
     head = re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">\s*', '', head)
-    head = sub1(r'<meta name="robots" content="[^"]*">',
-                '<meta name="robots" content="noindex, follow">', head)
+    # indexable: the page is approved, so it keeps the site's normal robots tag
     head = sub1(r'<meta property="og:title" content="[^"]*">',
                 '<meta property="og:title" content="%s">' % html.escape(TITLE, quote=True), head)
     head = sub1(r'<meta property="og:description" content="[^"]*">',
