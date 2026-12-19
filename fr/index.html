@@ -749,13 +749,13 @@ start();
     f.addEventListener('submit',function(e){
       e.preventDefault();
       var d=f.date.value||'',p=f.people.value||'2',nm=(f.name.value||'').trim(),pk=(f.pickup.value||'').trim();
-      var t="Hi Explore White Desert! Je souhaite réserver un safari dans le Désert Blanc depuis Le Caire.";
-      if(f.unsure.checked){var dy=f.days?(f.days.value||'').trim():'';t+="\nDate: not sure yet"+(dy?", these are the days I'm looking at: "+dy:"");}
-      else if(d){t+="\nDate: "+d;}
-      else {t+="\nDate: not set yet";}
-      if(!p||+p<1){p='1';}if(f.people){f.people.value=p;}t+="\nPeople: "+p;
-      if(nm){t+="\nName: "+nm;}
-      if(pk){t+="\nPickup in Cairo: "+pk;}
+      var t="Bonjour Explore White Desert! Je souhaite réserver un safari dans le Désert Blanc depuis Le Caire.";
+      if(f.unsure.checked){var dy=f.days?(f.days.value||'').trim():'';t+="\n"+"Je ne connais pas encore ma date"+(dy?", "+"Votre date"+": "+dy:"");}
+      else if(d){t+="\n"+"Votre date"+": "+d;}
+      else {t+="\n"+"Je ne connais pas encore ma date";}
+      if(!p||+p<1){p='1';}if(f.people){f.people.value=p;}t+="\n"+"Personnes"+": "+p;
+      if(nm){t+="\n"+"Votre nom"+": "+nm;}
+      if(pk){t+="\n"+"Où vous prendre au Caire"+": "+pk;}
       window.location.href='https://wa.me/201278220004?text=Bonjour%20%21%20J%27ai%20lu%20la%20page%20%C2%AB%20D%C3%A9sert%20Blanc%20en%20%C3%89gypte%20depuis%20Le%20Caire%20%3A%202%20jours%2C%201%20nuit%20%C2%BB%20sur%20explorewhitedesert.com%20et%20je%20voudrais%20demander%20les%20dates%20et%20le%20prix.&utm_source=website&utm_medium=whatsapp&utm_campaign='+encodeURIComponent(location.pathname.replace(/^\/|\/$/g,'').replace(/\//g,'-')||'home');
     });
     if(f.unsure&&f.days){var dg=f.days.parentNode;var tg=function(){dg.hidden=!f.unsure.checked;};f.unsure.addEventListener('change',tg);tg();}

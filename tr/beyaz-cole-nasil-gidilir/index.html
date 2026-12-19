@@ -222,13 +222,13 @@ window.addEventListener('load',go);setTimeout(go,700);
     f.addEventListener('submit',function(e){
       e.preventDefault();
       var d=f.date.value||'',p=f.people.value||'2',nm=(f.name.value||'').trim(),pk=(f.pickup.value||'').trim();
-      var t="Hi Explore White Desert! Kahire'den Beyaz Çöl safarisi rezervasyonu yapmak istiyorum.";
-      if(f.unsure.checked){var dy=f.days?(f.days.value||'').trim():'';t+="\nDate: not sure yet"+(dy?", these are the days I'm looking at: "+dy:"");}
-      else if(d){t+="\nDate: "+d;}
-      else {t+="\nDate: not set yet";}
-      if(!p||+p<1){p='1';}if(f.people){f.people.value=p;}t+="\nPeople: "+p;
-      if(nm){t+="\nName: "+nm;}
-      if(pk){t+="\nPickup in Cairo: "+pk;}
+      var t="Merhaba, Explore White Desert! Kahire'den Beyaz Çöl safarisi rezervasyonu yapmak istiyorum.";
+      if(f.unsure.checked){var dy=f.days?(f.days.value||'').trim():'';t+="\n"+"Tarihim henüz belli değil"+(dy?", "+"Tarihiniz"+": "+dy:"");}
+      else if(d){t+="\n"+"Tarihiniz"+": "+d;}
+      else {t+="\n"+"Tarihim henüz belli değil";}
+      if(!p||+p<1){p='1';}if(f.people){f.people.value=p;}t+="\n"+"Kişi sayısı"+": "+p;
+      if(nm){t+="\n"+"Adınız"+": "+nm;}
+      if(pk){t+="\n"+"Sizi Kahire'de nereden alalım"+": "+pk;}
       window.location.href='https://wa.me/201278220004?text='+encodeURIComponent(t)+'&utm_source=website&utm_medium=whatsapp&utm_campaign='+encodeURIComponent(location.pathname.replace(/^\/|\/$/g,'').replace(/\//g,'-')||'home');
     });
     if(f.unsure&&f.days){var dg=f.days.parentNode;var tg=function(){dg.hidden=!f.unsure.checked;};f.unsure.addEventListener('change',tg);tg();}
