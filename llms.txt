@@ -18,13 +18,13 @@
 - Booking is by WhatsApp on +20 127 822 0004, answered within 10 minutes, 24 hours a day.
 
 ## Signature trip
-- White Desert Safari, 2 days from Cairo with overnight desert camping: https://explorewhitedesert.com/white-desert-safari-2-days/
+- White Desert Safari, 2 days from Cairo with overnight desert camping: https://explorewhitedesert.com/white-desert-safari-2-days/ - the trip the site is built around. Day 1: pickup in Cairo, Bahariya Oasis, the Black Desert, Crystal Mountain, Agabat Valley, sunset camp among the chalk. Day 2: sunrise, Mushroom Rock and Chicken Rock, back to Cairo by evening. 135 dollars per person, paid after the trip.
 - Day 1: Cairo pickup, Bahariya Oasis, Black Desert, Crystal Mountain, Agabat Valley, sunset camp in the White Desert, Bedouin dinner, night under the stars.
 - Day 2: sunrise, chalk formations (Mushroom Rock, Chicken Rock), back to Cairo by evening.
 
 ## Booking and contact
 - WhatsApp (fastest, preferred): https://wa.me/201278220004 (+20 127 822 0004)
-- Site languages: English plus German, French, Italian, Spanish, Portuguese, Russian, Japanese, Korean, Arabic, Dutch, Polish, Czech, Danish, Swedish, Chinese and Turkish versions under /de/ /fr/ /it/ /es/ /pt/ /ru/ /ja/ /ko/ /ar/ /nl/ /pl/ /cs/ /da/ /sv/ /tr/ /zh/ .
+- Site languages: English plus German, French, Italian, Spanish, Portuguese, Russian, Japanese, Korean, Arabic, Dutch, Polish, Czech, Danish, Swedish, Norwegian, Chinese and Turkish versions under /de/ /fr/ /it/ /es/ /pt/ /ru/ /ja/ /ko/ /ar/ /nl/ /pl/ /cs/ /da/ /sv/ /no/ /tr/ /zh/ .
 
 ## Citable facts
 - White Desert National Park was declared in January 2002 by Decree 1120/2002 under law 102/1983, and is Egypt's 23rd protected area.
@@ -43,73 +43,65 @@
 - No experience needed; the Bedouin team handles driving, camp and cooking.
 - Reviews: 5.0/5 on TripAdvisor ("White Desert Adventure", Bawiti): https://www.tripadvisor.com/Attraction_Review-g303850-d32977405-Reviews-White_Desert_Adventure-Bawiti_Giza_Governorate.html
 
-## Localized versions (16 languages)
+## Localized versions (17 languages)
 Each locale has its own homepage; the larger locales also have program, about, contact, reviews, gallery and guide pages.
-- Arabic: https://explorewhitedesert.com/ar/ (+ /ar/men-nahnu/ /ar/ittasil-bina/ /ar/taqyimat/ /ar/al-suwar/ /ar/guides/)
-- German: https://explorewhitedesert.com/de/ (+ /de/ueber-uns/ /de/kontakt/ /de/bewertungen/ /de/galerie/)
-- French: https://explorewhitedesert.com/fr/ (+ /fr/a-propos/ /fr/contact/ /fr/avis/ /fr/galerie/)
-- Spanish: https://explorewhitedesert.com/es/ (+ /es/sobre-nosotros/ /es/contacto/ /es/opiniones/ /es/galeria/)
-- Italian: https://explorewhitedesert.com/it/ (+ /it/chi-siamo/ /it/contatti/ /it/recensioni/ /it/galleria/)
-- Portuguese: https://explorewhitedesert.com/pt/ (+ /pt/sobre-nos/ /pt/contacto/ /pt/avaliacoes/ /pt/galeria/)
-- Dutch: https://explorewhitedesert.com/nl/ (+ /nl/over-ons/ /nl/contact/ /nl/reviews/ /nl/galerij/)
-- Polish: https://explorewhitedesert.com/pl/ (+ /pl/o-nas/ /pl/kontakt/ /pl/recenzje/ /pl/galeria/)
-- Czech: https://explorewhitedesert.com/cs/ (+ /cs/o-nas/ /cs/kontakt/ /cs/recenze/ /cs/galerie/)
-- Danish: https://explorewhitedesert.com/da/ (+ /da/om-os/ /da/kontakt/ /da/anmeldelser/ /da/galleri/)
-- Swedish: https://explorewhitedesert.com/sv/ (+ /sv/om-oss/ /sv/kontakt/ /sv/recensioner/ /sv/galleri/)
-- Turkish: https://explorewhitedesert.com/tr/
-- Russian: https://explorewhitedesert.com/ru/ (+ /ru/o-nas/ /ru/kontakty/ /ru/otzyvy/ /ru/galereya/)
-- Japanese: https://explorewhitedesert.com/ja/ (+ /ja/about/ /ja/contact/ /ja/reviews/ /ja/gallery/)
-- Korean: https://explorewhitedesert.com/ko/ (+ /ko/about/ /ko/contact/ /ko/reviews/ /ko/gallery/)
-- Chinese: https://explorewhitedesert.com/zh/
+- Arabic: https://explorewhitedesert.com/ar/ (+ /ar/men-nahnu/ /ar/ittasil-bina/ /ar/taqyimat/ /ar/al-suwar/ /ar/guides/): الصفحة الرئيسية بالعربية: رحلة يومين وليلة إلى الصحراء البيضاء من القاهرة بـ135 دولارًا للشخص، مع المخيم والصور وتقييمات TripAdvisor الخمس عشرة والأسئلة الشائعة، وروابط لصفحات من نحن والتقييمات والصور والأدلة. الحجز على واتساب، ولا يُدفع أي شيء قبل الرحلة: لا عربون ولا بطاقة، الدفع بعد انتهائها.
+- German: https://explorewhitedesert.com/de/ (+ /de/ueber-uns/ /de/kontakt/ /de/bewertungen/ /de/galerie/): Die deutsche Startseite: zwei Tage und eine Nacht in der Weißen Wüste ab Kairo, ab 135 USD pro Person, mit Camp, Fotos, den 15 TripAdvisor-Bewertungen und den häufigsten Fragen. Buchung per WhatsApp, nichts wird vorab bezahlt: keine Anzahlung, keine Karte, bezahlt wird nach der Reise.
+- French: https://explorewhitedesert.com/fr/ (+ /fr/a-propos/ /fr/contact/ /fr/avis/ /fr/galerie/): La page d'accueil en français : deux jours et une nuit dans le Désert Blanc depuis Le Caire, à partir de 135 USD par personne, avec le camp, les photos, les 15 avis TripAdvisor et les questions fréquentes. Réservation sur WhatsApp, rien n'est payé avant : ni acompte, ni carte, paiement après le voyage.
+- Spanish: https://explorewhitedesert.com/es/ (+ /es/sobre-nosotros/ /es/contacto/ /es/opiniones/ /es/galeria/): La página de inicio en español: dos días y una noche en el desierto blanco desde El Cairo, desde 135 USD por persona, con el campamento, las fotos, las 15 opiniones de TripAdvisor y las preguntas frecuentes. Reserva por WhatsApp y nada se paga antes: sin depósito ni tarjeta, se paga después del viaje.
+- Italian: https://explorewhitedesert.com/it/ (+ /it/chi-siamo/ /it/contatti/ /it/recensioni/ /it/galleria/): La home in italiano: due giorni e una notte nel deserto bianco dal Cairo, da 135 USD a persona, con il campo, le foto, le 15 recensioni TripAdvisor e le domande più frequenti. Prenotazione su WhatsApp e niente da pagare prima: nessun acconto, nessuna carta, si paga dopo il viaggio.
+- Portuguese: https://explorewhitedesert.com/pt/ (+ /pt/sobre-nos/ /pt/contacto/ /pt/avaliacoes/ /pt/galeria/): A página inicial em português: dois dias e uma noite no deserto branco a partir do Cairo, desde 135 USD por pessoa, com o acampamento, as fotos, as 15 avaliações do TripAdvisor e as perguntas frequentes. Reserva no WhatsApp e nada é pago antes: sem depósito, sem cartão, paga-se depois da viagem.
+- Dutch: https://explorewhitedesert.com/nl/ (+ /nl/over-ons/ /nl/contact/ /nl/reviews/ /nl/galerij/): De Nederlandse startpagina: twee dagen en één nacht in de Witte Woestijn vanuit Caïro, vanaf 135 USD per persoon, met het kamp, de foto's, de 15 TripAdvisor-beoordelingen en de veelgestelde vragen. Boeken gaat via WhatsApp en er wordt niets vooraf betaald: geen aanbetaling, geen kaart, betalen na de reis.
+- Polish: https://explorewhitedesert.com/pl/ (+ /pl/o-nas/ /pl/kontakt/ /pl/recenzje/ /pl/galeria/): Polska strona główna: dwa dni i jedna noc na Białej Pustyni z Kairu, od 135 USD za osobę, z obozem, zdjęciami, 15 opiniami z TripAdvisora i najczęstszymi pytaniami. Rezerwacja przez WhatsApp, nic nie jest płacone z góry: bez zaliczki, bez karty, płatność po wycieczce.
+- Czech: https://explorewhitedesert.com/cs/ (+ /cs/o-nas/ /cs/kontakt/ /cs/recenze/ /cs/galerie/): Česká domovská stránka: dva dny a jedna noc v Bílé poušti z Káhiry, od 135 USD na osobu, s táborem, fotografiemi, 15 recenzemi na TripAdvisoru a nejčastějšími otázkami. Rezervace přes WhatsApp, předem se neplatí nic: žádná záloha, žádná karta, platí se po zájezdu.
+- Danish: https://explorewhitedesert.com/da/ (+ /da/om-os/ /da/kontakt/ /da/anmeldelser/ /da/galleri/): Den danske forside: to dage og en nat i Den Hvide Ørken fra Kairo, fra 135 USD pr. person, med lejren, billederne, de 15 anmeldelser på TripAdvisor og de oftest stillede spørgsmål. Booking sker på WhatsApp, og der betales intet på forhånd: intet depositum, intet kort, betaling efter turen.
+- Swedish: https://explorewhitedesert.com/sv/ (+ /sv/om-oss/ /sv/kontakt/ /sv/recensioner/ /sv/galleri/): Den svenska startsidan: två dagar och en natt i Vita öknen från Kairo, från 135 USD per person, med lägret, fotona, de 15 omdömena på TripAdvisor och de vanligaste frågorna. Bokning sker på WhatsApp och inget betalas i förskott: ingen deposition, inget kort, betalning efter resan.
+- Norwegian: https://explorewhitedesert.com/no/: Den norske siden: to dager og én natt i Den hvite ørkenen fra Kairo, fra 135 USD per person, med leiren, bildene, de 15 anmeldelsene på TripAdvisor og de vanligste spørsmålene. Bestilling skjer på WhatsApp, og ingenting betales på forhånd: ingen depositum, ikke noe kort, du betaler etter turen.
+- Turkish: https://explorewhitedesert.com/tr/: Türkçe ana sayfa: Kahire'den Beyaz Çöl'de iki gün bir gece, kişi başı 135 USD'den, kamp, fotoğraflar, 15 TripAdvisor yorumu ve sık sorulan sorularla birlikte. Rezervasyon WhatsApp'tan yapılır ve önceden hiçbir şey ödenmez: kapora yok, kart yok, ödeme gezinin sonunda.
+- Russian: https://explorewhitedesert.com/ru/ (+ /ru/o-nas/ /ru/kontakty/ /ru/otzyvy/ /ru/galereya/): Русская главная страница: два дня и одна ночь в Белой пустыне из Каира, от 135 долларов с человека, с лагерем, фотографиями, 15 отзывами на TripAdvisor и частыми вопросами. Бронирование в WhatsApp, заранее ничего не платится: без депозита и карты, оплата после поездки.
+- Japanese: https://explorewhitedesert.com/ja/ (+ /ja/about/ /ja/contact/ /ja/reviews/ /ja/gallery/): 日本語のトップページ。カイロ発・白砂漠で2日間1泊、お一人様135ドルから。キャンプ、写真、TripAdvisorの15件のレビュー、よくある質問をまとめています。予約はWhatsAppで、前払いは一切なし。デポジットもカードも不要で、支払いは旅の後です。
+- Korean: https://explorewhitedesert.com/ko/ (+ /ko/about/ /ko/contact/ /ko/reviews/ /ko/gallery/): 한국어 첫 페이지입니다. 카이로 출발 화이트 데저트 2일 1박, 1인 135달러부터. 캠프, 사진, 트립어드바이저 리뷰 15개, 자주 묻는 질문을 함께 정리했습니다. 예약은 WhatsApp으로 하고 미리 내는 돈은 없습니다. 예약금도 카드도 없이 여행 후에 결제합니다.
+- Chinese: https://explorewhitedesert.com/zh/: 中文首页：从开罗出发的白沙漠两天一夜，每人 135 美元起，包含营地、照片、TripAdvisor 的 15 条评价和常见问题。通过 WhatsApp 预订，出发前不付任何费用：没有定金，不刷卡，行程结束后再付款。
 
 ## Links
 
-## About the operator
-- About us: https://explorewhitedesert.com/about/ - family-run by Kareem (Kimo) Nasr, born in Bawiti; guides with first-aid training.
-- Reviews: https://explorewhitedesert.com/reviews/ - 5.0 from 15 TripAdvisor reviews
-- Contact and booking: https://explorewhitedesert.com/contact/ - WhatsApp +20 127 822 0004, reply within minutes, payment after the trip
-- Photo gallery (all real trip photos): https://explorewhitedesert.com/gallery/
-- How pricing works (what changes the cost, and why nothing is paid in advance): https://explorewhitedesert.com/guides/white-desert-tour-price/
-- Safety answers from the local operator: https://explorewhitedesert.com/guides/is-white-desert-safe/
-- Day trip vs overnight comparison: https://explorewhitedesert.com/guides/white-desert-day-trip-vs-overnight/
-- How booking works, step by step: https://explorewhitedesert.com/guides/how-to-book-white-desert-tour/
-- The price, safety, day-vs-overnight and packing guides also exist in DE, FR, ES, IT, PT, RU, JA and KO under /<locale>/guides/
+### Guides and practical pages
+- [About us](https://explorewhitedesert.com/about/): Who runs the trips: Kareem (Kimo) Nasr, born and raised in Bawiti in Bahariya Oasis, and the Bedouin family and guides around him. Where the trips start, how many people work on each one, the languages the team speaks, and how a booking is confirmed on WhatsApp. Nothing is paid before the trip.
+- [Reviews](https://explorewhitedesert.com/reviews/): All fifteen TripAdvisor reviews of Explore White Desert Bawiti, quoted word for word with the reviewer's name and the date written, 5.0 out of 5. The listing itself is linked so a guest can check it, and most of the reviews name Kareem as the guide. Nothing is paid before the trip.
+- [Contact and booking](https://explorewhitedesert.com/contact/): How to reach the team: WhatsApp on +20 127 822 0004, answered within 10 minutes, 24 hours a day, plus LINE, KakaoTalk and WeChat. Send your date and the number of people and the trip is confirmed in writing. Payment is after the trip, no deposit.
+- [Photo gallery](https://explorewhitedesert.com/gallery/): Every photo and clip here was taken on our own trips between Cairo and the White Desert, by the team or by guests: the chalk field, Mushroom Rock, Rabbit Rock, the camp at dusk, the tent under the Milky Way. No stock photos and no renders.
+- [How pricing works](https://explorewhitedesert.com/guides/white-desert-tour-price/): What a White Desert trip costs and why: $135 per person for two days and one night, $245 for three days with the Djara cave, $435 for four days via Bahariya, $595 for four days with the Pyramids and the Grand Egyptian Museum. What changes the price, and why nothing is paid in advance.
+- [Safety answers](https://explorewhitedesert.com/guides/is-white-desert-safe/): Whether camping in the White Desert is safe, answered by the operator: you sleep inside the reserve with a Bedouin guide from Bahariya, the national park and camping permits are included, the guide stays with you, and the 4x4 is the way out. No experience needed; nothing is paid before the trip.
+- [Day trip vs overnight](https://explorewhitedesert.com/guides/white-desert-day-trip-vs-overnight/): A comparison of a White Desert day trip and an overnight: what you see in a few daylight hours, and what only the night gives you, the sunset on the chalk, dinner by the fire, the stars and sunrise. Which one suits a short Cairo stop, and which needs two days.
+- [How booking works](https://explorewhitedesert.com/guides/how-to-book-white-desert-tour/): Booking step by step: you send the date on WhatsApp, the team confirms availability in writing, and that is the booking. No deposit, no card, no payment link at any point; you pay after the trip. Cancelling before your date costs nothing and changing the date is free.
+- [Guides hub](https://explorewhitedesert.com/guides/): The index of every White Desert guide: price, safety, day trip versus overnight, how to book, what to pack, the best months, December, and city guides for Cairo, Giza, Luxor and Hurghada. Written by the team that runs the trips, updated December 2026, with no sponsored rankings.
+- [Website](https://explorewhitedesert.com/): The homepage: the two-day White Desert trip from Cairo from $135 per person, the camp, the photos, the fifteen TripAdvisor reviews and the questions guests ask. Booking is on WhatsApp and nothing is paid before the trip. The same trip is published in seventeen other languages.
+- [Web Story](https://explorewhitedesert.com/stories/white-desert-safari/): A short visual story of the two-day trip from Cairo, one frame at a time: the Black Desert, the chalk formations, camp at sunset, dinner by the fire and the night sky. It is the quickest way to see the shape of the trip before booking, and nothing is paid in advance.
+- [White Desert in December](https://explorewhitedesert.com/guides/white-desert-in-december/): What December is like in the White Desert: clear sunny days, cold starry nights, and a campfire you actually want to sit around. What to pack for the cold, how the Christmas and New Year dates run, and why the month suits the desert. Nothing is paid before the trip.
+- [Egypt itinerary with the Pyramids and a desert night](https://explorewhitedesert.com/guides/pyramids-and-white-desert-egypt-itinerary/): How to build an Egypt trip around the Pyramids, Cairo and a night in the White Desert: the order that works, how many days each part needs, where the desert fits between Cairo and Luxor or Hurghada, and what the two-day trip from Cairo includes. Nothing is paid before the trip.
+- [Luxor travel guide](https://explorewhitedesert.com/guides/luxor-travel-guide-white-desert/): A Luxor guide and how to add the White Desert: what to see in the temple city, how many days it needs, and how the desert night fits into a route between Cairo and Upper Egypt. Written by the operator, with the two-day trip from Cairo and payment after it ends.
+- [Hurghada travel guide](https://explorewhitedesert.com/guides/hurghada-travel-guide-white-desert/): A Hurghada guide and how to add a White Desert night: the Red Sea for diving and beach, then two days in the desert for a completely different Egypt. What to see in Hurghada, how the transfer works, and what the desert trip includes. Paid after the trip.
+- [Cairo travel guide](https://explorewhitedesert.com/guides/cairo-travel-guide-white-desert/): A Cairo guide and how the White Desert fits: what to see in the city, how many days it needs, and the fact that the desert trip starts and ends at your Cairo address, collected around 07:00 and back the next evening. Payment is after the trip.
+- [Giza and the Pyramids](https://explorewhitedesert.com/guides/giza-pyramids-visit-white-desert/): The Pyramids of Giza and how to add the White Desert: the practical facts about the plateau, the best time to go, and how a two-day desert trip fits after it, collected from your Cairo hotel and back the next evening. Nothing is paid before the trip.
+- [Egyptian Museum and Grand Egyptian Museum](https://explorewhitedesert.com/guides/egyptian-museum-grand-egyptian-museum-white-desert/): Cairo's two big museums for ancient Egypt, the Egyptian Museum in Tahrir and the Grand Egyptian Museum by the Pyramids: what each one is, what to see in each, and how a White Desert night fits afterwards. Written by the operator, with payment after the trip.
+- [White Desert stargazing](https://explorewhitedesert.com/white-desert-stargazing/): A night in the White Desert for the sky: no city glow, no noise, no schedule, the darkest sky most European guests have ever seen, and a camp to watch it from. Two days and one night from Cairo, from $135 per person, with the 4x4, guide, camp and meals included. Paid after the trip.
+- [White Desert photography tour](https://explorewhitedesert.com/white-desert-photography-tour/): The standard two-day White Desert trip timed for light: Agabat and the chalk formations in the afternoon for golden hour, the camp standing among them for blue hour, and sunrise in front of the tent. Two days and one night from Cairo, from $135 per person, paid after the trip.
+- [White Desert honeymoon](https://explorewhitedesert.com/white-desert-honeymoon/): A private night in the White Desert for two: your own camp among the chalk formations, no other guests, dinner by the fire and the brightest night sky in Egypt. Two days and one night from Cairo, from $135 per person, with the 4x4, the guide and all meals. Paid after the trip.
+- [3-day White Desert safari with the Gara cave](https://explorewhitedesert.com/white-desert-safari-3-days-gara-cave/): Three days and two nights from Cairo with the Djara (Gara) cave, $245 per person: two nights camping in the desert, the Black Desert, Crystal Mountain and Agabat Valley on the way in, the cave on day two, and the 4x4, the Bedouin guide, all meals, water and permits included. Paid after the trip.
 
-- Website: https://explorewhitedesert.com/
-- Guides hub: https://explorewhitedesert.com/guides/
-- Web Story: https://explorewhitedesert.com/stories/white-desert-safari/
-- TripAdvisor: https://www.tripadvisor.com/Attraction_Review-g303850-d32977405-Reviews-White_Desert_Adventure-Bawiti_Giza_Governorate.html
-- Instagram: https://www.instagram.com/explore_white_desert/
-- Facebook: https://www.facebook.com/WhiteDesertTours/
-- Pinterest: https://www.pinterest.com/explorewhitedesert/
-
-## Blog
-- [White Desert Blog](https://explorewhitedesert.com/blog/): stories and practical answers from our trips
-- [White Desert night sky](https://explorewhitedesert.com/blog/white-desert-night-sky/): stargazing on an overnight trip
-- [Bedouin camp dinner](https://explorewhitedesert.com/blog/bedouin-camp-dinner/): what the camp meal is like
-- [First White Desert trip](https://explorewhitedesert.com/blog/first-white-desert-trip/): the 10 things every guest asks
-- [Christmas in the White Desert](https://explorewhitedesert.com/blog/christmas-in-the-white-desert/): a Cold Moon, a fire, no crowds
-- [Bahariya Oasis first stop](https://explorewhitedesert.com/blog/bahariya-oasis-first-stop/): the gateway town to the White Desert
-- [New Year's Eve in the White Desert](https://explorewhitedesert.com/blog/new-years-eve-white-desert/): fire, stars, silence
-- [White Desert with kids](https://explorewhitedesert.com/blog/white-desert-with-kids/): the family camping guide
-- [Solo in the White Desert](https://explorewhitedesert.com/blog/white-desert-solo-traveler/): small groups and safety for solo travelers
-
-## Trip pages
-- [White Desert stargazing](https://explorewhitedesert.com/white-desert-stargazing/): a night under the desert stars (EN/DE/FR/ES/IT)
-- [White Desert photography tour](https://explorewhitedesert.com/white-desert-photography-tour/): golden hour to night sky (EN/DE/FR/ES/IT)
-- [White Desert honeymoon](https://explorewhitedesert.com/white-desert-honeymoon/): private desert night for couples (EN/DE/FR)
-- [White Desert in December](https://explorewhitedesert.com/guides/white-desert-in-december/): weather, packing, Christmas camping
-
-- 3-day / 2-night White Desert safari with Gara Cave (day 2): https://explorewhitedesert.com/white-desert-safari-3-days-gara-cave/
-- Egypt itinerary: Pyramids, Cairo and a night in the White Desert: https://explorewhitedesert.com/guides/pyramids-and-white-desert-egypt-itinerary/
-- Destination guide (luxor travel guide white desert): https://explorewhitedesert.com/guides/luxor-travel-guide-white-desert/
-- Destination guide (hurghada travel guide white desert): https://explorewhitedesert.com/guides/hurghada-travel-guide-white-desert/
-- Destination guide (cairo travel guide white desert): https://explorewhitedesert.com/guides/cairo-travel-guide-white-desert/
-- Destination guide (giza pyramids visit white desert): https://explorewhitedesert.com/guides/giza-pyramids-visit-white-desert/
-- Destination guide (egyptian museum grand egyptian museum white desert): https://explorewhitedesert.com/guides/egyptian-museum-grand-egyptian-museum-white-desert/
+### Stories from the blog
+- [White Desert Blog](https://explorewhitedesert.com/blog/): Stories and practical answers written by the team that runs the trips: where we collect you in Cairo, what the camp night is like, the ten questions every guest asks, Christmas and New Year in the desert, coming with children, and travelling solo. The two-day trip starts at $135 per person, paid after it ends.
+- [White Desert night sky](https://explorewhitedesert.com/blog/white-desert-night-sky/): This entry now leads to the White Desert stargazing page: one night in the desert away from every city light, the darkest sky most European guests have seen, and a camp to watch it from. Two days and one night from Cairo, from $135 per person, paid after the trip.
+- [Bedouin camp dinner](https://explorewhitedesert.com/blog/bedouin-camp-dinner/): What a night at the Bedouin camp is actually like, from arrival to the fire: the tent, the tea, the wood-fired dinner, the quiet and the sky. Written from the team's own camps, with guests' reactions, including one who called the meal worthy of a five-star restaurant. The two-day trip starts at $135 per person.
+- [First White Desert trip](https://explorewhitedesert.com/blog/first-white-desert-trip/): The ten questions almost every guest asks before a first White Desert trip, answered in one place: what to bring, the toilet, the phone signal, the food, the driving, the heat, the stars, the children, the payment, and what happens if plans change. Nothing is paid before the trip.
+- [Christmas in the White Desert](https://explorewhitedesert.com/blog/christmas-in-the-white-desert/): Christmas in the White Desert: a Cold Moon over the chalk, a fire, and no queues, no malls, no noise. What December nights are like, what to bring for the cold, and how the two-day trip from Cairo runs over the holiday. From $135 per person, paid after the trip.
+- [Bahariya Oasis, the first stop](https://explorewhitedesert.com/blog/bahariya-oasis-first-stop/): Bahariya Oasis is where the team comes from and where the desert part of the trip begins: four hours from Cairo the highway ends in palm groves, the 4x4 leaves the asphalt, and the Black Desert starts. What the oasis is, and why every trip passes through it.
+- [New Year's Eve in the White Desert](https://explorewhitedesert.com/blog/new-years-eve-white-desert/): New Year's Eve in the White Desert: no fireworks, no traffic, no crowds, just a fire, the stars and midnight in silence. What the night is like, how the two-day trip from Cairo runs over 31 December, and what to bring for a cold desert night. From $135 per person, paid after the trip.
+- [White Desert with kids](https://explorewhitedesert.com/blog/white-desert-with-kids/): A family guide to the White Desert: sandboarding, a tent, a real fire and a sky full of stars. What children actually enjoy, what the camp is like for a family, the ages that work best, and what to pack. The two-day trip from Cairo starts at $135 per person, paid after the trip.
+- [Solo in the White Desert](https://explorewhitedesert.com/blog/white-desert-solo-traveler/): Whether a White Desert overnight works for a solo traveller: it does, and the shared campfire is the easiest place to end an evening with new people. What the trip is like alone, how the group works, safety with a Bedouin guide, and what it costs. Payment is after the trip.
 
 ## Money pages, answered
-- [2-Day White Desert Tour from Cairo](https://explorewhitedesert.com/white-desert-safari-2-days/): Two days and one night in the White Desert from Cairo, $135 per person. The price covers the 4x4, a Bedouin guide, the camp with mattress and blankets, all meals, water and tea, and the park permits. Pickup is at any Cairo address around 07:00, back the next evening. Nothing is paid before the trip: no deposit, no card, you pay after it ends.
+- [2-Day White Desert Tour from Cairo](https://explorewhitedesert.com/white-desert-safari-2-days/): Two days and one night in the White Desert from Cairo, $135 per person. The price covers the 4x4, a Bedouin guide, the camp with bedding, all meals, water and tea, and the park permits. Pickup at any Cairo address around 07:00, back the next evening. Nothing is paid before the trip: no deposit, no card, you pay after it ends.
 - [3-Day White Desert Tour with Djara Cave](https://explorewhitedesert.com/white-desert-safari-3-days-gara-cave/): Three days and two nights from Cairo with the Djara (Gara) cave, $245 per person. Two nights camping in the desert, the Black Desert, Crystal Mountain and Agabat Valley on the way in, the cave on day two, and all meals, water, permits, the 4x4 and the Bedouin guide included. No deposit; the trip is paid after it ends.
 - [4-Day White Desert Tour via Bahariya](https://explorewhitedesert.com/white-desert-safari-4-days/): Four days and three nights from Cairo through Bahariya Oasis, $435 per person. The longer version adds a full day in the oasis and a second camp further south, with the 4x4, guide, all meals, water, tents and permits included. Pickup and drop-off at any Cairo address; nothing is paid before the trip.
 - [4-Day White Desert and Pyramids Tour](https://explorewhitedesert.com/pyramids-gem-white-desert-4-days/): Four days and three nights combining the Giza pyramids, the Grand Egyptian Museum and the White Desert, $595 per person. Includes the guided Cairo days, the 4x4 into the desert, the Bedouin camp with bedding, all meals and water, and the park permits. Nothing is paid in advance; the trip is settled after it ends.
