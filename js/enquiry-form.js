@@ -105,8 +105,8 @@
         box.style.cssText = 'margin-top:12px;padding:14px 16px;border:1px solid rgba(43,28,16,.18);border-radius:12px;background:#fffdf9;text-align:left';
         box.innerHTML = '<span style="display:block;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#5a5044">' + (T.ref || 'Reference') + '</span>' +
           '<div style="font-size:1.35rem;font-weight:800;letter-spacing:.04em;padding:8px 10px;border:1px dashed rgba(43,28,16,.35);border-radius:8px;text-align:center;background:#fff">' + ref + '</div>';
-        var anchor = (m && m.parentNode) ? m : form;
-        anchor.insertBefore(box, (m && m.nextSibling) || null);
+        if (m && m.parentNode) { m.parentNode.insertBefore(box, m.nextSibling); }
+        else { form.appendChild(box); }
         refBox = box;
       }
       if (date) {
