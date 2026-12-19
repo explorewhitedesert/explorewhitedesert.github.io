@@ -2546,8 +2546,8 @@
    "tag": "p",
    "section": "sticky",
    "kind": "text",
-   "en": "We answer within one working day.",
-   "t": "영업일 기준 하루 안에 답변드립니다."
+   "en": "We answer on WhatsApp within 10 minutes, 24 hours a day.",
+   "t": "WhatsApp으로 10분 안에 답장합니다. 24시간 언제든지."
   },
   {
    "key": "sticky.a[0]",
