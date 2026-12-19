@@ -1,0 +1,10 @@
+/* First-screen fact strip: price with the local estimate, the trip length,
+   pickup in Cairo and how you pay, on one compact line under the hero title.
+   Colours and type come from the hero itself; the <small> overrides are needed
+   because a page-wide `small{...!important}` rule paints it dark for light cards. */
+.hero-facts{margin:.6em 0 .1em;max-width:36em;font-size:.87rem;line-height:1.45;font-weight:600;
+  color:rgba(255,255,255,.95);text-shadow:0 1px 10px rgba(0,0,0,.62)}
+.hero-facts b{font-weight:800;white-space:nowrap}
+.hero-facts small{color:rgba(255,255,255,.88)!important;font-size:.86em!important;line-height:1.3!important;
+  text-align:start!important;font-weight:600!important;white-space:nowrap}
+.hero-facts .hf-sep{opacity:.55;margin:0 .45em}
