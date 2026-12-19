@@ -1,3 +1,6 @@
+# AI assistants may crawl, index and cite this site.
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+
 User-agent: *
 Allow: /
 Disallow: /content/
