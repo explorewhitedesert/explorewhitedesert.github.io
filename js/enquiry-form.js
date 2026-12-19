@@ -116,7 +116,7 @@
             group: parseInt(people, 10) || 1, locale: L, page: location.pathname,
             device: (/Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) ? 'mobile' : 'desktop') }) })
           .then(function (r) { return r.ok ? r.json() : null; })
-          .then(function (j) { if (j && j.ref) { pendingRef = j.ref; if (sent) showRef(pendingRef); } })
+          .then(function (j) { if (j && j.ref) { pendingRef = j.ref; showRef(pendingRef); } })
           .catch(function () {});
       }
       var body = {
