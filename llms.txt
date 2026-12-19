@@ -24,7 +24,7 @@
 
 ## Booking and contact
 - WhatsApp (fastest, preferred): https://wa.me/201278220004 (+20 127 822 0004)
-- Site languages: English plus German, French, Italian, Spanish, Portuguese, Russian, Japanese, Korean, Arabic, Dutch, Polish, Czech, Danish, Swedish, Chinese and Turkish versions under /de/ /fr/ /it/ /es/ /pt/ /ru/ /ja/ /ko/ /ar/ /nl/ /pl/ /cs/ /da/ /sv/ /zh/ /tr/ .
+- Site languages: English plus German, French, Italian, Spanish, Portuguese, Russian, Japanese, Korean, Arabic, Dutch, Polish, Czech, Danish, Swedish, Chinese and Turkish versions under /de/ /fr/ /it/ /es/ /pt/ /ru/ /ja/ /ko/ /ar/ /nl/ /pl/ /cs/ /da/ /sv/ /tr/ /zh/ .
 
 ## Citable facts
 - White Desert National Park was declared in January 2002 by Decree 1120/2002 under law 102/1983, and is Egypt's 23rd protected area.
@@ -56,17 +56,17 @@ Each locale has its own homepage; the larger locales also have program, about, c
 - Czech: https://explorewhitedesert.com/cs/ (+ /cs/o-nas/ /cs/kontakt/ /cs/recenze/ /cs/galerie/)
 - Danish: https://explorewhitedesert.com/da/ (+ /da/om-os/ /da/kontakt/ /da/anmeldelser/ /da/galleri/)
 - Swedish: https://explorewhitedesert.com/sv/ (+ /sv/om-oss/ /sv/kontakt/ /sv/recensioner/ /sv/galleri/)
+- Turkish: https://explorewhitedesert.com/tr/
 - Russian: https://explorewhitedesert.com/ru/ (+ /ru/o-nas/ /ru/kontakty/ /ru/otzyvy/ /ru/galereya/)
 - Japanese: https://explorewhitedesert.com/ja/ (+ /ja/about/ /ja/contact/ /ja/reviews/ /ja/gallery/)
 - Korean: https://explorewhitedesert.com/ko/ (+ /ko/about/ /ko/contact/ /ko/reviews/ /ko/gallery/)
 - Chinese: https://explorewhitedesert.com/zh/
-- Turkish: https://explorewhitedesert.com/tr/
 
 ## Links
 
 ## About the operator
 - About us: https://explorewhitedesert.com/about/ - family-run by Kareem (Kimo) Nasr, born in Bawiti; guides with first-aid training.
-- Reviews: https://explorewhitedesert.com/reviews/ - 5.0 from 12 TripAdvisor reviews
+- Reviews: https://explorewhitedesert.com/reviews/ - 5.0 from 15 TripAdvisor reviews
 - Contact and booking: https://explorewhitedesert.com/contact/ - WhatsApp +20 127 822 0004, reply within minutes, payment after the trip
 - Photo gallery (all real trip photos): https://explorewhitedesert.com/gallery/
 - How pricing works (what changes the cost, and why nothing is paid in advance): https://explorewhitedesert.com/guides/white-desert-tour-price/
@@ -107,3 +107,11 @@ Each locale has its own homepage; the larger locales also have program, about, c
 - Destination guide (cairo travel guide white desert): https://explorewhitedesert.com/guides/cairo-travel-guide-white-desert/
 - Destination guide (giza pyramids visit white desert): https://explorewhitedesert.com/guides/giza-pyramids-visit-white-desert/
 - Destination guide (egyptian museum grand egyptian museum white desert): https://explorewhitedesert.com/guides/egyptian-museum-grand-egyptian-museum-white-desert/
+
+## Money pages, answered
+- [2-Day White Desert Tour from Cairo](https://explorewhitedesert.com/white-desert-safari-2-days/): Two days and one night in the White Desert from Cairo, $135 per person. The price covers the 4x4, a Bedouin guide, the camp with mattress and blankets, all meals, water and tea, and the park permits. Pickup is at any Cairo address around 07:00, back the next evening. Nothing is paid before the trip: no deposit, no card, you pay after it ends.
+- [3-Day White Desert Tour with Djara Cave](https://explorewhitedesert.com/white-desert-safari-3-days-gara-cave/): Three days and two nights from Cairo with the Djara (Gara) cave, $245 per person. Two nights camping in the desert, the Black Desert, Crystal Mountain and Agabat Valley on the way in, the cave on day two, and all meals, water, permits, the 4x4 and the Bedouin guide included. No deposit; the trip is paid after it ends.
+- [4-Day White Desert Tour via Bahariya](https://explorewhitedesert.com/white-desert-safari-4-days/): Four days and three nights from Cairo through Bahariya Oasis, $435 per person. The longer version adds a full day in the oasis and a second camp further south, with the 4x4, guide, all meals, water, tents and permits included. Pickup and drop-off at any Cairo address; nothing is paid before the trip.
+- [4-Day White Desert and Pyramids Tour](https://explorewhitedesert.com/pyramids-gem-white-desert-4-days/): Four days and three nights combining the Giza pyramids, the Grand Egyptian Museum and the White Desert, $595 per person. Includes the guided Cairo days, the 4x4 into the desert, the Bedouin camp with bedding, all meals and water, and the park permits. Nothing is paid in advance; the trip is settled after it ends.
+- [رحلة الصحراء البيضاء من القاهرة، يومان وليلة](https://explorewhitedesert.com/ar/safari-al-sahra-al-bayda-yawman/): يومان وليلة في الصحراء البيضاء من القاهرة بـ135 دولارًا للشخص. السعر يشمل سيارة الدفع الرباعي والمرشد البدوي والمخيم بالفراش والبطانيات وكل الوجبات والماء والشاي وتصاريح المحمية. الرحلة تبدأ من أي عنوان في القاهرة نحو الساعة السابعة صباحًا، ولا يُدفع أي شيء قبل الرحلة: لا عربون ولا بطاقة، الدفع بعد انتهائها.
+- [Тур в Белую пустыню из Каира, два дня и одна ночь](https://explorewhitedesert.com/ru/safari-belaya-pustynya-2-dnya/): Два дня и одна ночь в Белой пустыне из Каира, 135 долларов с человека. В цену входят внедорожник 4x4, бедуинский гид, лагерь с матрасом и одеялами, все приёмы пищи, вода и чай, а также разрешения на национальный парк. Забирают с любого адреса в Каире около 07:00. Предоплаты нет: оплата после поездки.
