@@ -85,8 +85,9 @@
     if (!ev.target || !ev.target.closest) return;
     var a = ev.target.closest('a[href*="wa.me/201278220004"]');
     if (a) {
-      /* keep our tab alive so the beacon and the visit both survive */
-      if (!a.target) a.target = '_blank';
+      /* 2026-12-20: the new tab is declared at load (preOpenTargets, below), never set here.
+         Setting target during the click itself is what mobile Safari and Chrome can swallow as a
+         blocked popup, which leaves a tap on the button doing nothing at all. */
       send(a);
       return;
     }
@@ -102,6 +103,22 @@
       post('wa-book', new Date().toISOString() + ' | ' + device() + ' | ' + source() + ' | waBook form submit | lang=' + (navigator.language || '?'), 'wa-book');
     }
   }, true);
+
+  /* every WhatsApp link opens in its own tab, declared before any click; post() is
+     sendBeacon/fetch-keepalive, so the site tab and the lead row both survive the jump. */
+  function preOpenTargets() {
+    try {
+      var all = document.querySelectorAll('a[href*="wa.me/"]');
+      for (var i = 0; i < all.length; i++) {
+        var a = all[i];
+        if (!a.target) a.target = '_blank';
+        var rel = a.getAttribute('rel') || '';
+        if (rel.indexOf('noopener') === -1) a.setAttribute('rel', (rel ? rel + ' ' : '') + 'noopener');
+      }
+    } catch (e) {}
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', preOpenTargets);
+  else preOpenTargets();
 
   /* sticky mobile booking bar for pages that do not ship one */
   function injectSticky() {
