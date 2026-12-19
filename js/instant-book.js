@@ -8,6 +8,15 @@
   var WA = '201278220004';
   var host = document.querySelector('[data-cal]');
   if (!host) return;
+  /* 2026-12-19: no date field on the site should offer a day that has already gone. A guest who
+     picks one used to get "we could not hold the date"; now the picker will not let them. */
+  try {
+    var t0 = new Date();
+    var iso = t0.getFullYear() + '-' + String(t0.getMonth() + 1).padStart(2, '0') + '-' + String(t0.getDate()).padStart(2, '0');
+    [].slice.call(document.querySelectorAll('input[type="date"]')).forEach(function (el) {
+      if (!el.getAttribute('min')) el.setAttribute('min', iso);
+    });
+  } catch (e) {}
   /* true when the closed-date lookup could not be trusted: a date must then be confirmed on
      WhatsApp, never presented as open (main, 2026-12-17 00:07) */
   var availUnknown = false;
