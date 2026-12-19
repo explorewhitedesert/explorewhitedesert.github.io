@@ -28,8 +28,10 @@ echo "pushed $(git rev-parse --short HEAD)"
 
 if [ -z "$CHANGED" ]; then
   echo "no html changed, nothing to verify"
-  exit 0
+else
+  # shellcheck disable=SC2086
+  python3 scripts/verify_live.py $CHANGED
 fi
 
-# shellcheck disable=SC2086
-python3 scripts/verify_live.py $CHANGED
+# the booking path is not a page: one sandbox hold proves the worker still answers
+python3 scripts/check_booking.py
