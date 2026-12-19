@@ -1002,7 +1002,7 @@
    "section": "when",
    "kind": "text",
    "en": "Continue to the heart of the White Desert National Park.",
-   "t": "Vi kjører videre inn i hjertet av det vernede ørkenområdet."
+   "t": "Vi kjører videre inn i hjertet av Den hvite ørkenen."
   },
   {
    "key": "when.li[24]",
@@ -1514,7 +1514,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "National Park entrance fees.",
-   "t": "Avgift til det vernede ørkenområdet."
+   "t": "Avgift for adgang til ørkenen."
   },
   {
    "key": "eyebrow.li[9]",
@@ -1858,7 +1858,7 @@
    "section": "wrap",
    "kind": "text",
    "en": "Inside the park",
-   "t": "Innenfor det vernede området"
+   "t": "Inne i Den hvite ørkenen"
   },
   {
    "key": "eyebrow.a[22]",
@@ -1874,7 +1874,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "The White Desert is a protected area, and the paperwork is part of what you booked.",
-   "t": "Den hvite ørkenen er et vernet område, og papirene er en del av det du har bestilt."
+   "t": "Den hvite ørkenen har egne regler, og papirene er en del av det du har bestilt."
   },
   {
    "key": "eyebrow.p[11]",
@@ -1882,7 +1882,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Egypt declared the White Desert a protected area in January 2002, and it is managed as a national park: about 3,010 square kilometres at the northern end of the Farafra depression, with rangers, permits and rules. From the Agabat valley onward on day 1 you are inside it.",
-   "t": "Egypt erklærte Den hvite ørkenen som vernet område i januar 2002, og det forvaltes som et vernet område: omtrent 3 010 kvadratkilometer nord i Farafra-senkningen, med oppsyn, tillatelser og regler. Fra Agabat-dalen og videre på dag 1 er du inne i det."
+   "t": "Den hvite ørkenen ligger nord i Farafra-senkningen, omtrent 3 010 kvadratkilometer kritt med oppsyn, tillatelser og regler. Fra Agabat-dalen og videre på dag 1 er du inne i selve ørkenen."
   },
   {
    "key": "eyebrow.p[12]",
@@ -1906,7 +1906,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "White Desert National Park guide",
-   "t": "Guide til det vernede ørkenområdet"
+   "t": "Guide til Den hvite ørkenen"
   },
   {
    "key": "wrap.div[6]",
@@ -2034,7 +2034,7 @@
    "section": "eyebrow",
    "kind": "text",
    "en": "Egypt declared the area a protected area in January 2002, and it is managed as a national park. It covers about 3,010 square kilometres in the Western Desert, at the northern end of the Farafra depression, and it holds more than the white chalk: the cliffs along the northern edge of the depression, dunes reaching in from the Great Sand Sea, the vegetated Wadi Hennis, and two small uninhabited oases.",
-   "t": "Egypt erklærte området som vernet område i januar 2002, og det forvaltes som et vernet område. Det dekker omtrent 3 010 kvadratkilometer i Den vestlige ørkenen, nord i Farafra-senkningen, og det rommer mer enn det hvite krittet: klippene langs nordsiden av senkningen, dyner som kommer inn fra Great Sand Sea, den grønne Wadi Hennis og to små ubebodde oaser."
+   "t": "Området dekker omtrent 3 010 kvadratkilometer i Den vestlige ørkenen, nord i Farafra-senkningen, og det rommer mer enn det hvite krittet: klippene langs nordsiden av senkningen, dyner som kommer inn fra Great Sand Sea, den grønne Wadi Hennis og to små ubebodde oaser."
   },
   {
    "key": "eyebrow.p[21]",
@@ -2170,7 +2170,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The reserve in numbers",
-   "t": "Det vernede området i tall"
+   "t": "Ørkenen i tall"
   },
   {
    "key": "wmo-body.p[7]",
@@ -2178,7 +2178,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The protected area was declared in January 2002 and covers about 3,010 square kilometres at the northern end of the Farafra depression. The chalk has been shaped by wind and sand for around a million years. The drive from Cairo is roughly 370 kilometres each way, about four hours with one stop. The camp sits inside the reserve, and the whole trip is about 36 hours door to door, of which eight or nine are on the road.",
-   "t": "Området ble vernet i januar 2002 og dekker omtrent 3 010 kvadratkilometer nord i Farafra-senkningen. Krittet er formet av vind og sand i rundt en million år. Leiren ligger inne i området, og hele turen tar omtrent 36 timer fra dør til dør."
+   "t": "Området dekker omtrent 3 010 kvadratkilometer nord i Farafra-senkningen. Krittet er formet av vind og sand i rundt en million år. Leiren ligger inne i området, og hele turen tar omtrent 36 timer fra dør til dør."
   },
   {
    "key": "wmo-body.h2[3]",
@@ -2186,7 +2186,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The rules inside the reserve",
-   "t": "Reglene inne i det vernede området"
+   "t": "Reglene inne i ørkenen"
   },
   {
    "key": "wmo-body.p[8]",
@@ -2194,7 +2194,7 @@
    "section": "wmo-body",
    "kind": "text",
    "en": "The White Desert is a protected area, not open desert. The rules are few and they are not optional.",
-   "t": "Den hvite ørkenen er et vernet område, ikke åpen ørken. Reglene er få, og de er ikke valgfrie."
+   "t": "Den hvite ørkenen er ikke åpen ørken. Reglene er få, og de er ikke valgfrie."
   },
   {
    "key": "wmo-body.p[9]",
@@ -4570,7 +4570,7 @@
    "section": "social",
    "kind": "text",
    "en": "White Desert National Park",
-   "t": "Det vernede området i Den hvite ørkenen"
+   "t": "Den hvite ørkenen"
   },
   {
    "key": "social.a[16]",
@@ -5154,7 +5154,7 @@
    "section": "eyebrow",
    "kind": "mixed",
    "en": "The reserve, {a}the checkpoint{/a}, and what is arranged for you",
-   "t": "Det vernede området, {a}kontrollposten{/a}, og hva som er ordnet for deg"
+   "t": "Ørkenen, {a}kontrollposten{/a}, og hva som er ordnet for deg"
   },
   {
    "key": "eyebrow.p[42].mixed",
@@ -5162,7 +5162,7 @@
    "section": "eyebrow",
    "kind": "mixed",
    "en": "The full explanation of the park, what it protects and how the rules work in practice is in the {a}White Desert National Park guide{/a}.",
-   "t": "Den fulle forklaringen på området, hva det beskytter og hvordan reglene virker i praksis, er i {a}guiden til det vernede ørkenområdet{/a}."
+   "t": "Den fulle forklaringen på området, hva det beskytter og hvordan reglene virker i praksis, er i {a}guiden til Den hvite ørkenen{/a}."
   },
   {
    "key": "eyebrow.p[43].mixed",
@@ -5426,7 +5426,7 @@
    "section": "social",
    "kind": "mixed",
    "en": "{a}{/a} {span}·{/span} {a}White Desert National Park{/a} {span}·{/span} {a}Black and White Desert{/a}",
-   "t": "{a}{/a} {span}·{/span} {a}Det vernede området i Den hvite ørkenen{/a} {span}·{/span} {a}Den svarte og den hvite ørkenen{/a}"
+   "t": "{a}{/a} {span}·{/span} {a}Den hvite ørkenen{/a} {span}·{/span} {a}Den svarte og den hvite ørkenen{/a}"
   },
   {
    "key": "foot-meta.div[0].mixed",
