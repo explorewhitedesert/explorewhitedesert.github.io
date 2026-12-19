@@ -5,6 +5,7 @@
   window.__ewdWaBar = true;
   var mobile = window.matchMedia('(max-width: 767px)');
   var initialized = false;
+  var hideTimer = null, timerHidden = false;
   function run() {
     if (initialized || !mobile.matches) return;
     var all = [].slice.call(document.querySelectorAll('a[href*="wa.me/"]'));
@@ -26,7 +27,8 @@
     css.textContent = '#ewdWaBar{display:none}@media(max-width:767px){' +
       'html.ewd-wa-mobile body .sticky{display:none!important}' +
       '#ewdWaBar:not([hidden]){display:block;position:fixed;inset-inline:0;bottom:var(--ewd-wa-bottom,0px);box-sizing:border-box;z-index:9980;background:#f7f1e7;padding:8px 14px calc(8px + env(safe-area-inset-bottom));box-shadow:0 -1px 0 rgba(43,28,16,.16)}' +
-      '#ewdWaBar a{box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:9px;min-height:52px;width:auto;margin-left:var(--ewd-btn-left,0px);margin-right:var(--ewd-btn-right,0px);padding:8px 12px;border-radius:14px;background:#167a43;color:#fff;font-weight:700;font-size:1rem;line-height:1.2;text-decoration:none;text-align:center}' +
+      '#ewdWaBar a{box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:9px;min-height:52px;white-space:nowrap;overflow:hidden;width:auto;margin-left:var(--ewd-btn-left,0px);margin-right:var(--ewd-btn-right,0px);padding:8px 12px;border-radius:14px;background:#167a43;color:#fff;font-weight:700;font-size:1rem;line-height:1.2;text-decoration:none;text-align:center}' +
+      '#ewdWaBar a span{overflow:hidden;text-overflow:ellipsis;min-width:0}' +
       '#ewdWaBar a:focus-visible{outline:3px solid #25211d;outline-offset:2px}' +
       '#ewdWaBar svg{width:20px;height:20px;flex:none}#ewdWaBar .ewd-wa-context{display:flex;justify-content:center;flex-wrap:wrap;gap:2px 9px;font-size:.75rem;text-align:center;margin:0 var(--ewd-copy-right,0px) 5px var(--ewd-copy-left,0px)}' +
       'html.ewd-wa-space body::after{content:"";display:block;height:var(--ewd-wa-height,84px);pointer-events:none}}';
@@ -76,7 +78,17 @@
       var focus = document.activeElement;
       var editing = focus && focus.matches && focus.matches('input,textarea,select,[contenteditable=true]');
       var keyboard = editing && v && v.height < innerHeight * .8;
-      bar.hidden = match || keyboard || floor - ceiling < 145 || !!(pop && pop.getAttribute('aria-expanded') === 'true');
+      var shouldShow = !(match || keyboard || floor - ceiling < 145 || !!(pop && pop.getAttribute('aria-expanded') === 'true'));
+      bar.hidden = !shouldShow;
+      /* 2026-12-20: the bar shows on scroll, then steps aside after five seconds so the guest can
+         read the page. The next scroll brings it back. */
+      if (shouldShow) {
+        if (hideTimer) clearTimeout(hideTimer);
+        hideTimer = setTimeout(function () {
+          hideTimer = null; timerHidden = true; bar.hidden = true;
+          root.style.removeProperty('--ewd-wa-height');
+        }, 5000);
+      } else if (hideTimer) { clearTimeout(hideTimer); hideTimer = null; }
       bar.style.setProperty('--ewd-wa-bottom', Math.max(0, Math.ceil(innerHeight - floor)) + 'px');
       if (!bar.hidden) {
         // The guide stays where it is. Move the CTA and its text away from its painted boxes,
@@ -102,7 +114,7 @@
       // Keep the space once measured, avoiding a jump when the CTA appears near the page end.
       root.classList.add('ewd-wa-space');
     }
-    function queue() { if (!queued) { queued = true; requestAnimationFrame(sync); } }
+    function queue() { timerHidden = false; if (!queued) { queued = true; requestAnimationFrame(sync); } }
     sync();
     window.addEventListener('scroll', queue, {passive:true}); window.addEventListener('resize', queue);
     window.addEventListener('load', queue, {once:true}); document.addEventListener('toggle', queue, true);
