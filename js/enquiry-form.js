@@ -68,6 +68,9 @@
       /* A screen reader has to land on the answer, not stay on a button that no longer exists. */
       if (focusIt) {
         m.setAttribute('tabindex', '-1');
+        /* the browser's default ring reads as an error box on a thank-you; colour it by state */
+        m.style.outline = (cls === 'ok') ? '2px solid #1faa55' : '2px solid #b3261e';
+        m.style.outlineOffset = '3px';
         try { m.focus(); } catch (err) {}
       }
     }
