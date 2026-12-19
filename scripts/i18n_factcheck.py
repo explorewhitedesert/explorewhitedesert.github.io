@@ -39,6 +39,12 @@ def text(f):
     s = re.sub(r'(\d)-(\d)',r'\1 \2',s)          # 2-day -> 2 day
     s = re.sub(r'(\d)(day|days|night|nights|日|泊|天)',r'\1 \2',s)
     return re.sub(r'\s+',' ',s).strip()
+def full(f):
+    s=open(f,encoding='utf-8',errors='replace').read()
+    s=re.sub(r'<script.*?</script>','',s,flags=re.S); s=re.sub(r'<style.*?</style>','',s,flags=re.S)
+    s=re.sub(r'<[^>]+>',' ',s); s=re.sub(r'&[a-z#0-9]+;',' ',s)
+    return re.sub(r'\s+',' ',s).strip()
+
 def figs(t):
     out=set()
     for key,(cls,pat) in UNIT.items():
@@ -53,8 +59,8 @@ def sents(t):
     return {k:v for k,v in c.items() if v>1}
 def words(t):
     cjk=len(re.findall(r'[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]',t))
-    lat=len(re.findall(r'[A-Za-zÀ-ÿА-я]+',t))
-    return lat+cjk/2.2
+    rest=re.sub(r'[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]',' ',t)
+    return len(re.findall(r'\w+',rest))+cjk/2.2
 def main():
     locs=[a for a in sys.argv[1:] if a in LOCALES] or LOCALES
     out={'figures':[], 'dupes':[], 'short':[]}
@@ -72,5 +78,8 @@ def main():
             if d: out['dupes'].append({'page':f,'repeats':{k[:90]:v for k,v in list(d.items())[:4]}})
             lw,ew=words(lt),words(et)
             if ew>150 and lw/ew<0.55: out['short'].append({'page':f,'en':ep,'ratio':round(lw/ew,2),'en_words':int(ew)})
+            # second measure on the full visible text, no chrome stripping, to cross-check
+            lw2,ew2=words(full(f)),words(full(ep))
+            if ew2>150 and lw2/ew2<0.55: out.setdefault('short_full',[]).append({'page':f,'en':ep,'ratio':round(lw2/ew2,2),'en_words':int(ew2)})
     print(json.dumps(out,ensure_ascii=False,indent=1))
 if __name__=='__main__': main()
