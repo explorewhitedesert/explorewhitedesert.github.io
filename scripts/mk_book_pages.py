@@ -127,15 +127,15 @@ def build(l):
     h = h.replace('<meta property="og:url" content="https://explorewhitedesert.com/book/">',
                   '<meta property="og:url" content="%s">' % book_url(l))
 
-    # hreflang block
-    first = h.find('<link rel="alternate" hreflang=')
-    last = h.find('<style>', first)
-    if last < 0:
-        last = h.find('\n', h.rfind('<link rel="alternate" hreflang='))
+    # hreflang block: replace only the hreflang link tags, so nothing else in the head is touched
+    tags = list(re.finditer(r'<link rel="alternate" hreflang="[^"]+" href="[^"]+">\n?', h))
+    assert tags, l
+    at = tags[0].start()
+    h = re.sub(r'<link rel="alternate" hreflang="[^"]+" href="[^"]+">\n?', '', h)
     block = ''.join('<link rel="alternate" hreflang="%s" href="%s">\n' % (x, book_url(x))
                     for x in BOOK_LOCALES)
     block += '<link rel="alternate" hreflang="x-default" href="https://explorewhitedesert.com/book/">\n'
-    h = h[:first] + block + h[last:]
+    h = h[:at] + block + h[at:]
 
     # WhatsApp prefill: replace the whole message first, then any bare title quotes
     old_title = 'Two%20days%20and%20one%20night%20in%20the%20White%20Desert'
@@ -145,12 +145,14 @@ def build(l):
     h = h.replace(old_msg, new_msg)
     h = h.replace(old_title, urllib.parse.quote(TR[l]['11'], safe=''))
 
-    # TouristTrip schema
-    h = h.replace('"name":"White Desert tour from the USA: 2 Days / One Night Camping"',
+    # TouristTrip schema and the body's trip label
+    h = h.replace('"name":"White Desert from Cairo: 2 Days / 1 Night Camping"',
                   '"name":%s' % json.dumps(meta['trip_name'], ensure_ascii=False))
-    h = h.replace('"description":"Planning Egypt from the USA?"',
+    h = h.replace('"description":"Two days and one night in the White Desert from Cairo, with pickup at your address and payment after the trip."',
                   '"description":%s' % json.dumps(meta['trip_desc'], ensure_ascii=False))
-    h = h.replace('"url":"https://explorewhitedesert.com/book"', '"url":"%s"' % book_url(l))
+    h = h.replace('"url":"https://explorewhitedesert.com/book/"', '"url":"%s"' % book_url(l))
+    h = h.replace('data-trip-name="White Desert from Cairo: 2 Days / 1 Night Camping"',
+                  'data-trip-name="%s"' % H.escape(meta['trip_name'], quote=True))
 
     # language switcher: rebuild only the inner list, keep the globe and the current code
     sw = '<details class="langdd"><summary>'
