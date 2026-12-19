@@ -4,26 +4,30 @@
   /* One endpoint on the business's own Google account: it writes the row into the private
      sheet "White Desert enquiries" and emails the same details to whitedesert813. */
   var ENDPOINT = 'https://script.google.com/macros/s/AKfycbwrctf8-XsWrgZsDtJjqMOORTUU5aFPncKMmw8kLhtUIU_471K9rn3pdQBDth_wV9MvkQ/exec';
+  /* The same worker the 2-day page's instant booking uses. One press here does both jobs: the email
+     still goes to the business inbox, and the same press holds the date and gives the guest its
+     reference (main, 2026-12-19: a guest who sends an enquiry expects a number, not just an email). */
+  var BOOK = 'https://ewd-visits.touroperator256.workers.dev/book';
   var MIN_MS = 3000; /* four fields cannot be filled faster than this by a person */
   var T0 = Date.now();
   var MSGS = {
-"en": {"h":"Tell us your date","name":"Your name","date":"Your date","people":"People","phone":"Phone","send":"Send enquiry","sending":"Sending...","ok":"Thank you. Your enquiry has been sent, and we answer within one working day.","err":"That did not send. Please try again, or write to us at whitedesert813@gmail.com.","fill":"Please add your name and a phone number."},
-"de": {"h":"Sagen Sie uns Ihr Datum","name":"Ihr Name","date":"Ihr Datum","people":"Personen","phone":"Telefon","send":"Anfrage senden","sending":"Wird gesendet...","ok":"Danke. Ihre Anfrage ist bei uns, wir antworten innerhalb eines Werktags.","err":"Das hat nicht geklappt. Bitte noch einmal versuchen oder an whitedesert813@gmail.com schreiben.","fill":"Bitte Name und Telefonnummer ergänzen."},
-"fr": {"h":"Dites-nous votre date","name":"Votre nom","date":"Votre date","people":"Personnes","phone":"Téléphone","send":"Envoyer la demande","sending":"Envoi...","ok":"Merci. Votre demande nous est parvenue, nous répondons sous un jour ouvré.","err":"L'envoi n'a pas fonctionné. Réessayez, ou écrivez à whitedesert813@gmail.com.","fill":"Ajoutez votre nom et un numéro de téléphone."},
-"es": {"h":"Dinos tu fecha","name":"Tu nombre","date":"Tu fecha","people":"Personas","phone":"Teléfono","send":"Enviar consulta","sending":"Enviando...","ok":"Gracias. Hemos recibido tu consulta y respondemos en un día laborable.","err":"No se ha enviado. Inténtalo otra vez o escribe a whitedesert813@gmail.com.","fill":"Añade tu nombre y un teléfono."},
-"it": {"h":"Dicci la tua data","name":"Il tuo nome","date":"La tua data","people":"Persone","phone":"Telefono","send":"Invia richiesta","sending":"Invio...","ok":"Grazie. La richiesta è arrivata, rispondiamo entro un giorno lavorativo.","err":"Non è partito. Riprova, oppure scrivi a whitedesert813@gmail.com.","fill":"Aggiungi il tuo nome e un numero di telefono."},
-"pt": {"h":"Diz-nos a tua data","name":"O teu nome","date":"A tua data","people":"Pessoas","phone":"Telefone","send":"Enviar pedido","sending":"A enviar...","ok":"Obrigado. Recebemos o teu pedido e respondemos num dia útil.","err":"Não foi enviado. Tenta outra vez ou escreve para whitedesert813@gmail.com.","fill":"Adiciona o teu nome e um telefone."},
-"nl": {"h":"Laat je datum weten","name":"Je naam","date":"Je datum","people":"Personen","phone":"Telefoon","send":"Aanvraag versturen","sending":"Versturen...","ok":"Bedankt. Je aanvraag is binnen, we antwoorden binnen een werkdag.","err":"Dat is niet verstuurd. Probeer het nog eens of mail naar whitedesert813@gmail.com.","fill":"Vul je naam en een telefoonnummer in."},
-"ar": {"h":"قل لنا تاريخك","name":"اسمك","date":"تاريخك","people":"عدد الأشخاص","phone":"رقم التليفون","send":"ابعت الطلب","sending":"جارٍ الإرسال...","ok":"شكرًا. وصلنا طلبك وسنرد في خلال يوم عمل.","err":"الطلب ما اتبعتش. جرّب تاني أو اكتب على whitedesert813@gmail.com.","fill":"اكتب اسمك ورقم تليفونك."},
-"ru": {"h":"Напишите вашу дату","name":"Ваше имя","date":"Ваша дата","people":"Человек","phone":"Телефон","send":"Отправить заявку","sending":"Отправляем...","ok":"Спасибо. Заявка у нас, ответим в течение рабочего дня.","err":"Не отправилось. Попробуйте ещё раз или напишите на whitedesert813@gmail.com.","fill":"Укажите имя и номер телефона."},
-"pl": {"h":"Podaj swoją datę","name":"Twoje imię","date":"Twoja data","people":"Liczba osób","phone":"Telefon","send":"Wyślij zapytanie","sending":"Wysyłanie...","ok":"Dziękujemy. Zapytanie do nas dotarło, odpowiemy w ciągu jednego dnia roboczego.","err":"Nie udało się wysłać. Spróbuj jeszcze raz albo napisz na whitedesert813@gmail.com.","fill":"Podaj imię i numer telefonu."},
-"sv": {"h":"Berätta ditt datum","name":"Ditt namn","date":"Ditt datum","people":"Personer","phone":"Telefon","send":"Skicka förfrågan","sending":"Skickar...","ok":"Tack. Din förfrågan är hos oss och vi svarar inom en arbetsdag.","err":"Det gick inte att skicka. Försök igen eller mejla whitedesert813@gmail.com.","fill":"Fyll i namn och telefonnummer."},
-"da": {"h":"Fortæl os din dato","name":"Dit navn","date":"Din dato","people":"Personer","phone":"Telefon","send":"Send forespørgsel","sending":"Sender...","ok":"Tak. Din forespørgsel er hos os, vi svarer inden for en arbejdsdag.","err":"Det blev ikke sendt. Prøv igen eller skriv til whitedesert813@gmail.com.","fill":"Skriv dit navn og et telefonnummer."},
-"cs": {"h":"Napište nám své datum","name":"Vaše jméno","date":"Vaše datum","people":"Osoby","phone":"Telefon","send":"Odeslat poptávku","sending":"Odesíláme...","ok":"Děkujeme. Poptávka k nám dorazila, ozveme se do jednoho pracovního dne.","err":"Nepodařilo se odeslat. Zkuste to znovu nebo napište na whitedesert813@gmail.com.","fill":"Doplňte jméno a telefonní číslo."},
-"tr": {"h":"Tarihinizi yazın","name":"Adınız","date":"Tarihiniz","people":"Kişi sayısı","phone":"Telefon","send":"Talep gönder","sending":"Gönderiliyor...","ok":"Teşekkürler. Talebiniz bize ulaştı, bir iş günü içinde yanıt veriyoruz.","err":"Gönderilemedi. Tekrar deneyin ya da whitedesert813@gmail.com adresine yazın.","fill":"Adınızı ve telefon numaranızı ekleyin."},
-"ja": {"h":"ご希望日をお知らせください","name":"お名前","date":"ご希望日","people":"人数","phone":"電話番号","send":"問い合わせを送信","sending":"送信中...","ok":"ありがとうございます。お問い合わせを受け付けました。1営業日以内にご返信します。","err":"送信できませんでした。もう一度お試しいただくか、whitedesert813@gmail.com までご連絡ください。","fill":"お名前と電話番号をご記入ください。"},
-"ko": {"h":"날짜를 알려주세요","name":"이름","date":"날짜","people":"인원","phone":"전화번호","send":"문의 보내기","sending":"보내는 중...","ok":"감사합니다. 문의가 접수되었고 영업일 기준 1일 이내에 답변드립니다.","err":"전송되지 않았습니다. 다시 시도하시거나 whitedesert813@gmail.com 으로 연락 주세요.","fill":"이름과 전화번호를 입력해 주세요."},
-"zh": {"h":"告诉我们您的日期","name":"姓名","date":"日期","people":"人数","phone":"电话","send":"发送咨询","sending":"发送中...","ok":"谢谢。您的咨询已收到，我们会在一个工作日内回复。","err":"没有发送成功。请再试一次，或发邮件到 whitedesert813@gmail.com。","fill":"请填写姓名和电话号码。"},
+"en": {"h":"Tell us your date","name":"Your name","date":"Your date","people":"People","phone":"Phone","send":"Send enquiry","sending":"Sending...","ok":"Thank you. Your enquiry has been sent, and we answer within one working day.","err":"That did not send. Please try again, or write to us at whitedesert813@gmail.com.","fill":"Please add your name and a phone number.","ref":"Reference"},
+"de": {"h":"Sagen Sie uns Ihr Datum","name":"Ihr Name","date":"Ihr Datum","people":"Personen","phone":"Telefon","send":"Anfrage senden","sending":"Wird gesendet...","ok":"Danke. Ihre Anfrage ist bei uns, wir antworten innerhalb eines Werktags.","err":"Das hat nicht geklappt. Bitte noch einmal versuchen oder an whitedesert813@gmail.com schreiben.","fill":"Bitte Name und Telefonnummer ergänzen.","ref":"Referenz"},
+"fr": {"h":"Dites-nous votre date","name":"Votre nom","date":"Votre date","people":"Personnes","phone":"Téléphone","send":"Envoyer la demande","sending":"Envoi...","ok":"Merci. Votre demande nous est parvenue, nous répondons sous un jour ouvré.","err":"L'envoi n'a pas fonctionné. Réessayez, ou écrivez à whitedesert813@gmail.com.","fill":"Ajoutez votre nom et un numéro de téléphone.","ref":"Référence"},
+"es": {"h":"Dinos tu fecha","name":"Tu nombre","date":"Tu fecha","people":"Personas","phone":"Teléfono","send":"Enviar consulta","sending":"Enviando...","ok":"Gracias. Hemos recibido tu consulta y respondemos en un día laborable.","err":"No se ha enviado. Inténtalo otra vez o escribe a whitedesert813@gmail.com.","fill":"Añade tu nombre y un teléfono.","ref":"Referencia"},
+"it": {"h":"Dicci la tua data","name":"Il tuo nome","date":"La tua data","people":"Persone","phone":"Telefono","send":"Invia richiesta","sending":"Invio...","ok":"Grazie. La richiesta è arrivata, rispondiamo entro un giorno lavorativo.","err":"Non è partito. Riprova, oppure scrivi a whitedesert813@gmail.com.","fill":"Aggiungi il tuo nome e un numero di telefono.","ref":"Riferimento"},
+"pt": {"h":"Diz-nos a tua data","name":"O teu nome","date":"A tua data","people":"Pessoas","phone":"Telefone","send":"Enviar pedido","sending":"A enviar...","ok":"Obrigado. Recebemos o teu pedido e respondemos num dia útil.","err":"Não foi enviado. Tenta outra vez ou escreve para whitedesert813@gmail.com.","fill":"Adiciona o teu nome e um telefone.","ref":"Referência"},
+"nl": {"h":"Laat je datum weten","name":"Je naam","date":"Je datum","people":"Personen","phone":"Telefoon","send":"Aanvraag versturen","sending":"Versturen...","ok":"Bedankt. Je aanvraag is binnen, we antwoorden binnen een werkdag.","err":"Dat is niet verstuurd. Probeer het nog eens of mail naar whitedesert813@gmail.com.","fill":"Vul je naam en een telefoonnummer in.","ref":"Referentie"},
+"ar": {"h":"قل لنا تاريخك","name":"اسمك","date":"تاريخك","people":"عدد الأشخاص","phone":"رقم التليفون","send":"ابعت الطلب","sending":"جارٍ الإرسال...","ok":"شكرًا. وصلنا طلبك وسنرد في خلال يوم عمل.","err":"الطلب ما اتبعتش. جرّب تاني أو اكتب على whitedesert813@gmail.com.","fill":"اكتب اسمك ورقم تليفونك.","ref":"رقم الحجز"},
+"ru": {"h":"Напишите вашу дату","name":"Ваше имя","date":"Ваша дата","people":"Человек","phone":"Телефон","send":"Отправить заявку","sending":"Отправляем...","ok":"Спасибо. Заявка у нас, ответим в течение рабочего дня.","err":"Не отправилось. Попробуйте ещё раз или напишите на whitedesert813@gmail.com.","fill":"Укажите имя и номер телефона.","ref":"Номер"},
+"pl": {"h":"Podaj swoją datę","name":"Twoje imię","date":"Twoja data","people":"Liczba osób","phone":"Telefon","send":"Wyślij zapytanie","sending":"Wysyłanie...","ok":"Dziękujemy. Zapytanie do nas dotarło, odpowiemy w ciągu jednego dnia roboczego.","err":"Nie udało się wysłać. Spróbuj jeszcze raz albo napisz na whitedesert813@gmail.com.","fill":"Podaj imię i numer telefonu.","ref":"Numer"},
+"sv": {"h":"Berätta ditt datum","name":"Ditt namn","date":"Ditt datum","people":"Personer","phone":"Telefon","send":"Skicka förfrågan","sending":"Skickar...","ok":"Tack. Din förfrågan är hos oss och vi svarar inom en arbetsdag.","err":"Det gick inte att skicka. Försök igen eller mejla whitedesert813@gmail.com.","fill":"Fyll i namn och telefonnummer.","ref":"Referens"},
+"da": {"h":"Fortæl os din dato","name":"Dit navn","date":"Din dato","people":"Personer","phone":"Telefon","send":"Send forespørgsel","sending":"Sender...","ok":"Tak. Din forespørgsel er hos os, vi svarer inden for en arbejdsdag.","err":"Det blev ikke sendt. Prøv igen eller skriv til whitedesert813@gmail.com.","fill":"Skriv dit navn og et telefonnummer.","ref":"Reference"},
+"cs": {"h":"Napište nám své datum","name":"Vaše jméno","date":"Vaše datum","people":"Osoby","phone":"Telefon","send":"Odeslat poptávku","sending":"Odesíláme...","ok":"Děkujeme. Poptávka k nám dorazila, ozveme se do jednoho pracovního dne.","err":"Nepodařilo se odeslat. Zkuste to znovu nebo napište na whitedesert813@gmail.com.","fill":"Doplňte jméno a telefonní číslo.","ref":"Reference"},
+"tr": {"h":"Tarihinizi yazın","name":"Adınız","date":"Tarihiniz","people":"Kişi sayısı","phone":"Telefon","send":"Talep gönder","sending":"Gönderiliyor...","ok":"Teşekkürler. Talebiniz bize ulaştı, bir iş günü içinde yanıt veriyoruz.","err":"Gönderilemedi. Tekrar deneyin ya da whitedesert813@gmail.com adresine yazın.","fill":"Adınızı ve telefon numaranızı ekleyin.","ref":"Referans"},
+"ja": {"h":"ご希望日をお知らせください","name":"お名前","date":"ご希望日","people":"人数","phone":"電話番号","send":"問い合わせを送信","sending":"送信中...","ok":"ありがとうございます。お問い合わせを受け付けました。1営業日以内にご返信します。","err":"送信できませんでした。もう一度お試しいただくか、whitedesert813@gmail.com までご連絡ください。","fill":"お名前と電話番号をご記入ください。","ref":"参照番号"},
+"ko": {"h":"날짜를 알려주세요","name":"이름","date":"날짜","people":"인원","phone":"전화번호","send":"문의 보내기","sending":"보내는 중...","ok":"감사합니다. 문의가 접수되었고 영업일 기준 1일 이내에 답변드립니다.","err":"전송되지 않았습니다. 다시 시도하시거나 whitedesert813@gmail.com 으로 연락 주세요.","fill":"이름과 전화번호를 입력해 주세요.","ref":"참조 번호"},
+"zh": {"h":"告诉我们您的日期","name":"姓名","date":"日期","people":"人数","phone":"电话","send":"发送咨询","sending":"发送中...","ok":"谢谢。您的咨询已收到，我们会在一个工作日内回复。","err":"没有发送成功。请再试一次，或发邮件到 whitedesert813@gmail.com。","fill":"请填写姓名和电话号码。","ref":"参考号"},
 "no": {"h":"Velg en dato","name":"Navnet ditt","date":"Datoen din","people":"Antall personer","phone":"WhatsApp-nummer","send":"Send","sending":"Sender …","ok":"Du får en referanse, og vi bekrefter på WhatsApp.","err":"Det ble ikke sendt. Prøv igjen, eller skriv til oss på whitedesert813@gmail.com.","fill":"Legg inn navn og telefonnummer."}
   };
   var L = (document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
@@ -92,6 +96,29 @@
       if (honey) { done(); return; }
       if (btn) { btn.disabled = true; btn.textContent = T.sending; }
       sayMsg('', '');
+      /* the hold runs beside the email; whichever answers first, the guest sees both */
+      var refBox = null, pendingRef = null, sent = false;
+      function showRef(ref) {
+        if (!ref || refBox) return;
+        var box = document.createElement('div');
+        box.setAttribute('role', 'status');
+        box.style.cssText = 'margin-top:12px;padding:14px 16px;border:1px solid rgba(43,28,16,.18);border-radius:12px;background:#fffdf9;text-align:left';
+        box.innerHTML = '<span style="display:block;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#5a5044">' + (T.ref || 'Reference') + '</span>' +
+          '<div style="font-size:1.35rem;font-weight:800;letter-spacing:.04em;padding:8px 10px;border:1px dashed rgba(43,28,16,.35);border-radius:8px;text-align:center;background:#fff">' + ref + '</div>';
+        var anchor = (m && m.parentNode) ? m : form;
+        anchor.insertBefore(box, (m && m.nextSibling) || null);
+        refBox = box;
+      }
+      if (date) {
+        var digits = String(phone).replace(/[^\d+]/g, '');
+        fetch(BOOK, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ date: date, name: name, phone: digits,
+            group: parseInt(people, 10) || 1, locale: L, page: location.pathname,
+            device: (/Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) ? 'mobile' : 'desktop') }) })
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(function (j) { if (j && j.ref) { pendingRef = j.ref; if (sent) showRef(pendingRef); } })
+          .catch(function () {});
+      }
       var body = {
         _subject: 'White Desert enquiry - ' + name + ' - ' + shortDate(date),
         _template: 'table',
@@ -119,7 +146,9 @@
       });
       function done() {
         form.classList.add('enq-sent');
+        sent = true;
         sayMsg(T.ok, 'ok', true);
+        if (pendingRef) showRef(pendingRef);
         try {
           var g = window.gtag || function () { (window.dataLayer = window.dataLayer || []).push(arguments); };
           g('event', 'generate_lead', { method: 'enquiry_form_email', page: location.pathname });
