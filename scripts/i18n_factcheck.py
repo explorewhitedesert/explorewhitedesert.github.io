@@ -32,6 +32,7 @@ def text(f):
     s = open(f,encoding='utf-8',errors='replace').read()
     s = strip_chrome(s)
     s = re.sub(r'<[^>]+>',' ',s)
+    s = s.replace('&deg;','°').replace('&nbsp;',' ').replace('&#176;','°')
     s = re.sub(r'&[a-z#0-9]+;',' ',s)
     s = re.sub(r'[٠-٩]',lambda m:str(ord(m.group(0))-0x660),s)
     s = re.sub(r'[۰-۹]',lambda m:str(ord(m.group(0))-0x6f0),s)
