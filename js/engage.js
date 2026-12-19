@@ -247,7 +247,14 @@ var MORE={en:'Add your date and name (optional)',de:'Datum und Namen erg\u00e4nz
       }
     }
     if (!slot && host && host.parentNode) {
-      host.parentNode.insertBefore(box, host.nextSibling);
+      /* answer-first pages: keep the question, the answer and the verdict table together above the form */
+      var after = host.nextSibling;
+      var nx1 = host.nextElementSibling;
+      if (nx1 && nx1.classList && nx1.classList.contains("lede")) {
+        var nx2 = nx1.nextElementSibling;
+        if (nx2 && nx2.tagName === "TABLE") after = nx2.nextSibling;
+      }
+      host.parentNode.insertBefore(box, after);
       box.style.margin = "12px 0 16px";
       if (window.innerWidth < 700) box.style.padding = "12px";
     }
