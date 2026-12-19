@@ -141,6 +141,10 @@
         headers: { 'Content-Type': 'text/plain;charset=utf-8' },
         body: JSON.stringify(body)
       }).then(function () { done(); }).catch(function () {
+        /* 2026-12-19: if the date was held, the guest has a reference - never answer that with an
+           apology for a failed email. The email is the part that reaches the owner; the reference is
+           the part that reaches the guest. */
+        if (pendingRef) { done(); return; }
         if (btn) { btn.disabled = false; btn.textContent = T.send; }
         sayMsg(T.err, 'bad', true);
       });

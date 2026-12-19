@@ -205,8 +205,10 @@
   });
   wrap.querySelector('.ewd-b-go').addEventListener('click', function () {
     if (!chosen) { msg.textContent = t.pick; return; }
-    /* never write a booking while the closed-date list is unknown */
-    if (availUnknown) { msg.textContent = t.bad; return; }
+    /* 2026-12-19 (main): a failed closed-date lookup is not a reason to refuse the guest. Nothing is
+       closed by rule, the worker refuses only a past date, and a written request the owner can see
+       beats a guest silently turned away. If a closed date ever gets through on a failed lookup he
+       sees the row and can refuse it - a far cheaper failure than a lost booking. */
     var name = wrap.querySelector('.ewd-b-name').value.trim();
     var phone = wrap.querySelector('.ewd-b-phone').value.trim();
     var group = parseInt(wrap.querySelector('.ewd-b-group').value, 10) || 1;
