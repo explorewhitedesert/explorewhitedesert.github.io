@@ -645,10 +645,15 @@ html{scroll-padding-top:112px}
   body nav.nav details.langdd .langs { min-width: 420px; gap: 4px 10px; }
   body nav.nav details.langdd .langs a { padding: 6px 5px; }
 }
-
-/* WhatsApp call-to-action buttons: official green, white label. Added 2026-12-19. */
-body a.btn[href*="wa.me"]:not(.btn-ghost),body a.btn-sm[href*="wa.me"]:not(.btn-ghost),body a.wa-secondary[href*="wa.me"]{background:#25D366!important;color:#fff!important;box-shadow:none!important;font-weight:650}
-body a.btn[href*="wa.me"]:not(.btn-ghost):hover,body a.btn-sm[href*="wa.me"]:not(.btn-ghost):hover{background:#128C7E!important;color:#fff!important;transform:translateY(-1px)}
-body a.btn[href*="wa.me"] svg{color:#fff!important;fill:#fff!important}
+/* WhatsApp call-to-action buttons: official green, white label. Scoped to the CTA rows, the sticky bar and the header button. 2026-12-19 */
+body .cta a.btn[href*="wa.me"]:not(.btn-ghost),
+body .sticky a.btn[href*="wa.me"],
+body .nav a.btn-sm[href*="wa.me"],
+body a.wa-secondary[href*="wa.me"]{background:#25D366!important;color:#fff!important;box-shadow:none!important;text-decoration:none!important;font-weight:650}
+body .cta a.btn[href*="wa.me"]:not(.btn-ghost):hover,
+body .nav a.btn-sm[href*="wa.me"]:hover,
+body a.wa-secondary[href*="wa.me"]:hover{background:#128C7E!important;color:#fff!important}
+body .cta a.btn[href*="wa.me"] svg,
+body a.wa-secondary[href*="wa.me"] svg{color:#fff!important;fill:#fff!important}
 body header.hero .hero-inner a.btn[href*="wa.me"]{background:transparent!important;color:#fff!important;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.7)!important}
 body header.hero .hero-inner a.btn[href*="wa.me"]:hover{background:rgba(255,255,255,.14)!important}
