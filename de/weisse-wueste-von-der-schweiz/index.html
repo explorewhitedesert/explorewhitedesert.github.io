@@ -85,6 +85,30 @@ window.addEventListener('load',go);setTimeout(go,700);
 <p>Flüge von Zürich und Genf nach Kairo gibt es direkt oder mit einem Umstieg. Wir nennen keine Verbindungen, die wir nicht geprüft haben: Fragen Sie Ihre Airline und schicken Sie uns die Ankunftszeit.</p>
 <h2>Was im Preis ist</h2>
 <p>4x4, Beduinenführer, Camp mit Zelt, Matratze, Schlafsack und Decken, alle Mahlzeiten und Wasser. Pro Person, keine Anzahlung, keine Karte, Zahlung nach der Reise.</p>
+<section id="ask" style="margin:34px 0 10px">
+<h2 data-enq="h">Planen Sie Ihre Reise</h2>
+<p class="muted">Ihr Name, der gewünschte Tag, die Anzahl der Personen und eine Telefonnummer. Es landet direkt in unserem Postfach, und wir antworten innerhalb von 10 Minuten, 24 Stunden am Tag.</p>
+<style>.enq-form{display:flex;flex-wrap:wrap;gap:12px;max-width:640px;background:#fffdf9;border:1px solid rgba(23,19,15,.14);border-radius:14px;padding:16px}
+.enq-form label{display:flex;flex-direction:column;gap:5px;flex:1 1 200px;font-size:.82rem;font-weight:700;letter-spacing:.02em;color:#5b5245}
+.enq-form input,.enq-form select{font:inherit;font-size:.98rem;color:#17130f;background:#fbf7f0;border:1px solid rgba(23,19,15,.2);border-radius:10px;padding:11px 12px;min-height:46px;width:100%}
+.enq-actions{flex:1 1 100%;display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:4px}
+.enq-actions button{font:inherit;font-weight:800;font-size:1rem;background:#158443;color:#fff;border:0;border-radius:999px;padding:14px 30px;cursor:pointer;min-height:48px}
+.enq-actions button[disabled]{opacity:.6;cursor:default}
+.enq-msg{margin:0;font-size:.9rem;color:#5b5245;flex:1 1 100%}
+.enq-msg.ok{color:#158443;font-size:1.02rem;font-weight:700}.enq-msg.bad{color:#b3261e}
+.enq-hp{position:absolute!important;left:0!important;top:0!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;border:0!important;opacity:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;pointer-events:none!important}
+.enq-form.enq-sent label,.enq-form.enq-sent .enq-actions{display:none}
+@media(max-width:560px){.enq-form label{flex:1 1 100%}.enq-actions button{width:100%}}</style>
+<form id="askForm" class="enq-form" novalidate>
+<label><span data-enq="name">Ihr Name</span><input name="name" type="text" autocomplete="name" required></label>
+<label><span data-enq="date">Ihr Datum</span><input name="date" type="date"></label>
+<label><span data-enq="people">Personen</span><select name="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
+<label><span data-enq="phone">Telefon</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+<label><span data-enq="email">Ihre E-Mail (wir senden Ihnen die Nummer)</span><input name="email" type="email" inputmode="email" autocomplete="email"></label><input type="text" name="_honey" class="enq-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="enq-actions"><button type="submit" data-enq="send">Anfrage senden</button></div>
+<p class="enq-msg" id="askMsg" aria-live="polite"></p>
+</form>
+</section>
 <div class="cta"><h2>Termin prüfen</h2><p style="color:#5b5245">Schreiben Sie uns auf WhatsApp mit Zeitraum und Personenzahl. Wir antworten innerhalb von 10 Minuten, rund um die Uhr.</p><a data-placement="in-text" class="btn" href="https://wa.me/201278220004?text=Hallo%21%20Ich%20habe%20die%20Seite%20%E2%80%9EWei%C3%9Fe%20W%C3%BCste%20von%20der%20Schweiz%3A%202%20Tage%20ab%20Kairo%E2%80%9C%20auf%20explorewhitedesert.com%20gelesen%20und%20m%C3%B6chte%20nach%20Terminen%20und%20Preis%20fragen.&utm_source=website&utm_medium=whatsapp&utm_campaign=de-weisse-wueste-von-der-schweiz" rel="noopener">WhatsApp</a></div>
 </div><section style="max-width:900px;margin:36px auto;padding:0 20px"><h2>Häufige Fragen</h2><h3>Was kostet es?</h3>
 <p>Die 2-Tage-Tour wird pro Person berechnet. Den Preis der 3-Tage-Touren schicken wir Ihnen auf WhatsApp. Sie zahlen nach der Tour. Sie wählen das Datum: schreiben Sie uns auf WhatsApp, wir bestätigen es.</p>
@@ -244,6 +268,7 @@ body .sticky .sticky-price{font-family:var(--serif,Georgia,serif)!important;font
 .sticky .btn.btn-wa:active{transform:translateY(0)}
 @media (max-width:430px){.sticky .btn.btn-wa{font-size:.9rem!important;padding:12px 13px!important}body .sticky .sticky-price{font-size:12px!important;letter-spacing:.055em!important}.sticky .pay{font-size:.56rem!important}.sticky .promise{font-size:10.5px!important;letter-spacing:.04em!important}}
 </style>
+<script src="/js/enquiry-form.js?v=20261220d" defer></script>
 </body>
 
 </html>

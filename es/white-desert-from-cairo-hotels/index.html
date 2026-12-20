@@ -113,7 +113,31 @@ Precio y reserva</h2>
 <h2>Por qué viajar con nosotros</h2>
 <p>Somos una familia beduina de Bawiti, en el oasis de Bahariya, y organizamos excursiones al Desierto Blanco. Los viajeros nos valoran con 5,0 sobre 5 en TripAdvisor (15 reseñas). Lee más <a href="/about/">sobre nuestra familia</a>, mira las <a href="/gallery/">fotos reales de las excursiones</a>, o descubre el <a href="/es/safari-desierto-blanco-2-dias/">programa completo del safari de 2 días</a>.</p>
 </div>
-<div class="wrap"><div class="cta">
+<div class="wrap"><section id="ask" style="margin:34px 0 10px">
+<h2 data-enq="h" class="enq-h">Planifica tu viaje</h2>
+
+<style>.enq-form{display:flex;flex-wrap:wrap;gap:12px;max-width:640px;background:#fffdf9;border:1px solid rgba(23,19,15,.14);border-radius:14px;padding:16px}
+.enq-form label{display:flex;flex-direction:column;gap:5px;flex:1 1 200px;font-size:.82rem;font-weight:700;letter-spacing:.02em;color:#5b5245}
+.enq-form input,.enq-form select{font:inherit;font-size:.98rem;color:#17130f;background:#fbf7f0;border:1px solid rgba(23,19,15,.2);border-radius:10px;padding:11px 12px;min-height:46px;width:100%}
+.enq-actions{flex:1 1 100%;display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:4px}
+.enq-actions button{font:inherit;font-weight:800;font-size:1rem;background:#158443;color:#fff;border:0;border-radius:999px;padding:14px 30px;cursor:pointer;min-height:48px}
+.enq-actions button[disabled]{opacity:.6;cursor:default}
+.enq-msg{margin:0;font-size:.9rem;color:#5b5245;flex:1 1 100%}
+.enq-msg.ok{color:#158443;font-size:1.02rem;font-weight:700}.enq-msg.bad{color:#b3261e}
+.enq-hp{position:absolute!important;left:0!important;top:0!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;border:0!important;opacity:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;pointer-events:none!important}
+.enq-form.enq-sent label,.enq-form.enq-sent .enq-actions{display:none}
+@media(max-width:560px){.enq-form label{flex:1 1 100%}.enq-actions button{width:100%}}</style>
+<form id="askForm" class="enq-form" novalidate>
+<label><span data-enq="name">Tu nombre</span><input name="name" type="text" autocomplete="name" required></label>
+<label><span data-enq="date">Tu fecha</span><input name="date" type="date"></label>
+<label><span data-enq="people">Personas</span><select name="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
+<label><span data-enq="phone">Teléfono</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+<label><span data-enq="email">Tu correo (te enviamos el número)</span><input name="email" type="email" inputmode="email" autocomplete="email"></label><input type="text" name="_honey" class="enq-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="enq-actions"><button type="submit" data-enq="send">Enviar consulta</button></div>
+<p class="enq-msg" id="askMsg" aria-live="polite"></p>
+</form>
+</section>
+<div class="cta">
 <section class="sec" id="pickup"><div class="wrap"><h2>Dónde te recogemos: las zonas de recogida en El Cairo</h2><p>No hay punto de encuentro ni oficina. El coche va a la dirección que nos des: un hotel, un apartamento, el aeropuerto o una dirección que te dé un amigo.</p><div class="pickup-zone" style="overflow-x:auto;margin:18px 0 6px"><table style="width:100%;min-width:420px;border-collapse:collapse;font-size:.95rem;text-align:left"><thead><tr><th style="padding:10px 14px;border-bottom:2px solid rgba(43,28,16,.35);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase">Zona</th><th style="padding:10px 14px;border-bottom:2px solid rgba(43,28,16,.35);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase">Ventana de recogida</th></tr></thead><tbody><tr><td style="padding:11px 14px;border-bottom:1px solid rgba(43,28,16,.14);font-weight:700" data-label="Zona">Downtown, Tahrir, Garden City</td><td style="padding:11px 14px;border-bottom:1px solid rgba(43,28,16,.14);white-space:nowrap" data-label="Ventana de recogida">sobre las 07:00</td></tr><tr><td style="padding:11px 14px;border-bottom:1px solid rgba(43,28,16,.14);font-weight:700" data-label="Zona">Zamalek, Dokki</td><td style="padding:11px 14px;border-bottom:1px solid rgba(43,28,16,.14);white-space:nowrap" data-label="Ventana de recogida">sobre las 07:00</td></tr><tr><td style="padding:11px 14px;border-bottom:1px solid rgba(43,28,16,.14);font-weight:700" data-label="Zona">Giza, pyramids</td><td style="padding:11px 14px;border-bottom:1px solid rgba(43,28,16,.14);white-space:nowrap" data-label="Ventana de recogida">sobre las 07:00</td></tr><tr><td style="padding:11px 14px;border-bottom:1px solid rgba(43,28,16,.14);font-weight:700" data-label="Zona">Heliopolis</td><td style="padding:11px 14px;border-bottom:1px solid rgba(43,28,16,.14);white-space:nowrap" data-label="Ventana de recogida">sobre las 07:00</td></tr><tr><td style="padding:11px 14px;border-bottom:1px solid rgba(43,28,16,.14);font-weight:700" data-label="Zona">Nasr City</td><td style="padding:11px 14px;border-bottom:1px solid rgba(43,28,16,.14);white-space:nowrap" data-label="Ventana de recogida">sobre las 07:00</td></tr><tr><td style="padding:11px 14px;border-bottom:1px solid rgba(43,28,16,.14);font-weight:700" data-label="Zona">6th of October, Sheikh Zayed</td><td style="padding:11px 14px;border-bottom:1px solid rgba(43,28,16,.14);white-space:nowrap" data-label="Ventana de recogida">sobre las 07:00</td></tr><tr><td style="padding:11px 14px;border-bottom:1px solid rgba(43,28,16,.14);font-weight:700" data-label="Zona">New Cairo, Rehab</td><td style="padding:11px 14px;border-bottom:1px solid rgba(43,28,16,.14);white-space:nowrap" data-label="Ventana de recogida">sobre las 07:00</td></tr><tr><td style="padding:11px 14px;border-bottom:1px solid rgba(43,28,16,.14);font-weight:700" data-label="Zona">Aeropuerto de El Cairo, terminales 1, 2 y 3</td><td style="padding:11px 14px;border-bottom:1px solid rgba(43,28,16,.14);white-space:nowrap" data-label="Ventana de recogida">sobre las 07:00, según tu vuelo</td></tr></tbody></table></div><p>La recogida empieza sobre las 07:00 en toda la ciudad y la hora exacta se confirma con tu dirección el día anterior.</p></div></section>
 <div class="wrap"><h2>Otras formas de llegar desde Egipto</h2><ul><li><a href="/white-desert-from-cairo-hotels/">Tour al Desierto Blanco desde El Cairo (en inglés)</a></li><li><a href="/es/white-desert-from-hurghada/">Desierto Blanco desde Hurghada | 2 días vía El Cairo</a></li><li><a href="/es/white-desert-from-luxor/">Desierto Blanco desde Luxor | 2 días vía El Cairo</a></li><li><a href="/es/white-desert-from-sharm-el-sheikh/">Desierto Blanco desde Sharm el-Sheij | 2 días</a></li></ul></div>
 <script src="/site.js?v=20261215d" defer></script>
@@ -146,4 +170,5 @@ if(!b||!p)return;function set(o){p.hidden=!o;b.setAttribute('aria-expanded',o?'t
 b.addEventListener('click',function(){set(p.hidden)});
 p.addEventListener('click',function(e){if(e.target===p||e.target.closest('.ewd-nav-close'))set(false)});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();</script>
-<script src="/js/nav-fit.js?v=20261215a" defer></script><script src="https://ewd-visits.touroperator256.workers.dev/c.js" defer></script></body></html>
+<script src="/js/nav-fit.js?v=20261215a" defer></script><script src="https://ewd-visits.touroperator256.workers.dev/c.js" defer></script><script src="/js/enquiry-form.js?v=20261220d" defer></script>
+</body></html>
