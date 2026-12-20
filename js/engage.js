@@ -335,7 +335,7 @@ var MORE={en:'Add your date and name (optional)',de:'Datum und Namen erg\u00e4nz
      otherwise the hero CTA. Everything else stays, demoted to a text link. */
   function initPrimaryWa() {
     var boxBtn = document.getElementById("ewdGo");
-    function notStrip(a) { return !(a.closest && a.closest(".ewd-top")); }
+    function notStrip(a) { return !(a.closest && (a.closest(".ewd-top") || a.closest(".nav") || a.closest("nav"))); }
     var candidates = [];
     var all0 = document.querySelectorAll("a[href*='wa.me']");
     for (var k = 0; k < all0.length; k++) { if (notStrip(all0[k])) candidates.push(all0[k]); }
