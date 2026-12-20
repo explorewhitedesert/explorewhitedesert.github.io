@@ -112,6 +112,31 @@
         else { form.appendChild(box); }
         refBox = box;
       }
+      /* 2026-12-20 (Kareem via main): the guest who leaves an address gets the booking number
+         in writing. Sent only after the worker has answered with a reference, because the number
+         is the point of the message. It carries the number, the date in words, how many people
+         and the terms, and nothing else: no marketing, no offers, no links. */
+      function guestMail(ref) {
+        var to = val(form, 'email');
+        if (!to || to.indexOf('@') < 1) return;
+        try {
+          fetch(ENDPOINT, {
+            method: 'POST',
+            mode: 'no-cors',
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify({
+              _type: 'guest',
+              Email: to,
+              Ref: ref,
+              Name: name,
+              Date: date ? dateText(date, L) : 'not decided',
+              People: people || 'not given',
+              Page: location.pathname
+            })
+          }).catch(function () {});
+        } catch (err) {}
+      }
+
       /* 2026-12-20: a test must never hold a date and must never email anyone. Add ?sandbox=1 to
          the page URL and the form asks the worker for its sandbox answer (a TEST- reference that
          is logged as a test and never enters the bookings table) and skips the email entirely. */
@@ -123,7 +148,7 @@
             group: parseInt(people, 10) || 1, locale: L, page: location.pathname,
             device: (/Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) ? 'mobile' : 'desktop') }) })
           .then(function (r) { return r.ok ? r.json() : null; })
-          .then(function (j) { if (j && j.ref) { pendingRef = j.ref; showRef(pendingRef); } })
+          .then(function (j) { if (j && j.ref) { pendingRef = j.ref; showRef(pendingRef); guestMail(pendingRef); } })
           .catch(function () {});
       }
       if (SANDBOX) {

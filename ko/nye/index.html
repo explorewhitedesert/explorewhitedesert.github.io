@@ -132,12 +132,12 @@ window.addEventListener('load',go);setTimeout(go,700);
 <label><span data-enq="date">원하시는 날짜</span><input name="date" type="date"></label>
 <label><span data-enq="people">인원</span><select name="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
 <label><span data-enq="phone">전화번호</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
-<input type="text" name="_honey" class="enq-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label><span data-enq="email">이메일 (예약 번호를 보내드립니다)</span><input name="email" type="email" inputmode="email" autocomplete="email"></label><input type="text" name="_honey" class="enq-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 <div class="enq-actions"><button type="submit" data-enq="send">문의 보내기</button></div>
 <p class="enq-msg" id="askMsg" aria-live="polite"></p>
 </form>
 </div>
-<script src="/js/enquiry-form.js?v=20261220b" defer></script>
+<script src="/js/enquiry-form.js?v=20261220c" defer></script>
 <div class="sticky"><p class="promise">WhatsApp으로 10분 안에 답장합니다. 24시간 언제든지.</p>
   <a data-placement="sticky-bar" class="btn" href="#askForm" data-enq-scroll>문의 보내기</a>
 </div>
