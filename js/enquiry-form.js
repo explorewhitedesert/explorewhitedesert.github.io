@@ -117,6 +117,7 @@
          is the point of the message. It carries the number, the date in words, how many people
          and the terms, and nothing else: no marketing, no offers, no links. */
       function guestMail(ref) {
+        if (SANDBOX) return; /* a sandbox run holds nothing and emails nobody, the guest included */
         var to = val(form, 'email');
         if (!to || to.indexOf('@') < 1) return;
         try {
