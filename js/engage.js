@@ -394,15 +394,20 @@ var MORE={en:'Add your date and name (optional)',de:'Datum und Namen erg\u00e4nz
       if (hidden(a)) continue;
       if (green(getComputedStyle(a).backgroundColor)) return;
     }
-    var pick = null, fallback = null;
+    var pick = null, wapick = null, fallback = null, txt, isWa;
     for (i = 0; i < all.length; i++) {
       a = all[i];
       if (hidden(a)) continue;
       cs = getComputedStyle(a);
-      if (!filled(cs.backgroundColor)) { pick = a; break; }
+      txt = (a.textContent || "") + " " + (a.getAttribute("aria-label") || "");
+      isWa = /whatsapp|whats|\u0648\u0627\u062a\u0633/i.test(txt);
+      if (!filled(cs.backgroundColor)) {
+        if (isWa && !wapick) wapick = a;
+        if (!pick) pick = a;
+      }
       if (!fallback) fallback = a;
     }
-    a = pick || fallback;
+    a = wapick || pick || fallback;
     if (!a) return;
     a.classList.add("wa-green-cta");
     var S = a.style, IMP = "important";
