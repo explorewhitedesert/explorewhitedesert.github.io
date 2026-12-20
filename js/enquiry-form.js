@@ -129,6 +129,7 @@
               _type: 'guest',
               Email: to,
               Ref: ref,
+              Lang: L,
               Name: name,
               Date: date ? dateText(date, L) : 'not decided',
               People: people || 'not given',
