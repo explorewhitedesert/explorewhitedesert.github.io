@@ -411,7 +411,9 @@ var MORE={en:'Add your date and name (optional)',de:'Datum und Namen erg\u00e4nz
   }
   function offscreen(a) {
     if (!a.getClientRects().length) return true;
-    if (a.closest && (a.closest(".sticky") || a.closest("#ewdSticky") || a.closest(".nav") || a.closest("nav") || a.closest(".ewd-top") || a.closest(".wa-chic"))) return true;
+    var pos = getComputedStyle(a).position;
+    if (pos === "fixed" || pos === "sticky") return true;
+    if (a.closest && (a.closest(".sticky") || a.closest("#ewdSticky") || a.closest(".nav") || a.closest("nav") || a.closest(".ewd-top") || a.closest(".topline") || a.closest("#ewdWaBar") || a.closest(".wa-chic"))) return true;
     return false;
   }
   function ensureGreenWa() {
