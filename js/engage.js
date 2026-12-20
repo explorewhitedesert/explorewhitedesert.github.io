@@ -428,6 +428,12 @@ var MORE={en:'Add your date and name (optional)',de:'Datum und Namen erg\u00e4nz
     S.setProperty("max-width", "100%", IMP);
     S.setProperty("box-sizing", "border-box", IMP);
     S.setProperty("text-align", "center", IMP);
+    var pa = a.parentElement ? getComputedStyle(a.parentElement).textAlign : "";
+    if (pa === "center") {
+      S.setProperty("display", "flex", IMP);
+      S.setProperty("width", "max-content", IMP);
+      S.setProperty("margin", "10px auto 0", IMP);
+    }
     if (!document.getElementById("ewd-wa-green")) {
       var st = document.createElement("style");
       st.id = "ewd-wa-green";
