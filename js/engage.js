@@ -372,7 +372,67 @@ var MORE={en:'Add your date and name (optional)',de:'Datum und Namen erg\u00e4nz
       document.head.appendChild(st);
     }
   }
-  function init() { try { initWaTracking(); initSticky(); availability(); initPrimaryWa(); } catch (e) {} }
+  /* every page gets one visible green WhatsApp button in the body, in the page's own language.
+     If the page already paints one, nothing happens. Otherwise the most prominent body link is
+     promoted in place: same words, same href, only the pill changes. */
+  function ensureGreenWa() {
+    function green(c) {
+      var m = /rgba?\((\d+), (\d+), (\d+)/.exec(c || "");
+      if (!m) return false;
+      var r = +m[1], g = +m[2], b = +m[3];
+      return g >= 100 && r <= 90 && b <= 140 && g - r >= 40;
+    }
+    function filled(c) { return c && !/rgba\(0, 0, 0, 0\)/.test(c) && !/transparent/.test(c); }
+    function hidden(a) {
+      if (!a.getClientRects().length) return true;
+      if (a.closest && (a.closest(".sticky") || a.closest("#ewdSticky") || a.closest(".nav") || a.closest("nav") || a.closest(".ewd-top") || a.closest(".wa-chic"))) return true;
+      return false;
+    }
+    var all = document.querySelectorAll("a[href*='wa.me']"), i, a, cs;
+    for (i = 0; i < all.length; i++) {
+      a = all[i];
+      if (hidden(a)) continue;
+      if (green(getComputedStyle(a).backgroundColor)) return;
+    }
+    var pick = null, fallback = null;
+    for (i = 0; i < all.length; i++) {
+      a = all[i];
+      if (hidden(a)) continue;
+      cs = getComputedStyle(a);
+      if (!filled(cs.backgroundColor)) { pick = a; break; }
+      if (!fallback) fallback = a;
+    }
+    a = pick || fallback;
+    if (!a) return;
+    a.classList.add("wa-green-cta");
+    var S = a.style, IMP = "important";
+    S.setProperty("display", "inline-flex", IMP);
+    S.setProperty("align-items", "center", IMP);
+    S.setProperty("justify-content", "center", IMP);
+    S.setProperty("min-height", "52px", IMP);
+    S.setProperty("padding", "14px 22px", IMP);
+    S.setProperty("margin", "6px 0", IMP);
+    S.setProperty("border", "0", IMP);
+    S.setProperty("border-radius", "999px", IMP);
+    S.setProperty("background", "#25d366", IMP);
+    S.setProperty("color", "#fff", IMP);
+    S.setProperty("font-weight", "700", IMP);
+    S.setProperty("font-size", ".98rem", IMP);
+    S.setProperty("line-height", "1.2", IMP);
+    S.setProperty("text-decoration", "none", IMP);
+    S.setProperty("box-shadow", "none", IMP);
+    S.setProperty("max-width", "100%", IMP);
+    S.setProperty("box-sizing", "border-box", IMP);
+    S.setProperty("text-align", "center", IMP);
+    if (!document.getElementById("ewd-wa-green")) {
+      var st = document.createElement("style");
+      st.id = "ewd-wa-green";
+      st.textContent = "a.wa-green-cta,a.wa-green-cta.wa-secondary{display:inline-flex!important;align-items:center!important;justify-content:center!important;min-height:52px!important;padding:14px 22px!important;margin:6px 0!important;border:0!important;border-radius:999px!important;background:#25d366!important;color:#fff!important;font-weight:700!important;font-size:.98rem!important;line-height:1.2!important;text-decoration:none!important;box-shadow:none!important;max-width:100%!important;box-sizing:border-box!important;text-align:center!important}a.wa-green-cta:hover{opacity:.92}";
+      document.head.appendChild(st);
+    }
+    a.setAttribute("data-wa-green", "");
+  }
+  function init() { try { initWaTracking(); initSticky(); availability(); initPrimaryWa(); ensureGreenWa(); } catch (e) {} }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
   else init();
 })();
