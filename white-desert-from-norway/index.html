@@ -59,6 +59,31 @@ window.addEventListener('load',go);setTimeout(go,700);
 <p>Cairo is one hour ahead of Norway for most of the year. Both countries move their clocks on different dates - Egypt on the last Friday of April and the last Thursday of October, Norway in March and October - so for a few weeks a year the gap closes to nothing, and for a few days it opens to two hours. Check the gap for your own dates.</p>
 <p>The currency is the Egyptian pound. Bring cash for tips: there are no ATMs and no card machines in the desert, and the nearest bank is in Bawiti. Everything on the trip is included and you pay after it, so the cash you carry is for tips and souvenirs only.</p>
 <p>Check your own foreign ministry's current advice for Egypt before you book - it is the advice your travel insurance and your embassy will point to, and it is the one written for your passport.</p>
+<section id="ask" style="margin:34px 0 10px">
+<h2 data-enq="h">Plan your trip</h2>
+<p style="color:#5b5245;max-width:640px">Tell us the day and how many you are, with a phone number. The enquiry comes straight to our inbox and we answer within 10 minutes, 24 hours a day.</p>
+<style>.enq-form{display:flex;flex-wrap:wrap;gap:12px;max-width:640px;background:#fffdf9;border:1px solid rgba(23,19,15,.14);border-radius:14px;padding:16px}
+.enq-form label{display:flex;flex-direction:column;gap:5px;flex:1 1 200px;font-size:.82rem;font-weight:700;letter-spacing:.02em;color:#5b5245}
+.enq-form input,.enq-form select{font:inherit;font-size:.98rem;color:#17130f;background:#fbf7f0;border:1px solid rgba(23,19,15,.2);border-radius:10px;padding:11px 12px;min-height:46px;width:100%}
+.enq-actions{flex:1 1 100%;display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:4px}
+.enq-actions button{font:inherit;font-weight:800;font-size:1rem;background:#158443;color:#fff;border:0;border-radius:999px;padding:14px 30px;cursor:pointer;min-height:48px}
+.enq-actions button[disabled]{opacity:.6;cursor:default}
+.enq-msg{margin:0;font-size:.9rem;color:#5b5245;flex:1 1 100%}
+.enq-msg.ok{color:#158443;font-size:1.02rem;font-weight:700}.enq-msg.bad{color:#b3261e}
+.enq-hp{position:absolute!important;left:0!important;top:0!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;border:0!important;opacity:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;pointer-events:none!important}
+.enq-form.enq-sent label,.enq-form.enq-sent .enq-actions{display:none}
+@media(max-width:560px){.enq-form label{flex:1 1 100%}.enq-actions button{width:100%}}</style>
+<form id="askForm" class="enq-form" novalidate>
+<label><span data-enq="name">Your name</span><input name="name" type="text" autocomplete="name" required></label>
+<label><span data-enq="date">Your date</span><input name="date" type="date"></label>
+<label><span data-enq="people">People</span><select name="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
+<label><span data-enq="phone">Phone</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+<label><span data-enq="email">Your email (we send you the number)</span><input name="email" type="email" inputmode="email" autocomplete="email"></label><input type="text" name="_honey" class="enq-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="enq-actions"><button type="submit" data-enq="send">Send enquiry</button></div>
+<p class="enq-msg" id="askMsg" aria-live="polite"></p>
+</form>
+<script src="/js/enquiry-form.js?v=20261220d" defer></script>
+</section>
 <div class="cta"><h2>Check your dates</h2><p style="color:#5b5245">Message us on WhatsApp with your dates and how many of you there are. We reply with availability within 10 minutes, 24 hours a day.</p><a data-placement="in-text" class="btn" href="https://wa.me/201278220004?text=Hello%21%20I%20was%20reading%20%22White%20Desert%20from%20Norway%3A%20Oslo%20to%20the%20desert%20night%22%20on%20explorewhitedesert.com%20and%20I%20would%20like%20to%20ask%20about%20dates%20and%20the%20price.&utm_source=website&utm_medium=whatsapp&utm_campaign=white-desert-from-norway" rel="noopener">Message us on WhatsApp</a><a class="btn btn2" href="/white-desert-safari-2-days/">The full 2-day program</a></div>
 </div></article><section style="max-width:900px;margin:36px auto;padding:0 20px"><h2>Frequently asked questions</h2><h3>How cold is the desert at night for a Norwegian?</h3>
 <p>Between November and February the night drops to 5-7°C, which most Norwegian guests find mild. Bring a warm layer, socks and a hat.</p>
