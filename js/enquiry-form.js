@@ -112,15 +112,24 @@
         else { form.appendChild(box); }
         refBox = box;
       }
+      /* 2026-12-20: a test must never hold a date and must never email anyone. Add ?sandbox=1 to
+         the page URL and the form asks the worker for its sandbox answer (a TEST- reference that
+         is logged as a test and never enters the bookings table) and skips the email entirely. */
+      var SANDBOX = /[?&]sandbox=1\b/.test(location.search);
       if (date) {
         var digits = String(phone).replace(/[^\d+]/g, '');
         fetch(BOOK, { method: 'POST', headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ date: date, name: name, phone: digits,
+          body: JSON.stringify({ sandbox: SANDBOX || undefined, date: date, name: name, phone: digits,
             group: parseInt(people, 10) || 1, locale: L, page: location.pathname,
             device: (/Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) ? 'mobile' : 'desktop') }) })
           .then(function (r) { return r.ok ? r.json() : null; })
           .then(function (j) { if (j && j.ref) { pendingRef = j.ref; showRef(pendingRef); } })
           .catch(function () {});
+      }
+      if (SANDBOX) {
+        if (btn) { btn.disabled = false; btn.textContent = T.send; }
+        sayMsg('Sandbox: no hold, no email, no row.', 'ok');
+        return;
       }
       var body = {
         _subject: 'White Desert enquiry - ' + name + ' - ' + shortDate(date),
