@@ -80,7 +80,31 @@ window.addEventListener('load',go);setTimeout(go,700);
 <p>Bijna elke beoordeling van onze gasten noemt de avond en de ochtend, niet de rit. Als je een nacht vrij kunt maken, is de overnachting de tocht waarvoor de Witte Woestijn beroemd is.</p><h2>Waar slaap je tijdens de overnachting?</h2>
 <p>In een privétent in een kamp dat ons team tussen de krijtformaties opzet, met matras, slaapzak, dekens, en de nacht onder de sterren.</p>
 </div>
-<div class="wrap"><div class="cta"><h2>Beleef het zelf</h2>
+<div class="wrap"><section id="ask" style="margin:34px 0 10px">
+<h2 data-enq="h" class="enq-h">Plan je reis</h2>
+
+<style>.enq-form{display:flex;flex-wrap:wrap;gap:12px;max-width:640px;background:#fffdf9;border:1px solid rgba(23,19,15,.14);border-radius:14px;padding:16px}
+.enq-form label{display:flex;flex-direction:column;gap:5px;flex:1 1 200px;font-size:.82rem;font-weight:700;letter-spacing:.02em;color:#5b5245}
+.enq-form input,.enq-form select{font:inherit;font-size:.98rem;color:#17130f;background:#fbf7f0;border:1px solid rgba(23,19,15,.2);border-radius:10px;padding:11px 12px;min-height:46px;width:100%}
+.enq-actions{flex:1 1 100%;display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:4px}
+.enq-actions button{font:inherit;font-weight:800;font-size:1rem;background:#158443;color:#fff;border:0;border-radius:999px;padding:14px 30px;cursor:pointer;min-height:48px}
+.enq-actions button[disabled]{opacity:.6;cursor:default}
+.enq-msg{margin:0;font-size:.9rem;color:#5b5245;flex:1 1 100%}
+.enq-msg.ok{color:#158443;font-size:1.02rem;font-weight:700}.enq-msg.bad{color:#b3261e}
+.enq-hp{position:absolute!important;left:0!important;top:0!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;border:0!important;opacity:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;pointer-events:none!important}
+.enq-form.enq-sent label,.enq-form.enq-sent .enq-actions{display:none}
+@media(max-width:560px){.enq-form label{flex:1 1 100%}.enq-actions button{width:100%}}</style>
+<form id="askForm" class="enq-form" novalidate>
+<label><span data-enq="name">Je naam</span><input name="name" type="text" autocomplete="name" required></label>
+<label><span data-enq="date">Je datum</span><input name="date" type="date"></label>
+<label><span data-enq="people">Personen</span><select name="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
+<label><span data-enq="phone">Telefoon</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+<label><span data-enq="email">Je e-mail (we sturen je het nummer)</span><input name="email" type="email" inputmode="email" autocomplete="email"></label><input type="text" name="_honey" class="enq-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="enq-actions"><button type="submit" data-enq="send">Aanvraag versturen</button></div>
+<p class="enq-msg" id="askMsg" aria-live="polite"></p>
+</form>
+</section>
+<div class="cta"><h2>Beleef het zelf</h2>
 <p style="color:#5b5245">Onze reis van 2 dagen en 1 nacht vanuit Caïro is precies de overnachting uit deze gids. Stuur ons je data voor prijs en beschikbaarheid.</p>
 <a data-placement="in-text" class="btn" href="https://wa.me/201278220004?text=Hallo%21%20Ik%20las%20de%20pagina%20%E2%80%9EDagtocht%20of%20overnachting%3A%20welke%20Witte%20Woestijn%20is%20de...%E2%80%9C%20op%20explorewhitedesert.com%20en%20wil%20graag%20vragen%20naar%20data%20en%20prijs.&utm_source=website&utm_medium=whatsapp&utm_campaign=nl-guides-dagtocht-of-overnachting-witte-woestijn" rel="noopener">Vraag het via WhatsApp</a><a class="btn btn2" href="/nl/">De reis</a><a class="btn btn2" href="/nl/book/" style="min-width:132px">Boeken</a></div></div>
 </article>
@@ -114,4 +138,5 @@ if(!b||!p)return;function set(o){p.hidden=!o;b.setAttribute('aria-expanded',o?'t
 b.addEventListener('click',function(){set(p.hidden)});
 p.addEventListener('click',function(e){if(e.target===p||e.target.closest('.ewd-nav-close'))set(false)});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();</script>
-<script src="/js/nav-fit.js?v=20261215a" defer></script><script src="https://ewd-visits.touroperator256.workers.dev/c.js" defer></script></body></html>
+<script src="/js/nav-fit.js?v=20261215a" defer></script><script src="https://ewd-visits.touroperator256.workers.dev/c.js" defer></script><script src="/js/enquiry-form.js?v=20261220e" defer></script>
+</body></html>

@@ -102,7 +102,31 @@ window.addEventListener('load',go);setTimeout(go,700);
 </ul>
 <p>어떤 시기든 카이로 출발 1박 투어는 같은 루트를 따릅니다. 바하리야 오아시스, 검은 사막, 크리스탈 마운틴, 아가바트 계곡, 그리고 백악 기암 옆에서의 하룻밤 캠핑. 원하시는 날짜를 알려주시면 예약 가능 여부를 확인해 드립니다.</p>
 </div>
-<div class="wrap"><div class="cta"><h2>직접 경험해 보세요</h2>
+<div class="wrap"><section id="ask" style="margin:34px 0 10px">
+<h2 data-enq="h">여행을 계획하세요</h2>
+<p class="muted">이름, 원하는 날, 인원, 전화번호를 적어 주세요. 바로 저희 메일함으로 들어오고 10분 안에 답변합니다. 24시간 연중무휴.</p>
+<style>.enq-form{display:flex;flex-wrap:wrap;gap:12px;max-width:640px;background:#fffdf9;border:1px solid rgba(23,19,15,.14);border-radius:14px;padding:16px}
+.enq-form label{display:flex;flex-direction:column;gap:5px;flex:1 1 200px;font-size:.82rem;font-weight:700;letter-spacing:.02em;color:#5b5245}
+.enq-form input,.enq-form select{font:inherit;font-size:.98rem;color:#17130f;background:#fbf7f0;border:1px solid rgba(23,19,15,.2);border-radius:10px;padding:11px 12px;min-height:46px;width:100%}
+.enq-actions{flex:1 1 100%;display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:4px}
+.enq-actions button{font:inherit;font-weight:800;font-size:1rem;background:#158443;color:#fff;border:0;border-radius:999px;padding:14px 30px;cursor:pointer;min-height:48px}
+.enq-actions button[disabled]{opacity:.6;cursor:default}
+.enq-msg{margin:0;font-size:.9rem;color:#5b5245;flex:1 1 100%}
+.enq-msg.ok{color:#158443;font-size:1.02rem;font-weight:700}.enq-msg.bad{color:#b3261e}
+.enq-hp{position:absolute!important;left:0!important;top:0!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;border:0!important;opacity:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;pointer-events:none!important}
+.enq-form.enq-sent label,.enq-form.enq-sent .enq-actions{display:none}
+@media(max-width:560px){.enq-form label{flex:1 1 100%}.enq-actions button{width:100%}}</style>
+<form id="askForm" class="enq-form" novalidate>
+<label><span data-enq="name">이름</span><input name="name" type="text" autocomplete="name" required></label>
+<label><span data-enq="date">날짜</span><input name="date" type="date"></label>
+<label><span data-enq="people">인원</span><select name="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
+<label><span data-enq="phone">전화번호</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+<label><span data-enq="email">이메일 (예약 번호를 보내드립니다)</span><input name="email" type="email" inputmode="email" autocomplete="email"></label><input type="text" name="_honey" class="enq-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="enq-actions"><button type="submit" data-enq="send">문의 보내기</button></div>
+<p class="enq-msg" id="askMsg" aria-live="polite"></p>
+</form>
+</section>
+<div class="cta"><h2>직접 경험해 보세요</h2>
 <p style="color:#5b5245">카이로 출발 2일 1박 여행으로 이 가이드의 모든 곳을 둘러봅니다. 바하리야, 검은 사막, 아가바트 계곡, 그리고 화이트 사막에서의 하룻밤 캠핑. 가격과 예약 가능 여부는 날짜를 알려주시면 안내해 드립니다.</p>
 <a data-placement="in-text" class="btn" href="https://wa.me/201278220004?text=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94.%20explorewhitedesert.com%EC%9D%98%20%E3%80%8C%EC%9D%B4%EC%A7%91%ED%8A%B8%20%ED%99%94%EC%9D%B4%ED%8A%B8%20%EC%82%AC%EB%A7%89%20%EC%97%AC%ED%96%89%20%EC%B5%9C%EC%A0%81%EC%9D%98%20%EC%8B%9C%EA%B8%B0%E3%80%8D%20%ED%8E%98%EC%9D%B4%EC%A7%80%EB%A5%BC%20%EC%9D%BD%EC%97%88%EC%8A%B5%EB%8B%88%EB%8B%A4.%20%EB%82%A0%EC%A7%9C%EC%99%80%20%EA%B0%80%EA%B2%A9%EC%9D%84%20%EB%AC%B8%EC%9D%98%ED%95%98%EA%B3%A0%20%EC%8B%B6%EC%8A%B5%EB%8B%88%EB%8B%A4.&utm_source=website&utm_medium=whatsapp&utm_campaign=ko-guides-hayan-sagmak-choejeok-sigi" rel="noopener">WhatsApp으로 문의</a><a class="btn btn2" href="/ko/hayan-sagmak-safari-2il/">투어 전체 보기</a><a class="btn btn2" href="/ko/book/" style="min-width:132px">예약하기</a></div></div>
 <div class="wrap"><h2>다른 가이드</h2><div class="cards"><a class="card" href="/ko/guides/hayan-sagmak-kaemping-junbismul/"><img srcset="/img/tent-sunset-480.webp 480w, /img/tent-sunset.webp 846w" sizes="(max-width:760px) 46vw, 25vw" width="846" height="1128" src="/img/tent-sunset.webp" alt="해질녘 하얀 사막의 텐트" loading="lazy"><div class="b"><h3>화이트 사막 캠핑 준비물: 솔직한 리스트</h3><p>원정대 장비는 필요 없습니다. 사하라에서의 하룻밤에 정말 가치 있는 것만 담은 짧고 솔직한 리스트입니&hellip;</p></div></a><a class="card" href="/ko/guides/bahariya-oasiseu-gaideu/"><img srcset="/img/black-desert-480.webp 480w, /img/black-desert.webp 960w" sizes="(max-width:760px) 46vw, 25vw" width="960" height="1280" src="/img/black-desert.webp" alt="바하리야 오아시스 입문: 화이트 사막으로 가는 관문" loading="lazy"><div class="b"><h3>바하리야 오아시스 입문: 화이트 사막으로 가는 관문</h3><p>모든 화이트 사막 투어는 바하리야에서 시작됩니다. 서부 사막의 이 푸른 섬이 어떤 곳인지, 주변 볼거리, 그리고 왜 여기가 자연스러운 출발점인지&hellip;</p></div></a><a class="card" href="/ko/guides/cairo-hayan-sagmak-ganeun-gil/"><img width="1080" height="810" src="/img/black-desert-camp.webp" alt="흑사막 캠프: 어두운 언덕 아래 텐트와 4륜구동" loading="lazy" srcset="/img/black-desert-camp-480.webp 480w, /img/black-desert-camp.webp 1080w" sizes="(max-width:760px) 46vw, 25vw"><div class="b"><h3>카이로에서 화이트 사막까지 가는 방법</h3><p>지도에서 보면 화이트 사막은 카이로에서 가까워 보이고, 실제로 가깝습니다. 하지만 그냥 혼자 갈 수 있는 곳은 아닙니다. 여정이 실제로 어떻게 &hellip;</p></div></a></div></div>
@@ -119,4 +143,5 @@ window.addEventListener('load',go);setTimeout(go,700);
 if(!b||!p)return;function set(o){p.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');document.documentElement.style.overflow=o?'hidden':''}
 b.addEventListener('click',function(){set(p.hidden)});
 p.addEventListener('click',function(e){if(e.target===p||e.target.closest('.ewd-nav-close'))set(false)});
-document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();</script><script src="/js/nav-fit.js?v=20261215a" defer></script><script src="https://ewd-visits.touroperator256.workers.dev/c.js" defer></script></body></html>
+document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();</script><script src="/js/nav-fit.js?v=20261215a" defer></script><script src="https://ewd-visits.touroperator256.workers.dev/c.js" defer></script><script src="/js/enquiry-form.js?v=20261220e" defer></script>
+</body></html>

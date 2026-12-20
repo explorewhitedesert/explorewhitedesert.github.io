@@ -75,7 +75,31 @@ window.addEventListener('load',go);setTimeout(go,700);
 <h2>Et pour la lune de miel, Noël et le Nouvel An ?</h2>
 <p>Écrivez-nous sur WhatsApp, nous établissons ces devis personnellement.</p>
 </div>
-<div class="wrap"><div class="cta"><h2>Ce qui n'est pas inclus</h2>
+<div class="wrap"><section id="ask" style="margin:34px 0 10px">
+<h2 data-enq="h">Préparez votre voyage</h2>
+<p class="muted">Votre nom, le jour souhaité, le nombre de personnes et un numéro de téléphone. Le message arrive directement dans notre boîte et nous répondons en moins de 10 minutes, 24 heures sur 24.</p>
+<style>.enq-form{display:flex;flex-wrap:wrap;gap:12px;max-width:640px;background:#fffdf9;border:1px solid rgba(23,19,15,.14);border-radius:14px;padding:16px}
+.enq-form label{display:flex;flex-direction:column;gap:5px;flex:1 1 200px;font-size:.82rem;font-weight:700;letter-spacing:.02em;color:#5b5245}
+.enq-form input,.enq-form select{font:inherit;font-size:.98rem;color:#17130f;background:#fbf7f0;border:1px solid rgba(23,19,15,.2);border-radius:10px;padding:11px 12px;min-height:46px;width:100%}
+.enq-actions{flex:1 1 100%;display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:4px}
+.enq-actions button{font:inherit;font-weight:800;font-size:1rem;background:#158443;color:#fff;border:0;border-radius:999px;padding:14px 30px;cursor:pointer;min-height:48px}
+.enq-actions button[disabled]{opacity:.6;cursor:default}
+.enq-msg{margin:0;font-size:.9rem;color:#5b5245;flex:1 1 100%}
+.enq-msg.ok{color:#158443;font-size:1.02rem;font-weight:700}.enq-msg.bad{color:#b3261e}
+.enq-hp{position:absolute!important;left:0!important;top:0!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;border:0!important;opacity:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;pointer-events:none!important}
+.enq-form.enq-sent label,.enq-form.enq-sent .enq-actions{display:none}
+@media(max-width:560px){.enq-form label{flex:1 1 100%}.enq-actions button{width:100%}}</style>
+<form id="askForm" class="enq-form" novalidate>
+<label><span data-enq="name">Votre nom</span><input name="name" type="text" autocomplete="name" required></label>
+<label><span data-enq="date">Votre date</span><input name="date" type="date"></label>
+<label><span data-enq="people">Personnes</span><select name="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
+<label><span data-enq="phone">Téléphone</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+<label><span data-enq="email">Votre e-mail (nous vous envoyons le numéro)</span><input name="email" type="email" inputmode="email" autocomplete="email"></label><input type="text" name="_honey" class="enq-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="enq-actions"><button type="submit" data-enq="send">Envoyer la demande</button></div>
+<p class="enq-msg" id="askMsg" aria-live="polite"></p>
+</form>
+</section>
+<div class="cta"><h2>Ce qui n'est pas inclus</h2>
 <p>Votre h&ocirc;tel au Caire avant ou apr&egrave;s le voyage, les extras personnels et les souvenirs, et les pourboires pour l'&eacute;quipe. Nous venons vous chercher n'importe o&ugrave; au Caire que vous choisissiez : votre h&ocirc;tel, l'a&eacute;roport ou l'adresse que vous nous envoyez. Envoyez-nous la date et le nombre de personnes et nous r&eacute;pondons avec le prix exact et la disponibilit&eacute;. Rien n'est pay&eacute; avant le voyage : vous payez apr&egrave;s.</p>
 <h2>Le campement et la nuit</h2>
 <p>Le campement est mont&eacute; par notre propre &eacute;quipe b&eacute;douine, dans un endroit abrit&eacute; parmi les formations de craie, apr&egrave;s le coucher du soleil. Vous avez une tente, un matelas, un sac de couchage et une couverture, un feu, du th&eacute; b&eacute;douin et le d&icirc;ner cuisin&eacute; par l'&eacute;quipe, puis un ciel sans lumi&egrave;re de village &agrave; des kilom&egrave;tres. Le matin, les m&ecirc;mes formations sont &eacute;clair&eacute;es de l'autre c&ocirc;t&eacute; et le petit-d&eacute;jeuner pr&eacute;c&egrave;de le retour. Il n'y a ni &eacute;lectricit&eacute; ni douche au campement, donc emportez des couches chaudes pour la nuit.</p>
@@ -136,4 +160,5 @@ if(!b||!p)return;function set(o){p.hidden=!o;b.setAttribute('aria-expanded',o?'t
 b.addEventListener('click',function(){set(p.hidden)});
 p.addEventListener('click',function(e){if(e.target===p||e.target.closest('.ewd-nav-close'))set(false)});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();</script>
-<script src="/js/nav-fit.js?v=20261215a" defer></script><script src="https://ewd-visits.touroperator256.workers.dev/c.js" defer></script></body></html>
+<script src="/js/nav-fit.js?v=20261215a" defer></script><script src="https://ewd-visits.touroperator256.workers.dev/c.js" defer></script><script src="/js/enquiry-form.js?v=20261220e" defer></script>
+</body></html>

@@ -63,6 +63,30 @@ window.addEventListener('load',go);setTimeout(go,700);
 <script src="/js/wa-track.js?v=20261215d" defer></script><!-- Cloudflare Web Analytics --><!-- End Cloudflare Web Analytics -->
 <style id="wd-cookie-css">.wd-cookie{position:fixed;left:0;right:0;bottom:0;z-index:70;display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#171008;color:#f4ece0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));font:400 .82rem/1.35 system-ui,-apple-system,sans-serif;box-shadow:0 -6px 20px rgba(0,0,0,.28)}.wd-cookie[hidden]{display:none!important}.wd-cookie p{margin:0;flex:1 1 150px}.wd-cookie .wd-btns{display:flex;gap:8px;margin-left:auto}.wd-cookie button{font:700 .82rem/1 system-ui,-apple-system,sans-serif;border-radius:10px;padding:12px 14px;min-height:44px;border:1px solid rgba(255,255,255,.35);background:transparent;color:inherit;cursor:pointer}.wd-cookie button.wd-ok{background:#158443;border-color:#158443;color:#fff}html.wd-cookie-open .sticky{bottom:78px}</style><div class="waCta"><span class="waCta-p">&#9733; 5,0 su TripAdvisor &middot; Rispondiamo su WhatsApp entro 10 minuti, 24 ore su 24.</span><a data-placement="guide" class="waCta-g" href="https://wa.me/201278220004?text=Ciao%21%20Ho%20letto%20la%20pagina%20%C2%ABUn%20giorno%20o%20una%20notte%3A%20qual%20%C3%A8%20il%20vero%20Deserto%20Bianco%3F%C2%BB%20su%20explorewhitedesert.com%20e%20vorrei%20chiedere%20date%20e%20prezzo.&utm_source=website&utm_medium=whatsapp&utm_campaign=it-guides-escursione-giornata-o-notte-deserto-bianco" rel="noopener">Guida gratis (PDF)</a></div>
 <div style="max-width:1120px;margin:0 auto;padding:8px 20px 24px;font-size:.82rem;opacity:.85"><a href="/privacy/" style="color:inherit">Informativa privacy</a> &middot; <a href="/terms/" style="color:inherit">Termini</a></div><div id="wdCookie" class="wd-cookie" role="region" aria-label="Cookie" hidden><p>Usiamo cookie per capire come viene usato il sito. Niente è condiviso per la pubblicità.</p><div class="wd-btns"><button type="button" class="wd-ok" onclick="wdConsent.accept()">Accetta</button><button type="button" onclick="wdConsent.decline()">Rifiuta</button></div></div><script>(function(){var c=null;try{c=localStorage.getItem("wd_consent")}catch(e){}if(c===null){var b=document.getElementById("wdCookie");if(b){b.hidden=false;b.removeAttribute("hidden")}document.documentElement.classList.add("wd-cookie-open")}})();</script><script src="/js/convert.js?v=20261215c" defer></script>
+<section id="ask" style="margin:34px 0 10px">
+<h2 data-enq="h">Pianifica il tuo viaggio</h2>
+<p class="muted">Il tuo nome, il giorno che vuoi, quante persone siete e un numero di telefono. Arriva direttamente nella nostra casella e rispondiamo entro 10 minuti, 24 ore su 24.</p>
+<style>.enq-form{display:flex;flex-wrap:wrap;gap:12px;max-width:640px;background:#fffdf9;border:1px solid rgba(23,19,15,.14);border-radius:14px;padding:16px}
+.enq-form label{display:flex;flex-direction:column;gap:5px;flex:1 1 200px;font-size:.82rem;font-weight:700;letter-spacing:.02em;color:#5b5245}
+.enq-form input,.enq-form select{font:inherit;font-size:.98rem;color:#17130f;background:#fbf7f0;border:1px solid rgba(23,19,15,.2);border-radius:10px;padding:11px 12px;min-height:46px;width:100%}
+.enq-actions{flex:1 1 100%;display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:4px}
+.enq-actions button{font:inherit;font-weight:800;font-size:1rem;background:#158443;color:#fff;border:0;border-radius:999px;padding:14px 30px;cursor:pointer;min-height:48px}
+.enq-actions button[disabled]{opacity:.6;cursor:default}
+.enq-msg{margin:0;font-size:.9rem;color:#5b5245;flex:1 1 100%}
+.enq-msg.ok{color:#158443;font-size:1.02rem;font-weight:700}.enq-msg.bad{color:#b3261e}
+.enq-hp{position:absolute!important;left:0!important;top:0!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;border:0!important;opacity:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;pointer-events:none!important}
+.enq-form.enq-sent label,.enq-form.enq-sent .enq-actions{display:none}
+@media(max-width:560px){.enq-form label{flex:1 1 100%}.enq-actions button{width:100%}}</style>
+<form id="askForm" class="enq-form" novalidate>
+<label><span data-enq="name">Il tuo nome</span><input name="name" type="text" autocomplete="name" required></label>
+<label><span data-enq="date">La tua data</span><input name="date" type="date"></label>
+<label><span data-enq="people">Persone</span><select name="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
+<label><span data-enq="phone">Telefono</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+<label><span data-enq="email">La tua email (ti mandiamo il numero)</span><input name="email" type="email" inputmode="email" autocomplete="email"></label><input type="text" name="_honey" class="enq-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="enq-actions"><button type="submit" data-enq="send">Invia richiesta</button></div>
+<p class="enq-msg" id="askMsg" aria-live="polite"></p>
+</form>
+</section>
 <div class="wrap" style="text-align:center;margin:26px 0 10px"><a class="btn" href="/it/book/" style="min-width:132px">Prenota</a></div><footer>
   <div class="wrap">
     <a href="/it/" class="foot-logo" style="display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:inherit"><img src="/img/logo-96.webp" width="44" height="44" alt="Explore White Desert" style="border-radius:50%" loading="lazy"><b>Explore White Desert</b></a>
@@ -84,4 +108,5 @@ if(!b||!p)return;function set(o){p.hidden=!o;b.setAttribute('aria-expanded',o?'t
 b.addEventListener('click',function(){set(p.hidden)});
 p.addEventListener('click',function(e){if(e.target===p||e.target.closest('.ewd-nav-close'))set(false)});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();</script>
-<script src="/js/nav-fit.js?v=20261215a" defer></script><script src="https://ewd-visits.touroperator256.workers.dev/c.js" defer></script></body></html>
+<script src="/js/nav-fit.js?v=20261215a" defer></script><script src="https://ewd-visits.touroperator256.workers.dev/c.js" defer></script><script src="/js/enquiry-form.js?v=20261220e" defer></script>
+</body></html>

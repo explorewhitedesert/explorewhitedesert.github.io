@@ -84,7 +84,31 @@ window.addEventListener('load',go);setTimeout(go,700);
 <p style="background:#fff;border:1px solid rgba(43,28,16,.12);border-radius:12px;padding:12px 16px;font-size:.95rem"><strong>私たちの仕事：</strong>Explore White Desertは、バハリヤ・オアシス出身のベドウィンのガイドと行く、カイロ発の白砂漠ツアーを運営しています。ピラミッドのツアー、入場チケット、ラクダ乗りは提供していませんので、別途ご手配ください。</p>
 <h2>ギザのピラミッド群</h2><p>ピラミッド群には、大ピラミッド、カフラー王とメンカウラー王のピラミッド、大スフィンクスがあり、すべて紀元前2600年から2500年ごろの第4王朝に造られました。西部砂漠の端、カイロ中心部の南西約13kmにあり、1979年に登録されたユネスコ世界遺産の一部です。</p><p>大ピラミッドはクフ王の墓で、建設に約26年かかり、古代世界の七不思議の中で最も古く、ほぼ原形を保つ唯一のものです。現在の高さは138.5mです（当初は146.6m）。</p><h2>まずピラミッド、次に砂漠</h2><p>ピラミッドは西部砂漠の端にあります。白砂漠はそのずっと奥で、バハリヤ・オアシスを経由して行きます。ピラミッドのツアーやチケットの販売は行っていませんので、ご自身で手配してください。</p>
 <h2>白砂漠を加える</h2><p>先にピラミッドを見て、そのあと砂漠へ向かいましょう。<a href="/ja/hakusabaku-safari-2nichi/">2日間・1泊プログラム</a>が定番です。バハリヤ、黒砂漠、クリスタルマウンテン、アガバット渓谷、キャンプでの一夜、白い岩の間の日の出を巡ります。<a href="/ja/hakusabaku-safari-3nichi-gara/">3日間・2泊プログラム</a>（英語）は、2日目にガラ洞窟を加え、砂漠でもう一泊します。カイロからバハリヤ・オアシスまでは約370km、休憩を入れて約4時間です（<a href="/ja/guides/cairo-to-hakusabaku-access/">移動の流れ</a>）。</p></div>
-<div class="wrap"><div class="cta"><h2>ご自身で体験してください</h2>
+<div class="wrap"><section id="ask" style="margin:34px 0 10px">
+<h2 data-enq="h">旅行を計画しましょう</h2>
+<p class="muted">お名前、ご希望の日、人数、電話番号をお知らせください。直接私たちの受信箱に届き、10分以内に返信します（24時間対応）。</p>
+<style>.enq-form{display:flex;flex-wrap:wrap;gap:12px;max-width:640px;background:#fffdf9;border:1px solid rgba(23,19,15,.14);border-radius:14px;padding:16px}
+.enq-form label{display:flex;flex-direction:column;gap:5px;flex:1 1 200px;font-size:.82rem;font-weight:700;letter-spacing:.02em;color:#5b5245}
+.enq-form input,.enq-form select{font:inherit;font-size:.98rem;color:#17130f;background:#fbf7f0;border:1px solid rgba(23,19,15,.2);border-radius:10px;padding:11px 12px;min-height:46px;width:100%}
+.enq-actions{flex:1 1 100%;display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:4px}
+.enq-actions button{font:inherit;font-weight:800;font-size:1rem;background:#158443;color:#fff;border:0;border-radius:999px;padding:14px 30px;cursor:pointer;min-height:48px}
+.enq-actions button[disabled]{opacity:.6;cursor:default}
+.enq-msg{margin:0;font-size:.9rem;color:#5b5245;flex:1 1 100%}
+.enq-msg.ok{color:#158443;font-size:1.02rem;font-weight:700}.enq-msg.bad{color:#b3261e}
+.enq-hp{position:absolute!important;left:0!important;top:0!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;border:0!important;opacity:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;pointer-events:none!important}
+.enq-form.enq-sent label,.enq-form.enq-sent .enq-actions{display:none}
+@media(max-width:560px){.enq-form label{flex:1 1 100%}.enq-actions button{width:100%}}</style>
+<form id="askForm" class="enq-form" novalidate>
+<label><span data-enq="name">お名前</span><input name="name" type="text" autocomplete="name" required></label>
+<label><span data-enq="date">ご希望の日付</span><input name="date" type="date"></label>
+<label><span data-enq="people">人数</span><select name="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
+<label><span data-enq="phone">電話番号</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+<label><span data-enq="email">メールアドレス（予約番号をお送りします）</span><input name="email" type="email" inputmode="email" autocomplete="email"></label><input type="text" name="_honey" class="enq-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="enq-actions"><button type="submit" data-enq="send">問い合わせを送る</button></div>
+<p class="enq-msg" id="askMsg" aria-live="polite"></p>
+</form>
+</section>
+<div class="cta"><h2>ご自身で体験してください</h2>
 <p style="color:#5b5245">エジプト旅行の白砂漠の部分：バハリヤ、黒砂漠、アガバット渓谷、キャンプでの一夜。カイロでの日程をお知らせいただければ、空き状況を確認します。</p>
 <a data-placement="in-text" class="btn" href="https://wa.me/201278220004?text=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%82explorewhitedesert.com%E3%81%AE%E3%80%8C%E3%82%AE%E3%82%B6%E3%81%AE%E3%83%94%E3%83%A9%E3%83%9F%E3%83%83%E3%83%89%E3%81%A8%E7%99%BD%E7%A0%82%E6%BC%A0%E3%81%AE%E5%8A%A0%E3%81%88%E6%96%B9%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E6%97%A5%E7%A8%8B%E3%81%A8%E6%96%99%E9%87%91%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E4%BC%BA%E3%81%84%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82&utm_source=website&utm_medium=whatsapp&utm_campaign=ja-guides-giza-piramiddo-hakusabaku" rel="noopener">WhatsAppで問い合わせ</a><a class="btn btn2" href="/ja/hakusabaku-safari-2nichi/">ツアー詳細を見る</a><a class="btn btn2" href="/ja/book/" style="min-width:132px">予約する</a></div></div>
 <div class="wrap"><h2>その他のガイド</h2><div class="cards"><a class="card" href="/ja/guides/hakusabaku-best-season/"><img srcset="/img/camp-sunrise-480.webp 480w, /img/camp-sunrise.webp 1080w" sizes="(max-width:760px) 46vw, 25vw" width="1080" height="1350" src="/img/camp-sunrise.webp" alt="ホワイト砂漠(エジプト)のベストシーズンは?" loading="lazy"><div class="b"><h3>ホワイト砂漠(エジプト)のベストシーズンは?</h3><p>ホワイト砂漠は一年中訪れられますが、体験は季節でまったく変わります。正しい日程を選べるよう、各時期の本当の様子をお伝えします。&hellip;</p></div></a><a class="card" href="/ja/guides/hakusabaku-camping-mochimono/"><img srcset="/img/tent-sunset-480.webp 480w, /img/tent-sunset.webp 846w" sizes="(max-width:760px) 46vw, 25vw" width="846" height="1128" src="/img/tent-sunset.webp" alt="深いオレンジの夕日の下の白い食堂テントと小さな焚き火" loading="lazy"><div class="b"><h3>ホワイト砂漠キャンプの持ち物:正直なリスト</h3><p>遠征用の装備は不要です。夜はテントと厚手の毛布で眠ります。サハラでの一泊に本当に役立つものだけを、正直に短くまとめました。&hellip;</p></div></a><a class="card" href="/ja/guides/bahariya-oashisu-gaido/"><img srcset="/img/black-desert-480.webp 480w, /img/black-desert.webp 960w" sizes="(max-width:760px) 46vw, 25vw" width="960" height="1280" src="/img/black-desert.webp" alt="エジプトの黒い砂漠、金色の砂の上の黒い火山の山" loading="lazy"><div class="b"><h3>バハリヤオアシス入門:ホワイト砂漠への玄関口</h3><p>ホワイト砂漠ツアーはすべてバハリヤから始まります。西部砂漠のこの緑の島がどんな場所か、周辺の見どころ、そしてなぜここが自然な出発点なのかをご紹介します。&hellip;</p></div></a></div></div>
@@ -101,4 +125,5 @@ window.addEventListener('load',go);setTimeout(go,700);
 if(!b||!p)return;function set(o){p.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');document.documentElement.style.overflow=o?'hidden':''}
 b.addEventListener('click',function(){set(p.hidden)});
 p.addEventListener('click',function(e){if(e.target===p||e.target.closest('.ewd-nav-close'))set(false)});
-document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();</script><script src="/js/nav-fit.js?v=20261215a" defer></script><script src="https://ewd-visits.touroperator256.workers.dev/c.js" defer></script></body></html>
+document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();</script><script src="/js/nav-fit.js?v=20261215a" defer></script><script src="https://ewd-visits.touroperator256.workers.dev/c.js" defer></script><script src="/js/enquiry-form.js?v=20261220e" defer></script>
+</body></html>

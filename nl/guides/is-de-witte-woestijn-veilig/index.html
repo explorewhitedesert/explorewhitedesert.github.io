@@ -79,7 +79,31 @@ window.addEventListener('load',go);setTimeout(go,700);
 <p>Geen. Ons bedoeienenteam regelt het rijden, het kamp en het koken. Neem alleen warme kleding voor de nacht mee.</p><h2>Is de weg van Caïro naar de Witte Woestijn veilig?</h2>
 <p>Het stuk Caïro-Bahariya is een geasfalteerde hoofdweg van ongeveer vier uur. Vanaf Bahariya gaat het offroad in onze 4x4’s met chauffeurs die deze route elke week rijden.</p>
 </div>
-<div class="wrap"><div class="cta"><h2>Wie daar voor je zorgt</h2>
+<div class="wrap"><section id="ask" style="margin:34px 0 10px">
+<h2 data-enq="h" class="enq-h">Plan je reis</h2>
+
+<style>.enq-form{display:flex;flex-wrap:wrap;gap:12px;max-width:640px;background:#fffdf9;border:1px solid rgba(23,19,15,.14);border-radius:14px;padding:16px}
+.enq-form label{display:flex;flex-direction:column;gap:5px;flex:1 1 200px;font-size:.82rem;font-weight:700;letter-spacing:.02em;color:#5b5245}
+.enq-form input,.enq-form select{font:inherit;font-size:.98rem;color:#17130f;background:#fbf7f0;border:1px solid rgba(23,19,15,.2);border-radius:10px;padding:11px 12px;min-height:46px;width:100%}
+.enq-actions{flex:1 1 100%;display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:4px}
+.enq-actions button{font:inherit;font-weight:800;font-size:1rem;background:#158443;color:#fff;border:0;border-radius:999px;padding:14px 30px;cursor:pointer;min-height:48px}
+.enq-actions button[disabled]{opacity:.6;cursor:default}
+.enq-msg{margin:0;font-size:.9rem;color:#5b5245;flex:1 1 100%}
+.enq-msg.ok{color:#158443;font-size:1.02rem;font-weight:700}.enq-msg.bad{color:#b3261e}
+.enq-hp{position:absolute!important;left:0!important;top:0!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;border:0!important;opacity:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;pointer-events:none!important}
+.enq-form.enq-sent label,.enq-form.enq-sent .enq-actions{display:none}
+@media(max-width:560px){.enq-form label{flex:1 1 100%}.enq-actions button{width:100%}}</style>
+<form id="askForm" class="enq-form" novalidate>
+<label><span data-enq="name">Je naam</span><input name="name" type="text" autocomplete="name" required></label>
+<label><span data-enq="date">Je datum</span><input name="date" type="date"></label>
+<label><span data-enq="people">Personen</span><select name="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
+<label><span data-enq="phone">Telefoon</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+<label><span data-enq="email">Je e-mail (we sturen je het nummer)</span><input name="email" type="email" inputmode="email" autocomplete="email"></label><input type="text" name="_honey" class="enq-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="enq-actions"><button type="submit" data-enq="send">Aanvraag versturen</button></div>
+<p class="enq-msg" id="askMsg" aria-live="polite"></p>
+</form>
+</section>
+<div class="cta"><h2>Wie daar voor je zorgt</h2>
 <p>De woestijn is leeg en dat is het punt, en het is ook de reden dat de reis wordt gedraaid door mensen die hem kennen en niet door een chauffeur met een kaart. Je gids komt uit een bedoeïenenfamilie in Bahariya en kent het beschermde gebied uit zijn hoofd: welke sporen open zijn, waar het zachte zand ligt en op welke plekken de rangers dit seizoen kamperen toestaan. De gidsen hebben EHBO-training en er werken negen mensen op een reis - chauffeurs, koks en gidsen - dus niemand doet drie dingen tegelijk. De route loopt met de permits van het park en passeert een rangercontrole bij de ingang, en zo weet het park ook wie er binnen is. De gids is de hele tijd bij je, en de enige regel die we je vragen is de voor de hand liggende: blijf bij je gids en zeg waar je naartoe gaat als je tussen de formaties wegloopt. Twee kleinere dingen die meer uitmaken dan ze klinken. Water: gebotteld water zit bij de reis en er is ruim voldoende, maar drink voordat je dorst krijgt, want de droge lucht onttrekt vocht zonder dat je er genoeg van zweet om het te merken. Zon: de kalk kaatst licht uit alle richtingen, dus een hoed en zonnebrand het hele jaar door.</p>
 <h2>Wat als ik een medische aandoening heb?</h2>
 <p>Zeg het ons voordat je boekt en neem je eigen medicatie mee. Er is daar geen kliniek om de hoek, dus het team bereidt zich voor op wat het weet. Onze gidsen hebben EHBO-training.</p>
@@ -121,4 +145,5 @@ if(!b||!p)return;function set(o){p.hidden=!o;b.setAttribute('aria-expanded',o?'t
 b.addEventListener('click',function(){set(p.hidden)});
 p.addEventListener('click',function(e){if(e.target===p||e.target.closest('.ewd-nav-close'))set(false)});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();</script>
-<script src="/js/nav-fit.js?v=20261215a" defer></script><script src="https://ewd-visits.touroperator256.workers.dev/c.js" defer></script></body></html>
+<script src="/js/nav-fit.js?v=20261215a" defer></script><script src="https://ewd-visits.touroperator256.workers.dev/c.js" defer></script><script src="/js/enquiry-form.js?v=20261220e" defer></script>
+</body></html>

@@ -85,6 +85,30 @@ window.addEventListener('load',go);setTimeout(go,700);
 <p>Casi todo el que pregunta si el Desierto Blanco vale la pena está preguntando en realidad si vale un día de otra cosa. La comparación justa no es el Desierto Blanco contra las pirámides, porque nadie se salta las pirámides. Es el Desierto Blanco contra un día más de templos, o un día más en el Nilo, o un día de quedarse quieto en El Cairo. Si tu semana está montada alrededor del Nilo y los monumentos, un templo más es un buen día: verás cosas más antiguas y más trabajadas que cualquier cosa en el desierto. Pero al cuarto o quinto, los días empiezan a plegarse unos sobre otros: otra columnata, otra pared de relieves, otro guía con una historia sobre un dios. El desierto no se parece a nada de eso, y por eso se recuerda.</p>
 <h2>Lo que la gente se equivoca antes de reservar</h2>
 <p>El primer error es esperar dunas. El Desierto Blanco es tiza, no un mar de arena: formaciones blancas en forma de seta sobre un suelo llano, algunas más altas que una casa, con arena entre ellas. Si la imagen que tienes en la cabeza es una cresta de dunas naranjas con un camello, ese es otro desierto, y pasarás la primera hora ajustando. El segundo es esperar conducir tú. No se entra al recinto con tu propio coche: el último tramo es un 4x4 con alguien que sabe por dónde va la pista, y la pista no está señalizada. El tercero es esperar un alojamiento. El campamento son tiendas, y cada huésped tiene colchón, saco de dormir y manta, cena al fuego y un baño en tienda.</p>
+<section id="ask" style="margin:34px 0 10px">
+<h2 data-enq="h" class="enq-h">Planifica tu viaje</h2>
+
+<style>.enq-form{display:flex;flex-wrap:wrap;gap:12px;max-width:640px;background:#fffdf9;border:1px solid rgba(23,19,15,.14);border-radius:14px;padding:16px}
+.enq-form label{display:flex;flex-direction:column;gap:5px;flex:1 1 200px;font-size:.82rem;font-weight:700;letter-spacing:.02em;color:#5b5245}
+.enq-form input,.enq-form select{font:inherit;font-size:.98rem;color:#17130f;background:#fbf7f0;border:1px solid rgba(23,19,15,.2);border-radius:10px;padding:11px 12px;min-height:46px;width:100%}
+.enq-actions{flex:1 1 100%;display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:4px}
+.enq-actions button{font:inherit;font-weight:800;font-size:1rem;background:#158443;color:#fff;border:0;border-radius:999px;padding:14px 30px;cursor:pointer;min-height:48px}
+.enq-actions button[disabled]{opacity:.6;cursor:default}
+.enq-msg{margin:0;font-size:.9rem;color:#5b5245;flex:1 1 100%}
+.enq-msg.ok{color:#158443;font-size:1.02rem;font-weight:700}.enq-msg.bad{color:#b3261e}
+.enq-hp{position:absolute!important;left:0!important;top:0!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;border:0!important;opacity:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;pointer-events:none!important}
+.enq-form.enq-sent label,.enq-form.enq-sent .enq-actions{display:none}
+@media(max-width:560px){.enq-form label{flex:1 1 100%}.enq-actions button{width:100%}}</style>
+<form id="askForm" class="enq-form" novalidate>
+<label><span data-enq="name">Tu nombre</span><input name="name" type="text" autocomplete="name" required></label>
+<label><span data-enq="date">Tu fecha</span><input name="date" type="date"></label>
+<label><span data-enq="people">Personas</span><select name="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
+<label><span data-enq="phone">Teléfono</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+<label><span data-enq="email">Tu correo (te enviamos el número)</span><input name="email" type="email" inputmode="email" autocomplete="email"></label><input type="text" name="_honey" class="enq-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="enq-actions"><button type="submit" data-enq="send">Enviar consulta</button></div>
+<p class="enq-msg" id="askMsg" aria-live="polite"></p>
+</form>
+</section>
 <h2>Preguntas que conviene hacer a cualquier operador antes de pagar</h2>
 <p>Sea quien sea con quien reserves, estas son las preguntas que separan una noche real en el desierto de un día largo. Pregunta dónde duermes de verdad: dentro de la reserva entre las formaciones o en un campamento fuera de ella. Pregunta si el 4x4 es para la reserva o solo para la carretera. Pregunta si el guía es de Bahariya, porque el conocimiento local es la diferencia entre una ruta y un tour. Pregunta si los permisos del parque nacional y del campamento están incluidos o te los dejan a ti en el control. Pregunta qué cubre el precio, por persona, y si la comida y el agua van dentro. Pregunta qué pasa si el tiempo cambia, y pide la dirección y la hora de recogida por escrito antes de pagar nada.</p>
 <h2>Si ya has visto otros desiertos</h2>
@@ -143,4 +167,5 @@ if(!b||!p)return;function set(o){p.hidden=!o;b.setAttribute('aria-expanded',o?'t
 b.addEventListener('click',function(){set(p.hidden)});
 p.addEventListener('click',function(e){if(e.target===p||e.target.closest('.ewd-nav-close'))set(false)});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();</script>
-<script src="/js/nav-fit.js?v=20261215a" defer></script><script src="https://ewd-visits.touroperator256.workers.dev/c.js" defer></script></body></html>
+<script src="/js/nav-fit.js?v=20261215a" defer></script><script src="https://ewd-visits.touroperator256.workers.dev/c.js" defer></script><script src="/js/enquiry-form.js?v=20261220e" defer></script>
+</body></html>

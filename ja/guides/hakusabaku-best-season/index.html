@@ -102,7 +102,31 @@ window.addEventListener('load',go);setTimeout(go,700);
 </ul>
 <p>どの時期でも、カイロ発1泊のツアーは同じルートです。バハリヤオアシス、黒砂漠、クリスタルマウンテン、アガバット渓谷、そして白亜の奇岩のそばでの一泊キャンプ。ご希望の日程をお知らせいただければ、空き状況をお答えします。</p>
 </div>
-<div class="wrap"><div class="cta"><h2>ご自身で体験してください</h2>
+<div class="wrap"><section id="ask" style="margin:34px 0 10px">
+<h2 data-enq="h">旅行を計画しましょう</h2>
+<p class="muted">お名前、ご希望の日、人数、電話番号をお知らせください。直接私たちの受信箱に届き、10分以内に返信します（24時間対応）。</p>
+<style>.enq-form{display:flex;flex-wrap:wrap;gap:12px;max-width:640px;background:#fffdf9;border:1px solid rgba(23,19,15,.14);border-radius:14px;padding:16px}
+.enq-form label{display:flex;flex-direction:column;gap:5px;flex:1 1 200px;font-size:.82rem;font-weight:700;letter-spacing:.02em;color:#5b5245}
+.enq-form input,.enq-form select{font:inherit;font-size:.98rem;color:#17130f;background:#fbf7f0;border:1px solid rgba(23,19,15,.2);border-radius:10px;padding:11px 12px;min-height:46px;width:100%}
+.enq-actions{flex:1 1 100%;display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:4px}
+.enq-actions button{font:inherit;font-weight:800;font-size:1rem;background:#158443;color:#fff;border:0;border-radius:999px;padding:14px 30px;cursor:pointer;min-height:48px}
+.enq-actions button[disabled]{opacity:.6;cursor:default}
+.enq-msg{margin:0;font-size:.9rem;color:#5b5245;flex:1 1 100%}
+.enq-msg.ok{color:#158443;font-size:1.02rem;font-weight:700}.enq-msg.bad{color:#b3261e}
+.enq-hp{position:absolute!important;left:0!important;top:0!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;border:0!important;opacity:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;pointer-events:none!important}
+.enq-form.enq-sent label,.enq-form.enq-sent .enq-actions{display:none}
+@media(max-width:560px){.enq-form label{flex:1 1 100%}.enq-actions button{width:100%}}</style>
+<form id="askForm" class="enq-form" novalidate>
+<label><span data-enq="name">お名前</span><input name="name" type="text" autocomplete="name" required></label>
+<label><span data-enq="date">ご希望の日付</span><input name="date" type="date"></label>
+<label><span data-enq="people">人数</span><select name="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
+<label><span data-enq="phone">電話番号</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+<label><span data-enq="email">メールアドレス（予約番号をお送りします）</span><input name="email" type="email" inputmode="email" autocomplete="email"></label><input type="text" name="_honey" class="enq-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="enq-actions"><button type="submit" data-enq="send">問い合わせを送る</button></div>
+<p class="enq-msg" id="askMsg" aria-live="polite"></p>
+</form>
+</section>
+<div class="cta"><h2>ご自身で体験してください</h2>
 <p style="color:#5b5245">カイロ発2日間・1泊のツアーはこのガイドのすべてを網羅しています。バハリヤ、黒砂漠、アガバット渓谷、そしてホワイト砂漠での一泊キャンプ。料金と空き状況は日程をお知らせください。</p>
 <a data-placement="in-text" class="btn" href="https://wa.me/201278220004?text=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%82explorewhitedesert.com%E3%81%AE%E3%80%8C%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E7%A0%82%E6%BC%A0%28%E3%82%A8%E3%82%B8%E3%83%97%E3%83%88%29%E3%81%AE%E3%83%99%E3%82%B9%E3%83%88%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B3%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E6%97%A5%E7%A8%8B%E3%81%A8%E6%96%99%E9%87%91%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E4%BC%BA%E3%81%84%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82&utm_source=website&utm_medium=whatsapp&utm_campaign=ja-guides-hakusabaku-best-season" rel="noopener">WhatsAppで問い合わせ</a><a class="btn btn2" href="/ja/hakusabaku-safari-2nichi/">ツアー詳細を見る</a><a class="btn btn2" href="/ja/book/" style="min-width:132px">予約する</a></div></div>
 <div class="wrap"><h2>その他のガイド</h2><div class="cards"><a class="card" href="/ja/guides/hakusabaku-camping-mochimono/"><img srcset="/img/tent-sunset-480.webp 480w, /img/tent-sunset.webp 846w" sizes="(max-width:760px) 46vw, 25vw" width="846" height="1128" src="/img/tent-sunset.webp" alt="深いオレンジの夕日の下の白い食堂テントと小さな焚き火" loading="lazy"><div class="b"><h3>ホワイト砂漠キャンプの持ち物:正直なリスト</h3><p>遠征用の装備は不要です。夜はテントと厚手の毛布で眠ります。サハラでの一泊に本当に役立つものだけを、正直に短くまとめました。&hellip;</p></div></a><a class="card" href="/ja/guides/bahariya-oashisu-gaido/"><img srcset="/img/black-desert-480.webp 480w, /img/black-desert.webp 960w" sizes="(max-width:760px) 46vw, 25vw" width="960" height="1280" src="/img/black-desert.webp" alt="エジプトの黒い砂漠、金色の砂の上の黒い火山の山" loading="lazy"><div class="b"><h3>バハリヤオアシス入門:ホワイト砂漠への玄関口</h3><p>ホワイト砂漠ツアーはすべてバハリヤから始まります。西部砂漠のこの緑の島がどんな場所か、周辺の見どころ、そしてなぜここが自然な出発点なのかをご紹介します。&hellip;</p></div></a><a class="card" href="/ja/guides/cairo-to-hakusabaku-access/"><img width="1080" height="810" src="/img/black-desert-camp.webp" alt="黒砂漠のキャンプ: 暗い丘の下のテントと四駆" loading="lazy" srcset="/img/black-desert-camp-480.webp 480w, /img/black-desert-camp.webp 1080w" sizes="(max-width:760px) 46vw, 25vw"><div class="b"><h3>カイロからホワイト砂漠への行き方</h3><p>地図で見るとホワイト砂漠はカイロから近そうで、実際近いのですが、自分でふらっと行ける場所ではありません。旅の本当の仕組みをご説明します。&hellip;</p></div></a></div></div>
@@ -119,4 +143,5 @@ window.addEventListener('load',go);setTimeout(go,700);
 if(!b||!p)return;function set(o){p.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');document.documentElement.style.overflow=o?'hidden':''}
 b.addEventListener('click',function(){set(p.hidden)});
 p.addEventListener('click',function(e){if(e.target===p||e.target.closest('.ewd-nav-close'))set(false)});
-document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();</script><script src="/js/nav-fit.js?v=20261215a" defer></script><script src="https://ewd-visits.touroperator256.workers.dev/c.js" defer></script></body></html>
+document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();</script><script src="/js/nav-fit.js?v=20261215a" defer></script><script src="https://ewd-visits.touroperator256.workers.dev/c.js" defer></script><script src="/js/enquiry-form.js?v=20261220e" defer></script>
+</body></html>

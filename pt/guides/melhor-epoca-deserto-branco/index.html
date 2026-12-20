@@ -77,7 +77,31 @@ window.addEventListener('load',go);setTimeout(go,700);
 </ul>
 <p>Em qualquer época, a excursão de uma noite saindo do Cairo segue o mesmo roteiro: oásis de Bahariya, Deserto Negro, Montanha de Cristal, vale de Agabat e uma noite de acampamento ao lado das formações de giz. Mande suas datas e confirmamos a disponibilidade.</p>
 </div>
-<div class="wrap"><div class="cta"><h2>Viva isso você mesmo</h2>
+<div class="wrap"><section id="ask" style="margin:34px 0 10px">
+<h2 data-enq="h" class="enq-h">Planeia a tua viagem</h2>
+
+<style>.enq-form{display:flex;flex-wrap:wrap;gap:12px;max-width:640px;background:#fffdf9;border:1px solid rgba(23,19,15,.14);border-radius:14px;padding:16px}
+.enq-form label{display:flex;flex-direction:column;gap:5px;flex:1 1 200px;font-size:.82rem;font-weight:700;letter-spacing:.02em;color:#5b5245}
+.enq-form input,.enq-form select{font:inherit;font-size:.98rem;color:#17130f;background:#fbf7f0;border:1px solid rgba(23,19,15,.2);border-radius:10px;padding:11px 12px;min-height:46px;width:100%}
+.enq-actions{flex:1 1 100%;display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:4px}
+.enq-actions button{font:inherit;font-weight:800;font-size:1rem;background:#158443;color:#fff;border:0;border-radius:999px;padding:14px 30px;cursor:pointer;min-height:48px}
+.enq-actions button[disabled]{opacity:.6;cursor:default}
+.enq-msg{margin:0;font-size:.9rem;color:#5b5245;flex:1 1 100%}
+.enq-msg.ok{color:#158443;font-size:1.02rem;font-weight:700}.enq-msg.bad{color:#b3261e}
+.enq-hp{position:absolute!important;left:0!important;top:0!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;border:0!important;opacity:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;pointer-events:none!important}
+.enq-form.enq-sent label,.enq-form.enq-sent .enq-actions{display:none}
+@media(max-width:560px){.enq-form label{flex:1 1 100%}.enq-actions button{width:100%}}</style>
+<form id="askForm" class="enq-form" novalidate>
+<label><span data-enq="name">O seu nome</span><input name="name" type="text" autocomplete="name" required></label>
+<label><span data-enq="date">A sua data</span><input name="date" type="date"></label>
+<label><span data-enq="people">Pessoas</span><select name="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
+<label><span data-enq="phone">Telefone</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+<label><span data-enq="email">O teu email (enviamos-te o número)</span><input name="email" type="email" inputmode="email" autocomplete="email"></label><input type="text" name="_honey" class="enq-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="enq-actions"><button type="submit" data-enq="send">Enviar pedido</button></div>
+<p class="enq-msg" id="askMsg" aria-live="polite"></p>
+</form>
+</section>
+<div class="cta"><h2>Viva isso você mesmo</h2>
 <p style="color:#5b5245">Nosso safári de 2 dias / 1 noite saindo do Cairo cobre tudo deste guia: Bahariya, o Deserto Negro, o vale de Agabat e uma noite de acampamento no Deserto Branco. Mande suas datas para preço e disponibilidade.</p>
 <a data-placement="in-text" class="btn" href="https://wa.me/201278220004?text=Ol%C3%A1%21%20Li%20a%20p%C3%A1gina%20%C2%ABMelhor%20%C3%A9poca%20para%20visitar%20o%20Deserto%20Branco%2C%20Egito%C2%BB%20em%20explorewhitedesert.com%20e%20gostaria%20de%20perguntar%20sobre%20datas%20e%20pre%C3%A7o.&utm_source=website&utm_medium=whatsapp&utm_campaign=pt-guides-melhor-epoca-deserto-branco" rel="noopener">Pedir pelo WhatsApp</a><a class="btn btn2" href="/pt/safari-deserto-branco-2-dias/">Ver o programa completo</a><a class="btn btn2" href="/pt/book/" style="min-width:132px">Reservar</a></div></div>
 <div class="wrap"><h2>Outros guias</h2><div class="cards"><a class="card" href="/pt/guides/o-que-levar-camping-deserto-branco/"><img srcset="/img/tent-sunset-480.webp 480w, /img/tent-sunset.webp 846w" sizes="(max-width:760px) 46vw, 25vw" width="846" height="1128" src="/img/tent-sunset.webp" alt="O que levar para um acampamento no Deserto Branco: a lista honesta" loading="lazy"><div class="b"><h3>O que levar para um acampamento no Deserto Branco: a lista honesta</h3><p>Não precisa de equipamento de expedição. Equipamento de acampamento, comida e água estão incluídos. Esta é a l&hellip;</p></div></a><a class="card" href="/pt/guides/guia-oasis-bahariya/"><img srcset="/img/black-desert-480.webp 480w, /img/black-desert.webp 960w" sizes="(max-width:760px) 46vw, 25vw" width="960" height="1280" src="/img/black-desert.webp" alt="Montanha vulcânica negra sobre areia dourada no Deserto Negro do Egito" loading="lazy"><div class="b"><h3>Oásis de Bahariya para iniciantes: a porta do Deserto Branco</h3><p>Toda excursão ao Deserto Branco começa em Bahariya. Veja o que é esta ilha verde do deserto ocidental, o que v&hellip;</p></div></a><a class="card" href="/pt/guides/do-cairo-ao-deserto-branco-como-chegar/"><img width="1080" height="810" src="/img/black-desert-camp.webp" alt="Acampamento no Deserto Negro: tendas e 4x4 sob as colinas escuras" loading="lazy" srcset="/img/black-desert-camp-480.webp 480w, /img/black-desert-camp.webp 1080w" sizes="(max-width:760px) 46vw, 25vw"><div class="b"><h3>Como ir do Cairo ao Deserto Branco</h3><p>O Deserto Branco parece perto do Cairo no mapa, e é, mas não dá para simplesmente ir por conta própria. Veja c&hellip;</p></div></a></div></div>
@@ -112,4 +136,5 @@ if(!b||!p)return;function set(o){p.hidden=!o;b.setAttribute('aria-expanded',o?'t
 b.addEventListener('click',function(){set(p.hidden)});
 p.addEventListener('click',function(e){if(e.target===p||e.target.closest('.ewd-nav-close'))set(false)});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();</script>
-<script src="/js/nav-fit.js?v=20261215a" defer></script><script src="https://ewd-visits.touroperator256.workers.dev/c.js" defer></script></body></html>
+<script src="/js/nav-fit.js?v=20261215a" defer></script><script src="https://ewd-visits.touroperator256.workers.dev/c.js" defer></script><script src="/js/enquiry-form.js?v=20261220e" defer></script>
+</body></html>
