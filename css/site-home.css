@@ -716,6 +716,7 @@ body.home .hero.hero-home h1.hero-h1-a{
   -webkit-background-clip:text!important;background-clip:text!important;
   -webkit-text-fill-color:transparent!important;
   animation:h1shine 12s ease-in-out infinite;
+  animation-play-state:paused;
 }
 @keyframes h1shine{
   0%,10%{background-position:-45% 0,0 0}
