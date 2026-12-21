@@ -19,7 +19,8 @@
     var ar = (document.documentElement.lang || '').slice(0,2) === 'ar';
     var pagePrice = document.body.getAttribute('data-pb-price');
     var tPrice = pagePrice ? pagePrice : (ar ? '135 دولاراً' : '$135');
-    var tPer = ar ? 'للشخص' : 'per person';
+    var pagePer = document.body.getAttribute('data-pb-per');
+    var tPer = pagePer !== null ? pagePer : (ar ? 'للشخص' : 'per person');
     var pageSub = document.body.getAttribute('data-pb-sub');
     var tSub = pageSub ? pageSub : (ar ? '\u064a\u0648\u0645\u064a\u0646 \u00b7 \u0644\u064a\u0644\u0629 \u00b7 \u0628\u062f\u0648\u0646 \u0645\u0642\u062f\u0645' : '2 days \u00b7 1 night \u00b7 no deposit');
     var tBtn = ar ? '\u0627\u062d\u062c\u0632 \u0639\u0644\u0649 \u0648\u0627\u062a\u0633\u0627\u0628' : 'Book on WhatsApp';

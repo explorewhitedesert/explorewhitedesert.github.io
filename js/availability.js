@@ -22,12 +22,14 @@
   "ru": "Здравствуйте, хочу двухдневную поездку в Белую пустыню из Каира %s.",
   "sv": "Hej, jag vill boka tvådagarsresan till Vita öknen från Kairo den %s.",
   "tr": "Merhaba, Kahire'den 2 günlük Beyaz Çöl turunu %s tarihinde istiyorum.",
-  "zh": "你好，我想预订%s从开罗出发的两天白沙漠行程。"
+  "zh": "你好，我想预订%s从开罗出发的两天白沙漠行程。",
+  "no": "Hei, jeg vil gjerne bestille turen til Den hvite ørkenen fra Kairo den %s."
 };
     var L = (document.documentElement.lang || 'en').slice(0, 2);
   var sep = (L === 'ja' || L === 'zh' || L === 'ko') ? '' : ' ';
   var T = {
     en:{pick:'Pick your date',hint:'Pick any date: we check it with the guide and the 4x4 and reply on WhatsApp.',free:'free to request',taken:'closed',choose:'Choose a date first',send:'Send this date on WhatsApp',prev:'Previous month',next:'Next month',err:'Could not load the calendar. Message us your date on WhatsApp instead.'},
+    no:{pick:'Velg datoen din',hint:'Velg en dato: vi sjekker den med guiden og 4x4-en og svarer deg pa WhatsApp.',free:'ledig, kan foresporres',taken:'stengt',choose:'Velg en dato forst',send:'Send denne datoen pa WhatsApp',prev:'Forrige maned',next:'Neste maned',err:'Kunne ikke laste kalenderen. Send oss datoen din pa WhatsApp i stedet.'},
     ar:{pick:'اختر تاريخك',hint:'اختر أي تاريخ: نراجعه مع المرشد والسيارة ونرد عليك على واتساب.',free:'متاح للطلب',taken:'مغلق',choose:'اختر تاريخًا أولًا',send:'أرسل هذا التاريخ على واتساب',prev:'الشهر السابق',next:'الشهر التالي',err:'تعذّر تحميل التقويم. أرسل لنا تاريخك على واتساب.'},
     cs:{pick:'Vyberte datum',hint:'Vyberte jakékoli datum: ověříme je u průvodce a u 4x4 a ozveme se na WhatsAppu.',free:'volné k poptávce',taken:'zavřeno',choose:'Nejprve vyberte datum',send:'Poslat tento termín na WhatsApp',prev:'Předchozí měsíc',next:'Další měsíc',err:'Kalendář se nepodařilo načíst. Napište nám termín na WhatsApp.'},
     da:{pick:'Vælg din dato',hint:'Vælg en vilkårlig dato: vi tjekker den med guiden og 4x4\'eren og svarer på WhatsApp.',free:'ledig til forespørgsel',taken:'lukket',choose:'Vælg en dato først',send:'Send denne dato på WhatsApp',prev:'Forrige måned',next:'Næste måned',err:'Kalenderen kunne ikke indlæses. Skriv din dato på WhatsApp.'},
@@ -95,7 +97,7 @@
           [].slice.call(grid.querySelectorAll('.cal-day')).forEach(function (x) { x.classList.remove('cal-sel'); });
           b.classList.add('cal-sel');
           statusEl.textContent = label(date) + ' - ' + t.free;
-          var msg = (WA[L] || WA.en).replace('%s', label(date));
+          var msg = (host.getAttribute('data-cal-wa') || WA[L] || WA.en).replace('%s', label(date));
           sendEl.href = 'https://wa.me/201278220004?text=' + encodeURIComponent(msg);
         });
         grid.appendChild(b);
