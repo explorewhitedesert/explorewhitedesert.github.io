@@ -2913,3 +2913,42 @@ html body h1.trip-h1{font-size:clamp(1.5rem,4.2vw,2.25rem)!important;line-height
 .nap-line a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(43,28,16,.28)}
 .nap-line a:hover{border-bottom-color:rgba(43,28,16,.55)}
 @media (max-width:779px){.nap-line .wrap{padding:8px 14px}.nap-line p{font-size:.78rem}}
+
+/* 20261221c: the enquiry form in the first screen of every programme page.
+   Nine in ten visitors are on a phone and the form used to sit two to six screens down.
+   The photo band gives up height so the form, the headline and the payment line all land
+   above the fold; nothing else about the band changes. */
+.hero-enq{max-width:560px;margin:12px auto 2px;padding:0 14px}
+.hero-enq form{background:#fffdf9;border:1px solid rgba(23,19,16,.14);border-radius:14px;padding:12px;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+.hero-enq .he-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 8px}
+.hero-enq label{display:flex;flex-direction:column;gap:3px;font-size:.72rem;font-weight:700;letter-spacing:.02em;color:#5b5245}
+.hero-enq input,.hero-enq select{height:38px;width:100%;border:1px solid rgba(23,19,16,.22);border-radius:9px;padding:0 9px;font-size:.92rem;background:#fff;color:#211c16;font-family:inherit}
+.hero-enq input[type=date]{color:#211c16}
+.hero-enq button{margin-top:2px;width:100%;min-height:46px;border:0;border-radius:999px;background:#158443;color:#fff;font-weight:800;font-size:1rem;font-family:inherit;cursor:pointer}
+.hero-enq button:disabled{opacity:.65;cursor:default}
+.hero-enq .hf-msg{margin:6px 0 0;font-size:.82rem;color:#2b1c10}
+.hero-enq .hf-msg.ok{color:#146c37;font-weight:700}
+.hero-enq .hf-msg.bad{color:#b3261e;font-weight:700}
+@media (max-width:779px){
+  .subhero.photo-band:has(.es) .es{height:270px!important}
+  .subhero.photo-band:has(.es) .es-cap{display:none!important}
+  .hero-enq{margin:8px auto 0;padding:0 12px}
+  .hero-enq form{padding:10px}
+  .hero-enq .he-row{gap:7px;margin:0 0 7px}
+  /* the mosaic hero: one photo at band height on a phone, the rest of the mosaic below the fold
+     where it belongs, so the form still lands in the first screen */
+  .subhero.photo-band:has(.pgrid){max-height:270px;overflow:hidden}
+  .subhero.photo-band:has(.pgrid) .pgrid{display:block!important;grid-template-columns:none!important}
+  .subhero.photo-band:has(.pgrid) .pg-t{display:none!important}
+  .subhero.photo-band:has(.pgrid) .pg-t:first-child{display:block!important}
+  .subhero.photo-band:has(.pgrid) .pg-t:first-child img{width:100%!important;height:270px!important;object-fit:cover}
+}
+
+/* the date picker sits in the page flow on the three pages that gained one, so it carries its own gutter */
+.cal-wrap{max-width:560px;margin:0 auto;padding:0 14px;box-sizing:border-box}
+.cal-wrap .cal{max-width:100%!important;box-sizing:border-box;margin:10px 0 0!important}
+.cal-wrap .cal-dow,.cal-wrap .cal-grid{width:100%;box-sizing:border-box}
+@media (max-width:779px){
+  .cal-wrap{padding:0 12px}
+  .cal-wrap .cal-day{min-height:40px;font-size:.85rem}
+}
