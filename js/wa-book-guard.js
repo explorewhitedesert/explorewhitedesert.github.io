@@ -195,8 +195,11 @@
     });
   }
 
-  /* Called by the box's own submit handler with the wa.me URL it has just built. */
-  window.ewdWaBook = function (url, f) {
+  /* Called by the box's own submit handler, right after it has set location.href to the wa.me URL.
+     It records the click, then watches: if this page is still in front two and a half seconds later,
+     the jump did not happen - an in-app browser that blocks it, a desktop with no handler - and the
+     guest gets the enquiry form instead of a dead click. */
+  window.ewdWaBoxAfter = function (f) {
     f = f || document.getElementById('waBook');
     var nm = field(f, 'name'), dt = field(f, 'date'), pp = field(f, 'people'), pk = field(f, 'pickup');
     send({
@@ -207,15 +210,8 @@
       'Pickup in Cairo': pk || 'not given',
       'Page': location.pathname, 'Language': lang(), 'Sent (Cairo)': cairoTime()
     });
-    /* The chat opens in this tab, exactly as it did before: on a phone that hands the guest to the
-       WhatsApp app, and no popup blocker can swallow it. If the tab is still here two and a half
-       seconds later, the jump did not happen - an in-app browser that blocks it, a desktop with no
-       handler - and the guest gets the form instead of a dead click. */
     var BLOCK = /[?&]blockwa=1\b/.test(location.search); /* test hook: pretend the chat is blocked */
     var before = location.href;
-    if (!BLOCK) {
-      try { window.location.href = url; } catch (e) {}
-    }
     setTimeout(function () {
       if (BLOCK || (location.href === before && document.visibilityState !== 'hidden')) showFallback(f);
     }, 2500);
