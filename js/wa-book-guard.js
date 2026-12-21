@@ -172,6 +172,10 @@
     msg.style.cssText = 'margin:10px 0 0;font-size:.92rem';
     box.appendChild(msg);
     host.insertBefore(box, f.nextSibling);
+    /* One form at a time: the block's own enquiry form steps aside while this one is in use, so the
+       guest is never looking at two forms and wondering which one to fill. */
+    var other = document.getElementById('enq');
+    if (other && other !== box) other.style.display = 'none';
     btn.addEventListener('click', function () {
       var nm = nIn.value.trim(), dt = dIn.value, ph = pIn.value.trim();
       if (!nm || !ph) { msg.style.color = '#8a2b12'; msg.textContent = t.fill; return; }
