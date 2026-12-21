@@ -15,7 +15,18 @@
     }
     var links = all.filter(eligible);
     var priority = ['#bookblock a, a[data-placement="bookblock"]', '.hero-cta a.btn-wa, a.hero-cta, header.hero a.btn-wa, header.subhero a.btn-wa', '.bookcard a, .cta-band a.btn, .feat-cta a.btn-wa', 'a[data-placement="header"], a.nav-cta'];
-    var labelOf = function (a) { return (a.innerText || a.textContent || a.getAttribute('aria-label') || '').trim().replace(/\s+/g, ' '); };
+    var labelOf = function (a) {
+      /* The header button holds two labels, the long phrase and the short one, and CSS shows one of
+         them. A hidden element's innerText falls back to all its text, so read the label that is
+         actually on screen instead of both run together. */
+      var l = a.querySelector && a.querySelector('.cta-l'), s = a.querySelector && a.querySelector('.cta-s');
+      if (l && s) {
+        var useShort = false;
+        try { useShort = getComputedStyle(s).display !== 'none'; } catch (_) {}
+        return ((useShort ? s : l).textContent || '').trim().replace(/\s+/g, ' ');
+      }
+      return (a.innerText || a.textContent || a.getAttribute('aria-label') || '').trim().replace(/\s+/g, ' ');
+    };
     function readable(a) { var s = labelOf(a); return s && !/^whats\s*app$/i.test(s) && !/^\+?[\d\s-]+$/.test(s); }
     var source;
     priority.some(function (selector) { source = links.find(function (a) { return a.matches(selector) && readable(a); }); return !!source; });
