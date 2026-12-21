@@ -55,18 +55,70 @@ def build(seq):
     return re.compile(''.join(parts), re.S), order
 
 
+TAG_SHAPE = re.compile(r'^</?[A-Za-z][A-Za-z0-9-]*(\s[^<>]*)?/?>$')
+
+# A translation may put a full stop or a comma straight after a placeholder. That mark
+# belongs outside the tag, never merged with it: "…{/a}." must render "…</a>.", with the
+# closing bracket whole. Losing that bracket is how ".p>" reached a reader on the German
+# two-day page.
+LEADING_MARK = '.,;:!?\u2026'
+
+
+def whole_tag(name, page_tag):
+    """The page's own tag, or one rebuilt from the placeholder if the page's is not a whole tag."""
+    if page_tag and TAG_SHAPE.match(page_tag.strip()):
+        return page_tag
+    if name.startswith('/'):
+        return '</%s>' % name[1:]
+    return '<%s>' % name
+
+
 def render(seq, tags):
-    """Render the target fragment, taking each tag from the page and each text from the value."""
+    """Render the fragment: tags from the page, text from the translation.
+
+    Punctuation that the translation glues to the front of a placeholder is emitted
+    after the tag instead, so a tag can never be broken by a full stop or a comma.
+    """
     out = []
-    i = 0
-    for kind, val in seq:
+    ti = 0
+    for pos, (kind, val) in enumerate(seq):
+        if kind != 'text':
+            continue
+        nxt = seq[pos + 1] if pos + 1 < len(seq) else None
+        if nxt is not None and nxt[0] != 'text' and val and val[0] in LEADING_MARK:
+            seq[pos] = ('text', val[1:])
+    for pos, (kind, val) in enumerate(seq):
         if kind == 'text':
-            out.append(val)
+            nxt = seq[pos + 1] if pos + 1 < len(seq) else None
+            if nxt is not None and nxt[0] != 'text' and val and val[0] in LEADING_MARK:
+                out.append(val[0])
+                out.append(val[1:])
+            else:
+                out.append(val)
         else:
-            if i < len(tags):
-                out.append(tags[i])
-            i += 1
+            if ti < len(tags):
+                out.append(whole_tag(kind, tags[ti]))
+            else:
+                out.append(whole_tag(kind, None))
+            ti += 1
     return ''.join(out)
+
+
+def stray_fragments(fragment, tags):
+    """Anything left in the fragment that is not text or a whole tag taken from the page.
+
+    Every known tag is removed; what remains must be plain text. A '<' or a '>' left in it,
+    or a tag name ending in '>', is a tag that lost its bracket and would show up as ".p>"
+    in front of a reader.
+    """
+    rest = fragment
+    for t in sorted(set(tags), key=len, reverse=True):
+        if t:
+            rest = rest.replace(t, ' ')
+    found = re.findall(r'[A-Za-z]{1,10}>|<[A-Za-z/][^<>]*>?', rest)
+    if '<' in rest or '>' in rest:
+        found.append('stray angle bracket')
+    return found
 
 
 def page_of_url(url):
@@ -108,6 +160,7 @@ def main(argv):
     html = open(path, encoding='utf-8').read()
 
     applied = skipped = 0
+    broken = []
     for k in data.get('keys', []):
         key = k.get('key', '')
         en, t = k.get('en'), k.get('t')
@@ -137,11 +190,21 @@ def main(argv):
             continue
         tags = [g for g in m.groups() if g is not None]
         new = render(t_seq, tags)
+        stray = stray_fragments(new, tags)
+        if stray:
+            print('  %-28s would render broken (%s), left alone' % (key, ', '.join(stray[:3])))
+            broken.append(key)
+            skipped += 1
+            continue
         if not dry:
             html = html[:m.start()] + new + html[m.end():]
         applied += 1
         print('  %-28s applied' % key)
 
+    if broken:
+        print('%s %s: REFUSING to write, %d fragment(s) rendered as broken text: %s'
+              % (locale, page, len(broken), ', '.join(broken)))
+        return 1
     if not dry and applied:
         open(path, 'w', encoding='utf-8').write(html)
     print('%s %s: applied %d, skipped %d%s' % (locale, page, applied, skipped,
