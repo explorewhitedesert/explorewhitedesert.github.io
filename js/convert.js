@@ -4,6 +4,7 @@
 (function () {
   var HOSTS = ['explorewhitedesert.com', 'www.explorewhitedesert.com', 'explorewhitedesert.github.io'];
   if (HOSTS.indexOf(location.hostname) === -1) return;
+   var heroH1=document.querySelector('body.home .hero.hero-home h1.hero-h1-a');if(heroH1)requestAnimationFrame(function(){requestAnimationFrame(function(){heroH1.style.animationPlayState='running';});});
   var KEY = 'wd_conv_shown';
   try { if (sessionStorage.getItem(KEY)) return; } catch (e) {}
   function waHref() {
