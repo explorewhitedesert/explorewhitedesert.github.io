@@ -1,0 +1,26 @@
+/* Enquiry form, shared by the booking page, the homepages and the programme pages (2026-12-21) */
+.enq h2.enq-h{font-size:clamp(1.2rem,2.4vw,1.5rem);margin:0 0 14px;font-weight:600}
+.enq-actions button[disabled]{opacity:.6;cursor:default}
+.enq-actions button{font:inherit;font-weight:800;font-size:1rem;background:#158443;color:#fff;border:0;border-radius:999px;padding:14px 30px;cursor:pointer;min-height:48px}
+.enq-actions{flex:1 1 100%;display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:4px}
+.enq-form .enq-wide{flex:1 1 100%}
+.enq-form input,.enq-form select{font:inherit;font-size:.98rem;color:#17130f;background:#fbf7f0;border:1px solid rgba(23,19,15,.2);border-radius:10px;padding:11px 12px;min-height:46px;width:100%}
+.enq-form input:focus,.enq-form select:focus{outline:2px solid #b8501c;outline-offset:1px}
+.enq-form label{display:flex;flex-direction:column;gap:5px;flex:1 1 220px;font-size:.82rem;font-weight:700;letter-spacing:.02em;color:#5b5245}
+.enq-form label{flex:1 1 100%}
+.enq-form.enq-sent label,.enq-form.enq-sent .enq-actions{display:none}
+.enq-form{display:flex;flex-wrap:wrap;gap:12px}
+.enq-hp{position:absolute!important;left:0!important;top:0!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;border:0!important;opacity:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;pointer-events:none!important}
+.enq-msg.bad{color:#b3261e}
+.enq-msg.ok{color:#158443}
+.enq-msg.ok{font-size:1.02rem;font-weight:700}
+.enq-msg{margin:0;font-size:.9rem;color:#5b5245;flex:1 1 100%}
+.enq-wa{font-weight:700;color:#b8501c;text-decoration:none}
+.enq{max-width:760px;margin-left:auto;margin-right:auto}
+.hero-form .enq-hp{position:absolute!important;left:0!important;top:0!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;border:0!important;opacity:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;pointer-events:none!important}
+.hero-form.enq-sent label,.hero-form.enq-sent button{display:none}
+.enq{background:#fffdf9;border:1px solid rgba(23,19,15,.14);border-radius:18px;padding:22px 20px;margin:34px 0 10px;box-shadow:0 2px 12px rgba(0,0,0,.05)}
+@media(max-width:560px){.enq-actions button{width:100%}}
+.ewd-hero-jump{display:none}
+@media(min-width:781px){.ewd-hero-jump{display:block;margin:14px 0 0;font-size:.95rem}}
+.ewd-hero-jump a{font-weight:700;text-decoration:underline}

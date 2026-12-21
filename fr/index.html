@@ -623,6 +623,22 @@ start();
         <p class="fine">Cela ouvre WhatsApp avec vos informations déjà remplies.</p>
       </div>
     </form>
+<div class="enq" id="enq">
+<h2 class="enq-h">Ou envoyez-nous vos informations, nous répondons sur WhatsApp en moins de 10 minutes.</h2>
+<form id="askForm" class="enq-form" novalidate>
+<label><span data-enq="name">Your name</span><input name="name" type="text" autocomplete="name" required></label>
+<label><span data-enq="date">Your date</span><input name="date" type="date"></label>
+<label><span data-enq="people">People</span><select name="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
+<label><span data-enq="phone">Phone</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+<label class="enq-wide"><span data-enq="email">Your email (we send you the number)</span><input name="email" type="email" autocomplete="email"></label>
+<input type="text" name="_honey" class="enq-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="enq-actions"><button type="submit" data-enq="send">Send enquiry</button></div>
+<p class="enq-msg" aria-live="polite"></p>
+</form>
+</div>
+<link rel="stylesheet" href="/css/enq-form.css?v=20261221a">
+<script src="/js/enquiry-form.js?v=20261221a" defer></script>
+
     </div>
   </div>
 </section>
