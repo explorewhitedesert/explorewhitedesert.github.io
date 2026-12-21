@@ -213,7 +213,7 @@
     var BLOCK = /[?&]blockwa=1\b/.test(location.search); /* test hook: pretend the chat is blocked */
     var before = location.href;
     setTimeout(function () {
-      if (BLOCK || (location.href === before && document.visibilityState !== 'hidden')) showFallback(f);
+      if (BLOCK || location.href === before) showFallback(f);
     }, 2500);
   };
 })();
