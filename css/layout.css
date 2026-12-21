@@ -1560,8 +1560,17 @@ details.menu.lang[open]>.panel.langs{display:grid!important;position:absolute!im
   body.home .hero.hero-home::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
     background:linear-gradient(96deg,rgba(12,10,8,.8) 0%,rgba(12,10,8,.66) 30%,rgba(12,10,8,.28) 55%,rgba(12,10,8,0) 74%),linear-gradient(180deg,rgba(12,10,8,.42) 0%,rgba(12,10,8,.16) 26%,rgba(12,10,8,0) 52%)}
 }
+/* 20261221a: the phone hero opened on a flat 56-70% black sheet, which turned the sunset frame
+   into an orange blur and buried the chalk. The frame's own lower half is already dark sand
+   (measured L 0.05-0.17), so the veil only has to work where the sky is bright, behind the
+   headline: 4.5:1 against #fff8ec needs 0.50 there and nothing below 40%. */
 @media (max-width:899px){
-  body.home .hero.hero-home::after{background:linear-gradient(180deg,rgba(0,0,0,.70) 0%,rgba(0,0,0,.64) 28%,rgba(0,0,0,.60) 52%,rgba(0,0,0,.58) 76%,rgba(0,0,0,.58) 90%,rgba(0,0,0,.56) 100%)!important}
+  body.home .hero.hero-home::after{background:linear-gradient(180deg,rgba(6,5,4,0) 0%,rgba(6,5,4,.10) 10%,rgba(6,5,4,.48) 22%,rgba(6,5,4,.34) 34%,rgba(6,5,4,.12) 46%,rgba(6,5,4,.04) 62%,rgba(6,5,4,0) 80%,rgba(6,5,4,0) 100%)!important}
+  body.home .hero.hero-home .hc-slide.hc-veil::after{background:linear-gradient(180deg,rgba(6,5,4,0) 0%,rgba(6,5,4,.04) 20%,rgba(6,5,4,.10) 40%,rgba(6,5,4,.05) 62%,rgba(6,5,4,0) 82%)!important}
+  /* the desktop left-hand scrim (86% at the left edge) was still painting across the phone
+     screen, which is what kept the frame brown on the left half. The phone copy is centred,
+     so it needs no side scrim at all. */
+  body.home .hero.hero-home::before{background:none!important}
 }
 
 /* the Thursday line was ink for a cream page; on the hero photo it needs to read as light ink */
@@ -2894,3 +2903,13 @@ html body h1.trip-h1{font-size:clamp(1.5rem,4.2vw,2.25rem)!important;line-height
     font-size:clamp(1.4rem,5.4vw,1.85rem)!important;line-height:1.2!important;
     letter-spacing:-.01em!important;margin:26px 0 10px!important}
 }
+
+/* 20261221b: the company's name, street address and phone as plain text under the hero, so a
+   visitor can see who they are dealing with without opening the footer. Facts, not decoration:
+   one quiet line, no card, no icon, no colour of its own. */
+.nap-line{border-top:1px solid rgba(43,28,16,.10);border-bottom:1px solid rgba(43,28,16,.10);background:#fbf7f0}
+.nap-line .wrap{padding:9px 0}
+.nap-line p{margin:0;font-size:.82rem;line-height:1.5;color:rgba(43,28,16,.80);text-align:center;direction:ltr;unicode-bidi:isolate}
+.nap-line a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(43,28,16,.28)}
+.nap-line a:hover{border-bottom-color:rgba(43,28,16,.55)}
+@media (max-width:779px){.nap-line .wrap{padding:8px 14px}.nap-line p{font-size:.78rem}}
