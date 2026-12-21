@@ -207,11 +207,17 @@
       'Pickup in Cairo': pk || 'not given',
       'Page': location.pathname, 'Language': lang(), 'Sent (Cairo)': cairoTime()
     });
-    var win = null;
-    try { win = window.open(url, '_blank'); } catch (e) { win = null; }
-    if (!win) { showFallback(f); return; }
+    /* The chat opens in this tab, exactly as it did before: on a phone that hands the guest to the
+       WhatsApp app, and no popup blocker can swallow it. If the tab is still here two and a half
+       seconds later, the jump did not happen - an in-app browser that blocks it, a desktop with no
+       handler - and the guest gets the form instead of a dead click. */
+    var BLOCK = /[?&]blockwa=1\b/.test(location.search); /* test hook: pretend the chat is blocked */
+    var before = location.href;
+    if (!BLOCK) {
+      try { window.location.href = url; } catch (e) {}
+    }
     setTimeout(function () {
-      if (win.closed) showFallback(f);
-    }, 3000);
+      if (BLOCK || (location.href === before && document.visibilityState !== 'hidden')) showFallback(f);
+    }, 2500);
   };
 })();
