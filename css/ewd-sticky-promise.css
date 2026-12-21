@@ -68,5 +68,5 @@ html body header.subhero.photo-band .hero-inner > p:has(> a:only-child):has(+ a.
       poster="/vid/mushroom-rock-reveal-poster.webp"; this paints the same still
       behind it so there is no black rectangle in the moment before it decodes. */
 html body video[preload="none"]{
-  background:#1b120a url("/vid/mushroom-rock-reveal-poster.webp") center center/cover no-repeat!important;
+  background:#1b120a url("/vid/mushroom-rock-reveal-poster.webp") center center/cover no-repeat!important;background-image:image-set(url("/vid/mushroom-rock-reveal-poster.avif") type("image/avif"),url("/vid/mushroom-rock-reveal-poster.webp") type("image/webp"))!important;
 }
