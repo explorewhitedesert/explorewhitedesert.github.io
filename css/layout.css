@@ -215,7 +215,7 @@ body:has(.ewd-top) .sticky .btn{
   display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:9px!important;
   width:100%!important;max-width:100%!important;min-width:0!important;height:auto!important;min-height:50px!important;
   padding:13px 20px!important;border-radius:999px!important;border:0!important;
-  background:#25D366!important;color:#fff!important;
+  background:#0F7A3D!important;color:#fff!important;
   font-size:1rem!important;font-weight:800!important;line-height:1.15!important;white-space:nowrap!important;
   box-shadow:none!important;pointer-events:auto!important
 }
