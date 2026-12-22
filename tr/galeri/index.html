@@ -456,4 +456,14 @@ else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.foc
 <p>Hiçbir şey. Bedevi rehberlerimiz sürüşü, kampı ve yemekleri üstleniyor. Gece için kalın katmanlar, güneş kremi ve fotoğraf makinesi getirin.</p>
 <h3>Yalnız seyahat edenler ve kadınlar için uygun mu?</h3>
 <p>Evet. Turlar küçük gruplarla yapılır, yalnız gelenler yol boyunca samimi bir gruba katılır; kendi grubunuz için özel tur da mümkündür. Konuklarımızın çoğu Avrupa’dan yalnız seyahat eden kadınlar.</p>
-</section><script src="https://ewd-visits.touroperator256.workers.dev/c.js" defer></script></body></html>
+</section><script src="https://ewd-visits.touroperator256.workers.dev/c.js" defer></script><script id="ewd-visit-log">(function(){try{if(window.__ewdVisitLog)return;window.__ewdVisitLog=1;
+var path=location.pathname||'/';
+var lang=(document.documentElement.getAttribute('lang')||'en').toLowerCase().slice(0,5);
+var ref='';try{if(document.referrer){ref=new URL(document.referrer).hostname.slice(0,120)}}catch(e){}
+var dev=(window.matchMedia&&window.matchMedia('(max-width:600px)').matches)?'mobile':'desktop';
+var body=JSON.stringify({path:path,lang:lang,ref:ref,dev:dev});
+var url='https://script.google.com/macros/s/AKfycbxbhpd4IdtprcpNlQ0Xu6IZQFqUFuDlJf8uByAoQXdldanXpj93BRifc0QqaTNB01IcEQ/exec';
+if(navigator.sendBeacon){navigator.sendBeacon(url,body)}
+else{fetch(url,{method:'POST',body:body,keepalive:true,mode:'no-cors'}).catch(function(){})}
+}catch(e){}})();</script>
+</body></html>
