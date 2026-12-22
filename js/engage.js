@@ -385,7 +385,7 @@ var MORE={en:'Add your date and name (optional)',de:'Datum und Namen erg\u00e4nz
     S.setProperty("padding", "14px 22px", IMP);
     S.setProperty("border", "0", IMP);
     S.setProperty("border-radius", "999px", IMP);
-    S.setProperty("background", "#25d366", IMP);
+    S.setProperty("background", "#0f7a3d", IMP);
     S.setProperty("color", "#fff", IMP);
     S.setProperty("font-weight", "700", IMP);
     S.setProperty("font-size", ".98rem", IMP);

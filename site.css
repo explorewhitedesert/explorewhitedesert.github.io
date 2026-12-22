@@ -225,8 +225,8 @@ body header.hero .hero-inner{padding-top:110px}
 /* WhatsApp buttons in the style of the reference layout: amber nav pill, round floating button */
 body nav .btn.btn-sm{background:#E9943A;color:#2a1604!important;font-weight:650;box-shadow:none;padding:.7em 1.3em}
 body nav .btn.btn-sm:hover{background:#f2a354;transform:translateY(-1px)}
-body .ewd-wa-fab{width:60px;height:60px;padding:0;border-radius:50%;background:#25D366;font-size:0;gap:0;justify-content:center;box-shadow:0 10px 26px rgba(0,0,0,.35);transition:transform .2s}
-body .ewd-wa-fab:hover{background:#25D366;transform:scale(1.07)}
+body .ewd-wa-fab{width:60px;height:60px;padding:0;border-radius:50%;background:#0F7A3D;font-size:0;gap:0;justify-content:center;box-shadow:0 10px 26px rgba(0,0,0,.35);transition:transform .2s}
+body .ewd-wa-fab:hover{background:#0B6B34;transform:scale(1.07)}
 body .ewd-wa-fab svg{width:32px;height:32px}
 @media(max-width:720px){body .ewd-wa-fab{right:16px;bottom:16px}}
 /* floating WhatsApp: round 60px button, bottom right, glyph only */
@@ -648,8 +648,8 @@ html{scroll-padding-top:112px}
 /* WhatsApp call-to-action buttons: official green, white label. 2026-12-19.
    Any real .btn that opens WhatsApp, except the links a11y.css deliberately demotes (.wa-secondary)
    and the outlined hero button on a photo. */
-body a.btn[href*="wa.me"]:not(.wa-secondary):not(.btn-ghost){background:#25D366!important;color:#fff!important;box-shadow:none!important;text-decoration:none!important;font-weight:650}
-body a.btn[href*="wa.me"]:not(.wa-secondary):not(.btn-ghost):hover{background:#128C7E!important;color:#fff!important}
+body a.btn[href*="wa.me"]:not(.wa-secondary):not(.btn-ghost){background:#0F7A3D!important;color:#fff!important;box-shadow:none!important;text-decoration:none!important;font-weight:650}
+body a.btn[href*="wa.me"]:not(.wa-secondary):not(.btn-ghost):hover{background:#0B6B34!important;color:#fff!important}
 body a.btn[href*="wa.me"]:not(.wa-secondary) svg{color:#fff!important;fill:#fff!important}
 body header.hero .hero-inner a.btn[href*="wa.me"]{background:transparent!important;color:#fff!important;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.7)!important}
 body header.hero .hero-inner a.btn[href*="wa.me"]:hover{background:rgba(255,255,255,.14)!important}

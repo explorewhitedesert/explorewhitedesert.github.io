@@ -1120,7 +1120,7 @@ html[dir="rtl"] body .ewd-top>span,html[dir="rtl"] body .trustbar>span,html[lang
   html body .ewd-rail .btn{
     display:flex!important;align-items:center!important;justify-content:center!important;gap:9px!important;
     width:100%!important;max-width:100%!important;min-height:50px!important;padding:13px 16px!important;
-    border-radius:14px!important;background:#25D366!important;color:#fff!important;font-weight:800!important;
+    border-radius:14px!important;background:#0F7A3D!important;color:#fff!important;font-weight:800!important;
     font-size:.95rem!important;text-decoration:none!important;white-space:nowrap!important;box-sizing:border-box!important
   }
 }
