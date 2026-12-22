@@ -609,7 +609,7 @@ start();
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>WhatsApp에서 팀과 직접 이야기합니다.</b> 중간 업체도, 콜센터도 없습니다.</span></li>
     </ul>
     </div>
-    <form class="bookform r" id="waBook" novalidate>
+    <form method="post" action="mailto:whitedesert813@gmail.com" enctype="text/plain" class="bookform r" id="waBook" novalidate>
       <label>희망 날짜<input type="date" name="date"></label>
       <label>인원<input type="number" name="people" min="1" max="10" value="2"></label>
       <label class="full">이름 (선택)<input type="text" name="name" autocomplete="name" placeholder="이름"></label>
@@ -624,7 +624,7 @@ start();
     </form>
 <div class="enq" id="enq" style="grid-column:1/-1;max-width:760px;margin:26px auto 10px">
 <h2 class="enq-h">또는 여기에 정보를 보내주시면 10분 이내에 WhatsApp으로 답변드립니다.</h2>
-<form id="askForm" class="enq-form" novalidate>
+<form method="post" action="mailto:whitedesert813@gmail.com" enctype="text/plain" id="askForm" class="enq-form" novalidate>
 <label><span data-enq="name">Your name</span><input name="name" type="text" autocomplete="name" required></label>
 <label><span data-enq="date">Your date</span><input name="date" type="date"></label>
 <label><span data-enq="people">People</span><select name="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>

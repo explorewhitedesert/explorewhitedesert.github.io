@@ -610,7 +610,7 @@ start();
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>在 WhatsApp 上直接和团队说话。</b> 没有中间商，没有呼叫中心。</span></li>
     </ul>
     </div>
-    <form class="bookform r" id="waBook" novalidate>
+    <form method="post" action="mailto:whitedesert813@gmail.com" enctype="text/plain" class="bookform r" id="waBook" novalidate>
       <label>你的日期<input type="date" name="date"></label>
       <label>人数<input type="number" name="people" min="1" max="10" value="2"></label>
       <label class="full">你的名字（可选）<input type="text" name="name" autocomplete="name" placeholder="名字"></label>
@@ -624,7 +624,7 @@ start();
     </form>
 <div class="enq" id="enq" style="grid-column:1/-1;max-width:760px;margin:26px auto 10px">
 <h2 class="enq-h">或者在这里留下您的信息，我们会在 10 分钟内通过 WhatsApp 回复。</h2>
-<form id="askForm" class="enq-form" novalidate>
+<form method="post" action="mailto:whitedesert813@gmail.com" enctype="text/plain" id="askForm" class="enq-form" novalidate>
 <label><span data-enq="name">Your name</span><input name="name" type="text" autocomplete="name" required></label>
 <label><span data-enq="date">Your date</span><input name="date" type="date"></label>
 <label><span data-enq="people">People</span><select name="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>

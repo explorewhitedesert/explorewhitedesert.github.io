@@ -179,7 +179,7 @@ body.book-page .waCta{box-sizing:border-box;max-width:1120px;margin:0 auto;paddi
 <p class="bline">카이로의 숙소로 모시러 갑니다.</p>
 <p class="bfrom"><b>1인 135 $부터</b> · 이틀, 하룻밤 · 최종 금액은 인원, 계절, 추가 옵션에 따라 달라집니다</p>
 <a class="bcta" href="#enq">날짜를 선택하세요</a>
-<form id="heroAsk" class="hero-form" novalidate><label><span>이름</span><input name="hname" id="hname" type="text" autocomplete="name" required></label><label><span>날짜</span><input type="date" name="hdate" id="hdate"></label><label><span>인원</span><select name="hpeople" id="hpeople"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label><label><span>전화번호</span><input name="hphone" id="hphone" type="tel" inputmode="tel" autocomplete="tel" required></label><label><span data-enq="email">이메일 (예약 번호를 보내드립니다)</span><input name="email" type="email" inputmode="email" autocomplete="email"></label><input type="text" name="_honey" class="enq-hp" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit">문의 보내기</button></form><p class="hf-msg" id="hfMsg" aria-live="polite"></p><p class="ewd-hero-jump"><a href="#askForm" data-enq-scroll>또는 여기에 정보를 보내주세요 &rarr;</a></p>
+<form method="post" action="mailto:whitedesert813@gmail.com" enctype="text/plain" id="heroAsk" class="hero-form" novalidate><label><span>이름</span><input name="hname" id="hname" type="text" autocomplete="name" required></label><label><span>날짜</span><input type="date" name="hdate" id="hdate"></label><label><span>인원</span><select name="hpeople" id="hpeople"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label><label><span>전화번호</span><input name="hphone" id="hphone" type="tel" inputmode="tel" autocomplete="tel" required></label><label><span data-enq="email">이메일 (예약 번호를 보내드립니다)</span><input name="email" type="email" inputmode="email" autocomplete="email"></label><input type="text" name="_honey" class="enq-hp" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit">문의 보내기</button></form><p class="hf-msg" id="hfMsg" aria-live="polite"></p><p class="ewd-hero-jump"><a href="#askForm" data-enq-scroll>또는 여기에 정보를 보내주세요 &rarr;</a></p>
 <p class="bprice"><span>2일 투어 1인 135 $부터. 미리 내는 돈은 없습니다. 예약금 없음, 카드 없음, 결제 링크 없음. 날짜는 손님이 정합니다.</span></p>
 </div></div>
 <div class="last"><h2 data-enq="h">여행을 계획하세요</h2><p class="muted">이름, 원하는 날, 인원, 전화번호를 적어 주세요. 바로 저희 메일함으로 들어오고 10분 안에 답변합니다. 24시간 연중무휴.</p>
@@ -204,7 +204,7 @@ body.book-page .waCta{box-sizing:border-box;max-width:1120px;margin:0 auto;paddi
 @media(max-width:560px){.enq-form label{flex:1 1 100%}.enq-actions button{width:100%}}
 </style>
 
-<form id="askForm" class="enq-form" novalidate>
+<form method="post" action="mailto:whitedesert813@gmail.com" enctype="text/plain" id="askForm" class="enq-form" novalidate>
 <label><span data-enq="name">이름</span><input name="name" type="text" autocomplete="name" required></label>
 <label><span data-enq="date">날짜</span><input name="date" type="date"></label>
 <label><span data-enq="people">인원</span><select name="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
