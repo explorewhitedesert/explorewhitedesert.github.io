@@ -231,7 +231,7 @@ body .ewd-wa-fab svg{width:32px;height:32px}
 @media(max-width:720px){body .ewd-wa-fab{right:16px;bottom:16px}}
 /* floating WhatsApp: round 60px button, bottom right, glyph only */
 body .sticky{position:fixed!important;left:auto!important;right:18px!important;inset-inline-start:auto!important;inset-inline-end:18px!important;bottom:18px!important;width:auto!important;background:none!important;padding:0!important;box-shadow:none!important;z-index:9980}
-body .sticky .btn{width:60px!important;height:60px!important;min-height:0!important;padding:0!important;border:0!important;border-radius:50%!important;background:#25D366!important;font-size:0!important;gap:0!important;justify-content:center;box-shadow:0 10px 26px rgba(0,0,0,.35)!important;transition:transform .2s}
+body .sticky .btn{width:60px!important;height:60px!important;min-height:0!important;padding:0!important;border:0!important;border-radius:50%!important;background:#0F7A3D!important;font-size:0!important;gap:0!important;justify-content:center;box-shadow:0 10px 26px rgba(0,0,0,.35)!important;transition:transform .2s}
 body .sticky .btn:hover{transform:scale(1.07)}
 body .sticky .btn svg{width:32px!important;height:32px!important;margin:0}
 body .ewd-wa-fab{display:none!important}
