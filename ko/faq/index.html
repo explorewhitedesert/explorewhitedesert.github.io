@@ -29,7 +29,7 @@ window.addEventListener('resize',go);
 if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go);
 window.addEventListener('load',go);setTimeout(go,700);
 })();</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://explorewhitedesert.com/"},{"@type":"ListItem","position":2,"name":"자주 묻는 질문: 카이로에서 떠나는 백사막(화이트 데저트) 투어","item":"https://explorewhitedesert.com/ko/faq/"}]}</script>
-<link rel="stylesheet" href="/css/shell.css"><link rel="stylesheet" href="/css/layout.css?v=20261222a"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/css/shell.css"><link rel="stylesheet" href="/css/layout.css?v=20261223a"><meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="자주 묻는 질문: 카이로에서 떠나는 백사막(화이트 데저트) 투어 | Explore White Desert">
 <meta name="twitter:description" content="카이로에서 떠나는 백사막 투어, 사막 캠핑, 바하리야 오아시스 투어에 대한 답변을 Explore White Desert 베두인 팀이 드립니다.">
 
@@ -42,6 +42,8 @@ window.addEventListener('load',go);setTimeout(go,700);
 <meta property="og:image:alt" content="Mushroom-shaped chalk rock and the rising sun on the White Desert horizon">
 <meta name="twitter:image" content="https://explorewhitedesert.com/img/og/white-desert-social-preview.jpg">
 <meta name="twitter:image:alt" content="Mushroom-shaped chalk rock and the rising sun on the White Desert horizon">
+<link rel="stylesheet" href="/css/enq-form.css?v=20261223a">
+
 </head><body><nav class="nav" aria-label="주요 메뉴"><button class="ewd-nav-btn" id="ewdNavBtn" aria-expanded="false" aria-controls="ewdNavPanel" type="button">메뉴</button><div class="wrap">
     <a class="brand" href="/ko/"><img src="/img/logo-96.webp" width="34" height="34" alt="Explore White Desert" loading="eager"><span>Explore White Desert</span></a>
     <details class="menu lang"><summary>KO</summary>
@@ -102,4 +104,21 @@ var url='https://script.google.com/macros/s/AKfycbxbhpd4IdtprcpNlQ0Xu6IZQFqUFuDl
 if(navigator.sendBeacon){navigator.sendBeacon(url,body)}
 else{fetch(url,{method:'POST',body:body,keepalive:true,mode:'no-cors'}).catch(function(){})}
 }catch(e){}})();</script>
+
+<div class="enq enq-sitewide">
+<h2 class="enq-h" data-enq="h">여행을 계획하세요</h2>
+<form id="askForm" class="enq-form" novalidate>
+<label><span data-enq="name">이름</span><input name="name" type="text" autocomplete="name" required></label>
+<label><span data-enq="phone">전화번호</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+<label><span data-enq="date">날짜</span><input name="date" type="date"></label>
+<label><span data-enq="people">인원</span><select name="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
+<label><span data-enq="email">이메일 (선택)</span><input name="email" type="email" autocomplete="email"></label>
+<label><span data-enq="pickup">카이로 픽업 장소 (선택)</span><input name="pickup" type="text" autocomplete="address-level2"></label>
+<label class="enq-wide"><span data-enq="notes">추가 요청 (선택)</span><textarea name="notes" rows="3"></textarea></label>
+<div class="enq-actions"><button type="submit" data-enq="send">문의 보내기</button></div>
+<p class="enq-msg" aria-live="polite"></p>
+</form>
+</div>
+<script src="/js/enquiry-form.js?v=20261223a" defer></script>
+
 </body></html>
