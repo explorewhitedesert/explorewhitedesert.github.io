@@ -268,7 +268,20 @@ window.addEventListener('load',go);setTimeout(go,700);
   </div>
 </header>
 <div class="nap-line"><div class="wrap"><p>Explore White Desert &middot; 9 Othman El Aref Street, Bawiti, Bahariya Oasis, Giza Governorate, Egypt &middot; <a href="tel:+201278220004">+20 127 822 0004</a></p></div></div>
-<div class="hero-enq"><form method="post" action="mailto:whitedesert813@gmail.com" enctype="text/plain" id="heroAsk" novalidate><div class="he-row"><label><span data-enq="name">Your name</span><input name="hname" id="hname" type="text" autocomplete="name" required></label><label><span data-enq="phone">Phone</span><input name="hphone" id="hphone" type="tel" inputmode="tel" autocomplete="tel" required></label></div><div class="he-row"><label><span data-enq="date">Your date</span><input type="date" name="hdate" id="hdate"></label><label><span data-enq="people">People</span><select name="hpeople" id="hpeople"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label></div><input type="text" name="_honey" class="enq-hp" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit" data-enq="send">Send enquiry</button><p class="hf-msg" aria-live="polite"></p><p class="ewd-hero-jump"><a href="#askForm" data-enq-scroll>Albo wyślij nam swoje dane &rarr;</a></p></form></div>
+<div class="hero-enq">
+<h2 data-enq="h" class="enq-h">Zaplanuj swoją podróż</h2>
+<form method="post" action="mailto:whitedesert813@gmail.com" enctype="text/plain" id="askForm" class="enq-form" novalidate>
+<label><span data-enq="name">Twoje imię</span><input name="name" type="text" autocomplete="name" required></label>
+<label><span data-enq="date">Twoja data</span><input name="date" type="date"></label>
+<label><span data-enq="people">Liczba osób</span><select name="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
+<label><span data-enq="phone">Telefon</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+<label><span data-enq="email">Twój e-mail (wyślemy numer)</span><input name="email" type="email" inputmode="email" autocomplete="email"></label><label class="enq-wide"><span>Miejsce odbioru w Kairze</span><input name="pickup" type="text" autocomplete="address-level2" placeholder="Giza, Zamalek, airport..."></label>
+<label style="flex:1 1 100%;grid-column:1/-1" class="enq-wide"><span>Coś, co powinniśmy wiedzieć (opcjonalnie)</span><textarea name="notes" rows="3" style="width:100%;font:inherit;padding:10px;border:1px solid #c9bda8;border-radius:10px;background:#fff"></textarea></label>
+<input type="text" name="_honey" class="enq-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="enq-actions"><button type="submit" data-enq="send">Wyślij zapytanie</button></div>
+<p class="enq-msg" aria-live="polite"></p>
+</form>
+</div>
 
 
 <section>
@@ -355,18 +368,9 @@ window.addEventListener('load',go);setTimeout(go,700);
 .enq-msg.ok{font-size:1.02rem;font-weight:700}
 @media(max-width:560px){.enq-form label{flex:1 1 100%}.enq-actions button{width:100%}}
 </style>
-<h2 data-enq="h" class="enq-h">Zaplanuj swoją podróż</h2>
-<form method="post" action="mailto:whitedesert813@gmail.com" enctype="text/plain" id="askForm" class="enq-form" novalidate>
-<label><span data-enq="name">Twoje imię</span><input name="name" type="text" autocomplete="name" required></label>
-<label><span data-enq="date">Twoja data</span><input name="date" type="date"></label>
-<label><span data-enq="people">Liczba osób</span><select name="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
-<label><span data-enq="phone">Telefon</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
-<label><span data-enq="email">Twój e-mail (wyślemy numer)</span><input name="email" type="email" inputmode="email" autocomplete="email"></label><input type="text" name="_honey" class="enq-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-<div class="enq-actions"><button type="submit" data-enq="send">Wyślij zapytanie</button></div>
-<p class="enq-msg" aria-live="polite"></p>
-</form>
+
 </div>
-<script src="/js/enquiry-form.js?v=20261223a" defer></script>
+<script src="/js/enquiry-form.js?v=20261223b" defer></script>
 <div class="sticky"><p class="promise">Odpowiadamy na WhatsApp w ciągu 10 minut, 24 godziny na dobę.</p>
   <a data-placement="sticky-bar" class="btn" href="#askForm" data-enq-scroll>Wyślij zapytanie</a>
 </div>
