@@ -2955,8 +2955,4 @@ html body h1.trip-h1{font-size:clamp(1.5rem,4.2vw,2.25rem)!important;line-height
   .cal-wrap .cal-day{min-height:40px;font-size:.85rem}
 }
 
-/* the hero form is a phone fix: nine in ten guests are on a phone. On a wide screen the hero
-   already lands the headline above the fold, and a form there would push the headline under it,
-   so the form stays exactly where it was on desktop. */
-@media (min-width:780px){.hero-enq{display:none!important}}
 @media (max-width:779px){br.h1-br{display:none!important}}
