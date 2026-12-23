@@ -46,6 +46,71 @@
     try { var d = new Date(v + 'T12:00:00'); if (isNaN(d.getTime())) return v;
       return d.toLocaleDateString(loc, { day: 'numeric', month: 'long', year: 'numeric' }); } catch (e) { return v; }
   }
+  /* Native date controls keep their picker, but the visible value is shown in the page language.
+     This avoids browser-language formatting while preserving the normalized YYYY-MM-DD form value. */
+  function localizeDateInputs() {
+    var pageLang = document.documentElement.lang || L || 'en';
+    function cleanBidi(text) { return String(text).replace(/[\u061c\u200e\u200f\u202a-\u202e\u2066-\u2069]/gi, ''); }
+    var example = '2027-11-05';
+    try {
+      example = cleanBidi(new Intl.DateTimeFormat(pageLang, { day: '2-digit', month: '2-digit', year: 'numeric' })
+        .format(new Date(2027, 10, 5, 12, 0, 0)));
+    } catch (err) {}
+    [].forEach.call(document.querySelectorAll('input[type="date"]'), function (input, index) {
+      var label = input.closest ? input.closest('label') : null;
+      if (!label) return;
+      label.style.setProperty('position', 'relative', 'important');
+      input.setAttribute('lang', pageLang);
+      input.setAttribute('data-page-date-display', 'true');
+      input.style.setProperty('color', 'transparent', 'important');
+      input.style.setProperty('-webkit-text-fill-color', 'transparent', 'important');
+      var hint = label.querySelector('.enq-date-hint');
+      if (!hint) {
+        hint = document.createElement('span');
+        hint.className = 'enq-date-hint';
+        label.appendChild(hint);
+      }
+      if (!hint.id) hint.id = 'enq-date-locale-' + (index + 1);
+      hint.removeAttribute('aria-hidden');
+      hint.style.setProperty('position', 'absolute', 'important');
+      hint.style.setProperty('inset-inline-start', '15px', 'important');
+      hint.style.setProperty('bottom', '17px', 'important');
+      hint.style.setProperty('display', 'block', 'important');
+      hint.style.setProperty('font-size', '1rem', 'important');
+      hint.style.setProperty('line-height', '1', 'important');
+      hint.style.setProperty('color', '#8a7c6b', 'important');
+      hint.style.setProperty('pointer-events', 'none', 'important');
+      hint.style.setProperty('z-index', '1', 'important');
+      hint.style.setProperty('max-width', 'calc(100% - 30px)', 'important');
+      hint.style.setProperty('white-space', 'nowrap', 'important');
+      hint.style.setProperty('overflow', 'hidden', 'important');
+      hint.style.setProperty('text-overflow', 'ellipsis', 'important');
+      hint.style.setProperty('unicode-bidi', 'isolate', 'important');
+      var described = (input.getAttribute('aria-describedby') || '').split(/\s+/).filter(Boolean);
+      if (described.indexOf(hint.id) < 0) described.push(hint.id);
+      input.setAttribute('aria-describedby', described.join(' '));
+      var labelText = '';
+      for (var child = label.firstChild; child && child !== input; child = child.nextSibling) {
+        if (child.nodeType === 1 && child.classList && child.classList.contains('enq-date-hint')) continue;
+        labelText += child.textContent || child.nodeValue || '';
+      }
+      labelText = labelText.replace(/\s+/g, ' ').trim().replace(/[:：]\s*$/, '') || T.date || 'Date';
+      function update() {
+        var selected = input.value ? cleanBidi(dateText(input.value, pageLang)) : '';
+        var rtl = window.getComputedStyle(label).direction === 'rtl';
+        hint.style.setProperty('direction', selected && rtl ? 'rtl' : 'ltr', 'important');
+        hint.style.setProperty('text-align', rtl ? 'right' : 'left', 'important');
+        hint.textContent = selected || example;
+        hint.title = labelText + ': ' + (selected || example);
+        if (selected) input.setAttribute('aria-valuetext', selected);
+        else input.removeAttribute('aria-valuetext');
+      }
+      update();
+      input.addEventListener('input', update);
+      input.addEventListener('change', update);
+    });
+  }
+  localizeDateInputs();
   /* The subject is read in the business inbox, so it stays short and English. */
   function shortDate(v) {
     if (!v) return 'no date yet';
@@ -159,6 +224,8 @@
         sayMsg('Sandbox: no hold, no email, no row.', 'ok');
         return;
       }
+      var noteValue = val(form, 'notes') || '';
+      var pageValue = location.pathname + (noteValue ? ' | Notes: ' + noteValue.replace(/\s+/g, ' ') : '');
       var body = {
         _subject: 'White Desert enquiry - ' + name + ' - ' + shortDate(date),
         _template: 'table',
@@ -169,8 +236,8 @@
         'Phone': phone,
         'Email': val(form, 'email') || 'not given',
         'Pickup area': val(form, 'pickup') || 'not given',
-        'Notes': val(form, 'notes') || '',
-        'Page': location.pathname,
+        'Notes': noteValue,
+        'Page': pageValue,
         'Sent (Cairo)': cairoTime()
       };
       /* Apps Script answers without CORS headers, so the request is sent opaque:
