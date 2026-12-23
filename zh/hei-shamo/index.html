@@ -224,7 +224,7 @@ window.addEventListener('scroll',go,{passive:true});
 window.addEventListener('resize',go);
 if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go);
 window.addEventListener('load',go);setTimeout(go,700);
-})();</script><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="/css/layout.css?v=20261222a"><link rel="stylesheet" href="/css/nav-unified.css?v=20261222a"><link rel="stylesheet" href="/css/inner-system.css?v=20261222a"><link rel="stylesheet" href="/css/ewd-article-fixes.css?v=20261222a">
+})();</script><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="/css/layout.css?v=20261223a"><link rel="stylesheet" href="/css/nav-unified.css?v=20261222a"><link rel="stylesheet" href="/css/inner-system.css?v=20261222a"><link rel="stylesheet" href="/css/ewd-article-fixes.css?v=20261222a">
 <meta property="og:image" content="https://explorewhitedesert.com/img/og/white-desert-social-preview.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
@@ -232,6 +232,8 @@ window.addEventListener('load',go);setTimeout(go,700);
 <meta property="og:image:alt" content="Mushroom-shaped chalk rock and the rising sun on the White Desert horizon">
 <meta name="twitter:image" content="https://explorewhitedesert.com/img/og/white-desert-social-preview.jpg">
 <meta name="twitter:image:alt" content="Mushroom-shaped chalk rock and the rising sun on the White Desert horizon">
+<link rel="stylesheet" href="/css/enq-form.css?v=20261223a">
+
 </head>
 <body><div class="ewd-top"><span>&#9733; TripAdvisor 5.0 分（15 条评价）</span><span><a data-placement="in-text" href="https://wa.me/201278220004?text=%E4%BD%A0%E5%A5%BD%EF%BC%81%E6%88%91%E7%9C%8B%E4%BA%86%20explorewhitedesert.com%20%E4%B8%8A%E7%9A%84%E3%80%8C%E9%BB%91%E6%B2%99%E6%BC%A0%EF%BC%9A%E9%BB%91%E8%89%B2%E7%9A%84%E5%B1%B1%EF%BC%8C%E9%87%91%E8%89%B2%E7%9A%84%E6%B2%99%EF%BC%8C%E6%B2%A1%E6%9C%89%E7%81%AB%E5%B1%B1%E3%80%8D%EF%BC%8C%E6%83%B3%E5%92%A8%E8%AF%A2%E6%97%A5%E6%9C%9F%E5%92%8C%E4%BB%B7%E6%A0%BC%E3%80%82&utm_source=website&utm_medium=whatsapp&utm_campaign=zh-hei-shamo" rel="noopener">WhatsApp</a></span></div>
 <nav class="nav" aria-label="主菜单"><button class="ewd-nav-btn" id="ewdNavBtn" aria-expanded="false" aria-controls="ewdNavPanel" type="button">菜单</button><div class="wrap">
@@ -297,6 +299,21 @@ window.addEventListener('load',go);setTimeout(go,700);
 <ul><li><a href="/zh/shuijing-shan/">水晶山：去白沙漠路上的那座石英丘</a></li><li><a href="/zh/ajabate-xiagu/">阿加巴特谷：白沙漠之前的白色峡谷</a></li><li><a href="/zh/baishamo-2tian-safari/">两天一夜白沙漠行程</a></li><li><a href="/zh/baishamo-jiage/">价格和预订方式</a></li></ul>
 </section>
 
+
+<div class="enq enq-sitewide">
+<h2 class="enq-h" data-enq="h">规划您的行程</h2>
+<form id="askForm" class="enq-form" novalidate>
+<label><span data-enq="name">姓名</span><input name="name" type="text" autocomplete="name" required></label>
+<label><span data-enq="phone">电话</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+<label><span data-enq="date">日期</span><input name="date" type="date"></label>
+<label><span data-enq="people">人数</span><select name="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
+<label><span data-enq="email">您的邮箱（选填）</span><input name="email" type="email" autocomplete="email"></label>
+<label><span data-enq="pickup">开罗接送地点（选填）</span><input name="pickup" type="text" autocomplete="address-level2"></label>
+<label class="enq-wide"><span data-enq="notes">其他说明（选填）</span><textarea name="notes" rows="3"></textarea></label>
+<div class="enq-actions"><button type="submit" data-enq="send">发送咨询</button></div>
+<p class="enq-msg" aria-live="polite"></p>
+</form>
+</div>
 <footer>
   <div class="wrap">
     <a href="/zh/" class="foot-logo" style="display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:inherit"><img src="/img/logo-96.webp" width="44" height="44" alt="Explore White Desert" style="border-radius:50%" loading="lazy"><b>Explore White Desert</b></a>
@@ -346,5 +363,7 @@ var url='https://script.google.com/macros/s/AKfycbxbhpd4IdtprcpNlQ0Xu6IZQFqUFuDl
 if(navigator.sendBeacon){navigator.sendBeacon(url,body)}
 else{fetch(url,{method:'POST',body:body,keepalive:true,mode:'no-cors'}).catch(function(){})}
 }catch(e){}})();</script>
+<script src="/js/enquiry-form.js?v=20261223a" defer></script>
+
 </body>
 </html>

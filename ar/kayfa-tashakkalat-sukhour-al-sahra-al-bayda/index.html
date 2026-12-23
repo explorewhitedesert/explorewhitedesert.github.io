@@ -46,6 +46,8 @@ window.addEventListener('load',go);setTimeout(go,700);
 <meta property="og:image:alt" content="Mushroom-shaped chalk rock and the rising sun on the White Desert horizon">
 <meta name="twitter:image" content="https://explorewhitedesert.com/img/og/white-desert-social-preview.jpg">
 <meta name="twitter:image:alt" content="Mushroom-shaped chalk rock and the rising sun on the White Desert horizon">
+<link rel="stylesheet" href="/css/enq-form.css?v=20261223a">
+
 </head><body><article><nav class="nav"><div class="nav-in"><button class="ewd-nav-btn" id="ewdNavBtn" aria-expanded="false" aria-controls="ewdNavPanel" type="button">القائمة</button>
 <a class="brand" href="/ar/"><img src="/img/logo-96.webp" width="38" height="38" alt="Explore White Desert" class="brand-logo"><span>Explore White Desert</span></a>
 <div class="nav-links"><a href="/ar/tours/">الرحلات</a><a href="/ar/#journey">الرحلة</a><a href="/ar/#camp">الليلة</a><a href="/ar/safari-al-sahra-al-bayda-yawman/">البرنامج</a><a href="/ar/guides/">الأدلة</a><a href="/ar/men-nahnu/">من نحن</a><a href="/ar/ittasil-bina/">اتصل بنا</a><a href="/ar/taqyimat/">التقييمات</a><a href="/ar/al-suwar/">الصور</a><a href="/ar/#faq">الأسئلة</a></div>
@@ -103,6 +105,21 @@ window.addEventListener('load',go);setTimeout(go,700);
 <script src="/js/wa-track.js?v=20261222a" defer></script><!-- Cloudflare Web Analytics --><!-- End Cloudflare Web Analytics -->
 <style id="wd-cookie-css">.wd-cookie{position:fixed;left:0;right:0;bottom:0;z-index:70;display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#171008;color:#f4ece0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));font:400 .82rem/1.35 system-ui,-apple-system,sans-serif;box-shadow:0 -6px 20px rgba(0,0,0,.28)}.wd-cookie[hidden]{display:none!important}.wd-cookie p{margin:0;flex:1 1 150px}.wd-cookie .wd-btns{display:flex;gap:8px;margin-left:auto}.wd-cookie button{font:700 .82rem/1 system-ui,-apple-system,sans-serif;border-radius:10px;padding:12px 14px;min-height:44px;border:1px solid rgba(255,255,255,.35);background:transparent;color:inherit;cursor:pointer}.wd-cookie button.wd-ok{background:#158443;border-color:#158443;color:#fff}html.wd-cookie-open .sticky{bottom:78px}</style><div class="waCta"><span class="waCta-p">&#9733; 5.0 على TripAdvisor &middot; نرد على واتساب في غضون 10 دقائق، على مدار 24 ساعة.</span><a data-placement="guide" class="waCta-g" href="/downloads/white-desert-two-days.pdf" rel="noopener" target="_blank" rel="noopener">دليل مجاني (PDF)</a></div>
 <div style="max-width:1120px;margin:0 auto;padding:8px 20px 24px;font-size:.82rem;opacity:.85"><a href="/privacy/" style="color:inherit">الخصوصية</a> &middot; <a href="/terms/" style="color:inherit">الشروط</a></div><div id="wdCookie" class="wd-cookie" role="region" aria-label="ملفات تعريف الارتباط" hidden><p>نستخدم ملفات تعريف الارتباط لنعرف كيف يُستخدم الموقع. لا نشارك شيئًا للإعلانات.</p><div class="wd-btns"><button type="button" class="wd-ok" onclick="wdConsent.accept()">قبول</button><button type="button" onclick="wdConsent.decline()">رفض</button></div></div><script>(function(){var c=null;try{c=localStorage.getItem("wd_consent")}catch(e){}if(c===null){var b=document.getElementById("wdCookie");if(b){b.hidden=false;b.removeAttribute("hidden")}document.documentElement.classList.add("wd-cookie-open")}})();</script><script src="/js/convert.js?v=20261222a" defer></script><p style="text-align:center;margin:16px 0 0;font-size:.95rem;opacity:.9"><a href="/ar/safari-al-sahra-al-bayda-yawman/">برنامج اليومين في الصحراء البيضاء من القاهرة</a> &middot; <a href="/ar/al-sahra-al-bayda-laylah-min-al-qahira/">ليلة في الصحراء البيضاء من القاهرة</a></p>
+
+<div class="enq enq-sitewide">
+<h2 class="enq-h" data-enq="h">خطّط رحلتك</h2>
+<form id="askForm" class="enq-form" novalidate>
+<label><span data-enq="name">اسمك</span><input name="name" type="text" autocomplete="name" required></label>
+<label><span data-enq="phone">رقم التليفون</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+<label><span data-enq="date">تاريخك</span><input name="date" type="date"></label>
+<label><span data-enq="people">عدد الأشخاص</span><select name="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
+<label><span data-enq="email">بريدك الإلكتروني (اختياري)</span><input name="email" type="email" autocomplete="email"></label>
+<label><span data-enq="pickup">مكان التوصيل في القاهرة (اختياري)</span><input name="pickup" type="text" autocomplete="address-level2"></label>
+<label class="enq-wide"><span data-enq="notes">أي شيء آخر (اختياري)</span><textarea name="notes" rows="3"></textarea></label>
+<div class="enq-actions"><button type="submit" data-enq="send">ابعت الطلب</button></div>
+<p class="enq-msg" aria-live="polite"></p>
+</form>
+</div>
 <footer>
   <div class="wrap">
     <a href="/ar/" class="foot-logo" style="display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:inherit"><img src="/img/logo-96.webp" width="44" height="44" alt="Explore White Desert" style="border-radius:50%" loading="lazy"><b>Explore White Desert</b></a>
@@ -142,4 +159,6 @@ var url='https://script.google.com/macros/s/AKfycbxbhpd4IdtprcpNlQ0Xu6IZQFqUFuDl
 if(navigator.sendBeacon){navigator.sendBeacon(url,body)}
 else{fetch(url,{method:'POST',body:body,keepalive:true,mode:'no-cors'}).catch(function(){})}
 }catch(e){}})();</script>
+<script src="/js/enquiry-form.js?v=20261223a" defer></script>
+
 </body></html>

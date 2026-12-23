@@ -3,7 +3,7 @@
 .enq-actions button[disabled]{opacity:.6;cursor:default}
 .enq-actions button{font:inherit;font-weight:800;font-size:1rem;background:#158443;color:#fff;border:0;border-radius:999px;padding:14px 30px;cursor:pointer;min-height:48px}
 .enq-actions{flex:1 1 100%;display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:4px}
-.enq-form .enq-wide{flex:1 1 100%}
+.enq-form .enq-wide{flex:1 1 100%;grid-column:1/-1}
 .enq-form input,.enq-form select{font:inherit;font-size:.98rem;color:#17130f;background:#fbf7f0;border:1px solid rgba(23,19,15,.2);border-radius:10px;padding:11px 12px;min-height:46px;width:100%}
 .enq-form input:focus,.enq-form select:focus{outline:2px solid #b8501c;outline-offset:1px}
 .enq-form label{display:flex;flex-direction:column;gap:5px;flex:1 1 220px;font-size:.82rem;font-weight:700;letter-spacing:.02em;color:#5b5245}

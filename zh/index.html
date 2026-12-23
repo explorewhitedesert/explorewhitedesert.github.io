@@ -75,7 +75,7 @@ window.addEventListener('scroll',go,{passive:true});
 window.addEventListener('resize',go);
 if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go);
 window.addEventListener('load',go);setTimeout(go,700);
-})();</script><style id="wd-cookie-css">.wd-cookie{position:fixed;left:0;right:0;bottom:0;z-index:70;display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#171008;color:#f4ece0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));font:400 .82rem/1.35 system-ui,-apple-system,sans-serif;box-shadow:0 -6px 20px rgba(0,0,0,.28)}.wd-cookie[hidden]{display:none!important}.wd-cookie p{margin:0;flex:1 1 150px}.wd-cookie .wd-btns{display:flex;gap:8px;margin-left:auto}.wd-cookie button{font:700 .82rem/1 system-ui,-apple-system,sans-serif;border-radius:10px;padding:12px 14px;min-height:44px;border:1px solid rgba(255,255,255,.35);background:transparent;color:inherit;cursor:pointer}.wd-cookie button.wd-ok{background:#158443;border-color:#158443;color:#fff}html.wd-cookie-open .sticky{bottom:78px}</style><link rel="stylesheet" href="/css/home-inline.css?v=20261222a"><link rel="stylesheet" href="/css/layout.css?v=20261222a">
+})();</script><style id="wd-cookie-css">.wd-cookie{position:fixed;left:0;right:0;bottom:0;z-index:70;display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#171008;color:#f4ece0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));font:400 .82rem/1.35 system-ui,-apple-system,sans-serif;box-shadow:0 -6px 20px rgba(0,0,0,.28)}.wd-cookie[hidden]{display:none!important}.wd-cookie p{margin:0;flex:1 1 150px}.wd-cookie .wd-btns{display:flex;gap:8px;margin-left:auto}.wd-cookie button{font:700 .82rem/1 system-ui,-apple-system,sans-serif;border-radius:10px;padding:12px 14px;min-height:44px;border:1px solid rgba(255,255,255,.35);background:transparent;color:inherit;cursor:pointer}.wd-cookie button.wd-ok{background:#158443;border-color:#158443;color:#fff}html.wd-cookie-open .sticky{bottom:78px}</style><link rel="stylesheet" href="/css/home-inline.css?v=20261222a"><link rel="stylesheet" href="/css/layout.css?v=20261223a">
 <link rel="stylesheet" href="/css/hero-carousel.css?v=20261222a">
 <link rel="stylesheet" href="/css/nav-unified.css?v=20261222a"><style>@media(min-width:1300px){nav.nav .nav-cta{white-space:nowrap}}</style>
 <link rel="stylesheet" href="/css/kimo-rope.css?v=20261222a"><link rel="stylesheet" href="/css/ewd-kimo-pop.css?v=20261222a">
@@ -357,6 +357,21 @@ start();
   <span class="ewd-pc-body"><span class="ewd-pc-price"><span class="ewd-pc-gold">$595起</span><span class="ewd-pc-pp">每人</span></span><span class="ewd-pc-risk">行程结束后付款 · 无需订金</span><span class="ewd-pc-inc">金字塔、GEM、萨卡拉和沙漠营地</span><span class="ewd-pc-meta"><span><span class="ewd-pc-star">&#9733;</span> <b>TripAdvisor 5.0 · 15条评价</b></span><span>小团，最多10人</span></span></span>
 </a>
 </div></div></section>
+<div class="enq" id="enq" style="grid-column:1/-1;max-width:760px;margin:26px auto 10px">
+<h2 class="enq-h">或者在这里留下您的信息，我们会在 10 分钟内通过 WhatsApp 回复。</h2>
+<form method="post" action="mailto:whitedesert813@gmail.com" enctype="text/plain" id="askForm" class="enq-form" novalidate>
+<label><span data-enq="name">Your name</span><input name="name" type="text" autocomplete="name" required></label>
+<label><span data-enq="date">Your date</span><input name="date" type="date"></label>
+<label><span data-enq="people">People</span><select name="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
+<label><span data-enq="phone">Phone</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+<label class="enq-wide"><span data-enq="email">Your email (we send you the number)</span><input name="email" type="email" autocomplete="email"></label>
+<label class="enq-wide"><span data-enq="notes">其他说明（选填）</span><input name="notes" type="text"></label>
+<input type="text" name="_honey" class="enq-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="enq-actions"><button type="submit" data-enq="send">Send enquiry</button></div>
+<p class="enq-msg" aria-live="polite"></p>
+</form>
+</div>
+
 <section class="choice sec" id="trips">
   <div class="wrap">
     <div class="head r">
@@ -630,21 +645,9 @@ start();
         <p class="fine">会打开 WhatsApp，信息已经填好。</p>
       </div>
     </form>
-<div class="enq" id="enq" style="grid-column:1/-1;max-width:760px;margin:26px auto 10px">
-<h2 class="enq-h">或者在这里留下您的信息，我们会在 10 分钟内通过 WhatsApp 回复。</h2>
-<form method="post" action="mailto:whitedesert813@gmail.com" enctype="text/plain" id="askForm" class="enq-form" novalidate>
-<label><span data-enq="name">Your name</span><input name="name" type="text" autocomplete="name" required></label>
-<label><span data-enq="date">Your date</span><input name="date" type="date"></label>
-<label><span data-enq="people">People</span><select name="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
-<label><span data-enq="phone">Phone</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
-<label class="enq-wide"><span data-enq="email">Your email (we send you the number)</span><input name="email" type="email" autocomplete="email"></label>
-<input type="text" name="_honey" class="enq-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-<div class="enq-actions"><button type="submit" data-enq="send">Send enquiry</button></div>
-<p class="enq-msg" aria-live="polite"></p>
-</form>
-</div>
-<link rel="stylesheet" href="/css/enq-form.css?v=20261222a">
-<script src="/js/enquiry-form.js?v=20261222a" defer></script>
+
+<link rel="stylesheet" href="/css/enq-form.css?v=20261223a">
+<script src="/js/enquiry-form.js?v=20261223a" defer></script>
 
     </div>
   </div>
