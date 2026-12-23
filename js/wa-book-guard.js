@@ -203,6 +203,36 @@
      It records the click, then watches: if this page is still in front two and a half seconds later,
      the jump did not happen - an in-app browser that blocks it, a desktop with no handler - and the
      guest gets the enquiry form instead of a dead click. */
+
+  /* 2026-12-23: the box's own submit handler never existed. The form posted to a mailto: and
+     nothing called the guard above, so a press on "Get my date and price on WhatsApp" opened a
+     mail program and lost the enquiry. Bound here: the same wa.me number the rest of the site
+     uses, the guest's own details written into the message, the press recorded by the guard, and
+     the fallback form above for a device where the chat does not open. */
+  function waMessage(f) {
+    var d = field(f, 'date'), pp = field(f, 'people'), nm = field(f, 'name'), pk = field(f, 'pickup');
+    var s = 'Hello! I would like to book the White Desert trip.';
+    s += '\nDate: ' + (d || 'not decided yet');
+    if (pp) s += '\nPeople: ' + pp;
+    if (nm) s += '\nName: ' + nm;
+    if (pk) s += '\nPickup in Cairo: ' + pk;
+    s += '\n(explorewhitedesert.com' + location.pathname + ')';
+    return s;
+  }
+  function bindBox() {
+    var f = document.getElementById('waBook');
+    if (!f || f.__ewdWaBound) return;
+    f.__ewdWaBound = true;
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var url = 'https://wa.me/201278220004?text=' + encodeURIComponent(waMessage(f));
+      location.href = url;
+      window.ewdWaBoxAfter(f);
+    });
+  }
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', bindBox); }
+  else { bindBox(); }
+
   window.ewdWaBoxAfter = function (f) {
     f = f || document.getElementById('waBook');
     var nm = field(f, 'name'), dt = field(f, 'date'), pp = field(f, 'people'), pk = field(f, 'pickup');
