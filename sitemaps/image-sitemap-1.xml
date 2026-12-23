@@ -371,6 +371,25 @@
   </image:image>
 </url>
 <url>
+ <loc>https://explorewhitedesert.com/ar/blog/al-sahra-al-bayda-dalil-kamil/</loc>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/white-desert-guests-mushroom-rock.jpg</image:loc>
+   <image:caption>تسعة ضيوف بوشاح بدوي يجلسون أمام صخرة عيش الغراب في الصحراء البيضاء</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/campfire-tents.webp</image:loc>
+   <image:caption>خيام ونار مخيم في الصحراء البيضاء ليلا</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/milkyway-hero-1080.webp</image:loc>
+   <image:caption>درب التبانة فوق الصحراء البيضاء في مصر</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/black-landcruiser-valley-overlook.webp</image:loc>
+   <image:caption>سيارة دفع رباعي على حافة واد في الصحراء السوداء</image:caption>
+  </image:image>
+</url>
+<url>
  <loc>https://explorewhitedesert.com/ar/blog/laylah-fi-al-sahra-bila-khibra-takhyeem/</loc>
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/sunset-panorama-formations.webp</image:loc>
@@ -802,6 +821,13 @@
   </image:image>
 </url>
 <url>
+ <loc>https://explorewhitedesert.com/ar/murshidak/</loc>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/kimo-pop-2x.png</image:loc>
+   <image:caption>كريم، مرشدك في الصحراء البيضاء</image:caption>
+  </image:image>
+</url>
+<url>
  <loc>https://explorewhitedesert.com/ar/safari-al-sahra-al-bayda-arbaat-ayyam/</loc>
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/bahariya/english-mountain.webp</image:loc>
@@ -1021,6 +1047,37 @@
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/hero2026/takhyeem-al-sahra-al-bayda-bahariya-846.webp</image:loc>
    <image:caption>خيام الكامب مضاءة ليلا في الصحراء البيضاء</image:caption>
+  </image:image>
+</url>
+<url>
+ <loc>https://explorewhitedesert.com/ar/taqyimat/</loc>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/k20-night-campfire-guests-480.webp</image:loc>
+   <image:caption>ضيوف حول نار المخيم في الليل تحت سماء الصحراء البيضاء</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/k21-guests-pushing-chalk-rock-480.webp</image:loc>
+   <image:caption>ضيوف يدفعون صخرة طباشيرية كبيرة على شكل مشروم في الصحراء البيضاء</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/guest-ridge-agabat-contemplative-480.webp</image:loc>
+   <image:caption>ضيفة جالسة على حافة تطل على الصحراء قرب عجبات</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/guest-resting-under-formation-480.webp</image:loc>
+   <image:caption>ضيفة تستريح بجانب تشكيل طباشيري تحت سماء زرقاء عميقة</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/rock-tower-two-guests-480.webp</image:loc>
+   <image:caption>ضيفان عند سفح برج صخري عالٍ في الشمس</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/guest-two-palms-oasis-480.webp</image:loc>
+   <image:caption>ضيفة واقفة بين نخلي بلح عاليين في الواحة</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/k6-chalk-rock-guests-480.webp</image:loc>
+   <image:caption>ضيوف أمام تشكيل طباشيري كبير في الصحراء البيضاء</image:caption>
   </image:image>
 </url>
 <url>
@@ -1293,6 +1350,10 @@
 <url>
  <loc>https://explorewhitedesert.com/blog/</loc>
   <image:image>
+   <image:loc>https://explorewhitedesert.com/img/mushroom-chicken.webp</image:loc>
+   <image:caption>The Mushroom rock in the White Desert at sunset</image:caption>
+  </image:image>
+  <image:image>
    <image:loc>https://explorewhitedesert.com/img/hero2026/guest-milkyway-1600.webp</image:loc>
    <image:caption>A guest under the Milky Way at the White Desert camp</image:caption>
   </image:image>
@@ -1335,10 +1396,6 @@
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/black-desert-camp.webp</image:loc>
    <image:caption>Camp in the Black Desert: tents and 4x4 below the dark hills</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/mushroom-chicken.webp</image:loc>
-   <image:caption>The Mushroom and Chicken chalk formations in the White Desert</image:caption>
   </image:image>
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/campfire-tents.webp</image:loc>
@@ -1384,6 +1441,25 @@
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/sunset-pano-chalk-field.webp</image:loc>
    <image:caption>Sunset over the chalk field of the White Desert</image:caption>
+  </image:image>
+</url>
+<url>
+ <loc>https://explorewhitedesert.com/blog/white-desert-egypt-guide/</loc>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/white-desert-guests-mushroom-rock.jpg</image:loc>
+   <image:caption>Nine guests in Bedouin scarves sitting at the Mushroom rock in the White Desert</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/campfire-tents.webp</image:loc>
+   <image:caption>Tents and a campfire at night in the White Desert</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/milkyway-hero-1080.webp</image:loc>
+   <image:caption>The Milky Way over the White Desert in Egypt</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/black-landcruiser-valley-overlook.webp</image:loc>
+   <image:caption>A 4x4 on the rim of a valley in the Black Desert</image:caption>
   </image:image>
 </url>
 <url>
@@ -1785,6 +1861,52 @@
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/bahariya/palm-groves.webp</image:loc>
    <image:caption>Palmerové háje Bahariyi s vysokým svahem v pozadí</image:caption>
+  </image:image>
+</url>
+<url>
+ <loc>https://explorewhitedesert.com/cs/blog/bila-poust-egypt-pruvodce/</loc>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/white-desert-guests-mushroom-rock.jpg</image:loc>
+   <image:caption>Devět hostů v beduínských šátcích u Skály Houby v Bílé poušti</image:caption>
+  </image:image>
+</url>
+<url>
+ <loc>https://explorewhitedesert.com/cs/book/</loc>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/chalk-sunset-portrait-800.webp</image:loc>
+   <image:caption>Křídový útvar ve tvaru houby proti modré obloze s mraky v Bílé poušti</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/k29-chalk-golden-hour-clouds.webp</image:loc>
+   <image:caption>Tábor pod hvězdami</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/camp-tents-starry-night.webp</image:loc>
+   <image:caption>Večeře v táboře</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/chicken-mushroom-daylight.webp</image:loc>
+   <image:caption>Explore White Desert</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/camp-dinner-bowls-800.webp</image:loc>
+   <image:caption>Na hřebeni nad Agabatem</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/guest-portrait-agabat-ridge.webp</image:loc>
+   <image:caption>Čaj na ohni</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/camp-tent-4x4-sunset-960.webp</image:loc>
+   <image:caption>Stan a 4x4 při západu slunce</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/campfire-kettle-night.webp</image:loc>
+   <image:caption>Skály Kuře a Houba</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/guest-milkyway.webp</image:loc>
+   <image:caption>Mléčná dráha nad táborem</image:caption>
   </image:image>
 </url>
 <url>
@@ -2557,6 +2679,13 @@
   </image:image>
 </url>
 <url>
+ <loc>https://explorewhitedesert.com/da/blog/hvide-orken-egypten-guide/</loc>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/white-desert-guests-mushroom-rock.jpg</image:loc>
+   <image:caption>Ni gæster med beduinsk tørklæde ved Svampeklippen i Den Hvide Ørken</image:caption>
+  </image:image>
+</url>
+<url>
  <loc>https://explorewhitedesert.com/da/blog/white-desert-rock-formations/</loc>
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/mushroom-chicken.webp</image:loc>
@@ -2573,6 +2702,45 @@
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/sunset-silhouette.webp</image:loc>
    <image:caption>Kridtsilhuetter ved solnedgang i den Hvide Ørken</image:caption>
+  </image:image>
+</url>
+<url>
+ <loc>https://explorewhitedesert.com/da/book/</loc>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/chalk-sunset-portrait-800.webp</image:loc>
+   <image:caption>En svampeformet kridtformation mod en blå himmel med skyer i Den Hvide Ørken</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/k29-chalk-golden-hour-clouds.webp</image:loc>
+   <image:caption>Lejr under stjernerne</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/camp-tents-starry-night.webp</image:loc>
+   <image:caption>Aftensmad i lejren</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/chicken-mushroom-daylight.webp</image:loc>
+   <image:caption>Explore White Desert</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/camp-dinner-bowls-800.webp</image:loc>
+   <image:caption>På ryggen over Agabat</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/guest-portrait-agabat-ridge.webp</image:loc>
+   <image:caption>Te over bålet</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/camp-tent-4x4-sunset-960.webp</image:loc>
+   <image:caption>Telt og 4x4 ved solnedgang</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/campfire-kettle-night.webp</image:loc>
+   <image:caption>Kyllinge- og svampeklipperne</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/guest-milkyway.webp</image:loc>
+   <image:caption>Mælkevejen over lejren</image:caption>
   </image:image>
 </url>
 <url>
@@ -3461,6 +3629,29 @@
   </image:image>
 </url>
 <url>
+ <loc>https://explorewhitedesert.com/de/aegypten-wuestensafari/</loc>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/originals/camp-night-tents-stars-2048.webp</image:loc>
+   <image:caption>Zelte, vom Lagerfeuer beleuchtet, unter einem Sternenhimmel</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/originals/mushroom-and-chicken-2048.webp</image:loc>
+   <image:caption>Der Pilz- und der Hühnerfelsen in der Weißen Wüste</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/slides/guests-ledge-sunset-1080.webp</image:loc>
+   <image:caption>Zwei Gäste sitzen auf einer Kreidekante und schauen in der Weißen Wüste in den Sonnenuntergang</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/originals/tent-sunset-1080.webp</image:loc>
+   <image:caption>Ein weißes Zelt und der Pilzfelsen unter einem orangen Sonnenuntergang</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/slides/camp-dinner-780.webp</image:loc>
+   <image:caption>Das beleuchtete Zelt im Camp bei Nacht</image:caption>
+  </image:image>
+</url>
+<url>
  <loc>https://explorewhitedesert.com/de/bahariya-oase/</loc>
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/chalk-sunset-wide-1200.webp</image:loc>
@@ -3570,6 +3761,25 @@
   </image:image>
 </url>
 <url>
+ <loc>https://explorewhitedesert.com/de/blog/weisse-wueste-aegypten-reisefuehrer/</loc>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/white-desert-guests-mushroom-rock.jpg</image:loc>
+   <image:caption>Neun Gäste mit Beduinentüchern am Pilzfelsen in der Weißen Wüste</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/camp-rugs-fire.webp</image:loc>
+   <image:caption>Teppiche und Feuer im Camp in der Weißen Wüste</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/guest-milkyway.webp</image:loc>
+   <image:caption>Die Milchstraße über dem Camp in der Weißen Wüste</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/camp-tent-4x4-sunset-960.webp</image:loc>
+   <image:caption>Ein 4x4 neben dem Zelt bei Sonnenuntergang in der Wüste</image:caption>
+  </image:image>
+</url>
+<url>
  <loc>https://explorewhitedesert.com/de/blog/weisse-wueste-mit-kindern/</loc>
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/black-desert-camp.webp</image:loc>
@@ -3593,6 +3803,45 @@
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/sunset-silhouette.webp</image:loc>
    <image:caption>Kreidesilhouetten bei Sonnenuntergang in der Weißen Wüste</image:caption>
+  </image:image>
+</url>
+<url>
+ <loc>https://explorewhitedesert.com/de/book/</loc>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/chalk-sunset-portrait-800.webp</image:loc>
+   <image:caption>The white chalk formations of the White Desert under a red sunset sky</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/k29-chalk-golden-hour-clouds.webp</image:loc>
+   <image:caption>A mushroom-shaped chalk formation against a blue sky with clouds in the White Desert</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/camp-tents-starry-night.webp</image:loc>
+   <image:caption>Camp under the stars</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/chicken-mushroom-daylight.webp</image:loc>
+   <image:caption>The Chicken and Mushroom rocks</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/camp-dinner-bowls-800.webp</image:loc>
+   <image:caption>Dinner at camp</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/guest-portrait-agabat-ridge.webp</image:loc>
+   <image:caption>On the ridge above Agabat</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/camp-tent-4x4-sunset-960.webp</image:loc>
+   <image:caption>Tent and 4x4 at sunset</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/campfire-kettle-night.webp</image:loc>
+   <image:caption>Tea on the fire</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/guest-milkyway.webp</image:loc>
+   <image:caption>The Milky Way over camp</image:caption>
   </image:image>
 </url>
 <url>
@@ -3678,6 +3927,10 @@
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/chalk-vista.webp</image:loc>
    <image:caption>Weiße Kreideflächen und gewellter Sand in der offenen Wüste, Pilzfelsen am Horizont</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/chalk-sunset-wide-1200.webp</image:loc>
+   <image:caption>Chalk formations in the White Desert at sunset</image:caption>
   </image:image>
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/agabat-valley-panorama-tiny-people.webp</image:loc>
@@ -4730,6 +4983,10 @@
    <image:caption>Weiße Kreideflächen und gewellter Sand in der offenen Wüste, Pilzfelsen am Horizont</image:caption>
   </image:image>
   <image:image>
+   <image:loc>https://explorewhitedesert.com/img/chalk-sunset-wide-1200.webp</image:loc>
+   <image:caption>Chalk formations in the White Desert at sunset</image:caption>
+  </image:image>
+  <image:image>
    <image:loc>https://explorewhitedesert.com/img/agabat-valley-panorama-tiny-people.webp</image:loc>
    <image:caption>Das Agabat-Tal von oben, goldener Fels und Sand, zwei winzige Figuren auf einer Kuppe</image:caption>
   </image:image>
@@ -4776,7 +5033,7 @@
   </image:image>
   <image:image>
    <image:loc>https://explorewhitedesert.com/press/img/white-desert-egypt-mushroom-chicken-golden-wide.jpg</image:loc>
-   <image:caption>The</image:caption>
+   <image:caption>The &amp;quot;chicken and mushroom&amp;quot; rocks in golden light, White Desert, Egypt</image:caption>
   </image:image>
   <image:image>
    <image:loc>https://explorewhitedesert.com/press/img/white-desert-egypt-campfire-colorful-tents.jpg</image:loc>
@@ -5001,6 +5258,10 @@
    <image:caption>Weiße Kreideflächen und gewellter Sand in der offenen Wüste, Pilzfelsen am Horizont</image:caption>
   </image:image>
   <image:image>
+   <image:loc>https://explorewhitedesert.com/img/chalk-sunset-wide-1200.webp</image:loc>
+   <image:caption>Chalk formations in the White Desert at sunset</image:caption>
+  </image:image>
+  <image:image>
    <image:loc>https://explorewhitedesert.com/img/agabat-valley-panorama-tiny-people.webp</image:loc>
    <image:caption>Das Agabat-Tal von oben, goldener Fels und Sand, zwei winzige Figuren auf einer Kuppe</image:caption>
   </image:image>
@@ -5071,6 +5332,10 @@
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/chalk-vista.webp</image:loc>
    <image:caption>Weiße Kreideflächen und gewellter Sand in der offenen Wüste, Pilzfelsen am Horizont</image:caption>
+  </image:image>
+  <image:image>
+   <image:loc>https://explorewhitedesert.com/img/chalk-sunset-wide-1200.webp</image:loc>
+   <image:caption>Chalk formations in the White Desert at sunset</image:caption>
   </image:image>
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/agabat-valley-panorama-tiny-people.webp</image:loc>
@@ -5309,6 +5574,10 @@
    <image:caption>Weiße Kreideflächen und gewellter Sand in der offenen Wüste, Pilzfelsen am Horizont</image:caption>
   </image:image>
   <image:image>
+   <image:loc>https://explorewhitedesert.com/img/chalk-sunset-wide-1200.webp</image:loc>
+   <image:caption>Chalk formations in the White Desert at sunset</image:caption>
+  </image:image>
+  <image:image>
    <image:loc>https://explorewhitedesert.com/img/agabat-valley-panorama-tiny-people.webp</image:loc>
    <image:caption>Das Agabat-Tal von oben, goldener Fels und Sand, zwei winzige Figuren auf einer Kuppe</image:caption>
   </image:image>
@@ -5409,423 +5678,6 @@
   <image:image>
    <image:loc>https://explorewhitedesert.com/img/k26-hot-spring-guests.webp</image:loc>
    <image:caption>Ein Gast steht unter herabstürzendem warmem Wasser in einem Quellbecken in der Oase Bahariya</image:caption>
-  </image:image>
-</url>
-<url>
- <loc>https://explorewhitedesert.com/es/blog/desierto-blanco-desde-sharm-el-sheikh/</loc>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/black-desert-camp.webp</image:loc>
-   <image:caption>Campamento en el Desierto Negro: tiendas y 4x4 bajo las colinas oscuras</image:caption>
-  </image:image>
-</url>
-<url>
- <loc>https://explorewhitedesert.com/es/blog/primer-viaje-desierto-blanco/</loc>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/black-desert-camp.webp</image:loc>
-   <image:caption>Campamento en el Desierto Negro: tiendas y 4x4 bajo las colinas oscuras</image:caption>
-  </image:image>
-</url>
-<url>
- <loc>https://explorewhitedesert.com/es/blog/white-desert-rock-formations/</loc>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/mushroom-chicken.webp</image:loc>
-   <image:caption>Las formaciones de creta del Champiñón y la Gallina en el Desierto Blanco de Egipto</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/golden-mushroom.webp</image:loc>
-   <image:caption>La roca del Champiñón a la hora dorada en el Desierto Blanco</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/chalk-vista.webp</image:loc>
-   <image:caption>Formaciones de creta hasta el horizonte en el Nuevo Desierto Blanco</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/sunset-silhouette.webp</image:loc>
-   <image:caption>Siluetas de creta al atardecer en el Desierto Blanco</image:caption>
-  </image:image>
-</url>
-<url>
- <loc>https://explorewhitedesert.com/es/camping-desierto-blanco-bahariya/</loc>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/camp-dusk-bluehour.webp</image:loc>
-   <image:caption>Campamento a la hora azul, la tienda y el 4x4 con la hoguera encendida</image:caption>
-  </image:image>
-</url>
-<url>
- <loc>https://explorewhitedesert.com/es/desierto-blanco-cielo-estrellado/</loc>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/campfire-night.webp</image:loc>
-   <image:caption>Un cielo lleno de estrellas sobre un campamento en el Desierto Blanco</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/mushroom-rock-sunset-pano.webp</image:loc>
-   <image:caption>La Roca Seta sola en la meseta blanca al atardecer, el cielo rosa y naranja</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/chalk-vista.webp</image:loc>
-   <image:caption>Manchas de creta blanca y arena ondulada en el desierto abierto, rocas seta en el horizonte</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/agabat-valley-panorama-tiny-people.webp</image:loc>
-   <image:caption>El valle de Agabat desde arriba, roca y arena doradas, dos figuras diminutas sobre un montículo</image:caption>
-  </image:image>
-</url>
-<url>
- <loc>https://explorewhitedesert.com/es/desierto-blanco-noche-desde-el-cairo/</loc>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/camp-dusk-bluehour.webp</image:loc>
-   <image:caption>Campamento a la hora azul, la tienda y el 4x4 con la hoguera encendida</image:caption>
-  </image:image>
-</url>
-<url>
- <loc>https://explorewhitedesert.com/es/desierto-blanco-y-negro/</loc>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/black-desert.webp</image:loc>
-   <image:caption>Colinas volcánicas negras sobre arena dorada en el Desierto Negro</image:caption>
-  </image:image>
-</url>
-<url>
- <loc>https://explorewhitedesert.com/es/destination/</loc>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/chalk-vista.webp</image:loc>
-   <image:caption>Manchas de creta blanca y arena ondulada en el desierto abierto, rocas seta en el horizonte</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/guest-two-palms-oasis.webp</image:loc>
-   <image:caption>Oasis de Bahariya</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/black-desert-volcano-wide.webp</image:loc>
-   <image:caption>Colinas volcánicas negras del Desierto Negro junto al oasis de Bahariya, Egipto</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/cold-spring.webp</image:loc>
-   <image:caption>Un huésped saltando a un manantial frío cerca del oasis de Bahariya</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/k8-cave-stalactites.webp</image:loc>
-   <image:caption>Estalactitas en el techo de la cueva de Gara</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/agabat-valley-panorama-tiny-people.webp</image:loc>
-   <image:caption>El valle de Agabat</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/k26-hot-spring-guests.webp</image:loc>
-   <image:caption>Hot springs</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/black-desert-camp.webp</image:loc>
-   <image:caption>Nuestro campamento en un hueco bajo las colinas negras, tiendas y un 4x4</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/camp-sunrise.webp</image:loc>
-   <image:caption>El sol saliendo sobre las tiendas de nuestro campamento, ondulaciones en la arena delante</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/stories/white-desert-safari/img/p2-black.jpg</image:loc>
-   <image:caption>Un cono volcánico negro que sobresale de la arena abierta</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/black-desert-stone-spiral-900.webp</image:loc>
-   <image:caption>Una espiral de piedras sobre la arena abierta bajo las colinas negras</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/tent-sunset.webp</image:loc>
-   <image:caption>Nuestra tienda y la hoguera contra un atardecer naranja</image:caption>
-  </image:image>
-</url>
-<url>
- <loc>https://explorewhitedesert.com/es/donde-esta-el-desierto-blanco/</loc>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/chalk-sunset-wide-1200.webp</image:loc>
-   <image:caption>El Desierto Blanco al atardecer, las formaciones de creta en la última luz</image:caption>
-  </image:image>
-</url>
-<url>
- <loc>https://explorewhitedesert.com/es/galeria/</loc>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/white-formations-field-hero.webp</image:loc>
-   <image:caption>El campo de creta del Desierto Blanco desde arriba, Sahara el Beyda</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/rabbit-rock-fiery-sunset.webp</image:loc>
-   <image:caption>La Roca Conejo bajo un atardecer ardiente</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/sunset-mushroom-silhouette-sun.webp</image:loc>
-   <image:caption>El Champiñón y la Gallina recortados al atardecer</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/chalk-spire-storm-clouds.webp</image:loc>
-   <image:caption>Nubes de tormenta sobre una aguja de creta</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/white-dome-morning.webp</image:loc>
-   <image:caption>Luz de la mañana sobre una cúpula blanca</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/mushroom-rock-dusk-silhouette.webp</image:loc>
-   <image:caption>Silueta de la Roca Hongo al atardecer</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/dune-ridge-tiny-figure.webp</image:loc>
-   <image:caption>Caminando por la cresta de una duna gigante</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/golden-mushroom-cloudy-sky.webp</image:loc>
-   <image:caption>La Roca Champiñón contra un cielo azul nublado</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/sunset-panorama-formations.webp</image:loc>
-   <image:caption>Panorámica al atardecer sobre formaciones de creta</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/sunset-pano-chalk-field.webp</image:loc>
-   <image:caption>Panorámica al atardecer sobre el campo de creta</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/mushroom-chicken-rock-clean.webp</image:loc>
-   <image:caption>La Roca Champiñón y Gallina, Desierto Blanco</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/mushroom-chicken-rock-golden.webp</image:loc>
-   <image:caption>El Champiñón y la Gallina en luz dorada</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/mushroom-chicken-golden-wide.webp</image:loc>
-   <image:caption>El Champiñón y la Gallina, amplia vista dorada</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/chicken-mushroom-daylight.webp</image:loc>
-   <image:caption>Las rocas Gallina y Champiñón a la luz del dia</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/agabat-valley-panorama-tiny-people.webp</image:loc>
-   <image:caption>Panorámica del valle de Agabat con dos figuras diminutas</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/agabat-valley-from-ridge.webp</image:loc>
-   <image:caption>El valle de Agabat visto desde la cresta</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/dunes-feather-cloud.webp</image:loc>
-   <image:caption>Dunas y formaciones bajo una nube pluma</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/white-chalk-field-mounds.webp</image:loc>
-   <image:caption>Campo de montículos de creta blanca</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/sunset-silhouette-formations.webp</image:loc>
-   <image:caption>Siluetas de formaciones al atardecer</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/mound-field-4x4-tracks.webp</image:loc>
-   <image:caption>Campo de montículos del Desierto Blanco con huellas de 4x4</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/golden-sky-oasis-view.webp</image:loc>
-   <image:caption>Cielo dorado al atardecer sobre el oasis de Bahariya</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/textured-formation-closeup.webp</image:loc>
-   <image:caption>Textura erosionada por el viento de cerca</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/mushroom-rock-sunset-silhouette.webp</image:loc>
-   <image:caption>La Roca Hongo y Gallina en silueta al atardecer</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/mushroom-chicken-closeup.webp</image:loc>
-   <image:caption>El Hongo y la Gallina de cerca</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/head-shaped-formation.webp</image:loc>
-   <image:caption>La roca con forma de cabeza, Desierto Blanco</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/mushroom-rock-sunset-pano.webp</image:loc>
-   <image:caption>La Roca Hongo al anochecer, panorámica</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/classic-vista-chalk-ripples.webp</image:loc>
-   <image:caption>Placas de creta y arena ondulada, Desierto Blanco</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/chalk-cliff-wall.webp</image:loc>
-   <image:caption>Pared de creta blanca con acumulación de arena</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/milky-way-dune-silhouette.webp</image:loc>
-   <image:caption>Vía Láctea sobre las dunas</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/camp-tents-starry-night.webp</image:loc>
-   <image:caption>Nuestro campamento bajo las estrellas</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/milky-way-rock-stargazer.webp</image:loc>
-   <image:caption>Observando las estrellas junto a las rocas de creta</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/telescope-milky-way.webp</image:loc>
-   <image:caption>Noche de telescopio bajo la Vía Láctea</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/camp-sunrise-tents-tables.webp</image:loc>
-   <image:caption>Nuestro campamento al amanecer: tiendas, alfombras y mesas de desayuno</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/sunset-orange-white-tent-campfire.webp</image:loc>
-   <image:caption>Tienda comedor blanca y hoguera bajo un atardecer naranja</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/campfire-kettle-night.webp</image:loc>
-   <image:caption>Tetera sobre la hoguera por la noche</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/food-spread-overhead.webp</image:loc>
-   <image:caption>Cena al fuego: pan, salsas, ensaladas y fruta</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/black-desert-camp.webp</image:loc>
-   <image:caption>Campamento en el Desierto Negro: tiendas y 4x4 bajo las colinas oscuras</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/campfire-colorful-tents.webp</image:loc>
-   <image:caption>Hoguera y tiendas de colores en el campamento</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/cave-corridor-figure.webp</image:loc>
-   <image:caption>Entre las paredes de un cañón de creta</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/chalk-arch-interior.webp</image:loc>
-   <image:caption>Dentro de un arco natural de creta</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/black-desert-volcano-clouds.webp</image:loc>
-   <image:caption>Nubes sobre un volcán del Desierto Negro</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/black-desert-mountain.webp</image:loc>
-   <image:caption>Montaña volcanica en el Desierto Negro</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/black-desert-volcano-wide.webp</image:loc>
-   <image:caption>Volcan de basalto negro sobre arena dorada, Desierto Negro</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/gebel-el-marsous-volcano-sign.webp</image:loc>
-   <image:caption>El volcan Gebel el Marsous, Desierto Negro</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/canyon-cliffs-track.webp</image:loc>
-   <image:caption>Pista 4x4 entre acantilados del cañón</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/guest-black-desert-rocks.webp</image:loc>
-   <image:caption>Un huésped en las rocas del Desierto Negro</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/couple-inside-rock-arch.webp</image:loc>
-   <image:caption>Una pareja dentro de un arco de creta</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/family-at-arch.webp</image:loc>
-   <image:caption>Viajeros bajo un arco de creta</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/black-desert-volcano-portrait.webp</image:loc>
-   <image:caption>Volcán del Desierto Negro, vista vertical</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/black-landcruiser-valley-overlook.webp</image:loc>
-   <image:caption>Land Cruiser sobre el valle de Agabat</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/volcanic-hill-stone-circle.webp</image:loc>
-   <image:caption>Colina volcánica con círculo de piedras en espiral, Desierto Negro</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/sandboarding-couple-dunes.webp</image:loc>
-   <image:caption>Sandboard en las dunas</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/red-jacket-sunset.webp</image:loc>
-   <image:caption>Viajera con chaqueta roja viendo el atardecer desde una cresta de creta</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/guests-three-women-rocks.webp</image:loc>
-   <image:caption>Tres huéspedes en una roca de creta, formaciones detras</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/couple-giant-mushroom-formation.webp</image:loc>
-   <image:caption>Dos huéspedes apoyados en una formacion champinon gigante</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/guests-play-pushing-formation.webp</image:loc>
-   <image:caption>Huespedes jugando a empujar una roca en equilíbrio</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/guest-splash-cold-spring.webp</image:loc>
-   <image:caption>Un baño en el manantial frio de El-Haiz</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/fox-tracks-sand-feet.webp</image:loc>
-   <image:caption>Huellas de un zorro del desierto en la arena</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/rock-tower-two-guests.webp</image:loc>
-   <image:caption>Subiendo una torre de roca en el Desierto Blanco</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/guest-two-palms-oasis.webp</image:loc>
-   <image:caption>Entre dos palmeras en el oasis</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/guest-ridge-agabat-contemplative.webp</image:loc>
-   <image:caption>Vista desde la cresta sobre el valle de Agabat</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/guest-resting-under-formation.webp</image:loc>
-   <image:caption>Descanso a la sombra de un hongo gigante</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/guide-walking-dunes.webp</image:loc>
-   <image:caption>Por las dunas hacia las formaciones de Agabat</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/person-dune-ridge-buttes.webp</image:loc>
-   <image:caption>Por una cresta de duna entre los montículos</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/cold-spring-pool-couple.webp</image:loc>
-   <image:caption>Un chapuzón en un manantial frío</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/guest-smiling-formations.webp</image:loc>
-   <image:caption>Un huésped feliz sobre las formaciones</image:caption>
-  </image:image>
-</url>
-<url>
- <loc>https://explorewhitedesert.com/es/guides/cairo-travel-guide-white-desert/</loc>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/black-desert-camp.webp</image:loc>
-   <image:caption>Campamento en el Desierto Negro: tiendas y 4x4 bajo las colinas oscuras</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/camp-sunrise.webp</image:loc>
-   <image:caption>El sol saliendo sobre las tiendas de nuestro campamento, ondulaciones en la arena delante</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/tent-sunset.webp</image:loc>
-   <image:caption>Nuestra tienda y la hoguera contra un atardecer naranja</image:caption>
-  </image:image>
-  <image:image>
-   <image:loc>https://explorewhitedesert.com/img/black-desert.webp</image:loc>
-   <image:caption>El oasis de Bahariya para principiantes: la puerta del Desierto Blanco</image:caption>
   </image:image>
 </url>
 </urlset>
