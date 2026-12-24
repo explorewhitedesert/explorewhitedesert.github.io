@@ -40,7 +40,7 @@
   100%{transform:rotate(.22deg)}
 }
 
-.kimo-stage{position:absolute;inset:0;z-index:6;display:flex;flex-direction:row;
+.kimo-stage{position:absolute;inset:0;z-index:6;display:flex;flex-direction:row;overflow:hidden;
   justify-content:center;align-items:flex-end;gap:10px;padding:0 12px;
   background:
     linear-gradient(to top,rgba(22,11,3,.44) 0%,rgba(22,11,3,0) 27%),
@@ -104,8 +104,8 @@
   transition:transform 1.25s cubic-bezier(.16,.70,.22,1),opacity 1.05s ease .15s;
   filter:drop-shadow(13px 8px 15px rgba(34,18,6,.30)) drop-shadow(0 2px 5px rgba(34,18,6,.20))}
 .kimo-stage.on .kimo-fig{transform:translateY(-6px);opacity:1}
-.kimo-ground{position:absolute;left:50%;bottom:1px;width:186%;height:34px;
-  transform:translateX(-50%);pointer-events:none;opacity:0;transition:opacity .95s ease .5s;
+.kimo-ground{position:absolute;left:0;right:0;bottom:1px;height:34px;
+  pointer-events:none;opacity:0;transition:opacity .95s ease .5s;
   background:
     radial-gradient(closest-side at 60% 50%,rgba(28,14,4,.52),rgba(28,14,4,.20) 55%,rgba(28,14,4,0) 100%),
     radial-gradient(closest-side at 50% 58%,rgba(16,8,2,.62),rgba(16,8,2,0) 100%);
@@ -242,4 +242,14 @@ html body.home:has(#kimoPop) .ewd-pb.kimo-price-clear{
      at x37-72 and the avatar at x326-378. max-content makes the box hug its own text, so a box
      measurement agrees with what is on screen. No visual change: the digits do not move. */
   .ig-carousel .ig-num{padding-inline-end:84px!important;width:max-content!important;max-width:100%!important}
+}
+
+/* 2026-12-24: on a phone the open stage put the guide straight over the headline - the hero read as
+   broken at 390px. Below 901px the stage dims the hero instead, the figure drops to the bottom-right
+   corner and the chat panel sits above it, so the headline and both buttons stay clear. */
+@media (max-width:900px){
+  .kimo-stage{background:
+    linear-gradient(to top,rgba(22,11,3,.60) 0%,rgba(22,11,3,.26) 40%,rgba(23,19,15,.52) 100%)}
+  .kimo-figwrap{height:27%;max-height:200px;margin-right:0}
+  .kimo-chat{right:auto;left:10px;top:auto;bottom:calc(27% + 10px);max-width:calc(100% - 96px);width:max-content}
 }
