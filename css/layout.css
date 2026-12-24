@@ -2956,3 +2956,6 @@ html body h1.trip-h1{font-size:clamp(1.5rem,4.2vw,2.25rem)!important;line-height
 }
 
 @media (max-width:779px){br.h1-br{display:none!important}}
+
+/* desktop: keep the decorative foreground art from creating a horizontal scrollbar (RTL) */
+html{overflow-x:clip}
