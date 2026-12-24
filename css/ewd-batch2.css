@@ -1,0 +1,157 @@
+/* Preview layer 2: one nav, one container, footer, gallery grid, floating prompt out of the content.
+   Loaded last so it wins over each page's own rules. Desktop first, mobile untouched. */
+
+:root{ --ewd-max:1200px; --ewd-gutter:28px }
+
+/* ---------- 1. one container, one left edge ---------- */
+@media (min-width:1000px){
+  /* :root:root beats the page rules that pin a template to an 820px grid */
+  html:root:root body .wrap,
+  html:root:root body .nav-in,
+  html:root:root body nav.nav .wrap,
+  html:root:root body .foot .wrap,
+  html:root:root body .wrap.foot,
+  html:root:root body:has(.ewd-top) > article > .wrap,
+  html:root:root body:has(.ewd-top) > article > .ewd-share{
+    max-width:var(--ewd-max)!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+    padding-left:var(--ewd-gutter)!important;
+    padding-right:var(--ewd-gutter)!important;
+  }
+  /* the article template is a centred 820px grid; make it a full-width column */
+  html:root:root body:has(.ewd-top) > article{
+    grid-template-columns:minmax(0,1fr)!important;
+    justify-content:stretch!important;
+    column-gap:0!important;
+  }
+  html:root:root body:has(.ewd-top) > article{padding-left:0!important;padding-right:0!important}
+  /* the hero text sat 18px inside the container */
+  html:root:root body .hero.hero-home .hero-in{padding-left:var(--ewd-gutter)!important;padding-right:var(--ewd-gutter)!important;max-width:var(--ewd-max)!important}
+  /* the brand sat 6px right of the first line of every section */
+  html:root:root body nav.nav .brand,
+  html:root:root body nav.nav .nav-in>.brand{padding-left:0!important;margin-left:0!important}
+}
+
+/* ---------- 2. one nav ---------- */
+@media (min-width:1000px){
+  /* the address microline above the nav duplicates the footer */
+  html body .topline,
+  html body .nap-line{display:none!important}
+  /* the trust strip was a second fixed bar stacked on the nav; it scrolls away now */
+  /* the trust strip scrolls away instead of staying fixed on top of the nav.
+     Hiding it outright clipped the camp page headline, so it keeps its space. */
+  html body .ewd-top{position:static!important;top:auto!important}
+  html body nav.nav{position:sticky!important;top:0!important;z-index:60!important}
+  html body nav.nav .wrap,
+  html body nav.nav .nav-in{display:flex!important;align-items:center!important;gap:18px!important}
+  html body nav.nav .navlinks{gap:18px!important}
+}
+
+/* ---------- 3. footer ---------- */
+@media (min-width:1000px){
+  html body .foot .footcols,
+  html body .footcols{
+    display:grid!important;
+    grid-template-columns:1.2fr 1fr 1fr!important;
+    gap:24px 40px!important;
+    align-items:start!important;
+  }
+  html body .foot .foot-nav{display:flex!important;flex-wrap:wrap!important;gap:8px 22px!important}
+  html body .foot small{max-width:none!important}
+}
+
+/* ---------- 4. gallery grid ---------- */
+@media (min-width:1000px){
+  html body .ph-carousel{max-width:none!important}
+  html body .ph-stage{
+    display:grid!important;
+    grid-template-columns:repeat(3,1fr)!important;
+    gap:22px!important;
+    align-items:start!important;
+    position:static!important;
+    height:auto!important;
+    aspect-ratio:auto!important;
+    overflow:visible!important;
+    background:none!important;
+  }
+  html body .ph-slide{
+    position:static!important;
+    inset:auto!important;
+    display:flex!important;
+    flex-direction:column!important;
+    opacity:1!important;
+    visibility:visible!important;
+    transform:none!important;
+    width:auto!important;
+    height:auto!important;
+    margin:0!important;
+    border-radius:16px!important;
+    overflow:hidden!important;
+    background:#efe6d6!important;
+  }
+  html body .ph-slide img{
+    display:block!important;
+    width:100%!important;
+    height:300px!important;
+    object-fit:cover!important;
+    border-radius:16px!important;
+    margin:0!important;
+  }
+  /* the caption travels with the photo instead of living in the bar */
+  html body .ph-slide::after{
+    content:attr(data-cap);
+    display:block;
+    padding:10px 2px 0;
+    font-size:.9rem;
+    line-height:1.45;
+    color:#5b5245;
+  }
+  html body .ph-bar,
+  html body .ph-cap,
+  html body .ph-arrow,
+  html body .ph-dots{display:none!important}
+}
+
+/* ---------- 5. the floating prompt stays out of the content column ---------- */
+@media (min-width:1000px){
+  html body #kimoPop{
+    right:10px!important;
+    left:auto!important;
+    bottom:14px!important;
+    width:96px!important;
+    height:auto!important;
+    padding:0!important;
+    border-radius:16px!important;
+    overflow:visible!important;
+    box-shadow:0 8px 22px rgba(0,0,0,.18)!important;
+  }
+  html body #kimoPop .kp-photo{width:96px!important;height:auto!important;display:block!important;border-radius:16px!important}
+  /* the typed line only appears when the guest asks for it, so it never sits over the page */
+  html body #kimoPop .kp-say{display:none!important}
+  html body #kimoPop:hover .kp-say,
+  html body #kimoPop:focus-visible .kp-say{
+    display:inline-flex!important;
+    position:absolute!important;
+    right:104px!important;
+    bottom:8px!important;
+    width:max-content!important;
+    max-width:260px!important;
+    translate:none!important;
+  }
+  /* the opened chat docks bottom-right instead of covering the headline */
+  html body .kimo-stage{align-items:flex-end!important;justify-content:flex-end!important;padding:0 24px 24px!important}
+  html body .kimo-chat{right:0!important;left:auto!important;top:auto!important;bottom:0!important}
+}
+
+/* ---------- 6. the trip page's single form has seven fields, so it gets a wider card ---------- */
+@media (min-width:1000px){
+  html:root:root body .hero-enq form:has(textarea[name="notes"]){max-width:760px!important}
+}
+@media (min-width:1000px){
+  html:root:root body .hero-enq{
+    max-width:var(--ewd-max)!important;
+    margin-left:auto!important;margin-right:auto!important;
+    padding-left:var(--ewd-gutter)!important;padding-right:var(--ewd-gutter)!important;
+  }
+}

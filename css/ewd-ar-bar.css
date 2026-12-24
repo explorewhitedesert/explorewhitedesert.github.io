@@ -1,0 +1,31 @@
+/* The Arabic trip page's price bar. Static markup: it does not depend on a form
+   being on the page, which is why the English bar never appeared here. */
+.ewd-ab{
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
+  padding:10px 16px;background:#fbf7ef;color:#2b1c10;
+  border-top:1px solid rgba(43,28,16,.14);
+  box-shadow:0 -6px 18px rgba(0,0,0,.08);
+  font-family:inherit;
+}
+.ewd-ab-p{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:0}
+.ewd-ab-amt{font-size:1.15rem;font-weight:800;color:#9a5b00;letter-spacing:-.01em}
+.ewd-ab-per{font-size:.9rem;color:#5b5245}
+.ewd-ab-sub{font-size:.8rem;color:#5b5245;margin:2px 0 0}
+.ewd-ab-b{
+  display:inline-flex;align-items:center;gap:8px;flex:none;
+  min-height:44px;padding:0 18px;border-radius:999px;
+  background:#1faa53;color:#fff;font-weight:800;text-decoration:none;font-size:.95rem;
+}
+.ewd-ab-b svg{width:20px;height:20px;fill:currentColor}
+@media (max-width:900px){
+  .ewd-ab{position:fixed;left:0;right:0;bottom:0;z-index:9979}
+  body{padding-bottom:74px}
+}
+@media (min-width:901px){
+  .ewd-ab{
+    position:fixed;right:22px;bottom:22px;left:auto;z-index:9979;
+    border:1px solid rgba(43,28,16,.14);border-radius:16px;max-width:360px;
+    flex-direction:column;align-items:stretch;gap:10px;padding:14px 16px;
+  }
+  .ewd-ab-b{justify-content:center}
+}

@@ -1,0 +1,32 @@
+/* Photo pages: a grid of thumbnails, caption under each, the existing lightbox opens the photo. */
+.gal-grid.ewd-photogrid{
+  display:grid!important;
+  grid-template-columns:repeat(3,1fr)!important;
+  gap:26px 22px!important;
+  padding:8px 0 26px!important;
+  align-items:start;
+}
+.gal-grid.ewd-photogrid figure{
+  margin:0!important;border-radius:16px!important;background:none!important;
+  overflow:visible!important;position:static!important;display:flex;flex-direction:column;
+}
+.gal-grid.ewd-photogrid figure>a{display:block!important;border-radius:16px;overflow:hidden;height:auto!important;aspect-ratio:4/3}
+.gal-grid.ewd-photogrid img{
+  width:100%!important;height:100%!important;object-fit:cover!important;
+  border-radius:16px!important;aspect-ratio:auto!important;display:block!important;
+  transition:transform .4s ease;
+}
+.gal-grid.ewd-photogrid figure:hover img{transform:scale(1.03)}
+.gal-grid.ewd-photogrid figcaption{
+  padding:10px 2px 0!important;font-size:.9rem!important;line-height:1.45!important;
+  color:#5b5245!important;background:none!important;position:static!important;
+  opacity:1!important;text-shadow:none!important;
+}
+@media (max-width:900px){
+  .gal-grid.ewd-photogrid{grid-template-columns:repeat(2,1fr)!important;gap:20px 16px!important}
+  .gal-grid.ewd-photogrid figure>a{aspect-ratio:4/3}
+}
+@media (max-width:560px){
+  .gal-grid.ewd-photogrid{grid-template-columns:1fr!important}
+  .gal-grid.ewd-photogrid figure>a{aspect-ratio:4/3}
+}

@@ -1,0 +1,24 @@
+/* The camp photographs as a grid instead of a one-at-a-time carousel. */
+.pg-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:26px 22px;
+  margin:10px 0 0;
+  align-items:start;
+}
+.pg-cell{margin:0;display:flex;flex-direction:column;min-width:0}
+.pg-cell img{
+  display:block;width:100%;height:300px;object-fit:cover;
+  border-radius:16px;background:#efe6d6;
+}
+.pg-cell figcaption{
+  padding:10px 2px 0;font-size:.9rem;line-height:1.45;color:#5b5245;
+}
+@media (max-width:900px){
+  .pg-grid{grid-template-columns:repeat(2,1fr);gap:20px 16px}
+  .pg-cell img{height:220px}
+}
+@media (max-width:560px){
+  .pg-grid{grid-template-columns:1fr}
+  .pg-cell img{height:auto;aspect-ratio:4/3}
+}

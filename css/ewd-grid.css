@@ -1,0 +1,28 @@
+/* Preview: one container and one left edge across sections and templates.
+   Loaded after each page's own inline .wrap rule so it wins. */
+:root{--ewd-max:1200px;--ewd-gutter:28px}
+
+/* every page-level column uses the same width and the same left edge */
+html body .wrap{
+  max-width:var(--ewd-max)!important;
+  margin-left:auto!important;
+  margin-right:auto!important;
+  padding-left:var(--ewd-gutter)!important;
+  padding-right:var(--ewd-gutter)!important;
+}
+
+/* blocks that were deliberately narrow keep a readable measure, but sit on
+   the same grid instead of floating in their own centred column */
+html body .night .wrap,
+html body .video .wrap,
+html body .season .wrap,
+html body .wrap.r.in,
+html body .wrap.hero-in{
+  max-width:var(--ewd-max)!important;
+}
+html body .night .wrap>p,
+html body .night .wrap>h2,
+html body .video .wrap>p,
+html body .season .wrap>p{
+  max-width:62ch;
+}

@@ -1,0 +1,38 @@
+/* Preview: the trip page on one container and one left edge. */
+
+html body .wrap{
+  max-width:1200px!important;
+  padding-left:28px!important;
+  padding-right:28px!important;
+}
+
+/* the enquiry form stops floating in the middle of the page */
+html body .hero-enq{
+  position:static!important;left:auto!important;right:auto!important;
+  transform:none!important;width:auto!important;max-width:560px!important;
+  margin:24px 0 0 max(28px, calc((100% - 1200px)/2 + 28px))!important;padding:0!important;
+}
+html body .hero-enq form{max-width:560px!important;margin:0!important}
+
+/* price line, itinerary and timeline on the container's own edge */
+html body .from-price,
+html body details.dayacc{max-width:none!important;width:auto!important;margin-left:0!important;margin-right:0!important}
+html body summary.dayhead{margin-left:0!important}
+html body .tl-stop,
+html body .tl-stop ul{margin-left:0!important;max-width:none!important}
+
+/* the lower enquiry block */
+html body #enq,
+html body .enq,
+html body .bookcard{margin-left:0!important;margin-right:0!important}
+
+/* body copy keeps a readable measure, on the same edge */
+html body .wrap>p,
+html body details.dayacc p,
+html body details.dayacc li{max-width:68ch!important}
+
+/* the price block below the itinerary sits in its own 768px column */
+html body :has(> #bookblock){max-width:none!important;margin-left:0!important;margin-right:0!important}
+html body #bookblock,
+html body .ewd-top-price,
+html body .ewd-prices{max-width:none!important;margin-left:0!important;margin-right:0!important}
