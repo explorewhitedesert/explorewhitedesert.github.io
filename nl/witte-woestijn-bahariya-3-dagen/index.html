@@ -409,14 +409,5 @@ html body.pilot-home .trustbar>.wrap::-webkit-scrollbar{display:none!important}
 html body.pilot-home .trustbar span{flex:0 0 auto!important;display:inline-block!important;white-space:nowrap!important}
 </style>
 
-<script id="ewd-visit-log">(function(){try{if(window.__ewdVisitLog)return;window.__ewdVisitLog=1;
-var path=location.pathname||'/';
-var lang=(document.documentElement.getAttribute('lang')||'en').toLowerCase().slice(0,5);
-var ref='';try{if(document.referrer){ref=new URL(document.referrer).hostname.slice(0,120)}}catch(e){}
-var dev=(window.matchMedia&&window.matchMedia('(max-width:600px)').matches)?'mobile':'desktop';
-var body=JSON.stringify({path:path,lang:lang,ref:ref,dev:dev});
-var url='https://script.google.com/macros/s/AKfycbxbhpd4IdtprcpNlQ0Xu6IZQFqUFuDlJf8uByAoQXdldanXpj93BRifc0QqaTNB01IcEQ/exec';
-if(navigator.sendBeacon){navigator.sendBeacon(url,body)}
-else{fetch(url,{method:'POST',body:body,keepalive:true,mode:'no-cors'}).catch(function(){})}
-}catch(e){}})();</script>
+
 </body></html>

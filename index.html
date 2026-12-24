@@ -856,59 +856,7 @@ body .sticky .sticky-price{font-family:var(--serif,Georgia,serif)!important;font
 .sticky .btn.btn-wa:active{transform:translateY(0)}
 @media (max-width:430px){.sticky .btn.btn-wa{font-size:.9rem!important;padding:12px 13px!important}body .sticky .sticky-price{font-size:12px!important;letter-spacing:.055em!important}.sticky .pay{font-size:.56rem!important}.sticky .promise{font-size:10.5px!important;letter-spacing:.04em!important}}
 </style>
-<script src="/js/wa-book-guard.js?v=20261222a"></script><script id="ewd-visit-log">(function(){
-try{
-  if(window.__ewdVisitLog)return;
-  window.__ewdVisitLog=1;
-  var path=location.pathname||'/';
-  var lang=(document.documentElement.getAttribute('lang')||'en').toLowerCase().slice(0,5);
-  var ref='';try{if(document.referrer){ref=new URL(document.referrer).hostname.slice(0,120)}}catch(e){}
-  var dev=(window.matchMedia&&window.matchMedia('(max-width:600px)').matches)?'mobile':'desktop';
-  var url='https://script.google.com/macros/s/AKfycbxbhpd4IdtprcpNlQ0Xu6IZQFqUFuDlJf8uByAoQXdldanXpj93BRifc0QqaTNB01IcEQ/exec';
-  var cacheKey='ewd_visit_country_v1';
-  function send(country){
-    var body=JSON.stringify({path:path,lang:lang,ref:ref,dev:dev,country:country||''});
-    if(navigator.sendBeacon){navigator.sendBeacon(url,body)}
-    else{fetch(url,{method:'POST',body:body,keepalive:true,mode:'no-cors'}).catch(function(){})}
-  }
-  var cached='';
-  try{cached=sessionStorage.getItem(cacheKey)||''}catch(e){}
-  if(cached==='!'){send('');return}
-  if(/^[A-Z]{2}$/.test(cached)){send(cached);return}
-  var controller=(typeof AbortController!=='undefined')?new AbortController():null;
-  var sent=false;
-  var timer=setTimeout(function(){
-    if(sent)return;
-    sent=true;
-    try{sessionStorage.setItem(cacheKey,'!')}catch(e){}
-    send('');
-    if(controller)controller.abort();
-  },400);
-  function failed(){
-    if(sent)return;
-    sent=true;
-    clearTimeout(timer);
-    try{sessionStorage.setItem(cacheKey,'!')}catch(e){}
-    send('');
-  }
-  try{
-    var options={mode:'cors',credentials:'omit',cache:'no-store'};
-    if(controller)options.signal=controller.signal;
-    fetch('https://api.country.is/',options)
-      .then(function(response){if(!response.ok)throw new Error('lookup failed');return response.json()})
-      .then(function(data){
-        if(sent)return;
-        var country=(data&&typeof data.country==='string')?data.country.toUpperCase():'';
-        if(!/^[A-Z]{2}$/.test(country))country='';
-        sent=true;
-        clearTimeout(timer);
-        try{sessionStorage.setItem(cacheKey,country||'!')}catch(e){}
-        send(country);
-      })
-      .catch(failed);
-  }catch(e){failed()}
-}catch(e){}
-})();</script>
+<script src="/js/wa-book-guard.js?v=20261222a"></script>
 </body>
 
 </html>
