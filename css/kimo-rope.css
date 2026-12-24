@@ -251,5 +251,10 @@ html body.home:has(#kimoPop) .ewd-pb.kimo-price-clear{
   .kimo-stage{background:
     linear-gradient(to top,rgba(22,11,3,.60) 0%,rgba(22,11,3,.26) 40%,rgba(23,19,15,.52) 100%)}
   .kimo-figwrap{height:27%;max-height:200px;margin-right:0}
-  .kimo-chat{right:auto;left:10px;top:auto;bottom:calc(27% + 10px);max-width:calc(100% - 96px);width:max-content}
+  /* the bubble rides in the flex row at the foot of the stage, left of the figure, in the band
+     under the two buttons - over the paragraph it hid two lines of the body copy. */
+  .kimo-chat{position:static;align-self:flex-end;flex:1 1 auto;right:auto;left:auto;top:auto;bottom:auto;
+    width:auto;max-width:calc(100% - 110px);margin:0 8px 10px 10px;padding:8px 10px}
+  .kimo-line{font-size:.74rem;line-height:1.26}
+  .kimo-wa{min-height:36px;font-size:.78rem;margin-top:4px}
 }
