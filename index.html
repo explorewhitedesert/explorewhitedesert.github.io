@@ -1004,6 +1004,26 @@ html,body{overflow-x:hidden;max-width:100%}
 .ny-cycle>span:nth-child(2){animation:nyB 6s infinite!important}
 @media(max-width:600px){.topline{background-size:64px 64px,cover!important}.ny-plaque{padding:44px 12px!important}}
 </style>
+<style id="ewd-ny-text-metal">
+.ny-cycle>span,.ny-cycle>span>i{
+ background-image:linear-gradient(100deg,#7a5a12 0%,#c9a227 18%,#f6e7a8 34%,#8a6a18 50%,#e2c56a 66%,#7a5a12 100%)!important;
+ background-size:220% 100%!important;background-repeat:no-repeat!important;background-position:0% 0!important;
+ -webkit-background-clip:text!important;background-clip:text!important;
+ -webkit-text-fill-color:transparent!important;color:transparent!important;
+ -webkit-text-stroke:.6px rgba(90,66,10,.5)!important;
+ text-shadow:none!important;font-weight:800!important;
+ animation:none!important;transform:none!important;
+}
+@keyframes nyWriteA{0%{clip-path:inset(0 100% 0 0)}30%{clip-path:inset(0 0 0 0)}44%{clip-path:inset(0 0 0 0)}50%{clip-path:inset(0 0 0 100%)}100%{clip-path:inset(0 0 0 100%)}}
+@keyframes nyWriteB{0%{clip-path:inset(0 100% 0 0)}30%{clip-path:inset(0 0 0 0)}44%{clip-path:inset(0 0 0 0)}50%{clip-path:inset(0 0 0 100%)}100%{clip-path:inset(0 0 0 100%)}}
+.ny-cycle>span:nth-child(1){animation:nyWriteA 6s linear infinite!important;opacity:1!important}
+.ny-cycle>span:nth-child(2){animation:nyWriteB 6s linear 3s infinite!important;opacity:1!important}
+.ny-cycle>span:nth-child(3){display:none!important;opacity:0!important;animation:none!important}
+@media(prefers-reduced-motion:reduce){
+ .ny-cycle>span:nth-child(1){animation:none!important;clip-path:none!important;opacity:1!important}
+ .ny-cycle>span:nth-child(2){animation:none!important;clip-path:inset(0 0 0 100%)!important;opacity:1!important}
+}
+</style>
 </head>
 <body class="home">
 
