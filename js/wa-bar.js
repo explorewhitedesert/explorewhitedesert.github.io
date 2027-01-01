@@ -44,6 +44,10 @@
       '#ewdWaBar svg{width:20px;height:20px;flex:none}#ewdWaBar .ewd-wa-context{display:flex;justify-content:center;flex-wrap:wrap;gap:2px 9px;font-size:.75rem;text-align:center;margin:0 var(--ewd-copy-right,0px) 5px var(--ewd-copy-left,0px)}' +
       'html.ewd-wa-space body::after{content:"";display:block;height:var(--ewd-wa-height,84px);pointer-events:none}}';
     document.head.appendChild(css);
+    css.textContent += '#ewdWaBar,#kimoPop{transition:opacity .25s ease}' +
+      'html.ewd-wa-asleep #ewdWaBar,html.ewd-wa-asleep #kimoPop{opacity:0!important;pointer-events:none!important}' +
+      'html.ewd-wa-asleep.ewd-wa-space body::after{height:0!important}' +
+      '@media (prefers-reduced-motion: reduce){#ewdWaBar,#kimoPop{transition:none!important}}';
     var bar = document.createElement('div'); bar.id = 'ewdWaBar'; bar.hidden = true;
     var old = document.querySelector('#stickyBar');
     if (old) {
@@ -90,15 +94,12 @@
       var editing = focus && focus.matches && focus.matches('input,textarea,select,[contenteditable=true]');
       var keyboard = editing && v && v.height < innerHeight * .8;
       var shouldShow = !(match || keyboard || floor - ceiling < 145 || !!(pop && pop.getAttribute('aria-expanded') === 'true'));
-      bar.hidden = !shouldShow;
+      bar.hidden = !shouldShow || asleep;
       /* 2026-12-20: the bar shows on scroll, then steps aside after five seconds so the guest can
          read the page. The next scroll brings it back. */
-      if (shouldShow) {
+      if (shouldShow && !asleep) {
         if (hideTimer) clearTimeout(hideTimer);
-        hideTimer = setTimeout(function () {
-          hideTimer = null; timerHidden = true; bar.hidden = true;
-          root.style.removeProperty('--ewd-wa-height');
-        }, 5000);
+        hideTimer = setTimeout(sleep, 5000);
       } else if (hideTimer) { clearTimeout(hideTimer); hideTimer = null; }
       bar.style.setProperty('--ewd-wa-bottom', Math.max(0, Math.ceil(innerHeight - floor)) + 'px');
       if (!bar.hidden) {
@@ -123,11 +124,46 @@
         root.style.setProperty('--ewd-wa-height', (bar.offsetHeight + Math.max(0, Math.ceil(innerHeight - floor))) + 'px');
       }
       // Keep the space once measured, avoiding a jump when the CTA appears near the page end.
-      root.classList.add('ewd-wa-space');
+      // While asleep the bar is gone, so its reserved space goes with it.
+      if (asleep) root.classList.remove('ewd-wa-space'); else root.classList.add('ewd-wa-space');
     }
     function queue() { timerHidden = false; if (!queued) { queued = true; requestAnimationFrame(sync); } }
+    /* 2027-01-01: five quiet seconds and the bar, the guide and his bubble all fade away together;
+       any scroll or touch brings the three back at once and restarts the count. Nothing sleeps while
+       the guest is reading the end of the page, filling a form, or has Kimo's chat open. */
+    var asleep = false;
+    function guarded() {
+      var focus = document.activeElement;
+      var editing = focus && focus.matches && focus.matches('input,textarea,select,[contenteditable=true]');
+      var vv = window.visualViewport;
+      var nearBottom = (window.pageYOffset + (vv ? vv.height : innerHeight)) >= (document.documentElement.scrollHeight - 60);
+      var popOpen = pop && pop.getAttribute('aria-expanded') === 'true';
+      return !!(editing || nearBottom || popOpen);
+    }
+    function sleep() {
+      hideTimer = null;
+      if (guarded()) { queue(); return; }
+      asleep = true; timerHidden = true;
+      root.classList.add('ewd-wa-asleep');
+      root.style.removeProperty('--ewd-wa-height');
+      setTimeout(function () {
+        if (!asleep) return;
+        bar.hidden = true;
+        root.classList.remove('ewd-wa-space');
+      }, 260);
+    }
+    function wake() {
+      if (!asleep) { queue(); return; }
+      asleep = false; timerHidden = false;
+      root.classList.remove('ewd-wa-asleep');
+      bar.hidden = false;
+      queue();
+    }
     sync();
-    window.addEventListener('scroll', queue, {passive:true}); window.addEventListener('resize', queue);
+    window.addEventListener('scroll', wake, {passive:true}); window.addEventListener('resize', queue);
+    window.addEventListener('touchstart', wake, {passive:true});
+    window.addEventListener('pointerdown', wake, {passive:true});
+    window.addEventListener('keydown', wake);
     window.addEventListener('load', queue, {once:true}); document.addEventListener('toggle', queue, true);
     document.addEventListener('focusin', queue); document.addEventListener('focusout', queue);
     if (window.visualViewport) { window.visualViewport.addEventListener('resize', queue); window.visualViewport.addEventListener('scroll', queue); }
