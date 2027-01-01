@@ -1,0 +1,63 @@
+name: fix-year
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Count before
+        run: |
+          echo "== BEFORE =="
+          echo "files: $(grep -rl --include='*.html' -E '(&copy;|©) 2026' . | wc -l)"
+          echo "occurrences: $(grep -rho --include='*.html' -E '(&copy;|©) 2026' . | wc -l)"
+      - name: Replace copyright year only
+        run: |
+          python3 - <<'PY'
+          import os
+          files = 0
+          hits = 0
+          skipped = []
+          for root, dirs, fs in os.walk('.'):
+              if '.git' in root.split(os.sep):
+                  continue
+              for f in fs:
+                  if not f.endswith('.html'):
+                      continue
+                  if f.startswith('sitemap') or f == 'robots.txt':
+                      continue
+                  p = os.path.join(root, f)
+                  try:
+                      s = open(p, encoding='utf-8', errors='surrogateescape').read()
+                  except Exception:
+                      skipped.append(p)
+                      continue
+                  n = s.count('&copy; 2026') + s.count('© 2026')
+                  if not n:
+                      continue
+                  files += 1
+                  hits += n
+                  s = s.replace('&copy; 2026', '&copy; 2027').replace('© 2026', '© 2027')
+                  open(p, 'w', encoding='utf-8', errors='surrogateescape').write(s)
+          print('files touched:', files)
+          print('occurrences replaced:', hits)
+          if skipped:
+              print('skipped (unreadable):')
+              for p in skipped:
+                  print(' ', p)
+          PY
+      - name: Count after and diff
+        run: |
+          echo "== AFTER =="
+          echo "remaining 2026 in copyright lines: $(grep -rho --include='*.html' -E '(&copy;|©) 2026' . | wc -l)"
+          echo "== DIFF STAT =="
+          git diff --stat | tail -5
+      - name: Commit
+        run: |
+          git config user.name "EWD bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -m "site: copyright year 2026 -> 2027 across all pages" || echo "nothing to commit"
+          git push
