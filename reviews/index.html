@@ -408,12 +408,14 @@ else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.foc
       .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   }
 
+  function photoUrl(p) { return typeof p === 'string' ? p : ((p && p.url) || ''); }
+
   function card(r) {
     var photos = r.photos || [];
-    var main = photos.length ? '<img class="rv-main" src="https://explorewhitedesert.com/' + esc(photos[0].url) + '" alt="Photo from ' +
+    var main = photos.length ? '<img class="rv-main" src="' + esc(photoUrl(photos[0])) + '" alt="Photo from ' +
       esc(r.name) + '\u2019s trip" loading="lazy" width="800" height="600">' : '';
     var rest = photos.slice(1).map(function (p) {
-      return '<img src="https://explorewhitedesert.com/' + esc(p.url) + '" alt="Another photo from ' + esc(r.name) +
+      return '<img src="' + esc(photoUrl(p)) + '" alt="Another photo from ' + esc(r.name) +
         '\u2019s trip" loading="lazy" width="400" height="300">';
     }).join('');
     return '<article class="rv-slide' + (photos.length ? '' : ' rv-slide--nophoto') + '">' +
@@ -421,7 +423,7 @@ else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.foc
         '<div class="rv-slide-stars" aria-label="' + r.stars + ' out of 5">' + starRow(r.stars) + '</div>' +
       '</div>' +
       (rest ? '<div class="rv-slide-thumbs">' + rest + '</div>' : '') +
-      '<blockquote class="rv-slide-text">\u201c' + esc(r.text) + '\u201d</blockquote>' +
+      '<p class="rv-slide-text">\u201c' + esc(r.text) + '\u201d</p>' +
       '<p class="rv-slide-who"><span>' + esc(r.name) + '</span>' +
       (r.date ? '<br><span class="rv-slide-date">' + esc(r.date) + '</span>' : '') + '</p>' +
       '</article>';
