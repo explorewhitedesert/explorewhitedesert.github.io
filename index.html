@@ -866,6 +866,15 @@ footer{padding-top:26px!important;padding-bottom:24px!important}
 }
 
 </style>
+<style id="ewd-overflow-fix">
+html,body{overflow-x:hidden;max-width:100%}
+.ewd-pc-wrap{overflow:hidden;max-width:100%}
+.ewd-pc-wrap>*{min-width:0}
+.ewd-pc-rail{max-width:100%;min-width:0;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.ewd-pc-rail::-webkit-scrollbar{display:none;width:0;height:0}
+.ewd-pc-card{flex:0 0 auto}
+@media(max-width:768px){.wrap{width:100%;max-width:100%;padding-left:16px;padding-right:16px}}
+</style>
 </head>
 <body class="home">
 
