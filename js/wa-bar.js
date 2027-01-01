@@ -145,6 +145,7 @@
       if (guarded()) { queue(); return; }
       asleep = true; timerHidden = true;
       root.classList.add('ewd-wa-asleep');
+      if (pop) pop.style.setProperty('visibility','hidden','important');
       root.style.removeProperty('--ewd-wa-height');
       setTimeout(function () {
         if (!asleep) return;
@@ -156,6 +157,7 @@
       if (!asleep) { queue(); return; }
       asleep = false; timerHidden = false;
       root.classList.remove('ewd-wa-asleep');
+      if (pop) pop.style.removeProperty('visibility');
       bar.hidden = false;
       queue();
     }
