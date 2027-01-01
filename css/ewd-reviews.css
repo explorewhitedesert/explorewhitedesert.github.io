@@ -1,0 +1,45 @@
+/* EWD: review slide - readable quote size, name/date one clear step down,
+   and a real green button for "Leave your review" instead of a bare link. */
+html body .rev-band .rev-slide .ig-q,
+html body .rev-band .rev-slide .rev-quote,
+html body .rev-carousel .rev-slide .ig-q,
+html body .rev-carousel .rev-slide .rev-quote{
+  font-family:var(--serif)!important;
+  font-size:clamp(17px,4.6vw,24px)!important;
+  line-height:1.4!important;
+  font-weight:600!important;
+}
+html body .rev-band .rev-slide .ig-sub,
+html body .rev-band .rev-slide .rev-who,
+html body .rev-carousel .rev-slide .ig-sub,
+html body .rev-carousel .rev-slide .rev-who{
+  font-size:clamp(12px,3.2vw,15px)!important;
+  line-height:1.35!important;
+  letter-spacing:.04em!important;
+}
+.rev-leave{margin:18px auto 0!important;display:flex!important;justify-content:center!important;text-align:center!important}
+.rev-leave a,
+.rev-leave a.link{
+  display:inline-block!important;
+  background:#1f7a3f!important;
+  color:#fff!important;
+  font-family:var(--sans)!important;
+  font-size:13px!important;
+  font-weight:800!important;
+  line-height:1!important;
+  letter-spacing:.06em!important;
+  text-transform:uppercase!important;
+  padding:14px 28px!important;
+  border:0!important;
+  border-radius:999px!important;
+  text-decoration:none!important;
+  box-shadow:0 6px 18px rgba(31,122,63,.22)!important;
+}
+.rev-leave a:hover,
+.rev-leave a:focus-visible{background:#18632f!important;color:#fff!important}
+@media(max-width:420px){
+  .rev-leave a,.rev-leave a.link{padding:13px 22px!important;font-size:12px!important}
+}
+@media(prefers-reduced-motion:no-preference){
+  .rev-leave a{transition:background .18s ease}
+}
