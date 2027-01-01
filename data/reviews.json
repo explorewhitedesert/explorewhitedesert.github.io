@@ -1,0 +1,12 @@
+[
+ {
+  "id": "testrun1",
+  "name": "Test Run",
+  "text": "This is an automated end-to-end test of the review pipeline. It will be removed.",
+  "date": "1 January 2027",
+  "photos": [
+   "/img/reviews/testrun1-0.webp"
+  ],
+  "source": "guest"
+ }
+]
