@@ -955,8 +955,16 @@ html,body{overflow-x:hidden;max-width:100%}
 .ny-inner>*{position:static!important;left:auto!important;right:auto!important;transform:none!important;max-width:100%!important;text-align:center!important;margin:0 auto!important}
 .nyb-wrap{position:static!important;height:auto!important;font-size:clamp(22px,7.2vw,44px)!important;width:100%;line-height:1.15!important;display:block!important}
 .nyb-wrap>span{position:static!important;transform:none!important;animation:none!important;left:auto!important;top:auto!important}
-.nyb-a,.nyb-b{display:none!important}
-.nyb-c{display:block!important;opacity:1!important;font-size:1em!important;white-space:normal!important;letter-spacing:.01em}
+</style>
+<style id="ewd-ny-cycle">
+.nyb-wrap.ny-cycle{position:relative;height:1.15em;display:flex;align-items:center;justify-content:center;width:100%}
+.ny-cycle>span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0;animation:nyFade 6s infinite;font-size:1em;transform:none!important}
+.ny-cycle>span:nth-child(1){animation-delay:0s}
+.ny-cycle>span:nth-child(2){animation-delay:3s}
+.ny-cycle>.nyb-c{display:none!important}
+@keyframes nyFade{0%{opacity:0}6%{opacity:1}44%{opacity:1}50%{opacity:0}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.ny-cycle>span{animation:none;opacity:1;position:static}
+ .ny-cycle>.nyb-b{display:none!important}}
 </style>
 </head>
 <body class="home">
@@ -1067,7 +1075,7 @@ html,body{overflow-x:hidden;max-width:100%}
 </div></div></section>
 
   <div class="topline"><div class="wrap">
-    <div class="ny-plaque"><span class="ny-c tr" aria-hidden="true"></span><span class="ny-c bl" aria-hidden="true"></span><div class="ny-inner"><span class="nyb-wrap" aria-label="Happy New Year, 2027"><span class="nyb-a" aria-hidden="true"><i>Happy New Year</i></span><span class="nyb-b" aria-hidden="true"><i>2027</i></span><span class="nyb-c" aria-hidden="true"><i>Happy New Year 2027</i></span></span></div></div>
+    <div class="ny-plaque"><span class="ny-c tr" aria-hidden="true"></span><span class="ny-c bl" aria-hidden="true"></span><div class="ny-inner"><span class="nyb-wrap ny-cycle" aria-label="Happy New Year, 2027"><span class="nyb-a" aria-hidden="true"><i>Happy New Year</i></span><span class="nyb-b" aria-hidden="true"><i>2027</i></span><span class="nyb-c" aria-hidden="true"><i>Happy New Year 2027</i></span></span></div></div>
   </div></div>
 <div class="nap-line"><div class="wrap"><p>Explore White Desert &middot; Bawiti, Bahariya Oasis</p></div></div>
 <div class="price-strip" id="price">
