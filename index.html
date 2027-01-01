@@ -1133,6 +1133,13 @@ html body #kimoPop[data-say="above"] .kp-say::after{display:none!important}
  .rev-band .rev-slide .ig-cap{padding:12px 18px 40px!important}
 }
 </style>
+<style id="ewd-rev-tight">
+.rev-band{padding-bottom:24px!important;margin-bottom:0!important}
+.rev-band .rev-track{overflow-y:hidden!important}
+.rev-band .ewd-dots{margin:10px 0 0!important}
+#reviews .rv-track{overflow-y:hidden!important}
+@media (max-width:900px){.rev-band .rev-slide{min-height:0!important}}
+</style>
 </head>
 <body class="home">
 
@@ -2009,7 +2016,16 @@ show(0);})();</script>
     var i=Math.round(track.scrollLeft/Math.max(1,w));
     for(var k=0;k<wrap.children.length;k++) wrap.children[k].classList.toggle('is-on',k===i);
   }
-  track.addEventListener('scroll',syncDots,{passive:true});
+  function fit(){
+    var w=slides[0].getBoundingClientRect().width+14;
+    var i=Math.max(0,Math.min(slides.length-1,Math.round(track.scrollLeft/Math.max(1,w))));
+    var hh=slides[i].offsetHeight;
+    if(hh) track.style.height=hh+'px';
+  }
+  track.style.transition='height .22s ease';
+  track.addEventListener('scroll',function(){syncDots();fit();},{passive:true});
+  window.addEventListener('resize',fit);
+  setTimeout(fit,60);
  }
  function go(){ init('.rev-band','.rev-slide','.rev-track'); init('#reviews','.rv-slide','.rv-track'); }
  if(document.readyState!=='loading') go(); else document.addEventListener('DOMContentLoaded',go);
