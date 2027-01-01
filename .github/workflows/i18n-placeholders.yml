@@ -1,0 +1,65 @@
+name: i18n-placeholders
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Localize the pickup placeholder
+        run: |
+          python3 - <<'PY'
+          import os
+          old = 'placeholder="Giza, Zamalek, airport..."'
+          repl = {
+              'it': 'placeholder="es. hotel a Zamalek, aeroporto del Cairo"',
+              'fr': 'placeholder="ex. hôtel à Zamalek, aéroport du Caire"',
+              'es': 'placeholder="p. ej. hotel en Zamalek, aeropuerto de El Cairo"',
+              'de': 'placeholder="z. B. Hotel in Zamalek, Flughafen Kairo"',
+              'da': 'placeholder="f.eks. hotel i Zamalek, Kairo Lufthavn"',
+              'cs': 'placeholder="např. hotel v Zamaleku, letiště Káhira"',
+              'ja': 'placeholder="例：ザマレクのホテル、カイロ空港"',
+              'ar': 'placeholder="مثال: فندق في الزمالك، مطار القاهرة"',
+          }
+          files = 0
+          hits = 0
+          per = {}
+          for root, dirs, fs in os.walk('.'):
+              if '.git' in root.split(os.sep):
+                  continue
+              for f in fs:
+                  if not f.endswith('.html'):
+                      continue
+                  p = os.path.join(root, f)
+                  lang = os.path.relpath(p, '.').split(os.sep)[0]
+                  if lang not in repl:
+                      continue
+                  s = open(p, encoding='utf-8', errors='surrogateescape').read()
+                  if old not in s:
+                      continue
+                  n = s.count(old)
+                  s = s.replace(old, repl[lang])
+                  open(p, 'w', encoding='utf-8', errors='surrogateescape').write(s)
+                  files += 1
+                  hits += n
+                  per[lang] = per.get(lang, 0) + n
+          print('files touched:', files)
+          print('occurrences replaced:', hits)
+          print('per language:', per)
+          PY
+      - name: Count after
+        run: |
+          echo "remaining English placeholder: $(grep -rl --include='*.html' -F 'placeholder=\"Giza, Zamalek, airport...\"' . | wc -l) files"
+      - name: Commit
+        run: |
+          git config user.name "EWD bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -m "i18n: localize the pickup placeholder in 8 languages" || echo "nothing to commit"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash origin main || true
+            if git push; then echo "pushed on attempt $i"; break; fi
+            sleep 8
+          done
