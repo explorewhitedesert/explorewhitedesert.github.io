@@ -51,11 +51,19 @@
   function localizeDateInputs() {
     var pageLang = document.documentElement.lang || L || 'en';
     function cleanBidi(text) { return String(text).replace(/[\u061c\u200e\u200f\u202a-\u202e\u2066-\u2069]/gi, ''); }
-    var example = '2027-11-05';
-    try {
-      example = cleanBidi(new Intl.DateTimeFormat(pageLang, { day: '2-digit', month: '2-digit', year: 'numeric' })
-        .format(new Date(2027, 10, 5, 12, 0, 0)));
-    } catch (err) {}
+    /* 2027-01-01 (Kareem via main): an empty date field must not show a real-looking date.
+       The hint is now a format pattern in the page's own language, never a value. */
+    var DATE_FORMAT = {
+      'en': 'MM/DD/YYYY', 'en-us': 'MM/DD/YYYY', 'en-gb': 'DD/MM/YYYY', 'en-au': 'DD/MM/YYYY',
+      'de': 'TT.MM.JJJJ', 'fr': 'JJ/MM/AAAA', 'es': 'DD/MM/AAAA', 'it': 'GG/MM/AAAA',
+      'pt': 'DD/MM/AAAA', 'nl': 'DD-MM-JJJJ', 'ru': '\u0414\u0414.\u041c\u041c.\u0413\u0413\u0413\u0413',
+      'pl': 'DD.MM.RRRR', 'sv': '\u00c5\u00c5\u00c5\u00c5-MM-DD', 'da': 'DD-MM-\u00c5\u00c5\u00c5\u00c5',
+      'cs': 'DD.MM.RRRR', 'tr': 'GG.AA.YYYY', 'ar': '\u064a\u0648\u0645/\u0634\u0647\u0631/\u0633\u0646\u0629',
+      'ja': '\u5e74/\u6708/\u65e5', 'ko': '\ub144/\uc6d4/\uc77c', 'zh': '\u5e74/\u6708/\u65e5',
+      'no': 'DD.MM.\u00c5\u00c5\u00c5\u00c5', 'id': 'DD/MM/YYYY'
+    };
+    var langKey = String(pageLang || 'en').toLowerCase();
+    var example = DATE_FORMAT[langKey] || DATE_FORMAT[langKey.split('-')[0]] || 'YYYY-MM-DD';
     [].forEach.call(document.querySelectorAll('input[type="date"]'), function (input, index) {
       var label = input.closest ? input.closest('label') : null;
       if (!label) return;
