@@ -109,15 +109,16 @@ window.addEventListener('load',go);setTimeout(go,700);
 }
 </style><style>
 /* Guest reviews: carousel + submission form. Scoped to .rv-public. */
-.rv-public{margin:8px auto 0;padding:8px 0 0}
+.rv-public{margin:8px auto 0;padding:40px 0 0}
 .rv-public h2{font-size:clamp(1.35rem,2.2vw,1.7rem);font-weight:500;margin:0 0 8px}
 .rv-public-sub{max-width:60ch;margin:0 0 22px;color:#4a3a2a;line-height:1.6}
 
 /* carousel */
-.rv-carousel{position:relative;margin:0 0 34px}
-.rv-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;
- -webkit-overflow-scrolling:touch;scrollbar-width:thin}
-.rv-slide{flex:0 0 min(340px,86vw);scroll-snap-align:start;background:#fffdf9;border:1px solid rgba(43,28,16,.14);
+.rv-carousel{position:relative;margin:0 0 34px;scrollbar-width:none;-ms-overflow-style:none}
+.rv-carousel::-webkit-scrollbar{display:none;width:0;height:0}
+.rv-track{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;
+ -webkit-overflow-scrolling:touch;scrollbar-width:none;-ms-overflow-style:none}
+.rv-slide{flex:0 0 calc(50% - 12px);min-width:0;scroll-snap-align:start;background:#fffdf9;border:1px solid rgba(43,28,16,.14);
  border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:10px}
 
 /* fixed 4:3 frame, image cropped from the centre, never distorted */
@@ -176,7 +177,7 @@ window.addEventListener('load',go);setTimeout(go,700);
 .rv-form-status.is-warn{background:#fdf5e3;color:#7a5510}
 
 @media (max-width:640px){
-  .rv-slide{flex:0 0 84vw}
+  .rv-slide{flex:0 0 88%}
   .rv-prev{left:-2px}
   .rv-next{right:-2px}
   .rv-form{padding:18px 16px;border-radius:14px;max-width:none}
