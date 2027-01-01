@@ -1094,6 +1094,13 @@ html body #kimoPop[data-say="above"] .kp-say::after{display:none!important}
  .kimo-stage .kimo-chat{flex:1 1 auto!important;min-width:0!important;max-width:calc(100% - 150px)!important}
 }
 </style>
+<style id="ewd-rev-swipe">
+.rev-band .rev-track,#reviews .rv-track{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;gap:14px!important;padding-bottom:8px!important}
+.rev-band .rev-slide,#reviews .rv-slide{display:block!important;flex:0 0 86%!important;width:86%!important;min-width:0!important}
+.ewd-dots{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:14px 0 0;padding:0 10px}
+.ewd-dot{width:9px;height:9px;border-radius:50%;border:0;padding:0;background:rgba(43,28,16,.22);cursor:pointer}
+.ewd-dot.is-on{background:#c9a227}
+</style>
 </head>
 <body class="home">
 
@@ -1947,6 +1954,34 @@ show(0);})();</script>
   var i=0; el.textContent='';
   function tick(){ if(i>=full.length){ el.textContent=full; return; } el.textContent=full.slice(0,++i); setTimeout(tick,35); }
   setTimeout(tick,300);
+})();
+</script>
+<script id="ewd-rev-swipe-js">
+(function(){
+ function init(bandSel,slideSel,trackSel){
+  var band=document.querySelector(bandSel); if(!band) return;
+  var track=band.querySelector(trackSel); var slides=[].slice.call(band.querySelectorAll(slideSel));
+  if(!track||slides.length<2) return;
+  slides.forEach(function(s){ s.style.setProperty('display','block','important'); s.classList.add('is-on'); s.removeAttribute('hidden'); });
+  var wrap=band.querySelector('.ewd-dots');
+  if(!wrap){ wrap=document.createElement('div'); wrap.className='ewd-dots'; track.parentNode.insertBefore(wrap,track.nextSibling); }
+  wrap.innerHTML='';
+  slides.forEach(function(s,i){
+    var b=document.createElement('button'); b.type='button'; b.className='ewd-dot'+(i===0?' is-on':'');
+    b.setAttribute('aria-label','Review '+(i+1));
+    b.addEventListener('click',function(){ track.scrollTo({left:Math.max(0,slides[i].offsetLeft-slides[0].offsetLeft),behavior:'smooth'}); });
+    wrap.appendChild(b);
+  });
+  function syncDots(){
+    var w=slides[0].getBoundingClientRect().width+14;
+    var i=Math.round(track.scrollLeft/Math.max(1,w));
+    for(var k=0;k<wrap.children.length;k++) wrap.children[k].classList.toggle('is-on',k===i);
+  }
+  track.addEventListener('scroll',syncDots,{passive:true});
+ }
+ function go(){ init('.rev-band','.rev-slide','.rev-track'); init('#reviews','.rv-slide','.rv-track'); }
+ if(document.readyState!=='loading') go(); else document.addEventListener('DOMContentLoaded',go);
+ window.addEventListener('load',go);
 })();
 </script>
 </body>
