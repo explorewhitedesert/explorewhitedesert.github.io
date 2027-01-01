@@ -1012,15 +1012,16 @@ html,body{overflow-x:hidden;max-width:100%}
  -webkit-text-fill-color:transparent!important;color:transparent!important;
  -webkit-text-stroke:.9px rgba(74,52,8,.55)!important;
  text-shadow:none!important;filter:drop-shadow(0 1px 1px rgba(90,66,10,.35))!important;font-weight:800!important;
- animation:none!important;transform:none!important;
+ transform:none!important;
 }
-.ny-cycle{position:relative;height:auto!important;min-height:1.25em;display:flex!important;align-items:center!important;justify-content:center!important;overflow:hidden;margin:0!important}
+.ny-cycle>span>i{line-height:1!important;display:inline-block!important;animation:none!important}
+.ny-cycle{display:grid!important;place-items:center!important;height:auto!important;min-height:1.3em;margin:0!important;overflow:visible!important}
 .ny-cycle>span{
- position:absolute;inset:0;
- display:flex!important;align-items:center!important;justify-content:center!important;
- text-align:center!important;width:100%!important;
- font-size:clamp(30px,10.5vw,64px)!important;line-height:1;white-space:nowrap;
- opacity:1!important;
+ grid-area:1/1!important;
+ position:static!important;inset:auto!important;
+ width:auto!important;height:auto!important;display:inline-block!important;
+ text-align:center!important;font-size:clamp(30px,10.5vw,64px)!important;line-height:1.1;
+ white-space:nowrap;opacity:1!important;margin:0!important;max-width:none!important;
  -webkit-clip-path:inset(0 0 0 100%);clip-path:inset(0 0 0 100%);
 }
 @keyframes nyWrite{
@@ -1034,9 +1035,7 @@ html,body{overflow-x:hidden;max-width:100%}
 .ny-cycle>span:nth-child(2){animation:nyWrite 6s linear infinite!important;animation-delay:3s!important;animation-fill-mode:both!important}
 .ny-cycle>span:nth-child(3){display:none!important;opacity:0!important;animation:none!important}
 .ny-plaque{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;padding-top:48px!important;padding-bottom:48px!important;padding-left:16px!important;padding-right:16px!important;box-sizing:border-box!important;line-height:1!important}
-.ny-plaque>.ny-inner{width:100%!important;display:flex!important;align-items:center!important;justify-content:center!important;line-height:1!important;height:auto!important}
-.ny-cycle>span>i{line-height:1!important;display:inline-block!important}
-.nyb-wrap.ny-cycle>span{position:absolute!important;left:0!important;right:0!important;top:0!important;bottom:0!important;inset:0!important;width:100%!important;height:100%!important;margin:0!important;max-width:none!important}
+.ny-plaque>.ny-inner{width:100%!important;display:flex!important;align-items:center!important;justify-content:center!important;line-height:1!important;height:auto!important;overflow:visible!important}
 </style>
 </head>
 <body class="home">
