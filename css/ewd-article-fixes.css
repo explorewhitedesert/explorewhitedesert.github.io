@@ -134,3 +134,5 @@ body:has(.ewd-top) .wrap p a {
 }
 /* EWD: the photo slider must span the full content column */
 body .wrap > .ewd-slider, body #program .wrap > .ewd-slider{width:100%!important;max-width:none!important;flex:1 1 100%!important}
+/* EWD: on pages that carry the photo slider, the 444px WhatsApp-card gutter is not needed - let the content column use the full width */
+@media(min-width:901px){body:has(.ewd-slider) .wrap{padding-right:44px!important}}
