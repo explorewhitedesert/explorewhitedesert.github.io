@@ -1050,15 +1050,6 @@ html,body{overflow-x:hidden;max-width:100%}
 #reviews .rv-btn{width:38px;height:38px;border-radius:50%;border:1px solid rgba(43,28,16,.22);background:#fff;color:#1f1a14;font-size:20px;line-height:1;cursor:pointer}
 #reviews .rv-num{font-size:13px;color:#5b5245;font-variant-numeric:tabular-nums}
 </style>
-<style id="ewd-kimo-pop-fix">
-#kimoPop{position:fixed!important;right:12px!important;left:auto!important;bottom:calc(96px + env(safe-area-inset-bottom))!important;width:56px!important;height:56px!important;border-radius:50%!important;overflow:hidden!important;padding:0!important;margin:0!important;border:0!important;background:none!important;z-index:60!important;display:block!important;cursor:pointer;box-shadow:0 2px 8px rgba(43,28,16,.18)}
-#kimoPop .kp-photo{width:56px!important;height:56px!important;object-fit:cover!important;object-position:top center!important;border-radius:50%!important;display:block}
-#kimoPop .kp-say{display:none!important}
-@media(min-width:768px){#kimoPop{display:none!important}}
-#ewdWaBar{background:#faf8f4!important;box-shadow:0 -1px 0 rgba(43,28,16,.14)!important;padding-top:12px!important;padding-bottom:calc(12px + env(safe-area-inset-bottom))!important}
-#ewdWaBar .ewd-wa-context{display:none!important}
-#ewdWaBar::before{content:"We reply on WhatsApp in 10 minutes \00b7 24/7";display:block;text-align:center;font-weight:700;font-size:13px;line-height:1.2;color:#1f1a14;margin:0 0 12px}
-</style>
 </head>
 <body class="home">
 
@@ -1791,12 +1782,9 @@ if(e.key==='Escape'){close();return}
 if(e.key==='Tab'){var it=items();if(!it.length)return;var first=it[0],last=it[it.length-1];
 if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
 else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}});})();</script>
-<button id="kimoPop" type="button" aria-controls="kimoStage" aria-expanded="false" aria-label="Ask me about the trip">
-  <picture><img class="kp-photo" src="https://explorewhitedesert.com/img/kimo-pop-2x.png" alt="Kareem, your guide in the White Desert" width="143" height="196"></picture>
-  <span class="kp-say" aria-hidden="true"><span class="kp-type" style="--kp-dur:0.74s;--kp-steps:21;--kp-tend:13.25%">Ask me about the trip</span></span>
-</button>
 
-<script src="https://explorewhitedesert.com/js/kimo-reveal-v2.js?v=20261222a" defer></script><script src="https://explorewhitedesert.com/js/nav-fit.js?v=20261222a" defer></script>
+
+<script src="https://explorewhitedesert.com/js/nav-fit.js?v=20261222a" defer></script>
 <script src="https://explorewhitedesert.com/js/wa-book-guard.js?v=20261222a"></script>
 <script id="ewd-pc-autoplay">(function(){
   var rail=document.querySelector('.ewd-pc-rail');
