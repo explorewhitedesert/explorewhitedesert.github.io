@@ -51,7 +51,14 @@
 <meta name="theme-color" content="#0c0a08">
 <link rel="icon" href="/favicon-48.png" type="image/png">
 <link rel="stylesheet" href="/css/site-home.css?v=20261222a">
-<style>@media(min-width:760px){header.hero .hero-in{padding-bottom:clamp(48px,12vh,160px)}}</style>
+<style>@media(min-width:760px){header.hero .hero-in{padding-bottom:clamp(48px,12vh,160px)}}
+.rev-band .rev-carousel{position:relative!important;overflow:visible!important;max-width:920px;margin:0 auto;transform:none!important;left:auto!important}
+.rev-band .rev-track{position:static!important;display:block!important;transform:none!important;left:auto!important;margin:0!important;padding:0!important;width:100%!important}
+.rev-band .rev-slide{position:static!important;transform:none!important;left:auto!important}
+#reviews .rv-carousel{transform:none!important;left:auto!important}
+#reviews .rv-track{position:static!important;display:block!important;transform:none!important;left:auto!important}
+#reviews .rv-slide{position:static!important;transform:none!important;left:auto!important}
+</style>
 <link rel="preload" as="font" type="font/woff2" href="/fonts/fraunces-latin.woff2" crossorigin>
 <style>
 @font-face{font-family:"Fraunces";font-style:normal;font-weight:400 600;font-display:swap;src:url(/fonts/fraunces-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
@@ -117,6 +124,12 @@ window.addEventListener('load',go);setTimeout(go,700);
 #reviews .rv-nav{display:flex;align-items:center;justify-content:center;gap:14px;margin:14px 0 0}
 #reviews .rv-num{font-size:13px;color:#5b5245}
 </style>
+<style id="ewd-carousel-reset">.rev-band .rev-carousel{position:relative!important;overflow:visible!important;max-width:920px;margin:0 auto;transform:none!important;left:auto!important}
+.rev-band .rev-track{position:static!important;display:block!important;transform:none!important;left:auto!important;margin:0!important;padding:0!important;width:100%!important}
+.rev-band .rev-slide{position:static!important;transform:none!important;left:auto!important}
+#reviews .rv-carousel{transform:none!important;left:auto!important}
+#reviews .rv-track{position:static!important;display:block!important;transform:none!important;left:auto!important}
+#reviews .rv-slide{position:static!important;transform:none!important;left:auto!important}</style>
 </head>,
      after the page's own stylesheets. Nothing else has to change.
        Block 1  <style>   the visual skin (same CSS as the English home page)
