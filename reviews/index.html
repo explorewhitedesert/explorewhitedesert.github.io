@@ -160,9 +160,11 @@ window.addEventListener('load',go);setTimeout(go,700);
 .rv-pick-row label:hover,.rv-pick-row label:hover ~ label{color:#e0a83c}
 .rv-pick-row input:checked ~ label{color:#e0a83c}
 .rv-pick-row input:focus-visible + label{outline:2px solid #2b1c10;outline-offset:2px;border-radius:4px}
-.rv-submit{align-self:flex-start;background:#2b1c10;color:#fff;border:0;border-radius:999px;
+.rv-submit{align-self:flex-start;background:#1f7a3f;color:#fff;border:0;border-radius:999px;
  padding:13px 26px;font-weight:700;font-size:.96rem;cursor:pointer}
 .rv-submit:disabled{opacity:.6;cursor:default}
+.rv-submit:hover{background:#186433}
+.cf-turnstile{margin:20px 0 8px;min-height:66px}
 .rv-consent{margin:0;font-size:.86rem;color:#3a2b1d;line-height:1.5;max-width:52ch}
 .rv-form-note{margin:0;font-size:.82rem;color:#6b5847;line-height:1.5}
 .rv-form-status{margin:0;padding:10px 12px;border-radius:10px;font-size:.9rem;line-height:1.45}
@@ -277,12 +279,11 @@ window.addEventListener('load',go);setTimeout(go,700);
       <input id="rvContact" name="contact" type="text" maxlength="120" autocomplete="email">
     </div>
 
-    <div class="cf-turnstile" data-sitekey="0x4AAAAAAHMQfle5nt-Oa4ew" data-theme="light"></div>
+    <div class="cf-turnstile" data-sitekey="0x4AAAAAAHMQfle5nt-Oa4ew" data-theme="light" data-size="normal"></div>
 
     <p class="rv-form-status" id="rvFormStatus" role="status" hidden></p>
 
     <button class="rv-submit" type="submit">Send review</button>
-    <p class="rv-consent">By sending this, you allow Explore White Desert to publish your review and photos on this website.</p>
     <p class="rv-form-note">Your review appears after we have read it. We never publish your email or phone.</p>
   </form>
 </section>
