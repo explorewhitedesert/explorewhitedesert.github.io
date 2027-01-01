@@ -872,7 +872,6 @@ html,body{overflow-x:hidden;max-width:100%}
 .ewd-pc-wrap>*{min-width:0}
 .ewd-pc-rail{max-width:100%;min-width:0;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none}
 .ewd-pc-rail::-webkit-scrollbar{display:none;width:0;height:0}
-.ewd-pc-card{flex:0 0 auto}
 @media(max-width:768px){.wrap{width:100%;max-width:100%;padding-left:16px;padding-right:16px}}
 </style>
 <style id="ewd-card-img-fix">
@@ -895,6 +894,12 @@ html,body{overflow-x:hidden;max-width:100%}
 }
 @keyframes priceShine{0%{background-position:0% 50%}100%{background-position:250% 50%}}
 @media (prefers-reduced-motion: reduce){.ewd-price-num{animation:none}}
+</style>
+<style id="ewd-pc-card-width">
+.ewd-pc-card{flex:0 0 min(80%,300px);max-width:min(80%,300px);min-width:0}
+.ewd-pc-body span{white-space:normal;overflow-wrap:anywhere}
+.ewd-pc-inc,.ewd-pc-meta,.ewd-pc-name,.ewd-pc-dur{white-space:normal}
+.ewd-pc-star{display:inline;margin-right:4px}
 </style>
 </head>
 <body class="home">
