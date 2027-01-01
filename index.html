@@ -1014,7 +1014,7 @@ html,body{overflow-x:hidden;max-width:100%}
  text-shadow:none!important;filter:drop-shadow(0 1px 1px rgba(90,66,10,.35))!important;font-weight:800!important;
  animation:none!important;transform:none!important;
 }
-.ny-cycle{position:relative;height:1.25em!important;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.ny-cycle{position:relative;height:auto!important;min-height:1.25em;display:flex!important;align-items:center!important;justify-content:center!important;overflow:hidden;margin:0!important}
 .ny-cycle>span{
  position:absolute;inset:0;
  display:flex!important;align-items:center!important;justify-content:center!important;
@@ -1033,8 +1033,9 @@ html,body{overflow-x:hidden;max-width:100%}
 .ny-cycle>span:nth-child(1){animation:nyWrite 6s linear infinite!important;animation-delay:0s!important;animation-fill-mode:both!important}
 .ny-cycle>span:nth-child(2){animation:nyWrite 6s linear infinite!important;animation-delay:3s!important;animation-fill-mode:both!important}
 .ny-cycle>span:nth-child(3){display:none!important;opacity:0!important;animation:none!important}
-.ny-plaque{display:flex!important;flex-direction:column!important;justify-content:center!important;align-items:center!important}
-.ny-plaque>.ny-inner{width:100%!important;display:flex!important;align-items:center!important;justify-content:center!important}
+.ny-plaque{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;padding-top:48px!important;padding-bottom:48px!important;padding-left:16px!important;padding-right:16px!important;box-sizing:border-box!important;line-height:1!important}
+.ny-plaque>.ny-inner{width:100%!important;display:flex!important;align-items:center!important;justify-content:center!important;line-height:1!important;height:auto!important}
+.ny-cycle>span>i{line-height:1!important;display:inline-block!important}
 </style>
 </head>
 <body class="home">
