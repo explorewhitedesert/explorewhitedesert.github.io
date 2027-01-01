@@ -1,5 +1,5 @@
 /* Hero rope: a hanging three-strand rope simulated as a segmented chain (verlet, free in two
-   axes, wind on the tail, secondary motion after a pull) and Kimo's chat reveal.
+   axes, wind on the tail, secondary motion after a pull) and Kareem's chat reveal.
    No libraries, nothing loads until the rope is pulled. */
 (function(){
   var hero=document.querySelector('.hero.hero-home');
@@ -377,14 +377,14 @@
   stage.addEventListener('click',function(e){
     if(e.target.closest('.kimo-x')) return;
     if(typing||idx<lines.length-1){ e.preventDefault(); e.stopPropagation(); skip(); return; }
-    /* 20261216fm: a tap on the panel's own background used to close it. Kimo's photo is the
+    /* 20261216fm: a tap on the panel's own background used to close it. Kareem's photo is the
        thing the visitor came for, and a stray tap on the photo or on the empty band beside
        it took it away. The X and Escape are the only ways out now. */
   },true);
   if(document.fonts&&document.fonts.ready) document.fonts.ready.then(function(){
     if(revealed) placeChat();
   });
-  /* the bubble never opens by itself: it waits for a tap on Kimo's photo or a pull on the rope. */
+  /* the bubble never opens by itself: it waits for a tap on Kareem's photo or a pull on the rope. */
   stage.querySelector('.kimo-x').addEventListener('click',hide);
   document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&revealed) hide(); });
 
@@ -629,7 +629,7 @@
     if(busy) return; busy=true;
     CEIL=ceiling();
     var modes=['above','above2','left'],ok=null;
-    /* 20261215ed: scan the band above Kimo first, from his head upwards, because that is where the
+    /* 20261215ed: scan the band above Kareem first, from his head upwards, because that is where the
        bubble reads as his; the fixed set of modes stays as the fallback. */
     /* 20261215en: the photo and its bubble are one unit. The photo is lifted until its own bottom
        edge sits on the floor, so the pair stays clear of the price strip and the facts row beneath
@@ -641,7 +641,7 @@
       pop.style.setProperty('bottom',Math.round(window.innerHeight-CEIL)+'px','important');
     }
     var pr=pop.getBoundingClientRect();
-    /* 20261217b: the bubble sits above Kimo's head, always, in every language. The position comes
+    /* 20261217b: the bubble sits above Kareem's head, always, in every language. The position comes
        from the portrait's own box - the bubble is part of the fixed portrait - and page content no
        longer moves it or hides it: a bubble that disappears when a card slides under it is worse
        than a bubble in the wrong place, and Kareem asked for it to move, not to vanish. */

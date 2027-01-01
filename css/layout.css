@@ -2629,7 +2629,7 @@ html body .head-fix.scrolled.scrolled nav.nav .brand a{
   text-shadow:none!important}
 
 /* ===== 20261215ea: the price strip is two lines on a phone - the price, then the promise - so the
-   fixed guide bubble has a clear band beside Kimo instead of hiding behind four lines of price copy.
+   fixed guide bubble has a clear band beside Kareem instead of hiding behind four lines of price copy.
    The full sentence is untouched above 779px. The translated promise line is each page's own
    hero-kicker wording, so nothing new is written in any language. ===== */
 html body .price-strip p .ps-short{display:none!important}
@@ -2649,10 +2649,10 @@ html body .price-strip p .ps-short{display:none!important}
     font-size:.9rem!important;line-height:1.45!important;white-space:normal!important}
 }
 
-/* ===== 20261215ed: the bubble sits above Kimo in the first clear band, and the band's height is
+/* ===== 20261215ed: the bubble sits above Kareem in the first clear band, and the band's height is
    measured at runtime rather than guessed, because the space above the photo differs by language.
    The script sets --kp-up from its scan; the bubble keeps its width and its tail points down at
-   Kimo. ===== */
+   Kareem. ===== */
 html body #kimoPop[data-say="up"] .kp-say{
   right:100%!important;left:auto!important;top:auto!important;
   bottom:calc(100% + var(--kp-up,8px))!important;transform:none!important;max-width:160px!important}
@@ -2716,7 +2716,7 @@ html body #kimoPop[data-say="up"] .kp-say::after{
 /* ===== 20261215er: the guide photo and its bubble are anchored to the hero, so they leave with it.
    While any of the hero is on screen nothing about them changes; once it has scrolled away they fade
    out and stop taking clicks, instead of floating over the page content below.
-   20261216fl: that fade is gone. The avatar is the page's only way into Kimo's panel, so fading it
+   20261216fl: that fade is gone. The avatar is the page's only way into Kareem's panel, so fading it
    out past the hero left it visible in a 72px band and then invisible for the rest of the page -
    which reads as a photo that appears and then disappears. placePop() keeps it clear of the
    fixed bars and of the words around it, so it can stay. The body.hero-out class is still

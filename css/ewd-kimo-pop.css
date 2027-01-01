@@ -1,4 +1,4 @@
-/* Kimo floating prompt (#kimoPop) - two fixes.
+/* Kareem floating prompt (#kimoPop) - two fixes.
    Load after layout.css / inner-system.css / kimo-rope.css.
 
    Note for whoever edits this: #kimoPop carries inline !important on
@@ -30,7 +30,7 @@ html.kimo-pop-hidden #kimoPop{display:none!important}
    After the hero CTA is gone this element is never hidden on scroll again; it only moves.
    (layout.css used to fade it out with body.hero-out as well; that rule is gone too.) */
 
-/* 4. 20261217a: the bubble sits above Kimo's head in every language, not beside his mouth.
+/* 4. 20261217a: the bubble sits above Kareem's head in every language, not beside his mouth.
    Same geometry as data-say="above", except the gap comes from --kp-above so the script can lift
    the bubble into the first band that is actually clear, and the tail points down at him. This file
    loads after layout.css, so these rules win on equal specificity. The photo keeps its size, its

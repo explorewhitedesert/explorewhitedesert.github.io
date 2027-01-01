@@ -1,4 +1,4 @@
-/* Hero rope + Kimo chat. Additive: nothing here touches existing hero rules except
+/* Hero rope + Kareem chat. Additive: nothing here touches existing hero rules except
    overflow, which the hero already needs for its carousel. */
 .hero.hero-home{overflow:hidden}
 

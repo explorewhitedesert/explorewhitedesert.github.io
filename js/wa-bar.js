@@ -130,7 +130,7 @@
     function queue() { timerHidden = false; if (!queued) { queued = true; requestAnimationFrame(sync); } }
     /* 2027-01-01: five quiet seconds and the bar, the guide and his bubble all fade away together;
        any scroll or touch brings the three back at once and restarts the count. Nothing sleeps while
-       the guest is reading the end of the page, filling a form, or has Kimo's chat open. */
+       the guest is reading the end of the page, filling a form, or has Kareem's chat open. */
     var asleep = false;
     function guarded() {
       var focus = document.activeElement;
