@@ -1856,6 +1856,25 @@ show(0);})();</script>
   <span class="kp-say" aria-hidden="true"><span class="kp-type" style="--kp-dur:0.74s;--kp-steps:21;--kp-tend:13.25%">Ask me about the trip</span></span>
 </button>
 <script src="/js/kimo-reveal-v2.js?v=20261222a" defer></script>
+<script id="ewd-autoplay">
+(function(){
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  function auto(rootSel, nextId){
+    var root=document.querySelector(rootSel), btn=document.getElementById(nextId);
+    if(!root||!btn) return;
+    var t=null;
+    function tick(){ if(document.hidden) return; btn.click(); }
+    function start(){ if(t) return; t=setInterval(tick,5000); }
+    function stop(){ if(t){ clearInterval(t); t=null; } }
+    ['touchstart','pointerdown','mousedown','keydown','wheel'].forEach(function(ev){
+      root.addEventListener(ev, stop, {passive:true, once:true});
+    });
+    start();
+  }
+  auto('#heroCarousel','hcNext');
+  auto('#igCarousel','igNext');
+})();
+</script>
 </body>
 
 </html>
