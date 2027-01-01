@@ -38,10 +38,6 @@
     css.textContent = '#ewdWaBar{display:none}@media(max-width:767px){' +
       'html.ewd-wa-mobile body .sticky{display:none!important}' +
       '#ewdWaBar:not([hidden]){display:block;position:fixed;inset-inline:0;bottom:var(--ewd-wa-bottom,0px);box-sizing:border-box;z-index:9980;background:#f7f1e7;padding:8px 14px calc(8px + env(safe-area-inset-bottom));box-shadow:0 -1px 0 rgba(43,28,16,.16)}' +
-      '#ewdWaBar .ewd-wa-fig{position:absolute;bottom:0;left:12px;height:72px;width:auto;max-width:none;object-fit:contain;border:0;border-radius:0;box-shadow:none;pointer-events:none;z-index:2}' +
-      '#ewdWaBar .ewd-wa-context{margin-left:calc(64px + var(--ewd-copy-left,0px))!important}' +
-      '#ewdWaBar a{margin-left:calc(64px + var(--ewd-btn-left,0px))!important;margin-right:var(--ewd-btn-right,0px)!important}' +
-      '@media(min-width:768px){#ewdWaBar .ewd-wa-fig{height:84px}}' +
       '#ewdWaBar a{box-sizing:border-box!important;display:flex!important;align-items:center!important;justify-content:center!important;gap:9px!important;min-height:52px!important;white-space:nowrap!important;overflow:hidden!important;width:auto!important;margin-left:var(--ewd-btn-left,0px);margin-right:var(--ewd-btn-right,0px);padding:8px 12px!important;border-radius:14px!important;background:#167a43!important;color:#fff!important;font-weight:700!important;font-size:1rem!important;line-height:1.2!important;text-decoration:none!important;text-align:center!important;opacity:1!important}' +
       '#ewdWaBar a span{overflow:hidden;text-overflow:ellipsis;min-width:0}' +
       '#ewdWaBar a:focus-visible{outline:3px solid #25211d;outline-offset:2px}' +
@@ -49,14 +45,6 @@
       'html.ewd-wa-space body::after{content:"";display:block;height:var(--ewd-wa-height,84px);pointer-events:none}}';
     document.head.appendChild(css);
     var bar = document.createElement('div'); bar.id = 'ewdWaBar'; bar.hidden = true;
-    var fig = document.createElement('img');
-    fig.className = 'ewd-wa-fig';
-    fig.src = 'https://explorewhitedesert.com/img/kimo-pop-2x.png';
-    fig.alt = '';
-    fig.setAttribute('aria-hidden', 'true');
-    fig.decoding = 'async';
-    fig.loading = 'lazy';
-    bar.appendChild(fig);
     var old = document.querySelector('#stickyBar');
     if (old) {
       var context = document.createElement('div'); context.className = 'ewd-wa-context';

@@ -1050,6 +1050,13 @@ html,body{overflow-x:hidden;max-width:100%}
 #reviews .rv-btn{width:38px;height:38px;border-radius:50%;border:1px solid rgba(43,28,16,.22);background:#fff;color:#1f1a14;font-size:20px;line-height:1;cursor:pointer}
 #reviews .rv-num{font-size:13px;color:#5b5245;font-variant-numeric:tabular-nums}
 </style>
+<style id="ewd-kimo-float">
+#kimoPop{position:fixed!important;left:10px!important;bottom:96px!important;width:72px!important;height:auto!important;padding:0!important;margin:0!important;border:0!important;background:none!important;z-index:60!important;display:block!important;cursor:pointer}
+#kimoPop .kp-photo{width:72px!important;height:auto!important;display:block}
+#kimoPop .kp-say{position:absolute;left:78px;bottom:34px;background:#fff;border-radius:14px;padding:8px 12px;font-weight:700;font-size:11.5px;line-height:1.2;color:#1f1a14;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+#kimoPop .kp-say::before{content:"";position:absolute;left:-6px;bottom:10px;border:6px solid transparent;border-right-color:#fff}
+@media(max-width:480px){#kimoPop{left:8px!important;bottom:92px!important;width:64px!important}#kimoPop .kp-photo{width:64px!important}#kimoPop .kp-say{left:70px;font-size:11px}}
+</style>
 </head>
 <body class="home">
 
@@ -1822,6 +1829,7 @@ var p=document.getElementById('rvPrev'),x=document.getElementById('rvNext');
 if(p){p.addEventListener('click',function(){show(i-1);});}
 if(x){x.addEventListener('click',function(){show(i+1);});}
 show(0);})();</script>
+<button id="kimoPop" type="button" aria-controls="kimoStage" aria-expanded="false" aria-label="Ask me about the trip"><picture><img class="kp-photo" src="https://explorewhitedesert.com/img/kimo-pop-2x.png" alt="Kareem, your guide in the White Desert" width="143" height="196"></picture><span class="kp-say" aria-hidden="true"><span class="kp-type" style="--kp-dur:0.74s;--kp-steps:21;--kp-tend:13.25%">Ask me about the trip</span></span></button>
 </body>
 
 </html>
