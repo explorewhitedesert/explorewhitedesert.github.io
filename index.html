@@ -1101,6 +1101,19 @@ html body #kimoPop[data-say="above"] .kp-say::after{display:none!important}
 .ewd-dot{width:9px;height:9px;border-radius:50%;border:0;padding:0;background:rgba(43,28,16,.22);cursor:pointer}
 .ewd-dot.is-on{background:#c9a227}
 </style>
+<style id="ewd-stage-bubble">
+@media (max-width:900px){
+ .kimo-stage{align-items:flex-end!important;justify-content:flex-end!important}
+ .kimo-stage .kimo-chat{position:absolute!important;left:10px!important;right:auto!important;top:46%!important;bottom:auto!important;
+  width:min(60%,220px)!important;max-height:calc(54% - 10px)!important;overflow-y:auto!important;
+  background:#fff!important;border-radius:16px!important;padding:14px 16px 12px!important;
+  box-shadow:0 8px 24px rgba(20,12,4,.30)!important;border:0!important;transform:none!important}
+ .kimo-stage .kimo-chat::after{content:"";position:absolute;right:-7px;top:-7px;width:16px;height:16px;
+  background:#fff;transform:rotate(45deg);border-radius:3px;box-shadow:none}
+ .kimo-stage .kimo-line{color:#2b1c10!important}
+ .kimo-stage .kimo-wa{margin-top:10px!important}
+}
+</style>
 </head>
 <body class="home">
 
