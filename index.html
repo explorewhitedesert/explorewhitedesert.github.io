@@ -740,6 +740,23 @@ footer{padding-top:26px!important;padding-bottom:24px!important}
 .rev-dots i.on{background:#8a6524!important}
 .rev-stars{display:none!important}
 
+/* pass 20 — guest photos live inside the slider only */
+.rwrap .rphotos{display:none!important}
+
+/* pass 21 — leave your review link under the slider */
+.rev-leave{margin:14px 0 0!important}
+.rev-leave .link{font-family:var(--sans)!important;font-size:11px!important;letter-spacing:.14em!important;text-transform:uppercase!important;color:var(--ink)!important;text-decoration:none!important;border-bottom:1px solid rgba(43,28,16,.45)!important;padding-bottom:2px!important;display:inline-block!important}
+
+/* pass 22 — fix numbered steps: number column must not sit on the text */
+.steps li{padding:0 0 18px 46px!important;margin:0!important}
+.steps li:last-child{padding-bottom:0!important}
+.steps li::before{top:2px!important;left:0!important;width:38px!important}
+
+/* pass 23 — steps: plain block layout, number in its own column */
+.steps li{display:block!important;padding:0 0 18px 46px!important}
+.steps li b{display:block!important;font-family:var(--disp)!important;font-weight:400!important;font-size:19px!important;line-height:1.25!important;margin:0 0 5px!important;color:var(--ink)!important}
+.steps li span{display:block!important;font-family:var(--serif)!important;font-size:15.5px!important;line-height:1.6!important;color:var(--ink-soft)!important}
+
 </style>
 </head>
 <body class="home">
@@ -1117,7 +1134,7 @@ footer{padding-top:26px!important;padding-bottom:24px!important}
     <div class="rwrap">
     <div class="trate"><p class="trate-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</p><p class="trate-score"><b>5.0</b> <span class="trate-brand">Tripadvisor</span></p></div>
     <p class="rlink" style="margin-top:26px"><a class="link" href="https://www.tripadvisor.com/Attraction_Review-g303850-d32977405-Reviews-Explore_White_Desert_Bawiti-Bawiti_Giza_Governorate.html" rel="noopener">All 15 reviews on TripAdvisor &rarr;</a></p>
-    <p class="rlink"><a class="link" href="https://explorewhitedesert.com/reviews/">All reviews, with the trips they came from &rarr;</a></p><div class="rev-carousel" id="ewd-reviews-carousel"><div class="rev-track"><article class="rev-slide ig-slide"><img src="https://explorewhitedesert.com/img/guest-dune-cliff-4x4.webp" alt="Guest photo from a White Desert trip" loading="lazy"><p class="rev-cap">Photo from a past trip</p><div class="ig-cap"><p class="ig-kicker">Reviews</p><h3 class="ig-q">&ldquo;Dinner was incredible: wood-fired meat, soup, vegetables and rice. An outstanding meal, worthy of a five-star restaurant!&rdquo;</h3><p class="ig-sub">Anaëlle O &middot; November 2026</p></div><p class="ig-num">01/03</p></article><article class="rev-slide ig-slide"><img src="https://explorewhitedesert.com/img/guest-ridge-agabat.webp" alt="Guest photo from a White Desert trip" loading="lazy"><p class="rev-cap">Photo from a past trip</p><div class="ig-cap"><p class="ig-kicker">Reviews</p><h3 class="ig-q">&ldquo;A beautiful, peaceful, moonlit night in the White Desert, with tea by the fire. Karim was a great guide, and I really appreciated the relaxed pace of the experience. Highly recommended!&rdquo;</h3><p class="ig-sub">Flo K &middot; November 2026</p></div><p class="ig-num">02/03</p></article><article class="rev-slide ig-slide"><img src="https://explorewhitedesert.com/img/guest-black-desert-rocks-r.webp" alt="Guest photo from a White Desert trip" loading="lazy"><p class="rev-cap">Photo from a past trip</p><div class="ig-cap"><p class="ig-kicker">Reviews</p><h3 class="ig-q">&ldquo;It was a perfect experience in every way, and the team was very respectful and polite. They were a very hospitable and fun team.&rdquo;</h3><p class="ig-sub">Mehmetcan K &middot; October 2026</p></div><p class="ig-num">03/03</p></article></div><div class="rev-dots"><i class="on"></i><i></i><i></i></div></div>
+    <p class="rlink"><a class="link" href="https://explorewhitedesert.com/reviews/">All reviews, with the trips they came from &rarr;</a></p><div class="rev-carousel" id="ewd-reviews-carousel"><div class="rev-track"><article class="rev-slide ig-slide"><img src="https://explorewhitedesert.com/img/guest-dune-cliff-4x4.webp" alt="Guest photo from a White Desert trip" loading="lazy"><p class="rev-cap">Photo from a past trip</p><div class="ig-cap"><p class="ig-kicker">Reviews</p><h3 class="ig-q">&ldquo;Dinner was incredible: wood-fired meat, soup, vegetables and rice. An outstanding meal, worthy of a five-star restaurant!&rdquo;</h3><p class="ig-sub">Anaëlle O &middot; November 2026</p></div><p class="ig-num">01/03</p></article><article class="rev-slide ig-slide"><img src="https://explorewhitedesert.com/img/guest-ridge-agabat.webp" alt="Guest photo from a White Desert trip" loading="lazy"><p class="rev-cap">Photo from a past trip</p><div class="ig-cap"><p class="ig-kicker">Reviews</p><h3 class="ig-q">&ldquo;A beautiful, peaceful, moonlit night in the White Desert, with tea by the fire. Karim was a great guide, and I really appreciated the relaxed pace of the experience. Highly recommended!&rdquo;</h3><p class="ig-sub">Flo K &middot; November 2026</p></div><p class="ig-num">02/03</p></article><article class="rev-slide ig-slide"><img src="https://explorewhitedesert.com/img/guest-black-desert-rocks-r.webp" alt="Guest photo from a White Desert trip" loading="lazy"><p class="rev-cap">Photo from a past trip</p><div class="ig-cap"><p class="ig-kicker">Reviews</p><h3 class="ig-q">&ldquo;It was a perfect experience in every way, and the team was very respectful and polite. They were a very hospitable and fun team.&rdquo;</h3><p class="ig-sub">Mehmetcan K &middot; October 2026</p></div><p class="ig-num">03/03</p></article></div><div class="rev-dots"><i class="on"></i><i></i><i></i></div></div><p class="rlink rev-leave"><a class="link" href="https://www.tripadvisor.com/Attraction_Review-g303850-d32977405-Reviews-Explore_White_Desert_Bawiti-Bawiti_Giza_Governorate.html" rel="noopener">Leave your review &rarr;</a></p>
 
         <div class="dup-quotes" style="display:grid;gap:14px;margin:26px 0 0;max-width:46em">
       <blockquote style="margin:0;padding:14px 18px;border-left:3px solid rgba(43,28,16,.22);background:rgba(43,28,16,.045);border-radius:0 10px 10px 0">
