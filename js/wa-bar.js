@@ -45,7 +45,7 @@
       'html.ewd-wa-space body::after{content:"";display:block;height:var(--ewd-wa-height,84px);pointer-events:none}}';
     document.head.appendChild(css);
     css.textContent += '#ewdWaBar,#kimoPop{transition:opacity .25s ease}' +
-      'html.ewd-wa-asleep #ewdWaBar,html.ewd-wa-asleep #kimoPop{opacity:0!important;pointer-events:none!important}' +
+      'html.ewd-wa-asleep #ewdWaBar,html.ewd-wa-asleep #kimoPop,html.ewd-wa-asleep #kimoPop .kp-say{opacity:0!important;visibility:hidden!important;pointer-events:none!important}' +
       'html.ewd-wa-asleep.ewd-wa-space body::after{height:0!important}' +
       '@media (prefers-reduced-motion: reduce){#ewdWaBar,#kimoPop{transition:none!important}}';
     var bar = document.createElement('div'); bar.id = 'ewdWaBar'; bar.hidden = true;
