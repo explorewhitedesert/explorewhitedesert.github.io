@@ -150,6 +150,7 @@
       setTimeout(function () {
         if (!asleep) return;
         bar.hidden = true;
+        if (pop) pop.style.setProperty('display','none','important');
         root.classList.remove('ewd-wa-space');
       }, 260);
     }
@@ -157,7 +158,7 @@
       if (!asleep) { queue(); return; }
       asleep = false; timerHidden = false;
       root.classList.remove('ewd-wa-asleep');
-      if (pop) pop.style.removeProperty('visibility');
+      if (pop) { pop.style.removeProperty('visibility'); pop.style.removeProperty('display'); }
       bar.hidden = false;
       queue();
     }
