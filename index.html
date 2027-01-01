@@ -1014,15 +1014,25 @@ html,body{overflow-x:hidden;max-width:100%}
  text-shadow:none!important;filter:drop-shadow(0 1px 1px rgba(90,66,10,.35))!important;font-weight:800!important;
  animation:none!important;transform:none!important;
 }
-@keyframes nyWriteA{0%{clip-path:inset(0 100% 0 0)}30%{clip-path:inset(0 0 0 0)}44%{clip-path:inset(0 0 0 0)}50%{clip-path:inset(0 0 0 100%)}100%{clip-path:inset(0 0 0 100%)}}
-@keyframes nyWriteB{0%{clip-path:inset(0 100% 0 0)}30%{clip-path:inset(0 0 0 0)}44%{clip-path:inset(0 0 0 0)}50%{clip-path:inset(0 0 0 100%)}100%{clip-path:inset(0 0 0 100%)}}
-.ny-cycle>span:nth-child(1){animation:nyWriteA 6s linear infinite!important;opacity:1!important}
-.ny-cycle>span:nth-child(2){animation:nyWriteB 6s linear 3s infinite!important;opacity:1!important}
-.ny-cycle>span:nth-child(3){display:none!important;opacity:0!important;animation:none!important}
-@media(prefers-reduced-motion:reduce){
- .ny-cycle>span:nth-child(1){animation:none!important;clip-path:none!important;opacity:1!important}
- .ny-cycle>span:nth-child(2){animation:none!important;clip-path:inset(0 0 0 100%)!important;opacity:1!important}
+.ny-cycle{position:relative;height:1.25em!important;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.ny-cycle>span{
+ position:absolute;inset:0;
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ text-align:center!important;width:100%!important;
+ font-size:clamp(30px,10.5vw,64px)!important;line-height:1;white-space:nowrap;
+ opacity:1!important;
+ -webkit-clip-path:inset(0 0 0 100%);clip-path:inset(0 0 0 100%);
 }
+@keyframes nyWrite{
+ 0%  {-webkit-clip-path:inset(0 100% 0 0);clip-path:inset(0 100% 0 0)}
+ 22% {-webkit-clip-path:inset(0 0 0 0);  clip-path:inset(0 0 0 0)}
+ 42% {-webkit-clip-path:inset(0 0 0 0);  clip-path:inset(0 0 0 0)}
+ 50% {-webkit-clip-path:inset(0 0 0 100%);clip-path:inset(0 0 0 100%)}
+ 100%{-webkit-clip-path:inset(0 0 0 100%);clip-path:inset(0 0 0 100%)}
+}
+.ny-cycle>span:nth-child(1){animation:nyWrite 6s linear infinite!important;animation-delay:0s!important;animation-fill-mode:both!important}
+.ny-cycle>span:nth-child(2){animation:nyWrite 6s linear infinite!important;animation-delay:3s!important;animation-fill-mode:both!important}
+.ny-cycle>span:nth-child(3){display:none!important;opacity:0!important;animation:none!important}
 .ny-plaque{display:flex!important;flex-direction:column!important;justify-content:center!important;align-items:center!important}
 .ny-plaque>.ny-inner{width:100%!important;display:flex!important;align-items:center!important;justify-content:center!important}
 </style>
