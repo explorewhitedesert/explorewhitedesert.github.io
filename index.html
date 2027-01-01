@@ -757,6 +757,122 @@ footer{padding-top:26px!important;padding-bottom:24px!important}
 .steps li b{display:block!important;font-family:var(--disp)!important;font-weight:400!important;font-size:19px!important;line-height:1.25!important;margin:0 0 5px!important;color:var(--ink)!important}
 .steps li span{display:block!important;font-family:var(--serif)!important;font-size:15.5px!important;line-height:1.6!important;color:var(--ink-soft)!important}
 
+/* pass 24 — every primary (filled) button is WhatsApp green; secondary stays outline */
+.btn-wa,.btn-ink,.night .btn-wa,.season .btn-ink,.bookform .btn,.bookform button,.ewd-pb .btn,.sticky .btn,#stickyBar .btn{
+  background:#1f7a3f!important;color:#fff!important;border-color:#1f7a3f!important}
+.btn-wa:hover,.btn-ink:hover,.night .btn-wa:hover,.season .btn-ink:hover,.bookform .btn:hover,.bookform button:hover,.ewd-pb .btn:hover,#stickyBar .btn:hover{
+  background:#186331!important;color:#fff!important;border-color:#186331!important}
+.btn-wa svg{stroke:#fff!important}
+.btn-line,.btn-line:hover{background:transparent!important}
+.hero .btn-line,.night .btn-line,.hero .btn-line:hover,.night .btn-line:hover{background:transparent!important}
+.hero .btn-line:hover,.night .btn-line:hover{background:#fff!important;color:var(--ink)!important}
+
+/* pass 25 — prices on the four trip cards, enquiry button green */
+.row-price{display:flex;flex-direction:column;align-items:flex-end;gap:2px;margin:0 0 10px}
+.rp-gold{color:var(--gold);font-family:var(--sans);font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;white-space:nowrap}
+.rp-pp{font-family:var(--sans);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);white-space:nowrap}
+.feat-price{align-items:flex-start;margin:18px 0 12px}
+.feat-price .rp-gold{font-size:15px}
+.feat-price .rp-pp{font-size:10px}
+@media(max-width:900px){.row-price{align-items:flex-start;margin:12px 0 8px}}
+.enq-actions button{background:#1f7a3f!important;color:#fff!important;border-color:#1f7a3f!important}
+.enq-actions button:hover{background:#186331!important;border-color:#186331!important}
+
+/* pass 26 — reviews band directly after the four trip cards */
+.rev-band{background:var(--bone);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:clamp(40px,5.5vw,68px) 0!important;margin:0!important}
+.rev-band .rev-carousel{max-width:920px!important;margin:0!important}
+.rev-band .rev-leave{margin:14px 0 0!important}
+@media(max-width:900px){.rev-band{padding:34px 0 30px!important}}
+
+/* pass 27 — row prices sit inside the text column */
+.row .row-price{align-items:flex-start;margin:10px 0 0}
+@media(max-width:900px){.row .row-price{margin:8px 0 0}}
+
+/* pass 28 — hero: Happy New Year -> 2027 in the price line's spot */
+.hero-facts .ny-wrap{display:inline-grid;align-items:baseline;font-weight:700;vertical-align:baseline;justify-items:center}
+.hero-facts .ny-wrap>span{grid-area:1/1;white-space:nowrap;opacity:0}
+.hero-facts .ny-a{animation:nyA 4.6s ease forwards}
+.hero-facts .ny-b{animation:nyB 4.6s ease forwards}
+@keyframes nyA{0%{opacity:0;transform:translateY(5px)}11%{opacity:1;transform:none}41%{opacity:1;transform:none}50%{opacity:0;transform:translateY(-4px)}100%{opacity:0;transform:translateY(-4px)}}
+@keyframes nyB{0%,50%{opacity:0;transform:translateY(5px)}61%{opacity:1;transform:none}100%{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){
+  .hero-facts .ny-a{display:none}
+  .hero-facts .ny-b{animation:none;opacity:1;transform:none}
+}
+
+/* pass 29 — hero: endless loop + gold gradient with shine sweep */
+.hero-facts .ny-wrap>span{
+  background:linear-gradient(100deg,#c9a227 0%,#f5e6a8 22%,#c9a227 44%,#f5e6a8 68%,#c9a227 100%);
+  background-size:220% 100%;
+  -webkit-background-clip:text;background-clip:text;
+  color:transparent!important;-webkit-text-fill-color:transparent;
+  font-weight:800;letter-spacing:.02em;
+  animation-name:nyA,nGold;animation-duration:6.2s,7s;animation-timing-function:ease-in-out,linear;
+  animation-iteration-count:infinite,infinite;animation-fill-mode:both,none;will-change:opacity,transform}
+.hero-facts .ny-b{animation-name:nyB,nGold}
+@keyframes nyA{0%{opacity:0;transform:translateY(5px)}13%{opacity:1;transform:none}37%{opacity:1;transform:none}50%{opacity:0;transform:translateY(-4px)}100%{opacity:0;transform:translateY(-4px)}}
+@keyframes nyB{0%,50%{opacity:0;transform:translateY(5px)}63%{opacity:1;transform:none}87%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-4px)}}
+@keyframes nGold{0%{background-position:0% 50%}100%{background-position:220% 50%}}
+
+/* pass 30 — card prices: gold, bigger, shine (slower than the hero) */
+.ewd-pc-gold,.rp-gold{
+  background:linear-gradient(100deg,#c9a227 0%,#f5e6a8 22%,#c9a227 44%,#f5e6a8 68%,#c9a227 100%);
+  background-size:220% 100%;
+  -webkit-background-clip:text;background-clip:text;
+  color:transparent!important;-webkit-text-fill-color:transparent;
+  font-weight:800!important;
+  animation:nGold 11s linear infinite}
+.ewd-pc-gold{font-size:13px!important;letter-spacing:.08em!important}
+.rp-gold{font-size:15.5px!important;letter-spacing:.06em!important}
+.feat-price .rp-gold{font-size:18.5px!important}
+.ewd-pc-pp{font-size:9.5px!important;letter-spacing:.12em!important;opacity:.75}
+.rp-pp{font-size:9px!important;opacity:.7}
+
+@media(prefers-reduced-motion:reduce){
+  .hero-facts .ny-wrap>span{animation:none!important;background:none!important;color:#f0dcae!important;-webkit-text-fill-color:#f0dcae!important}
+  .hero-facts .ny-a{display:none!important}
+  .hero-facts .ny-b{opacity:1!important;transform:none!important}
+  .ewd-pc-gold,.rp-gold{animation:none!important;background:none!important;color:#a8862a!important;-webkit-text-fill-color:#a8862a!important}
+}
+
+/* pass 31 — New Year line on its own centred row, facts line stays tidy */
+.hero-facts .ny-wrap{display:block!important;width:100%;text-align:center;margin:0 0 4px;justify-items:center}
+.hero-facts .ny-wrap+ .hf-sep{display:none!important}
+
+/* pass 32 — hero facts as one inline flow (no ragged flex gaps) + gradient fallback */
+.hero-facts{display:block!important;text-align:center;line-height:1.75}
+.hero-facts .hf-sep{margin:0 8px!important}
+@supports not ((-webkit-background-clip:text) or (background-clip:text)){
+  .ewd-pc-gold,.rp-gold{color:#a8862a!important;-webkit-text-fill-color:#a8862a!important;background:none!important}
+  .hero-facts .ny-wrap>span{color:#f0dcae!important;-webkit-text-fill-color:#f0dcae!important;background:none!important}
+}
+
+/* pass 33 — hero clears the absolute nav; New Year spans truly stack */
+.hero .wrap{padding-top:calc(var(--headH, 96px) + 28px)!important}
+@media(max-width:899px){.hero .wrap{padding-top:calc(var(--headH, 62px) + 22px)!important}}
+
+.hero-facts .ny-wrap{display:block!important;position:relative!important;width:100%!important;height:1.75em!important;text-align:center!important;margin:0 0 4px!important}
+.hero-facts .ny-wrap>span{position:absolute!important;inset:0!important;display:block!important;text-align:center!important;line-height:1.75!important;margin:0!important}
+
+/* pass 34 — sequential, never both on screen; specificity fixed */
+.hero-facts .ny-wrap>span.ny-a{animation-name:nyA2,nGold!important}
+.hero-facts .ny-wrap>span.ny-b{animation-name:nyB2,nGold!important}
+.hero-facts .ny-wrap>span{animation-duration:6.2s,7s!important;animation-timing-function:ease-in-out,linear!important;animation-iteration-count:infinite,infinite!important;animation-fill-mode:both,none!important}
+@keyframes nyA2{0%,38%{opacity:1}46%,92%{opacity:0}100%{opacity:1}}
+@keyframes nyB2{0%,42%{opacity:0}50%,88%{opacity:1}96%,100%{opacity:0}}
+
+/* pass 35 — one animation per span (opacity + shine together), no crossfade */
+.hero-facts .ny-wrap>span.ny-a{animation:nyA3 6.2s ease-in-out infinite both!important}
+.hero-facts .ny-wrap>span.ny-b{animation:nyB3 6.2s ease-in-out infinite both!important}
+@keyframes nyA3{
+  0%,38%{opacity:1;background-position:0% 50%}
+  46%,92%{opacity:0;background-position:120% 50%}
+  100%{opacity:1;background-position:240% 50%}}
+@keyframes nyB3{
+  0%,42%{opacity:0;background-position:0% 50%}
+  50%,88%{opacity:1;background-position:120% 50%}
+  96%,100%{opacity:0;background-position:240% 50%}}
+
 </style>
 </head>
 <body class="home">
@@ -804,7 +920,7 @@ footer{padding-top:26px!important;padding-bottom:24px!important}
 <div class="hc-track" id="hcTrack"><figure class="hc-slide is-on hc-veil"><picture><source media="(max-width:640px)" srcset="https://explorewhitedesert.com/img/hero2026/dunes-tent-night-900.webp" width="900" height="1126"><img src="https://explorewhitedesert.com/img/hero2026/dunes-tent-night-1600.webp" width="1600" height="900" alt="The Milky Way over the dunes with our tents in front" loading="eager"></picture></figure></div><div class="hc-bar"><button type="button" class="hc-arrow hc-prev" id="hcPrev" aria-label="Previous photo">&#8249;</button><button type="button" class="hc-arrow hc-next" id="hcNext" aria-label="Next photo">&#8250;</button><div class="hc-dots" id="hcDots"></div><script>(function(){var t=document.getElementById("hcTrack"),d=document.getElementById("hcDots");if(!t||!d)return;var n=t.querySelectorAll(".hc-slide").length;if(!d.children.length){for(var j=0;j<n;j++){var b=document.createElement("button");b.type="button";b.setAttribute("aria-label","Photo "+(j+1));if(j===0)b.setAttribute("aria-current","true");d.appendChild(b);}}})();</script><span class="hc-count" id="hcCount" aria-hidden="true">1 / 4</span></div>
 </div>
   <div class="wrap hero-in"><h1 class="hero-h1-a" style="--h1em:21.561;--h1w:668">White Desert camping from Cairo.<br class="h1-br"> Sleep under a million stars.</h1>
-    <p class="hero-facts"><b>From $135 per person</b><span class="hf-sep">&middot;</span>two days, one night<span class="hf-sep">&middot;</span>Pickup anywhere in Cairo, airport included<span class="hf-sep">&middot;</span>Pay after the trip, no deposit</p>
+    <p class="hero-facts"><span class="ny-wrap" aria-label="Happy New Year, 2027"><span class="ny-a" aria-hidden="true">Happy New Year</span><span class="ny-b" aria-hidden="true">2027</span></span><span class="hf-sep">&middot;</span>two days, one night<span class="hf-sep">&middot;</span>Pickup anywhere in Cairo, airport included<span class="hf-sep">&middot;</span>Pay after the trip, no deposit</p>
     <p class="hero-kicker hero-promise">Everything included &middot; Free cancellation</p>
     <p class="hero-rev"><span class="hero-rev-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <a href="https://www.tripadvisor.com/Attraction_Review-g303850-d32977405-Reviews-Explore_White_Desert_Bawiti-Bawiti_Giza_Governorate.html" rel="noopener" target="_blank"><b>5.0</b> &middot; 15 reviews on TripAdvisor</a></p>
     <p class="hero-sub">The White Desert is 370 km from Cairo by road to Bahariya Oasis, about four hours, and the desert begins from there. 4x4, Bedouin guide, camp and all meals included.</p>
@@ -994,7 +1110,7 @@ footer{padding-top:26px!important;padding-bottom:24px!important}
           <li>Pickup and drop-off at any address in Cairo, 4x4 and Bedouin guide</li>
           <li>Camp with a mattress, a sleeping bag and a blanket for each guest, all meals cooked at the camp</li>
         </ul>
-        <div class="feat-cta">
+        <span class="row-price feat-price"><span class="rp-gold">from $135</span><span class="rp-pp">per person</span></span><div class="feat-cta">
           <a class="link" href="https://explorewhitedesert.com/white-desert-safari-2-days/">See the full program &rarr;</a>
           <a data-placement="in-text" class="btn btn-wa" href="https://wa.me/201278220004?text=Hello%21%20I%20was%20reading%20%22Sleep%20under%20the%20stars%20in%20the%20White%20Desert%2C%20a%20two%E2%80%91day...%22%20on%20explorewhitedesert.com%20and%20I%20would%20like%20to%20ask%20about%20dates%20and%20the%20price.&utm_source=website&utm_medium=whatsapp&utm_campaign=home" rel="noopener">Book on WhatsApp</a>
         </div>
@@ -1008,7 +1124,7 @@ footer{padding-top:26px!important;padding-bottom:24px!important}
           <div class="meta"><span class="tag">3 days / 2 nights</span></div>
           <h3>Gara Cave, three days</h3>
           <p class="adds"><b>Adds:</b> the Gara Cave expedition on day two, and a second night in the desert.</p>
-        </div>
+        <span class="row-price"><span class="rp-gold">from $245</span><span class="rp-pp">per person</span></span></div>
         <span class="row-go">See the program &rarr;</span>
       </a>
       <a class="row r" href="https://explorewhitedesert.com/white-desert-safari-4-days/">
@@ -1017,7 +1133,7 @@ footer{padding-top:26px!important;padding-bottom:24px!important}
           <div class="meta"><span class="tag">4 days / 3 nights</span></div>
           <h3>Bahariya Oasis, four days</h3>
           <p class="adds"><b>Adds:</b> a third night, at a hotel in Bahariya, and the Old Oasis and its village.</p>
-        </div>
+        <span class="row-price"><span class="rp-gold">from $435</span><span class="rp-pp">per person</span></span></div>
         <span class="row-go">See the program &rarr;</span>
       </a>
       <a class="row r" href="https://explorewhitedesert.com/pyramids-gem-white-desert-4-days/">
@@ -1026,7 +1142,7 @@ footer{padding-top:26px!important;padding-bottom:24px!important}
           <div class="meta"><span class="tag">4 days / 3 nights</span></div>
           <h3>Pyramids, GEM and White Desert package</h3>
           <p class="adds"><b>Adds:</b> the Pyramids, the Grand Egyptian Museum and Saqqara before the desert.</p>
-        </div>
+        <span class="row-price"><span class="rp-gold">from $595</span><span class="rp-pp">per person</span></span></div>
         <span class="row-go">See the program &rarr;</span>
       </a>
     </div>
@@ -1034,7 +1150,7 @@ footer{padding-top:26px!important;padding-bottom:24px!important}
   </div>
 </section>
 
-<section class="camp sec" id="camp">
+<div class="rev-band sec" aria-label="Guest reviews"><div class="wrap"><div class="rev-carousel" id="ewd-reviews-carousel"><div class="rev-track"><article class="rev-slide ig-slide"><img src="https://explorewhitedesert.com/img/guest-dune-cliff-4x4.webp" alt="Guest photo from a White Desert trip" loading="lazy"><p class="rev-cap">Photo from a past trip</p><div class="ig-cap"><p class="ig-kicker">Reviews</p><h3 class="ig-q">&ldquo;Dinner was incredible: wood-fired meat, soup, vegetables and rice. An outstanding meal, worthy of a five-star restaurant!&rdquo;</h3><p class="ig-sub">Anaëlle O &middot; November 2026</p></div><p class="ig-num">01/03</p></article><article class="rev-slide ig-slide"><img src="https://explorewhitedesert.com/img/guest-ridge-agabat.webp" alt="Guest photo from a White Desert trip" loading="lazy"><p class="rev-cap">Photo from a past trip</p><div class="ig-cap"><p class="ig-kicker">Reviews</p><h3 class="ig-q">&ldquo;A beautiful, peaceful, moonlit night in the White Desert, with tea by the fire. Karim was a great guide, and I really appreciated the relaxed pace of the experience. Highly recommended!&rdquo;</h3><p class="ig-sub">Flo K &middot; November 2026</p></div><p class="ig-num">02/03</p></article><article class="rev-slide ig-slide"><img src="https://explorewhitedesert.com/img/guest-black-desert-rocks-r.webp" alt="Guest photo from a White Desert trip" loading="lazy"><p class="rev-cap">Photo from a past trip</p><div class="ig-cap"><p class="ig-kicker">Reviews</p><h3 class="ig-q">&ldquo;It was a perfect experience in every way, and the team was very respectful and polite. They were a very hospitable and fun team.&rdquo;</h3><p class="ig-sub">Mehmetcan K &middot; October 2026</p></div><p class="ig-num">03/03</p></article></div><div class="rev-dots"><i class="on"></i><i></i><i></i></div></div><p class="rlink rev-leave"><a class="link" href="https://www.tripadvisor.com/Attraction_Review-g303850-d32977405-Reviews-Explore_White_Desert_Bawiti-Bawiti_Giza_Governorate.html" rel="noopener">Leave your review &rarr;</a></p></div></div><section class="camp sec" id="camp">
   <div class="wrap">
     <div class="camp-grid">
       <div class="camp-text r">
@@ -1134,7 +1250,7 @@ footer{padding-top:26px!important;padding-bottom:24px!important}
     <div class="rwrap">
     <div class="trate"><p class="trate-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</p><p class="trate-score"><b>5.0</b> <span class="trate-brand">Tripadvisor</span></p></div>
     <p class="rlink" style="margin-top:26px"><a class="link" href="https://www.tripadvisor.com/Attraction_Review-g303850-d32977405-Reviews-Explore_White_Desert_Bawiti-Bawiti_Giza_Governorate.html" rel="noopener">All 15 reviews on TripAdvisor &rarr;</a></p>
-    <p class="rlink"><a class="link" href="https://explorewhitedesert.com/reviews/">All reviews, with the trips they came from &rarr;</a></p><div class="rev-carousel" id="ewd-reviews-carousel"><div class="rev-track"><article class="rev-slide ig-slide"><img src="https://explorewhitedesert.com/img/guest-dune-cliff-4x4.webp" alt="Guest photo from a White Desert trip" loading="lazy"><p class="rev-cap">Photo from a past trip</p><div class="ig-cap"><p class="ig-kicker">Reviews</p><h3 class="ig-q">&ldquo;Dinner was incredible: wood-fired meat, soup, vegetables and rice. An outstanding meal, worthy of a five-star restaurant!&rdquo;</h3><p class="ig-sub">Anaëlle O &middot; November 2026</p></div><p class="ig-num">01/03</p></article><article class="rev-slide ig-slide"><img src="https://explorewhitedesert.com/img/guest-ridge-agabat.webp" alt="Guest photo from a White Desert trip" loading="lazy"><p class="rev-cap">Photo from a past trip</p><div class="ig-cap"><p class="ig-kicker">Reviews</p><h3 class="ig-q">&ldquo;A beautiful, peaceful, moonlit night in the White Desert, with tea by the fire. Karim was a great guide, and I really appreciated the relaxed pace of the experience. Highly recommended!&rdquo;</h3><p class="ig-sub">Flo K &middot; November 2026</p></div><p class="ig-num">02/03</p></article><article class="rev-slide ig-slide"><img src="https://explorewhitedesert.com/img/guest-black-desert-rocks-r.webp" alt="Guest photo from a White Desert trip" loading="lazy"><p class="rev-cap">Photo from a past trip</p><div class="ig-cap"><p class="ig-kicker">Reviews</p><h3 class="ig-q">&ldquo;It was a perfect experience in every way, and the team was very respectful and polite. They were a very hospitable and fun team.&rdquo;</h3><p class="ig-sub">Mehmetcan K &middot; October 2026</p></div><p class="ig-num">03/03</p></article></div><div class="rev-dots"><i class="on"></i><i></i><i></i></div></div><p class="rlink rev-leave"><a class="link" href="https://www.tripadvisor.com/Attraction_Review-g303850-d32977405-Reviews-Explore_White_Desert_Bawiti-Bawiti_Giza_Governorate.html" rel="noopener">Leave your review &rarr;</a></p>
+    <p class="rlink"><a class="link" href="https://explorewhitedesert.com/reviews/">All reviews, with the trips they came from &rarr;</a></p>
 
         <div class="dup-quotes" style="display:grid;gap:14px;margin:26px 0 0;max-width:46em">
       <blockquote style="margin:0;padding:14px 18px;border-left:3px solid rgba(43,28,16,.22);background:rgba(43,28,16,.045);border-radius:0 10px 10px 0">
