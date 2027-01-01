@@ -1,0 +1,40 @@
+name: instinct-write
+on:
+  workflow_dispatch:
+    inputs:
+      path:
+        description: 'File path in the repo'
+        required: true
+      message:
+        description: 'Commit message'
+        required: true
+      content_b64:
+        description: 'Base64 of the new file content'
+        required: true
+permissions:
+  contents: write
+jobs:
+  write:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Write file and commit
+        env:
+          P: ${{ inputs.path }}
+          B: ${{ inputs.content_b64 }}
+          M: ${{ inputs.message }}
+        run: |
+          set -e
+          mkdir -p "$(dirname "$P")"
+          printf '%s' "$B" | base64 -d > "$P"
+          git config user.name "Explore White Desert"
+          git config user.email "whitedesert813@gmail.com"
+          git add "$P"
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "$M"
+          for i in 1 2 3; do
+            git pull --rebase --autostash || true
+            if git push; then exit 0; fi
+            sleep 3
+          done
+          exit 1
