@@ -1,13 +1,1 @@
-[
- {
-  "id": "mycudd80-8e4a544a",
-  "name": "Pipeline Test",
-  "text": "End-to-end test of the review form: submitted from the live page, checked in moderation, then removed.",
-  "stars": 5,
-  "date": "1 January 2027",
-  "photos": [
-   "/img/reviews/mycudd80-8e4a544a-0.webp"
-  ],
-  "source": "guest"
- }
-]
+[]
