@@ -1611,6 +1611,34 @@ else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.foc
 
 <script src="https://explorewhitedesert.com/js/kimo-reveal-v2.js?v=20261222a" defer></script><script src="https://explorewhitedesert.com/js/nav-fit.js?v=20261222a" defer></script>
 <script src="https://explorewhitedesert.com/js/wa-book-guard.js?v=20261222a"></script>
+<script id="ewd-pc-autoplay">(function(){
+  var rail=document.querySelector('.ewd-pc-rail');
+  if(!rail) return;
+  var cards=rail.querySelectorAll('.ewd-pc-card');
+  if(cards.length<2) return;
+  var reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduced) return;
+  var timer=null, idle=null, visible=true;
+  function maxScroll(){ return rail.scrollWidth-rail.clientWidth; }
+  function step(){
+    if(maxScroll()<=4) return;
+    var gap=parseFloat(getComputedStyle(rail).columnGap||getComputedStyle(rail).gap||'16')||16;
+    var w=cards[0].getBoundingClientRect().width+gap;
+    if(rail.scrollLeft>=maxScroll()-4) rail.scrollTo({left:0,behavior:'smooth'});
+    else rail.scrollBy({left:w,behavior:'smooth'});
+  }
+  function start(){ if(timer||!visible||maxScroll()<=4) return; timer=setInterval(step,5000); }
+  function stop(){ if(timer){clearInterval(timer);timer=null;} }
+  function pause(ms){ stop(); if(idle) clearTimeout(idle); idle=setTimeout(start, ms||8000); }
+  ['touchstart','pointerdown','wheel'].forEach(function(ev){ rail.addEventListener(ev,function(){pause();},{passive:true}); });
+  rail.addEventListener('keydown',function(e){ if(e.key==='ArrowLeft'||e.key==='ArrowRight') pause(); });
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){ visible=es[0].isIntersecting; if(visible) pause(1200); else stop(); },{threshold:0.25}).observe(rail);
+  }
+  document.addEventListener('visibilitychange',function(){ if(document.hidden) stop(); else pause(1200); });
+  window.addEventListener('resize',function(){ if(maxScroll()<=4) stop(); else pause(2000); });
+  start();
+})();</script>
 </body>
 
 </html>
