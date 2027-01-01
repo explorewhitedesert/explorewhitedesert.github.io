@@ -365,6 +365,35 @@ else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.foc
   var MAX_BYTES = 5 * 1024 * 1024;
   var TYPES = ['image/jpeg', 'image/png', 'image/webp'];
   var ADVANCE_MS = 6000;
+  var MAX_SIDE = 1600;
+  var TARGET_BYTES = 300 * 1024;
+  var prepared = [];
+
+  function toBlob(canvas, quality) {
+    return new Promise(function (resolve) { canvas.toBlob(resolve, 'image/webp', quality); });
+  }
+
+  /* shrink to <=1600px and re-encode as WebP, dropping quality until it fits */
+  function compress(file) {
+    return createImageBitmap(file).then(function (bitmap) {
+      var scale = Math.min(1, MAX_SIDE / Math.max(bitmap.width, bitmap.height));
+      var canvas = document.createElement('canvas');
+      canvas.width = Math.round(bitmap.width * scale);
+      canvas.height = Math.round(bitmap.height * scale);
+      canvas.getContext('2d').drawImage(bitmap, 0, 0, canvas.width, canvas.height);
+      var quality = 0.82;
+      function attempt() {
+        return toBlob(canvas, quality).then(function (blob) {
+          if (blob && blob.size > TARGET_BYTES && quality > 0.5) {
+            quality -= 0.08;
+            return attempt();
+          }
+          return blob && blob.type === 'image/webp' ? blob : null;
+        });
+      }
+      return attempt();
+    });
+  }
 
   function el(id) { return document.getElementById(id); }
 
@@ -538,10 +567,25 @@ else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.foc
 
     form.elements.photos.addEventListener('change', function () {
       var files = form.elements.photos.files;
-      var names = [];
-      for (var i = 0; i < files.length && i < MAX_PHOTOS; i++) names.push(files[i].name);
+      prepared = [];
+      var list = [];
+      for (var i = 0; i < files.length && i < MAX_PHOTOS; i++) list.push(files[i]);
       if (files.length > MAX_PHOTOS) setStatus('Up to ' + MAX_PHOTOS + ' photos. The extra ones are not sent.', 'warn');
-      else setStatus(names.length ? names.join(', ') : '', '');
+      else if (list.length) setStatus('Preparing photos\u2026', '');
+      var chain = Promise.resolve();
+      list.forEach(function (file) {
+        chain = chain.then(function () {
+          return compress(file).then(function (blob) {
+            if (blob) prepared.push(blob);
+          });
+        });
+      });
+      chain.then(function () {
+        if (files.length > MAX_PHOTOS) return;
+        if (!list.length) { setStatus('', ''); return; }
+        if (!prepared.length) { setStatus('We could not read that photo. Try a JPEG or PNG.', 'error'); return; }
+        setStatus(prepared.length + ' photo' + (prepared.length > 1 ? 's' : '') + ' ready', '');
+      });
     });
 
     form.addEventListener('submit', function (e) {
@@ -560,8 +604,14 @@ else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.foc
       }
       var token = form.querySelector('input[name="cf-turnstile-response"]');
       if (token) fd.append('cf-turnstile-response', token.value);
-      var files = form.elements.photos.files;
-      for (var i = 0; i < files.length && i < MAX_PHOTOS; i++) fd.append('photos', files[i]);
+      if (form.elements.photos.files.length && !prepared.length) {
+        if (btn) { btn.disabled = false; btn.textContent = btn.dataset.label || 'Send review'; }
+        setStatus('Photos are still being prepared. Try again in a moment.', 'warn');
+        return;
+      }
+      for (var i = 0; i < prepared.length && i < MAX_PHOTOS; i++) {
+        fd.append('photos', prepared[i], 'photo-' + (i + 1) + '.webp');
+      }
 
       fetch(API, { method: 'POST', body: fd })
         .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, data: d }; }); })
