@@ -1068,6 +1068,10 @@ html body #kimoPop[data-say="above"] .kp-say::after{display:none!important}
 <style id="ewd-kp-type">#kimoPop .kp-type{display:inline-block;overflow:hidden;white-space:nowrap;vertical-align:bottom;max-width:0;animation:kpType var(--kp-dur,.74s) steps(var(--kp-steps,21),end) .25s forwards}
 @keyframes kpType{from{max-width:0}to{max-width:100%}}
 @media(prefers-reduced-motion:reduce){#kimoPop .kp-type{animation:none;max-width:100%}}</style>
+<style id="ewd-review-scroll">
+.rev-band .rev-track,#reviews .rv-track{scroll-snap-type:none!important;scroll-padding:0!important;overscroll-behavior-x:contain}
+.rev-band .rev-slide,#reviews .rv-slide{scroll-snap-align:none!important}
+</style>
 </head>
 <body class="home">
 
@@ -1894,6 +1898,22 @@ show(0);})();</script>
   window.addEventListener('orientationchange',place);
   if(window.ResizeObserver){ try{ new ResizeObserver(place).observe(document.getElementById('ewdWaBar')||document.body); }catch(e){} }
   var n=0,t=setInterval(function(){ place(); if(++n>20) clearInterval(t); },400);
+})();
+</script>
+<script id="ewd-review-scroll-reset">
+(function(){
+  function reset(){
+    [".rev-band .rev-track","#reviews .rv-track","#reviews .rv-carousel"].forEach(function(s){
+      var el=document.querySelector(s); if(el){ try{ el.scrollLeft=0; }catch(e){} }
+    });
+    var b=document.querySelector(".rev-band"); if(b){ try{ b.scrollLeft=0; }catch(e){} }
+  }
+  reset();
+  document.addEventListener("DOMContentLoaded",reset);
+  window.addEventListener("load",reset);
+  window.addEventListener("pageshow",reset);
+  window.addEventListener("resize",reset);
+  setTimeout(reset,300); setTimeout(reset,1200); setTimeout(reset,3000);
 })();
 </script>
 </body>
