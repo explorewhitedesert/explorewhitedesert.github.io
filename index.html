@@ -1065,12 +1065,21 @@ html body #kimoPop[data-say="above"] .kp-say{left:78px!important;right:auto!impo
 html body #kimoPop[data-say="above"] .kp-say::before{left:-6px!important;right:auto!important;top:auto!important;bottom:10px!important;border-width:6px!important;border-style:solid!important;border-color:transparent #fff transparent transparent!important}
 html body #kimoPop[data-say="above"] .kp-say::after{display:none!important}
 </style>
-<style id="ewd-kp-type">#kimoPop .kp-type{display:inline-block;overflow:hidden;white-space:nowrap;vertical-align:bottom;max-width:0;animation:kpType var(--kp-dur,.74s) steps(var(--kp-steps,21),end) .25s forwards}
-@keyframes kpType{from{max-width:0}to{max-width:100%}}
-@media(prefers-reduced-motion:reduce){#kimoPop .kp-type{animation:none;max-width:100%}}</style>
 <style id="ewd-review-scroll">
 .rev-band .rev-track,#reviews .rv-track{scroll-snap-type:none!important;scroll-padding:0!important;overscroll-behavior-x:contain}
 .rev-band .rev-slide,#reviews .rv-slide{scroll-snap-align:none!important}
+</style>
+<style id="ewd-fix-3">
+#kimoPop .kp-type{max-width:none!important;overflow:visible!important;animation:none!important;white-space:nowrap!important;display:inline!important}
+.rev-band .rev-track{transform:none!important;align-items:flex-start!important;gap:14px!important;display:flex!important;overflow-x:auto!important}
+.rev-band .rev-slide{transform:none!important;height:auto!important;min-height:0!important;align-self:flex-start!important;position:relative!important;left:0!important;flex:0 0 86%!important;width:86%!important;display:block!important}
+.rev-band .rev-slide img{height:220px!important;width:100%!important;object-fit:cover!important;display:block!important}
+.rev-band .rev-slide .ig-cap{position:static!important;padding:14px 20px 16px!important}
+.rev-band .rev-slide .ig-num{position:static!important;display:block!important;margin:0 0 16px!important}
+.rev-band{margin-bottom:24px!important}
+#reviews .rv-track{transform:none!important;align-items:flex-start!important;display:flex!important;gap:14px!important;overflow-x:auto!important}
+#reviews .rv-slide{transform:none!important;height:auto!important;min-height:0!important;align-self:flex-start!important;position:relative!important;left:0!important;flex:0 0 86%!important;width:86%!important;display:block!important}
+@media(min-width:901px){.rev-band .rev-slide,#reviews .rv-slide{flex:0 0 46%!important;width:46%!important}}
 </style>
 </head>
 <body class="home">
@@ -1914,6 +1923,17 @@ show(0);})();</script>
   window.addEventListener("pageshow",reset);
   window.addEventListener("resize",reset);
   setTimeout(reset,300); setTimeout(reset,1200); setTimeout(reset,3000);
+})();
+</script>
+<script id="ewd-typewriter">
+(function(){
+  var el=document.querySelector('#kimoPop .kp-type');
+  if(!el) return;
+  var full=el.textContent;
+  if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var i=0; el.textContent='';
+  function tick(){ if(i>=full.length){ el.textContent=full; return; } el.textContent=full.slice(0,++i); setTimeout(tick,35); }
+  setTimeout(tick,300);
 })();
 </script>
 </body>
