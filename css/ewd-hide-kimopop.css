@@ -1,0 +1,7 @@
+/* EWD: one photo of Kareem per screen.
+   The floating bottom-left cut-out (#kimoPop, with its "Ask me about the trip" bubble)
+   is removed; the photo that stands on the WhatsApp bar is the only one.
+   The element stays in the HTML so nothing else that references it breaks. */
+#kimoPop,
+#kimoPop .kp-say,
+#kimoPop .kp-photo{display:none!important;visibility:hidden!important;pointer-events:none!important}
