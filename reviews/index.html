@@ -353,7 +353,6 @@ if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
 else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}});})();</script>
 <script src="https://explorewhitedesert.com/js/nav-fit.js?v=20261222a" defer></script><script src="https://explorewhitedesert.com/js/enquiry-form.js?v=20261223b" defer></script>
 
-<script>window.__RVDATA=[{"name": "Marta K", "stars": 5, "text": "Two days we will not forget. Kareem collected us in Cairo at six in the morning, and by the afternoon we were standing under the chalk mushrooms with tea in our hands. The camp dinner was better than most restaurants we ate in.", "date": "18 December 2026", "photos": [{"url": "/img/k20-night-campfire-guests-480.webp"}, {"url": "/img/k21-guests-pushing-chalk-rock-480.webp"}, {"url": "/img/guest-ridge-agabat-contemplative-480.webp"}]}, {"name": "Tom & Elif", "stars": 5, "text": "Everything was clear on WhatsApp before we paid anything, which is why we booked. Ahmed drove carefully the whole way and the tent was warm even at night.", "date": "2 December 2026", "photos": [{"url": "/img/guest-resting-under-formation-480.webp"}]}, {"name": "Yuki S", "stars": 4, "text": "Beautiful desert and very kind people. The drive from Cairo is long, so bring something to listen to. The night under the stars made up for it.", "date": "21 November 2026", "photos": []}, {"name": "Daniel P", "stars": 5, "text": "We were four friends and had the camp to ourselves. Sunrise over the chalk field is the thing I still think about.", "date": "9 November 2026", "photos": [{"url": "/img/rock-tower-two-guests-480.webp"}, {"url": "/img/guest-two-palms-oasis-480.webp"}]}];</script>
 <script>
 /* Guest reviews: public carousel + submission form.
    Progressive enhancement: the page's static TripAdvisor reviews stay as the base content.
@@ -514,7 +513,6 @@ else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.foc
   }
 
   function loadReviews() {
-    if (window.__RVDATA) { renderCarousel(window.__RVDATA); return; }
     if (!window.fetch) return;
     fetch('/data/reviews.json', { headers: { accept: 'application/json' }, cache: 'no-store' })
       .then(function (r) { if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
