@@ -116,6 +116,11 @@ window.addEventListener('load',go);setTimeout(go,700);
 #reviews .rv-carousel{transform:none!important;left:auto!important}
 #reviews .rv-track{position:static!important;display:block!important;transform:none!important;left:auto!important}
 #reviews .rv-slide{position:static!important;transform:none!important;left:auto!important}</style>
+<style id="ewd-carousel-once">body #reviews .rv-carousel{overflow:hidden!important}
+body #reviews .rv-slide{display:none!important;width:100%!important;position:static!important;transform:none!important;left:auto!important}
+body #reviews .rv-slide.is-on{display:block!important}
+body .rev-band .rev-slide{display:none!important;position:static!important;transform:none!important;left:auto!important}
+body .rev-band .rev-slide.is-on{display:block!important}</style>
 </head>,
      after the page's own stylesheets. Nothing else has to change.
        Block 1  <style>   the visual skin (same CSS as the English home page)
