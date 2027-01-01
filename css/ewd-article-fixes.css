@@ -132,3 +132,5 @@ body:has(.ewd-top) .wrap p a {
   }
   html:root body:has(.ewd-top) > article .wrap > h1 { margin-top: 8px !important; }
 }
+/* EWD: the photo slider must span the full content column */
+body .wrap > .ewd-slider, body #program .wrap > .ewd-slider{width:100%!important;max-width:none!important;flex:1 1 100%!important}
