@@ -787,31 +787,8 @@ footer{padding-top:26px!important;padding-bottom:24px!important}
 /* pass 27 — row prices sit inside the text column */
 .row .row-price{align-items:flex-start;margin:10px 0 0}
 @media(max-width:900px){.row .row-price{margin:8px 0 0}}
-
-/* pass 28 — hero: Happy New Year -> 2027 in the price line's spot */
-.hero-facts .ny-wrap{display:inline-grid;align-items:baseline;font-weight:700;vertical-align:baseline;justify-items:center}
-.hero-facts .ny-wrap>span{grid-area:1/1;white-space:nowrap;opacity:0}
-.hero-facts .ny-a{animation:nyA 4.6s ease forwards}
-.hero-facts .ny-b{animation:nyB 4.6s ease forwards}
-@keyframes nyA{0%{opacity:0;transform:translateY(5px)}11%{opacity:1;transform:none}41%{opacity:1;transform:none}50%{opacity:0;transform:translateY(-4px)}100%{opacity:0;transform:translateY(-4px)}}
-@keyframes nyB{0%,50%{opacity:0;transform:translateY(5px)}61%{opacity:1;transform:none}100%{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){
-  .hero-facts .ny-a{display:none}
-  .hero-facts .ny-b{animation:none;opacity:1;transform:none}
 }
-
-/* pass 29 — hero: endless loop + gold gradient with shine sweep */
-.hero-facts .ny-wrap>span{
-  background:linear-gradient(100deg,#c9a227 0%,#f5e6a8 22%,#c9a227 44%,#f5e6a8 68%,#c9a227 100%);
-  background-size:220% 100%;
-  -webkit-background-clip:text;background-clip:text;
-  color:transparent!important;-webkit-text-fill-color:transparent;
-  font-weight:800;letter-spacing:.02em;
-  animation-name:nyA,nGold;animation-duration:6.2s,7s;animation-timing-function:ease-in-out,linear;
-  animation-iteration-count:infinite,infinite;animation-fill-mode:both,none;will-change:opacity,transform}
-.hero-facts .ny-b{animation-name:nyB,nGold}
-@keyframes nyA{0%{opacity:0;transform:translateY(5px)}13%{opacity:1;transform:none}37%{opacity:1;transform:none}50%{opacity:0;transform:translateY(-4px)}100%{opacity:0;transform:translateY(-4px)}}
-@keyframes nyB{0%,50%{opacity:0;transform:translateY(5px)}63%{opacity:1;transform:none}87%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-4px)}}
 @keyframes nGold{0%{background-position:0% 50%}100%{background-position:220% 50%}}
 
 /* pass 30 — card prices: gold, bigger, shine (slower than the hero) */
@@ -829,49 +806,24 @@ footer{padding-top:26px!important;padding-bottom:24px!important}
 .rp-pp{font-size:9px!important;opacity:.7}
 
 @media(prefers-reduced-motion:reduce){
-  .hero-facts .ny-wrap>span{animation:none!important;background:none!important;color:#f0dcae!important;-webkit-text-fill-color:#f0dcae!important}
-  .hero-facts .ny-a{display:none!important}
-  .hero-facts .ny-b{opacity:1!important;transform:none!important}
   .ewd-pc-gold,.rp-gold{animation:none!important;background:none!important;color:#a8862a!important;-webkit-text-fill-color:#a8862a!important}
 }
-
-/* pass 31 — New Year line on its own centred row, facts line stays tidy */
-.hero-facts .ny-wrap{display:block!important;width:100%;text-align:center;margin:0 0 4px;justify-items:center}
-.hero-facts .ny-wrap+ .hf-sep{display:none!important}
 
 /* pass 32 — hero facts as one inline flow (no ragged flex gaps) + gradient fallback */
 .hero-facts{display:block!important;text-align:center;line-height:1.75}
 .hero-facts .hf-sep{margin:0 8px!important}
 @supports not ((-webkit-background-clip:text) or (background-clip:text)){
   .ewd-pc-gold,.rp-gold{color:#a8862a!important;-webkit-text-fill-color:#a8862a!important;background:none!important}
-  .hero-facts .ny-wrap>span{color:#f0dcae!important;-webkit-text-fill-color:#f0dcae!important;background:none!important}
 }
 
 /* pass 33 — hero clears the absolute nav; New Year spans truly stack */
 .hero .wrap{padding-top:calc(var(--headH, 96px) + 28px)!important}
 @media(max-width:899px){.hero .wrap{padding-top:calc(var(--headH, 62px) + 22px)!important}}
 
-.hero-facts .ny-wrap{display:block!important;position:relative!important;width:100%!important;height:1.75em!important;text-align:center!important;margin:0 0 4px!important}
-.hero-facts .ny-wrap>span{position:absolute!important;inset:0!important;display:block!important;text-align:center!important;line-height:1.75!important;margin:0!important}
-
-/* pass 34 — sequential, never both on screen; specificity fixed */
-.hero-facts .ny-wrap>span.ny-a{animation-name:nyA2,nGold!important}
-.hero-facts .ny-wrap>span.ny-b{animation-name:nyB2,nGold!important}
-.hero-facts .ny-wrap>span{animation-duration:6.2s,7s!important;animation-timing-function:ease-in-out,linear!important;animation-iteration-count:infinite,infinite!important;animation-fill-mode:both,none!important}
-@keyframes nyA2{0%,38%{opacity:1}46%,92%{opacity:0}100%{opacity:1}}
-@keyframes nyB2{0%,42%{opacity:0}50%,88%{opacity:1}96%,100%{opacity:0}}
-
-/* pass 35 — one animation per span (opacity + shine together), no crossfade */
-.hero-facts .ny-wrap>span.ny-a{animation:nyA3 6.2s ease-in-out infinite both!important}
-.hero-facts .ny-wrap>span.ny-b{animation:nyB3 6.2s ease-in-out infinite both!important}
-@keyframes nyA3{
-  0%,38%{opacity:1;background-position:0% 50%}
-  46%,92%{opacity:0;background-position:120% 50%}
-  100%{opacity:1;background-position:240% 50%}}
-@keyframes nyB3{
-  0%,42%{opacity:0;background-position:0% 50%}
-  50%,88%{opacity:1;background-position:120% 50%}
-  96%,100%{opacity:0;background-position:240% 50%}}
+/* pass 36 — New Year line removed from the hero; price line back exactly as it was:
+   "From $135 per person" in its own original spot, normal white, same size. */
+.hero-facts{display:flex!important;flex-wrap:wrap;justify-content:center;align-items:center;gap:2px 0;line-height:normal!important;text-align:center}
+.hero-facts b{font-weight:800;white-space:nowrap;color:inherit;-webkit-text-fill-color:currentColor;background:none!important;animation:none!important}
 
 </style>
 </head>
@@ -920,7 +872,7 @@ footer{padding-top:26px!important;padding-bottom:24px!important}
 <div class="hc-track" id="hcTrack"><figure class="hc-slide is-on hc-veil"><picture><source media="(max-width:640px)" srcset="https://explorewhitedesert.com/img/hero2026/dunes-tent-night-900.webp" width="900" height="1126"><img src="https://explorewhitedesert.com/img/hero2026/dunes-tent-night-1600.webp" width="1600" height="900" alt="The Milky Way over the dunes with our tents in front" loading="eager"></picture></figure></div><div class="hc-bar"><button type="button" class="hc-arrow hc-prev" id="hcPrev" aria-label="Previous photo">&#8249;</button><button type="button" class="hc-arrow hc-next" id="hcNext" aria-label="Next photo">&#8250;</button><div class="hc-dots" id="hcDots"></div><script>(function(){var t=document.getElementById("hcTrack"),d=document.getElementById("hcDots");if(!t||!d)return;var n=t.querySelectorAll(".hc-slide").length;if(!d.children.length){for(var j=0;j<n;j++){var b=document.createElement("button");b.type="button";b.setAttribute("aria-label","Photo "+(j+1));if(j===0)b.setAttribute("aria-current","true");d.appendChild(b);}}})();</script><span class="hc-count" id="hcCount" aria-hidden="true">1 / 4</span></div>
 </div>
   <div class="wrap hero-in"><h1 class="hero-h1-a" style="--h1em:21.561;--h1w:668">White Desert camping from Cairo.<br class="h1-br"> Sleep under a million stars.</h1>
-    <p class="hero-facts"><span class="ny-wrap" aria-label="Happy New Year, 2027"><span class="ny-a" aria-hidden="true">Happy New Year</span><span class="ny-b" aria-hidden="true">2027</span></span><span class="hf-sep">&middot;</span>two days, one night<span class="hf-sep">&middot;</span>Pickup anywhere in Cairo, airport included<span class="hf-sep">&middot;</span>Pay after the trip, no deposit</p>
+    <p class="hero-facts"><b>From $135 per person</b><span class="hf-sep">&middot;</span>two days, one night<span class="hf-sep">&middot;</span>Pickup anywhere in Cairo, airport included<span class="hf-sep">&middot;</span>Pay after the trip, no deposit</p>
     <p class="hero-kicker hero-promise">Everything included &middot; Free cancellation</p>
     <p class="hero-rev"><span class="hero-rev-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <a href="https://www.tripadvisor.com/Attraction_Review-g303850-d32977405-Reviews-Explore_White_Desert_Bawiti-Bawiti_Giza_Governorate.html" rel="noopener" target="_blank"><b>5.0</b> &middot; 15 reviews on TripAdvisor</a></p>
     <p class="hero-sub">The White Desert is 370 km from Cairo by road to Bahariya Oasis, about four hours, and the desert begins from there. 4x4, Bedouin guide, camp and all meals included.</p>
