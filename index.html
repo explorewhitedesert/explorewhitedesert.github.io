@@ -1135,9 +1135,9 @@ html body #kimoPop[data-say="above"] .kp-say::after{display:none!important}
 </style>
 <style id="ewd-rev-tight">
 .rev-band{padding-bottom:24px!important;margin-bottom:0!important}
-.rev-band .rev-track{overflow-y:hidden!important}
+.rev-band .rev-track{overflow-y:visible!important}
 .rev-band .ewd-dots{margin:10px 0 0!important}
-#reviews .rv-track{overflow-y:hidden!important}
+#reviews .rv-track{overflow-y:visible!important}
 @media (max-width:900px){.rev-band .rev-slide{min-height:0!important}}
 </style>
 </head>
@@ -2017,8 +2017,8 @@ show(0);})();</script>
     for(var k=0;k<wrap.children.length;k++) wrap.children[k].classList.toggle('is-on',k===i);
   }
   function fit(){
-    var w=slides[0].getBoundingClientRect().width+14;
-    var i=Math.max(0,Math.min(slides.length-1,Math.round(track.scrollLeft/Math.max(1,w))));
+    var tl=track.getBoundingClientRect().left, i=0, best=1e9;
+    slides.forEach(function(s,k){ var d=Math.abs(s.getBoundingClientRect().left-tl); if(d<best){best=d;i=k;} });
     var hh=slides[i].offsetHeight;
     if(hh) track.style.height=hh+'px';
   }
