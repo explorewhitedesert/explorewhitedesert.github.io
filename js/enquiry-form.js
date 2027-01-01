@@ -149,17 +149,12 @@
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var name = val(form, names.name), phone = val(form, names.phone);
-      var email = val(form, 'email');
       var date = val(form, names.date), people = val(form, names.people);
       var honey = form.elements['_honey'] ? form.elements['_honey'].value : '';
-      /* 2027-01-01 (Kareem via main): a name plus either a phone number or an email address.
-         An email-only guest is a real guest and used to be turned away. The reply-time promise
-         stays exactly as it was: it is Kareem's promise, not ours to edit. */
-      var hasContact = !!(phone || (email && email.indexOf('@') > 0));
-      flag('name', !name); flag('phone', !phone && !hasContact);
-      if (!name || !hasContact) {
+      flag('name', !name); flag('phone', !phone);
+      if (!name || !phone) {
         sayMsg(T.fill, 'bad');
-        var first = form.elements[!name ? names.name : (phone ? names.phone : 'email')];
+        var first = form.elements[!name ? names.name : names.phone];
         if (first) { try { first.focus(); } catch (err) {} }
         return;
       }
