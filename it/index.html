@@ -1030,8 +1030,7 @@ footer{padding-top:26px!important;padding-bottom:24px!important}
     }
     var p=document.querySelector('.nap-line p');
     if(p){
-      var h=p.innerHTML.replace(/9 Othman El Aref Street[^\u00b7]*?Giza Governorate, Egypt/,'Bawiti, Bahariya Oasis');
-      if(h!==p.innerHTML) p.innerHTML=h;
+      var h=p.innerHTML;
     }
   }
   if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',go);}else{go();}
