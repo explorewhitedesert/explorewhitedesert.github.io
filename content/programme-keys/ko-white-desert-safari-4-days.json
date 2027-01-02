@@ -2858,8 +2858,8 @@
    "tag": "run",
    "section": "foot-meta",
    "kind": "run",
-   "en": "9 Othman El Aref Street, Bawiti, Bahariya Oasis, Giza Governorate, Egypt",
-   "t": "이집트 기자주 바하리야 오아시스 바위티, 오스만 엘 아레프 거리 9"
+   "en": "Bawiti, Bahariya Oasis",
+   "t": "바하리야 오아시스 바위티"
   },
   {
    "key": "foot-meta.run[1].run",

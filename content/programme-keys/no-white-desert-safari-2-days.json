@@ -5721,8 +5721,8 @@
    "tag": "run",
    "section": "foot-meta",
    "kind": "run",
-   "en": "9 Othman El Aref Street, Bawiti, Bahariya Oasis, Giza Governorate, Egypt",
-   "t": "Othman El Aref-gaten 9, Bawiti, Bahariya-oasen, Giza, Egypt"
+   "en": "Bawiti, Bahariya Oasis",
+   "t": "Bawiti, Bahariya-oasen"
   },
   {
    "key": "foot-meta.run[1].run",

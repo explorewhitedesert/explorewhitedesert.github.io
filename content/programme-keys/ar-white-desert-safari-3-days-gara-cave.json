@@ -3410,8 +3410,8 @@
    "tag": "run",
    "section": "foot-meta",
    "kind": "run",
-   "en": "9 Othman El Aref Street, Bawiti, Bahariya Oasis, Giza Governorate, Egypt",
-   "t": "9 شارع عثمان العارف، الباويطي، واحة البحرية، محافظة الجيزة، مصر"
+   "en": "Bawiti, Bahariya Oasis",
+   "t": "الباويطي، واحة البحرية"
   },
   {
    "key": "foot-meta.run[1].run",
